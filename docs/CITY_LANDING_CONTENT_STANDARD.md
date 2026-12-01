@@ -94,6 +94,35 @@ The shared frame controls presentation. The destination content controls what ma
 
 Do not build a generic page-builder or a large content-management system merely to support this standard. Prefer a small, explicit, maintainable destination data structure and shared layout. Preserve existing route conventions and working SEO behavior.
 
+
+### 3.4 Geographic hierarchy and breadcrumb navigation
+
+Europe Explorer uses a deliberate, content-rich geographic navigation hierarchy. The intended visitor path is:
+
+**Europe Explorer welcome page → country index → country page → regional page → destination page**
+
+Not every destination must have every intermediate level. Where a region is meaningful and implemented, a destination should link to its region; the region should link to its country; the country should link back to the country index. The country index and welcome page provide the broader discovery context and links into the interactive map.
+
+Use a visible, localized breadcrumb trail near the top of each applicable landing page. Breadcrumbs are navigation, not decorative labels:
+- Every ancestor that has a real, implemented page must be a normal crawlable HTML anchor with a valid localized URL.
+- The current page is the final breadcrumb item and is not linked to itself.
+- Breadcrumbs must be rendered in the server-generated HTML, work without client-side JavaScript, have a clear accessible navigation label, and remain usable on mobile.
+- Use consistent names, separators, spacing, focus states, and visual treatment across destination, region, country, country-index, and welcome pages.
+- Preserve canonical URLs, hreflang alternates, and locale consistency. A breadcrumb must never send a visitor to a different language unexpectedly.
+- Do not create a fake link, placeholder route, or link to a page that does not exist. If an ancestor page is not implemented yet, omit that ancestor link until its real page is available; do not make the breadcrumb misleading.
+
+The hierarchy is a network of useful editorial pages, not a chain of empty SEO shells. **No level may be published as an empty or placeholder directory.** Each region, country, country index, and welcome page must have its own substantive, researched, localized content, a clear purpose, and useful onward links. A page should help visitors understand the geography and choose what to explore next; it must not merely repeat a list of child links.
+
+Country pages should introduce the country, its defining geography, history and cultural character, and provide curated entry points to its meaningful regions and destinations. Regional pages should explain the region's identity and scope, highlight selected destinations and stories, and lead to the relevant country page. The country index should present the available countries with concise, useful distinctions. The welcome page should explain Europe Explorer and guide visitors into country discovery and the map.
+
+Connect editorial pages to the interactive map with contextual, prominent links using the existing validated map deep-link mechanism. The welcome page and relevant country/region pages should make map discovery an obvious next step. Do not invent new query parameters or change map behavior as part of breadcrumb work; inspect and reuse the current map URL contract.
+
+### 3.5 Structured data and breadcrumb SEO
+
+Where appropriate, add Schema.org `BreadcrumbList` JSON-LD that exactly matches the visible breadcrumb order, labels, and canonical localized URLs. Use absolute canonical URLs in structured data. Do not include the current page as a linked ancestor unless the chosen Schema.org representation explicitly models it as the final item; keep visible and structured navigation consistent.
+
+Breadcrumb markup and JSON-LD are supplementary signals, not a promise of a Google rich result or ranking improvement. Prioritize accurate hierarchy, crawlable internal links, unique page value, canonical/hreflang correctness, and a coherent user journey. Validate structured data and rendered HTML as part of the page checks.
+
 ## 4. Required destination page structure
 
 Use this content order for every destination. Adapt spacing and layout responsively without changing the logical hierarchy.
