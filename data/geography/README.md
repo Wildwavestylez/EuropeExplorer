@@ -6,7 +6,7 @@ This directory contains the editable source data for the Europe Explorer geograp
 
 - `registry.json` — canonical, open-ended catalogue of SEO destinations and candidate records.
 - `registry.schema.json` — JSON Schema for validating the registry structure.
-- `overrides.json` — manual relationship decisions (include, exclude, and order) that must survive regeneration.
+- `overrides.json` — manual relationship decisions (include and exclude) that must survive regeneration.
 
 Generated relationships will be stored separately (planned: `relations.json`). Never edit generated output by hand.
 
@@ -62,8 +62,7 @@ Manual override format (optional `include` and `exclude` only):
   "destinations": {
     "cz-plzen": {
       "include": ["cz-karlovy-vary"],
-      "exclude": ["cz-ostrava"],
-      "pin_order": ["cz-karlovy-vary"]
+      "exclude": ["cz-ostrava"]
     }
   }
 }
