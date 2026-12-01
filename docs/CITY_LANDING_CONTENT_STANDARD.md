@@ -443,3 +443,109 @@ Preserve working technical behavior unless a separate change is explicitly appro
 - [ ] Shared navigation and footer are consistent.
 - [ ] No postal codes, internal identifiers, or internal data structures appear in public copy.
 - [ ] The interactive map, its data, and its behavior remain untouched.
+
+
+## 13. Scalable destination registry and direct publishing workflow
+
+The geographic destination registry must remain open-ended and data-driven. It is a living catalogue, not a fixed list of destinations and not a hard-coded set of cities or tiers.
+
+### 13.1 No fixed destination ceiling
+
+- Do not impose a technical maximum on the number of registered destinations, countries, destination types, or entries within a significance tier.
+- Do not hard-code the current list of destinations, countries, or tiers into the relationship generator.
+- Adding a destination must be a data operation, not a code change to the generator.
+- The registry must support gradual additions as well as future bulk imports and bulk updates (for example, dozens or hundreds of destinations in one batch).
+- Use stable destination IDs so names, slugs, editorial priorities, coordinates, or publication states can change without creating accidental duplicates or breaking relationships.
+- Keep the registry separate from the map database. Being present in the map does not automatically make a place an SEO destination; being absent from the SEO registry does not remove a place from the map.
+- Tiers and editorial priorities are mutable classification metadata, not technical permissions or eligibility gates. The project may add, remove, rename, or redefine tiers as its strategy and visitor interests evolve.
+
+### 13.2 Lightweight lifecycle — no mandatory approval queue
+
+The registry may record a proposed destination as a candidate, but candidate status must not become a mandatory waiting or approval stage for work that has already been commissioned.
+
+For a direct user request to create a destination page, the normal workflow should proceed without an artificial editorial queue:
+
+1. Create or update the destination record in the registry.
+2. Prepare and verify the destination content and all supported language versions.
+3. Build the landing page and required SEO metadata.
+4. Validate the page and its links.
+5. Publish it when the release controller allows the validated page into a release.
+6. Regenerate geographic relationships so the new destination can be linked from relevant existing pages as well as linking to relevant existing destinations.
+7. Update the sitemap from the actual published, indexable URLs.
+
+A candidate is an optional planning state, not a prerequisite. A destination can move directly into active production when requested. Publication state must remain distinct from significance tier: a change in tier must never, by itself, unpublish a page.
+
+### 13.3 Reversible changes and history
+
+The registry must support adding, editing, reclassifying, pausing, restoring, and archiving destinations without destructive restructuring. Preserve stable IDs and a version-controlled change history. Pausing or archiving a destination removes it from newly generated active relationships as appropriate, but must not silently delete its published page, change its URL, or remove it from the sitemap. Any retirement, redirect, or noindex decision requires an explicit separate decision.
+
+### 13.4 Bulk operations
+
+Plan for safe bulk import and maintenance from the beginning:
+- import multiple destinations from structured CSV or JSON;
+- validate required fields and coordinates before accepting records;
+- match existing stable IDs and detect likely duplicates before creating new records;
+- report invalid or conflicting rows without silently discarding them;
+- support bulk changes to tier, status, localized names, and other metadata;
+- regenerate relationships deterministically after a successful batch.
+
+The system must not require one source-code edit or one hand-built page implementation per new destination.
+
+## 14. Quality-first publication cadence and Google Search safeguards
+
+Production capacity and publication cadence are separate. The project may prepare many destinations in advance, but only fully validated pages should enter a public release. The speed at which content can be generated must not force the speed at which it is published.
+
+### 14.1 Editorial quality is the primary safeguard
+
+AI assistance is permitted, but the origin of the text is not a substitute for quality review. Pages must be created for visitors, not primarily to manipulate search rankings. Do not publish large numbers of thin, repetitive, templated, or lightly altered pages.
+
+Every destination must offer meaningful, destination-specific value. Depending on the place, this can include researched local history, architecture, people, events, cultural traditions, geography, significant nearby heritage, and useful context that helps visitors understand and explore the destination. Do not inflate word counts with generic prose. Do not treat seven language versions as seven separate opportunities to repeat low-value text: each version must be a complete, accurate, natural localization for its audience.
+
+Before release, verify factual claims against reliable sources, ensure the editorial content is distinctive, check that related places are genuinely relevant, and confirm that the page provides a useful experience beyond its search snippet.
+
+### 14.2 Initial release target — not a Google safety threshold
+
+Use an initial operational target of **up to 10 new destinations per day**, with all seven supported language versions prepared and validated for each destination. This corresponds to up to **70 localized page URLs per day** when all seven versions are ready.
+
+This is a starting project setting for controlled rollout, not a Google-approved limit, guaranteed safe threshold, or requirement to publish every day. It may be reduced, paused, or increased based on editorial capacity, technical health, crawl behaviour, indexing trends, and observed search performance.
+
+Do not publish an incomplete language version merely to meet the daily target. If a destination is ready in fewer than all seven languages, follow the project's explicit localization and hreflang policy; do not create empty, placeholder, or misleading alternate pages.
+
+### 14.3 Separate preparation, release, sitemap, and indexing
+
+Treat these as distinct stages:
+- **Preparation:** destinations and all language variants can be researched, written, translated, and validated ahead of publication.
+- **Release:** a controlled release process publishes only pages that pass editorial and technical checks.
+- **Sitemap:** include only URLs that are actually live, canonical, indexable, and return a successful response. Update the sitemap as part of the release process to reflect the real published state.
+- **Discovery and indexing:** Google decides when and whether to crawl and index submitted or discovered URLs. Sitemap inclusion is a discovery hint, not a command or guarantee of indexing.
+
+Do not repeatedly resubmit unchanged sitemaps or use indexing requests as a substitute for useful content and crawlable site architecture.
+
+### 14.4 Adaptive release controller
+
+The release mechanism must be configurable rather than built around a permanent fixed daily quota. It should support:
+- a configurable maximum number of new destinations per release/day;
+- pausing and resuming releases;
+- holding pages that fail validation;
+- releasing a smaller batch when technical or editorial signals require caution;
+- increasing the batch size only after reviewing evidence;
+- recording what was released and when, so Search Console and site changes can be compared.
+
+The release controller must not change editorial content, canonical URLs, language relationships, or destination data merely to satisfy a quota.
+
+### 14.5 Monitoring and response
+
+Review Google Search Console and server/deployment signals regularly, including:
+- submitted and discovered URLs compared with indexed URLs;
+- crawl activity and crawl response status;
+- 'Crawled - currently not indexed' and other relevant Page Indexing reasons;
+- impressions, clicks, and query performance over time;
+- HTTP errors, especially 5xx and 429 responses;
+- canonical selection, duplicate URL, robots, and hreflang issues;
+- whether Googlebot can fetch the server-rendered page and its essential resources.
+
+Interpret these signals over a suitable time window; do not react to normal indexing delays as if they were a penalty. If errors, crawl strain, or a sustained deterioration in indexing or content performance appears, pause or reduce releases, investigate the cause, and resume or increase only when the evidence supports it. Do not assume that a particular daily page count is inherently safe or unsafe.
+
+### 14.6 No promise of indexing or ranking
+
+A successful deployment, a valid sitemap entry, and a successful fetch do not guarantee that Google will index or rank a page. Project reporting must distinguish clearly between published, crawlable, discovered, indexed, and ranking URLs. Never describe a page as indexed merely because it is live or included in the sitemap.
