@@ -52,9 +52,9 @@ The deterministic Node.js generator lives at `scripts/geography/generate-relatio
 - `npm run geography:generate` writes production `relations.json`; only active records with `publication_status: "published"` and `deployment_verified: true` are eligible.
 - `npm run geography:preview` writes `relations.preview.json`; it additionally allows `source_implemented` records so editorial relationships can be inspected before production verification. Preview output is explicitly marked and must never be wired into public rendering.
 
-The first editable operating defaults are a 250 km radius and at most 8 links per page. These are pilot parameters, not fixed limits or Google guidance. Ranking combines distance, destination tier, same-country relevance, parent-child relationships, and manual editorial decisions. Manual `include` and `pin_order` entries are prioritized; `exclude` always wins. All relationships are locale-aware, self-links are excluded, and generation is build-time only.
+The first editable operating defaults are a 250 km radius and at most 8 links per page. These are pilot parameters, not fixed limits or Google guidance. The list is intentionally straightforward: select up to 8 eligible destinations and sort them from nearest to farthest by exact Haversine distance. Displayed distances are rounded to whole kilometres using standard rounding. Parent-child relationships and manual `include` entries may add relevant candidates beyond the radius, but do not change the nearest-first order. Manual `exclude` always wins. All relationships are locale-aware, self-links are excluded, and generation is a separate build/content operation; page requests never calculate distances or discover neighbours.
 
-Manual override format:
+Manual override format (optional `include` and `exclude` only):
 
 ```json
 {
