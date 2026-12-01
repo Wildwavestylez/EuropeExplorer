@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://europe-explorer.org/schemas/geography-countries.schema.json",
+  "title": "Europe Explorer country landing page catalogue",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "registry_version",
+    "purpose",
+    "updated_at",
+    "supported_languages",
+    "countries"
+  ],
+  "properties": {
+    "registry_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "supported_languages": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "cs",
+          "de",
+          "en",
+          "es",
+          "fr",
+          "it",
+          "nl"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "countries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "country_code",
+          "route",
+          "source_file",
+          "record_status",
+          "publication_status",
+          "deployment_verified",
+          "supported_languages",
+          "localized_names",
+          "localized_descriptions"
+        ],
+        "properties": {
+          "country_code": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          },
+          "route": {
+            "type": "string",
+            "pattern": "^/places/[a-z0-9/-]+$"
+          },
+          "source_file": {
+            "type": "string"
+          },
+          "record_status": {
+            "enum": [
+              "active",
+              "paused",
+              "archived"
+            ]
+          },
+          "publication_status": {
+            "enum": [
+              "not_started",
+              "in_progress",
+              "source_implemented",
+              "published",
+              "retired"
+            ]
+          },
+          "deployment_verified": {
+            "type": "boolean"
+          },
+          "supported_languages": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "cs",
+                "de",
+                "en",
+                "es",
+                "fr",
+                "it",
+                "nl"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "localized_names": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "localized_descriptions": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}
