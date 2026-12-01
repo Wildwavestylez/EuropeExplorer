@@ -69,7 +69,7 @@ test("country guide cards link only to existing destination source files", () =>
   for (const guide of Object.values(COUNTRY_GUIDES)) {
     for (const place of guide.places || []) {
       if (!place.route) continue;
-      const sourcePath = place.route.replace(/^\\/places\\//, "functions/[lang]/places/") + ".js";
+      const sourcePath = "functions/[lang]/places/" + place.route.slice("/places/".length) + ".js";
       assert.ok(existsSync(new URL("../../" + sourcePath, import.meta.url)), `Missing destination route source: ${sourcePath}`);
     }
   }
