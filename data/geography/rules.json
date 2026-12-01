@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "description": "Configuration scaffold for build-time geographic SEO relationship generation. Values are intentionally conservative and incomplete until the selection algorithm is implemented and tested.",
+  "generation": {
+    "mode": "build_time",
+    "output_file": "data/geography/relations.json",
+    "input_files": [
+      "data/geography/registry.json",
+      "data/geography/overrides.json"
+    ],
+    "signals": [
+      "geographic_distance",
+      "significance_tier",
+      "destination_type",
+      "parent_child_relationship",
+      "editorial_relevance"
+    ],
+    "exclude_self_links": true,
+    "exclude_duplicate_targets": true,
+    "only_link_to_verified_published_pages": true,
+    "require_matching_locale": true,
+    "deterministic_order": true
+  },
+  "distance": {
+    "method": "haversine",
+    "unit": "kilometres",
+    "maximum_radius_km": null
+  },
+  "selection": {
+    "max_links_per_page": null,
+    "limits_by_destination_type": {}
+  },
+  "manual_overrides": {
+    "file": "data/geography/overrides.json",
+    "supported_actions": [
+      "include",
+      "exclude",
+      "pin_order"
+    ]
+  },
+  "notes": [
+    "Null thresholds mean no production generator should infer arbitrary limits from this scaffold.",
+    "Geographic proximity is one relevance signal, not the sole ranking criterion.",
+    "No runtime distance calculation or database lookup is permitted."
+  ]
+}
