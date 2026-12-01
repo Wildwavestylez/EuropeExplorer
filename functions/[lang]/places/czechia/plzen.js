@@ -4,10 +4,10 @@ const CENTER = { lat: '49.7475', lon: '13.3776', zoom: '16' }
 const LANGS = {
   cs: {
     locale: 'cs_CZ',
-    title: 'Plzeň – historické srdce západních Čech a město piva | Europe Explorer',
+    title: 'Plzeň – královské město čtyř řek a kolébka plzeňského ležáku | Europe Explorer',
     description: 'Poznejte Plzeň, město založené roku 1295 na soutoku čtyř řek. Objevte katedrálu sv. Bartoloměje, Velkou synagogu i příběh plzeňského ležáku.',
     eyebrow: 'ZÁPADNÍ ČECHY · ČESKO',
-    kicker: 'Město čtyř řek s příběhem, který zná celý svět',
+    kicker: 'Plzeň – královské město čtyř řek a zrození světového ležáku',
     hook: 'Plzeň založil roku 1295 král Václav II. na soutoku čtyř řek. Její historické centrum spojuje gotickou katedrálu sv. Bartoloměje s nejvyšší kostelní věží v Česku, monumentální Velkou synagogou a příběhem ležáku Pilsner Urquell, který se tu zrodil v roce 1842.',
     support: 'Prozkoumejte známé památky, skryté kouty historického centra i místní příběhy, které na běžných turistických trasách snadno minete.',
     cta: 'Prozkoumat město', back: 'Zpět na Europe Explorer', tag: 'MAPA OBJEVŮ',
@@ -16,10 +16,10 @@ const LANGS = {
   de: {
     locale: 'de_DE',
     title: 'Pilsen – historische Altstadt und Heimat des Pilsner Biers | Europe Explorer',
-    description: 'Entdecke Pilsen, 1295 am Zusammenfluss von vier Flüssen gegründet. Erkunde den St.-Bartholomäus-Dom, die Große Synagoge und die Heimat des Pilsner Biers.',
+    description: 'Entdecke Pilsen mit seiner gotischen Altstadt, der eindrucksvollen Großen Synagoge und der Geschichte eines Bieres, das die Brauwelt veränderte. Lerne die 1295 gegründete Königsstadt kennen.',
     eyebrow: 'WESTBÖHMEN · TSCHECHIEN',
     kicker: 'Eine Stadt an vier Flüssen mit weltweiter Geschichte',
-    hook: 'Pilsen wurde 1295 auf Anordnung König Wenzels II. am Zusammenfluss von vier Flüssen gegründet. Die Altstadt vereint den gotischen St.-Bartholomäus-Dom mit dem höchsten Kirchturm Tschechiens, die monumentale Große Synagoge und die Geschichte des Pilsner Urquell, dessen erster Sud hier 1842 entstand.',
+    hook: 'Pilsen wird oft zuerst mit Bier verbunden, doch die Geschichte der Stadt reicht weit darüber hinaus. König Wenzel II. ließ hier 1295 am Zusammenfluss von vier Flüssen eine neue Stadt an wichtigen Handelswegen nach Nürnberg und Regensburg anlegen. Der regelmäßige Grundriss der Altstadt erzählt noch heute von diesem mittelalterlichen Stadtplan. Über dem Platz der Republik erhebt sich der Turm des gotischen St.-Bartholomäus-Doms; die nahe Große Synagoge bewahrt ein weiteres bedeutendes Kapitel der Stadtgeschichte. Im 19. Jahrhundert wurde Pilsen mit dem 1842 erstmals gebrauten Pilsner Bier weltbekannt und entwickelte sich zugleich zu einem wichtigen Industriestandort Böhmens. So ist Pilsen weit mehr als der Geburtsort eines berühmten Bieres: eine Stadt mit vielschichtiger Geschichte, Architektur und eigenem Charakter.',
     support: 'Entdecke bekannte Sehenswürdigkeiten, versteckte Winkel der Altstadt und lokale Geschichten abseits der üblichen Routen.',
     cta: 'Stadt erkunden', back: 'Zurück zu Europe Explorer', tag: 'ENTDECKUNGSKARTE',
     tagline: 'Orte, Geschichten und unerwartete Entdeckungen'
@@ -29,7 +29,7 @@ const LANGS = {
     title: 'Plzeň (Pilsen) – historic West Bohemian city and home of Pilsner | Europe Explorer',
     description: 'Explore Plzeň, founded in 1295 at the meeting of four rivers. Discover St Bartholomew’s Cathedral, the Great Synagogue and the birthplace of Pilsner lager.',
     eyebrow: 'WEST BOHEMIA · CZECHIA',
-    kicker: 'A four-river city with a story known around the world',
+    kicker: 'Plzeň (Pilsen) – a royal city of four rivers and the birthplace of Pilsner lager',
     hook: 'Plzeň was founded in 1295 by King Wenceslas II at the confluence of four rivers. Its historic centre brings together the Gothic St Bartholomew’s Cathedral, home to the Czech Republic’s tallest church tower, the monumental Great Synagogue and the story of Pilsner Urquell, first brewed here in 1842.',
     support: 'Explore celebrated landmarks, quieter corners of the historic centre and local stories you might miss on a conventional sightseeing route.',
     cta: 'Explore the city', back: 'Back to Europe Explorer', tag: 'DISCOVERY MAP',
@@ -38,10 +38,10 @@ const LANGS = {
   es: {
     locale: 'es_ES',
     title: 'Plzeň (Pilsen) – historia de Bohemia occidental y origen de la cerveza pilsner | Europe Explorer',
-    description: 'Explora Plzeň, fundada en 1295 en la confluencia de cuatro ríos. Descubre la catedral de San Bartolomé, la Gran Sinagoga y el origen de la cerveza pilsner.',
+    description: 'Conoce Plzeň, una ciudad de corazón gótico, una sinagoga extraordinaria y una historia cervecera que cambió el mundo. Descubre la ciudad real fundada en 1295 en la confluencia de cuatro ríos.',
     eyebrow: 'BOHEMIA OCCIDENTAL · CHEQUIA',
     kicker: 'Una ciudad de cuatro ríos con una historia universal',
-    hook: 'Plzeň fue fundada en 1295 por orden del rey Wenceslao II, en la confluencia de cuatro ríos. Su centro histórico reúne la catedral gótica de San Bartolomé, cuya torre es la más alta de una iglesia en Chequia, la monumental Gran Sinagoga y la historia de la Pilsner Urquell, elaborada aquí por primera vez en 1842.',
+    hook: 'Plzeň suele asociarse ante todo con la cerveza, pero su historia va mucho más allá. En 1295, el rey Wenceslao II fundó aquí una nueva ciudad real, en la confluencia de cuatro ríos y junto a las rutas comerciales que unían Bohemia con Núremberg y Ratisbona. El trazado regular del casco histórico todavía conserva la huella de aquel proyecto medieval. Sobre la plaza de la República se alza la torre de la catedral gótica de San Bartolomé, mientras que la cercana Gran Sinagoga cuenta otro capítulo de la historia local. En el siglo XIX, Plzeň alcanzó fama mundial gracias a la cerveza pilsner elaborada aquí por primera vez en 1842 y se convirtió también en un importante centro industrial de las tierras checas. No es solo la cuna de una cerveza célebre, sino una ciudad de historia, arquitectura y personalidad propias.',
     support: 'Descubre monumentos emblemáticos, rincones tranquilos del casco histórico e historias locales que suelen quedar fuera de las rutas habituales.',
     cta: 'Explorar la ciudad', back: 'Volver a Europe Explorer', tag: 'MAPA DE DESCUBRIMIENTOS',
     tagline: 'Lugares, historias y descubrimientos inesperados'
@@ -51,7 +51,7 @@ const LANGS = {
     title: 'Plzeň (Pilsen) – patrimoine de Bohême occidentale et berceau de la pils | Europe Explorer',
     description: 'Explorez Plzeň, fondée en 1295 au confluent de quatre rivières. Découvrez la cathédrale Saint-Barthélemy, la Grande Synagogue et l’histoire de la bière pils.',
     eyebrow: 'BOHÊME DE L’OUEST · TCHÉQUIE',
-    kicker: 'Une ville de quatre rivières au rayonnement mondial',
+    kicker: 'Plzeň – cité royale de quatre rivières et berceau de la bière pils',
     hook: 'Plzeň fut fondée en 1295 sur ordre du roi Venceslas II, au confluent de quatre rivières. Son centre historique réunit la cathédrale gothique Saint-Barthélemy, dont la tour est la plus haute tour d’église de Tchéquie, la monumentale Grande Synagogue et l’histoire de la Pilsner Urquell, brassée ici pour la première fois en 1842.',
     support: 'Partez à la découverte des monuments emblématiques, des ruelles plus discrètes du centre historique et des histoires locales hors des itinéraires classiques.',
     cta: 'Explorer la ville', back: 'Retour à Europe Explorer', tag: 'CARTE DES DÉCOUVERTES',
@@ -60,10 +60,10 @@ const LANGS = {
   it: {
     locale: 'it_IT',
     title: 'Plzeň (Pilsen) – storia della Boemia occidentale e patria della birra pils | Europe Explorer',
-    description: 'Esplora Plzeň, fondata nel 1295 alla confluenza di quattro fiumi. Scopri la cattedrale di San Bartolomeo, la Grande Sinagoga e le origini della birra pils.',
+    description: 'Scopri Plzeň, con il suo cuore gotico, la straordinaria Grande Sinagoga e una storia birraria che ha cambiato il mondo. Esplora la città reale fondata nel 1295 alla confluenza di quattro fiumi.',
     eyebrow: 'BOEMIA OCCIDENTALE · CECHIA',
     kicker: 'Una città di quattro fiumi dalla storia famosa nel mondo',
-    hook: 'Plzeň fu fondata nel 1295 per volere del re Venceslao II, alla confluenza di quattro fiumi. Il centro storico riunisce la gotica cattedrale di San Bartolomeo, con la torre di chiesa più alta della Cechia, la monumentale Grande Sinagoga e la storia della Pilsner Urquell, prodotta qui per la prima volta nel 1842.',
+    hook: 'Plzeň è spesso associata soprattutto alla birra, ma la sua storia va ben oltre. Nel 1295 il re Venceslao II fondò qui una nuova città reale, alla confluenza di quattro fiumi e lungo le vie commerciali che collegavano la Boemia a Norimberga e Ratisbona. La pianta regolare del centro storico conserva ancora il segno di quel progetto medievale. Sopra piazza della Repubblica si innalza la torre della cattedrale gotica di San Bartolomeo, mentre la vicina Grande Sinagoga racconta un altro capitolo della storia cittadina. Nell’Ottocento Plzeň conquistò fama mondiale grazie alla birra pils prodotta qui dal 1842 e divenne anche uno dei principali centri industriali delle terre ceche. Non è soltanto la culla di una birra celebre, ma una città dalla storia stratificata, dall’architettura ricca e dal carattere vivace.',
     support: 'Scopri monumenti celebri, angoli meno conosciuti del centro storico e storie locali che spesso sfuggono ai normali itinerari turistici.',
     cta: 'Esplora la città', back: 'Torna a Europe Explorer', tag: 'MAPPA DELLE SCOPERTE',
     tagline: 'Luoghi, storie e scoperte inaspettate'
@@ -73,7 +73,7 @@ const LANGS = {
     title: 'Plzeň (Pilsen) – historische stad in West-Bohemen en bakermat van pils | Europe Explorer',
     description: 'Ontdek Plzeň, in 1295 gesticht aan de samenvloeiing van vier rivieren. Bekijk de Sint-Bartholomeüskathedraal, de Grote Synagoge en de bakermat van pilsbier.',
     eyebrow: 'WEST-BOHEMEN · TSJECHIË',
-    kicker: 'Een stad aan vier rivieren met een wereldberoemd verhaal',
+    kicker: 'Plzeň – koningsstad aan vier rivieren en bakermat van pils',
     hook: 'Plzeň werd in 1295 gesticht in opdracht van koning Wenceslaus II, aan de samenvloeiing van vier rivieren. De historische binnenstad brengt de gotische Sint-Bartholomeüskathedraal met de hoogste kerktoren van Tsjechië samen met de monumentale Grote Synagoge en het verhaal van Pilsner Urquell, dat hier in 1842 voor het eerst werd gebrouwen.',
     support: 'Ontdek bekende bezienswaardigheden, rustige hoekjes van de historische binnenstad en lokale verhalen buiten de gebruikelijke wandelroutes.',
     cta: 'Verken de stad', back: 'Terug naar Europe Explorer', tag: 'ONTDEKKINGSKAART',
