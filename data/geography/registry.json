@@ -1,0 +1,888 @@
+{
+  "registry_version": 1,
+  "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
+  "updated_at": "2026-12-01",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "countries_included": [
+    "CZ",
+    "IT",
+    "SK"
+  ],
+  "destination_types": [
+    "city",
+    "landmark",
+    "historic_area",
+    "neighbourhood",
+    "destination_cluster",
+    "region",
+    "natural_place",
+    "museum",
+    "other"
+  ],
+  "significance_tiers": {
+    "tier_1": "European priority",
+    "tier_2": "Important centre or destination",
+    "tier_3": "Significant independent destination or place",
+    "tier_4": "Selected local or specialist destination"
+  },
+  "lifecycle_states": [
+    "candidate",
+    "active",
+    "paused",
+    "archived"
+  ],
+  "publication_states": [
+    "not_started",
+    "in_progress",
+    "source_implemented",
+    "published",
+    "retired"
+  ],
+  "destinations": [
+    {
+      "id": "cz-brno",
+      "name": "Brno",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/brno",
+      "source_file": "functions/[lang]/places/czechia/brno.js",
+      "coordinates": {
+        "lat": 49.1947,
+        "lon": 16.6059
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-ceske-budejovice",
+      "name": "České Budějovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/ceske-budejovice",
+      "source_file": "functions/[lang]/places/czechia/ceske-budejovice.js",
+      "coordinates": {
+        "lat": 48.97456,
+        "lon": 14.47428
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-cesky-krumlov",
+      "name": "Český Krumlov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/cesky-krumlov",
+      "source_file": "functions/[lang]/places/czechia/cesky-krumlov.js",
+      "coordinates": {
+        "lat": 48.8106,
+        "lon": 14.315
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-cheb",
+      "name": "Cheb",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/cheb",
+      "source_file": "functions/[lang]/places/czechia/cheb.js",
+      "coordinates": {
+        "lat": 50.0796,
+        "lon": 12.3739
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-hluboka-nad-vltavou",
+      "name": "Hluboká nad Vltavou",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/hluboka-nad-vltavou",
+      "source_file": "functions/[lang]/places/czechia/hluboka-nad-vltavou.js",
+      "coordinates": {
+        "lat": 49.050848,
+        "lon": 14.4390453
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-karlovy-vary",
+      "name": "Karlovy Vary",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/karlovy-vary",
+      "source_file": "functions/[lang]/places/czechia/karlovy-vary.js",
+      "coordinates": {
+        "lat": 50.22386,
+        "lon": 12.88249
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-kutna-hora",
+      "name": "Kutná Hora",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kutna-hora",
+      "source_file": "functions/[lang]/places/czechia/kutna-hora.js",
+      "coordinates": {
+        "lat": 49.9489,
+        "lon": 15.2683
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-marianske-lazne",
+      "name": "Mariánské Lázně",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/marianske-lazne",
+      "source_file": "functions/[lang]/places/czechia/marianske-lazne.js",
+      "coordinates": {
+        "lat": 49.9775,
+        "lon": 12.7
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-ostrava",
+      "name": "Ostrava",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/ostrava",
+      "source_file": "functions/[lang]/places/czechia/ostrava.js",
+      "coordinates": {
+        "lat": 49.835894,
+        "lon": 18.292448
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-plzen",
+      "name": "Plzeň",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/plzen",
+      "source_file": "functions/[lang]/places/czechia/plzen.js",
+      "coordinates": {
+        "lat": 49.7475,
+        "lon": 13.3776
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-trebic",
+      "name": "Třebíč",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/trebic",
+      "source_file": "functions/[lang]/places/czechia/trebic.js",
+      "coordinates": {
+        "lat": 49.2149,
+        "lon": 15.8817
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-usti-nad-labem",
+      "name": "Ústí nad Labem",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/usti-nad-labem",
+      "source_file": "functions/[lang]/places/czechia/usti-nad-labem.js",
+      "coordinates": {
+        "lat": 50.66016,
+        "lon": 14.04105
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-prague-castle",
+      "name": "Pražský hrad",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/castle",
+      "source_file": "functions/[lang]/places/czechia/prague/castle.js",
+      "coordinates": {
+        "lat": 50.0909,
+        "lon": 14.4005
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-prague-old-town",
+      "name": "Staré Město pražské",
+      "country_code": "CZ",
+      "type": "historic_area",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/old-town",
+      "source_file": "functions/[lang]/places/czechia/prague/old-town.js",
+      "coordinates": {
+        "lat": 50.087,
+        "lon": 14.4206
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-spilberk",
+      "name": "Špilberk",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/brno/spilberk",
+      "source_file": "functions/[lang]/places/czechia/brno/spilberk.js",
+      "coordinates": {
+        "lat": 49.1945,
+        "lon": 16.5997
+      },
+      "parent_id": "cz-brno",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "it-prato",
+      "name": "Prato",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/prato",
+      "source_file": "functions/[lang]/places/italy/prato.js",
+      "coordinates": {
+        "lat": 43.8808,
+        "lon": 11.0967
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "it-rome",
+      "name": "Řím",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome",
+      "source_file": "functions/[lang]/places/italy/rome.js",
+      "coordinates": {
+        "lat": 41.9009,
+        "lon": 12.4833
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "it-rome-ancient",
+      "name": "Antický Řím",
+      "country_code": "IT",
+      "type": "historic_area",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/ancient-rome",
+      "source_file": "functions/[lang]/places/italy/rome/ancient-rome.js",
+      "coordinates": {
+        "lat": 41.8902,
+        "lon": 12.4922
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "it-rome-historic-centre",
+      "name": "Historické centrum Říma",
+      "country_code": "IT",
+      "type": "historic_area",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/centro-storico",
+      "source_file": "functions/[lang]/places/italy/rome/centro-storico.js",
+      "coordinates": {
+        "lat": 41.8986,
+        "lon": 12.4769
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "it-rome-trastevere",
+      "name": "Trastevere",
+      "country_code": "IT",
+      "type": "neighbourhood",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/trastevere",
+      "source_file": "functions/[lang]/places/italy/rome/trastevere.js",
+      "coordinates": {
+        "lat": 41.8897,
+        "lon": 12.4692
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "it-rome-north-villa-borghese",
+      "name": "Severní Řím a Villa Borghese",
+      "country_code": "IT",
+      "type": "historic_area",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/tridente-borghese",
+      "source_file": "functions/[lang]/places/italy/rome/tridente-borghese.js",
+      "coordinates": {
+        "lat": 41.909,
+        "lon": 12.4795
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "it-vatican",
+      "name": "Vatikán",
+      "country_code": "VA",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/vatican",
+      "source_file": "functions/[lang]/places/italy/rome/vatican.js",
+      "coordinates": {
+        "lat": 41.9022,
+        "lon": 12.4539
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "sk-banska-bystrica",
+      "name": "Banská Bystrica",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/banska-bystrica",
+      "source_file": "functions/[lang]/places/slovakia/banska-bystrica.js",
+      "coordinates": {
+        "lat": 48.736,
+        "lon": 19.1454
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "sk-bojnice-prievidza",
+      "name": "Bojnice a Prievidza",
+      "country_code": "SK",
+      "type": "destination_cluster",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/bojnice-prievidza",
+      "source_file": "functions/[lang]/places/slovakia/bojnice-prievidza.js",
+      "coordinates": {
+        "lat": 48.7768,
+        "lon": 18.6028
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "sk-bratislava",
+      "name": "Bratislava",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/bratislava",
+      "source_file": "functions/[lang]/places/slovakia/bratislava.js",
+      "coordinates": {
+        "lat": 48.1436,
+        "lon": 17.1098
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "sk-kosice",
+      "name": "Košice",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/kosice",
+      "source_file": "functions/[lang]/places/slovakia/kosice.js",
+      "coordinates": {
+        "lat": 48.7209,
+        "lon": 21.2577
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "sk-zilina",
+      "name": "Žilina",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/zilina",
+      "source_file": "functions/[lang]/places/slovakia/zilina.js",
+      "coordinates": {
+        "lat": 49.2231,
+        "lon": 18.7394
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    }
+  ]
+}
