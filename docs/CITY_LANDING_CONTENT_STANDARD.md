@@ -123,6 +123,21 @@ Where appropriate, add Schema.org `BreadcrumbList` JSON-LD that exactly matches 
 
 Breadcrumb markup and JSON-LD are supplementary signals, not a promise of a Google rich result or ranking improvement. Prioritize accurate hierarchy, crawlable internal links, unique page value, canonical/hreflang correctness, and a coherent user journey. Validate structured data and rendered HTML as part of the page checks.
 
+### 3.6 Welcome-page country guide picker
+
+The existing Europe Explorer welcome page remains the primary entry point. Do not create a competing welcome page or redesign its established discovery cards merely to introduce the geographic content hierarchy.
+
+The welcome-page **Choose an area** action is the entry into country discovery. It must open a localized, mobile-friendly list of real country guide pages sourced from `data/geography/countries.json` and validated by `data/geography/countries.schema.json`.
+
+- Show only active country guide records with an implemented route and the current locale's localized name and description.
+- Do not populate this picker from postal-code records, map coverage, Bundesländer, districts, or county filters. Those are not the editorial country-navigation model.
+- Do not show placeholder links for countries without a real country page. Additional countries appear when their localized page and catalogue record are implemented.
+- Country guide availability and interactive-map data availability are independent. A guide may exist before its map data is complete; the country page must describe map coverage accurately and use only the established map deep-link mechanism.
+- Keep the map's own filtering and selection capabilities separate. Replacing the welcome-page picker must not change map data, map filters, map routes, or map behavior.
+- Keep the picker visually consistent with the existing dark navy and warm accent design, accessible by keyboard, and usable on narrow mobile screens.
+
+The country page is the next level after selection. It should provide links to its implemented regional pages and destination pages, so the picker does not need to duplicate the full regional hierarchy inside a second navigation system.
+
 ## 4. Required destination page structure
 
 Use this content order for every destination. Adapt spacing and layout responsively without changing the logical hierarchy.
