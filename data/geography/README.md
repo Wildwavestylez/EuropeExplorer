@@ -5,6 +5,8 @@ This directory contains the editable source data for the Europe Explorer geograp
 ## Files
 
 - `registry.json` — canonical, open-ended catalogue of SEO destinations and candidate records.
+- `countries.json` — catalogue of implemented country-level editorial guide pages used by the welcome-page area picker.
+- `countries.schema.json` — JSON Schema for the country guide catalogue.
 - `registry.schema.json` — JSON Schema for validating the registry structure.
 - `overrides.json` — manual relationship decisions (include and exclude) that must survive regeneration.
 
@@ -106,6 +108,19 @@ The first regional page source is implemented at `functions/[lang]/places/czechi
 The page links only to the four existing destination page sources currently selected for this pilot: Plzeň, Karlovy Vary, Mariánské Lázně, and Cheb. The map CTA reuses the established map query parameters and opens a regional focus near 50.05 N, 12.95 E at zoom 8. This is a useful map focus, not a precise regional boundary or a region-only filtered map. Do not describe it as a clipped regional map until the map application supports and verifies that behavior.
 
 Editorial framing is based on the Czech national tourism portal's West Bohemia overview and official regional information. West Bohemia is treated as a geographic/tourism concept spanning parts of the present-day Plzeň and Karlovy Vary administrative regions, not as a current administrative unit.
+
+### Country guide catalogue and welcome-page navigation
+
+The welcome page is the existing Europe Explorer entry point; it is not replaced by a second landing page. Its **Choose an area / Vybrat oblast** action opens a country-guide picker driven by `countries.json`, not by the availability of postal-area map records.
+
+- A country appears as a navigable guide only when it has an actual country-level page route, active catalogue status, a supported locale, and localized name/description for that locale.
+- The country catalogue records the route, source file, lifecycle/publication state, deployment verification, supported languages, and localized card copy. Validate it against `countries.schema.json`.
+- Do not infer that a country guide exists merely because the map contains postal areas or destination records for that country.
+- Do not infer map coverage from the existence of an editorial guide. The country page itself links to the map only through its existing validated deep-link contract and must describe the actual coverage honestly.
+- The old country/region/county (Bundesland/Landkreis) dropdown workflow is not the welcome-page navigation model and must not be reintroduced as a parallel country discovery path.
+- Adding a new country guide requires a real localized country page plus a corresponding catalogue record. Do not display placeholder links for countries whose country page does not exist.
+
+The picker is an entry into the editorial hierarchy. The country page then links to implemented regional pages and destination pages. Map filtering remains a separate capability inside the interactive map; changing the picker must not alter map data, filters, or behavior.
 
 ### Geographic breadcrumb and editorial page hierarchy
 
