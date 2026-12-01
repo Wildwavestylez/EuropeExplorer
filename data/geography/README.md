@@ -1,0 +1,44 @@
+# Geographic SEO destination registry
+
+This directory contains the editable source data for the Europe Explorer geographic network between destination landing pages. It is deliberately separate from the interactive map dataset.
+
+## Files
+
+- `registry.json` — canonical, open-ended catalogue of SEO destinations and candidate records.
+- `registry.schema.json` — JSON Schema for validating the registry structure.
+- `overrides.json` — manual relationship decisions (include, exclude, and order) that must survive regeneration.
+
+Generated relationships will be stored separately (planned: `relations.json`). Never edit generated output by hand.
+
+## Current seed
+
+The initial registry was populated from the existing `functions/[lang]/places/**` landing-page source files present on the main branch on 2026-12-01. It contains 27 destination records across Czechia, Italy/Vatican City, and Slovakia.
+
+The source inventory proves that the page implementation exists in the repository. It does **not** prove that every route is deployed, returns a successful production response, or is indexed by Google. Those states are tracked separately in each record.
+
+Some initial significance tiers and destination classifications are provisional editorial metadata. They are editable and must not be treated as hard-coded eligibility rules.
+
+## Adding a destination
+
+1. Assign a permanent unique `id` (country prefix plus stable slug is the current convention).
+2. Add the canonical name, ISO 3166-1 alpha-2 country code, destination type, editable significance tier, and representative coordinates.
+3. Add the canonical route and source file when a page implementation exists.
+4. Set `record_status` and `publication_status` accurately. Do not mark a page `published` until its production URL has been verified.
+5. Add `parent_id` only when the parent record already exists in this registry. Use `null` when no registered parent exists.
+6. Set the supported languages that are actually implemented; do not claim a locale exists merely because it is globally supported.
+7. Validate the JSON against `registry.schema.json` and check for duplicate IDs, routes, and likely duplicate places before committing.
+
+The registry has no fixed destination count, country count, or fixed tier ceiling. Adding a record must remain a data-only operation; it must not require changing generator source code.
+
+## Lifecycle
+
+- `candidate`: optional planning record; not a mandatory approval queue.
+- `active`: eligible to be considered by the network once the page and publication state qualify.
+- `paused`: temporarily excluded from new automatic relationships.
+- `archived`: retained for history and excluded from active relationship generation.
+
+Publication state is independent of significance tier. Changing a tier must not unpublish a page. Pausing or archiving a record must not silently delete its page, change its URL, or remove it from the sitemap.
+
+## Important implementation boundary
+
+This commit establishes the registry data foundation. It does not yet connect the registry to production page rendering, generate `relations.json`, change existing landing pages, alter sitemap generation, or deploy a release controller. Those are subsequent implementation steps and must be tested separately. The current landing-page routes and map application remain unchanged.
