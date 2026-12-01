@@ -71,7 +71,7 @@ The shared frame owns elements that should remain consistent across destinations
 
 Reuse the existing Europe Explorer visual identity, including the dark/navy and amber design language. Do not create a separate microsite style for destination pages.
 
-Implement shared elements once in a reusable layout or equivalent shared template where practical. Do not copy and independently maintain the same header, menu, and footer markup in every destination file.
+Implement shared elements once in a reusable layout or equivalent shared template where practical. Do not copy and independently maintain the same header, menu, and footer markup in every destination file. The shared frame and all destination-specific SEO content must be included in the server-generated HTML response; do not make search-engine access depend on client-side JavaScript assembling the page.
 
 The shared frame must not import, fork, or modify the map application. It must not change the map's own header, controls, or interface.
 
@@ -286,6 +286,37 @@ The existing technical SEO requirements remain in force:
 - Preserve the existing route convention: `/{lang}/places/{country-slug}/{destination-slug}`, unless a separate routing decision is explicitly approved.
 - Keep redirects from legacy routes correct and avoid duplicate indexable URLs.
 
+### Crawlability and server-rendered HTML — mandatory
+
+Every public destination landing page must be accessible to search engines as a complete, meaningful HTML document. Search engines and visitors must not need to execute client-side JavaScript, wait for hydration, load the interactive map, or call a browser-side API before the page's main content becomes available.
+
+Requirements:
+- Render the page on the server (using the existing server-rendered Pages Functions approach or an equivalent reliable server-side/static HTML approach).
+- The initial HTTP response must contain the actual destination H1, editorial headline, full introductory text, map support sentence, primary CTA, nearby/related destination headings and links, page title, meta description, canonical, hreflang, and structured data.
+- Do not return an empty application shell that fills the page only after JavaScript runs.
+- Do not load the editorial text, destination links, or essential metadata exclusively through client-side fetch requests.
+- Use semantic HTML: one clear primary H1, meaningful section headings in logical order, paragraphs for editorial copy, and ordinary anchor elements with real `href` values for navigation.
+- The map CTA and every nearby/related destination link must be crawlable HTML links. Do not implement essential navigation only with click handlers, buttons without URLs, or JavaScript routing that has no crawlable anchor destination.
+- Keep important content visible in the rendered document. Do not hide SEO text, links, or headings solely to manipulate search rankings or make content available only to bots.
+- The page must remain useful if JavaScript is disabled or fails. Nonessential interactive enhancements may use JavaScript, but the editorial content and navigation must still work.
+- Do not require the interactive map bundle, map tiles, map database, or map initialization to finish before the landing-page content can render.
+- Ensure Googlebot is not blocked from the page or essential rendering resources by robots rules, authentication, firewall rules, or accidental noindex directives.
+- Return a successful HTTP status for published pages. Use correct redirects for retired routes and avoid redirect chains and soft-404 behavior.
+- Keep canonical URLs, hreflang targets, sitemap URLs, and actual rendered page URLs consistent. Only include published, indexable, successful pages in the sitemap.
+- Structured data must describe the same destination and factual information that visitors can see on the page. Do not add hidden or unsupported claims to JSON-LD.
+- Treat Google's mobile crawler as the primary rendering perspective: responsive CSS must preserve the same substantive content and links on mobile and desktop. Do not serve materially different SEO content by device or user agent.
+
+### Crawlability acceptance checks
+
+Before a destination is approved:
+1. Request its public URL and inspect the raw HTML response (for example with `curl` or the deployment's equivalent). Confirm that the complete editorial text, CTA link, nearby links, title, description, canonical, hreflang, and JSON-LD are already present without running JavaScript.
+2. Check the rendered page at a narrow mobile viewport and at desktop width. The content and crawlable links must be equivalent; only layout may change.
+3. Verify that every internal destination link is a normal, valid URL and returns the intended published page.
+4. Verify HTTP status, robots directives, canonical target, hreflang reciprocity, and sitemap inclusion.
+5. Where available, use Google Search Console URL Inspection / live test after deployment to confirm that Google can fetch and render the page and sees the intended content. A successful HTML response alone does not guarantee indexing or ranking.
+
+The map remains a separate application. Landing-page rendering must not wait for, embed, or modify the map application. A normal HTML link may send the visitor to the existing map deep link.
+
 ### Existing map deep-link contract — preserve unchanged
 
 The primary CTA must link to the Europe Explorer application with a validated deep link that sets the correct country, destination coordinates, zoom level, and interface language.
@@ -384,7 +415,7 @@ Preserve working technical behavior unless a separate change is explicitly appro
 
 ## 12. Publication checklist
 
-- [ ] The page uses the shared Europe Explorer landing-page frame.
+- [ ] The page uses the shared Europe Explorer landing-page frame, rendered in the initial server response.\n- [ ] The raw HTML response contains all essential editorial content, metadata, structured data, CTA, and nearby destination links without requiring client-side JavaScript.\n- [ ] The CTA and nearby destination navigation use crawlable anchor elements with real href values.\n- [ ] Googlebot can fetch the page and its essential resources; status, robots directives, canonical, hreflang, and sitemap are correct.\n- [ ] The page remains substantively equivalent and useful with JavaScript disabled and on Google's mobile crawler.
 - [ ] The destination has a clear H1 and an original, distinctive editorial headline.
 - [ ] The introductory text reaches the Bruchsal quality benchmark: engaging, factual, specific, and compact.
 - [ ] The page is not a long article, attraction catalogue, or database dump.
