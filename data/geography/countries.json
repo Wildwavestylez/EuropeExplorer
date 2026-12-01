@@ -1,7 +1,7 @@
 {
   "registry_version": 1,
   "purpose": "Country-level editorial landing pages available from the Europe Explorer welcome-page area picker. This catalogue is separate from postal-area map coverage.",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "supported_languages": [
     "cs",
     "de",
@@ -45,6 +45,111 @@
         "fr": "Terres historiques, régions et lieux à découvrir",
         "it": "Terre storiche, regioni e luoghi da scoprire",
         "nl": "Historische gebieden, regio’s en plekken om te ontdekken"
+      }
+    },
+    {
+      "country_code": "SK",
+      "route": "/places/slovakia",
+      "source_file": "functions/[lang]/places/slovakia.js",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Slovensko",
+        "de": "Slowakei",
+        "en": "Slovakia",
+        "es": "Eslovaquia",
+        "fr": "Slovaquie",
+        "it": "Slovacchia",
+        "nl": "Slowakije"
+      },
+      "localized_descriptions": {
+        "cs": "Karpaty, historická města a rozmanité regiony",
+        "de": "Karpaten, historische Städte und vielfältige Regionen",
+        "en": "Carpathian landscapes, historic towns and diverse regions",
+        "es": "Cárpatos, ciudades históricas y regiones diversas",
+        "fr": "Carpates, villes historiques et régions variées",
+        "it": "Carpazi, città storiche e regioni diverse",
+        "nl": "Karpaten, historische steden en veelzijdige regio’s"
+      }
+    },
+    {
+      "country_code": "AT",
+      "route": "/places/austria",
+      "source_file": "functions/[lang]/places/austria.js",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rakousko",
+        "de": "Österreich",
+        "en": "Austria",
+        "es": "Austria",
+        "fr": "Autriche",
+        "it": "Austria",
+        "nl": "Oostenrijk"
+      },
+      "localized_descriptions": {
+        "cs": "Alpy, Dunaj a historická města",
+        "de": "Alpen, Donau und historische Städte",
+        "en": "The Alps, the Danube and historic cities",
+        "es": "Los Alpes, el Danubio y ciudades históricas",
+        "fr": "Alpes, Danube et villes historiques",
+        "it": "Alpi, Danubio e città storiche",
+        "nl": "Alpen, Donau en historische steden"
+      }
+    },
+    {
+      "country_code": "IT",
+      "route": "/places/italy",
+      "source_file": "functions/[lang]/places/italy.js",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Itálie",
+        "de": "Italien",
+        "en": "Italy",
+        "es": "Italia",
+        "fr": "Italie",
+        "it": "Italia",
+        "nl": "Italië"
+      },
+      "localized_descriptions": {
+        "cs": "Od Alp a historických měst po Středomoří",
+        "de": "Von den Alpen und historischen Städten bis zum Mittelmeer",
+        "en": "From the Alps and historic cities to the Mediterranean",
+        "es": "De los Alpes y las ciudades históricas al Mediterráneo",
+        "fr": "Des Alpes et des villes historiques à la Méditerranée",
+        "it": "Dalle Alpi e città storiche al Mediterraneo",
+        "nl": "Van de Alpen en historische steden tot de Middellandse Zee"
       }
     }
   ]
