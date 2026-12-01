@@ -14,7 +14,6 @@ export function haversineKm(a, b) {
   return 6371.0088 * 2 * Math.atan2(Math.sqrt(x), Math.sqrt(1 - x));
 }
 
-const tierRank = (tier) => Number(String(tier).match(/tier_(\d+)/)?.[1] ?? 99);
 const pairKey = (a, b) => `${a}::${b}`;
 const eligible = (d, preview) =>
   d.record_status === "active" &&
@@ -38,23 +37,20 @@ export function buildRelations(registry, rules, overrides, { preview = false } =
   const result = {};
   const exclusions = new Set();
   const includes = new Map();
-  const pinned = new Map();
 
   for (const [sourceId, entry] of Object.entries(overrides.destinations ?? {})) {
     if (!byId.has(sourceId)) throw new Error(`Override source does not exist: ${sourceId}`);
     for (const targetId of entry.exclude ?? []) exclusions.add(pairKey(sourceId, targetId));
-    for (const targetId of [...(entry.include ?? []), ...(entry.pin_order ?? [])]) {
+    for (const targetId of (entry.include ?? [])) {
       if (!byId.has(targetId)) throw new Error(`Override target does not exist: ${sourceId} -> ${targetId}`);
       if (!activeIds.has(targetId)) throw new Error(`Override target is not eligible in this mode: ${sourceId} -> ${targetId}`);
     }
     includes.set(sourceId, entry.include ?? []);
-    pinned.set(sourceId, entry.pin_order ?? []);
   }
 
   for (const source of active) {
     const localeLinks = {};
     for (const locale of source.supported_languages) {
-      const pinOrder = pinned.get(source.id) ?? [];
       const manualIncludes = includes.get(source.id) ?? [];
       const candidates = [];
 
@@ -96,7 +92,7 @@ export function buildRelations(registry, rules, overrides, { preview = false } =
 
   // Catch stale/typoed manual targets early instead of silently ignoring editorial intent.
   for (const [sourceId, entry] of Object.entries(overrides.destinations ?? {})) {
-    for (const targetId of [...(entry.include ?? []), ...(entry.exclude ?? []), ...(entry.pin_order ?? [])]) {
+    for (const targetId of [...(entry.include ?? []), ...(entry.exclude ?? [])]) {
       if (!byId.has(targetId)) throw new Error(`Override target does not exist: ${sourceId} -> ${targetId}`);
     }
   }
