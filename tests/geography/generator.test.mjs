@@ -47,18 +47,18 @@ test("self links, duplicate targets and missing locales are excluded", () => {
   assert.ok(!out.relations.a.cs.some(x => x.id === "a"));
 });
 
-test("parent-child and manual includes outrank nearby candidates; exclusions win", () => {
+test("nearest destinations are ordered by exact distance; distances are rounded to whole km; exclusions win", () => {
   const parent = destination("parent");
   const child = destination("child", { parent_id: "parent", coordinates: {lat: 51, lon: 14} });
-  const manual = destination("manual", { coordinates: {lat: 51, lon: 14} });
+  const manual = destination("manual", { coordinates: {lat: 50.2, lon: 14} });
   const excluded = destination("excluded");
-  const overrides = { destinations: { parent: { include: ["manual"], exclude: ["excluded"], pin_order: ["manual"] } } };
+  const overrides = { destinations: { parent: { include: ["manual"], exclude: ["excluded"] } } };
   const out = buildRelations(registry([parent, child, manual, excluded]), rules, overrides);
   const ids = out.relations.parent.cs.map(x => x.id);
   assert.ok(ids.includes("child"));
   assert.ok(ids.includes("manual"));
   assert.ok(!ids.includes("excluded"));
-  assert.equal(ids[0], "manual");
+  assert.equal(ids[0], "manual");\n  assert.deepEqual(out.relations.parent.cs.map(x => x.distance_km), [22, 111]);\n  assert.ok(out.relations.parent.cs.every(x => Number.isInteger(x.distance_km)));
 });
 
 test("invalid limits fail closed", () => {
