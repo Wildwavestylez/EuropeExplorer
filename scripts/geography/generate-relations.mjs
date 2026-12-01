@@ -34,6 +34,7 @@ export function buildRelations(registry, rules, overrides, { preview = false } =
   const all = registry.destinations;
   const byId = new Map(all.map((d) => [d.id, d]));
   const active = all.filter((d) => eligible(d, preview));
+  const activeIds = new Set(active.map((d) => d.id));
   const result = {};
   const exclusions = new Set();
   const includes = new Map();
@@ -42,6 +43,10 @@ export function buildRelations(registry, rules, overrides, { preview = false } =
   for (const [sourceId, entry] of Object.entries(overrides.destinations ?? {})) {
     if (!byId.has(sourceId)) throw new Error(`Override source does not exist: ${sourceId}`);
     for (const targetId of entry.exclude ?? []) exclusions.add(pairKey(sourceId, targetId));
+    for (const targetId of [...(entry.include ?? []), ...(entry.pin_order ?? [])]) {
+      if (!byId.has(targetId)) throw new Error(`Override target does not exist: ${sourceId} -> ${targetId}`);
+      if (!activeIds.has(targetId)) throw new Error(`Override target is not eligible in this mode: ${sourceId} -> ${targetId}`);
+    }
     includes.set(sourceId, entry.include ?? []);
     pinned.set(sourceId, entry.pin_order ?? []);
   }
