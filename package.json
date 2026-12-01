@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "geography:generate": "node scripts/geography/generate-relations.mjs",
     "geography:preview": "node scripts/geography/generate-relations.mjs --preview",
-    "test:geography": "node --test tests/geography/*.test.mjs"
+    "test:geography": "node --test tests/geography/*.test.mjs",
+    "geography:pilot": "node scripts/geography/generate-relations.mjs --pilot=cz-plzen"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
