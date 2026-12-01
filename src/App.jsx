@@ -3,6 +3,7 @@ import { MapContainer, TileLayer, useMap } from 'react-leaflet'
 import { Search, Compass, MapPin, Globe2, ArrowUpRight, X, LoaderCircle, SlidersHorizontal, Menu, List, Filter, Coffee, Bug, Send, Info } from 'lucide-react'
 import ViewportFactLayer from './components/ViewportFactLayer'
 import AboutDialog from './components/AboutDialog'
+import countryPageRegistry from '../data/geography/countries.json'
 
 
 async function apiGet(path) {
@@ -270,12 +271,6 @@ export default function App() {
   const [randomFocusPoint, setRandomFocusPoint] = useState(null)
   const [country, setCountry] = useState(() => initialMapLink?.country || 'DE')
   const [areaPickerOpen, setAreaPickerOpen] = useState(false)
-  const [areaCatalog, setAreaCatalog] = useState([])
-  const [areaCatalogLoading, setAreaCatalogLoading] = useState(false)
-  const [areaCatalogError, setAreaCatalogError] = useState('')
-  const [areaCountry, setAreaCountry] = useState('')
-  const [areaState, setAreaState] = useState('')
-  const [areaCounty, setAreaCounty] = useState('')
   const [areaBounds, setAreaBounds] = useState(null)
   const [areaMapPoints, setAreaMapPoints] = useState([])
   const [selectedState, setSelectedState] = useState('')
@@ -329,74 +324,19 @@ export default function App() {
   const t = copy[lang] || copy.en
   const u = uiCopy[lang] || uiCopy.en
 
-  // The picker is driven exclusively by records that are already eligible for Explorer.
-  // New countries, regions and counties appear automatically when the completed view changes.
-  useEffect(() => {
-    let alive = true
-    async function loadAreaCatalog() {
-      setAreaCatalogLoading(true)
-      setAreaCatalogError('')
-      try {
-        let records = []
-        const [czechPlaces, italyPlaces, slovakiaPlaces] = await Promise.all([
-          getCzechPublishedPlaces(), getItalyPublishedPlaces(), getSlovakiaPublishedPlaces(),
-        ])
-        for (const [code, list] of [['CZ',czechPlaces],['IT',italyPlaces],['SK',slovakiaPlaces]]) {
-          records = records.concat(list.map(row => ({country_code:code,region:row.region||'',county:row.county||''})))
-        }
-        if (!alive) return
-        setAreaCatalog(records)
-        const availableCountries = [...new Set(records.map(row => row.country_code).filter(Boolean))].sort()
-        setAreaCountry(current => availableCountries.includes(current) ? current : (availableCountries[0] || ''))
-      } catch (error) {
-        console.error('Could not load available Explorer areas:', error)
-        if (alive) setAreaCatalogError(error.message || 'Could not load available areas.')
-      } finally {
-        if (alive) setAreaCatalogLoading(false)
-      }
-    }
-    loadAreaCatalog()
-    return () => { alive = false }
-  }, [])
-
-  const areaCountries = useMemo(
-    () => [...new Set(areaCatalog.map(row => row.country_code).filter(Boolean))].sort(),
-    [areaCatalog]
-  )
-  const areaStates = useMemo(
-    () => [...new Set(areaCatalog.filter(row => row.country_code === areaCountry).map(row => row.region).filter(Boolean))].sort((a, b) => a.localeCompare(b)),
-    [areaCatalog, areaCountry]
-  )
-  const areaCounties = useMemo(
-    () => [...new Set(areaCatalog.filter(row => row.country_code === areaCountry && (!areaState || row.region === areaState)).map(row => row.county).filter(Boolean))].sort((a, b) => a.localeCompare(b)),
-    [areaCatalog, areaCountry, areaState]
+  const countryGuides = useMemo(
+    () => (countryPageRegistry.countries || [])
+      .filter(record =>
+        record.record_status === 'active' &&
+        ['source_implemented', 'published'].includes(record.publication_status) &&
+        record.supported_languages?.includes(lang) &&
+        record.localized_names?.[lang] &&
+        record.route
+      ),
+    [lang]
   )
   const openAreaPicker = () => {
-    setAreaCountry(country)
-    setAreaState('')
-    setAreaCounty('')
     setAreaPickerOpen(true)
-    setIntroMessage('')
-  }
-  const confirmAreaPicker = () => {
-    if (!areaCountry) return
-    selectionRequestRef.current += 1
-
-    // Use only the postal areas already present in the published Explorer data.
-    // The map will fit the representative points after the selected country's
-    // published records have loaded; no external geocoder or future areas.
-    setAreaBounds(null)
-    setCountry(areaCountry)
-    setSelectedState(areaState)
-    setSelectedCounty(areaCounty)
-    setQuery('')
-    setSelected(null)
-    setSelectedFact(null)
-    setRandomFocusPoint(null)
-    setFactSheetOpen(false)
-    setMapStart([51.1657, 10.4515])
-    setActiveMode('area')
-    setAreaPickerOpen(false)
     setIntroMessage('')
   }
 
@@ -783,19 +723,19 @@ export default function App() {
     </section>
     </>}
     {areaPickerOpen && <div className="area-picker-backdrop" role="presentation" onMouseDown={event => { if (event.target === event.currentTarget) setAreaPickerOpen(false) }}>
-      <section className="area-picker" role="dialog" aria-modal="true" aria-labelledby="area-picker-title">
+      <section className="area-picker country-guide-picker" role="dialog" aria-modal="true" aria-labelledby="area-picker-title">
         <button className="area-picker-close" onClick={() => setAreaPickerOpen(false)} aria-label={lang === 'cs' ? 'Zavřít' : lang === 'de' ? 'Schließen' : lang === 'nl' ? 'Sluiten' : 'Close'}><X size={19}/></button>
-        <div className="area-picker-kicker">{lang === 'cs' ? 'VÝBĚR OBLASTI' : lang === 'de' ? 'GEBIET AUSWÄHLEN' : lang === 'nl' ? 'GEBIED KIEZEN' : 'AREA SELECTION'}</div>
-        <h2 id="area-picker-title">{lang === 'cs' ? 'Kam se chceš podívat?' : lang === 'de' ? 'Wohin möchtest du?' : lang === 'nl' ? 'Waar wil je op ontdekking?' : 'Where would you like to explore?'}</h2>
-        <p>{lang === 'cs' ? 'Vyber zemi a potom můžeš výběr upřesnit podle regionu a okresu.' : lang === 'de' ? 'Wähle ein Land und grenze die Auswahl nach Region und Landkreis ein.' : lang === 'nl' ? 'Kies een land en verfijn je selectie daarna op regio en district.' : 'Choose a country, then narrow your selection by region and district.'}</p>
-        {areaCatalogLoading ? <div className="area-picker-status"><LoaderCircle className="spin" size={18}/>{lang === 'cs' ? 'Načítám dostupné oblasti…' : lang === 'de' ? 'Verfügbare Gebiete werden geladen…' : lang === 'nl' ? 'Beschikbare gebieden laden…' : 'Loading available areas…'}</div> : areaCatalogError ? <div className="area-picker-error">{areaCatalogError}</div> : areaCountries.length === 0 ? <div className="area-picker-status">{lang === 'cs' ? 'Zatím nejsou dostupné žádné publikované oblasti.' : lang === 'de' ? 'Derzeit sind keine veröffentlichten Gebiete verfügbar.' : lang === 'nl' ? 'Er zijn nog geen gepubliceerde gebieden beschikbaar.' : 'No published areas are available yet.'}</div> : <>
-          <label className="area-picker-field"><span>{lang === 'cs' ? 'ZEMĚ' : lang === 'de' ? 'LAND' : lang === 'nl' ? 'LAND' : 'COUNTRY'}</span><select value={areaCountry} onChange={event => { setAreaCountry(event.target.value); setAreaState(''); setAreaCounty('') }}>{areaCountries.map(code => <option key={code} value={code}>{code === 'DE' ? u.germany : code === 'CZ' ? u.czechia : code === 'SK' ? u.slovakia : code === 'IT' ? (lang === 'de' ? 'ITALIEN' : lang === 'cs' ? 'ITÁLIE' : lang === 'nl' ? 'ITALIË' : lang === 'fr' ? 'ITALIE' : lang === 'es' ? 'ITALIA' : lang === 'it' ? 'ITALIA' : 'ITALY') : code}</option>)}</select></label>
-          <div className="area-picker-row">
-            <label className="area-picker-field"><span>{areaCountry === 'DE' ? u.bundesland : u.region}</span><select value={areaState} onChange={event => { setAreaState(event.target.value); setAreaCounty('') }}><option value="">{areaCountry === 'DE' ? u.allStates : u.allRegions}</option>{areaStates.map(value => <option key={value} value={value}>{value}</option>)}</select></label>
-            <label className="area-picker-field"><span>{areaCountry === 'CZ' ? u.district : u.county}</span><select value={areaCounty} onChange={event => setAreaCounty(event.target.value)}><option value="">{u.allCounties}</option>{areaCounties.map(value => <option key={value} value={value}>{value}</option>)}</select></label>
-          </div>
-          <div className="area-picker-footer"><span>{areaCatalog.filter(row => row.country_code === areaCountry && (!areaState || row.region === areaState) && (!areaCounty || row.county === areaCounty)).length.toLocaleString()} {lang === 'cs' ? 'dostupných oblastí' : lang === 'de' ? 'verfügbare Gebiete' : lang === 'nl' ? 'beschikbare gebieden' : 'available areas'}</span><button onClick={confirmAreaPicker}>{lang === 'cs' ? 'Zobrazit na mapě' : lang === 'de' ? 'Auf der Karte anzeigen' : lang === 'nl' ? 'Toon op de kaart' : 'Explore this area'} <ArrowUpRight size={16}/></button></div>
-        </>}
+        <div className="area-picker-kicker">{lang === 'cs' ? 'PRŮVODCI EVROPOU' : lang === 'de' ? 'EUROPA-REISEFÜHRER' : lang === 'nl' ? 'EUROPA-REISGIDSEN' : lang === 'fr' ? 'GUIDES DE L’EUROPE' : lang === 'it' ? 'GUIDE D’EUROPA' : lang === 'es' ? 'GUÍAS DE EUROPA' : 'EUROPE GUIDES'}</div>
+        <h2 id="area-picker-title">{lang === 'cs' ? 'Vyber si zemi a začni objevovat.' : lang === 'de' ? 'Wähle ein Land und beginne deine Entdeckung.' : lang === 'nl' ? 'Kies een land en ga op ontdekking.' : lang === 'fr' ? 'Choisissez un pays et partez à la découverte.' : lang === 'it' ? 'Scegli un paese e inizia a esplorare.' : lang === 'es' ? 'Elige un país y empieza a descubrir.' : 'Choose a country and start exploring.'}</h2>
+        <p>{lang === 'cs' ? 'Otevři obsahového průvodce zemí. Najdeš v něm regiony, města, příběhy a cestu do interaktivní mapy.' : lang === 'de' ? 'Öffne den Länderführer mit Regionen, Städten, Geschichten und dem Zugang zur interaktiven Karte.' : lang === 'nl' ? 'Open een landengids met regio’s, steden, verhalen en een route naar de interactieve kaart.' : lang === 'fr' ? 'Consultez un guide avec ses régions, ses villes, ses récits et un accès à la carte interactive.' : lang === 'it' ? 'Apri una guida con regioni, città, storie e accesso alla mappa interattiva.' : lang === 'es' ? 'Abre una guía con regiones, ciudades, historias y acceso al mapa interactivo.' : 'Open a country guide with regions, cities, stories and a way into the interactive map.'}</p>
+        {countryGuides.length > 0 ? <div className="country-guide-list">
+          {countryGuides.map(record => <a className="country-guide-card" key={record.country_code} href={'/' + lang + record.route} onClick={() => setAreaPickerOpen(false)}>
+            <span className="country-guide-flag" aria-hidden="true">{record.country_code === 'CZ' ? '🇨🇿' : record.country_code === 'DE' ? '🇩🇪' : record.country_code === 'SK' ? '🇸🇰' : record.country_code === 'IT' ? '🇮🇹' : record.country_code === 'FR' ? '🇫🇷' : record.country_code === 'NL' ? '🇳🇱' : '🌍'}</span>
+            <span className="country-guide-copy"><strong>{record.localized_names[lang]}</strong><small>{record.localized_descriptions?.[lang] || ''}</small></span>
+            <ArrowUpRight size={19} aria-hidden="true"/>
+          </a>)}
+        </div> : <div className="area-picker-status">{lang === 'cs' ? 'Průvodce zeměmi právě připravujeme.' : lang === 'de' ? 'Die Länderführer werden gerade vorbereitet.' : lang === 'nl' ? 'De landengidsen worden voorbereid.' : lang === 'fr' ? 'Les guides des pays sont en préparation.' : lang === 'it' ? 'Le guide dei paesi sono in preparazione.' : lang === 'es' ? 'Estamos preparando las guías de los países.' : 'Country guides are being prepared.'}</div>}
+        <div className="country-guide-note">{lang === 'cs' ? 'Další země a regiony budeme přidávat postupně. Výběr průvodce není závislý na tom, zda už máme kompletní mapová data.' : lang === 'de' ? 'Weitere Länder und Regionen folgen nach und nach. Ein Reiseführer ist nicht davon abhängig, ob bereits vollständige Kartendaten vorliegen.' : lang === 'nl' ? 'Andere landen en regio’s volgen stap voor stap. Een gids is niet afhankelijk van volledige kaartgegevens.' : lang === 'fr' ? 'D’autres pays et régions seront ajoutés progressivement. Un guide ne dépend pas de la disponibilité de données cartographiques complètes.' : lang === 'it' ? 'Altri paesi e regioni saranno aggiunti gradualmente. Una guida non dipende dalla disponibilità di dati cartografici completi.' : lang === 'es' ? 'Añadiremos más países y regiones poco a poco. Una guía no depende de que existan datos cartográficos completos.' : 'More countries and regions will be added over time. A guide does not depend on complete map data being available.'}</div>
       </section>
     </div>}
     {(country === 'DE' && loadDiagnostics?.country === 'DE' || country === 'CZ' && loadDiagnostics?.country === 'CZ') && <section style={{ margin: '8px auto 16px', padding: '0 12px', maxWidth: '1200px', color: '#78716c', fontSize: '11px' }}>
