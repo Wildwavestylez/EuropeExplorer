@@ -174,9 +174,20 @@ The CTA must:
 
 Do not create a new map URL mechanism as part of this work. Do not change map behavior to accommodate a landing page.
 
-### G. Nearby and related destinations
+### G. Discovery introduction and nearby/related destinations
 
-Below the map CTA, add a compact section such as **Města a místa v okolí** (localized naturally).
+The content block already present directly below the primary map CTA (currently headed **„Místa, příběhy a nečekané objevy“** on the Plzeň page) must be retained as a useful transition, but its generic paragraph must be rewritten for each destination. Do not simply delete the block, repeat the main introduction, or leave generic promotional copy unchanged.
+
+The replacement paragraph should be brief (normally one or two sentences), destination-specific, and act as an editorial introduction to the recommendations immediately below it. It should invite visitors to continue exploring the wider area and, where appropriate, explain the geographic, historical, cultural, or thematic connection between the destination and the selected places. It must not repeat the map CTA or make unsupported claims about map coverage.
+
+Immediately below this short introductory paragraph, show the curated list/grid of nearby and related destinations. The intended order is therefore:
+
+1. Main editorial introduction.
+2. Map support sentence and primary map CTA.
+3. Existing lower discovery block, with its generic paragraph replaced by a short destination-specific transition.
+4. A visible, compact list/grid of concrete nearby or meaningfully related places, linked to their published landing pages.
+
+The section heading may remain **„Místa, příběhy a nečekané objevy“** or be changed to a clearer localized heading such as **„Objevte také v okolí“** / **„Města a místa v okolí“**. Choose the wording that best fits the page design and destination; do not force one identical heading if a more natural editorial label is appropriate.
 
 Its purpose is to connect visitors to other relevant landing pages. It should include a curated mix of:
 - nearby cities and towns;
