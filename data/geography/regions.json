@@ -39,8 +39,8 @@
         "CZ"
       ],
       "type": "geographic",
-      "record_status": "candidate",
-      "publication_status": "not_started",
+      "record_status": "active",
+      "publication_status": "source_implemented",
       "destination_ids": [
         "cz-plzen",
         "cz-karlovy-vary",
@@ -48,10 +48,23 @@
         "cz-marianske-lazne"
       ],
       "child_region_ids": [],
-      "supported_languages": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
       "localized_names": {
+        "cs": "Západní Čechy",
         "de": "Westböhmen",
-        "en": "West Bohemia"
+        "en": "West Bohemia",
+        "es": "Bohemia Occidental",
+        "fr": "Bohême occidentale",
+        "it": "Boemia occidentale",
+        "nl": "West-Bohemen"
       },
       "aliases": [
         "Západní Čechy"
@@ -61,8 +74,12 @@
           "CZ"
         ]
       },
-      "editorial_notes": "Pilotní turisticko-geografický region. Členství destinací je počáteční redakční výběr, nikoli oficiální hranice regionu.",
-      "created_from": "regional_hub_pilot"
+      "editorial_notes": "Turisticko-geografický region, nikoli současná správní jednotka. Pilotní stránka zdůrazňuje Plzeň, lázeňská města a Chebsko. Mapa se otevírá na přibližném středu oblasti; nejde o přesně ohraničenou regionální mapu.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/west-bohemia",
+      "source_file": "functions/[lang]/places/czechia/west-bohemia.js"
     },
     {
       "id": "cz-south-bohemia",
