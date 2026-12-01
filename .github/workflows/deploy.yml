@@ -22,5 +22,7 @@ jobs:
         run: npm install
       - name: Test geographic relationship generator
         run: npm run test:geography
+      - name: Validate registry preview generation
+        run: npm run geography:preview
       - name: Build
         run: npm run build
