@@ -106,3 +106,13 @@ The first regional page source is implemented at `functions/[lang]/places/czechi
 The page links only to the four existing destination page sources currently selected for this pilot: Plzeň, Karlovy Vary, Mariánské Lázně, and Cheb. The map CTA reuses the established map query parameters and opens a regional focus near 50.05 N, 12.95 E at zoom 8. This is a useful map focus, not a precise regional boundary or a region-only filtered map. Do not describe it as a clipped regional map until the map application supports and verifies that behavior.
 
 Editorial framing is based on the Czech national tourism portal's West Bohemia overview and official regional information. West Bohemia is treated as a geographic/tourism concept spanning parts of the present-day Plzeň and Karlovy Vary administrative regions, not as a current administrative unit.
+
+### Geographic breadcrumb and editorial page hierarchy
+
+The long-term navigation model is **Europe Explorer welcome page → country index → country page → regional page → destination page**. On a destination page, the region name in the upper geographic identity line is a clickable breadcrumb link when the corresponding regional page exists. On a regional page, the country ancestor is linked to its real country page. The same parent-to-child logic applies consistently at higher levels.
+
+This is a content-rich hierarchy, not a collection of empty directory pages. Every published welcome, country-index, country, region, and destination page must contain its own researched, localized editorial value, clear purpose, and useful onward links. Never publish placeholder pages merely to fill a level in the hierarchy.
+
+Breadcrumbs must be ordinary server-rendered HTML anchors, localized consistently, accessible, and aligned with canonical URLs and hreflang. Add matching Schema.org `BreadcrumbList` data where appropriate. Never link to an unimplemented or unverified placeholder route. Editorial pages should also connect visitors to the interactive map through the existing validated map deep-link mechanism; breadcrumb links and map-discovery links serve different purposes.
+
+The detailed editorial, accessibility, structured-data, and validation requirements are defined in `docs/CITY_LANDING_CONTENT_STANDARD.md`, section 3.4–3.5.
