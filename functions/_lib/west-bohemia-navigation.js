@@ -1,0 +1,39 @@
+const SITE_PATH = '/places/czechia'
+const REGION_PATH = '/places/czechia/west-bohemia'
+
+const COPY = {
+  cs: { country: 'Česko', region: 'Západní Čechy', current: 'Právě prohlížíte', heading: 'Pokračujte v objevování Západních Čech', intro: 'Čtyři rozdílná města, která společně vyprávějí příběh západních Čech. Vyberte si další zastávku.', places: ['Plzeň', 'Karlovy Vary', 'Mariánské Lázně', 'Cheb'] },
+  de: { country: 'Tschechien', region: 'Westböhmen', current: 'Aktuelle Seite', heading: 'Westböhmen weiter entdecken', intro: 'Vier unterschiedliche Städte erzählen gemeinsam die Geschichte Westböhmens. Wählen Sie Ihren nächsten Halt.', places: ['Pilsen', 'Karlsbad', 'Marienbad', 'Eger'] },
+  en: { country: 'Czechia', region: 'West Bohemia', current: 'Current page', heading: 'Discover more of West Bohemia', intro: 'Four distinctive towns come together to tell the story of western Bohemia. Choose your next stop.', places: ['Plzeň', 'Karlovy Vary', 'Mariánské Lázně', 'Cheb'] },
+  es: { country: 'Chequia', region: 'Bohemia Occidental', current: 'Página actual', heading: 'Sigue descubriendo Bohemia Occidental', intro: 'Cuatro ciudades diferentes cuentan juntas la historia del oeste de Bohemia. Elige la próxima parada.', places: ['Plzeň', 'Karlovy Vary', 'Mariánské Lázně', 'Cheb'] },
+  fr: { country: 'Tchéquie', region: 'Bohême occidentale', current: 'Page actuelle', heading: 'Poursuivez la découverte de la Bohême occidentale', intro: 'Quatre villes singulières racontent ensemble l’histoire de la Bohême occidentale. Choisissez votre prochaine étape.', places: ['Plzeň', 'Karlovy Vary', 'Mariánské Lázně', 'Cheb'] },
+  it: { country: 'Cechia', region: 'Boemia occidentale', current: 'Pagina attuale', heading: 'Continua a scoprire la Boemia occidentale', intro: 'Quattro città diverse raccontano insieme la storia della Boemia occidentale. Scegli la prossima tappa.', places: ['Plzeň', 'Karlovy Vary', 'Mariánské Lázně', 'Cheb'] },
+  nl: { country: 'Tsjechië', region: 'West-Bohemen', current: 'Huidige pagina', heading: 'Ontdek meer van West-Bohemen', intro: 'Vier verschillende steden vertellen samen het verhaal van West-Bohemen. Kies uw volgende bestemming.', places: ['Plzeň', 'Karlovy Vary', 'Mariánské Lázně', 'Cheb'] }
+}
+
+const DESTINATIONS = [
+  { id: 'cz-plzen', route: '/plzen', labelIndex: 0, note: { cs: 'Královské město a kolébka plzeňského ležáku', de: 'Königsstadt und Heimat des Pilsner Biers', en: 'A royal city and the birthplace of Pilsner lager', es: 'Ciudad real y cuna de la cerveza pilsner', fr: 'Cité royale et berceau de la bière pils', it: 'Città reale e patria della birra pils', nl: 'Koningsstad en bakermat van pils' } },
+  { id: 'cz-karlovy-vary', route: '/karlovy-vary', labelIndex: 1, note: { cs: 'Kolonády, Vřídlo a slavná lázeňská tradice', de: 'Kolonnaden, Sprudel und große Kurtradition', en: 'Colonnades, the Hot Spring and spa heritage', es: 'Columnatas, aguas termales y tradición balnearia', fr: 'Colonnades, sources chaudes et tradition thermale', it: 'Colonnati, sorgenti calde e tradizione termale', nl: 'Colonnades, warme bronnen en kuurtraditie' } },
+  { id: 'cz-marianske-lazne', route: '/marianske-lazne', labelIndex: 2, note: { cs: 'Parky, Zpívající fontána a minerální prameny', de: 'Parkanlagen, Singende Fontäne und Mineralquellen', en: 'Parks, the Singing Fountain and mineral springs', es: 'Parques, fuente cantarina y manantiales minerales', fr: 'Parcs, fontaine chantante et sources minérales', it: 'Parchi, fontana cantante e sorgenti minerali', nl: 'Parken, zingende fontein en mineraalbronnen' } },
+  { id: 'cz-cheb', route: '/cheb', labelIndex: 3, note: { cs: 'Špalíček, hrad a středověké pohraničí', de: 'Špalíček, Burg und mittelalterliches Grenzland', en: 'Špalíček, the castle and medieval borderlands', es: 'Špalíček, el castillo y la frontera medieval', fr: 'Špalíček, château et frontières médiévales', it: 'Špalíček, castello e frontiera medievale', nl: 'Špalíček, kasteel en middeleeuws grensland' } }
+]
+
+function esc(value = '') {
+  return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
+}
+
+export function westBohemiaBreadcrumb(lang, currentId) {
+  const t = COPY[lang]
+  const current = DESTINATIONS.find(item => item.id === currentId)
+  if (!t || !current) return ''
+  return '<nav aria-label="Breadcrumb" class="eyebrow"><a href="/' + lang + SITE_PATH + '">' + esc(t.country) + '</a><span aria-hidden="true">›</span><a href="/' + lang + REGION_PATH + '">' + esc(t.region) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + esc(t.places[current.labelIndex]) + '</span></nav>'
+}
+
+export function westBohemiaRelated(lang, currentId) {
+  const t = COPY[lang]
+  if (!t) return ''
+  const cards = DESTINATIONS.filter(item => item.id !== currentId).map(item =>
+    '<a href="/' + lang + SITE_PATH + item.route + '" style="display:block;padding:18px;border:1px solid #34495b;border-radius:12px;background:#142437;color:#eef2f4;text-decoration:none"><strong style="display:block;margin-bottom:7px">' + esc(t.places[item.labelIndex]) + '</strong><span style="display:block;color:#aab8c2;font-size:13px;line-height:1.55">' + esc(item.note[lang]) + '</span></a>'
+  ).join('')
+  return '<section aria-labelledby="west-bohemia-related" style="padding:34px clamp(22px,5.5vw,90px);border-top:1px solid #263647"><div style="max-width:1180px;margin:0 auto"><p style="color:#e5a45f;font:11px monospace;letter-spacing:1.5px;text-transform:uppercase">' + esc(t.region) + '</p><h2 id="west-bohemia-related" style="font:700 clamp(22px,3vw,32px) Manrope,sans-serif;color:#f4f1e9;margin:8px 0">' + esc(t.heading) + '</h2><p style="color:#aab8c2;line-height:1.7;max-width:720px">' + esc(t.intro) + '</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:22px 0">' + cards + '</div><a href="/' + lang + REGION_PATH + '" style="display:inline-block;color:#f2b36e;text-decoration:none;font-weight:700">' + esc(t.region) + ' – ' + esc(t.current) + ' ↗</a></div></section>'
+}
