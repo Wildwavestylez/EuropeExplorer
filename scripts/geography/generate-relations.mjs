@@ -64,7 +64,6 @@ export function buildRelations(registry, rules, overrides, { preview = false } =
         const explicitlyIncluded = manualIncludes.includes(target.id);
         if (!parentChild && !explicitlyIncluded && distanceKm > cfg.maximum_radius_km) continue;
 
-        // Relevance is editorial + geographic; tier 1/2 destinations receive a modest priority.
         candidates.push({
           id: target.id,
           name: target.name,
