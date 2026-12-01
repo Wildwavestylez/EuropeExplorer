@@ -108,7 +108,6 @@ export function buildRelations(registry, rules, overrides, { preview = false } =
 
   return {
     schema_version: 1,
-    generated_at: new Date().toISOString(),
     generation_mode: preview ? "preview_source_implemented" : "production_verified_only",
     source_registry_version: registry.registry_version,
     settings: { maximum_radius_km: cfg.maximum_radius_km, max_links_per_page: maxLinks },
