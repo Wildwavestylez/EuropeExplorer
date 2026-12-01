@@ -97,3 +97,12 @@ Keep this registry separate from `registry.json`: a region is a navigational/edi
 The initial registry seeds four unpublished candidate records: Západní Čechy, Jižní Čechy, Bavorsko, and Provence. The two Czech examples reuse existing destination IDs where they are available. The Bavaria and Provence records are planning seeds without destination membership or page implementation.
 
 This is a data-model foundation only. It does not create public routes, alter destination relationships, change the interactive map, or add regions to the sitemap. Those steps require separate implementation and validation.
+
+
+### West Bohemia regional page pilot
+
+The first regional page source is implemented at `functions/[lang]/places/czechia/west-bohemia.js` for all seven supported locales, using the route `/{lang}/places/czechia/west-bohemia`. The registry record is marked `source_implemented`, not published: deployment and indexability must be verified before changing those states or adding the page to the sitemap.
+
+The page links only to the four existing destination page sources currently selected for this pilot: Plzeň, Karlovy Vary, Mariánské Lázně, and Cheb. The map CTA reuses the established map query parameters and opens a regional focus near 50.05 N, 12.95 E at zoom 8. This is a useful map focus, not a precise regional boundary or a region-only filtered map. Do not describe it as a clipped regional map until the map application supports and verifies that behavior.
+
+Editorial framing is based on the Czech national tourism portal's West Bohemia overview and official regional information. West Bohemia is treated as a geographic/tourism concept spanning parts of the present-day Plzeň and Karlovy Vary administrative regions, not as a current administrative unit.
