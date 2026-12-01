@@ -69,12 +69,6 @@ export function buildRelations(registry, rules, overrides, { preview = false } =
         if (!parentChild && !explicitlyIncluded && distanceKm > cfg.maximum_radius_km) continue;
 
         // Relevance is editorial + geographic; tier 1/2 destinations receive a modest priority.
-        const distanceScore = Math.max(0, 1 - distanceKm / cfg.maximum_radius_km) * 40;
-        const tierScore = Math.max(0, 5 - tierRank(target.significance_tier)) * 7;
-        const sameCountryScore = source.country_code === target.country_code ? 8 : 0;
-        const relationScore = parentChild ? 100 : 0;
-        const manualScore = explicitlyIncluded ? 1000 : 0;
-        const score = manualScore + relationScore + distanceScore + tierScore + sameCountryScore;
         candidates.push({
           id: target.id,
           name: target.name,
@@ -82,23 +76,19 @@ export function buildRelations(registry, rules, overrides, { preview = false } =
           country_code: target.country_code,
           type: target.type,
           significance_tier: target.significance_tier,
-          distance_km: Number(distanceKm.toFixed(1)),
-          relation: parentChild ? "parent_child" : explicitlyIncluded ? "manual" : "nearby",
-          score: Number(score.toFixed(3))
+          distance_km: Math.round(distanceKm),
+          _distance_exact: distanceKm,
+          relation: parentChild ? "parent_child" : explicitlyIncluded ? "manual" : "nearby"
         });
       }
 
-      const pinRank = (id) => {
-        const index = pinOrder.indexOf(id);
-        return index === -1 ? Number.MAX_SAFE_INTEGER : index;
-      };
+      // The public list is deliberately simple: nearest eligible destinations first.
+      // Keep exact distances for ordering, but publish only rounded whole kilometres.
       candidates.sort((a, b) =>
-        pinRank(a.id) - pinRank(b.id) ||
-        b.score - a.score ||
-        a.distance_km - b.distance_km ||
+        a._distance_exact - b._distance_exact ||
         a.id.localeCompare(b.id)
       );
-      const selected = candidates.slice(0, maxLinks).map(({ score, ...item }) => item);
+      const selected = candidates.slice(0, maxLinks).map(({ _distance_exact, ...item }) => item);
       if (selected.length) localeLinks[locale] = selected;
     }
     if (Object.keys(localeLinks).length) result[source.id] = localeLinks;
