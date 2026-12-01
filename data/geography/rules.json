@@ -10,10 +10,8 @@
     ],
     "signals": [
       "geographic_distance",
-      "significance_tier",
-      "destination_type",
       "parent_child_relationship",
-      "editorial_relevance"
+      "manual_editorial_include_exclude"
     ],
     "exclude_self_links": true,
     "exclude_duplicate_targets": true,
@@ -40,10 +38,10 @@
   },
   "notes": [
     "Initial defaults (250 km radius, 8 links per page) are operational starting values, not Google limits or permanent editorial rules; review against dense and sparse pilot areas.",
-    "Geographic proximity is one relevance signal, not the sole ranking criterion.",
-    "Parent-child and explicit manual include relationships can qualify outside the radius; explicit exclusions always win.",
+    "Eligible destinations are ordered strictly by exact Haversine distance, nearest first. Displayed distances are rounded to whole kilometres using standard mathematical rounding.",
+    "Parent-child and explicit manual include relationships can qualify outside the radius; they remain sorted by distance. Explicit exclusions always win.",
     "Production output includes only active destinations marked published with deployment_verified=true.",
     "Preview mode may include source_implemented records and writes relations.preview.json, never the production relations.json.",
-    "No runtime distance calculation or database lookup is permitted."
+    "Generation is an explicit content operation. Public page requests only read precomputed relationships and never calculate distances or discover neighbours."
   ]
 }
