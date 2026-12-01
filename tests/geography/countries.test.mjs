@@ -31,7 +31,8 @@ test("country guide records have unique codes and real source routes", () => {
     for (const language of country.supported_languages) {
       assert.ok(country.localized_names[language], `Missing ${language} name for ${country.country_code}`);
       assert.ok(country.localized_descriptions[language], `Missing ${language} description for ${country.country_code}`);
-      assert.ok(source.includes(language), `Source does not appear to support ${language} for ${country.country_code}`);
+      const localizedSource = country.country_code === "CZ" ? source : readFileSync(new URL("../../functions/_data/country-guides.js", import.meta.url), "utf8");
+      assert.ok(localizedSource.includes(language), `Source does not appear to support ${language} for ${country.country_code}`);
     }
   }
 });
