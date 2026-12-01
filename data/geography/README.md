@@ -42,3 +42,31 @@ Publication state is independent of significance tier. Changing a tier must not 
 ## Important implementation boundary
 
 This commit establishes the registry data foundation. It does not yet connect the registry to production page rendering, generate `relations.json`, change existing landing pages, alter sitemap generation, or deploy a release controller. Those are subsequent implementation steps and must be tested separately. The current landing-page routes and map application remain unchanged.
+
+
+## Relationship generator
+
+The deterministic Node.js generator lives at `scripts/geography/generate-relations.mjs`.
+
+- `npm run test:geography` runs the focused unit tests.
+- `npm run geography:generate` writes production `relations.json`; only active records with `publication_status: "published"` and `deployment_verified: true` are eligible.
+- `npm run geography:preview` writes `relations.preview.json`; it additionally allows `source_implemented` records so editorial relationships can be inspected before production verification. Preview output is explicitly marked and must never be wired into public rendering.
+
+The first editable operating defaults are a 250 km radius and at most 8 links per page. These are pilot parameters, not fixed limits or Google guidance. Ranking combines distance, destination tier, same-country relevance, parent-child relationships, and manual editorial decisions. Manual `include` and `pin_order` entries are prioritized; `exclude` always wins. All relationships are locale-aware, self-links are excluded, and generation is build-time only.
+
+Manual override format:
+
+```json
+{
+  "version": 1,
+  "destinations": {
+    "cz-plzen": {
+      "include": ["cz-karlovy-vary"],
+      "exclude": ["cz-ostrava"],
+      "pin_order": ["cz-karlovy-vary"]
+    }
+  }
+}
+```
+
+The generator validates override IDs and fails closed if radius or link limits are not configured. It does not modify page functions, map data, sitemap, or runtime behavior.
