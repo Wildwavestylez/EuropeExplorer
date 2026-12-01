@@ -549,3 +549,119 @@ Interpret these signals over a suitable time window; do not react to normal inde
 ### 14.6 No promise of indexing or ranking
 
 A successful deployment, a valid sitemap entry, and a successful fetch do not guarantee that Google will index or rank a page. Project reporting must distinguish clearly between published, crawlable, discovered, indexed, and ranking URLs. Never describe a page as indexed merely because it is live or included in the sitemap.
+
+
+## 15. AI assistant operating procedure — repository discovery and safe implementation
+
+This section is an operational instruction for anyone (including an AI coding assistant) continuing Europe Explorer landing-page and geographic-network work. Its purpose is to make the project self-describing: the assistant is expected to locate the source files, understand the established workflow, and work directly in the repository. The user must not be asked to find or paste paths that are already documented here.
+
+### 15.1 Repository and authoritative entry point
+
+- Main repository: `Wildwavestylez/EuropeExplorer`.
+- Default working branch: `main`.
+- This document is the authoritative editorial, architecture-boundary, and operating standard for destination landing pages.
+- At the start of a new implementation session, locate and read this document from the repository before changing landing-page or geographic-network code. Do not rely solely on remembered chat context, old links, or a previous assistant summary.
+- Inspect the current repository tree and the relevant source files before editing. The repository may have changed since the previous session.
+- Work directly in GitHub using the connected repository tools where available. Do not ask the user to locate or re-send repository paths that can be discovered from the repository itself.
+- Report actual commits and verification results. A GitHub source change is not proof of a successful deployment or Google indexing.
+
+### 15.2 Geographic network — exact source-of-truth locations
+
+The geographic SEO network is implemented and maintained in these repository paths:
+
+| Purpose | Repository path |
+|---|---|
+| Destination registry | `data/geography/registry.json` |
+| Registry schema | `data/geography/registry.schema.json` |
+| Relationship-generation rules | `data/geography/rules.json` |
+| Manual editorial overrides | `data/geography/overrides.json` |
+| Production generated relationships | `data/geography/relations.json` |
+| Preview generated relationships | `data/geography/relations.preview.json` |
+| Generator implementation | `scripts/geography/generate-relations.mjs` |
+| Generator tests | `tests/geography/generator.test.mjs` |
+| Package scripts | `package.json` |
+| CI validation workflow | `.github/workflows/deploy.yml` |
+
+The registry is the editable source of truth for destination identity and metadata. The overrides file is the editable source of truth for human relationship decisions. Generated relationship files are outputs and must never be edited manually.
+
+### 15.3 Required working procedure
+
+Before making a change:
+1. Read this document and `data/geography/README.md`.
+2. Fetch the current versions of the registry, schema, rules, overrides, generator, tests, package scripts, and workflow whenever they are relevant to the task.
+3. Inspect the current page route/source files for destinations being added or linked. Confirm the actual route, localized variants, coordinates, publication state, and page implementation rather than assuming old values remain correct.
+4. Identify whether the requested work concerns editorial content, registry data, relationship generation, page rendering, release/sitemap, or the interactive map. Keep these layers separate.
+5. Make the smallest coherent, reversible change. Preserve unrelated work and existing behavior.
+
+When adding or updating a destination:
+1. Reuse its stable registry ID if it already exists; do not create a second record because its name, tier, route, or editorial classification changed.
+2. Validate its identity, country, type, coordinates, parent relationship, route, source file, lifecycle state, publication state, and genuinely implemented languages.
+3. Update the registry and any required page implementation. A registry record alone does not create a landing page.
+4. Confirm the public deployment before setting `publication_status: "published"` and `deployment_verified: true`. Source code existing on `main` is only `source_implemented`.
+5. Add manual relationship overrides only where editorial judgment is needed. Do not add blanket all-to-all links or infer that every geographically close place deserves a landing page.
+6. Regenerate relationships and inspect the effect on both the new destination and existing destinations that should now link to it.
+7. Update sitemap or public rendering only as a separate, verified release step. Never infer publication or indexing from registry membership.
+
+### 15.4 Generator commands and output safety
+
+The repository uses Node.js ES modules and Node 20 in GitHub Actions. The following package scripts are the supported entry points:
+
+- `npm run test:geography` — run focused geographic-network unit tests.
+- `npm run geography:preview` — generate `data/geography/relations.preview.json`. This preview may include active `source_implemented` pages so editorial relationships can be reviewed before production deployment is verified.
+- `npm run geography:generate` — generate `data/geography/relations.json` for production. It must include only active destinations with `publication_status: "published"` and `deployment_verified: true`.
+
+The generator is build-time only. It must not be called from an HTTP request, page render, browser bundle, or runtime database query. It uses Haversine straight-line distance and deterministic ranking. Its initial editable settings are a 250 km radius and at most 8 links per page; these are pilot defaults, not permanent limits or Google guidance.
+
+Manual override behavior:
+- `include`: deliberately add a relevant eligible destination, including a meaningful relationship outside the normal distance radius;
+- `exclude`: suppress a relationship; exclusions take precedence;
+- `pin_order`: place selected eligible destinations in an explicit editorial order.
+
+The generator must fail clearly on invalid or stale override IDs and must not silently ignore editorial intent. Locale matching, self-link exclusion, duplicate prevention, active lifecycle state, and verified publication eligibility are mandatory.
+
+Preview output must never be substituted for production output. Do not wire `relations.preview.json` into public page rendering. Do not mark preview records as published or deployment-verified to make links appear.
+
+### 15.5 Tests and CI are required before considering implementation complete
+
+The GitHub Actions workflow `.github/workflows/deploy.yml` runs:
+1. `npm install`;
+2. `npm run test:geography`;
+3. `npm run geography:preview`;
+4. `npm run build`.
+
+After a change, inspect the workflow run for the exact latest commit and confirm that all relevant steps succeeded. If a run fails, inspect the failing job and logs, fix the cause, and wait for a successful run. Do not describe a change as tested merely because a workflow was started or queued.
+
+The tests should protect at least:
+- Haversine calculations;
+- production-only verified publication eligibility;
+- separate preview eligibility and output mode;
+- locale filtering;
+- self-link and duplicate prevention;
+- parent-child relevance;
+- manual include, exclude, and pinned ordering;
+- invalid configuration and stale override failure;
+- deterministic output.
+
+Do not remove or weaken a failing test merely to get a green workflow. Fix the implementation or the incorrect test fixture and explain any intentional change.
+
+### 15.6 Current implementation status — 1 December 2026
+
+At the time this operating section was added:
+- the initial registry contains 27 records across Czechia, Italy/Vatican City, and Slovakia;
+- the relationship generator, editable rules, manual overrides, and unit tests are present in the repository;
+- preview generation and tests are included in GitHub Actions;
+- the latest workflow run for commit `3f884a53b92eee5f269b83e0cd0c294234147ac3` completed successfully, including geographic tests, preview generation, and the Vite build;
+- existing registry entries are still marked `source_implemented` and deployment verification is false, so production relationship output is expected to remain empty until pages are independently verified;
+- generated relationships have not yet been connected to public landing-page rendering;
+- no map application, map data, production page rendering, or sitemap behavior has been changed by the generator foundation.
+
+This status is a dated snapshot, not permanent truth. Always re-check the live repository and latest CI/deployment state before continuing.
+
+### 15.7 Mandatory assistant behavior
+
+- Take responsibility for discovering the repository files and learning the project's established workflow. Do not routinely ask the user to provide paths, links, or code that are already in the repository.
+- Treat this document and the current source tree as the working instructions. If implementation details are unclear, inspect the actual code and tests before asking the user.
+- Do not claim that a file, page, relationship, deployment, or indexation is complete unless that exact state has been verified.
+- Keep the user informed in plain Czech: what was changed, where it was committed, what passed, what remains, and whether production was affected.
+- Prefer completing a useful, coherent implementation step over returning only a list of suggestions or asking the user to perform repository work.
+- Ask the user only for decisions that genuinely require their product or editorial judgment; make ordinary technical discovery and implementation decisions independently within these documented boundaries.
