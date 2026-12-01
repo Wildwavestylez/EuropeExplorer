@@ -1,0 +1,151 @@
+{
+  "registry_version": 1,
+  "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
+  "updated_at": "2026-12-01",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "region_types": [
+    "administrative",
+    "geographic",
+    "tourism",
+    "cultural",
+    "natural"
+  ],
+  "lifecycle_states": [
+    "candidate",
+    "active",
+    "paused",
+    "archived"
+  ],
+  "publication_states": [
+    "not_started",
+    "in_progress",
+    "source_implemented",
+    "published",
+    "retired"
+  ],
+  "regions": [
+    {
+      "id": "cz-west-bohemia",
+      "name": "Západní Čechy",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "geographic",
+      "record_status": "candidate",
+      "publication_status": "not_started",
+      "destination_ids": [
+        "cz-plzen",
+        "cz-karlovy-vary",
+        "cz-cheb",
+        "cz-marianske-lazne"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [],
+      "localized_names": {
+        "de": "Westböhmen",
+        "en": "West Bohemia"
+      },
+      "aliases": [
+        "Západní Čechy"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ]
+      },
+      "editorial_notes": "Pilotní turisticko-geografický region. Členství destinací je počáteční redakční výběr, nikoli oficiální hranice regionu.",
+      "created_from": "regional_hub_pilot"
+    },
+    {
+      "id": "cz-south-bohemia",
+      "name": "Jižní Čechy",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "geographic",
+      "record_status": "candidate",
+      "publication_status": "not_started",
+      "destination_ids": [
+        "cz-ceske-budejovice",
+        "cz-hluboka-nad-vltavou",
+        "cz-cesky-krumlov"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [],
+      "localized_names": {
+        "de": "Südböhmen",
+        "en": "South Bohemia"
+      },
+      "aliases": [],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ]
+      },
+      "editorial_notes": "Pilotní turisticko-geografický region. Členství destinací je počáteční redakční výběr, nikoli oficiální hranice regionu.",
+      "created_from": "regional_hub_pilot"
+    },
+    {
+      "id": "de-bavaria",
+      "name": "Bavorsko",
+      "country_codes": [
+        "DE"
+      ],
+      "type": "administrative",
+      "record_status": "candidate",
+      "publication_status": "not_started",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [],
+      "localized_names": {
+        "de": "Bayern",
+        "en": "Bavaria"
+      },
+      "aliases": [
+        "Bayern"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "DE"
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země. Destinace, přesné mapové vymezení a obsah se doplní v navazující fázi.",
+      "created_from": "regional_hub_pilot"
+    },
+    {
+      "id": "fr-provence",
+      "name": "Provence",
+      "country_codes": [
+        "FR"
+      ],
+      "type": "tourism",
+      "record_status": "candidate",
+      "publication_status": "not_started",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [],
+      "localized_names": {
+        "fr": "Provence",
+        "en": "Provence"
+      },
+      "aliases": [
+        "Provence-Alpes-Côte d’Azur (část regionu)"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "FR"
+        ]
+      },
+      "editorial_notes": "Turisticko-kulturní oblast; nesmí být zaměňována za administrativní region Provence-Alpes-Côte d’Azur. Přesný rozsah vyžaduje redakční vymezení.",
+      "created_from": "regional_hub_pilot"
+    }
+  ]
+}
