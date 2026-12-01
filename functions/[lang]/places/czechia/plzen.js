@@ -8,7 +8,7 @@ const LANGS = {
     description: 'Poznejte Plzeň, město založené roku 1295 na soutoku čtyř řek. Objevte katedrálu sv. Bartoloměje, Velkou synagogu i příběh plzeňského ležáku.',
     eyebrow: 'ZÁPADNÍ ČECHY · ČESKO',
     kicker: 'Plzeň – královské město čtyř řek a zrození světového ležáku',
-    hook: 'Plzeň založil roku 1295 král Václav II. na soutoku čtyř řek. Její historické centrum spojuje gotickou katedrálu sv. Bartoloměje s nejvyšší kostelní věží v Česku, monumentální Velkou synagogou a příběhem ležáku Pilsner Urquell, který se tu zrodil v roce 1842.',
+    hook: 'Plzeň bývá spojována především s pivem, její příběh je ale mnohem širší. Král Václav II. tu roku 1295 založil nové město na soutoku čtyř řek a na křižovatce obchodních cest, které spojovaly české země s Norimberkem a Řeznem. Pravidelný půdorys historického centra dodnes připomíná promyšlený středověký plán. Nad náměstím Republiky se zvedá věž katedrály sv. Bartoloměje, zatímco nedaleká Velká synagoga vypráví další kapitolu zdejší minulosti. V 19. století pak Plzeň získala světový věhlas díky ležáku, který tu začali vařit roku 1842, a zároveň se proměnila v jedno z významných průmyslových center českých zemí. Plzeň tak není jen místem zrození slavného piva, ale městem s vrstevnatou historií, architekturou a živým charakterem.',
     support: 'Prozkoumejte známé památky, skryté kouty historického centra i místní příběhy, které na běžných turistických trasách snadno minete.',
     cta: 'Prozkoumat město', back: 'Zpět na Europe Explorer', tag: 'MAPA OBJEVŮ',
     tagline: 'Místa, příběhy a nečekané objevy'
