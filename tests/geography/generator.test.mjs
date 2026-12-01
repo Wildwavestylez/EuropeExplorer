@@ -58,7 +58,9 @@ test("nearest destinations are ordered by exact distance; distances are rounded 
   assert.ok(ids.includes("child"));
   assert.ok(ids.includes("manual"));
   assert.ok(!ids.includes("excluded"));
-  assert.equal(ids[0], "manual");\n  assert.deepEqual(out.relations.parent.cs.map(x => x.distance_km), [22, 111]);\n  assert.ok(out.relations.parent.cs.every(x => Number.isInteger(x.distance_km)));
+  assert.equal(ids[0], "manual");
+  assert.deepEqual(out.relations.parent.cs.map(x => x.distance_km), [22, 111]);
+  assert.ok(out.relations.parent.cs.every(x => Number.isInteger(x.distance_km)));
 });
 
 test("invalid limits fail closed", () => {
