@@ -122,6 +122,20 @@ The welcome page is the existing Europe Explorer entry point; it is not replaced
 
 The picker is an entry into the editorial hierarchy. The country page then links to implemented regional pages and destination pages. Map filtering remains a separate capability inside the interactive map; changing the picker must not alter map data, filters, or behavior.
 
+
+### Implemented country guides
+
+The following country-level SSR guides are source-implemented for all seven supported locales and are registered in `countries.json`:
+
+- Czechia: `functions/[lang]/places/czechia.js`
+- Slovakia: `functions/[lang]/places/slovakia.js`
+- Austria: `functions/[lang]/places/austria.js`
+- Italy: `functions/[lang]/places/italy.js`
+
+Slovakia and Italy link only to destination pages that already have source implementations. Austria currently has no destination landing-page routes in its country folder, so its featured places are deliberately non-clickable editorial cards; they must not be converted into links until their own pages exist. The three new country pages share `functions/_lib/country-guide-renderer.js` and use localized editorial data in `functions/_data/country-guides.js`.
+
+All three new catalogue records are marked `source_implemented` with `deployment_verified: false`. A successful source build or test run does not establish production deployment or search indexing.
+
 ### Geographic breadcrumb and editorial page hierarchy
 
 The long-term navigation model is **Europe Explorer welcome page → country index → country page → regional page → destination page**. On a destination page, the region name in the upper geographic identity line is a clickable breadcrumb link when the corresponding regional page exists. On a regional page, the country ancestor is linked to its real country page. The same parent-to-child logic applies consistently at higher levels.
