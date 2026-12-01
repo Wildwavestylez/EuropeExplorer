@@ -1,12 +1,14 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
+import { COUNTRY_GUIDES } from "../../functions/_data/country-guides.js";
 
 const readJson = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const countries = readJson("../../data/geography/countries.json");
 const schema = readJson("../../data/geography/countries.schema.json");
+const languages = ["cs", "de", "en", "es", "fr", "it", "nl"];
 
 test("country page catalogue validates against its JSON Schema", () => {
   const ajv = new Ajv2020({ allErrors: true });
@@ -22,7 +24,7 @@ test("country guide records have unique codes and real source routes", () => {
   assert.equal(new Set(routes).size, routes.length, "duplicate country routes");
 
   for (const country of countries.countries) {
-    assert.ok(country.record_status === "active" || country.record_status === "paused" || country.record_status === "archived");
+    assert.ok(["active", "paused", "archived"].includes(country.record_status));
     assert.ok(country.source_file.endsWith(".js"), `Invalid source file for ${country.country_code}`);
     const source = readFileSync(new URL("../../" + country.source_file, import.meta.url), "utf8");
     assert.ok(source.includes("export async function onRequestGet"), `Missing SSR route handler for ${country.country_code}`);
@@ -39,5 +41,35 @@ test("the welcome picker only has active country guide entries", () => {
   for (const country of countries.countries) {
     assert.equal(country.record_status, "active");
     assert.ok(["source_implemented", "published"].includes(country.publication_status));
+  }
+});
+
+test("Slovakia, Austria and Italy have complete localized SSR country guides", () => {
+  const expected = [
+    ["SK", "slovakia", "/places/slovakia", "functions/[lang]/places/slovakia.js"],
+    ["AT", "austria", "/places/austria", "functions/[lang]/places/austria.js"],
+    ["IT", "italy", "/places/italy", "functions/[lang]/places/italy.js"]
+  ];
+  for (const [code, key, route, sourceFile] of expected) {
+    const record = countries.countries.find(country => country.country_code === code);
+    assert.ok(record, `Missing catalogue record for ${code}`);
+    assert.equal(record.route, route);
+    assert.equal(record.source_file, sourceFile);
+    assert.deepEqual(record.supported_languages, languages);
+    assert.ok(COUNTRY_GUIDES[key], `Missing localized content for ${key}`);
+    for (const language of languages) {
+      assert.ok(COUNTRY_GUIDES[key].locales[language], `Missing ${language} content for ${key}`);
+      assert.ok(COUNTRY_GUIDES[key].locales[language].hook.length > 150, `Insufficient editorial intro for ${key}/${language}`);
+    }
+  }
+});
+
+test("country guide cards link only to existing destination source files", () => {
+  for (const guide of Object.values(COUNTRY_GUIDES)) {
+    for (const place of guide.places || []) {
+      if (!place.route) continue;
+      const sourcePath = place.route.replace(/^\\/places\\//, "functions/[lang]/places/") + ".js";
+      assert.ok(existsSync(new URL("../../" + sourcePath, import.meta.url)), `Missing destination route source: ${sourcePath}`);
+    }
   }
 });
