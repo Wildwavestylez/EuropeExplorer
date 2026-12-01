@@ -1,4 +1,4 @@
-import relations from '../../../../data/geography/relations.json'
+import { westBohemiaBreadcrumb, westBohemiaRelated } from '../../../../_lib/west-bohemia-navigation.js'
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/plzen'
 const CENTER = { lat: '49.7475', lon: '13.3776', zoom: '16' }
@@ -108,7 +108,6 @@ export async function onRequestGet({ params }) {
   const t = LANGS[lang]
   const discovery = DISCOVERY[lang]
   const eyebrowParts = t.eyebrow.split(' · ')
-  const nearby = relations.relations?.['cz-plzen']?.[lang] ?? []
   const canonical = SITE + '/' + lang + SLUG
   const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\n')
   const languageLinks = SUPPORTED.map(code => '<a href="/' + code + SLUG + '" hreflang="' + code + '" lang="' + code + '"' + (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>').join('')
@@ -141,8 +140,8 @@ export async function onRequestGet({ params }) {
 </head>
 <body><div class="shell">
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
-<main><section class="hero"><div class="copy"><nav class="eyebrow" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(eyebrowParts[0])}</a><span aria-hidden="true">›</span><a href="/${lang}/places/czechia/west-bohemia">${escapeHtml(eyebrowParts[1])}</a><span aria-hidden="true">›</span><span aria-current="page">Plzeň</span></nav><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Plzeň</h1><p class="hook">${escapeHtml(t.hook)}</p><div class="hero-action"><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div></div><div class="art" aria-hidden="true"><div class="orb"><div class="grid"></div><i class="pin one"></i><i class="pin two"></i><i class="pin three"></i></div><div class="orbit"></div><div class="orbit two"></div><span class="visual-label a">${escapeHtml(t.tag)}</span><span class="visual-label b">49.7475° N · 13.3776° E</span></div></section>
-<section class="recommendations" aria-labelledby="nearby-heading"><h2 id="nearby-heading">${escapeHtml(discovery.heading)}</h2><p class="recommendations-intro">${escapeHtml(discovery.intro)}</p><div class="recommendation-grid">${nearby.map(place => '<a class="recommendation" href="/' + lang + place.route + '"><span class="recommendation-name">' + escapeHtml(place.name) + '</span><span class="recommendation-meta">' + escapeHtml(String(place.distance_km)) + ' km · ' + escapeHtml(discovery.distance) + '</span></a>').join('')}</div></section></main>
+<main><section class="hero"><div class="copy">${westBohemiaBreadcrumb(lang, 'cz-plzen')}<div class="kicker">${escapeHtml(t.kicker)}</div><h1>Plzeň</h1><p class="hook">${escapeHtml(t.hook)}</p><div class="hero-action"><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div></div><div class="art" aria-hidden="true"><div class="orb"><div class="grid"></div><i class="pin one"></i><i class="pin two"></i><i class="pin three"></i></div><div class="orbit"></div><div class="orbit two"></div><span class="visual-label a">${escapeHtml(t.tag)}</span><span class="visual-label b">49.7475° N · 13.3776° E</span></div></section>
+${westBohemiaRelated(lang, 'cz-plzen')}</main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`
   return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300, s-maxage=1800', 'x-content-type-options': 'nosniff' } })
