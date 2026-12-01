@@ -37,3 +37,19 @@ export function westBohemiaRelated(lang, currentId) {
   ).join('')
   return '<section aria-labelledby="west-bohemia-related" style="padding:34px clamp(22px,5.5vw,90px);border-top:1px solid #263647"><div style="max-width:1180px;margin:0 auto"><p style="color:#e5a45f;font:11px monospace;letter-spacing:1.5px;text-transform:uppercase">' + esc(t.region) + '</p><h2 id="west-bohemia-related" style="font:700 clamp(22px,3vw,32px) Manrope,sans-serif;color:#f4f1e9;margin:8px 0">' + esc(t.heading) + '</h2><p style="color:#aab8c2;line-height:1.7;max-width:720px">' + esc(t.intro) + '</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:22px 0">' + cards + '</div><a href="/' + lang + REGION_PATH + '" style="display:inline-block;color:#f2b36e;text-decoration:none;font-weight:700">' + esc(t.region) + ' – ' + esc(t.current) + ' ↗</a></div></section>'
 }
+
+export function westBohemiaBreadcrumbSchema(lang, currentId) {
+  const t = COPY[lang]
+  const current = DESTINATIONS.find(item => item.id === currentId)
+  if (!t || !current) return ''
+  const data = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t.country, item: 'https://europe-explorer.org/' + lang + SITE_PATH },
+      { '@type': 'ListItem', position: 2, name: t.region, item: 'https://europe-explorer.org/' + lang + REGION_PATH },
+      { '@type': 'ListItem', position: 3, name: t.places[current.labelIndex], item: 'https://europe-explorer.org/' + lang + SITE_PATH + current.route }
+    ]
+  }
+  return '<script type="application/ld+json">' + JSON.stringify(data).replace(/</g, '\\u003c') + '</script>'
+}
