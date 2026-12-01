@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "description": "Configuration scaffold for build-time geographic SEO relationship generation. Values are intentionally conservative and incomplete until the selection algorithm is implemented and tested.",
+  "description": "Editable initial operating defaults for the build-time geographic relationship generator. Tune after pilot review.",
   "generation": {
     "mode": "build_time",
     "output_file": "data/geography/relations.json",
@@ -24,10 +24,10 @@
   "distance": {
     "method": "haversine",
     "unit": "kilometres",
-    "maximum_radius_km": null
+    "maximum_radius_km": 250
   },
   "selection": {
-    "max_links_per_page": null,
+    "max_links_per_page": 8,
     "limits_by_destination_type": {}
   },
   "manual_overrides": {
@@ -39,8 +39,11 @@
     ]
   },
   "notes": [
-    "Null thresholds mean no production generator should infer arbitrary limits from this scaffold.",
+    "Initial defaults (250 km radius, 8 links per page) are operational starting values, not Google limits or permanent editorial rules; review against dense and sparse pilot areas.",
     "Geographic proximity is one relevance signal, not the sole ranking criterion.",
+    "Parent-child and explicit manual include relationships can qualify outside the radius; explicit exclusions always win.",
+    "Production output includes only active destinations marked published with deployment_verified=true.",
+    "Preview mode may include source_implemented records and writes relations.preview.json, never the production relations.json.",
     "No runtime distance calculation or database lookup is permitted."
   ]
 }
