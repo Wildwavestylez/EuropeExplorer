@@ -1,115 +1,254 @@
-# City Landing Content Standard — Europe Explorer
+# Destination Landing Page Standard — Europe Explorer
 
-**Status:** Initial editorial standard  
-**Scope:** Public, indexable city landing pages that introduce a destination and lead visitors into the Europe Explorer interactive map.  
-**Languages:** Czech (cs), German (de), English (en), Spanish (es), French (fr), Italian (it), Dutch (nl).
+**Status:** Updated editorial and UX standard  
+**Scope:** Public, indexable landing pages for cities, towns, regions, landmarks, cultural and historical places, and other meaningful European destinations.  
+**Languages:** Czech (cs), German (de), English (en), Spanish (es), French (fr), Italian (it), Dutch (nl).  
+**Primary reference:** Bruchsal — editorial and visual pilot page.  
+**Existing technical reference:** České Budějovice — SEO metadata, localized routes, and map deep-link baseline.
 
-## 1. Purpose
+## 1. Purpose and product model
 
-A city landing page is a short editorial entry point into Europe Explorer, not a second tourism catalogue and not a representation of the internal data model.
+Europe Explorer has two connected but independent product layers:
 
-Its job is to:
-1. help search engines understand the destination and the page's relevance;
-2. give visitors an immediate, compelling reason to explore the city;
-3. explain briefly what Europe Explorer adds beyond a conventional map;
-4. move the visitor into the interactive map, focused on the destination.
+1. **Interactive map:** the geographic discovery experience, supported by its own application, data, rendering, controls, and map-specific behavior.
+2. **Destination landing pages:** a curated network of indexable editorial pages that introduce places, help visitors understand why they matter, and guide visitors to the relevant map view and other related destinations.
 
-The page must look and feel like part of Europe Explorer. Reuse the product's visual identity, typography, colors, logo, spacing principles, and button treatment.
+The landing-page layer complements the map. It does not replace it, reproduce its database, or attempt to display all map content on one page. The map may contain many more points of interest than there are landing pages. A place does not need its own landing page to appear on the map, and a landing page may be published before its map coverage is complete.
 
-## 2. Non-negotiable content rules
+A destination landing page must:
+- introduce one destination with a distinctive, well-researched editorial voice;
+- give visitors a clear reason to explore it;
+- lead to the relevant Europe Explorer map view;
+- connect the destination to a carefully selected set of nearby or meaningfully related landing pages;
+- provide a consistent, accessible experience across desktop and mobile;
+- work as a valuable page in its own right, without becoming a long-form article or an attraction catalogue.
 
-- Never expose postal codes, postcode numbers, postal-area segmentation, database record identifiers, or internal data structures in public city-page copy.
-- Do not organize visitor-facing content by postal area.
-- Do not turn the landing page into a long list of attractions or a dump of database facts.
-- Select only a small number of genuinely significant, verified city characteristics for the hook.
-- Do not repeat the same invitation or the city name unnecessarily across the headline, supporting text, and CTA.
-- Do not imply that Europe Explorer is Google Maps or merely a directions/map provider. Its value is discovering places, local highlights, stories, and less obvious points of interest.
-- Do not invent historical claims, superlatives, opening information, or attractions. Verify editorial facts against reliable sources and published project data before publishing.
+**The target is a landing page with the editorial quality and sense of place demonstrated by the Bruchsal reference text, not a long travel guide.**
 
-## 3. Required page structure
+## 2. Two layers — strict separation
 
-Each localized city page follows this sequence:
+### 2.1 Landing pages
 
-### A. SEO title
+Landing pages contain curated editorial content and navigation between destinations. Their visible content is intentionally compact:
+- destination identity;
+- a distinctive editorial headline or subtitle;
+- one original introductory text;
+- a short, coverage-aware explanation of what visitors can discover in the map;
+- one primary map CTA;
+- a curated section of nearby and related destinations.
 
-Purpose: communicate the destination and its strongest relevant distinction in search results.
+Do not turn a landing page into a full catalogue of attractions, a list of postal areas, a database export, or a long encyclopedic article.
+
+### 2.2 Interactive map
+
+The interactive map remains the dedicated place for browsing geographic points of interest and exploring the wider dataset.
+
+**This document does not authorize changes to the map application or map data layer.** In particular, the following are outside the scope of landing-page content work and must remain untouched unless separately requested and specified:
+- map application architecture and rendering;
+- map database, data model, records, and ingestion;
+- markers, clusters, filters, map controls, and map interaction;
+- existing map discovery behavior;
+- existing map-specific URLs and deep-link parameter semantics;
+- map loading, state management, caching, and performance behavior.
+
+Landing pages may link to the map using the existing validated deep-link mechanism. They must not require changes to that mechanism.
+
+## 3. Shared page frame and destination-specific content
+
+All destination landing pages should use one shared Europe Explorer page frame wherever the existing architecture allows it. The shared frame is the reusable presentation shell; it is not the interactive map application.
+
+### 3.1 Shared frame
+
+The shared frame owns elements that should remain consistent across destinations:
+- site header and logo;
+- primary navigation/menu;
+- language switcher;
+- global typography, colors, spacing, and visual design tokens;
+- shared responsive layout rules;
+- common footer;
+- shared Ko-fi support link, where used by the current product design;
+- reusable accessibility and navigation behavior.
+
+Reuse the existing Europe Explorer visual identity, including the dark/navy and amber design language. Do not create a separate microsite style for destination pages.
+
+Implement shared elements once in a reusable layout or equivalent shared template where practical. Do not copy and independently maintain the same header, menu, and footer markup in every destination file.
+
+The shared frame must not import, fork, or modify the map application. It must not change the map's own header, controls, or interface.
+
+### 3.2 Destination-specific content
+
+Each destination supplies its own data and editorial content to the shared frame:
+- canonical destination name and type;
+- localized SEO title and meta description;
+- localized editorial headline/subtitle;
+- localized introductory text;
+- verified destination coordinates and map framing values;
+- map coverage status and corresponding support copy;
+- localized CTA label;
+- curated nearby/related destination links;
+- structured-data facts and social metadata.
+
+The shared frame controls presentation. The destination content controls what makes each page unique.
+
+### 3.3 Avoid unnecessary complexity
+
+Do not build a generic page-builder or a large content-management system merely to support this standard. Prefer a small, explicit, maintainable destination data structure and shared layout. Preserve existing route conventions and working SEO behavior.
+
+## 4. Required destination page structure
+
+Use this content order for every destination. Adapt spacing and layout responsively without changing the logical hierarchy.
+
+### A. SEO title and metadata
+
+Purpose: communicate the destination and its strongest meaningful distinction in search results.
 
 Guidance:
-- Include the canonical city name.
-- Add a concise, genuinely distinctive descriptor where useful.
-- Keep it natural; avoid keyword stuffing and repetitive phrases such as 'things to do', 'sights', and 'what to visit' all in one title.
-- Localize the wording naturally for the target language.
+- Include the canonical destination name.
+- Add a concise, distinctive descriptor where useful.
+- Avoid keyword stuffing and repetitive generic phrases.
+- Localize naturally for the target language.
+- Write a unique meta description that accurately represents the page.
 
-### B. H1
+### B. Destination identity (H1)
 
-Purpose: clearly identify the destination to the visitor.
+Use the canonical destination name as the visible H1. The H1 must clearly identify the place and must not be overloaded with SEO keywords.
 
-Guidance:
-- Use the city name as the H1.
-- Do not force SEO keywords into the H1 if they make it unnatural.
+### C. Editorial headline or subtitle
 
-### C. Introductory hook
+Place a short, engaging editorial headline close to the H1. It should express the character, story, historical role, landscape, culture, or distinctive atmosphere of the destination.
 
-Purpose: make the visitor interested in the city.
+Example:
+**Bruchsal — barokní elegance na cestě mezi Rýnem a Kraichgau**
 
-Guidance:
-- Usually 1–2 concise sentences.
-- Lead with a distinctive and verifiable fact: foundation, historical role, unique urban character, landmark, landscape, or cultural identity.
-- Mention only a few representative highlights, not a catalogue.
-- The hook should be specific to the city; generic copy that could describe any European city is not acceptable.
+The headline must be specific to the destination. Do not use the same generic formula for every city.
 
-### D. Product-support sentence
+### D. Original introductory text
 
-Purpose: explain what the visitor can discover through Europe Explorer.
+This is the heart of the landing page.
 
-Guidance:
-- One short sentence.
-- Explain the range of discoveries: well-known landmarks as well as local stories, interesting places, and less-discovered highlights.
-- Do not repeat the hook or simply say that the city is 'on the map'.
+Write one compact but substantial editorial introduction. The approved Bruchsal reference is the quality and approximate-length benchmark:
 
-### E. Primary CTA
+> Na první pohled může Bruchsal působit jako klidné jihoněmecké město, které zůstává trochu ve stínu nedalekého Karlsruhe. Jenže stačí zamířit k jeho baroknímu zámku a člověk rychle pochopí, že tohle místo má mnohem výraznější příběh. Reprezentativní sídlo špýrských knížecích biskupů patří k nejpůsobivějším barokním zámeckým areálům v jihozápadním Německu. Jeho slavné schodiště, slavnostní sály a promyšlená architektura připomínají dobu, kdy se zdejší kraj stal dějištěm církevní moci, uměleckých ambicí a reprezentace. Bruchsal přitom není jen kulisou jednoho velkého zámku – je to město, které stojí za to objevovat i mimo jeho nejznámější památku.
 
-Purpose: take the visitor into the interactive Europe Explorer map.
+The Bruchsal text is a benchmark, not reusable boilerplate. Every destination needs its own original text.
 
-Canonical Czech CTA: **Prozkoumat město**
+Editorial requirements:
+- Aim for approximately the length and depth of the Bruchsal example. A little shorter or longer is acceptable when the subject warrants it.
+- Create a coherent introduction, not a sequence of disconnected facts.
+- Give the reader a sense of place and a reason to care.
+- Prefer a strong, verified story, historical connection, cultural identity, landscape, architectural character, or defining event over generic tourism language.
+- Use concrete details naturally. Do not force a list of attractions into the paragraph.
+- Keep the language engaging and readable, not academic or encyclopedic.
+- Do not pad the text to reach a word count. A smaller place may need a shorter introduction; a complex destination may need slightly more context.
+- Verify historical and factual claims using reliable sources.
+- Do not invent superlatives, dates, associations, opening hours, or cultural claims.
+- Do not expose postal codes, postal-area segmentation, internal IDs, database fields, or internal project terminology.
 
-Guidance:
-- Use a short, active verb phrase.
-- The CTA must clearly describe the action within Europe Explorer, not suggest opening a generic map service.
-- Avoid repeating the words 'objevit/objevte' or 'město' in both the support sentence and button without a clear reason.
-- Keep the primary CTA consistent across cities and localize it naturally.
+### E. Map support sentence
 
-## 4. Recommended Czech wording pattern
+Immediately after the editorial introduction, add a short localized sentence that explains that visitors can continue discovering the destination and its surroundings in the Europe Explorer map.
 
-This is a structural example, not approved final copy for every destination:
+The wording must reflect the actual map coverage status. It must not promise that a complete set of attractions is already available when it is not.
 
-- **SEO title:** České Budějovice – královské město s bohatou historií
-- **H1:** České Budějovice
-- **Hook:** České Budějovice založil roku 1265 český král Přemysl Otakar II. Dnes lákají historickým centrem, Černou věží, Samsonovou kašnou a příběhy, které stojí za poznání.
-- **Product-support sentence:** Poznejte známá místa i méně objevené zajímavosti města prostřednictvím Europe Exploreru.
-- **CTA:** Prozkoumat město
+Use one of these content states, rendered as ordinary localized page copy:
 
-The exact wording must be fact-checked and refined before publication.
+- **mapped:** the destination has meaningful map coverage. Example Czech wording: „Další zajímavosti z města i okolí najdete na mapě Europe Exploreru.“
+- **partially_mapped:** some content is available and more is being added. Example: „Další zajímavosti z města i okolí postupně doplňujeme na mapu Europe Exploreru.“
+- **not_mapped:** meaningful destination coverage is not yet available. Example: „Mapové zajímavosti z této oblasti pro vás připravujeme.“ Do not imply that the destination already has a populated map view.
 
-## 5. CTA localization baseline
+The state and wording must be based on known project data, not guesswork. Localize the message naturally in all supported languages. Do not use a time promise such as „už brzy“ unless there is a real, approved delivery commitment.
 
-Use these as the initial standard equivalents. A native-quality review may adjust grammar or tone, but should preserve the same intent: actively explore this city inside Europe Explorer.
+### F. Primary map CTA
 
-| Language | Code | Primary CTA |
-|---|---|---|
-| Czech | cs | Prozkoumat město |
-| German | de | Stadt erkunden |
-| English | en | Explore the city |
-| Spanish | es | Explorar la ciudad |
-| French | fr | Explorer la ville |
-| Italian | it | Esplora la città |
-| Dutch | nl | Verken de stad |
+Place one prominent primary CTA directly after the map support sentence.
 
-Do not translate word-for-word where that would sound unnatural. Keep the CTA short and action-oriented.
+Canonical Czech CTA: **Prozkoumat na mapě**
+
+The CTA must:
+- open the existing Europe Explorer map application;
+- use the existing validated destination-specific deep link;
+- preserve the existing deep-link parameter semantics;
+- open a useful focal point for the destination;
+- use a touch-friendly target and accessible link text;
+- be localized naturally in all seven languages.
+
+Do not create a new map URL mechanism as part of this work. Do not change map behavior to accommodate a landing page.
+
+### G. Nearby and related destinations
+
+Below the map CTA, add a compact section such as **Města a místa v okolí** (localized naturally).
+
+Its purpose is to connect visitors to other relevant landing pages. It should include a curated mix of:
+- nearby cities and towns;
+- significant landmarks and monuments;
+- historic centres and cultural locations;
+- important natural destinations;
+- other places with a meaningful geographic, historical, cultural, or visitor relationship.
+
+Do not restrict the section to cities only. A city page can link to a nearby castle, historic town, UNESCO site, landscape, or other important destination. A landmark page can link to its parent city and other relevant places.
+
+Each item should:
+- link to a real, published landing page;
+- use its localized destination name;
+- optionally show an approximate distance when a meaningful geographic distance is available;
+- remain visually compact and easy to scan.
+
+Distances should normally be straight-line distances calculated from verified representative coordinates (Haversine), not driving distances. Label or explain them as approximate where appropriate. Never invent distances.
+
+Only show a curated selection. Do not display every nearby entity or turn the section into a directory. Relevance and significance matter as much as physical distance.
+
+## 5. Geographic and editorial relationship network
+
+The destination network should be generated before page delivery and stored as project data. Do not calculate distances, search for neighbours, or infer relationships during an HTTP request.
+
+### 5.1 Central destination registry
+
+Maintain a structured registry for destinations that may have landing pages. It should contain the minimum verified information needed for relationships, such as:
+- stable internal destination key;
+- destination type;
+- canonical route/slug;
+- representative latitude and longitude;
+- parent or administrative relationship where relevant;
+- editorial significance/category where useful;
+- map coverage state;
+- publication state.
+
+The registry may include planned destinations that do not yet have a published landing page. Only published, indexable destinations may appear as clickable links on public pages.
+
+This registry is for the landing-page network. It does not replace or modify the map database.
+
+### 5.2 Relationship generation
+
+Generate nearby/related links in a build-time or explicit content-generation step:
+- calculate straight-line distances from verified coordinates;
+- consider geographic proximity;
+- consider destination type and significance;
+- consider meaningful historical, cultural, landscape, or visitor relationships;
+- select a small, useful set of destinations for each page;
+- preserve deterministic ordering and output;
+- write the resulting relationships to version-controlled JSON or an equivalent static project artifact.
+
+The page request should read already prepared relationships. It must not perform geospatial calculations or database discovery at runtime.
+
+### 5.3 Manual editorial controls
+
+Automatic selection must support manual overrides:
+- explicitly include a relevant destination;
+- explicitly exclude an unsuitable or misleading relationship;
+- optionally pin the order of selected links;
+- prevent duplicates and self-links.
+
+Manual choices must survive regeneration. Keep geographic hierarchy (for example, a landmark belonging to a city) distinct from simple proximity. Do not assume that the nearest place is automatically the most relevant.
+
+### 5.4 Bidirectional relationships and new pages
+
+Where editorially appropriate, relationships should be reciprocal. When a new destination is published, regenerate the relationship network so existing pages can link to it as well as the new page linking to existing destinations.
+
+A newly published page must not silently overwrite editorial exclusions or manual selections. Regeneration should be repeatable and deterministic.
 
 ## 6. Localization requirements
 
-Every city page must have a complete localized version in all seven supported languages:
+Every published destination page must have a complete version in all seven supported languages:
 - cs — Czech
 - de — German
 - en — English
@@ -118,19 +257,24 @@ Every city page must have a complete localized version in all seven supported la
 - it — Italian
 - nl — Dutch
 
-For every language, localize:
-- SEO title;
-- meta description;
-- H1 and visible hook;
-- product-support sentence;
+Localize:
+- SEO title and meta description;
+- H1 and editorial headline;
+- complete introductory text;
+- map support sentence for the applicable coverage state;
 - CTA;
+- nearby/related section heading and link labels where needed;
 - Open Graph title and description;
 - structured-data description where applicable;
 - accessible labels and image alt text where applicable.
 
-Localization is editorial, not mechanical translation. Preserve factual accuracy, local naming conventions, natural phrasing, and the intended emotional effect.
+Localization is editorial, not mechanical translation. Preserve factual accuracy, local naming conventions, natural phrasing, and the intended emotional effect. A good translation should read as if it had been written for that language.
+
+Do not publish empty or machine-placeholder language variants as if they were complete.
 
 ## 7. SEO and technical requirements
+
+The existing technical SEO requirements remain in force:
 
 - Each language version must have its own stable, indexable URL.
 - Each page must declare the correct HTML lang attribute.
@@ -138,69 +282,122 @@ Localization is editorial, not mechanical translation. Preserve factual accuracy
 - Add reciprocal hreflang links for all available language versions, including an appropriate x-default where the routing strategy supports it.
 - Localize title, meta description, Open Graph metadata, and structured data.
 - Use appropriate destination structured data (normally City / Place where supported by verified facts).
-- Include the page in the XML sitemap only when it is live and returns a successful indexable response.
-- The primary CTA must link to the Europe Explorer application with a validated deep link that sets the correct country, destination coordinates, zoom level, and interface language.
-- The application deep-link parameters are `view=map`, `country`, `lat`, `lon`, `zoom`, and `lang`. The app validates supported countries and coordinates and clamps zoom to its supported range.
-- **Map framing standard:** do not default to a whole-city overview. Choose a meaningful visitor-facing focal point (normally the historic centre or principal landmark) and frame the map so visitors can immediately recognize the key place while also seeing nearby streets and secondary highlights. Avoid both extremes: a city-wide view that makes visitors hunt for the attractions, and a close-up that shows only one square or monument.
-- Use zoom **17** as the current reference baseline for the České Budějovice-style historic-centre view. This is a starting point, not a universal fixed zoom: choose the nearest suitable level for each destination based on its street layout, landmark spacing, and the amount of surrounding context needed. Always verify the actual rendered view in the app.
-- The app must preserve the deep-link centre and zoom after initial load. Later component updates must not reset the map to a generic city or country overview.
+- Include a page in the XML sitemap only when it is live and returns a successful indexable response.
+- Preserve the existing route convention: `/{lang}/places/{country-slug}/{destination-slug}`, unless a separate routing decision is explicitly approved.
+- Keep redirects from legacy routes correct and avoid duplicate indexable URLs.
 
-The reference URL pattern is `/{lang}/places/{country-slug}/{city-slug}` (for example, `/cs/places/czechia/ceske-budejovice`). Use the same pattern consistently for future destinations. The legacy unlocalized České Budějovice URL redirects to the Czech version.
+### Existing map deep-link contract — preserve unchanged
 
-## 8. Visual and UX requirements
+The primary CTA must link to the Europe Explorer application with a validated deep link that sets the correct country, destination coordinates, zoom level, and interface language.
 
-- The landing page must look like a native Europe Explorer experience, not a disconnected microsite.
-- Reuse the app's brand system rather than introducing a separate visual language.
-- Keep the page focused and lightweight: destination identity, hook, one short product explanation, one primary CTA.
-- Use a destination-relevant hero image only when its source and usage rights are suitable.
-- The primary CTA must be visually prominent and must open the destination-focused interactive map.
+The existing application deep-link parameters are:
+- `view=map`
+- `country`
+- `lat`
+- `lon`
+- `zoom`
+- `lang`
 
-### Mandatory mobile-first CTA placement
+The app validates supported countries and coordinates and clamps zoom to its supported range. **This contract is documented here to preserve compatibility; it is not an invitation to change the map application or its deep-link implementation.**
 
-- Place the single primary CTA **immediately below the introductory hook**, inside the hero section.
-- On mobile, visitors must encounter the button directly after reading the hook, without having to scroll into the next section.
-- The product-support sentence and any following content come after this first CTA.
-- Never hide the primary CTA below the hero section or defer it to a lower content block on mobile.
-- Use exactly one primary CTA; do not repeat it as a duplicate button farther down the page.
-- Keep the CTA as a real, accessible link to the validated destination-specific map deep link, with a touch-friendly target.
-- Use responsive spacing and sizing. The desktop composition may remain more spacious, but preserve the content hierarchy: hook → primary CTA → product-support sentence.
-- Check the mobile layout explicitly. The H1, complete hook, and CTA should form one continuous opening block. If the CTA falls below the initial mobile view because of excessive spacing or hero height, adjust the layout and spacing.
+### Map framing guidance for landing-page links
 
-This rule is mandatory for every new city landing page and every future revision of an existing one.
-- The initial map view should show the destination's most useful visitor-facing area, with enough surrounding streets and nearby highlights to provide orientation.
-- Do not add postal-code lists, internal-area maps, database metadata, or large attraction catalogues.
+- Do not default to a whole-country or unhelpful whole-city overview.
+- Choose a meaningful visitor-facing focal point, normally the historic centre or principal landmark.
+- Frame the map so visitors can recognize the key place while retaining nearby streets and useful context.
+- Avoid both extremes: a city-wide view that makes visitors hunt for attractions and a close-up that shows only one square or monument.
+- Use zoom **17** as the existing České Budějovice reference baseline, not a universal fixed zoom.
+- Choose and verify suitable coordinates and zoom for each destination.
+- The current map app must continue to preserve its intended deep-link centre and zoom. Do not alter its state handling as part of landing-page work.
 
-## 9. Editorial quality checklist
+## 8. Responsive visual and UX requirements
 
-Before publishing a city page, verify:
+The landing page must feel like a native Europe Explorer experience on both desktop and mobile.
 
-- [ ] The hook contains at least one distinctive, reliable, city-specific fact.
-- [ ] The most important visitor-facing highlights are prioritized over arbitrary database order.
-- [ ] No postal codes or internal data structures are visible.
-- [ ] The hook, support sentence, and CTA each have a distinct purpose and do not repeat one another.
-- [ ] The product-support sentence explains what Europe Explorer offers beyond a generic map.
-- [ ] The CTA leads to the correct city and language in the actual application.
-- [ ] The map opens at a useful visitor-facing focal point, not a whole-city overview or an excessively tight single-landmark crop.
-- [ ] The map keeps its intended centre and zoom after the app finishes loading and subsequent UI updates occur.
-- [ ] The chosen zoom is checked visually on mobile and desktop; zoom 17 is the České Budějovice reference baseline, not an automatic value for every city.
-- [ ] All seven localized versions are complete and naturally written.
-- [ ] Metadata, canonical URLs, hreflang, structured data, and sitemap entries are correct.
-- [ ] The page visually matches Europe Explorer.
+### 8.1 Desktop
 
-## 10. Reference implementation: České Budějovice
+- Use the shared page frame and consistent navigation.
+- Give the editorial introduction comfortable line length and clear visual hierarchy.
+- Use whitespace to distinguish the destination introduction, map CTA, and nearby destinations.
+- Nearby destinations may use a compact multi-column layout or grid when that improves scanning.
+- Avoid oversized content blocks, excessive card decoration, or a layout that resembles a long article.
 
-České Budějovice is the first city-page implementation and should be used to validate this standard. Its public page should be reduced to the structure in section 3. The existing long attraction-card listing is not the target experience.
+### 8.2 Mobile
 
-The internal postal-area records may continue to power map discoveries behind the scenes. They must remain invisible as a concept in the city landing-page experience.
+- Use a single-column reading flow.
+- Keep the H1, editorial headline, full introductory text, map support sentence, and primary CTA together as one clear opening sequence.
+- Place the CTA immediately after the map support sentence; do not make visitors scroll past unrelated content to find it.
+- Do not shorten or hide the editorial text on mobile merely to fit the screen. Reflow it naturally.
+- Present nearby destinations as a readable single-column list or a compact responsive layout.
+- Ensure touch targets, text contrast, spacing, and navigation remain accessible.
+- The shared header and footer must work on narrow screens without horizontal overflow.
 
+### 8.3 Shared visual language
 
-## 11. Implemented reference baseline
+- Reuse the Europe Explorer dark/navy and amber identity and existing design conventions.
+- Maintain consistent header, menu, typography, buttons, and footer across destination pages.
+- Use destination imagery only when it genuinely improves the page and the source and usage rights are suitable.
+- Do not introduce a separate visual identity for the Bruchsal pilot or any later destination.
 
-The first reference implementation is available in all seven languages at `/{lang}/places/czechia/ceske-budejovice`. It uses the Europe Explorer dark/navy and amber visual identity, localized metadata and page copy, language switching, canonical and reciprocal hreflang links, City structured data, and a CTA deep link centered on the historic city centre. The old unlocalized route redirects to the Czech page. All seven URLs are included in the XML sitemap.
+## 9. Editorial quality and verification
 
+Every destination must have an original editorial identity. Do not mass-produce pages by replacing only the city name in a generic paragraph.
 
-## 12. Map framing reference: České Budějovice
+Before publication, verify:
+- the destination name, type, location, and coordinates;
+- the historical, cultural, architectural, geographical, and other claims in the text;
+- the relevance and factual accuracy of the editorial headline;
+- the map coverage state and support sentence;
+- the CTA's existing map deep link and the actual destination framing;
+- every nearby/related destination link and every displayed distance;
+- all seven localized versions;
+- metadata, canonical URLs, hreflang, structured data, and sitemap entries;
+- desktop and mobile layout;
+- shared header, menu, language switcher, and footer;
+- absence of postal codes, internal IDs, database details, and unapproved map changes.
 
-The approved reference framing is the historic centre around Samson Fountain and Přemysl Otakar II Square, at approximately **48.97456, 14.47428**, with **zoom 17**. The intended composition includes the square and fountain as the immediate focal point, while retaining nearby streets and surrounding historic-centre landmarks such as the Black Tower in the broader visible context where the viewport permits.
+## 10. Bruchsal — first editorial and UX pilot
 
-This is the visual standard to follow for future city landing pages: **landmark-centred, neighbourhood-aware**. Visitors should understand where to begin exploring without needing prior knowledge of the city. For each new destination, select and verify its own focal coordinates and zoom rather than blindly copying České Budějovice coordinates or assuming zoom 17 fits every city.
+Bruchsal should be created as the first page built to this updated standard and used as the practical reference for future destination pages.
+
+The goal is to refine the actual page until its editorial quality, layout, responsive behavior, shared frame, map handoff, and nearby-destination navigation are approved. Then use the finished Bruchsal page as the implementation reference for subsequent destinations.
+
+The Bruchsal pilot should validate:
+1. the shared page frame (header, menu, language switcher, footer, and Ko-fi link);
+2. the destination-specific content structure;
+3. the approved Bruchsal editorial headline and introductory text;
+4. the coverage-aware map support sentence and one primary CTA;
+5. the nearby/related destination section, with verified links and distances;
+6. all seven localized versions;
+7. desktop and mobile presentation;
+8. the existing map deep link without changing the map application.
+
+The pilot is a landing-page implementation exercise only. It must not be used as a reason to modify the map layer.
+
+## 11. Existing implementation references
+
+The existing České Budějovice and Brno pages are technical references for the current route structure, server-rendered HTML approach, localized metadata, canonical and hreflang handling, structured data, language switching, and map deep links.
+
+They are not the editorial or layout target for the new standard. Their current short generic copy and any older page-specific content structure should be evaluated against this document when those pages are later revised.
+
+Preserve working technical behavior unless a separate change is explicitly approved.
+
+## 12. Publication checklist
+
+- [ ] The page uses the shared Europe Explorer landing-page frame.
+- [ ] The destination has a clear H1 and an original, distinctive editorial headline.
+- [ ] The introductory text reaches the Bruchsal quality benchmark: engaging, factual, specific, and compact.
+- [ ] The page is not a long article, attraction catalogue, or database dump.
+- [ ] The map support sentence accurately reflects actual map coverage.
+- [ ] Exactly one primary map CTA is present and follows the map support sentence.
+- [ ] The CTA uses the existing validated map deep link; no map implementation was changed.
+- [ ] Nearby and related destinations are a curated mix of relevant towns and significant places.
+- [ ] All links point to published landing pages; displayed distances are verified and approximate where appropriate.
+- [ ] Relationships are precomputed, deterministic, and stored as static project data.
+- [ ] Manual include/exclude/order overrides survive regeneration.
+- [ ] All seven language versions are complete and naturally written.
+- [ ] Canonical, hreflang, metadata, structured data, redirects, and sitemap are correct.
+- [ ] Desktop and mobile layouts are checked.
+- [ ] Shared navigation and footer are consistent.
+- [ ] No postal codes, internal identifiers, or internal data structures appear in public copy.
+- [ ] The interactive map, its data, and its behavior remain untouched.
