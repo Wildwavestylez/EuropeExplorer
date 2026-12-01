@@ -19,11 +19,12 @@ test("Haversine returns plausible distance and zero for same point", () => {
 test("production includes only verified published pages", () => {
   const items = [
     destination("live"),
+    destination("live2", { coordinates: { lat: 50.1, lon: 14 } }),
     destination("source", { publication_status: "source_implemented", deployment_verified: false }),
     destination("unverified", { deployment_verified: false })
   ];
   const out = buildRelations(registry(items), rules, { destinations: {} });
-  assert.deepEqual(Object.keys(out.relations), ["live"]);
+  assert.deepEqual(Object.keys(out.relations).sort(), ["live", "live2"]);
 });
 
 test("preview can include source-implemented records but remains separate mode", () => {
