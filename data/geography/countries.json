@@ -1,0 +1,51 @@
+{
+  "registry_version": 1,
+  "purpose": "Country-level editorial landing pages available from the Europe Explorer welcome-page area picker. This catalogue is separate from postal-area map coverage.",
+  "updated_at": "2026-12-01",
+  "supported_languages": [
+    "cs",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "nl"
+  ],
+  "countries": [
+    {
+      "country_code": "CZ",
+      "route": "/places/czechia",
+      "source_file": "functions/[lang]/places/czechia.js",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Česká republika",
+        "de": "Tschechien",
+        "en": "Czechia",
+        "es": "Chequia",
+        "fr": "Tchéquie",
+        "it": "Cechia",
+        "nl": "Tsjechië"
+      },
+      "localized_descriptions": {
+        "cs": "Historické země, regiony a místa k objevování",
+        "de": "Historische Länder, Regionen und sehenswerte Orte",
+        "en": "Historic lands, regions and places to discover",
+        "es": "Tierras históricas, regiones y lugares por descubrir",
+        "fr": "Terres historiques, régions et lieux à découvrir",
+        "it": "Terre storiche, regioni e luoghi da scoprire",
+        "nl": "Historische gebieden, regio’s en plekken om te ontdekken"
+      }
+    }
+  ]
+}
