@@ -71,3 +71,29 @@ Manual override format (optional `include` and `exclude` only):
 ```
 
 The generator validates override IDs and fails closed if radius or link limits are not configured. It does not modify page functions, map data, sitemap, or runtime behavior.
+
+
+## Regional hub registry
+
+Regional landing pages have a separate source registry:
+
+- `regions.json` — curated regional records and explicit links to destination IDs.
+- `regions.schema.json` — JSON Schema for validating regional records.
+
+Keep this registry separate from `registry.json`: a region is a navigational/editorial layer, not automatically a destination or a map feature. Region membership is explicit and may overlap. A destination can belong to more than one geographic, tourism, cultural, or administrative region; do not force all memberships into the destination registry's single `parent_id`.
+
+### Region record rules
+
+1. Give each region a stable ID and classify it as `administrative`, `geographic`, `tourism`, `cultural`, or `natural`.
+2. Use `country_codes` for the countries covered. Cross-border regions may list more than one country.
+3. Maintain explicit `destination_ids` and `child_region_ids`; validate every referenced ID against the appropriate registry before publishing.
+4. Keep lifecycle and publication state separate. Seed records are candidates, not published pages. Do not invent routes, source files, supported locales, or deployment verification.
+5. Use `map_scope` only as a declared scope for a future map integration. A country code is a coarse filter, not a precise regional boundary. Do not present a whole-country map as if it were clipped to a region.
+6. Administrative and tourism/geographic regions are different concepts. For example, Provence must not be described as identical to the administrative region Provence-Alpes-Côte d'Azur.
+7. Do not derive region membership solely from distance. Use researched boundaries for administrative regions and deliberate editorial membership for tourism/geographic regions.
+
+### Current regional pilot
+
+The initial registry seeds four unpublished candidate records: Západní Čechy, Jižní Čechy, Bavorsko, and Provence. The two Czech examples reuse existing destination IDs where they are available. The Bavaria and Provence records are planning seeds without destination membership or page implementation.
+
+This is a data-model foundation only. It does not create public routes, alter destination relationships, change the interactive map, or add regions to the sitemap. Those steps require separate implementation and validation.
