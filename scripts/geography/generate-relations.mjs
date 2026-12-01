@@ -108,10 +108,19 @@ export function buildRelations(registry, rules, overrides, { preview = false } =
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const preview = process.argv.includes("--preview");
+  const pilotArg = process.argv.find((arg) => arg.startsWith("--pilot="));
+  if (preview && pilotArg) throw new Error("Use either --preview or --pilot, not both.");
   const registry = readJson("data/geography/registry.json");
   const rules = readJson("data/geography/rules.json");
   const overrides = readJson("data/geography/overrides.json");
-  const output = buildRelations(registry, rules, overrides, { preview });
+  const output = buildRelations(registry, rules, overrides, { preview: preview || Boolean(pilotArg) });
+  if (pilotArg) {
+    const pilotId = pilotArg.slice("--pilot=".length);
+    if (!output.relations[pilotId]) throw new Error(`Pilot source is not eligible or has no relationships: ${pilotId}`);
+    output.relations = { [pilotId]: output.relations[pilotId] };
+    output.destination_count = 1;
+    output.generation_mode = "pilot_source_implemented";
+  }
   const target = preview ? "data/geography/relations.preview.json" : "data/geography/relations.json";
   writeJson(target, output);
   console.log(`Generated ${target}: ${output.destination_count} source destinations (${output.generation_mode}).`);
