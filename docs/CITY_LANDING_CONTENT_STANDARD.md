@@ -138,6 +138,21 @@ The welcome-page **Choose an area** action is the entry into country discovery. 
 
 The country page is the next level after selection. It should provide links to its implemented regional pages and destination pages, so the picker does not need to duplicate the full regional hierarchy inside a second navigation system.
 
+
+### 3.7 Country guide implementation and onward navigation
+
+Country guides are public SSR editorial pages, not map-country filters or empty regional directories. Every country guide must provide a researched, original country introduction; explain the country's major geographic and cultural contrasts; link to the established map using the existing `view=map`, ISO country code, focal coordinates, zoom and locale parameters; and offer useful onward discovery.
+
+- Use the shared country-guide renderer at `functions/_lib/country-guide-renderer.js` and localized editorial data in `functions/_data/country-guides.js` for the country routes that use this implementation.
+- Each route must exist as `functions/[lang]/places/{country}.js` and return a server-rendered HTML response for all seven supported locales.
+- Add a country to `data/geography/countries.json` only after its route and all supported localized content exist. The picker reads this catalogue; it does not infer pages from destination records or map coverage.
+- Country pages may link only to destination or regional routes that have real source implementations. Never construct a URL merely because a city or region is mentioned in editorial copy.
+- Where a place is useful to introduce but does not yet have its own landing page, it may appear as a non-clickable editorial card. It must not be styled or presented as a link.
+- Do not claim production deployment or indexing from a source commit or successful CI run. Keep `deployment_verified` false until the public route has been independently checked.
+- Keep country map coverage wording factual. A country guide's existence does not establish that the map contains complete or comprehensive POI coverage for that country.
+
+Country guide tests must validate the catalogue schema, unique country codes/routes, seven-locale coverage, SSR route sources, and the existence of every destination route linked by a country guide.
+
 ## 4. Required destination page structure
 
 Use this content order for every destination. Adapt spacing and layout responsively without changing the logical hierarchy.
