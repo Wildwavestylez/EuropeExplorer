@@ -121,11 +121,13 @@ export function buildRelations(registry, rules, overrides, { preview = false } =
   };
 }
 
-const preview = process.argv.includes("--preview");
-const registry = readJson("data/geography/registry.json");
-const rules = readJson("data/geography/rules.json");
-const overrides = readJson("data/geography/overrides.json");
-const output = buildRelations(registry, rules, overrides, { preview });
-const target = preview ? "data/geography/relations.preview.json" : "data/geography/relations.json";
-writeJson(target, output);
-console.log(`Generated ${target}: ${output.destination_count} source destinations (${output.generation_mode}).`);
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const preview = process.argv.includes("--preview");
+  const registry = readJson("data/geography/registry.json");
+  const rules = readJson("data/geography/rules.json");
+  const overrides = readJson("data/geography/overrides.json");
+  const output = buildRelations(registry, rules, overrides, { preview });
+  const target = preview ? "data/geography/relations.preview.json" : "data/geography/relations.json";
+  writeJson(target, output);
+  console.log(`Generated ${target}: ${output.destination_count} source destinations (${output.generation_mode}).`);
+}
