@@ -24,7 +24,7 @@ test("country guide records have unique codes and real source routes", () => {
   for (const country of countries.countries) {
     assert.ok(country.record_status === "active" || country.record_status === "paused" || country.record_status === "archived");
     assert.ok(country.source_file.endsWith(".js"), `Invalid source file for ${country.country_code}`);
-    const source = readFileSync(new URL("../../" + country.source_file.replace(/^functions\//, "../functions/"), import.meta.url), "utf8");
+    const source = readFileSync(new URL("../../" + country.source_file, import.meta.url), "utf8");
     assert.ok(source.includes("export async function onRequestGet"), `Missing SSR route handler for ${country.country_code}`);
     for (const language of country.supported_languages) {
       assert.ok(country.localized_names[language], `Missing ${language} name for ${country.country_code}`);
