@@ -3,7 +3,7 @@ import regionRegistry from '../../../../data/geography/regions.json' assert { ty
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/holasovice'
 const NAME = 'Holašovice'
-const CENTER = { lat: '48.969506', lon: '14.272214', zoom: '17' }
+const CENTER = { lat: '48.9696389', lon: '14.2726111', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const REGION = {
   cs: 'Jižní Čechy', de: 'Südböhmen', en: 'South Bohemia',
