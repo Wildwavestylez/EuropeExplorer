@@ -20,13 +20,13 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon }) {
   const count = (pattern) => (html.match(pattern) || []).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
-  requireMatch(/<title>[^<]+<\\/title>/, 'non-empty SEO title')
+  requireMatch(/<title>[^<]+<\/title>/, 'non-empty SEO title')
   requireMatch(/<meta name=["']description["'] content=["'][^"']+["']/, 'non-empty meta description')
   if (!html.includes('https://europe-explorer.org/' + locale + slug)) failures.push('localized canonical URL')
   if (!html.includes('hreflang="x-default"')) failures.push('x-default alternate')
   requireMatch(/<meta property=["']og:title["']/, 'Open Graph title')
   requireMatch(/<meta property=["']og:description["']/, 'Open Graph description')
-  if (count(/<h1(?:\\s|>)/g) !== 1) failures.push('exactly one H1')
+  if (count(/<h1(?:\s|>)/g) !== 1) failures.push('exactly one H1')
   requireMatch(/<section class=["']hero["']/, 'shared hero section')
   requireMatch(/class=["'][^"']*map-support[^"']*["']/, 'map support sentence')
   requireMatch(/<a class=["']cta["'][^>]+href=["'][^"']*view=map[^"']*["']/, 'one primary map CTA with existing deep link')
@@ -36,8 +36,8 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon }) {
   requireMatch(/<section class=["']story["']/, 'editorial story section')
   requireMatch(/"@type":"BreadcrumbList"/, 'breadcrumb structured data')
   requireMatch(/"@type":"City"/, 'destination structured data')
-  requireMatch(new RegExp('lat=' + lat.replace('.', '\\\\.') + '(?:&amp;|&)'), 'destination-specific map latitude')
-  requireMatch(new RegExp('lon=' + lon.replace('.', '\\\\.') + '(?:&amp;|&)'), 'destination-specific map longitude')
+  if (!html.includes('lat=' + lat + '&')) failures.push('destination-specific map latitude')
+  if (!html.includes('lon=' + lon + '&')) failures.push('destination-specific map longitude')
 
   const supportIndex = html.indexOf('map-support')
   const ctaIndex = html.indexOf('class="cta"')
