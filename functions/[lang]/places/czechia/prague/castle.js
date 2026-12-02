@@ -2,7 +2,7 @@ import { pragueBreadcrumb, pragueBreadcrumbSchema, pragueRelated } from '../../.
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/prague/castle'
-const NAME = 'Pražský hrad'
+const NAME = { cs: 'Pražský hrad', de: 'Prager Burg', en: 'Prague Castle', es: 'Castillo de Praga', fr: 'Château de Prague', it: 'Castello di Praga', nl: 'Praagse Burcht' }
 const CENTER = { lat: '50.0909', lon: '14.4005', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
@@ -134,7 +134,7 @@ export async function onRequestGet({ params }) {
   const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\n')
   const languageLinks = SUPPORTED.map(code => '<a href="/' + code + SLUG + '" hreflang="' + code + '" lang="' + code + '"' + (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>').join('')
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'TouristAttraction', name: NAME, alternateName: ['Prague Castle', 'Prager Burg', 'Castillo de Praga', 'Château de Prague', 'Castello di Praga', 'Praagse Burcht'], containedInPlace: { '@type': 'City', name: 'Prague' }, description: t.description, url: canonical, geo: { '@type': 'GeoCoordinates', latitude: CENTER.lat, longitude: CENTER.lon } }
+    { '@context': 'https://schema.org', '@type': 'TouristAttraction', name: NAME[lang], alternateName: ['Prague Castle', 'Prager Burg', 'Castillo de Praga', 'Château de Prague', 'Castello di Praga', 'Praagse Burcht'], containedInPlace: { '@type': 'City', name: 'Prague' }, description: t.description, url: canonical, geo: { '@type': 'GeoCoordinates', latitude: CENTER.lat, longitude: CENTER.lon } }
   ]
   const html = `<!doctype html>
 <html lang="${lang}">
@@ -164,7 +164,7 @@ ${pragueBreadcrumbSchema(lang)}
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
 <main>
 <section class="hero"><div class="crumb">${pragueBreadcrumb(lang)}</div><div class="hero-grid">
-<div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>${escapeHtml(NAME)}</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
+<div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>${escapeHtml(NAME[lang])}</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
 <figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="671" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
