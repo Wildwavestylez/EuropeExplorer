@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 39,
+  "destination_count": 40,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -3727,6 +3727,14 @@ export default {
     "cz-kutna-hora": {
       "cs": [
         {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Václavské náměstí",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 62
+        },
+        {
           "id": "cz-prague-old-town",
           "name": "Staroměstské náměstí",
           "route": "/places/czechia/prague/old-town-square",
@@ -3781,17 +3789,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 108
         }
       ],
       "de": [
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenzelsplatz",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 62
+        },
         {
           "id": "cz-prague-old-town",
           "name": "Altstädter Ring",
@@ -3847,17 +3855,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 108
         }
       ],
       "en": [
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslas Square",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 62
+        },
         {
           "id": "cz-prague-old-town",
           "name": "Old Town Square",
@@ -3913,17 +3921,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 108
         }
       ],
       "es": [
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Plaza de Wenceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 62
+        },
         {
           "id": "cz-prague-old-town",
           "name": "Plaza de la Ciudad Vieja",
@@ -3979,17 +3987,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 108
         }
       ],
       "fr": [
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Place Venceslas",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 62
+        },
         {
           "id": "cz-prague-old-town",
           "name": "Place de la Vieille-Ville",
@@ -4045,17 +4053,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 108
         }
       ],
       "it": [
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Piazza San Venceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 62
+        },
         {
           "id": "cz-prague-old-town",
           "name": "Piazza della Città Vecchia",
@@ -4111,17 +4119,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 108
         }
       ],
       "nl": [
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslausplein",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 62
+        },
         {
           "id": "cz-prague-old-town",
           "name": "Oudestadsplein",
@@ -4177,14 +4185,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 108
         }
       ]
     },
@@ -5599,6 +5599,14 @@ export default {
           "distance_km": 1
         },
         {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Václavské náměstí",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -5637,14 +5645,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "de": [
@@ -5665,6 +5665,14 @@ export default {
           "distance_km": 1
         },
         {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenzelsplatz",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -5703,14 +5711,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "en": [
@@ -5731,6 +5731,14 @@ export default {
           "distance_km": 1
         },
         {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslas Square",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -5769,14 +5777,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "es": [
@@ -5797,6 +5797,14 @@ export default {
           "distance_km": 1
         },
         {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Plaza de Wenceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -5835,14 +5843,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "fr": [
@@ -5863,6 +5863,14 @@ export default {
           "distance_km": 1
         },
         {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Place Venceslas",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -5901,14 +5909,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "it": [
@@ -5929,6 +5929,14 @@ export default {
           "distance_km": 1
         },
         {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Piazza San Venceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -5967,14 +5975,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "nl": [
@@ -5995,6 +5995,14 @@ export default {
           "distance_km": 1
         },
         {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslausplein",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -6033,14 +6041,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ]
     },
@@ -6055,6 +6055,14 @@ export default {
           "distance_km": 1
         },
         {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Václavské náměstí",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
@@ -6101,14 +6109,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 88
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "de": [
@@ -6116,6 +6116,14 @@ export default {
           "id": "cz-prague-old-town",
           "name": "Altstädter Ring",
           "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenzelsplatz",
+          "route": "/places/czechia/prague/wenceslas-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6167,14 +6175,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 88
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "en": [
@@ -6182,6 +6182,14 @@ export default {
           "id": "cz-prague-old-town",
           "name": "Old Town Square",
           "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslas Square",
+          "route": "/places/czechia/prague/wenceslas-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6233,14 +6241,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 88
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "es": [
@@ -6248,6 +6248,14 @@ export default {
           "id": "cz-prague-old-town",
           "name": "Plaza de la Ciudad Vieja",
           "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Plaza de Wenceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6299,14 +6307,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 88
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "fr": [
@@ -6314,6 +6314,14 @@ export default {
           "id": "cz-prague-old-town",
           "name": "Place de la Vieille-Ville",
           "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Place Venceslas",
+          "route": "/places/czechia/prague/wenceslas-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6365,14 +6373,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 88
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "it": [
@@ -6380,6 +6380,14 @@ export default {
           "id": "cz-prague-old-town",
           "name": "Piazza della Città Vecchia",
           "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Piazza San Venceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6431,14 +6439,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 88
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "nl": [
@@ -6446,6 +6446,14 @@ export default {
           "id": "cz-prague-old-town",
           "name": "Oudestadsplein",
           "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslausplein",
+          "route": "/places/czechia/prague/wenceslas-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6497,14 +6505,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 88
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ]
     },
@@ -6519,6 +6519,14 @@ export default {
           "distance_km": 1
         },
         {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Václavské náměstí",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
@@ -6565,14 +6573,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "de": [
@@ -6580,6 +6580,14 @@ export default {
           "id": "cz-prague-national-theatre",
           "name": "Nationaltheater Prag",
           "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenzelsplatz",
+          "route": "/places/czechia/prague/wenceslas-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6631,14 +6639,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "en": [
@@ -6646,6 +6646,14 @@ export default {
           "id": "cz-prague-national-theatre",
           "name": "National Theatre",
           "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslas Square",
+          "route": "/places/czechia/prague/wenceslas-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6697,14 +6705,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "es": [
@@ -6712,6 +6712,14 @@ export default {
           "id": "cz-prague-national-theatre",
           "name": "Teatro Nacional",
           "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Plaza de Wenceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6763,14 +6771,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "fr": [
@@ -6778,6 +6778,14 @@ export default {
           "id": "cz-prague-national-theatre",
           "name": "Théâtre national",
           "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Place Venceslas",
+          "route": "/places/czechia/prague/wenceslas-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6829,14 +6837,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "it": [
@@ -6844,6 +6844,14 @@ export default {
           "id": "cz-prague-national-theatre",
           "name": "Teatro Nazionale",
           "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Piazza San Venceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6895,14 +6903,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "nl": [
@@ -6910,6 +6910,14 @@ export default {
           "id": "cz-prague-national-theatre",
           "name": "Nationaal Theater",
           "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslausplein",
+          "route": "/places/czechia/prague/wenceslas-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6961,14 +6969,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ]
     },
@@ -7927,6 +7927,14 @@ export default {
           "distance_km": 70
         },
         {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Václavské náměstí",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 70
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -7957,14 +7965,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 122
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "de": [
@@ -7993,6 +7993,14 @@ export default {
           "distance_km": 70
         },
         {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenzelsplatz",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 70
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -8023,14 +8031,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 122
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "en": [
@@ -8059,6 +8059,14 @@ export default {
           "distance_km": 70
         },
         {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslas Square",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 70
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -8089,14 +8097,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 122
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "es": [
@@ -8125,6 +8125,14 @@ export default {
           "distance_km": 70
         },
         {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Plaza de Wenceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 70
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -8155,14 +8163,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 122
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "fr": [
@@ -8191,6 +8191,14 @@ export default {
           "distance_km": 70
         },
         {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Place Venceslas",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 70
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -8221,14 +8229,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 122
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "it": [
@@ -8257,67 +8257,9 @@ export default {
           "distance_km": 70
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 95
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 112
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 118
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
-        }
-      ],
-      "nl": [
-        {
-          "id": "cz-prague-castle",
-          "name": "Praagse Burcht",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 68
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Oudestadsplein",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 69
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
+          "id": "cz-prague-wenceslas-square",
+          "name": "Piazza San Venceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 70
@@ -8353,14 +8295,72 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 122
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-prague-castle",
+          "name": "Praagse Burcht",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 68
         },
         {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
+          "id": "cz-prague-old-town",
+          "name": "Oudestadsplein",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 69
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaal Theater",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslausplein",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 135
+          "distance_km": 95
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 112
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 118
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 122
         }
       ]
     },
@@ -18105,6 +18105,470 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
+        }
+      ]
+    },
+    "cz-prague-wenceslas-square": {
+      "cs": [
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staroměstské náměstí",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Národní divadlo",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 88
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-prague-old-town",
+          "name": "Altstädter Ring",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaltheater Prag",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Prager Burg",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 88
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-prague-old-town",
+          "name": "Old Town Square",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "National Theatre",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Prague Castle",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 88
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-prague-old-town",
+          "name": "Plaza de la Ciudad Vieja",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nacional",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Castillo de Praga",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 88
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-prague-old-town",
+          "name": "Place de la Vieille-Ville",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Théâtre national",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Château de Prague",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 88
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-prague-old-town",
+          "name": "Piazza della Città Vecchia",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nazionale",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Castello di Praga",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 88
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-prague-old-town",
+          "name": "Oudestadsplein",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaal Theater",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Praagse Burcht",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 88
         }
       ]
     }
