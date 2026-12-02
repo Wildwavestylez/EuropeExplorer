@@ -23,7 +23,7 @@ const LANGS = {
     cards: [
       [
         "Staroměstské náměstí",
-        "/places/czechia/prague/old-town"
+        "/places/czechia/prague/old-town-square"
       ],
       [
         "Pražský hrad",
@@ -51,7 +51,7 @@ const LANGS = {
     cards: [
       [
         "Altstädter Ring",
-        "/places/czechia/prague/old-town"
+        "/places/czechia/prague/old-town-square"
       ],
       [
         "Prager Burg",
@@ -79,7 +79,7 @@ const LANGS = {
     cards: [
       [
         "Old Town Square",
-        "/places/czechia/prague/old-town"
+        "/places/czechia/prague/old-town-square"
       ],
       [
         "Prague Castle",
@@ -107,7 +107,7 @@ const LANGS = {
     cards: [
       [
         "Plaza de la Ciudad Vieja",
-        "/places/czechia/prague/old-town"
+        "/places/czechia/prague/old-town-square"
       ],
       [
         "Castillo de Praga",
@@ -135,7 +135,7 @@ const LANGS = {
     cards: [
       [
         "Place de la Vieille-Ville",
-        "/places/czechia/prague/old-town"
+        "/places/czechia/prague/old-town-square"
       ],
       [
         "Château de Prague",
@@ -163,7 +163,7 @@ const LANGS = {
     cards: [
       [
         "Piazza della Città Vecchia",
-        "/places/czechia/prague/old-town"
+        "/places/czechia/prague/old-town-square"
       ],
       [
         "Castello di Praga",
@@ -191,7 +191,7 @@ const LANGS = {
     cards: [
       [
         "Oude binnenstad van Praag",
-        "/places/czechia/prague/old-town"
+        "/places/czechia/prague/old-town-square"
       ],
       [
         "Praagse burcht",
