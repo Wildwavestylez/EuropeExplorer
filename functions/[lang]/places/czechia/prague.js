@@ -10,14 +10,14 @@ const LANGS = {
   cs: {
     locale: "cs_CZ",
     title: "Praha – historické čtvrti, památky a příběhy hlavního města | Europe Explorer",
-    description: "Objevte Prahu: Staroměstské náměstí, Pražský hrad, Národní divadlo, Karlův most a Václavské náměstí. Pět průvodců vypráví příběhy české metropole.",
+    description: "Objevte Prahu: Staroměstské náměstí, Pražský hrad, Národní divadlo a Václavské náměstí. Čtyři průvodci otevírají příběhy české metropole.",
     eyebrow: "ČESKO · PRAHA",
     kicker: "Hlavní město s tisíciletou vrstvou příběhů",
     hook: "Praha je město, jehož panorama se skládá z věží, kopulí, mostů a střech, ale její skutečný příběh se odehrává v jednotlivých čtvrtích a památkách. Od středověkých uliček Starého Města přes rozsáhlý areál Pražského hradu až po Národní divadlo na břehu Vltavy se tu potkávají různé podoby českých dějin, architektury i kulturního života.",
     support: "Tato stránka slouží jako regionální rozcestník Prahy. Vyberte si některou z připravených destinací a pokračujte k jejímu vlastnímu příběhu i zajímavostem v okolí.",
     cta: "Prozkoumat Prahu na mapě",
     discoveryHeading: "Pražská místa, která stojí za objevování",
-    discoveryIntro: "Vyberte si z pěti samostatných průvodců po nejvýraznějších pražských místech.",
+    discoveryIntro: "Vyberte si ze čtyř samostatných průvodců po nejvýraznějších pražských místech.",
     back: "Zpět na Českou republiku",
     tag: "REGIONÁLNÍ PRŮVODCE",
     cards: [
@@ -34,10 +34,6 @@ const LANGS = {
         "/places/czechia/prague/national-theatre"
       ],
       [
-        "Karlův most",
-        "/places/czechia/prague/charles-bridge"
-      ],
-      [
         "Václavské náměstí",
         "/places/czechia/prague/wenceslas-square"
       ]
@@ -46,14 +42,14 @@ const LANGS = {
   de: {
     locale: "de_DE",
     title: "Prag – historische Viertel, Sehenswürdigkeiten und Geschichten der Hauptstadt | Europe Explorer",
-    description: "Entdecken Sie Prag: den Altstädter Ring, die Prager Burg, das Nationaltheater, die Karlsbrücke und den Wenzelsplatz. Fünf Reiseführer erzählen die Geschichte der tschechischen Hauptstadt.",
+    description: "Entdecken Sie Prag: den Altstädter Ring, die Prager Burg, das Nationaltheater und den Wenzelsplatz. Vier Reiseführer erzählen die Geschichte der tschechischen Hauptstadt.",
     eyebrow: "TSCHECHIEN · PRAG",
     kicker: "Eine Hauptstadt voller Geschichte aus tausend Jahren",
     hook: "Prags Panorama wird von Türmen, Kuppeln, Brücken und Dächern geprägt. Die eigentliche Geschichte der Stadt entfaltet sich jedoch in ihren Vierteln und Sehenswürdigkeiten. Von den mittelalterlichen Gassen der Altstadt über die weitläufige Prager Burg bis zum Nationaltheater an der Moldau begegnen sich hier unterschiedliche Kapitel tschechischer Geschichte, Architektur und Kultur.",
     support: "Diese Seite ist der regionale Einstieg zu Prag. Wählen Sie einen der vorhandenen Reiseführer und entdecken Sie seine eigene Geschichte sowie die Sehenswürdigkeiten der Umgebung.",
     cta: "Prag auf der Karte entdecken",
     discoveryHeading: "Sehenswerte Orte in Prag",
-    discoveryIntro: "Entdecken Sie fünf eigenständige Reiseführer zu den prägendsten Orten Prags.",
+    discoveryIntro: "Entdecken Sie vier eigenständige Reiseführer zu den prägendsten Orten Prags.",
     back: "Zurück zu Tschechien",
     tag: "REGIONALFÜHRER",
     cards: [
@@ -70,10 +66,6 @@ const LANGS = {
         "/places/czechia/prague/national-theatre"
       ],
       [
-        "Karlsbrücke",
-        "/places/czechia/prague/charles-bridge"
-      ],
-      [
         "Wenzelsplatz",
         "/places/czechia/prague/wenceslas-square"
       ]
@@ -82,14 +74,14 @@ const LANGS = {
   en: {
     locale: "en_US",
     title: "Prague – historic districts, landmarks and stories of the capital | Europe Explorer",
-    description: "Discover Prague through five dedicated guides to Old Town Square, Prague Castle, the National Theatre, Charles Bridge and Wenceslas Square.",
+    description: "Discover Prague through four dedicated guides to Old Town Square, Prague Castle, the National Theatre and Wenceslas Square.",
     eyebrow: "CZECHIA · PRAGUE",
     kicker: "A capital shaped by a thousand years of stories",
     hook: "Prague’s skyline is formed by towers, domes, bridges and rooftops, but the city’s deeper story unfolds in its individual districts and landmarks. From the medieval lanes of the Old Town to the vast Prague Castle complex and the National Theatre on the Vltava, different chapters of Czech history, architecture and cultural life meet here.",
     support: "This page is Prague’s regional directory. Choose one of the existing destination guides to explore its own story and the places around it.",
     cta: "Explore Prague on the map",
     discoveryHeading: "Places to discover in Prague",
-    discoveryIntro: "Choose from five dedicated guides to some of Prague’s most distinctive places.",
+    discoveryIntro: "Choose from four dedicated guides to some of Prague’s most distinctive places.",
     back: "Back to Czechia",
     tag: "REGIONAL GUIDE",
     cards: [
@@ -106,10 +98,6 @@ const LANGS = {
         "/places/czechia/prague/national-theatre"
       ],
       [
-        "Charles Bridge",
-        "/places/czechia/prague/charles-bridge"
-      ],
-      [
         "Wenceslas Square",
         "/places/czechia/prague/wenceslas-square"
       ]
@@ -118,14 +106,14 @@ const LANGS = {
   es: {
     locale: "es_ES",
     title: "Praga – barrios históricos, monumentos e historias de la capital | Europe Explorer",
-    description: "Descubre Praga a través de cinco guías dedicadas a la Plaza de la Ciudad Vieja, el Castillo, el Teatro Nacional, el Puente de Carlos y la Plaza de Wenceslao.",
+    description: "Descubre Praga a través de cuatro guías dedicadas a la Plaza de la Ciudad Vieja, el Castillo, el Teatro Nacional y la Plaza de Wenceslao.",
     eyebrow: "CHEQUIA · PRAGA",
     kicker: "Una capital marcada por mil años de historia",
     hook: "El perfil de Praga está formado por torres, cúpulas, puentes y tejados, pero la historia más profunda de la ciudad se descubre en sus barrios y monumentos. Desde las callejuelas medievales del casco antiguo hasta el extenso Castillo de Praga y el Teatro Nacional junto al Moldava, aquí se encuentran distintas etapas de la historia, la arquitectura y la vida cultural checas.",
     support: "Esta página es el directorio regional de Praga. Elige una de las guías de destinos disponibles y descubre su historia y los lugares de los alrededores.",
     cta: "Explorar Praga en el mapa",
     discoveryHeading: "Lugares de Praga por descubrir",
-    discoveryIntro: "Elige entre cinco guías dedicadas a algunos de los lugares más representativos de Praga.",
+    discoveryIntro: "Elige entre cuatro guías dedicadas a algunos de los lugares más representativos de Praga.",
     back: "Volver a Chequia",
     tag: "GUÍA REGIONAL",
     cards: [
@@ -142,10 +130,6 @@ const LANGS = {
         "/places/czechia/prague/national-theatre"
       ],
       [
-        "Puente de Carlos",
-        "/places/czechia/prague/charles-bridge"
-      ],
-      [
         "Plaza de Wenceslao",
         "/places/czechia/prague/wenceslas-square"
       ]
@@ -154,14 +138,14 @@ const LANGS = {
   fr: {
     locale: "fr_FR",
     title: "Prague – quartiers historiques, monuments et récits de la capitale | Europe Explorer",
-    description: "Découvrez Prague à travers cinq guides consacrés à la place de la Vieille-Ville, au château, au Théâtre national, au pont Charles et à la place Venceslas.",
+    description: "Découvrez Prague à travers quatre guides consacrés à la place de la Vieille-Ville, au château, au Théâtre national et à la place Venceslas.",
     eyebrow: "TCHÉQUIE · PRAGUE",
     kicker: "Une capitale façonnée par mille ans d’histoire",
     hook: "La silhouette de Prague se compose de tours, de coupoles, de ponts et de toits, mais l’histoire profonde de la ville se découvre dans ses quartiers et ses monuments. Des ruelles médiévales de la Vieille Ville au vaste château de Prague et au Théâtre national sur les rives de la Vltava, différentes pages de l’histoire, de l’architecture et de la vie culturelle tchèques se rencontrent.",
     support: "Cette page est le répertoire régional de Prague. Choisissez l’un des guides de destination existants pour découvrir son histoire et les lieux alentour.",
     cta: "Explorer Prague sur la carte",
     discoveryHeading: "Les lieux de Prague à découvrir",
-    discoveryIntro: "Choisissez parmi cinq guides consacrés aux lieux les plus emblématiques de Prague.",
+    discoveryIntro: "Choisissez parmi quatre guides consacrés aux lieux les plus emblématiques de Prague.",
     back: "Retour en Tchéquie",
     tag: "GUIDE RÉGIONAL",
     cards: [
@@ -178,10 +162,6 @@ const LANGS = {
         "/places/czechia/prague/national-theatre"
       ],
       [
-        "Pont Charles",
-        "/places/czechia/prague/charles-bridge"
-      ],
-      [
         "Place Venceslas",
         "/places/czechia/prague/wenceslas-square"
       ]
@@ -190,14 +170,14 @@ const LANGS = {
   it: {
     locale: "it_IT",
     title: "Praga – quartieri storici, monumenti e storie della capitale | Europe Explorer",
-    description: "Scopri Praga con cinque guide dedicate alla Piazza della Città Vecchia, al Castello, al Teatro Nazionale, al Ponte Carlo e a Piazza San Venceslao.",
+    description: "Scopri Praga con quattro guide dedicate alla Piazza della Città Vecchia, al Castello, al Teatro Nazionale e a Piazza San Venceslao.",
     eyebrow: "CECHIA · PRAGA",
     kicker: "Una capitale plasmata da mille anni di storia",
     hook: "Il profilo di Praga è formato da torri, cupole, ponti e tetti, ma la storia più profonda della città si svela nei suoi quartieri e monumenti. Dai vicoli medievali della Città Vecchia al vasto complesso del Castello di Praga e al Teatro Nazionale sulle rive della Moldava, qui si incontrano diversi capitoli della storia, dell’architettura e della vita culturale ceca.",
     support: "Questa pagina è il punto di accesso regionale a Praga. Scegli una delle guide dedicate alle destinazioni già disponibili e scopri la loro storia e i dintorni.",
     cta: "Esplora Praga sulla mappa",
     discoveryHeading: "Luoghi di Praga da scoprire",
-    discoveryIntro: "Scegli tra cinque guide dedicate ad alcuni dei luoghi più rappresentativi di Praga.",
+    discoveryIntro: "Scegli tra quattro guide dedicate ad alcuni dei luoghi più rappresentativi di Praga.",
     back: "Torna alla Cechia",
     tag: "GUIDA REGIONALE",
     cards: [
@@ -214,10 +194,6 @@ const LANGS = {
         "/places/czechia/prague/national-theatre"
       ],
       [
-        "Ponte Carlo",
-        "/places/czechia/prague/charles-bridge"
-      ],
-      [
         "Piazza San Venceslao",
         "/places/czechia/prague/wenceslas-square"
       ]
@@ -226,14 +202,14 @@ const LANGS = {
   nl: {
     locale: "nl_NL",
     title: "Praag – historische wijken, bezienswaardigheden en verhalen van de hoofdstad | Europe Explorer",
-    description: "Ontdek Praag met vijf gidsen over het Oude Stadsplein, de Praagse burcht, het Nationaal Theater, de Karelsbrug en het Wenceslausplein.",
+    description: "Ontdek Praag met vier gidsen over het Oude Stadsplein, de Praagse burcht, het Nationaal Theater en het Wenceslausplein.",
     eyebrow: "TSJECHIË · PRAAG",
     kicker: "Een hoofdstad met duizend jaar aan verhalen",
     hook: "De skyline van Praag bestaat uit torens, koepels, bruggen en daken, maar het diepere verhaal van de stad ontvouwt zich in de afzonderlijke wijken en bezienswaardigheden. Van de middeleeuwse straatjes van de oude binnenstad via het uitgestrekte complex van de Praagse burcht tot het Nationaal Theater aan de Moldau komen hier verschillende hoofdstukken uit de Tsjechische geschiedenis, architectuur en cultuur samen.",
     support: "Deze pagina is de regionale wegwijzer voor Praag. Kies een van de bestaande bestemmingsgidsen en ontdek het eigen verhaal en de bezienswaardigheden in de omgeving.",
     cta: "Ontdek Praag op de kaart",
     discoveryHeading: "Praagse plekken om te ontdekken",
-    discoveryIntro: "Kies uit vijf aparte gidsen over enkele van de meest kenmerkende plekken van Praag.",
+    discoveryIntro: "Kies uit vier aparte gidsen over enkele van de meest kenmerkende plekken van Praag.",
     back: "Terug naar Tsjechië",
     tag: "REGIONALE GIDS",
     cards: [
@@ -248,10 +224,6 @@ const LANGS = {
       [
         "Nationaal Theater",
         "/places/czechia/prague/national-theatre"
-      ],
-      [
-        "Karelsbrug",
-        "/places/czechia/prague/charles-bridge"
       ],
       [
         "Wenceslausplein",
