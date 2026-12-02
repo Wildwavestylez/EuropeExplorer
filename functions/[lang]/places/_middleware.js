@@ -1,4 +1,4 @@
-import registry from "../../../data/geography/registry.json" with { type: "json" };
+import registry from "../../../data/geography/registry.json" assert { type: "json" };
 import {destinationDiscoveryHtml} from "../../../functions/_lib/destination-discovery.js";
 
 function htmlResponse(body, response) {
