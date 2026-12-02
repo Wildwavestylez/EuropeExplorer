@@ -371,10 +371,10 @@ Every registry change that affects eligible destinations or their coordinates mu
 
 ### 5.4 Eligibility, locales, and publication
 
-Only destinations that are active and genuinely published as public landing pages may appear as clickable links. A source file or successful local build alone does not prove that a production route is live. Keep publication and deployment verification states accurate.
+Only destinations with `record_status: active` and `publication_status: source_implemented` or `published` participate, provided their registered source file exists and their locale is implemented. The full application release must include those routes so generated links resolve. `deployment_verified` and indexing state remain separate evidence fields: do not mark them verified from source presence, generation, or a successful CI build.
 
 For each source page and locale:
-- include only targets that have a real published route in that same locale;
+- include only targets whose route source is implemented and whose supported-language list includes the same locale;
 - exclude the source page itself;
 - exclude duplicate target IDs;
 - return the nearest eligible targets in the same global distance order.
@@ -746,7 +746,7 @@ A large city may have several individual destination pages. The eight-link limit
 9. Confirm that all public destination pages read the current generated output rather than stale hard-coded lists.
 10. After deployment, verify the new page and at least one existing page whose list should have changed. Report source implementation, build, deployment, full regeneration, and visible public links as separate states.
 
-Only genuinely published destinations may appear as public clickable links. Do not treat source implementation or a successful local/CI build as proof of deployment. Keep publication metadata accurate.
+The current generator includes active `source_implemented` and `published` destinations whose source files exist; each locale is filtered independently. The application release must deploy the corresponding route sources together with the generated network. Do not treat source implementation or a successful local/CI build as independent proof of production deployment or indexing. Keep `deployment_verified` and publication metadata accurate.
 
 ### 15.4 Full-network regeneration and tests
 
