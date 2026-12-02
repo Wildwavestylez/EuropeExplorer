@@ -723,6 +723,25 @@ When adding or updating a destination:
 6. Regenerate relationships and inspect the effect on both the new destination and existing destinations that should now link to it.
 7. Update sitemap or public rendering only as a separate, verified release step. Never infer publication or indexing from registry membership.
 
+### 15.3.1 Mandatory page-to-network integration
+
+**A destination landing page is not geographically integrated merely because its route and page source exist.** Every newly created destination page must be registered in `data/geography/registry.json` as part of the same implementation task. Never defer registry registration as optional cleanup.
+
+For every new destination page, complete this sequence:
+
+1. **Inspect first:** search the registry by canonical name, aliases, route, and likely stable ID. Reuse an existing record if one exists; do not create a duplicate.
+2. **Verify page identity:** confirm the real source file and localized route, canonical name, ISO country code, destination type, and all seven locale implementations (or accurately list only those that exist).
+3. **Verify coordinates:** use representative coordinates for the actual destination, not a nearby city centre by convenience. Record decimal latitude and longitude in the registry and verify them against a reliable geographic or official source. Do not copy coordinates blindly from the map CTA if that CTA is intentionally framed on a nearby visitor area.
+4. **Register it:** add or update the registry record with stable ID, route, source file, coordinates, parent ID where applicable, lifecycle/publication state, supported languages, and editorial metadata. A source-only page must be `publication_status: "source_implemented"` and `deployment_verified: false` until the public route has been independently checked.
+5. **Validate the registry:** validate JSON/schema, duplicate IDs and routes, coordinate ranges, and that every registered source file and route actually exists. A page source without a registry record is an incomplete destination implementation.
+6. **Preview the network:** run `npm run geography:preview` after registry changes. Inspect the new destination's preview relationships and the reverse effect on existing pages that should now discover it. Check nearest-first ordering and displayed distances against the registry coordinates. Do not hand-edit generated files.
+7. **Check rendering eligibility:** confirm the page's related-destination component reads the generated relationship output and does not use a stale hard-coded list. If the page uses a different curated component, document that exception and verify its links separately.
+8. **After deployment verification:** only after the actual public URL has been checked, update the registry publication state and deployment flag accurately, then run `npm run geography:generate` and commit the regenerated production relationships. Confirm that existing public pages now receive the new destination where eligible.
+9. **Test both directions:** verify (a) the new page displays its eligible nearby/related pages and (b) at least one existing nearby page displays the new destination with a correctly calculated distance. A one-way check is insufficient.
+10. **Report the exact state:** distinguish page source implemented, preview relationship generated, public deployment verified, production relationship generated, and visible on existing pages. Never collapse these into a single claim of “done”.
+
+A new destination that is not present in the registry cannot be discovered by the relationship generator, regardless of how complete its page source is. The National Theatre page is an example of this distinction: it needs its own registry record before Karlovy Vary or any other destination can include it automatically.
+
 ### 15.4 Generator commands and output safety
 
 The repository uses Node.js ES modules and Node 20 in GitHub Actions. The following package scripts are the supported entry points:
