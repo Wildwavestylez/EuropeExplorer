@@ -140,16 +140,19 @@ Toto pravidlo je závazné pro všechna nová města i následné úpravy existu
 
 Fotografie musí návštěvníkovi pomoci poznat, čím je právě toto město jedinečné. Nesmí být zaměnitelná s fotografií kteréhokoli jiného města.
 
-### DELŠÍ EDITORIALNÍ PŘÍBĚH A EVROPSKÉ PROPOJENÍ DESTINACÍ
+### DELŠÍ EDITORIALNÍ PŘÍBĚH A AUTOMATICKÁ EVROPSKÁ SÍŤ DESTINACÍ
 
-- Po hero sekci a fotografii zařaď samostatný delší editorialní příběh. Rozvíjej v něm historii, kulturu, architekturu, geografii nebo osobitost místa; neopakuj pouze hero lead.
-- Pod příběhem zobraz sekci souvisejících destinací podle aktuální implementace Plzně.
-- Hlavní nadpis této sekce má být univerzální a evropský. Výchozí české znění: **„Pokračujte v objevování Evropy“**. Přirozeně jej lokalizuj do všech sedmi jazyků.
-- Nad hlavním nadpisem ponech menší geografický štítek skutečného regionu, například **„Západní Čechy“**. Pod kartami ponech odkaz na odpovídající skutečnou regionální stránku.
-- Regionální štítek a odkaz zachovávají geografickou hierarchii; evropský nadpis vyjadřuje širší účel Europe Exploreru. Jedno nesmí nahrazovat druhé.
-- Související destinace mohou vést přes hranice regionů i států, pokud mají skutečnou geografickou, historickou, kulturní nebo návštěvnickou souvislost. Nevynucuj zahraniční odkazy jen kvůli dojmu evropského rozsahu.
-- Úvodní věta sekce má vysvětlit, proč jsou doporučená místa propojená. Nepředstírej, že všechna leží ve stejném regionu nebo státě.
-- Zobraz pouze kurátorovaný výběr skutečně publikovaných landing pages. Vzdálenosti uváděj jen tehdy, jsou-li vypočítané z ověřených souřadnic.
+- Po hero sekci a fotografii zařaď samostatný editorialní příběh přiměřeného rozsahu. Rozvíjej historii, kulturu, architekturu, geografii nebo osobitost místa; neopakuj pouze hero lead a nepřeháněj délku.
+- Pod příběhem se automaticky zobrazí společná sekce **„Pokračujte v objevování Evropy“**, lokalizovaná do všech sedmi jazyků. Nepřipravuj pro jednotlivé stránky vlastní ruční seznam sousedů.
+- Obsah sekce pochází výhradně z vygenerovaných dat `data/geography/relations-data.js` a z centrálního registru `data/geography/registry.json`. Stránka musí být v registru a její route musí odpovídat skutečné implementaci.
+- Každá stránka zobrazuje přesně osm nejbližších jiných způsobilých destinací z celé evropské sítě, pokud jich existuje alespoň osm; jinak zobrazí všechny dostupné. Neexistuje limit 250 km ani omezení státními či regionálními hranicemi.
+- Pořadí určuje výhradně nezaokrouhlená Haversinova vzdálenost mezi ověřenými reprezentativními souřadnicemi jednotlivých stránek. Vlastní stránka a duplicity jsou vyloučeny. Rodičovská vazba, významnost, typ destinace, ruční relevance ani redakční preference pořadí nemění.
+- Každá samostatná stránka památky či části velkého města je samostatným bodem s vlastními souřadnicemi. Například centrum Paříže, Eiffelova věž, Louvre a Sacré-Cœur nejsou jedna destinace se společným bodem.
+- Síť se při přidání, odebrání, pozastavení nebo změně souřadnic destinace kompletně přepočítá. Nové bližší místo se zařadí a může vytlačit dosavadní osmou nejvzdálenější položku. Jak se databáze zahušťuje, vzdálenější města přirozeně nahrazují bližší místa v okolí.
+- Do konkrétní jazykové verze patří pouze cíle se skutečně implementovanou a odpovídající jazykovou route. Nikdy nevymýšlej chybějící jazykovou variantu ani veřejný odkaz.
+- Regionální štítek a odkaz na regionální stránku mohou zůstat jako samostatná navigační vrstva, pokud je daná stránka skutečně implementovaná. Nesmějí ovlivňovat ani nahrazovat automatický seznam osmi nejbližších destinací.
+- Vzdálenost zobrazená na kartě může být zaokrouhlena na celé kilometry; samotné pořadí musí vycházet z přesné vypočtené hodnoty.
+- Pokud síť není souvislá, nahlas to jako samostatný problém pokrytí. Nepřidávej vzdálený devátý odkaz a neporušuj pravidlo osmi nejbližších.
 
 
 
