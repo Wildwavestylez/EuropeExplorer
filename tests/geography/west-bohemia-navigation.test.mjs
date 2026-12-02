@@ -41,27 +41,26 @@ test('shared regional navigation is used by pages that still follow the West Boh
   }
 })
 
-test('Cheb and Marianske Lazne retain the shared Plzen landing-page structure', () => {
-  const pages = [
-    { file: 'marianske-lazne.js', lat: '49.9775', lon: '12.7000', name: 'Mariánské Lázně', id: 'cz-marianske-lazne' }
-  ]
-  for (const page of pages) {
-    const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/' + page.file, import.meta.url), 'utf8')
-    assert.match(source, /const LANGS = \{/)
-    for (const locale of locales) assert.match(source, new RegExp(locale + ':|"'+ locale + '":'))
-    assert.match(source, /westBohemiaBreadcrumbSchema/)
-    assert.match(source, /westBohemiaRelated/)
-    assert.match(source, /<section class="hero">/)
-    assert.match(source, /class="art"/)
-    assert.match(source, /class="map-support"/)
-    assert.match(source, /MAP_SUPPORT\[lang\]/)
-    assert.match(source, /class="hero-action"/)
-    assert.ok(source.includes(page.lat) && source.includes(page.lon), page.name + ' must use its own map centre')
-    assert.ok(!source.includes('49.7475') && !source.includes('13.3776'), page.name + ' must not retain Plzen map coordinates')
-    assert.ok(source.includes("westBohemiaRelated(lang, '" + page.id + "')"))
-  }
+test('Marianske Lazne uses the landmark-photo layout and its own map centre', () => {
+  const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/marianske-lazne.js', import.meta.url), 'utf8')
+  assert.match(source, /const LANGS = \\{/)
+  for (const locale of locales) assert.match(source, new RegExp(locale + ':|"'+ locale + '":'))
+  assert.match(source, /westBohemiaBreadcrumbSchema/)
+  assert.match(source, /westBohemiaRelated/)
+  assert.match(source, /<section class="hero">/)
+  assert.match(source, /class="hero-grid"/)
+  assert.match(source, /class="hero-photo"/)
+  assert.match(source, /class="photo-credit"/)
+  assert.match(source, /Kolonnade_Eingang_Marianske_Lazne\\.jpg/)
+  assert.match(source, /Superbass/)
+  assert.match(source, /creativecommons\\.org\\/licenses\\/by-sa\\/3\\.0/)
+  assert.match(source, /class="map-support"/)
+  assert.match(source, /support:/)
+  assert.match(source, /class="hero-action"/)
+  assert.ok(source.includes('49.9773') && source.includes('12.7065'), 'Marianske Lazne must use its own map centre')
+  assert.ok(!source.includes('49.7475') && !source.includes('13.3776'), 'Marianske Lazne must not retain Plzen map coordinates')
+  assert.ok(source.includes("westBohemiaRelated(lang, 'cz-marianske-lazne')"))
 })
-
 test('Karlovy Vary uses its own landmark-photo layout while retaining generated destination discovery', () => {
   const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/karlovy-vary.js', import.meta.url), 'utf8')
   assert.match(source, /const LANGS = \{/)
