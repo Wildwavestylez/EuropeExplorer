@@ -10,11 +10,11 @@ This directory contains the editable source data for the Europe Explorer geograp
 - `registry.schema.json` — JSON Schema for validating the registry structure.
 - `overrides.json` — retained legacy file; the global nearest-eight generator does not read or apply manual relationship overrides.
 
-Generated relationships will be stored separately (planned: `relations.json`). Never edit generated output by hand.
+Generated relationships are stored in `relations.json` for inspection and `relations-data.js` for runtime imports. Both are generated outputs; never edit them by hand.
 
 ## Current seed
 
-The initial registry was populated from the existing `functions/[lang]/places/**` landing-page source files present on the main branch on 2026-12-01. It contains 27 destination records across Czechia, Italy/Vatican City, and Slovakia.
+The initial registry was populated from the existing `functions/[lang]/places/**` landing-page source files present on the main branch on 2026-12-01. It contains 29 destination records across Czechia, Italy/Vatican City, and Slovakia, including the separately registered Prague National Theatre page.
 
 The source inventory proves that the page implementation exists in the repository. It does **not** prove that every route is deployed, returns a successful production response, or is indexed by Google. Those states are tracked separately in each record.
 
