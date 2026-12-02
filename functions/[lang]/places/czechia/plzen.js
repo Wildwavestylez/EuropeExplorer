@@ -14,7 +14,7 @@ const LANGS = {
     support: 'Na mapě Europe Exploreru můžete prozkoumat plzeňské památky, zajímavá zákoutí i další místa v okolí.',
     cta: 'Prozkoumat město', back: 'Zpět na Europe Explorer', tag: 'MAPA OBJEVŮ',
     tagline: 'Místa, příběhy a nečekané objevy',
-    imageAlt: 'Pohled na historické centrum Plzně z věže katedrály svatého Bartoloměje'
+    imageAlt: 'Katedrála svatého Bartoloměje na náměstí Republiky v Plzni'
   },
   de: {
     locale: 'de_DE',
@@ -27,7 +27,7 @@ const LANGS = {
     support: 'Entdecke auf der Europe-Explorer-Karte Sehenswürdigkeiten, besondere Ecken der Stadt und weitere Orte in der Umgebung.',
     cta: 'Stadt erkunden', back: 'Zurück zu Europe Explorer', tag: 'ENTDECKUNGSKARTE',
     tagline: 'Orte, Geschichten und unerwartete Entdeckungen',
-    imageAlt: 'Blick vom Turm der St.-Bartholomäus-Kathedrale auf die Altstadt von Pilsen'
+    imageAlt: 'St.-Bartholomäus-Kathedrale am Platz der Republik in Pilsen'
   },
   en: {
     locale: 'en_US',
@@ -40,7 +40,7 @@ const LANGS = {
     support: 'Explore Plzeň’s landmarks, quieter corners and other nearby places on the Europe Explorer map.',
     cta: 'Explore the city', back: 'Back to Europe Explorer', tag: 'DISCOVERY MAP',
     tagline: 'Places, stories and unexpected discoveries',
-    imageAlt: 'View over Plzeň’s historic centre from the tower of St Bartholomew’s Church'
+    imageAlt: 'Cathedral of Saint Bartholomew on Republic Square in Plzeň'
   },
   es: {
     locale: 'es_ES',
@@ -53,7 +53,7 @@ const LANGS = {
     support: 'Explora en el mapa de Europe Explorer los monumentos de Plzeň, sus rincones especiales y otros lugares cercanos.',
     cta: 'Explorar la ciudad', back: 'Volver a Europe Explorer', tag: 'MAPA DE DESCUBRIMIENTOS',
     tagline: 'Lugares, historias y descubrimientos inesperados',
-    imageAlt: 'Vista del centro histórico de Plzeň desde la torre de la iglesia de San Bartolomé'
+    imageAlt: 'Catedral de San Bartolomé en la plaza de la República de Plzeň'
   },
   fr: {
     locale: 'fr_FR',
@@ -66,7 +66,7 @@ const LANGS = {
     support: 'Explorez sur la carte Europe Explorer les monuments de Plzeň, ses recoins singuliers et d’autres lieux des environs.',
     cta: 'Explorer la ville', back: 'Retour à Europe Explorer', tag: 'CARTE DES DÉCOUVERTES',
     tagline: 'Lieux, histoires et découvertes inattendues',
-    imageAlt: 'Vue sur le centre historique de Plzeň depuis la tour de l’église Saint-Barthélemy'
+    imageAlt: 'Cathédrale Saint-Barthélemy sur la place de la République à Plzeň'
   },
   it: {
     locale: 'it_IT',
@@ -79,7 +79,7 @@ const LANGS = {
     support: 'Esplora sulla mappa di Europe Explorer i monumenti di Plzeň, gli angoli meno noti e altri luoghi nei dintorni.',
     cta: 'Esplora la città', back: 'Torna a Europe Explorer', tag: 'MAPPA DELLE SCOPERTE',
     tagline: 'Luoghi, storie e scoperte inaspettate',
-    imageAlt: 'Veduta del centro storico di Plzeň dalla torre della chiesa di San Bartolomeo'
+    imageAlt: 'Cattedrale di San Bartolomeo in piazza della Repubblica a Plzeň'
   },
   nl: {
     locale: 'nl_NL',
@@ -92,7 +92,7 @@ const LANGS = {
     support: 'Ontdek op de kaart van Europe Explorer de bezienswaardigheden van Plzeň, bijzondere hoekjes en andere plekken in de omgeving.',
     cta: 'Verken de stad', back: 'Terug naar Europe Explorer', tag: 'ONTDEKKINGSKAART',
     tagline: 'Plekken, verhalen en onverwachte ontdekkingen',
-    imageAlt: 'Uitzicht op het historische centrum van Plzeň vanaf de toren van de Sint-Bartholomeüskerk'
+    imageAlt: 'Sint-Bartholomeüskathedraal aan het Plein van de Republiek in Plzeň'
   }
 }
 const DISCOVERY = {
@@ -106,11 +106,11 @@ const DISCOVERY = {
 }
 
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Plzen_118.JPG/1280px-Plzen_118.JPG',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Plzen_118.JPG',
-  author: 'Norbert Aepli, Switzerland',
-  license: 'CC BY 2.5',
-  licenseUrl: 'https://creativecommons.org/licenses/by/2.5/'
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Katedr%C3%A1la_sv._Bartolom%C4%9Bje%2C_Plze%C5%88.jpg/896px-Katedr%C3%A1la_sv._Bartolom%C4%9Bje%2C_Plze%C5%88.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Katedr%C3%A1la_sv._Bartolom%C4%9Bje,_Plze%C5%88.jpg',
+  author: 'Ondřej Žváček',
+  license: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
 
 const SUPPORTED = Object.keys(LANGS)
