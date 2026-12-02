@@ -6,7 +6,7 @@ const NAME = { cs: 'Pražský hrad', de: 'Prager Burg', en: 'Prague Castle', es:
 const CENTER = { lat: '50.0909', lon: '14.4005', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg/1280px-Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg/1280px-Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Night_view_of_the_Castle_and_Charles_Bridge,_Prague_-_8034.jpg',
   author: 'Jorge Royan',
   license: 'CC BY-SA 3.0',
@@ -25,7 +25,7 @@ const LANGS = {
     story: 'Pražský hrad se podle archeologických výzkumů začal formovat kolem roku 880, kdy si kníže Bořivoj z rodu Přemyslovců zvolil návrší nad Vltavou za své sídlo. První zděnou stavbou byl kostel Panny Marie; v první polovině 10. století přibyly kostely sv. Jiří a sv. Víta. Hrad se postupně stal centrem knížecí a královské moci i významným církevním a kulturním místem. Za Karla IV. se ve 14. století proměnil v císařskou rezidenci a roku 1344 začala vyrůstat gotická katedrála sv. Víta. Její stavbu přerušily husitské války a dokončena byla až roku 1929. Pozdně gotickou podobu královskému paláci vtiskl za Jagellonců architekt Benedikt Ried, jehož mistrovským dílem je Vladislavský sál. Zlatá ulička vznikla na konci 15. století při budování severního opevnění; její drobné domky obývali hradní střelci, řemeslníci i zlatníci. Po vzniku Československa v roce 1918 se Hrad znovu stal sídlem hlavy státu a jeho podobu ovlivnil slovinský architekt Jože Plečnik. Dodnes tu vedle sebe stojí živé centrum státní reprezentace a jedinečný soubor památek, které vyprávějí příběh českých zemí.',
     factLabel: 'Věděli jste?',
     fact: 'Katedrála sv. Víta se stavěla po staletí: gotická výstavba začala roku 1344 a slavnostní vysvěcení dokončeného chrámu proběhlo v roce 1929.',
-    imageAlt: 'Panoramatický pohled na katedrálu svatého Víta a nádvoří Pražského hradu',
+    imageAlt: 'Noční pohled na Pražský hrad a Karlův most v Praze',
     back: 'Zpět na Prahu'
   },
   de: {
@@ -40,7 +40,7 @@ const LANGS = {
     story: 'Archäologischen Forschungen zufolge entstand die Prager Burg um das Jahr 880, als Fürst Bořivoj aus dem Geschlecht der Přemysliden den Hügel über der Moldau zu seinem Sitz machte. Das erste gemauerte Gebäude war die Marienkirche; in der ersten Hälfte des 10. Jahrhunderts kamen die Kirchen des heiligen Georg und des heiligen Veit hinzu. Nach und nach wurde die Burg zum Zentrum fürstlicher und königlicher Macht sowie zu einem bedeutenden kirchlichen und kulturellen Ort. Unter Karl IV. entwickelte sie sich im 14. Jahrhundert zur Kaiserresidenz, und 1344 begann der Bau des gotischen Veitsdoms. Die Hussitenkriege unterbrachen die Arbeiten; fertiggestellt wurde der Dom erst 1929. Der Architekt Benedikt Ried prägte unter den Jagiellonen den spätgotischen Königspalast und schuf mit dem Vladislavsaal ein Meisterwerk. Das Goldene Gässchen entstand Ende des 15. Jahrhunderts im Zuge des nördlichen Befestigungsbaus. Seine kleinen Häuser bewohnten einst Burgschützen, Handwerker und Goldschmiede. Nach der Gründung der Tschechoslowakei 1918 wurde die Burg erneut zum Sitz des Staatsoberhauptes; der slowenische Architekt Jože Plečnik gestaltete Teile des Areals neu. Bis heute verbindet dieser Ort staatliche Repräsentation mit einem einzigartigen Ensemble, das die Geschichte Böhmens erzählt.',
     factLabel: 'Schon gewusst?',
     fact: 'Der Bau des Veitsdoms begann 1344. Nach Jahrhunderten der Unterbrechungen wurde die fertiggestellte Kathedrale 1929 geweiht.',
-    imageAlt: 'Panoramablick auf den Veitsdom und die Höfe der Prager Burg',
+    imageAlt: 'Nächtlicher Blick auf die Prager Burg und die Karlsbrücke in Prag',
     back: 'Zurück nach Prag'
   },
   en: {
@@ -55,7 +55,7 @@ const LANGS = {
     story: 'Archaeological research suggests that Prague Castle began to take shape around 880, when Prince Bořivoj of the Přemyslid dynasty chose the hill above the Vltava as his seat. The first stone building was the Church of the Virgin Mary; churches dedicated to St George and St Vitus followed in the first half of the 10th century. The castle gradually became a centre of princely and royal power as well as an important religious and cultural place. Under Charles IV in the 14th century it developed into an imperial residence, and construction of the Gothic St Vitus Cathedral began in 1344. The Hussite Wars interrupted the work, and the cathedral was not completed until 1929. Under the Jagiellonian kings, architect Benedikt Ried reshaped the royal palace in late Gothic style and created the remarkable Vladislav Hall. Golden Lane appeared at the end of the 15th century as the northern fortifications were built; its small houses were home to castle guards, craftsmen and goldsmiths. After Czechoslovakia was founded in 1918, the castle once again became the seat of the head of state, and the Slovenian architect Jože Plečnik transformed parts of the complex. Today, this historic ensemble remains both a centre of state representation and a place where the story of the Czech lands can be read in stone.',
     factLabel: 'Did you know?',
     fact: 'Construction of St Vitus Cathedral began in 1344, but the completed cathedral was not consecrated until 1929.',
-    imageAlt: 'Panoramic view of St Vitus Cathedral and the courtyards of Prague Castle',
+    imageAlt: 'Night view of Prague Castle and Charles Bridge in Prague',
     back: 'Back to Prague'
   },
   es: {
@@ -70,7 +70,7 @@ const LANGS = {
     story: 'Según las investigaciones arqueológicas, el Castillo de Praga empezó a formarse hacia el año 880, cuando el príncipe Bořivoj, de la dinastía de los Přemyslidas, eligió la colina sobre el Moldava como residencia. El primer edificio de piedra fue la iglesia de la Virgen María; en la primera mitad del siglo X se añadieron las iglesias de San Jorge y San Vito. Poco a poco, el castillo se convirtió en centro del poder principesco y real, además de un importante lugar religioso y cultural. Bajo Carlos IV, en el siglo XIV, pasó a ser residencia imperial y en 1344 comenzó la construcción de la catedral gótica de San Vito. Las guerras husitas interrumpieron las obras y el templo no se terminó hasta 1929. Durante el reinado de los Jagellón, el arquitecto Benedikt Ried transformó el palacio real y creó la extraordinaria Sala Vladislav. El Callejón del Oro surgió a finales del siglo XV junto a las nuevas fortificaciones del norte; sus pequeñas casas fueron habitadas por guardias, artesanos y orfebres. Tras la fundación de Checoslovaquia en 1918, el castillo volvió a ser sede del jefe del Estado y el arquitecto esloveno Jože Plečnik renovó varias partes del recinto. Hoy, este conjunto une la representación institucional con un patrimonio que cuenta la historia de las tierras checas.',
     factLabel: '¿Sabías que…?',
     fact: 'La construcción de la catedral de San Vito comenzó en 1344, pero el templo terminado no fue consagrado hasta 1929.',
-    imageAlt: 'Vista panorámica de la catedral de San Vito y los patios del Castillo de Praga',
+    imageAlt: 'Vista nocturna del Castillo de Praga y el Puente de Carlos',
     back: 'Volver a Praga'
   },
   fr: {
@@ -85,7 +85,7 @@ const LANGS = {
     story: 'Les recherches archéologiques situent les débuts du château de Prague vers 880, lorsque le prince Bořivoj, de la dynastie des Přemyslides, choisit la colline au-dessus de la Vltava pour y établir sa résidence. Le premier édifice en pierre fut l’église de la Vierge Marie ; celles de Saint-Georges et de Saint-Guy furent fondées dans la première moitié du Xe siècle. Le château devint progressivement le centre du pouvoir princier puis royal, mais aussi un important lieu religieux et culturel. Sous Charles IV, au XIVe siècle, il prit le rang de résidence impériale et la construction de la cathédrale gothique Saint-Guy commença en 1344. Les guerres hussites interrompirent les travaux et l’édifice ne fut achevé qu’en 1929. Sous les Jagellon, l’architecte Benedikt Ried transforma le palais royal et réalisa la remarquable salle Vladislav. La Ruelle d’Or apparut à la fin du XVe siècle lors de la construction des fortifications du nord ; ses petites maisons abritèrent gardes, artisans et orfèvres. Après la naissance de la Tchécoslovaquie en 1918, le château redevint le siège du chef de l’État et l’architecte slovène Jože Plečnik réaménagea plusieurs parties du site. Aujourd’hui, ce lieu associe la représentation de l’État à un ensemble patrimonial qui raconte l’histoire des pays tchèques.',
     factLabel: 'Le saviez-vous ?',
     fact: 'La construction de la cathédrale Saint-Guy débuta en 1344, mais l’édifice achevé ne fut consacré qu’en 1929.',
-    imageAlt: 'Vue panoramique de la cathédrale Saint-Guy et des cours du château de Prague',
+    imageAlt: 'Vue nocturne du château de Prague et du pont Charles',
     back: 'Retour à Prague'
   },
   it: {
@@ -100,7 +100,7 @@ const LANGS = {
     story: 'Secondo le ricerche archeologiche, il Castello di Praga iniziò a prendere forma intorno all’880, quando il principe Bořivoj della dinastia dei Přemyslidi scelse la collina sopra la Moldava come propria sede. Il primo edificio in muratura fu la chiesa della Vergine Maria; nella prima metà del X secolo sorsero anche le chiese di San Giorgio e San Vito. Il castello divenne gradualmente il centro del potere principesco e reale, oltre che un importante luogo religioso e culturale. Nel XIV secolo, sotto Carlo IV, si trasformò in residenza imperiale e nel 1344 iniziò la costruzione della cattedrale gotica di San Vito. Le guerre hussite interruppero i lavori e la cattedrale fu completata soltanto nel 1929. Durante il regno degli Jagelloni, l’architetto Benedikt Ried rinnovò il palazzo reale in stile tardogotico e realizzò la splendida Sala Vladislao. Il Vicolo d’Oro nacque alla fine del XV secolo insieme alle nuove fortificazioni settentrionali; le sue piccole case ospitarono guardie, artigiani e orafi. Dopo la nascita della Cecoslovacchia nel 1918, il castello tornò a essere sede del capo dello Stato e l’architetto sloveno Jože Plečnik ne trasformò alcune parti. Oggi il complesso unisce la rappresentanza istituzionale a un patrimonio che racconta la storia delle terre ceche.',
     factLabel: 'Lo sapevi?',
     fact: 'La costruzione della cattedrale di San Vito iniziò nel 1344, ma l’edificio completato fu consacrato soltanto nel 1929.',
-    imageAlt: 'Veduta panoramica della cattedrale di San Vito e dei cortili del Castello di Praga',
+    imageAlt: 'Veduta notturna del Castello di Praga e del Ponte Carlo',
     back: 'Torna a Praga'
   },
   nl: {
@@ -115,7 +115,7 @@ const LANGS = {
     story: 'Archeologisch onderzoek wijst erop dat de Praagse Burcht rond 880 vorm kreeg, toen vorst Bořivoj uit de Přemysliden-dynastie de heuvel boven de Moldau als zijn residentie koos. Het eerste stenen gebouw was de Mariakerk; in de eerste helft van de tiende eeuw volgden kerken gewijd aan Sint-Joris en Sint-Vitus. De burcht groeide uit tot het centrum van de vorstelijke en koninklijke macht en werd ook een belangrijk religieus en cultureel middelpunt. Onder Karel IV ontwikkelde het complex zich in de veertiende eeuw tot keizerlijke residentie en in 1344 begon de bouw van de gotische Sint-Vituskathedraal. De Hussietenoorlogen legden het werk stil; pas in 1929 werd de kathedraal voltooid. Onder de Jagiellonen gaf architect Benedikt Ried het koninklijk paleis zijn laatgotische karakter en ontwierp hij de indrukwekkende Vladislavzaal. Het Gouden Straatje ontstond aan het einde van de vijftiende eeuw bij de aanleg van de noordelijke verdedigingswerken. De kleine huizen werden bewoond door burchtwachters, ambachtslieden en goudsmeden. Na de stichting van Tsjechoslowakije in 1918 werd de burcht opnieuw de zetel van het staatshoofd; de Sloveense architect Jože Plečnik vernieuwde delen van het complex. Vandaag gaan staatsceremonieel en een uitzonderlijk historisch erfgoed hier hand in hand.',
     factLabel: 'Wist je dat?',
     fact: 'De bouw van de Sint-Vituskathedraal begon in 1344, maar de voltooide kerk werd pas in 1929 ingewijd.',
-    imageAlt: 'Panoramisch uitzicht op de Sint-Vituskathedraal en de binnenplaatsen van de Praagse Burcht',
+    imageAlt: 'Nachtzicht op de Praagse Burcht en de Karelsbrug',
     back: 'Terug naar Praag'
   }
 }
