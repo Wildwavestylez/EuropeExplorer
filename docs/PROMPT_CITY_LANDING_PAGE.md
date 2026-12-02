@@ -115,6 +115,15 @@ CTA musí návštěvníka přivést do mapy Europe Exploreru.
 
 Toto pravidlo je závazné pro všechna nová města i následné úpravy existujících landing pages.
 
+### RESPONZIVNÍ ROZVRŽENÍ HERO A FOTOGRAFIE
+
+- **Desktop / široké obrazovky:** pokud to šířka dovolí, použij dvousloupcové rozvržení úvodní sekce. V jednom sloupci zůstane H1, hook, podpůrná věta a hlavní mapové CTA; ve druhém bude reprezentativní fotografie. Text a fotografie mají tvořit jeden vizuálně propojený úvodní celek.
+- **Mobil / úzké obrazovky:** obsah skládej do jednoho sloupce v pořadí H1 → hook → podpůrná věta → hlavní CTA → kompaktní fotografie. CTA musí zůstat součástí úvodního bloku a nesmí být odsunuté pod fotografii.
+- Fotografie má být na mobilu hned za CTA, nikoliv až na konci stránky nebo za doporučeními. Její výška musí být přiměřená a nesmí převzít celou první obrazovku.
+- Použij jedno responzivní umístění a jeden obrazový asset; nevytvářej duplicitní desktopovou a mobilní fotografii.
+- Zachovej přístupnost, stabilní poměr stran a výkon podle závazného standardu. Rozložení ověř na úzkém mobilu i širokém desktopu.
+
+
 Zachovej konzistentní URL strukturu:
 
 `/{lang}/places/{country-slug}/{city-slug}`
