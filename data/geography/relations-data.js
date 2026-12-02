@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 33,
+  "destination_count": 34,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -31,6 +31,14 @@ export default {
           "distance_km": 53
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 94
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -69,14 +77,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 141
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "de": [
@@ -97,6 +97,14 @@ export default {
           "distance_km": 53
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 94
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -135,14 +143,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 141
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "en": [
@@ -163,6 +163,14 @@ export default {
           "distance_km": 53
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 94
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -201,14 +209,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 141
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "es": [
@@ -229,6 +229,14 @@ export default {
           "distance_km": 53
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 94
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -267,14 +275,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 141
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "fr": [
@@ -295,6 +295,14 @@ export default {
           "distance_km": 53
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 94
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -333,14 +341,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 141
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "it": [
@@ -361,6 +361,14 @@ export default {
           "distance_km": 53
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 94
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -399,14 +407,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 141
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "nl": [
@@ -427,6 +427,14 @@ export default {
           "distance_km": 53
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 94
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -465,14 +473,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 141
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ]
     },
@@ -519,6 +519,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -533,14 +541,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 117
         }
       ],
       "de": [
@@ -585,6 +585,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klattau",
           "route": "/places/czechia/klatovy",
@@ -599,14 +607,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 117
         }
       ],
       "en": [
@@ -651,6 +651,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -665,14 +673,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 117
         }
       ],
       "es": [
@@ -717,6 +717,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -731,14 +739,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 117
         }
       ],
       "fr": [
@@ -783,6 +783,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -797,14 +805,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 117
         }
       ],
       "it": [
@@ -849,6 +849,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -863,14 +871,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 117
         }
       ],
       "nl": [
@@ -915,6 +915,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -929,14 +937,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 117
         }
       ]
     },
@@ -983,6 +983,14 @@ export default {
           "distance_km": 72
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -994,14 +1002,6 @@ export default {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
@@ -1049,6 +1049,14 @@ export default {
           "distance_km": 72
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klattau",
           "route": "/places/czechia/klatovy",
@@ -1060,14 +1068,6 @@ export default {
           "id": "cz-domazlice",
           "name": "Taus",
           "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
@@ -1115,6 +1115,14 @@ export default {
           "distance_km": 72
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -1126,14 +1134,6 @@ export default {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
@@ -1181,6 +1181,14 @@ export default {
           "distance_km": 72
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -1192,14 +1200,6 @@ export default {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
@@ -1247,6 +1247,14 @@ export default {
           "distance_km": 72
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -1258,14 +1266,6 @@ export default {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
@@ -1313,6 +1313,14 @@ export default {
           "distance_km": 72
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -1324,14 +1332,6 @@ export default {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
@@ -1379,6 +1379,14 @@ export default {
           "distance_km": 72
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -1390,14 +1398,6 @@ export default {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
@@ -2375,6 +2375,14 @@ export default {
           "distance_km": 43
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 67
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -2389,14 +2397,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 107
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 109
         }
       ],
       "de": [
@@ -2441,6 +2441,14 @@ export default {
           "distance_km": 43
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 67
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klattau",
           "route": "/places/czechia/klatovy",
@@ -2455,14 +2463,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 107
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 109
         }
       ],
       "en": [
@@ -2507,6 +2507,14 @@ export default {
           "distance_km": 43
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 67
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -2521,14 +2529,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 107
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 109
         }
       ],
       "es": [
@@ -2573,6 +2573,14 @@ export default {
           "distance_km": 43
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 67
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -2587,14 +2595,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 107
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 109
         }
       ],
       "fr": [
@@ -2639,6 +2639,14 @@ export default {
           "distance_km": 43
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 67
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -2653,14 +2661,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 107
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 109
         }
       ],
       "it": [
@@ -2705,6 +2705,14 @@ export default {
           "distance_km": 43
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 67
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -2719,14 +2727,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 107
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 109
         }
       ],
       "nl": [
@@ -2771,6 +2771,14 @@ export default {
           "distance_km": 43
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 67
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -2785,14 +2793,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 107
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 109
         }
       ]
     },
@@ -3775,20 +3775,20 @@ export default {
           "distance_km": 93
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 106
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
         }
       ],
       "de": [
@@ -3841,20 +3841,20 @@ export default {
           "distance_km": 93
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 106
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
         }
       ],
       "en": [
@@ -3907,20 +3907,20 @@ export default {
           "distance_km": 93
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 106
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
         }
       ],
       "es": [
@@ -3973,20 +3973,20 @@ export default {
           "distance_km": 93
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 106
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
         }
       ],
       "fr": [
@@ -4039,20 +4039,20 @@ export default {
           "distance_km": 93
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 106
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
         }
       ],
       "it": [
@@ -4105,20 +4105,20 @@ export default {
           "distance_km": 93
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 106
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
         }
       ],
       "nl": [
@@ -4171,20 +4171,20 @@ export default {
           "distance_km": 93
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 106
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
         }
       ]
     },
@@ -4231,19 +4231,19 @@ export default {
           "distance_km": 78
         },
         {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
-        },
-        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
+          "distance_km": 122
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
           "distance_km": 122
         },
         {
@@ -4297,19 +4297,19 @@ export default {
           "distance_km": 78
         },
         {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
-        },
-        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
+          "distance_km": 122
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
           "distance_km": 122
         },
         {
@@ -4363,19 +4363,19 @@ export default {
           "distance_km": 78
         },
         {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
-        },
-        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
+          "distance_km": 122
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
           "distance_km": 122
         },
         {
@@ -4429,19 +4429,19 @@ export default {
           "distance_km": 78
         },
         {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
-        },
-        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
+          "distance_km": 122
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
           "distance_km": 122
         },
         {
@@ -4495,19 +4495,19 @@ export default {
           "distance_km": 78
         },
         {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
-        },
-        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
+          "distance_km": 122
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
           "distance_km": 122
         },
         {
@@ -4561,19 +4561,19 @@ export default {
           "distance_km": 78
         },
         {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
-        },
-        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
+          "distance_km": 122
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
           "distance_km": 122
         },
         {
@@ -4627,19 +4627,19 @@ export default {
           "distance_km": 78
         },
         {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
-        },
-        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
+          "distance_km": 122
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
           "distance_km": 122
         },
         {
@@ -6047,19 +6047,19 @@ export default {
     "cz-prague-national-theatre": {
       "cs": [
         {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
           "distance_km": 1
         },
         {
@@ -6113,19 +6113,19 @@ export default {
       ],
       "de": [
         {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
           "distance_km": 1
         },
         {
@@ -6179,19 +6179,19 @@ export default {
       ],
       "en": [
         {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
           "distance_km": 1
         },
         {
@@ -6245,19 +6245,19 @@ export default {
       ],
       "es": [
         {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
           "distance_km": 1
         },
         {
@@ -6311,19 +6311,19 @@ export default {
       ],
       "fr": [
         {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
           "distance_km": 1
         },
         {
@@ -6377,19 +6377,19 @@ export default {
       ],
       "it": [
         {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
           "distance_km": 1
         },
         {
@@ -6443,19 +6443,19 @@ export default {
       ],
       "nl": [
         {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
           "distance_km": 1
         },
         {
@@ -6511,17 +6511,17 @@ export default {
     "cz-prague-old-town": {
       "cs": [
         {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
         },
         {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
+          "id": "cz-prague-national-theatre",
+          "name": "Národní divadlo",
+          "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6577,17 +6577,17 @@ export default {
       ],
       "de": [
         {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
         },
         {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaltheater Prag",
+          "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6643,17 +6643,17 @@ export default {
       ],
       "en": [
         {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
         },
         {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
+          "id": "cz-prague-national-theatre",
+          "name": "National Theatre",
+          "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6709,17 +6709,17 @@ export default {
       ],
       "es": [
         {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
         },
         {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nacional",
+          "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6775,17 +6775,17 @@ export default {
       ],
       "fr": [
         {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
         },
         {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
+          "id": "cz-prague-national-theatre",
+          "name": "Théâtre national",
+          "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6841,17 +6841,17 @@ export default {
       ],
       "it": [
         {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
         },
         {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nazionale",
+          "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6907,17 +6907,17 @@ export default {
       ],
       "nl": [
         {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
         },
         {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaal Theater",
+          "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 1
@@ -6991,6 +6991,14 @@ export default {
           "distance_km": 52
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 93
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -7029,14 +7037,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 141
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "de": [
@@ -7057,6 +7057,14 @@ export default {
           "distance_km": 52
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 93
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -7095,14 +7103,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 141
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "en": [
@@ -7123,6 +7123,14 @@ export default {
           "distance_km": 52
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 93
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -7161,14 +7169,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 141
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "es": [
@@ -7189,6 +7189,14 @@ export default {
           "distance_km": 52
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 93
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -7227,14 +7235,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 141
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "fr": [
@@ -7255,6 +7255,14 @@ export default {
           "distance_km": 52
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 93
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -7293,14 +7301,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 141
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "it": [
@@ -7321,6 +7321,14 @@ export default {
           "distance_km": 52
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 93
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -7359,14 +7367,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 141
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "nl": [
@@ -7387,6 +7387,14 @@ export default {
           "distance_km": 52
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 93
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -7425,20 +7433,20 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 141
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ]
     },
     "cz-trebic": {
       "cs": [
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-spilberk",
           "name": "Špilberk",
           "route": "/places/czechia/brno/spilberk",
@@ -7493,18 +7501,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 107
         }
       ],
       "de": [
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-spilberk",
           "name": "Špilberk",
           "route": "/places/czechia/brno/spilberk",
@@ -7559,18 +7567,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 107
         }
       ],
       "en": [
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-spilberk",
           "name": "Špilberk",
           "route": "/places/czechia/brno/spilberk",
@@ -7625,18 +7633,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 107
         }
       ],
       "es": [
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-spilberk",
           "name": "Špilberk",
           "route": "/places/czechia/brno/spilberk",
@@ -7691,18 +7699,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 107
         }
       ],
       "fr": [
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-spilberk",
           "name": "Špilberk",
           "route": "/places/czechia/brno/spilberk",
@@ -7757,18 +7765,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 107
         }
       ],
       "it": [
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-spilberk",
           "name": "Špilberk",
           "route": "/places/czechia/brno/spilberk",
@@ -7823,18 +7831,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 107
         }
       ],
       "nl": [
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-spilberk",
           "name": "Špilberk",
           "route": "/places/czechia/brno/spilberk",
@@ -7889,14 +7897,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 106
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 107
         }
       ]
     },
@@ -8367,14 +8367,6 @@ export default {
     "it-prato": {
       "cs": [
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 246
-        },
-        {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
@@ -8383,12 +8375,12 @@ export default {
           "distance_km": 246
         },
         {
-          "id": "it-rome-historic-centre",
-          "name": "Historické centrum Říma",
-          "route": "/places/italy/rome/centro-storico",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 247
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
+          "distance_km": 246
         },
         {
           "id": "it-rome",
@@ -8396,6 +8388,14 @@ export default {
           "route": "/places/italy/rome",
           "country_code": "IT",
           "type": "city",
+          "distance_km": 247
+        },
+        {
+          "id": "it-rome-historic-centre",
+          "name": "Historické centrum Říma",
+          "route": "/places/italy/rome/centro-storico",
+          "country_code": "IT",
+          "type": "historic_area",
           "distance_km": 247
         },
         {
@@ -8433,14 +8433,6 @@ export default {
       ],
       "de": [
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 246
-        },
-        {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
@@ -8449,12 +8441,12 @@ export default {
           "distance_km": 246
         },
         {
-          "id": "it-rome-historic-centre",
-          "name": "Historické centrum Říma",
-          "route": "/places/italy/rome/centro-storico",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 247
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
+          "distance_km": 246
         },
         {
           "id": "it-rome",
@@ -8462,6 +8454,14 @@ export default {
           "route": "/places/italy/rome",
           "country_code": "IT",
           "type": "city",
+          "distance_km": 247
+        },
+        {
+          "id": "it-rome-historic-centre",
+          "name": "Historické centrum Říma",
+          "route": "/places/italy/rome/centro-storico",
+          "country_code": "IT",
+          "type": "historic_area",
           "distance_km": 247
         },
         {
@@ -8499,14 +8499,6 @@ export default {
       ],
       "en": [
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 246
-        },
-        {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
@@ -8515,12 +8507,12 @@ export default {
           "distance_km": 246
         },
         {
-          "id": "it-rome-historic-centre",
-          "name": "Historické centrum Říma",
-          "route": "/places/italy/rome/centro-storico",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 247
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
+          "distance_km": 246
         },
         {
           "id": "it-rome",
@@ -8528,6 +8520,14 @@ export default {
           "route": "/places/italy/rome",
           "country_code": "IT",
           "type": "city",
+          "distance_km": 247
+        },
+        {
+          "id": "it-rome-historic-centre",
+          "name": "Historické centrum Říma",
+          "route": "/places/italy/rome/centro-storico",
+          "country_code": "IT",
+          "type": "historic_area",
           "distance_km": 247
         },
         {
@@ -8565,14 +8565,6 @@ export default {
       ],
       "es": [
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 246
-        },
-        {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
@@ -8581,12 +8573,12 @@ export default {
           "distance_km": 246
         },
         {
-          "id": "it-rome-historic-centre",
-          "name": "Historické centrum Říma",
-          "route": "/places/italy/rome/centro-storico",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 247
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
+          "distance_km": 246
         },
         {
           "id": "it-rome",
@@ -8594,6 +8586,14 @@ export default {
           "route": "/places/italy/rome",
           "country_code": "IT",
           "type": "city",
+          "distance_km": 247
+        },
+        {
+          "id": "it-rome-historic-centre",
+          "name": "Historické centrum Říma",
+          "route": "/places/italy/rome/centro-storico",
+          "country_code": "IT",
+          "type": "historic_area",
           "distance_km": 247
         },
         {
@@ -8631,14 +8631,6 @@ export default {
       ],
       "fr": [
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 246
-        },
-        {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
@@ -8647,12 +8639,12 @@ export default {
           "distance_km": 246
         },
         {
-          "id": "it-rome-historic-centre",
-          "name": "Historické centrum Říma",
-          "route": "/places/italy/rome/centro-storico",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 247
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
+          "distance_km": 246
         },
         {
           "id": "it-rome",
@@ -8660,6 +8652,14 @@ export default {
           "route": "/places/italy/rome",
           "country_code": "IT",
           "type": "city",
+          "distance_km": 247
+        },
+        {
+          "id": "it-rome-historic-centre",
+          "name": "Historické centrum Říma",
+          "route": "/places/italy/rome/centro-storico",
+          "country_code": "IT",
+          "type": "historic_area",
           "distance_km": 247
         },
         {
@@ -8697,14 +8697,6 @@ export default {
       ],
       "it": [
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 246
-        },
-        {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
@@ -8713,12 +8705,12 @@ export default {
           "distance_km": 246
         },
         {
-          "id": "it-rome-historic-centre",
-          "name": "Historické centrum Říma",
-          "route": "/places/italy/rome/centro-storico",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 247
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
+          "distance_km": 246
         },
         {
           "id": "it-rome",
@@ -8726,6 +8718,14 @@ export default {
           "route": "/places/italy/rome",
           "country_code": "IT",
           "type": "city",
+          "distance_km": 247
+        },
+        {
+          "id": "it-rome-historic-centre",
+          "name": "Historické centrum Říma",
+          "route": "/places/italy/rome/centro-storico",
+          "country_code": "IT",
+          "type": "historic_area",
           "distance_km": 247
         },
         {
@@ -8763,14 +8763,6 @@ export default {
       ],
       "nl": [
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 246
-        },
-        {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
@@ -8779,12 +8771,12 @@ export default {
           "distance_km": 246
         },
         {
-          "id": "it-rome-historic-centre",
-          "name": "Historické centrum Říma",
-          "route": "/places/italy/rome/centro-storico",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 247
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
+          "distance_km": 246
         },
         {
           "id": "it-rome",
@@ -8792,6 +8784,14 @@ export default {
           "route": "/places/italy/rome",
           "country_code": "IT",
           "type": "city",
+          "distance_km": 247
+        },
+        {
+          "id": "it-rome-historic-centre",
+          "name": "Historické centrum Říma",
+          "route": "/places/italy/rome/centro-storico",
+          "country_code": "IT",
+          "type": "historic_area",
           "distance_km": 247
         },
         {
@@ -8831,6 +8831,14 @@ export default {
     "it-rome": {
       "cs": [
         {
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
           "id": "it-rome-historic-centre",
           "name": "Historické centrum Říma",
           "route": "/places/italy/rome/centro-storico",
@@ -8842,14 +8850,6 @@ export default {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
           "country_code": "IT",
           "type": "historic_area",
           "distance_km": 1
@@ -8897,6 +8897,14 @@ export default {
       ],
       "de": [
         {
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
           "id": "it-rome-historic-centre",
           "name": "Historické centrum Říma",
           "route": "/places/italy/rome/centro-storico",
@@ -8908,14 +8916,6 @@ export default {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
           "country_code": "IT",
           "type": "historic_area",
           "distance_km": 1
@@ -8963,6 +8963,14 @@ export default {
       ],
       "en": [
         {
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
           "id": "it-rome-historic-centre",
           "name": "Historické centrum Říma",
           "route": "/places/italy/rome/centro-storico",
@@ -8974,14 +8982,6 @@ export default {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
           "country_code": "IT",
           "type": "historic_area",
           "distance_km": 1
@@ -9029,6 +9029,14 @@ export default {
       ],
       "es": [
         {
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
           "id": "it-rome-historic-centre",
           "name": "Historické centrum Říma",
           "route": "/places/italy/rome/centro-storico",
@@ -9040,14 +9048,6 @@ export default {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
           "country_code": "IT",
           "type": "historic_area",
           "distance_km": 1
@@ -9095,6 +9095,14 @@ export default {
       ],
       "fr": [
         {
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
           "id": "it-rome-historic-centre",
           "name": "Historické centrum Říma",
           "route": "/places/italy/rome/centro-storico",
@@ -9106,14 +9114,6 @@ export default {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
           "country_code": "IT",
           "type": "historic_area",
           "distance_km": 1
@@ -9161,6 +9161,14 @@ export default {
       ],
       "it": [
         {
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
           "id": "it-rome-historic-centre",
           "name": "Historické centrum Říma",
           "route": "/places/italy/rome/centro-storico",
@@ -9172,14 +9180,6 @@ export default {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
           "country_code": "IT",
           "type": "historic_area",
           "distance_km": 1
@@ -9227,6 +9227,14 @@ export default {
       ],
       "nl": [
         {
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
           "id": "it-rome-historic-centre",
           "name": "Historické centrum Říma",
           "route": "/places/italy/rome/centro-storico",
@@ -9238,14 +9246,6 @@ export default {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
           "country_code": "IT",
           "type": "historic_area",
           "distance_km": 1
@@ -9311,19 +9311,19 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome-trastevere",
-          "name": "Trastevere",
-          "route": "/places/italy/rome/trastevere",
-          "country_code": "IT",
-          "type": "neighbourhood",
-          "distance_km": 2
-        },
-        {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
           "country_code": "IT",
           "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-trastevere",
+          "name": "Trastevere",
+          "route": "/places/italy/rome/trastevere",
+          "country_code": "IT",
+          "type": "neighbourhood",
           "distance_km": 2
         },
         {
@@ -9377,19 +9377,19 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome-trastevere",
-          "name": "Trastevere",
-          "route": "/places/italy/rome/trastevere",
-          "country_code": "IT",
-          "type": "neighbourhood",
-          "distance_km": 2
-        },
-        {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
           "country_code": "IT",
           "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-trastevere",
+          "name": "Trastevere",
+          "route": "/places/italy/rome/trastevere",
+          "country_code": "IT",
+          "type": "neighbourhood",
           "distance_km": 2
         },
         {
@@ -9443,19 +9443,19 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome-trastevere",
-          "name": "Trastevere",
-          "route": "/places/italy/rome/trastevere",
-          "country_code": "IT",
-          "type": "neighbourhood",
-          "distance_km": 2
-        },
-        {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
           "country_code": "IT",
           "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-trastevere",
+          "name": "Trastevere",
+          "route": "/places/italy/rome/trastevere",
+          "country_code": "IT",
+          "type": "neighbourhood",
           "distance_km": 2
         },
         {
@@ -9509,19 +9509,19 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome-trastevere",
-          "name": "Trastevere",
-          "route": "/places/italy/rome/trastevere",
-          "country_code": "IT",
-          "type": "neighbourhood",
-          "distance_km": 2
-        },
-        {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
           "country_code": "IT",
           "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-trastevere",
+          "name": "Trastevere",
+          "route": "/places/italy/rome/trastevere",
+          "country_code": "IT",
+          "type": "neighbourhood",
           "distance_km": 2
         },
         {
@@ -9575,19 +9575,19 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome-trastevere",
-          "name": "Trastevere",
-          "route": "/places/italy/rome/trastevere",
-          "country_code": "IT",
-          "type": "neighbourhood",
-          "distance_km": 2
-        },
-        {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
           "country_code": "IT",
           "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-trastevere",
+          "name": "Trastevere",
+          "route": "/places/italy/rome/trastevere",
+          "country_code": "IT",
+          "type": "neighbourhood",
           "distance_km": 2
         },
         {
@@ -9641,19 +9641,19 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome-trastevere",
-          "name": "Trastevere",
-          "route": "/places/italy/rome/trastevere",
-          "country_code": "IT",
-          "type": "neighbourhood",
-          "distance_km": 2
-        },
-        {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
           "country_code": "IT",
           "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-trastevere",
+          "name": "Trastevere",
+          "route": "/places/italy/rome/trastevere",
+          "country_code": "IT",
+          "type": "neighbourhood",
           "distance_km": 2
         },
         {
@@ -9707,19 +9707,19 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome-trastevere",
-          "name": "Trastevere",
-          "route": "/places/italy/rome/trastevere",
-          "country_code": "IT",
-          "type": "neighbourhood",
-          "distance_km": 2
-        },
-        {
           "id": "it-rome-north-villa-borghese",
           "name": "Severní Řím a Villa Borghese",
           "route": "/places/italy/rome/tridente-borghese",
           "country_code": "IT",
           "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-trastevere",
+          "name": "Trastevere",
+          "route": "/places/italy/rome/trastevere",
+          "country_code": "IT",
+          "type": "neighbourhood",
           "distance_km": 2
         },
         {
@@ -10239,11 +10239,11 @@ export default {
           "distance_km": 1
         },
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
           "distance_km": 2
         },
         {
@@ -10255,11 +10255,11 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
-          "country_code": "IT",
-          "type": "historic_area",
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
           "distance_km": 2
         },
         {
@@ -10305,11 +10305,11 @@ export default {
           "distance_km": 1
         },
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
           "distance_km": 2
         },
         {
@@ -10321,11 +10321,11 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
-          "country_code": "IT",
-          "type": "historic_area",
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
           "distance_km": 2
         },
         {
@@ -10371,11 +10371,11 @@ export default {
           "distance_km": 1
         },
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
           "distance_km": 2
         },
         {
@@ -10387,11 +10387,11 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
-          "country_code": "IT",
-          "type": "historic_area",
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
           "distance_km": 2
         },
         {
@@ -10437,11 +10437,11 @@ export default {
           "distance_km": 1
         },
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
           "distance_km": 2
         },
         {
@@ -10453,11 +10453,11 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
-          "country_code": "IT",
-          "type": "historic_area",
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
           "distance_km": 2
         },
         {
@@ -10503,11 +10503,11 @@ export default {
           "distance_km": 1
         },
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
           "distance_km": 2
         },
         {
@@ -10519,11 +10519,11 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
-          "country_code": "IT",
-          "type": "historic_area",
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
           "distance_km": 2
         },
         {
@@ -10569,11 +10569,11 @@ export default {
           "distance_km": 1
         },
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
           "distance_km": 2
         },
         {
@@ -10585,11 +10585,11 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
-          "country_code": "IT",
-          "type": "historic_area",
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
           "distance_km": 2
         },
         {
@@ -10635,11 +10635,11 @@ export default {
           "distance_km": 1
         },
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
           "distance_km": 2
         },
         {
@@ -10651,11 +10651,11 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
-          "country_code": "IT",
-          "type": "historic_area",
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
           "distance_km": 2
         },
         {
@@ -10703,14 +10703,6 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 2
-        },
-        {
           "id": "it-rome-ancient",
           "name": "Antický Řím",
           "route": "/places/italy/rome/ancient-rome",
@@ -10724,6 +10716,14 @@ export default {
           "route": "/places/italy/rome/tridente-borghese",
           "country_code": "IT",
           "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
           "distance_km": 2
         },
         {
@@ -10769,14 +10769,6 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 2
-        },
-        {
           "id": "it-rome-ancient",
           "name": "Antický Řím",
           "route": "/places/italy/rome/ancient-rome",
@@ -10790,6 +10782,14 @@ export default {
           "route": "/places/italy/rome/tridente-borghese",
           "country_code": "IT",
           "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
           "distance_km": 2
         },
         {
@@ -10835,14 +10835,6 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 2
-        },
-        {
           "id": "it-rome-ancient",
           "name": "Antický Řím",
           "route": "/places/italy/rome/ancient-rome",
@@ -10856,6 +10848,14 @@ export default {
           "route": "/places/italy/rome/tridente-borghese",
           "country_code": "IT",
           "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
           "distance_km": 2
         },
         {
@@ -10901,14 +10901,6 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 2
-        },
-        {
           "id": "it-rome-ancient",
           "name": "Antický Řím",
           "route": "/places/italy/rome/ancient-rome",
@@ -10922,6 +10914,14 @@ export default {
           "route": "/places/italy/rome/tridente-borghese",
           "country_code": "IT",
           "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
           "distance_km": 2
         },
         {
@@ -10967,14 +10967,6 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 2
-        },
-        {
           "id": "it-rome-ancient",
           "name": "Antický Řím",
           "route": "/places/italy/rome/ancient-rome",
@@ -10988,6 +10980,14 @@ export default {
           "route": "/places/italy/rome/tridente-borghese",
           "country_code": "IT",
           "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
           "distance_km": 2
         },
         {
@@ -11033,14 +11033,6 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 2
-        },
-        {
           "id": "it-rome-ancient",
           "name": "Antický Řím",
           "route": "/places/italy/rome/ancient-rome",
@@ -11054,6 +11046,14 @@ export default {
           "route": "/places/italy/rome/tridente-borghese",
           "country_code": "IT",
           "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
           "distance_km": 2
         },
         {
@@ -11099,14 +11099,6 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 2
-        },
-        {
           "id": "it-rome-ancient",
           "name": "Antický Řím",
           "route": "/places/italy/rome/ancient-rome",
@@ -11120,6 +11112,14 @@ export default {
           "route": "/places/italy/rome/tridente-borghese",
           "country_code": "IT",
           "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
           "distance_km": 2
         },
         {
@@ -11151,11 +11151,11 @@ export default {
     "it-vatican": {
       "cs": [
         {
-          "id": "it-rome-trastevere",
-          "name": "Trastevere",
-          "route": "/places/italy/rome/trastevere",
+          "id": "it-rome",
+          "name": "Řím",
+          "route": "/places/italy/rome",
           "country_code": "IT",
-          "type": "neighbourhood",
+          "type": "city",
           "distance_km": 2
         },
         {
@@ -11175,11 +11175,11 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome",
-          "name": "Řím",
-          "route": "/places/italy/rome",
+          "id": "it-rome-trastevere",
+          "name": "Trastevere",
+          "route": "/places/italy/rome/trastevere",
           "country_code": "IT",
-          "type": "city",
+          "type": "neighbourhood",
           "distance_km": 2
         },
         {
@@ -11217,11 +11217,11 @@ export default {
       ],
       "de": [
         {
-          "id": "it-rome-trastevere",
-          "name": "Trastevere",
-          "route": "/places/italy/rome/trastevere",
+          "id": "it-rome",
+          "name": "Řím",
+          "route": "/places/italy/rome",
           "country_code": "IT",
-          "type": "neighbourhood",
+          "type": "city",
           "distance_km": 2
         },
         {
@@ -11241,11 +11241,11 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome",
-          "name": "Řím",
-          "route": "/places/italy/rome",
+          "id": "it-rome-trastevere",
+          "name": "Trastevere",
+          "route": "/places/italy/rome/trastevere",
           "country_code": "IT",
-          "type": "city",
+          "type": "neighbourhood",
           "distance_km": 2
         },
         {
@@ -11283,11 +11283,11 @@ export default {
       ],
       "en": [
         {
-          "id": "it-rome-trastevere",
-          "name": "Trastevere",
-          "route": "/places/italy/rome/trastevere",
+          "id": "it-rome",
+          "name": "Řím",
+          "route": "/places/italy/rome",
           "country_code": "IT",
-          "type": "neighbourhood",
+          "type": "city",
           "distance_km": 2
         },
         {
@@ -11307,11 +11307,11 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome",
-          "name": "Řím",
-          "route": "/places/italy/rome",
+          "id": "it-rome-trastevere",
+          "name": "Trastevere",
+          "route": "/places/italy/rome/trastevere",
           "country_code": "IT",
-          "type": "city",
+          "type": "neighbourhood",
           "distance_km": 2
         },
         {
@@ -11349,11 +11349,11 @@ export default {
       ],
       "es": [
         {
-          "id": "it-rome-trastevere",
-          "name": "Trastevere",
-          "route": "/places/italy/rome/trastevere",
+          "id": "it-rome",
+          "name": "Řím",
+          "route": "/places/italy/rome",
           "country_code": "IT",
-          "type": "neighbourhood",
+          "type": "city",
           "distance_km": 2
         },
         {
@@ -11373,11 +11373,11 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome",
-          "name": "Řím",
-          "route": "/places/italy/rome",
+          "id": "it-rome-trastevere",
+          "name": "Trastevere",
+          "route": "/places/italy/rome/trastevere",
           "country_code": "IT",
-          "type": "city",
+          "type": "neighbourhood",
           "distance_km": 2
         },
         {
@@ -11415,11 +11415,11 @@ export default {
       ],
       "fr": [
         {
-          "id": "it-rome-trastevere",
-          "name": "Trastevere",
-          "route": "/places/italy/rome/trastevere",
+          "id": "it-rome",
+          "name": "Řím",
+          "route": "/places/italy/rome",
           "country_code": "IT",
-          "type": "neighbourhood",
+          "type": "city",
           "distance_km": 2
         },
         {
@@ -11439,11 +11439,11 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome",
-          "name": "Řím",
-          "route": "/places/italy/rome",
+          "id": "it-rome-trastevere",
+          "name": "Trastevere",
+          "route": "/places/italy/rome/trastevere",
           "country_code": "IT",
-          "type": "city",
+          "type": "neighbourhood",
           "distance_km": 2
         },
         {
@@ -11481,11 +11481,11 @@ export default {
       ],
       "it": [
         {
-          "id": "it-rome-trastevere",
-          "name": "Trastevere",
-          "route": "/places/italy/rome/trastevere",
+          "id": "it-rome",
+          "name": "Řím",
+          "route": "/places/italy/rome",
           "country_code": "IT",
-          "type": "neighbourhood",
+          "type": "city",
           "distance_km": 2
         },
         {
@@ -11505,11 +11505,11 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome",
-          "name": "Řím",
-          "route": "/places/italy/rome",
+          "id": "it-rome-trastevere",
+          "name": "Trastevere",
+          "route": "/places/italy/rome/trastevere",
           "country_code": "IT",
-          "type": "city",
+          "type": "neighbourhood",
           "distance_km": 2
         },
         {
@@ -11547,11 +11547,11 @@ export default {
       ],
       "nl": [
         {
-          "id": "it-rome-trastevere",
-          "name": "Trastevere",
-          "route": "/places/italy/rome/trastevere",
+          "id": "it-rome",
+          "name": "Řím",
+          "route": "/places/italy/rome",
           "country_code": "IT",
-          "type": "neighbourhood",
+          "type": "city",
           "distance_km": 2
         },
         {
@@ -11571,11 +11571,11 @@ export default {
           "distance_km": 2
         },
         {
-          "id": "it-rome",
-          "name": "Řím",
-          "route": "/places/italy/rome",
+          "id": "it-rome-trastevere",
+          "name": "Trastevere",
+          "route": "/places/italy/rome/trastevere",
           "country_code": "IT",
-          "type": "city",
+          "type": "neighbourhood",
           "distance_km": 2
         },
         {
@@ -12575,6 +12575,14 @@ export default {
           "distance_km": 149
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 161
+        },
+        {
           "id": "sk-banska-bystrica",
           "name": "Banská Bystrica",
           "route": "/places/slovakia/banska-bystrica",
@@ -12597,14 +12605,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 191
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 197
         }
       ],
       "de": [
@@ -12641,6 +12641,14 @@ export default {
           "distance_km": 149
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 161
+        },
+        {
           "id": "sk-banska-bystrica",
           "name": "Banská Bystrica",
           "route": "/places/slovakia/banska-bystrica",
@@ -12663,14 +12671,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 191
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 197
         }
       ],
       "en": [
@@ -12707,6 +12707,14 @@ export default {
           "distance_km": 149
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 161
+        },
+        {
           "id": "sk-banska-bystrica",
           "name": "Banská Bystrica",
           "route": "/places/slovakia/banska-bystrica",
@@ -12729,14 +12737,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 191
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 197
         }
       ],
       "es": [
@@ -12773,6 +12773,14 @@ export default {
           "distance_km": 149
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 161
+        },
+        {
           "id": "sk-banska-bystrica",
           "name": "Banská Bystrica",
           "route": "/places/slovakia/banska-bystrica",
@@ -12795,14 +12803,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 191
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 197
         }
       ],
       "fr": [
@@ -12839,6 +12839,14 @@ export default {
           "distance_km": 149
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 161
+        },
+        {
           "id": "sk-banska-bystrica",
           "name": "Banská Bystrica",
           "route": "/places/slovakia/banska-bystrica",
@@ -12861,14 +12869,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 191
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 197
         }
       ],
       "it": [
@@ -12905,6 +12905,14 @@ export default {
           "distance_km": 149
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 161
+        },
+        {
           "id": "sk-banska-bystrica",
           "name": "Banská Bystrica",
           "route": "/places/slovakia/banska-bystrica",
@@ -12927,14 +12935,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 191
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 197
         }
       ],
       "nl": [
@@ -12971,6 +12971,14 @@ export default {
           "distance_km": 149
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 161
+        },
+        {
           "id": "sk-banska-bystrica",
           "name": "Banská Bystrica",
           "route": "/places/slovakia/banska-bystrica",
@@ -12993,14 +13001,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 191
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 197
         }
       ]
     },
@@ -13967,6 +13967,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -13989,14 +13997,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "de": [
@@ -14033,6 +14033,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -14055,14 +14063,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klattau",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "en": [
@@ -14099,6 +14099,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -14121,14 +14129,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "es": [
@@ -14165,6 +14165,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -14187,14 +14195,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "fr": [
@@ -14231,6 +14231,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -14253,14 +14261,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "it": [
@@ -14297,6 +14297,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -14319,14 +14327,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "nl": [
@@ -14363,6 +14363,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -14385,14 +14393,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ]
     },
@@ -14431,6 +14431,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
@@ -14453,14 +14461,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 76
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 77
         }
       ],
       "de": [
@@ -14497,6 +14497,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
@@ -14519,14 +14527,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 76
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 77
         }
       ],
       "en": [
@@ -14563,6 +14563,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
@@ -14585,14 +14593,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 76
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 77
         }
       ],
       "es": [
@@ -14629,6 +14629,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
@@ -14651,14 +14659,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 76
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 77
         }
       ],
       "fr": [
@@ -14695,6 +14695,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
@@ -14717,14 +14725,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 76
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 77
         }
       ],
       "it": [
@@ -14761,6 +14761,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
@@ -14783,14 +14791,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 76
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 77
         }
       ],
       "nl": [
@@ -14827,6 +14827,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
@@ -14849,14 +14857,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 76
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 77
         }
       ]
     },
@@ -14871,6 +14871,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -14917,14 +14925,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 92
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 113
         }
       ],
       "de": [
@@ -14937,6 +14937,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -14983,14 +14991,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 92
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 113
         }
       ],
       "en": [
@@ -15003,6 +15003,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -15049,14 +15057,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 92
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 113
         }
       ],
       "es": [
@@ -15069,6 +15069,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -15115,14 +15123,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 92
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 113
         }
       ],
       "fr": [
@@ -15135,6 +15135,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -15181,14 +15189,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 92
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 113
         }
       ],
       "it": [
@@ -15201,6 +15201,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -15247,14 +15255,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 92
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 113
         }
       ],
       "nl": [
@@ -15267,6 +15267,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-slavonice",
+          "name": "Slavonice",
+          "route": "/places/czechia/slavonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -15313,16 +15321,472 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 92
+        }
+      ]
+    },
+    "cz-slavonice": {
+      "cs": [
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
         },
         {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 113
+          "distance_km": 67
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-spilberk",
+          "name": "Špilberk",
+          "route": "/places/czechia/brno/spilberk",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 93
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 67
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-spilberk",
+          "name": "Špilberk",
+          "route": "/places/czechia/brno/spilberk",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 93
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 67
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-spilberk",
+          "name": "Špilberk",
+          "route": "/places/czechia/brno/spilberk",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 93
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 67
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-spilberk",
+          "name": "Špilberk",
+          "route": "/places/czechia/brno/spilberk",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 93
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 67
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-spilberk",
+          "name": "Špilberk",
+          "route": "/places/czechia/brno/spilberk",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 93
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 67
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-spilberk",
+          "name": "Špilberk",
+          "route": "/places/czechia/brno/spilberk",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 93
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 67
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-spilberk",
+          "name": "Špilberk",
+          "route": "/places/czechia/brno/spilberk",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 93
         }
       ]
     }
   }
-};
+}
