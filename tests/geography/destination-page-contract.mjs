@@ -46,7 +46,7 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, ent
   requireMatch(/class=["'][^"']*photo-credit[^"']*["']/, 'photo attribution and license')
   requireMatch(/<section class=["']story["']/, 'editorial story section')
   requireMatch(/"@type":"BreadcrumbList"/, 'breadcrumb structured data')
-  requireMatch(/"@type":"City"/, 'destination structured data')
+  requireMatch(new RegExp('"@type":"' + entityType + '"'), 'destination structured data')
   if (!html.includes('lat=' + lat + '&')) failures.push('destination-specific map latitude')
   if (!html.includes('lon=' + lon + '&')) failures.push('destination-specific map longitude')
 
