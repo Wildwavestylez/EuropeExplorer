@@ -1103,6 +1103,45 @@
       ],
       "editorial_notes": "Historické centrum s náměstím Míru a renesančním zámkem u rybníka Vajgar.",
       "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-slavonice",
+      "name": "Slavonice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/slavonice",
+      "source_file": "functions/[lang]/places/czechia/slavonice.js",
+      "coordinates": {
+        "lat": 48.9979,
+        "lon": 15.3512
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Slavonice",
+        "de": "Slavonice",
+        "en": "Slavonice",
+        "es": "Slavonice",
+        "fr": "Slavonice",
+        "it": "Slavonice",
+        "nl": "Slavonice"
+      },
+      "aliases": [],
+      "editorial_notes": "Městská památková rezervace; renesanční měšťanské domy se sgrafity, náměstí Míru a Horní náměstí, kostel Nanebevzetí Panny Marie s městskou věží, středověké podzemí. Renesanční domy jsou na předběžném seznamu UNESCO, nikoli na Seznamu světového dědictví.",
+      "created_from": "new_destination_landing_page"
     }
   ]
 }
