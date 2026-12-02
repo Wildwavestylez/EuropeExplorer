@@ -1,4 +1,4 @@
-import { westBohemiaBreadcrumb, westBohemiaRelated, westBohemiaBreadcrumbSchema } from '../../../../_lib/west-bohemia-navigation.js'
+import { westBohemiaBreadcrumb, westBohemiaRelated, westBohemiaBreadcrumbSchema } from '../../../_lib/west-bohemia-navigation.js'
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/cheb'
 const CENTER = { lat: '50.0796', lon: '12.3739', zoom: '16' }
