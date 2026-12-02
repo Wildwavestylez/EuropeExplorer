@@ -65,6 +65,34 @@ test('Cheb, Marianske Lazne and Karlovy Vary follow the Plzen landing-page struc
   }
 })
 
+test('destination pages include map support before one localized map CTA and complete editorial discovery', () => {
+  const pages = ['cheb.js', 'marianske-lazne.js', 'karlovy-vary.js']
+  for (const file of pages) {
+    const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/' + file, import.meta.url), 'utf8')
+    assert.match(source, /class="map-support"/)
+    assert.match(source, /MAP_SUPPORT\[lang\]/)
+    assert.ok(source.indexOf('class="map-support"') < source.indexOf('class="hero-action"'))
+    assert.equal((source.match(/class="hero-action"/g) || []).length, 1, file + ' must have exactly one primary map CTA')
+    assert.equal((source.match(/<h1>/g) || []).length, 1, file + ' must have one H1')
+    assert.match(source, /<meta name="description"/)
+    assert.match(source, /rel="canonical"/)
+    assert.match(source, /hreflang="x-default"/)
+    assert.match(source, /property="og:title"/)
+    assert.match(source, /BreadcrumbList/)
+  }
+})
+
+test('related destination cards have localized destination-specific introductions and approximate distances', () => {
+  for (const locale of locales) {
+    for (const id of ['cz-cheb', 'cz-marianske-lazne', 'cz-karlovy-vary']) {
+      const html = westBohemiaRelated(locale, id)
+      assert.ok(html.includes('approx.') || html.includes('přibližně') || html.includes('ca.') || html.includes('aprox.') || html.includes('env.') || html.includes('circa'))
+      assert.match(html, /km/)
+      assert.ok(!html.includes('Four distinctive towns') && !html.includes('Vier unterschiedliche Städte'))
+    }
+  }
+})
+
 test('destination map links use query parameters supported by the existing map deep-link parser', () => {
   const app = fs.readFileSync(new URL('../../src/App.jsx', import.meta.url), 'utf8')
   for (const parameter of ['view', 'country', 'lat', 'lon', 'zoom', 'lang']) {
