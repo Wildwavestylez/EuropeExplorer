@@ -320,54 +320,83 @@ SEO and performance principles:
 
 The initial Wikimedia hotlinking approach is an operational convenience, not a permanent architectural requirement. Keep image source and license metadata separate from presentation so that a future approved user-submitted or Europe Explorer-owned photograph can replace an external image without redesigning the landing page. User-submitted images require review and explicit permission for the intended use before publication.
 
-## 5. Geographic and editorial relationship network
+## 5. Geographic destination discovery network
 
-The destination network should be generated before page delivery and stored as project data. Do not calculate distances, search for neighbours, or infer relationships during an HTTP request.
+The destination network is a continuously recalculated geographic index of published landing pages. Its purpose is to help visitors move from one real destination to the next while the catalogue grows from major cities and landmarks into more detailed local coverage.
 
-### 5.1 Central destination registry
+The network is generated before page delivery and stored as version-controlled project data. Never calculate distances, search for neighbours, or infer relationships during an HTTP request.
 
-Maintain a structured registry for destinations that may have landing pages. It should contain the minimum verified information needed for relationships, such as:
-- stable internal destination key;
-- destination type;
-- canonical route/slug;
-- representative latitude and longitude;
-- parent or administrative relationship where relevant;
-- editorial significance/category where useful;
-- map coverage state;
-- publication state.
+### 5.1 Every landing page is an individual destination
 
-The registry may include planned destinations that do not yet have a published landing page. Only published, indexable destinations may appear as clickable links on public pages.
+Each landing page represents one destination with its own verified representative coordinates. A large city may therefore have several distinct destination records and pages for its most important places.
 
-This registry is for the landing-page network. It does not replace or modify the map database.
+For example, Paris may have separate pages for:
+- Paris city centre;
+- the Eiffel Tower;
+- the Louvre;
+- Sacré-Cœur.
 
-### 5.2 Relationship generation
+These are four independent destinations in the network. The same principle applies to other major cities. A city does not need to be represented by only one page, and creating a landmark page must not be collapsed into the parent city's coordinates.
 
-Generate nearby/related links in a build-time or explicit content-generation step:
-- calculate straight-line distances from verified coordinates;
-- consider geographic proximity;
-- consider destination type and significance;
-- consider meaningful historical, cultural, landscape, or visitor relationships;
-- select a small, useful set of destinations for each page;
-- preserve deterministic ordering and output;
-- write the resulting relationships to version-controlled JSON or an equivalent static project artifact.
+Use the coordinates of the actual subject represented by each page. Do not substitute the city-centre coordinates for a landmark, or the map viewport centre for the destination's representative point. Parent/administrative relationships may be stored for breadcrumbs and editorial context, but they do not influence geographic ranking.
 
-The page request should read already prepared relationships. It must not perform geospatial calculations or database discovery at runtime.
+### 5.2 Exactly eight nearest destinations — no radius and no country boundary
 
-### 5.3 Manual editorial controls
+For every eligible destination, select the **eight geographically nearest other eligible destinations in the entire Europe Explorer registry**.
 
-Automatic selection must support manual overrides:
-- explicitly include a relevant destination;
-- explicitly exclude an unsuitable or misleading relationship;
-- optionally pin the order of selected links;
-- prevent duplicates and self-links.
+The rule is strict:
+- no maximum distance or radius is applied;
+- national, regional, administrative, and other borders do not restrict candidates;
+- candidates are ranked only by straight-line Haversine distance between their verified representative coordinates;
+- the current destination is excluded;
+- duplicate targets are excluded;
+- ties are resolved deterministically, using the stable destination ID after exact distance;
+- where at least eight eligible destinations exist, show exactly eight; where fewer than eight exist, show all available eligible destinations.
 
-Manual choices must survive regeneration. Keep geographic hierarchy (for example, a landmark belonging to a city) distinct from simple proximity. Do not assume that the nearest place is automatically the most relevant.
+Do not boost, pin, suppress, or reorder a destination because it is in the same city, shares a parent, has a higher significance tier, belongs to a preferred destination type, or has a manually declared editorial relationship. The eight-place list is geographic, not a relevance ranking or a manually curated recommendation list.
 
-### 5.4 Bidirectional relationships and new pages
+Display distances may be rounded to whole kilometres using standard mathematical rounding, but ranking must use the unrounded calculated distance.
 
-Where editorially appropriate, relationships should be reciprocal. When a new destination is published, regenerate the relationship network so existing pages can link to it as well as the new page linking to existing destinations.
+### 5.3 The network becomes more local as coverage grows
 
-A newly published page must not silently overwrite editorial exclusions or manual selections. Regeneration should be repeatable and deterministic.
+The network must adapt automatically as new destination pages are added.
+
+Example: during an early Paris rollout, four Paris pages may each show the other three Paris pages plus the five nearest eligible destinations elsewhere in Europe. The remaining places may initially include London, Luxembourg, Brussels, Amsterdam, or other destinations, depending entirely on the real coordinates and current registry.
+
+When a closer destination such as Reims Cathedral is added and becomes eligible, the generator recalculates the entire network. Reims enters the nearest-eight list wherever it qualifies and displaces the previous eighth-place candidate. It may therefore disappear from a more distant page's list, while remaining on pages for which it is still among the eight nearest.
+
+As more destinations are added around Paris, the lists naturally become more local. Nearby towns, landmarks, and cultural destinations progressively replace distant major cities. The same process applies throughout Europe: early broad links are temporary consequences of sparse coverage, not permanent editorial choices.
+
+Every registry change that affects eligible destinations or their coordinates must trigger a full deterministic regeneration. Recompute relationships for **all** eligible source destinations, not only the newly added page. Commit the regenerated output together with the registry change so that existing pages receive the updated lists.
+
+### 5.4 Eligibility, locales, and publication
+
+Only destinations that are active and genuinely published as public landing pages may appear as clickable links. A source file or successful local build alone does not prove that a production route is live. Keep publication and deployment verification states accurate.
+
+For each source page and locale:
+- include only targets that have a real published route in that same locale;
+- exclude the source page itself;
+- exclude duplicate target IDs;
+- return the nearest eligible targets in the same global distance order.
+
+A large city may have four or five major destination pages; a city with a richer set of essential landmarks may have more. Do not impose a universal cap on the number of pages belonging to one city. For example, the existing six Rome destinations may remain if each has a distinct editorial purpose. The network's eight-link limit applies to each page's outgoing discovery list, not to the number of pages a city may have.
+
+The nearest-eight graph provides natural stepping stones across Europe as coverage expands. However, geographic nearest-neighbour selection alone is not a mathematical guarantee that every possible destination is reachable from every other destination. Do not violate the strict eight-nearest rule to force a distant link; if network analysis reveals disconnected groups, report that as a separate coverage/navigation issue.
+
+### 5.5 Runtime and generated output
+
+Generate the complete network in a deterministic build/content-generation step and store the result as version-controlled data. Public page requests only read the precomputed relationships; they must not calculate distances or discover neighbours at runtime.
+
+The generator must:
+- process every eligible destination in the registry;
+- use the same eight-nearest global rule for every destination;
+- recalculate all source lists after a relevant registry change;
+- preserve locale availability and valid published routes;
+- sort by exact Haversine distance, with a deterministic tie-break;
+- produce stable output for unchanged inputs;
+- fail clearly on invalid coordinates, duplicate IDs/routes, or invalid registry references.
+
+Manual includes, exclusions, pinned order, parent-child priority, destination-type weighting, editorial relevance scoring, and distance-radius cutoffs must not alter the nearest-eight selection. If a separate editorial relationship is ever needed, it must be presented separately from this strictly geographic eight-place list and must not be mixed into it.
 
 ## 6. Localization requirements
 
