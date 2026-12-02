@@ -9,7 +9,7 @@ const CENTER = { lat: 48.745, lon: 14.107, zoom: 9 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Vodn%C3%AD_n%C3%A1dr%C5%BE_Lipno_01.jpg/1280px-Vodn%C3%AD_n%C3%A1dr%C5%BE_Lipno_01.jpg',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Vodn%C3%AD_n%C3%A1dr%C5%BE_Lipno_01.jpg/1280px-Vodn%C3%AD_n%C3%A1dr%C5%BE_Lipno_01.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Vodní_nádrž_Lipno_01.jpg',
   author: 'JirkaSv',
   license: 'CC BY-SA 4.0',
