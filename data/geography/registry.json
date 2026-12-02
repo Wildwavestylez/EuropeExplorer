@@ -441,7 +441,7 @@
       "name": "Pražský hrad",
       "country_code": "CZ",
       "type": "landmark",
-      "significance_tier": "tier_3",
+      "significance_tier": "tier_1",
       "record_status": "active",
       "publication_status": "source_implemented",
       "deployment_verified": false,
@@ -462,9 +462,21 @@
         "it",
         "nl"
       ],
-      "localized_names": {},
-      "aliases": [],
-      "editorial_notes": "",
+      "localized_names": {
+        "cs": "Pražský hrad",
+        "de": "Prager Burg",
+        "en": "Prague Castle",
+        "es": "Castillo de Praga",
+        "fr": "Château de Prague",
+        "it": "Castello di Praga",
+        "nl": "Praagse Burcht"
+      },
+      "aliases": [
+        "Prager Burg",
+        "Prague Castle",
+        "Praagse Burcht"
+      ],
+      "editorial_notes": "Významný hradní komplex a historické sídlo českých panovníků i prezidentů; samostatná turistická destinace zahrnující katedrálu sv. Víta, Starý královský palác, baziliku sv. Jiří a Zlatou uličku.",
       "created_from": "existing_page_inventory"
     },
     {
