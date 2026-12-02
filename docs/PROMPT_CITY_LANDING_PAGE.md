@@ -15,13 +15,15 @@ Repozitář:
 Před zahájením práce vždy načti a prostuduj:
 
 1. `docs/CITY_LANDING_CONTENT_STANDARD.md`
-2. Existující referenční implementaci:
+2. Aktuální strukturální a vizuální referenční implementaci:
+   `functions/[lang]/places/czechia/plzen.js`
+3. Technickou referenční implementaci pro SEO, SSR a mapové deep linky:
    `functions/[lang]/places/czechia/ceske-budejovice.js`
-3. Aktuální strukturu projektu, routování a sitemap.
+4. Aktuální strukturu projektu, routování a sitemap.
 
 Dokument CITY_LANDING_CONTENT_STANDARD.md je závazný obsahový a vizuální standard.
 
-České Budějovice jsou referenční implementací.
+Plzeň je aktuální strukturální a vizuální reference. České Budějovice zůstávají technickou referencí. Bruchsal je obsahovým benchmarkem pro kvalitu delšího příběhu.
 
 Nevytvářej nový standard, pokud to není výslovně požadováno.
 
@@ -104,24 +106,26 @@ CTA musí návštěvníka přivést do mapy Europe Exploreru.
 
 ### POVINNÉ UMÍSTĚNÍ CTA — MOBILE FIRST
 
-- Krátká podpůrná věta vysvětlující mapovou nabídku následuje bezprostředně po úvodním hooku; primární CTA je hned za ní. Všechny tři prvky zůstávají společně v hero sekci stránky.
-- Na mobilním telefonu musí návštěvník vidět H1, hook, krátkou podpůrnou větu a hlavní tlačítko jako jeden kompaktní úvodní blok, pokud možno bez nutnosti scrollovat.
-- Delší editorialní obsah a fotografie následují až po hlavním CTA; fotografie nesmí být vložena mezi hook a tlačítko.
-- CTA nesmí být na mobilu schované až pod hero sekcí ani až v další obsahové části stránky.
+- Hero obsahuje v tomto pořadí lokalizovaný breadcrumb, krátký destination kicker/headline, H1, stručný úvodní lead, podpůrnou větu o mapě a jedno primární CTA.
+- Na mobilu musí být H1, stručný lead, podpůrná věta a hlavní tlačítko součástí jednoho kompaktního úvodního bloku, pokud možno bez nutnosti scrollovat.
+- Na mobilu následuje fotografie bezprostředně po CTA. Delší editorialní příběh následuje až pod fotografií; nesmí být natlačen do krátkého hero leadu.
+- Na desktopu může být fotografie vedle textového sloupce, ale CTA musí zůstat bezprostředně za podpůrnou větou v textovém sloupci.
+- CTA nesmí být schované až pod hero sekcí ani až v další obsahové části stránky.
 - Použij pouze jedno primární CTA; nevytvářej jeho druhou duplicitní kopii v nižší části stránky.
 - CTA musí zůstat skutečným odkazem na správný mapový deep link a musí být pohodlně klikatelné na dotykovém displeji.
-- Rozvržení musí být responzivní. Pořadí obsahu musí zachovat jasnou hierarchii: hook → podpůrná věta → primární CTA.
-- Při kontrole vždy ověř mobilní zobrazení: H1, celý hook, podpůrná věta a tlačítko mají tvořit bezprostředně navazující úvodní blok. Pokud tlačítko kvůli výšce obsahu není viditelné bez scrollování, uprav délku textu, rozestupy a hero layout; neodstraňuj ani neskrývej CTA.
+- Zachovej logickou hierarchii: stručný lead → podpůrná věta → primární CTA → fotografie (mobil) → delší příběh → související destinace.
+- Při kontrole ověř, že CTA zůstává snadno dostupné a není odsunuté fotografií ani delším příběhem.
 
 Toto pravidlo je závazné pro všechna nová města i následné úpravy existujících landing pages.
 
 ### RESPONZIVNÍ ROZVRŽENÍ HERO A FOTOGRAFIE
 
 - **Desktop / široké obrazovky:** pokud to šířka dovolí, použij dvousloupcové rozvržení úvodní sekce. V jednom sloupci zůstane H1, hook, podpůrná věta a hlavní mapové CTA; ve druhém bude reprezentativní fotografie. Text a fotografie mají tvořit jeden vizuálně propojený úvodní celek.
-- **Mobil / úzké obrazovky:** obsah skládej do jednoho sloupce v pořadí H1 → hook → podpůrná věta → hlavní CTA → kompaktní fotografie. CTA musí zůstat součástí úvodního bloku a nesmí být odsunuté pod fotografii.
-- Fotografie má být na mobilu hned za CTA, nikoliv až na konci stránky nebo za doporučeními. Její výška musí být přiměřená a nesmí převzít celou první obrazovku.
+- **Mobil / úzké obrazovky:** obsah skládej do jednoho sloupce v pořadí breadcrumb → kicker/headline → H1 → stručný lead → podpůrná věta → hlavní CTA → fotografie. Delší editorialní příběh a související destinace následují až pod fotografií.
+- Fotografie má být na mobilu hned za CTA. Nemusí se celá vejít do první obrazovky; důležité je, aby byla brzy viditelná a nebyla oříznutá.
+- **Desktop / široké obrazovky:** použij dvousloupcové hero, pokud to šířka dovolí. Text a CTA zůstávají v jednom sloupci, reprezentativní fotografie je vedle nich.
 - Použij jedno responzivní umístění a jeden obrazový asset; nevytvářej duplicitní desktopovou a mobilní fotografii.
-- Zachovej přístupnost, stabilní poměr stran a výkon podle závazného standardu. Rozložení ověř na úzkém mobilu i širokém desktopu.
+- Zachovej přístupnost, přirozený poměr stran, stabilní rozměry a výkon podle závazného standardu. Rozložení ověř na úzkém mobilu i širokém desktopu.
 - Hlavní fotografii zobraz celou, bez automatického ořezu. Zachovej její přirozený poměr stran a nech výšku obrázku přizpůsobit šířce; nepoužívej pevný poměr stran ani maximální výšku, které by na mobilu nebo desktopu uřízly část dominanty.
 - Pokud je nutný pevný rámeček, použij `object-fit: contain`; případné volné místo slaď s pozadím stránky. Nikdy neořezávej důležitou část památky jen kvůli vyplnění rámečku.
 
@@ -135,6 +139,19 @@ Toto pravidlo je závazné pro všechna nová města i následné úpravy existu
 - Pokud se nepodaří najít vhodnou a právně ověřitelnou fotografii charakteristického místa, raději fotografii vynech. Náhodný nebo zavádějící obrázek není přijatelnou náhradou.
 
 Fotografie musí návštěvníkovi pomoci poznat, čím je právě toto město jedinečné. Nesmí být zaměnitelná s fotografií kteréhokoli jiného města.
+
+### DELŠÍ EDITORIALNÍ PŘÍBĚH A EVROPSKÉ PROPOJENÍ DESTINACÍ
+
+- Po hero sekci a fotografii zařaď samostatný delší editorialní příběh. Rozvíjej v něm historii, kulturu, architekturu, geografii nebo osobitost místa; neopakuj pouze hero lead.
+- Pod příběhem zobraz sekci souvisejících destinací podle aktuální implementace Plzně.
+- Hlavní nadpis této sekce má být univerzální a evropský. Výchozí české znění: **„Pokračujte v objevování Evropy“**. Přirozeně jej lokalizuj do všech sedmi jazyků.
+- Nad hlavním nadpisem ponech menší geografický štítek skutečného regionu, například **„Západní Čechy“**. Pod kartami ponech odkaz na odpovídající skutečnou regionální stránku.
+- Regionální štítek a odkaz zachovávají geografickou hierarchii; evropský nadpis vyjadřuje širší účel Europe Exploreru. Jedno nesmí nahrazovat druhé.
+- Související destinace mohou vést přes hranice regionů i států, pokud mají skutečnou geografickou, historickou, kulturní nebo návštěvnickou souvislost. Nevynucuj zahraniční odkazy jen kvůli dojmu evropského rozsahu.
+- Úvodní věta sekce má vysvětlit, proč jsou doporučená místa propojená. Nepředstírej, že všechna leží ve stejném regionu nebo státě.
+- Zobraz pouze kurátorovaný výběr skutečně publikovaných landing pages. Vzdálenosti uváděj jen tehdy, jsou-li vypočítané z ověřených souřadnic.
+
+
 
 
 Zachovej konzistentní URL strukturu:
