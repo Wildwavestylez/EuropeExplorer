@@ -147,7 +147,7 @@ Fotografie musí návštěvníkovi pomoci poznat, čím je právě toto město j
 - Obsah sekce pochází výhradně z vygenerovaných dat `data/geography/relations-data.js` a z centrálního registru `data/geography/registry.json`. Stránka musí být v registru a její route musí odpovídat skutečné implementaci.
 - Každá stránka zobrazuje přesně osm nejbližších jiných způsobilých destinací z celé evropské sítě, pokud jich existuje alespoň osm; jinak zobrazí všechny dostupné. Neexistuje limit 250 km ani omezení státními či regionálními hranicemi.
 - Pořadí určuje výhradně nezaokrouhlená Haversinova vzdálenost mezi ověřenými reprezentativními souřadnicemi jednotlivých stránek. Vlastní stránka a duplicity jsou vyloučeny. Rodičovská vazba, významnost, typ destinace, ruční relevance ani redakční preference pořadí nemění.
-- Každá samostatná stránka památky či části velkého města je samostatným bodem s vlastními souřadnicemi. Například centrum Paříže, Eiffelova věž, Louvre a Sacré-Cœur nejsou jedna destinace se společným bodem.
+- Každá samostatná stránka památky, historické oblasti, čtvrti nebo jiné části velkého města je samostatným bodem s vlastními ověřenými souřadnicemi. Neslučuj různé stránky do jednoho městského bodu.
 - Síť se při přidání, odebrání, pozastavení nebo změně souřadnic destinace kompletně přepočítá. Nové bližší místo se zařadí a může vytlačit dosavadní osmou nejvzdálenější položku. Jak se databáze zahušťuje, vzdálenější města přirozeně nahrazují bližší místa v okolí.
 - Do konkrétní jazykové verze patří pouze cíle se skutečně implementovanou a odpovídající jazykovou route. Nikdy nevymýšlej chybějící jazykovou variantu ani veřejný odkaz.
 - Regionální štítek a odkaz na regionální stránku mohou zůstat jako samostatná navigační vrstva, pokud je daná stránka skutečně implementovaná. Nesmějí ovlivňovat ani nahrazovat automatický seznam osmi nejbližších destinací.
@@ -216,9 +216,9 @@ Povinný postup:
 
 ### Síť se automaticky zpřesňuje s růstem databáze
 
-Velká města mohou mít více samostatných landing pages. Paříž může mít například širší centrum, Eiffelovu věž, Louvre a Sacré-Cœur. Každá z těchto stránek je samostatný bod s vlastními souřadnicemi. Obvykle počítej se čtyřmi až pěti zásadními stránkami pro velké město, ale nevynucuj pevný limit. Již existujících šest římských destinací může zůstat, pokud každá představuje samostatné významné místo.
+Velká města mohou mít více samostatných landing pages pro své hlavní památky, historické oblasti, čtvrti nebo jiné významné části. Každá stránka je samostatný bod s vlastními ověřenými souřadnicemi. Obvykle počítej se čtyřmi až pěti zásadními stránkami pro velké město, ale nevynucuj pevný limit. Již existujících šest římských destinací může zůstat, pokud každá představuje samostatné významné místo.
 
-V počáteční fázi může stránka vedle ostatních pařížských míst zobrazovat i vzdálenější evropská města, protože v databázi zatím chybí bližší destinace. Jakmile přibudou další místa v okolí, plný přepočet je automaticky zařadí před vzdálenější kandidáty. Dosavadní osmá nejvzdálenější destinace vypadne, pokud už nepatří mezi osm nejbližších.
+V počáteční fázi může stránka zobrazovat i vzdálenější evropské destinace, protože v databázi zatím chybí bližší místa. Jakmile přibudou další destinace v okolí, plný přepočet je automaticky zařadí před vzdálenější kandidáty. Dosavadní osmá nejvzdálenější destinace vypadne, pokud už nepatří mezi osm nejbližších.
 
 Výsledkem má být postupně hustší a lokálnější síť. Vzdálená města se z okolních seznamů přirozeně vytratí, jakmile je nahradí nově zpracované bližší destinace. Neudržuj ručně seznamy sousedů a nevytvářej zvláštní výjimky pro jednotlivá města.
 
