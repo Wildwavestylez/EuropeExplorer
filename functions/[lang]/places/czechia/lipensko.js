@@ -24,32 +24,32 @@ const LANGS = {
       [
         "Horní Planá",
         "Severní břeh přehrady, pláže a krajina spojená se spisovatelem Adalbertem Stifterem.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.767&lon=14.032&zoom=13"
       ],
       [
         "Černá v Pošumaví",
         "Poloostrovy, zátoky a výchozí bod pro poznávání centrální části Lipna.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.745&lon=14.107&zoom=13"
       ],
       [
         "Frymburk",
         "Historické městečko na poloostrově s výhledy přes vodní hladinu.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.660&lon=14.165&zoom=13"
       ],
       [
         "Lipno nad Vltavou",
         "Kramolín, Stezka korunami stromů a jižní břeh přehrady.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.639&lon=14.229&zoom=13"
       ],
       [
         "Vyšší Brod",
         "Cisterciácký klášter a údolí horní Vltavy pod přehradou.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.615&lon=14.311&zoom=13"
       ],
       [
         "Vítkův hrádek",
         "Zřícenina nad Svatotomášským pohořím s dalekými výhledy na Lipensko.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.652&lon=14.060&zoom=13"
       ]
     ]
   },
@@ -70,32 +70,32 @@ const LANGS = {
       [
         "Horní Planá",
         "Nordufer, Strände und die mit Adalbert Stifter verbundene Landschaft.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.767&lon=14.032&zoom=13"
       ],
       [
         "Černá v Pošumaví",
         "Halbinseln, Buchten und ein guter Ausgangspunkt für den mittleren Seeabschnitt.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.745&lon=14.107&zoom=13"
       ],
       [
         "Frymburk",
         "Historischer Ort auf einer Halbinsel mit Blick über den See.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.660&lon=14.165&zoom=13"
       ],
       [
         "Lipno nad Vltavou",
         "Kramolín, Baumwipfelpfad und das Südufer des Stausees.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.639&lon=14.229&zoom=13"
       ],
       [
         "Vyšší Brod",
         "Zisterzienserkloster und das Tal der oberen Moldau unterhalb des Stausees.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.615&lon=14.311&zoom=13"
       ],
       [
         "Vítkův hrádek",
         "Burgruine mit weitem Blick über das Lipno-Gebiet.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.652&lon=14.060&zoom=13"
       ]
     ]
   },
@@ -116,32 +116,32 @@ const LANGS = {
       [
         "Horní Planá",
         "Northern shore, beaches and landscapes associated with writer Adalbert Stifter.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.767&lon=14.032&zoom=13"
       ],
       [
         "Černá v Pošumaví",
         "Peninsulas, coves and a useful starting point for the central reservoir.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.745&lon=14.107&zoom=13"
       ],
       [
         "Frymburk",
         "A historic small town on a peninsula overlooking the water.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.660&lon=14.165&zoom=13"
       ],
       [
         "Lipno nad Vltavou",
         "Kramolín, the Treetop Walkway and the southern shore.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.639&lon=14.229&zoom=13"
       ],
       [
         "Vyšší Brod",
         "A Cistercian monastery and the upper Vltava valley below the reservoir.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.615&lon=14.311&zoom=13"
       ],
       [
         "Vítkův hrádek",
         "A hilltop castle ruin with wide views across the Lipno landscape.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.652&lon=14.060&zoom=13"
       ]
     ]
   },
@@ -162,32 +162,32 @@ const LANGS = {
       [
         "Horní Planá",
         "Orilla norte, playas y paisajes vinculados al escritor Adalbert Stifter.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.767&lon=14.032&zoom=13"
       ],
       [
         "Černá v Pošumaví",
         "Penínsulas, bahías y un buen punto de partida para la parte central del embalse.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.745&lon=14.107&zoom=13"
       ],
       [
         "Frymburk",
         "Pequeña localidad histórica en una península con vistas al agua.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.660&lon=14.165&zoom=13"
       ],
       [
         "Lipno nad Vltavou",
         "Kramolín, el sendero entre las copas de los árboles y la orilla sur.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.639&lon=14.229&zoom=13"
       ],
       [
         "Vyšší Brod",
         "Monasterio cisterciense y valle del alto Moldava bajo el embalse.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.615&lon=14.311&zoom=13"
       ],
       [
         "Vítkův hrádek",
         "Ruinas de un castillo en altura con amplias vistas de Lipno.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.652&lon=14.060&zoom=13"
       ]
     ]
   },
@@ -208,32 +208,32 @@ const LANGS = {
       [
         "Horní Planá",
         "Rive nord, plages et paysages associés à l’écrivain Adalbert Stifter.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.767&lon=14.032&zoom=13"
       ],
       [
         "Černá v Pošumaví",
         "Péninsules, anses et point de départ pratique pour le centre du lac.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.745&lon=14.107&zoom=13"
       ],
       [
         "Frymburk",
         "Petite ville historique sur une presqu’île avec vue sur l’eau.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.660&lon=14.165&zoom=13"
       ],
       [
         "Lipno nad Vltavou",
         "Kramolín, le sentier dans les arbres et la rive sud du lac.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.639&lon=14.229&zoom=13"
       ],
       [
         "Vyšší Brod",
         "Abbaye cistercienne et vallée de la haute Vltava en aval du réservoir.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.615&lon=14.311&zoom=13"
       ],
       [
         "Vítkův hrádek",
         "Ruines d’un château en hauteur offrant de vastes panoramas sur Lipno.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.652&lon=14.060&zoom=13"
       ]
     ]
   },
@@ -254,32 +254,32 @@ const LANGS = {
       [
         "Horní Planá",
         "Riva nord, spiagge e paesaggi legati allo scrittore Adalbert Stifter.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.767&lon=14.032&zoom=13"
       ],
       [
         "Černá v Pošumaví",
         "Penisole, baie e un buon punto di partenza per la parte centrale del lago.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.745&lon=14.107&zoom=13"
       ],
       [
         "Frymburk",
         "Borgo storico su una penisola con vista sull’acqua.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.660&lon=14.165&zoom=13"
       ],
       [
         "Lipno nad Vltavou",
         "Kramolín, il percorso tra le chiome degli alberi e la riva sud.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.639&lon=14.229&zoom=13"
       ],
       [
         "Vyšší Brod",
         "Monastero cistercense e valle dell’alto corso della Moldava sotto il bacino.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.615&lon=14.311&zoom=13"
       ],
       [
         "Vítkův hrádek",
         "Rovine di un castello in altura con ampie vedute sulla regione di Lipno.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.652&lon=14.060&zoom=13"
       ]
     ]
   },
@@ -300,32 +300,32 @@ const LANGS = {
       [
         "Horní Planá",
         "Noordoever, stranden en landschappen die verbonden zijn met schrijver Adalbert Stifter.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.767&lon=14.032&zoom=13"
       ],
       [
         "Černá v Pošumaví",
         "Schiereilanden, baaien en een goed vertrekpunt voor het centrale deel van het meer.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.745&lon=14.107&zoom=13"
       ],
       [
         "Frymburk",
         "Historisch stadje op een schiereiland met uitzicht over het water.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.660&lon=14.165&zoom=13"
       ],
       [
         "Lipno nad Vltavou",
         "Kramolín, het boomkroonpad en de zuidelijke oever van het meer.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.639&lon=14.229&zoom=13"
       ],
       [
         "Vyšší Brod",
         "Cisterciënzerklooster en het dal van de bovenloop van de Moldau onder het stuwmeer.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.615&lon=14.311&zoom=13"
       ],
       [
         "Vítkův hrádek",
         "Kasteelruïne op hoogte met weidse uitzichten over de Lipno-regio.",
-        "/places/czechia"
+        "/?view=map&country=CZ&lat=48.652&lon=14.060&zoom=13"
       ]
     ]
   }
