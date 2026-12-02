@@ -925,6 +925,47 @@
       ],
       "editorial_notes": "Historické královské město a kulturní centrum Chodska; městská památková rezervace.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-prague-national-theatre",
+      "name": "Národní divadlo",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/national-theatre",
+      "source_file": "functions/[lang]/places/czechia/prague/national-theatre.js",
+      "coordinates": {
+        "lat": 50.081,
+        "lon": 14.4136
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Nationaltheater Prag",
+        "en": "National Theatre",
+        "es": "Teatro Nacional",
+        "fr": "Théâtre national",
+        "it": "Teatro Nazionale",
+        "nl": "Nationaal Theater"
+      },
+      "aliases": [
+        "National Theatre Prague",
+        "Národní divadlo v Praze"
+      ],
+      "editorial_notes": "Samostatná stránka pražské dominanty; souřadnice reprezentují samotnou budovu.",
+      "created_from": "new_destination_page"
     }
   ]
 }

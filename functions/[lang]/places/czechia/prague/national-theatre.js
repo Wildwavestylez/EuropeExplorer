@@ -228,7 +228,7 @@ export async function onRequestGet({params}) {
 <figure class="hero-media"><img class="hero-photo" src="${PHOTO.src}" alt="${esc(t.alt)}" width="1280" height="960" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.file}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </section>
 <section class="story" aria-labelledby="story-title"><div class="story-inner"><h2 id="story-title">${esc(t.storyTitle)}</h2>${paragraphs}<h3>${esc(t.secondTitle)}</h3>${second}<div class="fact"><strong>${lang==='cs'?'Věděli jste?':lang==='de'?'Schon gewusst?':lang==='en'?'Did you know?':lang==='es'?'¿Sabías que…?':lang==='fr'?'Le saviez-vous ?':lang==='it'?'Lo sapevi?':'Wist je dat?'}</strong> ${esc(t.fact)}</div></div></section>
-<section class="discover" aria-labelledby="discover-title"><div class="discover-inner"><h2 id="discover-title">${esc(t.discover)}</h2><p>${esc(t.intro)}</p><div class="cards">${cards}</div></div></section>
+<!-- Shared destination middleware injects the generated nearest-eight discovery list. -->
 </main><footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/">${esc(t.back)} ↗</a></footer>
 </div></body></html>`
   return new Response(html,{headers:{'content-type':'text/html; charset=utf-8','cache-control':'public, max-age=300, s-maxage=1800','x-content-type-options':'nosniff'}})

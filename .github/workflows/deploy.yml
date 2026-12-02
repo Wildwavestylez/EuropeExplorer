@@ -1,13 +1,10 @@
 name: Validate Europe Explorer
-
 on:
   push:
     branches: [main]
   workflow_dispatch:
-
 permissions:
   contents: read
-
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -20,7 +17,11 @@ jobs:
           node-version: 20
       - name: Install dependencies
         run: npm install
-      - name: Test geographic relationship generator
+      - name: Regenerate complete global nearest-eight network
+        run: npm run geography:generate
+      - name: Test geographic generator and rendering
         run: npm run test:geography
       - name: Build
         run: npm run build
+      - name: Verify generated network is committed
+        run: git diff --exit-code -- data/geography/relations.json data/geography/relations-data.js

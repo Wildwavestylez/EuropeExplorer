@@ -1,83 +1,12 @@
-import test from "node:test";
-import assert from "node:assert/strict";
-import { buildRelations, haversineKm } from "../../scripts/geography/generate-relations.mjs";
-
-const rules = { distance: { maximum_radius_km: 250 }, selection: { max_links_per_page: 8 } };
-const destination = (id, extra = {}) => ({
-  id, name: id, country_code: "CZ", type: "city", significance_tier: "tier_2",
-  record_status: "active", publication_status: "published", deployment_verified: true,
-  route: "/places/" + id, coordinates: { lat: 50, lon: 14 }, parent_id: null,
-  supported_languages: ["cs", "en"], ...extra
-});
-const registry = (destinations) => ({ registry_version: 1, destinations });
-
-test("Haversine returns plausible distance and zero for same point", () => {
-  assert.equal(haversineKm({lat: 50, lon: 14}, {lat: 50, lon: 14}), 0);
-  assert.ok(haversineKm({lat: 50, lon: 14}, {lat: 51, lon: 14}) > 110);
-});
-
-test("production includes only verified published pages", () => {
-  const items = [
-    destination("live"),
-    destination("live2", { coordinates: { lat: 50.1, lon: 14 } }),
-    destination("source", { publication_status: "source_implemented", deployment_verified: false }),
-    destination("unverified", { deployment_verified: false })
-  ];
-  const out = buildRelations(registry(items), rules, { destinations: {} });
-  assert.deepEqual(Object.keys(out.relations).sort(), ["live", "live2"]);
-});
-
-test("preview can include source-implemented records but remains separate mode", () => {
-  const items = [
-    destination("live"),
-    destination("source", { publication_status: "source_implemented", deployment_verified: false })
-  ];
-  const out = buildRelations(registry(items), rules, { destinations: {} }, { preview: true });
-  assert.equal(out.generation_mode, "preview_source_implemented");
-  assert.deepEqual(Object.keys(out.relations).sort(), ["live", "source"]);
-});
-
-test("self links, duplicate targets and missing locales are excluded", () => {
-  const a = destination("a");
-  const b = destination("b");
-  const c = destination("c", { supported_languages: ["en"] });
-  const out = buildRelations(registry([a, b, c]), rules, { destinations: {} });
-  assert.deepEqual(out.relations.a.cs.map(x => x.id), ["b"]);
-  assert.deepEqual(out.relations.a.en.map(x => x.id).sort(), ["b", "c"]);
-  assert.ok(!out.relations.a.cs.some(x => x.id === "a"));
-});
-
-test("nearest destinations are ordered by exact distance; distances are rounded to whole km; exclusions win", () => {
-  const parent = destination("parent");
-  const child = destination("child", { parent_id: "parent", coordinates: {lat: 51, lon: 14} });
-  const manual = destination("manual", { coordinates: {lat: 50.2, lon: 14} });
-  const excluded = destination("excluded");
-  const overrides = { destinations: { parent: { include: ["manual"], exclude: ["excluded"] } } };
-  const out = buildRelations(registry([parent, child, manual, excluded]), rules, overrides);
-  const ids = out.relations.parent.cs.map(x => x.id);
-  assert.ok(ids.includes("child"));
-  assert.ok(ids.includes("manual"));
-  assert.ok(!ids.includes("excluded"));
-  assert.equal(ids[0], "manual");
-  assert.deepEqual(out.relations.parent.cs.map(x => x.distance_km), [22, 111]);
-  assert.ok(out.relations.parent.cs.every(x => Number.isInteger(x.distance_km)));
-});
-
-test("pilot mode can select a group of source-implemented destinations", () => {
-  const items = [
-    destination("plzen"),
-    destination("cheb", { coordinates: { lat: 50.1, lon: 13 } }),
-    destination("marianske", { coordinates: { lat: 50.2, lon: 13 } }),
-    destination("unrelated", { coordinates: { lat: 48, lon: 18 } })
-  ];
-  const out = buildRelations(registry(items), rules, { destinations: {} }, { preview: true });
-  const pilotIds = ["plzen", "cheb", "marianske"];
-  const selected = Object.fromEntries(pilotIds.map((id) => [id, out.relations[id]]));
-  assert.deepEqual(Object.keys(selected), pilotIds);
-  assert.equal(Object.keys(selected).length, 3);
-  assert.ok(selected.plzen.cs.some((item) => item.id === "cheb"));
-});
-
-test("invalid limits fail closed", () => {
-  assert.throws(() => buildRelations(registry([]), {distance:{maximum_radius_km:null},selection:{max_links_per_page:8}}, {destinations:{}}));
-});
+import test from "node:test";import assert from "node:assert/strict";import{buildRelations,haversineKm,validateRegistry}from"../../scripts/geography/generate-relations.mjs";
+const rules={selection:{max_links_per_page:8}},destination=(id,extra={})=>({id,name:id,country_code:"CZ",type:"city",significance_tier:"tier_2",record_status:"active",publication_status:"published",deployment_verified:true,route:"/places/"+id,source_file:"functions/[lang]/places/"+id+".js",coordinates:{lat:50,lon:14},parent_id:null,supported_languages:["cs","en"],...extra}),registry=destinations=>({registry_version:1,destinations});
+test("Haversine returns plausible distance and zero for same point",()=>{assert.equal(haversineKm({lat:50,lon:14},{lat:50,lon:14}),0);assert.ok(haversineKm({lat:50,lon:14},{lat:51,lon:14})>110);});
+test("selects eight nearest globally, across borders and beyond 250 km",()=>{const out=buildRelations(registry([destination("source"),...Array.from({length:10},(_,i)=>destination("target-"+i,{country_code:i===0?"DE":"CZ",coordinates:{lat:50+(i+1)*.1,lon:14}}))]),rules),links=out.relations.source.cs;assert.equal(links.length,8);assert.equal(links[0].id,"target-0");assert.ok(links.some(x=>x.country_code==="DE"));assert.equal(out.generation_mode,"global_nearest_eight");assert.equal(out.settings.maximum_radius_km,null);});
+test("fewer than eight destinations are all returned",()=>{const out=buildRelations(registry([destination("a"),destination("b"),destination("c")]),rules);assert.deepEqual(out.relations.a.cs.map(x=>x.id),["b","c"]);});
+test("parent and editorial metadata never boost ranking",()=>{const out=buildRelations(registry([destination("source"),destination("parent",{coordinates:{lat:51,lon:14}}),destination("near",{coordinates:{lat:50.01,lon:14},parent_id:"source",significance_tier:"tier_4"})]),rules);assert.deepEqual(out.relations.source.cs.map(x=>x.id),["near","parent"]);});
+test("locale availability is respected and self-links are excluded",()=>{const out=buildRelations(registry([destination("a"),destination("b",{coordinates:{lat:50.1,lon:14}}),destination("de-only",{coordinates:{lat:50.2,lon:14},supported_languages:["de"]})]),rules);assert.deepEqual(out.relations.a.cs.map(x=>x.id),["b"]);assert.deepEqual(out.relations.a.en.map(x=>x.id),["b"]);assert.deepEqual(out.relations.a.de.map(x=>x.id),["de-only"]);});
+test("new closer destination displaces former eighth after full regeneration",()=>{const base=[destination("source"),...Array.from({length:8},(_,i)=>destination("old-"+i,{coordinates:{lat:50+(i+1)*.1,lon:14}}))],before=buildRelations(registry(base),rules);assert.equal(before.relations.source.cs.length,8);const ids=buildRelations(registry([...base,destination("new-closer",{coordinates:{lat:50.005,lon:14}})]),rules).relations.source.cs.map(x=>x.id);assert.ok(ids.includes("new-closer"));assert.ok(!ids.includes("old-7"));});
+test("equal distances use stable ID tie-break",()=>{const out=buildRelations(registry([destination("source"),destination("z",{coordinates:{lat:50.1,lon:14}}),destination("a",{coordinates:{lat:50.1,lon:14}})]),rules);assert.deepEqual(out.relations.source.cs.map(x=>x.id),["a","z"]);});
+test("only active implemented or published destinations participate",()=>{const out=buildRelations(registry([destination("live"),destination("source",{publication_status:"source_implemented",deployment_verified:false}),destination("paused",{record_status:"paused"}),destination("candidate",{record_status:"candidate",publication_status:"not_started"}),destination("retired",{publication_status:"retired"})]),rules);assert.deepEqual(Object.keys(out.relations).sort(),["live","source"]);});
+test("registry validation rejects duplicate IDs, routes and invalid coordinates",()=>{assert.throws(()=>validateRegistry(registry([destination("a"),destination("a")])),/duplicate destination ID/);assert.throws(()=>validateRegistry(registry([destination("a"),destination("b",{route:"/places/a"})])),/duplicate destination route/);assert.throws(()=>validateRegistry(registry([destination("bad",{coordinates:{lat:91,lon:14}})])),/Invalid representative coordinates/);});
+test("selection count is locked to eight",()=>{assert.throws(()=>buildRelations(registry([destination("a")]),{selection:{max_links_per_page:7}}),/exactly 8/);});
