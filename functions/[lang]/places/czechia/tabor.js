@@ -6,7 +6,7 @@ const NAME = 'Tábor'
 const CENTER = { lat: '49.4141', lon: '14.6587', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/T%C3%A1bor%2C_%C5%BDi%C5%BEkovo_n%C3%A1m%C4%9Bst%C3%AD_jihoz%C3%A1pad_%282%29.jpg/1280px-T%C3%A1bor%2C_%C5%BDi%C5%BEkovo_n%C3%A1m%C4%9Bst%C3%AD_jihoz%C3%A1pad_%282%29.jpg',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/T%C3%A1bor%2C_%C5%BDi%C5%BEkovo_n%C3%A1m%C4%9Bst%C3%AD_jihoz%C3%A1pad_%282%29.jpg/1280px-T%C3%A1bor%2C_%C5%BDi%C5%BEkovo_n%C3%A1m%C4%9Bst%C3%AD_jihoz%C3%A1pad_%282%29.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Tábor,_Žižkovo_náměstí_jihozápad_(2).jpg',
   author: 'Palickap',
   license: 'CC BY 4.0',
