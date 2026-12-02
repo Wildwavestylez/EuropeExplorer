@@ -5,6 +5,10 @@ const CENTER = { lat: '50.0796', lon: '12.3739', zoom: '16' }
 const LANGS = {
   "cs": {
     "locale": "cs_CZ",
+    "lead": "Na západním okraji Čech se setkávají české a německé dějiny. Cheb si dodnes uchoval středověké náměstí se Špalíčkem a nad městem se zvedá románský hrad s Černou věží.",
+    "factLabel": "Věděli jste?",
+    "fact": "Špalíček tvoří jedenáct domů, jejichž počátky sahají do 13. století. Při obnově města v 50. letech dokonce hrozilo, že budou zbourány.",
+    "imageAlt": "Špalíček, jedenáct středověkých kupeckých domů na náměstí Krále Jiřího z Poděbrad v Chebu",
     "title": "Cheb – Středověká tvář českého pohraničí | Europe Explorer",
     "description": "Poznejte Cheb, historické pohraniční město se Špalíčkem, románským hradem a příběhem Albrechta z Valdštejna.",
     "eyebrow": "ZÁPADNÍ ČECHY · ČESKO",
@@ -18,6 +22,10 @@ const LANGS = {
   },
   "de": {
     "locale": "de_DE",
+    "lead": "Am westlichen Rand Böhmens begegnen sich tschechische und deutsche Geschichte. Eger hat seinen mittelalterlichen Marktplatz mit dem Špalíček bewahrt; über der Stadt erhebt sich die romanische Burg mit dem Schwarzen Turm.",
+    "factLabel": "Wussten Sie schon?",
+    "fact": "Der Špalíček besteht aus elf Häusern, deren Ursprünge bis ins 13. Jahrhundert zurückreichen. Während der Stadterneuerung in den 1950er-Jahren drohte dem Ensemble sogar der Abriss.",
+    "imageAlt": "Špalíček, elf mittelalterliche Kaufmannshäuser am Georg-von-Podiebrad-Platz in Cheb",
     "title": "Cheb – Mittelalterliches Erbe im böhmischen Grenzland | Europe Explorer",
     "description": "Entdecke Cheb (Eger), die historische Grenzstadt mit dem Špalíček, der romanischen Burg und der Geschichte Wallensteins.",
     "eyebrow": "WESTBÖHMEN · TSCHECHIEN",
@@ -31,6 +39,10 @@ const LANGS = {
   },
   "en": {
     "locale": "en_US",
+    "lead": "On the western edge of Bohemia, Czech and German histories meet. Cheb has preserved its medieval square and the cluster of houses known as Špalíček, while a Romanesque castle with its Black Tower rises above the town.",
+    "factLabel": "Did you know?",
+    "fact": "Špalíček consists of eleven houses whose origins reach back to the 13th century. During the town’s redevelopment in the 1950s, the historic complex was even threatened with demolition.",
+    "imageAlt": "Špalíček, eleven medieval merchants’ houses on King George of Poděbrady Square in Cheb",
     "title": "Cheb – Medieval character on the Bohemian border | Europe Explorer",
     "description": "Explore Cheb, a historic border town known for Špalíček, its Romanesque castle and its connection to Albrecht von Wallenstein.",
     "eyebrow": "WEST BOHEMIA · CZECHIA",
@@ -44,6 +56,10 @@ const LANGS = {
   },
   "es": {
     "locale": "es_ES",
+    "lead": "En el extremo occidental de Bohemia se encuentran las historias checa y alemana. Cheb conserva su plaza medieval y el conjunto de casas conocido como Špalíček; sobre la ciudad se alza un castillo románico con la Torre Negra.",
+    "factLabel": "¿Sabías que…?",
+    "fact": "Špalíček está formado por once casas cuyos orígenes se remontan al siglo XIII. Durante la renovación urbana de los años cincuenta, el conjunto histórico llegó a estar amenazado de demolición.",
+    "imageAlt": "Špalíček, once casas medievales de mercaderes en la plaza de Jorge de Poděbrady en Cheb",
     "title": "Cheb – Herencia medieval en la frontera de Bohemia | Europe Explorer",
     "description": "Descubre Cheb, ciudad histórica fronteriza con Špalíček, un castillo románico y la historia de Albrecht von Wallenstein.",
     "eyebrow": "BOHEMIA OCCIDENTAL · CHEQUIA",
@@ -57,6 +73,10 @@ const LANGS = {
   },
   "fr": {
     "locale": "fr_FR",
+    "lead": "À l’extrémité occidentale de la Bohême se rencontrent les histoires tchèque et allemande. Cheb a conservé sa place médiévale et le groupe de maisons appelé Špalíček ; au-dessus de la ville se dresse un château roman avec sa Tour noire.",
+    "factLabel": "Le saviez-vous ?",
+    "fact": "Le Špalíček est composé de onze maisons dont les origines remontent au XIIIe siècle. Lors de la rénovation urbaine des années 1950, cet ensemble historique a même été menacé de démolition.",
+    "imageAlt": "Špalíček, onze maisons médiévales de marchands sur la place Georges-de-Poděbrady à Cheb",
     "title": "Cheb – Héritage médiéval aux confins de la Bohême | Europe Explorer",
     "description": "Découvrez Cheb, ville historique des confins de la Bohême, son Špalíček, son château roman et l’histoire de Wallenstein.",
     "eyebrow": "BOHÊME OCCIDENTALE · TCHÉQUIE",
@@ -70,6 +90,10 @@ const LANGS = {
   },
   "it": {
     "locale": "it_IT",
+    "lead": "All’estremità occidentale della Boemia si incontrano la storia ceca e quella tedesca. Cheb conserva la sua piazza medievale e il gruppo di case chiamato Špalíček; sopra la città si erge un castello romanico con la Torre Nera.",
+    "factLabel": "Lo sapevi?",
+    "fact": "Lo Špalíček è formato da undici case le cui origini risalgono al XIII secolo. Durante la riqualificazione urbana degli anni Cinquanta, il complesso storico rischiò persino la demolizione.",
+    "imageAlt": "Špalíček, undici case medievali di mercanti nella piazza di Giorgio di Poděbrady a Cheb",
     "title": "Cheb – Atmosfera medievale al confine della Boemia | Europe Explorer",
     "description": "Scopri Cheb, città storica di confine con lo Špalíček, il castello romanico e la storia di Albrecht von Wallenstein.",
     "eyebrow": "BOEMIA OCCIDENTALE · CECHIA",
@@ -83,6 +107,10 @@ const LANGS = {
   },
   "nl": {
     "locale": "nl_NL",
+    "lead": "Aan de westelijke rand van Bohemen komen de Tsjechische en Duitse geschiedenis samen. Cheb heeft zijn middeleeuwse plein met het huizencomplex Špalíček behouden; boven de stad verrijst een romaans kasteel met de Zwarte Toren.",
+    "factLabel": "Wist je dat?",
+    "fact": "Špalíček bestaat uit elf huizen waarvan de oorsprong teruggaat tot de 13e eeuw. Tijdens de stadsvernieuwing in de jaren vijftig dreigde het historische complex zelfs te worden gesloopt.",
+    "imageAlt": "Špalíček, elf middeleeuwse koopmanshuizen aan het Plein van George van Poděbrady in Cheb",
     "title": "Cheb – Middeleeuws erfgoed in het Boheemse grensgebied | Europe Explorer",
     "description": "Ontdek Cheb, een historische grensstad met Špalíček, een romaans kasteel en het verhaal van Albrecht von Wallenstein.",
     "eyebrow": "WEST-BOHEMEN · TSJECHIË",
@@ -95,6 +123,12 @@ const LANGS = {
     "tagline": "Plekken, verhalen en onverwachte ontdekkingen"
   }
 }
+const PHOTO = {
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/%C5%A0pal%C3%AD%C4%8Dek.JPG/1280px-%C5%A0pal%C3%AD%C4%8Dek.JPG',
+  filePage: 'https://commons.wikimedia.org/wiki/File:%C5%A0pal%C3%AD%C4%8Dek.JPG',
+  author: 'Ondřej Žváček', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
+}
+
 const SUPPORTED = Object.keys(LANGS)
 
 const MAP_SUPPORT = {
@@ -133,18 +167,29 @@ export async function onRequestGet({ params }) {
 <title>${escapeHtml(t.title)}</title><meta name="description" content="${escapeHtml(t.description)}">
 <link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="x-default" href="${SITE}/en${SLUG}">${alternates}
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${escapeHtml(t.title)}"><meta property="og:description" content="${escapeHtml(t.description)}"><meta property="og:url" content="${canonical}">
-<meta name="twitter:card" content="summary">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${escapeHtml(t.title)}"><meta property="og:description" content="${escapeHtml(t.description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${PHOTO.src}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${PHOTO.src}">
 <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>${westBohemiaBreadcrumbSchema(lang, 'cz-cheb')}
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-:root{font-family:'DM Sans',sans-serif;color:#e9edf0;background:#101c2b;font-synthesis:none;text-rendering:optimizeLegibility}*{box-sizing:border-box}body{margin:0;min-width:320px;background:#101c2b}.shell{max-width:1800px;margin:auto;min-height:100vh;background:#101c2b}.topbar{min-height:76px;padding:12px clamp(22px,5.5vw,90px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263647;gap:18px}.brand{display:flex;align-items:center;gap:11px;color:#f4f1e9;text-decoration:none;font:800 13px Manrope,sans-serif;letter-spacing:2px;white-space:nowrap}.mark{width:34px;height:34px;border:1px solid #496071;border-radius:50%;display:grid;place-items:center;color:#f2a65a;font-size:19px}.brand-light{font-weight:500;color:#9aabb7;margin-left:4px}.languages{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}.languages a{padding:7px 8px;color:#81919d;text-decoration:none;font:10px 'DM Mono',monospace;border-radius:4px}.languages a:hover,.languages a.active{color:#f2a65a;background:#263647}.hero{position:relative;overflow:hidden;min-height:510px;padding:clamp(58px,9vw,112px) clamp(24px,10vw,160px);display:flex;align-items:center;background:radial-gradient(ellipse at 78% 45%,#1e3548 0,transparent 42%),linear-gradient(115deg,#142334,#172b3e 65%,#101c2b)}.copy{max-width:790px;position:relative;z-index:2}.eyebrow,.kicker,.visual-label,.footer{font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}.eyebrow{display:flex;align-items:center;gap:10px;color:#f2a65a}.eyebrow a{color:inherit;text-decoration:none;border-bottom:1px solid #f2a65a66;transition:color .2s,border-color .2s}.eyebrow a:hover,.eyebrow a:focus-visible{color:#fff;border-color:#fff}.eyebrow a:focus-visible{outline:2px solid #f2a65a;outline-offset:4px}.eyebrow [aria-current=page]{color:#aab7c0}.eyebrow:before{content:'';width:25px;height:1px;background:#f2a65a}.kicker{margin-top:29px;color:#9aabb7}.hero-action{margin-top:24px}.hero-action .cta{width:auto;min-width:230px;max-width:100%}.hero h1{font:600 clamp(42px,6vw,76px)/1.05 Manrope,sans-serif;letter-spacing:-3px;color:#f4f1e9;margin:17px 0 20px}.hook{max-width:750px;color:#c3cdd3;font-size:clamp(16px,1.7vw,19px);line-height:1.8;margin:0}.map-support{max-width:720px;color:#e3ad72;font-size:14px;line-height:1.65;margin:18px 0 0}.hero-action{margin-top:28px;display:flex;justify-content:flex-start}.hero-action .cta{min-width:230px}.art{position:absolute;right:7%;top:50%;transform:translateY(-50%);width:min(31vw,390px);height:300px;opacity:.92}.orb{position:absolute;inset:32px 50px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#42647a,#203b50 58%,#172a3b);box-shadow:inset -20px -12px 35px #0b1724,0 0 65px #294b6144}.grid{position:absolute;inset:0;border-radius:50%;background:repeating-linear-gradient(0deg,transparent 0 27px,#b1c1c51c 28px 29px),repeating-linear-gradient(90deg,transparent 0 27px,#b1c1c51c 28px 29px);transform:rotate(-18deg)}.orbit{position:absolute;left:14px;top:93px;width:360px;height:130px;border:1px solid #e3a35c66;border-radius:50%;transform:rotate(-28deg)}.orbit.two{transform:rotate(34deg);border-color:#8fa9b744}.pin{position:absolute;width:9px;height:9px;border-radius:50%;background:#f2a65a;box-shadow:0 0 0 7px #f2a65a25}.pin.one{top:83px;left:166px}.pin.two{top:153px;left:243px}.pin.three{top:194px;left:112px}.visual-label{position:absolute;color:#d2a36f;font-size:9px}.visual-label.a{right:0;top:15px}.visual-label.b{left:0;bottom:13px}.recommendations{padding:0 clamp(24px,10vw,160px) 76px}.recommendations h2{font:600 clamp(22px,3vw,31px) Manrope,sans-serif;letter-spacing:-.7px;color:#f0eee8;margin:0 0 13px}.recommendations-intro{font-size:15px;line-height:1.8;color:#aab7c0;margin:0 0 28px;max-width:820px}.recommendation-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.recommendation{display:flex;flex-direction:column;justify-content:space-between;min-height:112px;padding:19px 18px;border:1px solid #2b4052;border-radius:4px;background:#142437;color:#f0eee8;text-decoration:none;transition:border-color .15s,transform .15s}.recommendation:hover{border-color:#f2a65a;transform:translateY(-2px)}.recommendation-name{font:600 15px Manrope,sans-serif}.recommendation-meta{margin-top:16px;color:#9aabb7;font:10px 'DM Mono',monospace}.recommendation-meta span{color:#f2a65a}@media(max-width:850px){.recommendation-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.recommendations{padding:0 23px 52px}.recommendation-grid{grid-template-columns:1fr}}\n.explore{padding:52px clamp(24px,10vw,160px) 68px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);gap:50px;align-items:center}.explore h2{font:600 clamp(22px,3vw,31px) Manrope,sans-serif;letter-spacing:-.7px;color:#f0eee8;margin:0 0 13px}.explore p{font-size:15px;line-height:1.8;color:#aab7c0;margin:0;max-width:720px}.action{display:flex;justify-content:flex-end}.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 22px;background:#f2a65a;color:#172536;text-decoration:none;font:700 13px Manrope,sans-serif;border-radius:3px;min-width:220px;transition:background .15s,transform .15s}.cta:hover{background:#ffc17d;transform:translateY(-2px)}.cta span{font-size:19px}.foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d;font:10px 'DM Mono',monospace;letter-spacing:.7px;text-transform:uppercase}.foot a{color:#c4d0d7;text-decoration:none}.foot a:hover{color:#f2a65a}@media(max-width:850px){.art{right:-55px;opacity:.28}.hero{min-height:450px}.explore{grid-template-columns:1fr;gap:26px}.action{justify-content:flex-start}}@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.languages{justify-content:flex-start}.hero{padding:65px 23px 58px}.hero h1{letter-spacing:-1.8px}.art{right:-155px;top:52%;opacity:.2}.explore{padding:38px 23px 52px}.cta{width:100%}.foot{align-items:flex-start;flex-direction:column}}
+:root{font-family:'DM Sans',sans-serif;color:#e9edf0;background:#101c2b;font-synthesis:none;text-rendering:optimizeLegibility}*{box-sizing:border-box}body{margin:0;min-width:320px;background:#101c2b}.shell{max-width:1800px;margin:auto;min-height:100vh;background:#101c2b}.topbar{min-height:76px;padding:12px clamp(22px,5.5vw,90px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263647;gap:18px}.brand{display:flex;align-items:center;gap:11px;color:#f4f1e9;text-decoration:none;font:800 13px Manrope,sans-serif;letter-spacing:2px;white-space:nowrap}.mark{width:34px;height:34px;border:1px solid #496071;border-radius:50%;display:grid;place-items:center;color:#f2a65a;font-size:19px}.brand-light{font-weight:500;color:#9aabb7;margin-left:4px}.languages{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}.languages a{padding:7px 8px;color:#81919d;text-decoration:none;font:10px 'DM Mono',monospace;border-radius:4px}.languages a:hover,.languages a.active{color:#f2a65a;background:#263647}
+.hero{padding:58px clamp(24px,8vw,130px) 48px;background:radial-gradient(ellipse at 75% 35%,#20394d 0,transparent 45%),linear-gradient(115deg,#142334,#172b3e 65%,#101c2b)}.crumb{margin-bottom:26px}.eyebrow,.kicker,.visual-label,.footer{font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}.eyebrow{display:flex;align-items:center;gap:10px;color:#f2a65a}.eyebrow a{color:inherit;text-decoration:none;border-bottom:1px solid #f2a65a66}.eyebrow:before{content:'';width:25px;height:1px;background:#f2a65a}.eyebrow [aria-current=page]{color:#aab7c0}.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);gap:clamp(34px,5vw,76px);align-items:center}.copy{max-width:760px}.kicker{color:#9aabb7;margin:0 0 18px}.hero h1{font:600 clamp(42px,6vw,76px)/1.05 Manrope,sans-serif;letter-spacing:-3px;color:#f4f1e9;margin:0 0 20px}.lead{color:#e6edf0;font-size:clamp(17px,1.8vw,20px);line-height:1.7;margin:0 0 18px}.hook{color:#b9c6cf;font-size:15px;line-height:1.85;margin:0}.map-support{color:#e3ad72;font-size:14px;line-height:1.65;margin:18px 0 0}.hero-action{margin-top:25px}.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 22px;background:#f2a65a;color:#172536;text-decoration:none;font:700 13px Manrope,sans-serif;border-radius:3px;min-width:220px}.cta span{font-size:19px}.photo-wrap{min-width:0}.hero-photo{display:block;width:100%;height:auto;object-fit:contain;border:1px solid #40576a;background:#142437}.photo-credit{margin:10px 0 0;color:#91a2ae;font-size:11px;line-height:1.6}.photo-credit a{color:#d8b080;text-decoration:none}.photo-credit a:hover{text-decoration:underline}
+.story{max-width:1180px;margin:0 auto;padding:58px 28px 66px}.story-grid{display:block}.story h2{font:650 clamp(23px,3vw,34px)/1.2 Manrope,sans-serif;color:#f4f1e9;margin:0 0 17px}.story p{font-size:15px;line-height:1.9;color:#b9c6cf;margin:0 0 17px}.fact{margin-top:28px;padding:18px 22px;border-left:2px solid #f2a65a;background:#172b3e;color:#e8c69f;font-size:14px;line-height:1.7}
+.explore{padding:0 0 12px}.foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d;font:10px 'DM Mono',monospace;letter-spacing:.7px;text-transform:uppercase}.foot a{color:#c4d0d7;text-decoration:none}.foot a:hover{color:#f2a65a}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:30px}.hero{padding-top:42px}.story{padding:42px 24px 48px}}
+@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.languages{justify-content:flex-start}.hero{padding:35px 22px 38px}.hero h1{letter-spacing:-1.8px}.cta{width:100%}.story{padding:34px 22px 42px}.foot{align-items:flex-start;flex-direction:column}}
 </style>
 </head>
 <body><div class="shell">
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
-<main><section class="hero"><div class="copy">${westBohemiaBreadcrumb(lang, 'cz-cheb')}<div class="kicker">${escapeHtml(t.kicker)}</div><h1>Cheb</h1><p class="hook">${escapeHtml(t.hook)}</p><p class="map-support">${escapeHtml(MAP_SUPPORT[lang])}</p><div class="hero-action"><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div></div><div class="art" aria-hidden="true"><div class="orb"><div class="grid"></div><i class="pin one"></i><i class="pin two"></i><i class="pin three"></i></div><div class="orbit"></div><div class="orbit two"></div><span class="visual-label a">${escapeHtml(t.tag)}</span><span class="visual-label b">${CENTER.lat}° N · ${CENTER.lon}° E</span></div></section>
-${westBohemiaRelated(lang, 'cz-cheb')}</main>
+<main>
+<section class="hero"><div class="crumb">${westBohemiaBreadcrumb(lang, 'cz-cheb')}</div><div class="hero-grid">
+<div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Cheb</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
+<figure class="hero-media"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="960" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${escapeHtml(PHOTO.license)}</a></figcaption></figure>
+</div></section>
+<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.kicker)}</h2><p>${escapeHtml(t.hook)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
+${westBohemiaRelated(lang, 'cz-cheb')}
+</main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`
   return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300, s-maxage=1800', 'x-content-type-options': 'nosniff' } })
