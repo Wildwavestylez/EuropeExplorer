@@ -122,6 +122,8 @@ Toto pravidlo je závazné pro všechna nová města i následné úpravy existu
 - Fotografie má být na mobilu hned za CTA, nikoliv až na konci stránky nebo za doporučeními. Její výška musí být přiměřená a nesmí převzít celou první obrazovku.
 - Použij jedno responzivní umístění a jeden obrazový asset; nevytvářej duplicitní desktopovou a mobilní fotografii.
 - Zachovej přístupnost, stabilní poměr stran a výkon podle závazného standardu. Rozložení ověř na úzkém mobilu i širokém desktopu.
+- Hlavní fotografii zobraz celou, bez automatického ořezu. Zachovej její přirozený poměr stran a nech výšku obrázku přizpůsobit šířce; nepoužívej pevný poměr stran ani maximální výšku, které by na mobilu nebo desktopu uřízly část dominanty.
+- Pokud je nutný pevný rámeček, použij `object-fit: contain`; případné volné místo slaď s pozadím stránky. Nikdy neořezávej důležitou část památky jen kvůli vyplnění rámečku.
 
 ### VÝBĚR HLAVNÍ FOTOGRAFIE — CHARAKTERISTICKÁ DOMINANTA MĚSTA
 
