@@ -262,11 +262,11 @@ The section should connect visitors to a carefully selected mix of:
 - important natural destinations;
 - destinations in other regions or countries where a genuine relationship exists.
 
-Do not restrict recommendations to the current administrative region or to cities only. A city page may link to a nearby castle, historic town, landscape, or a destination across a border. Equally, do not force international links merely to make the network look European: relevance and a real visitor-facing connection matter more than geographic novelty.
+Do not restrict the eight destinations to the current administrative region, country, or city. A page may link to another landmark in the same city, a nearby town, a castle, a historic centre, or a destination across a national border. The selection is not manually curated: it is determined strictly by the eight smallest Haversine distances among eligible published landing pages.
 
-Each item must link to a real, published landing page, use its localized destination name, and remain visually compact and easy to scan. An approximate straight-line distance may be shown when it is calculated from verified representative coordinates; label it as approximate and never invent it.
+Each item must link to a real published landing page, use its localized destination name, and remain visually compact and easy to scan. An approximate straight-line distance may be shown when calculated from verified representative coordinates; label it as approximate and never invent it.
 
-Only show a curated selection. Do not display every nearby entity or turn the section into a directory. Relevance and significance matter as much as physical distance.
+Do not add extra destinations because they are editorially important or remove a destination because it seems less relevant. The eight-nearest rule is the selection rule for this section.
 
 
 ### H. Optional representative destination photograph
@@ -581,10 +581,11 @@ Preserve working technical behavior unless a separate change is explicitly appro
 - [ ] Exactly one primary map CTA is present and follows the map support sentence.
 - [ ] The CTA uses the existing validated map deep link; no map implementation was changed.
 - [ ] The related-destination section uses a localized Europe-wide main heading while retaining the actual region as a smaller contextual label and a working region-page link.
-- [ ] Related destinations are a curated mix of relevant towns and significant places; cross-region or cross-border links are used when genuinely relevant.
-- [ ] All links point to published landing pages; displayed distances are verified and approximate where appropriate.
-- [ ] Relationships are precomputed, deterministic, and stored as static project data.
-- [ ] Manual include/exclude/order overrides survive regeneration.
+- [ ] The discovery section contains exactly the eight nearest other eligible destinations, or all available destinations if fewer than eight exist.
+- [ ] Selection is global and cross-border, with no maximum distance, radius, relevance weighting, parent boost, or manual ordering.
+- [ ] Every link points to a published landing page in the same locale; displayed distances are calculated from verified representative coordinates.
+- [ ] Relationships are precomputed for the full eligible registry, deterministic, and stored as static project data.
+- [ ] Adding a destination recalculates every eligible source list and can displace the former eighth-nearest destination.
 - [ ] All seven language versions are complete and naturally written.
 - [ ] Canonical, hreflang, metadata, structured data, redirects, and sitemap are correct.
 - [ ] Desktop and mobile layouts are checked.
@@ -703,134 +704,86 @@ A successful deployment, a valid sitemap entry, and a successful fetch do not gu
 
 ## 15. AI assistant operating procedure — repository discovery and safe implementation
 
-This section is an operational instruction for anyone (including an AI coding assistant) continuing Europe Explorer landing-page and geographic-network work. Its purpose is to make the project self-describing: the assistant is expected to locate the source files, understand the established workflow, and work directly in the repository. The user must not be asked to find or paste paths that are already documented here.
+This section is an operational instruction for anyone continuing Europe Explorer landing-page and geographic-network work. Discover the current repository state before changing it; do not rely solely on remembered chat context or old implementation notes.
 
-### 15.1 Repository and authoritative entry point
+### 15.1 Repository and source of truth
 
 - Main repository: `Wildwavestylez/EuropeExplorer`.
 - Default working branch: `main`.
-- This document is the authoritative editorial, architecture-boundary, and operating standard for destination landing pages.
-- At the start of a new implementation session, locate and read this document from the repository before changing landing-page or geographic-network code. Do not rely solely on remembered chat context, old links, or a previous assistant summary.
-- Inspect the current repository tree and the relevant source files before editing. The repository may have changed since the previous session.
-- Work directly in GitHub using the connected repository tools where available. Do not ask the user to locate or re-send repository paths that can be discovered from the repository itself.
-- Report actual commits and verification results. A GitHub source change is not proof of a successful deployment or Google indexing.
+- This document is the editorial, architecture-boundary, and operating standard for destination landing pages.
+- Read this document and `data/geography/README.md` before changing destination or geographic-network behavior.
+- Fetch the current registry, schema, rules, generator, tests, package scripts, generated output, page-rendering helpers, and workflow before implementation.
+- A source commit or green build does not prove public deployment or Google indexing.
 
-### 15.2 Geographic network — exact source-of-truth locations
+### 15.2 Geographic network — authoritative model
 
-The geographic SEO network is implemented and maintained in these repository paths:
+The editable destination registry is `data/geography/registry.json`. Its schema is `data/geography/registry.schema.json`. The generator is `scripts/geography/generate-relations.mjs`, its tests are under `tests/geography/`, and generated output is stored in the repository's configured relationship data files.
 
-| Purpose | Repository path |
-|---|---|
-| Destination registry | `data/geography/registry.json` |
-| Registry schema | `data/geography/registry.schema.json` |
-| Relationship-generation rules | `data/geography/rules.json` |
-| Manual editorial overrides | `data/geography/overrides.json` |
-| Production generated relationships | `data/geography/relations.json` |
-| Preview generated relationships | `data/geography/relations.preview.json` |
-| Generator implementation | `scripts/geography/generate-relations.mjs` |
-| Generator tests | `tests/geography/generator.test.mjs` |
-| Package scripts | `package.json` |
-| CI validation workflow | `.github/workflows/deploy.yml` |
+The approved product rule is defined in section 5 and `data/geography/README.md`:
 
-The registry is the editable source of truth for destination identity and metadata. The overrides file is the editable source of truth for human relationship decisions. Generated relationship files are outputs and must never be edited manually.
+- every landing page is an independent destination with its own representative coordinates;
+- every eligible destination links to exactly eight nearest other eligible destinations globally, or all available destinations if fewer than eight exist;
+- there is no radius or maximum distance;
+- borders do not restrict candidates;
+- exact Haversine distance alone determines ranking, with stable destination ID as deterministic tie-break;
+- no manual include/exclude/pin, parent-child priority, destination type, significance tier, or relevance score may change the nearest-eight list;
+- every relevant registry/coordinate change triggers full-network regeneration;
+- each locale may link only to real published targets in that same locale;
+- page requests read precomputed output and never calculate neighbours.
 
-### 15.3 Required working procedure
+A large city may have several individual destination pages. The eight-link limit applies to each page's discovery list, not to the number of pages in a city. As more local destinations are added, they naturally displace more distant entries from the nearest-eight lists.
 
-Before making a change:
-1. Read this document and `data/geography/README.md`.
-2. Fetch the current versions of the registry, schema, rules, overrides, generator, tests, package scripts, and workflow whenever they are relevant to the task.
-3. Inspect the current page route/source files for destinations being added or linked. Confirm the actual route, localized variants, coordinates, publication state, and page implementation rather than assuming old values remain correct.
-4. Identify whether the requested work concerns editorial content, registry data, relationship generation, page rendering, release/sitemap, or the interactive map. Keep these layers separate.
-5. Make the smallest coherent, reversible change. Preserve unrelated work and existing behavior.
+### 15.3 Required workflow when adding or updating a destination
 
-When adding or updating a destination:
-1. Reuse its stable registry ID if it already exists; do not create a second record because its name, tier, route, or editorial classification changed.
-2. Validate its identity, country, type, coordinates, parent relationship, route, source file, lifecycle state, publication state, and genuinely implemented languages.
-3. Update the registry and any required page implementation. A registry record alone does not create a landing page.
-4. Confirm the public deployment before setting `publication_status: "published"` and `deployment_verified: true`. Source code existing on `main` is only `source_implemented`.
-5. Add manual relationship overrides only where editorial judgment is needed. Do not add blanket all-to-all links or infer that every geographically close place deserves a landing page.
-6. Regenerate relationships and inspect the effect on both the new destination and existing destinations that should now link to it.
-7. Update sitemap or public rendering only as a separate, verified release step. Never infer publication or indexing from registry membership.
+1. Search the registry by canonical name, aliases, route, and likely stable ID. Reuse an existing ID; never create a duplicate.
+2. Verify the destination identity, country, type, route, source file, and actual localized page implementations.
+3. Verify representative coordinates for the exact subject of the page. A landmark page must use the landmark's coordinates, not automatically the city centre or map viewport centre.
+4. Update the registry with stable ID, canonical route, source file, coordinates, lifecycle/publication state, supported locales, and any hierarchy metadata. Parent metadata is for navigation/context and must not affect nearest-neighbour ranking.
+5. Validate the registry schema, unique IDs/routes, coordinate ranges, and source/route existence.
+6. Run the full relationship generator. Do not use a pilot-only generation path or regenerate only the new source destination.
+7. Inspect the new destination's nearest-eight list and the reverse impact on existing destinations. Confirm that the new destination enters every list where it is among the eight nearest and displaces the former eighth entry where appropriate.
+8. Verify locale filtering, self-link exclusion, duplicate prevention, exact-distance ordering, and deterministic tie-breaking.
+9. Confirm that all public destination pages read the current generated output rather than stale hard-coded lists.
+10. After deployment, verify the new page and at least one existing page whose list should have changed. Report source implementation, build, deployment, full regeneration, and visible public links as separate states.
 
-### 15.3.1 Mandatory page-to-network integration
+Only genuinely published destinations may appear as public clickable links. Do not treat source implementation or a successful local/CI build as proof of deployment. Keep publication metadata accurate.
 
-**A destination landing page is not geographically integrated merely because its route and page source exist.** Every newly created destination page must be registered in `data/geography/registry.json` as part of the same implementation task. Never defer registry registration as optional cleanup.
+### 15.4 Full-network regeneration and tests
 
-For every new destination page, complete this sequence:
+The implementation must expose one normal full-network generation path. A registry or coordinate change must recalculate relationships for every eligible destination and update the generated output. Pilot-only output must not be used as the production network.
 
-1. **Inspect first:** search the registry by canonical name, aliases, route, and likely stable ID. Reuse an existing record if one exists; do not create a duplicate.
-2. **Verify page identity:** confirm the real source file and localized route, canonical name, ISO country code, destination type, and all seven locale implementations (or accurately list only those that exist).
-3. **Verify coordinates:** use representative coordinates for the actual destination, not a nearby city centre by convenience. Record decimal latitude and longitude in the registry and verify them against a reliable geographic or official source. Do not copy coordinates blindly from the map CTA if that CTA is intentionally framed on a nearby visitor area.
-4. **Register it:** add or update the registry record with stable ID, route, source file, coordinates, parent ID where applicable, lifecycle/publication state, supported languages, and editorial metadata. A source-only page must be `publication_status: "source_implemented"` and `deployment_verified: false` until the public route has been independently checked.
-5. **Validate the registry:** validate JSON/schema, duplicate IDs and routes, coordinate ranges, and that every registered source file and route actually exists. A page source without a registry record is an incomplete destination implementation.
-6. **Preview the network:** run `npm run geography:preview` after registry changes. Inspect the new destination's preview relationships and the reverse effect on existing pages that should now discover it. Check nearest-first ordering and displayed distances against the registry coordinates. Do not hand-edit generated files.
-7. **Check rendering eligibility:** confirm the page's related-destination component reads the generated relationship output and does not use a stale hard-coded list. If the page uses a different curated component, document that exception and verify its links separately.
-8. **After deployment verification:** only after the actual public URL has been checked, update the registry publication state and deployment flag accurately, then run `npm run geography:generate` and commit the regenerated production relationships. Confirm that existing public pages now receive the new destination where eligible.
-9. **Test both directions:** verify (a) the new page displays its eligible nearby/related pages and (b) at least one existing nearby page displays the new destination with a correctly calculated distance. A one-way check is insufficient.
-10. **Report the exact state:** distinguish page source implemented, preview relationship generated, public deployment verified, production relationship generated, and visible on existing pages. Never collapse these into a single claim of “done”.
-
-A new destination that is not present in the registry cannot be discovered by the relationship generator, regardless of how complete its page source is. The National Theatre page is an example of this distinction: it needs its own registry record before Karlovy Vary or any other destination can include it automatically.
-
-### 15.4 Generator commands and output safety
-
-The repository uses Node.js ES modules and Node 20 in GitHub Actions. The following package scripts are the supported entry points:
-
-- `npm run test:geography` — run focused geographic-network unit tests.
-- `npm run geography:preview` — generate `data/geography/relations.preview.json`. This preview may include active `source_implemented` pages so editorial relationships can be reviewed before production deployment is verified.
-- `npm run geography:generate` — generate `data/geography/relations.json` for production. It must include only active destinations with `publication_status: "published"` and `deployment_verified: true`.
-
-The generator is build-time only. It must not be called from an HTTP request, page render, browser bundle, or runtime database query. It uses Haversine straight-line distance and deterministic ranking. Its initial editable settings are a 250 km radius and at most 8 links per page; these are pilot defaults, not permanent limits or Google guidance.
-
-Manual override behavior:
-- `include`: deliberately add a relevant eligible destination, including a meaningful relationship outside the normal distance radius;
-- `exclude`: suppress a relationship; exclusions take precedence;
-- `pin_order`: place selected eligible destinations in an explicit editorial order.
-
-The generator must fail clearly on invalid or stale override IDs and must not silently ignore editorial intent. Locale matching, self-link exclusion, duplicate prevention, active lifecycle state, and verified publication eligibility are mandatory.
-
-Preview output must never be substituted for production output. Do not wire `relations.preview.json` into public page rendering. Do not mark preview records as published or deployment-verified to make links appear.
-
-### 15.5 Tests and CI are required before considering implementation complete
-
-The GitHub Actions workflow `.github/workflows/deploy.yml` runs:
-1. `npm install`;
-2. `npm run test:geography`;
-3. `npm run geography:preview`;
-4. `npm run build`.
-
-After a change, inspect the workflow run for the exact latest commit and confirm that all relevant steps succeeded. If a run fails, inspect the failing job and logs, fix the cause, and wait for a successful run. Do not describe a change as tested merely because a workflow was started or queued.
-
-The tests should protect at least:
-- Haversine calculations;
-- production-only verified publication eligibility;
-- separate preview eligibility and output mode;
+Tests must cover at least:
+- Haversine calculations and ranking by unrounded distance;
+- global nearest-eight selection with no radius;
+- cross-border candidates;
+- fewer than eight eligible candidates;
 - locale filtering;
-- self-link and duplicate prevention;
-- parent-child relevance;
-- manual include, exclude, and pinned ordering;
-- invalid configuration and stale override failure;
-- deterministic output.
+- self-link and duplicate exclusion;
+- deterministic tie-breaking;
+- same-city pages treated as separate destinations at their own coordinates;
+- parent-child and editorial metadata having no effect on ranking;
+- full-network regeneration;
+- a newly added closer destination displacing the former eighth-nearest destination;
+- generated output consumed by public page rendering.
 
-Do not remove or weaken a failing test merely to get a green workflow. Fix the implementation or the incorrect test fixture and explain any intentional change.
+Do not weaken tests to obtain a green workflow. Inspect the actual current workflow and verify the exact commit's test and build results.
 
-### 15.6 Current implementation status — 1 December 2026
+### 15.5 Connectivity is a separate diagnostic
 
-At the time this operating section was added:
-- the initial registry contains 27 records across Czechia, Italy/Vatican City, and Slovakia;
-- the relationship generator, editable rules, manual overrides, and unit tests are present in the repository;
-- preview generation and tests are included in GitHub Actions;
-- the latest workflow run for commit `3f884a53b92eee5f269b83e0cd0c294234147ac3` completed successfully, including geographic tests, preview generation, and the Vite build;
-- existing registry entries are still marked `source_implemented` and deployment verification is false, so production relationship output is expected to remain empty until pages are independently verified;
-- generated relationships have not yet been connected to public landing-page rendering;
-- no map application, map data, production page rendering, or sitemap behavior has been changed by the generator foundation.
+The nearest-eight network is intended to provide natural stepping stones across Europe as coverage grows. However, a directed nearest-neighbour graph is not mathematically guaranteed to be fully connected.
 
-This status is a dated snapshot, not permanent truth. Always re-check the live repository and latest CI/deployment state before continuing.
+If a graph analysis finds disconnected components, report the issue separately. Do not add a distant ninth link, manual bridge, or relevance override to the strict eight-nearest list. Any additional global navigation mechanism would require a separate product decision and must remain distinct from the nearest-eight discovery section.
 
-### 15.7 Mandatory assistant behavior
+### 15.6 Status and reporting
 
-- Take responsibility for discovering the repository files and learning the project's established workflow. Do not routinely ask the user to provide paths, links, or code that are already in the repository.
-- Treat this document and the current source tree as the working instructions. If implementation details are unclear, inspect the actual code and tests before asking the user.
-- Do not claim that a file, page, relationship, deployment, or indexation is complete unless that exact state has been verified.
-- Keep the user informed in plain Czech: what was changed, where it was committed, what passed, what remains, and whether production was affected.
-- Prefer completing a useful, coherent implementation step over returning only a list of suggestions or asking the user to perform repository work.
-- Ask the user only for decisions that genuinely require their product or editorial judgment; make ordinary technical discovery and implementation decisions independently within these documented boundaries.
+Do not claim the approved model is active until the generator, configuration, tests, generated output, and all public page renderers have been brought into alignment and verified. Until then, describe it as the approved target specification and identify legacy pilot/radius behavior that remains in code.
+
+At completion, report:
+- files changed and commit identifiers;
+- whether full-network generation ran;
+- whether tests and build passed for the exact commit;
+- whether public deployment was independently checked;
+- whether the new destination appears on affected existing pages;
+- any remaining implementation or connectivity limitations.
+
+Never claim deployment, visible public links, or Google indexing without checking that exact state.
