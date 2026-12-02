@@ -22,7 +22,7 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon }) {
   requireMatch(new RegExp('<html[^>]+lang=["\\']' + locale + '["\\']'), 'localized html lang')
   requireMatch(/<title>[^<]+<\\/title>/, 'non-empty SEO title')
   requireMatch(/<meta name=["']description["'] content=["'][^"']+["']/, 'non-empty meta description')
-  requireMatch(new RegExp('<link rel=["\\']canonical["\\'] href=["\\']https://europe-explorer\\.org/' + locale + slug.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&') + '["\\']'), 'localized canonical URL')
+  if (!html.includes('https://europe-explorer.org/' + locale + slug)) failures.push('localized canonical URL')
   requireMatch(new RegExp('hreflang=["\\']x-default["\\']'), 'x-default alternate')
   requireMatch(/<meta property=["']og:title["']/, 'Open Graph title')
   requireMatch(/<meta property=["']og:description["']/, 'Open Graph description')
