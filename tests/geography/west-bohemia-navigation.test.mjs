@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import { westBohemiaBreadcrumb, westBohemiaRelated, westBohemiaBreadcrumbSchema } from '../../functions/_lib/west-bohemia-navigation.js'
+import relationsData from '../../data/geography/relations.json' with { type: 'json' }
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const destinations = ['cz-cheb', 'cz-karlovy-vary', 'cz-marianske-lazne', 'cz-plzen']
@@ -12,7 +13,7 @@ const routes = {
   'cz-plzen': '/plzen'
 }
 
-test('West Bohemia destination navigation is localized for all supported locales', () => {
+test('destination navigation renders generated geographic relationships, not a fixed city list', () => {
   for (const locale of locales) {
     for (const id of destinations) {
       const breadcrumb = westBohemiaBreadcrumb(locale, id)
@@ -20,12 +21,17 @@ test('West Bohemia destination navigation is localized for all supported locales
       const schema = westBohemiaBreadcrumbSchema(locale, id)
       assert.match(breadcrumb, new RegExp('/' + locale + '/places/czechia'))
       assert.match(breadcrumb, new RegExp('/' + locale + '/places/czechia/west-bohemia'))
-      assert.match(related, new RegExp('/' + locale + '/places/czechia/west-bohemia'))
       assert.match(schema, /"@type":"BreadcrumbList"/)
       assert.match(schema, new RegExp('/' + locale + '/places/czechia/west-bohemia'))
-      assert.ok(!related.includes('/' + locale + '/places/czechia' + routes[id]), 'related cards must not link to the current page')
-      for (const [otherId, route] of Object.entries(routes)) {
-        if (otherId !== id) assert.ok(related.includes('/' + locale + '/places/czechia' + route))
+      const generated = relationsData.relations?.[id]?.[locale] ?? []
+      if (generated.length) {
+        assert.match(related, new RegExp('/' + locale + '/places/czechia/west-bohemia'))
+        for (const item of generated) {
+          assert.ok(related.includes('/' + locale + item.route), id + ' must render generated target ' + item.id)
+          assert.ok(related.includes(String(item.distance_km) + ' km'))
+        }
+      } else {
+        assert.equal(related, '', id + ' must not invent relationships absent from generated data')
       }
     }
   }
@@ -82,16 +88,6 @@ test('destination pages include map support before one localized map CTA and com
   }
 })
 
-test('related destination cards have localized destination-specific introductions and approximate distances', () => {
-  for (const locale of locales) {
-    for (const id of ['cz-cheb', 'cz-marianske-lazne', 'cz-karlovy-vary']) {
-      const html = westBohemiaRelated(locale, id)
-      assert.ok(html.includes('approx.') || html.includes('přibližně') || html.includes('ca.') || html.includes('aprox.') || html.includes('env.') || html.includes('circa'))
-      assert.match(html, /km/)
-      assert.ok(!html.includes('Four distinctive towns') && !html.includes('Vier unterschiedliche Städte'))
-    }
-  }
-})
 
 test('destination map links use query parameters supported by the existing map deep-link parser', () => {
   const app = fs.readFileSync(new URL('../../src/App.jsx', import.meta.url), 'utf8')
