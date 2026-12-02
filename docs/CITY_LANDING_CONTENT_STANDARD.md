@@ -267,6 +267,44 @@ Distances should normally be straight-line distances calculated from verified re
 
 Only show a curated selection. Do not display every nearby entity or turn the section into a directory. Relevance and significance matter as much as physical distance.
 
+
+### H. Optional representative destination photograph
+
+A destination landing page may include one carefully selected representative photograph when it adds genuine visual context and helps visitors recognize or understand the place. Photography is supplementary editorial media, not a substitute for original destination-specific text, verified facts, useful internal links, or the map CTA.
+
+The initial rollout may use photographs hosted by Wikimedia Commons and loaded directly from the original Wikimedia image service. This is a lightweight first phase; it does not require copying image files into the repository. Do not assume that an image is reusable merely because it appears on Wikipedia or can be opened in a browser. Verify the individual file's reuse terms before publication.
+
+For every published image, retain enough source and rights metadata to identify and verify it later:
+- provider/source (for example, Wikimedia Commons);
+- image URL actually used by the page;
+- original file-description page URL (not only the raw image URL);
+- image title or a concise subject description;
+- creator/photographer as credited on the file page;
+- exact license name and version, plus the license URL;
+- any changes made to the image, if applicable;
+- localized, meaningful alternative text describing what the image actually shows.
+
+Show an appropriate visible credit near the image, including the creator and license, with a link to the original file-description page and, where practical, the license terms. Follow the specific license's attribution and ShareAlike requirements. Do not use files with unclear rights, non-commercial-only restrictions, or terms that have not been checked. A source link alone is not permission to reuse an image.
+
+Image selection and presentation:
+- Prefer a real photograph of the exact destination or landmark. Do not label a generic regional or stock photograph as a photograph of a specific monument.
+- Use only an image that is relevant, accurate, sufficiently clear, and suitable for the page's context.
+- A photograph is optional. Do not delay an otherwise complete landing page just because a suitable, properly licensed image has not yet been found.
+- Keep the established mobile-first hierarchy intact: the H1, editorial hook, and primary map CTA must remain together at the top. Do not insert a large image between the hook and the primary CTA. Place the optional image after the primary CTA and before the lower discovery section, or in another position that does not weaken this hierarchy.
+- Provide intrinsic width and height or an equivalent stable aspect ratio so the image does not cause layout shifts while loading.
+- Use responsive sizing and an appropriate thumbnail/variant rather than requesting an unnecessarily large original file.
+- Lazy-load images that are below the fold. Do not lazy-load the image when it is deliberately the page's likely Largest Contentful Paint (LCP) element; in that case, prioritize it appropriately without delaying the primary content.
+- Image loading must never block server-rendered text, metadata, canonical/hreflang output, or the map CTA. If the external image fails, the page must remain complete and usable; hide the failed media or show a neutral fallback without broken-image UI.
+- Do not add client-side JavaScript, a third-party widget, or a new runtime dependency just to display a photograph.
+
+SEO and performance principles:
+- Adding a photograph does not by itself guarantee better rankings. Its value is relevance, accessibility, context, and a better visitor experience; it may also make the page eligible to appear in image search when the image is crawlable and properly described.
+- Write descriptive alt text for informative images. Do not stuff it with keywords. Use empty alt text only when an image is genuinely decorative and conveys no additional information.
+- Keep the page fast and stable. Monitor image transfer size, loading behavior, LCP, and layout shift; an external image host is an additional dependency and its availability/performance is not controlled by Europe Explorer.
+- Do not create a large gallery merely to add more images. One strong, relevant photograph is preferable to several weak or repetitive images.
+
+The initial Wikimedia hotlinking approach is an operational convenience, not a permanent architectural requirement. Keep image source and license metadata separate from presentation so that a future approved user-submitted or Europe Explorer-owned photograph can replace an external image without redesigning the landing page. User-submitted images require review and explicit permission for the intended use before publication.
+
 ## 5. Geographic and editorial relationship network
 
 The destination network should be generated before page delivery and stored as project data. Do not calculate distances, search for neighbours, or infer relationships during an HTTP request.
