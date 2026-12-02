@@ -78,7 +78,7 @@ test('destination pages include map support before one localized map CTA and com
     assert.match(source, /rel="canonical"/)
     assert.match(source, /hreflang="x-default"/)
     assert.match(source, /property="og:title"/)
-    assert.match(source, /BreadcrumbList/)
+    assert.match(source, /westBohemiaBreadcrumbSchema\(lang,/)
   }
 })
 
