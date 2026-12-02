@@ -43,7 +43,7 @@ test('shared regional navigation is used by pages that still follow the West Boh
 
 test('Marianske Lazne uses the landmark-photo layout and its own map centre', () => {
   const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/marianske-lazne.js', import.meta.url), 'utf8')
-  assert.match(source, /const LANGS = \\{/)
+  assert.match(source, /const LANGS = \{/)
   for (const locale of locales) assert.match(source, new RegExp(locale + ':|"'+ locale + '":'))
   assert.match(source, /westBohemiaBreadcrumbSchema/)
   assert.match(source, /westBohemiaRelated/)
