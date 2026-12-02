@@ -1,0 +1,50 @@
+export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'es', 'fr', 'it', 'nl'])
+
+/**
+ * Destination pages already aligned with the current editorial/visual contract.
+ * Add a route here only after its seven localized SSR variants satisfy the
+ * contract. Legacy pages remain publishable while they are migrated.
+ */
+export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'plzen.js', slug: '/places/czechia/plzen', name: 'Plzeň', lat: '49.7475', lon: '13.3776' },
+  { file: 'cheb.js', slug: '/places/czechia/cheb', name: 'Cheb', lat: '50.0796', lon: '12.3739' },
+  { file: 'karlovy-vary.js', slug: '/places/czechia/karlovy-vary', name: 'Karlovy Vary', lat: '50.22585', lon: '12.8820' },
+  { file: 'marianske-lazne.js', slug: '/places/czechia/marianske-lazne', name: 'Mariánské Lázně', lat: '49.9773', lon: '12.7065' }
+])
+
+export function inspectDestinationHtml(html, { locale, slug, name, lat, lon }) {
+  const failures = []
+  const requireMatch = (pattern, label) => {
+    if (!pattern.test(html)) failures.push(label)
+  }
+  const count = (pattern) => (html.match(pattern) || []).length
+
+  requireMatch(new RegExp('<html[^>]+lang=["\\']' + locale + '["\\']'), 'localized html lang')
+  requireMatch(/<title>[^<]+<\\/title>/, 'non-empty SEO title')
+  requireMatch(/<meta name=["']description["'] content=["'][^"']+["']/, 'non-empty meta description')
+  requireMatch(new RegExp('<link rel=["\\']canonical["\\'] href=["\\']https://europe-explorer\\.org/' + locale + slug.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&') + '["\\']'), 'localized canonical URL')
+  requireMatch(new RegExp('hreflang=["\\']x-default["\\']'), 'x-default alternate')
+  requireMatch(/<meta property=["']og:title["']/, 'Open Graph title')
+  requireMatch(/<meta property=["']og:description["']/, 'Open Graph description')
+  if (count(/<h1(?:\\s|>)/g) !== 1) failures.push('exactly one H1')
+  requireMatch(/<section class=["']hero["']/, 'shared hero section')
+  requireMatch(/class=["'][^"']*map-support[^"']*["']/, 'map support sentence')
+  requireMatch(/<a class=["']cta["'][^>]+href=["'][^"']*view=map[^"']*["']/, 'one primary map CTA with existing deep link')
+  if (count(/<a class=["']cta["']/g) !== 1) failures.push('exactly one primary CTA')
+  requireMatch(/<img[^>]+class=["'][^"']*hero-photo[^"']*["'][^>]+alt=["'][^"']+["']/, 'representative hero photo with alt text')
+  requireMatch(/class=["'][^"']*photo-credit[^"']*["']/, 'photo attribution and license')
+  requireMatch(/<section class=["']story["']/, 'editorial story section')
+  requireMatch(/"@type":"BreadcrumbList"/, 'breadcrumb structured data')
+  requireMatch(/"@type":"City"/, 'destination structured data')
+  requireMatch(new RegExp('lat=' + lat.replace('.', '\\\\.') + '(?:&amp;|&)'), 'destination-specific map latitude')
+  requireMatch(new RegExp('lon=' + lon.replace('.', '\\\\.') + '(?:&amp;|&)'), 'destination-specific map longitude')
+
+  const supportIndex = html.indexOf('map-support')
+  const ctaIndex = html.indexOf('class="cta"')
+  if (supportIndex < 0 || ctaIndex < 0 || supportIndex > ctaIndex) failures.push('map support appears before the CTA')
+  const heroEnd = html.indexOf('</section>', html.indexOf('<section class="hero"'))
+  const storyStart = html.indexOf('<section class="story"')
+  if (heroEnd < 0 || storyStart < 0 || heroEnd > storyStart) failures.push('editorial story follows the hero')
+
+  return failures
+}
