@@ -115,10 +115,13 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const overrides = readJson("data/geography/overrides.json");
   const output = buildRelations(registry, rules, overrides, { preview: preview || Boolean(pilotArg) });
   if (pilotArg) {
-    const pilotId = pilotArg.slice("--pilot=".length);
-    if (!output.relations[pilotId]) throw new Error(`Pilot source is not eligible or has no relationships: ${pilotId}`);
-    output.relations = { [pilotId]: output.relations[pilotId] };
-    output.destination_count = 1;
+    const pilotIds = [...new Set(pilotArg.slice("--pilot=".length).split(",").map((id) => id.trim()).filter(Boolean))];
+    if (!pilotIds.length) throw new Error("At least one pilot destination ID is required.");
+    for (const pilotId of pilotIds) {
+      if (!output.relations[pilotId]) throw new Error(`Pilot source is not eligible or has no relationships: ${pilotId}`);
+    }
+    output.relations = Object.fromEntries(pilotIds.map((id) => [id, output.relations[id]]));
+    output.destination_count = pilotIds.length;
     output.generation_mode = "pilot_source_implemented";
   }
   const target = preview ? "data/geography/relations.preview.json" : "data/geography/relations.json";

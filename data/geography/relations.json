@@ -6,7 +6,7 @@
     "maximum_radius_km": 250,
     "max_links_per_page": 8
   },
-  "destination_count": 1,
+  "destination_count": 4,
   "relations": {
     "cz-plzen": {
       "cs": [
@@ -580,6 +580,1734 @@
           "type": "city",
           "significance_tier": "tier_2",
           "distance_km": 117,
+          "relation": "nearby"
+        }
+      ]
+    },
+    "cz-cheb": {
+      "cs": [
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 26,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 40,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 81,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 135,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 145,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 146,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 188,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 195,
+          "relation": "nearby"
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 26,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 40,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 81,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 135,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 145,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 146,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 188,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 195,
+          "relation": "nearby"
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 26,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 40,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 81,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 135,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 145,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 146,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 188,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 195,
+          "relation": "nearby"
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 26,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 40,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 81,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 135,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 145,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 146,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 188,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 195,
+          "relation": "nearby"
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 26,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 40,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 81,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 135,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 145,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 146,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 188,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 195,
+          "relation": "nearby"
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 26,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 40,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 81,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 135,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 145,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 146,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 188,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 195,
+          "relation": "nearby"
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 26,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 40,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 81,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 135,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 145,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 146,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 188,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 195,
+          "relation": "nearby"
+        }
+      ]
+    },
+    "cz-marianske-lazne": {
+      "cs": [
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 26,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 30,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 55,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 122,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 122,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 123,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 162,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 170,
+          "relation": "nearby"
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 26,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 30,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 55,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 122,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 122,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 123,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 162,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 170,
+          "relation": "nearby"
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 26,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 30,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 55,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 122,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 122,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 123,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 162,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 170,
+          "relation": "nearby"
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 26,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 30,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 55,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 122,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 122,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 123,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 162,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 170,
+          "relation": "nearby"
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 26,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 30,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 55,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 122,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 122,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 123,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 162,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 170,
+          "relation": "nearby"
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 26,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 30,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 55,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 122,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 122,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 123,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 162,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 170,
+          "relation": "nearby"
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 26,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 30,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 55,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 122,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 122,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 123,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 162,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 170,
+          "relation": "nearby"
+        }
+      ]
+    },
+    "cz-karlovy-vary": {
+      "cs": [
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 30,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 40,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 64,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 95,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 109,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 111,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 172,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 173,
+          "relation": "nearby"
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 30,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 40,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 64,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 95,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 109,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 111,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 172,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 173,
+          "relation": "nearby"
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 30,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 40,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 64,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 95,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 109,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 111,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 172,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 173,
+          "relation": "nearby"
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 30,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 40,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 64,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 95,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 109,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 111,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 172,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 173,
+          "relation": "nearby"
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 30,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 40,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 64,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 95,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 109,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 111,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 172,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 173,
+          "relation": "nearby"
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 30,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 40,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 64,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 95,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 109,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 111,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 172,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 173,
+          "relation": "nearby"
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 30,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 40,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 64,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 95,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 109,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "significance_tier": "tier_3",
+          "distance_km": 111,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 172,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 173,
           "relation": "nearby"
         }
       ]

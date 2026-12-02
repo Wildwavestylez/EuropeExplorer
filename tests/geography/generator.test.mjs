@@ -63,6 +63,21 @@ test("nearest destinations are ordered by exact distance; distances are rounded 
   assert.ok(out.relations.parent.cs.every(x => Number.isInteger(x.distance_km)));
 });
 
+test("pilot mode can select a group of source-implemented destinations", () => {
+  const items = [
+    destination("plzen"),
+    destination("cheb", { coordinates: { lat: 50.1, lon: 13 } }),
+    destination("marianske", { coordinates: { lat: 50.2, lon: 13 } }),
+    destination("unrelated", { coordinates: { lat: 48, lon: 18 } })
+  ];
+  const out = buildRelations(registry(items), rules, { destinations: {} }, { preview: true });
+  const pilotIds = ["plzen", "cheb", "marianske"];
+  const selected = Object.fromEntries(pilotIds.map((id) => [id, out.relations[id]]));
+  assert.deepEqual(Object.keys(selected), pilotIds);
+  assert.equal(Object.keys(selected).length, 3);
+  assert.ok(selected.plzen.cs.some((item) => item.id === "cheb"));
+});
+
 test("invalid limits fail closed", () => {
   assert.throws(() => buildRelations(registry([]), {distance:{maximum_radius_km:null},selection:{max_links_per_page:8}}, {destinations:{}}));
 });
