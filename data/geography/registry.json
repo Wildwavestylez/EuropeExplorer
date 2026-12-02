@@ -1,5 +1,5 @@
 {
-  "registry_version": 2,
+  "registry_version": 3,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-02",
   "supported_languages": [
@@ -1266,6 +1266,49 @@
       ],
       "editorial_notes": "Historické město na Zlaté stezce; reprezentativní souřadnice odpovídají Velkému náměstí.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-lipensko",
+      "name": "Lipensko",
+      "country_code": "CZ",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/lipensko",
+      "source_file": "functions/[lang]/places/czechia/lipensko.js",
+      "coordinates": {
+        "lat": 48.7379680987,
+        "lon": 14.1105410671
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lipensko",
+        "de": "Lipno-Gebiet",
+        "en": "Lipno Region",
+        "es": "Región de Lipno",
+        "fr": "Région de Lipno",
+        "it": "Regione di Lipno",
+        "nl": "Lipno-regio"
+      },
+      "aliases": [
+        "Lipno",
+        "Lipno Reservoir",
+        "Lipno-Stausee"
+      ],
+      "editorial_notes": "Turistická oblast kolem vodní nádrže Lipno a horní Vltavy; reprezentativní bod je oficiální GPS poloha obce Černá v Pošumaví.",
+      "created_from": "new_destination_landing_page"
     }
   ]
 }
