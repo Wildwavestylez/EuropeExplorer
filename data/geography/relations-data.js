@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 35,
+  "destination_count": 36,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -527,20 +527,20 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "de": [
@@ -593,20 +593,20 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klattau",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "en": [
@@ -659,20 +659,20 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "es": [
@@ -725,20 +725,20 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "fr": [
@@ -791,20 +791,20 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "it": [
@@ -857,20 +857,20 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "nl": [
@@ -923,20 +923,20 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ]
     },
@@ -975,6 +975,14 @@ export default {
           "distance_km": 57
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -997,14 +1005,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 79
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "de": [
@@ -1041,6 +1041,14 @@ export default {
           "distance_km": 57
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1063,14 +1071,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 79
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klattau",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "en": [
@@ -1107,6 +1107,14 @@ export default {
           "distance_km": 57
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1129,14 +1137,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 79
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "es": [
@@ -1173,6 +1173,14 @@ export default {
           "distance_km": 57
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1195,14 +1203,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 79
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "fr": [
@@ -1239,6 +1239,14 @@ export default {
           "distance_km": 57
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1261,14 +1269,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 79
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "it": [
@@ -1305,6 +1305,14 @@ export default {
           "distance_km": 57
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1327,14 +1335,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 79
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "nl": [
@@ -1371,6 +1371,14 @@ export default {
           "distance_km": 57
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1393,14 +1401,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 79
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ]
     },
@@ -1455,20 +1455,20 @@ export default {
           "distance_km": 135
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 145
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 146
         }
       ],
       "de": [
@@ -1521,20 +1521,20 @@ export default {
           "distance_km": 135
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 145
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 146
         }
       ],
       "en": [
@@ -1587,20 +1587,20 @@ export default {
           "distance_km": 135
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 145
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 146
         }
       ],
       "es": [
@@ -1653,20 +1653,20 @@ export default {
           "distance_km": 135
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 145
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 146
         }
       ],
       "fr": [
@@ -1719,20 +1719,20 @@ export default {
           "distance_km": 135
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 145
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 146
         }
       ],
       "it": [
@@ -1785,20 +1785,20 @@ export default {
           "distance_km": 135
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 145
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 146
         }
       ],
       "nl": [
@@ -1851,20 +1851,20 @@ export default {
           "distance_km": 135
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 145
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 146
         }
       ]
     },
@@ -1895,6 +1895,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 73
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -1925,14 +1933,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 118
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "de": [
@@ -1961,6 +1961,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 73
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -1991,14 +1999,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 118
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "en": [
@@ -2027,6 +2027,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 73
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -2057,14 +2065,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 118
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "es": [
@@ -2093,6 +2093,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 73
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -2123,14 +2131,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 118
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "fr": [
@@ -2159,6 +2159,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 73
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -2189,14 +2197,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 118
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "it": [
@@ -2225,6 +2225,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 73
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -2255,14 +2263,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 118
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "nl": [
@@ -2291,6 +2291,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 73
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -2321,14 +2329,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 118
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ]
     },
@@ -2383,20 +2383,20 @@ export default {
           "distance_km": 43
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 67
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 91
         }
       ],
       "de": [
@@ -2449,20 +2449,20 @@ export default {
           "distance_km": 43
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 67
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klattau",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 91
         }
       ],
       "en": [
@@ -2515,20 +2515,20 @@ export default {
           "distance_km": 43
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 67
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 91
         }
       ],
       "es": [
@@ -2581,20 +2581,20 @@ export default {
           "distance_km": 43
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 67
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 91
         }
       ],
       "fr": [
@@ -2647,20 +2647,20 @@ export default {
           "distance_km": 43
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 67
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 91
         }
       ],
       "it": [
@@ -2713,20 +2713,20 @@ export default {
           "distance_km": 43
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 67
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 91
         }
       ],
       "nl": [
@@ -2779,20 +2779,20 @@ export default {
           "distance_km": 43
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 67
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 91
         }
       ]
     },
@@ -3279,6 +3279,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -3317,14 +3325,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 98
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "de": [
@@ -3345,6 +3345,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -3383,14 +3391,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 98
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "en": [
@@ -3411,6 +3411,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -3449,14 +3457,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 98
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "es": [
@@ -3477,6 +3477,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -3515,14 +3523,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 98
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "fr": [
@@ -3543,6 +3543,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -3581,14 +3589,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 98
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "it": [
@@ -3609,6 +3609,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -3647,14 +3655,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 98
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ],
       "nl": [
@@ -3675,6 +3675,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -3713,14 +3721,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 98
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 99
         }
       ]
     },
@@ -4231,6 +4231,14 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 118
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -4245,14 +4253,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 122
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ],
       "de": [
@@ -4297,6 +4297,14 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 118
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -4311,14 +4319,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 122
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ],
       "en": [
@@ -4363,6 +4363,14 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 118
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -4377,14 +4385,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 122
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ],
       "es": [
@@ -4429,6 +4429,14 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 118
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -4443,14 +4451,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 122
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ],
       "fr": [
@@ -4495,6 +4495,14 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 118
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -4509,14 +4517,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 122
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ],
       "it": [
@@ -4561,6 +4561,14 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 118
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -4575,14 +4583,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 122
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ],
       "nl": [
@@ -4627,6 +4627,14 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 118
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -4641,14 +4649,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 122
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ]
     },
@@ -5151,6 +5151,14 @@ export default {
           "distance_km": 64
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -5170,14 +5178,6 @@ export default {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 83
@@ -5217,6 +5217,14 @@ export default {
           "distance_km": 64
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -5236,14 +5244,6 @@ export default {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 83
@@ -5283,6 +5283,14 @@ export default {
           "distance_km": 64
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -5302,14 +5310,6 @@ export default {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 83
@@ -5349,6 +5349,14 @@ export default {
           "distance_km": 64
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -5368,14 +5376,6 @@ export default {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 83
@@ -5415,6 +5415,14 @@ export default {
           "distance_km": 64
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -5434,14 +5442,6 @@ export default {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 83
@@ -5481,6 +5481,14 @@ export default {
           "distance_km": 64
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -5500,14 +5508,6 @@ export default {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 83
@@ -5547,6 +5547,14 @@ export default {
           "distance_km": 64
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -5566,14 +5574,6 @@ export default {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 83
@@ -5639,12 +5639,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 109
+          "distance_km": 99
         }
       ],
       "de": [
@@ -5705,12 +5705,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 109
+          "distance_km": 99
         }
       ],
       "en": [
@@ -5771,12 +5771,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 109
+          "distance_km": 99
         }
       ],
       "es": [
@@ -5837,12 +5837,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 109
+          "distance_km": 99
         }
       ],
       "fr": [
@@ -5903,12 +5903,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 109
+          "distance_km": 99
         }
       ],
       "it": [
@@ -5969,12 +5969,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 109
+          "distance_km": 99
         }
       ],
       "nl": [
@@ -6035,12 +6035,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 109
+          "distance_km": 99
         }
       ]
     },
@@ -6103,12 +6103,12 @@ export default {
           "distance_km": 88
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 110
+          "distance_km": 99
         }
       ],
       "de": [
@@ -6169,12 +6169,12 @@ export default {
           "distance_km": 88
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 110
+          "distance_km": 99
         }
       ],
       "en": [
@@ -6235,12 +6235,12 @@ export default {
           "distance_km": 88
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 110
+          "distance_km": 99
         }
       ],
       "es": [
@@ -6301,12 +6301,12 @@ export default {
           "distance_km": 88
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 110
+          "distance_km": 99
         }
       ],
       "fr": [
@@ -6367,12 +6367,12 @@ export default {
           "distance_km": 88
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 110
+          "distance_km": 99
         }
       ],
       "it": [
@@ -6433,12 +6433,12 @@ export default {
           "distance_km": 88
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 110
+          "distance_km": 99
         }
       ],
       "nl": [
@@ -6499,12 +6499,12 @@ export default {
           "distance_km": 88
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 110
+          "distance_km": 99
         }
       ]
     },
@@ -6567,12 +6567,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 111
+          "distance_km": 99
         }
       ],
       "de": [
@@ -6633,12 +6633,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 111
+          "distance_km": 99
         }
       ],
       "en": [
@@ -6699,12 +6699,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 111
+          "distance_km": 99
         }
       ],
       "es": [
@@ -6765,12 +6765,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 111
+          "distance_km": 99
         }
       ],
       "fr": [
@@ -6831,12 +6831,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 111
+          "distance_km": 99
         }
       ],
       "it": [
@@ -6897,12 +6897,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 111
+          "distance_km": 99
         }
       ],
       "nl": [
@@ -6963,12 +6963,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 111
+          "distance_km": 99
         }
       ]
     },
@@ -13991,12 +13991,12 @@ export default {
           "distance_km": 57
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 84
+          "distance_km": 69
         }
       ],
       "de": [
@@ -14057,12 +14057,12 @@ export default {
           "distance_km": 57
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 84
+          "distance_km": 69
         }
       ],
       "en": [
@@ -14123,12 +14123,12 @@ export default {
           "distance_km": 57
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 84
+          "distance_km": 69
         }
       ],
       "es": [
@@ -14189,12 +14189,12 @@ export default {
           "distance_km": 57
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 84
+          "distance_km": 69
         }
       ],
       "fr": [
@@ -14255,12 +14255,12 @@ export default {
           "distance_km": 57
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 84
+          "distance_km": 69
         }
       ],
       "it": [
@@ -14321,12 +14321,12 @@ export default {
           "distance_km": 57
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 84
+          "distance_km": 69
         }
       ],
       "nl": [
@@ -14387,12 +14387,12 @@ export default {
           "distance_km": 57
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 84
+          "distance_km": 69
         }
       ]
     },
@@ -14439,6 +14439,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
@@ -14453,14 +14461,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "de": [
@@ -14505,6 +14505,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
@@ -14519,14 +14527,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "en": [
@@ -14571,6 +14571,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
@@ -14585,14 +14593,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "es": [
@@ -14637,6 +14637,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
@@ -14651,14 +14659,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "fr": [
@@ -14703,6 +14703,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
@@ -14717,14 +14725,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "it": [
@@ -14769,6 +14769,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
@@ -14783,14 +14791,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "nl": [
@@ -14835,6 +14835,14 @@ export default {
           "distance_km": 51
         },
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
@@ -14849,14 +14857,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ]
     },
@@ -15791,6 +15791,14 @@ export default {
     "cz-pisek": {
       "cs": [
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -15845,17 +15853,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 65
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "de": [
+        {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
         {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
@@ -15911,18 +15919,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 65
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "en": [
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -15977,18 +15985,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 65
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "es": [
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -16043,18 +16051,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 65
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "fr": [
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -16109,18 +16117,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 65
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "it": [
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -16175,18 +16183,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 65
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "nl": [
         {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -16241,6 +16249,58 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 65
+        }
+      ]
+    },
+    "cz-strakonice": {
+      "cs": [
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
         },
         {
           "id": "cz-plzen",
@@ -16248,7 +16308,411 @@ export default {
           "route": "/places/czechia/plzen",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 74
+          "distance_km": 66
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klattau",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
         }
       ]
     }
