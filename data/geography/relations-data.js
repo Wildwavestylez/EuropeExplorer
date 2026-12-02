@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 36,
+  "destination_count": 37,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -503,6 +503,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -533,14 +541,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "de": [
@@ -569,6 +569,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatitz",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -599,14 +607,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "en": [
@@ -635,6 +635,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -665,14 +673,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "es": [
@@ -701,6 +701,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -731,14 +739,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "fr": [
@@ -767,6 +767,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -797,14 +805,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "it": [
@@ -833,6 +833,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -863,14 +871,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "nl": [
@@ -899,6 +899,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -929,14 +937,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ]
     },
@@ -959,6 +959,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -997,14 +1005,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "de": [
@@ -1025,6 +1025,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatitz",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -1063,14 +1071,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "en": [
@@ -1091,6 +1091,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -1129,14 +1137,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "es": [
@@ -1157,6 +1157,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -1195,14 +1203,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "fr": [
@@ -1223,6 +1223,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -1261,14 +1269,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "it": [
@@ -1289,6 +1289,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -1327,14 +1335,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "nl": [
@@ -1355,6 +1355,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -1393,14 +1401,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ]
     },
@@ -1927,12 +1927,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
           "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 118
+          "type": "city",
+          "distance_km": 91
         }
       ],
       "de": [
@@ -1993,12 +1993,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
+          "id": "cz-prachatice",
+          "name": "Prachatitz",
+          "route": "/places/czechia/prachatice",
           "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 118
+          "type": "city",
+          "distance_km": 91
         }
       ],
       "en": [
@@ -2059,12 +2059,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
           "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 118
+          "type": "city",
+          "distance_km": 91
         }
       ],
       "es": [
@@ -2125,12 +2125,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
           "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 118
+          "type": "city",
+          "distance_km": 91
         }
       ],
       "fr": [
@@ -2191,12 +2191,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
           "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 118
+          "type": "city",
+          "distance_km": 91
         }
       ],
       "it": [
@@ -2257,12 +2257,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
           "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 118
+          "type": "city",
+          "distance_km": 91
         }
       ],
       "nl": [
@@ -2323,12 +2323,12 @@ export default {
           "distance_km": 89
         },
         {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
           "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 118
+          "type": "city",
+          "distance_km": 91
         }
       ]
     },
@@ -2359,6 +2359,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -2389,14 +2397,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 67
         }
       ],
       "de": [
@@ -2425,6 +2425,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatitz",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -2455,14 +2463,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 67
         }
       ],
       "en": [
@@ -2491,6 +2491,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -2521,14 +2529,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 67
         }
       ],
       "es": [
@@ -2557,6 +2557,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -2587,14 +2595,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 67
         }
       ],
       "fr": [
@@ -2623,6 +2623,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -2653,14 +2661,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 67
         }
       ],
       "it": [
@@ -2689,6 +2689,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -2719,14 +2727,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 67
         }
       ],
       "nl": [
@@ -2755,6 +2755,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -2785,14 +2793,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-slavonice",
-          "name": "Slavonice",
-          "route": "/places/czechia/slavonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 67
         }
       ]
     },
@@ -3295,6 +3295,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -3317,14 +3325,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "de": [
@@ -3361,6 +3361,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatitz",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -3383,14 +3391,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "en": [
@@ -3427,6 +3427,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -3449,14 +3457,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "es": [
@@ -3493,6 +3493,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -3515,14 +3523,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "fr": [
@@ -3559,6 +3559,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -3581,14 +3589,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "it": [
@@ -3625,6 +3625,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -3647,14 +3655,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "nl": [
@@ -3691,6 +3691,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -3713,14 +3721,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ]
     },
@@ -8423,12 +8423,12 @@ export default {
           "distance_km": 601
         },
         {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 623
+          "distance_km": 612
         }
       ],
       "de": [
@@ -8489,12 +8489,12 @@ export default {
           "distance_km": 601
         },
         {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
+          "id": "cz-prachatice",
+          "name": "Prachatitz",
+          "route": "/places/czechia/prachatice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 623
+          "distance_km": 612
         }
       ],
       "en": [
@@ -8555,12 +8555,12 @@ export default {
           "distance_km": 601
         },
         {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 623
+          "distance_km": 612
         }
       ],
       "es": [
@@ -8621,12 +8621,12 @@ export default {
           "distance_km": 601
         },
         {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 623
+          "distance_km": 612
         }
       ],
       "fr": [
@@ -8687,12 +8687,12 @@ export default {
           "distance_km": 601
         },
         {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 623
+          "distance_km": 612
         }
       ],
       "it": [
@@ -8753,12 +8753,12 @@ export default {
           "distance_km": 601
         },
         {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 623
+          "distance_km": 612
         }
       ],
       "nl": [
@@ -8819,12 +8819,12 @@ export default {
           "distance_km": 601
         },
         {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 623
+          "distance_km": 612
         }
       ]
     },
@@ -13983,20 +13983,20 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "de": [
@@ -14049,20 +14049,20 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatitz",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "en": [
@@ -14115,20 +14115,20 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "es": [
@@ -14181,20 +14181,20 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "fr": [
@@ -14247,20 +14247,20 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "it": [
@@ -14313,20 +14313,20 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "nl": [
@@ -14379,20 +14379,20 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ]
     },
@@ -14447,20 +14447,20 @@ export default {
           "distance_km": 58
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 68
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "de": [
@@ -14513,20 +14513,20 @@ export default {
           "distance_km": 58
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatitz",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 68
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "en": [
@@ -14579,20 +14579,20 @@ export default {
           "distance_km": 58
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 68
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "es": [
@@ -14645,20 +14645,20 @@ export default {
           "distance_km": 58
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 68
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "fr": [
@@ -14711,20 +14711,20 @@ export default {
           "distance_km": 58
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 68
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "it": [
@@ -14777,20 +14777,20 @@ export default {
           "distance_km": 58
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 68
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "nl": [
@@ -14843,20 +14843,20 @@ export default {
           "distance_km": 58
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-slavonice",
           "name": "Slavonice",
           "route": "/places/czechia/slavonice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 68
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ]
     },
@@ -15799,6 +15799,14 @@ export default {
           "distance_km": 19
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -15845,14 +15853,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "de": [
@@ -15863,6 +15863,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 19
+        },
+        {
+          "id": "cz-prachatice",
+          "name": "Prachatitz",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
         },
         {
           "id": "cz-hluboka-nad-vltavou",
@@ -15911,14 +15919,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "en": [
@@ -15931,6 +15931,14 @@ export default {
           "distance_km": 19
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -15977,14 +15985,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "es": [
@@ -15997,6 +15997,14 @@ export default {
           "distance_km": 19
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -16043,14 +16051,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "fr": [
@@ -16063,6 +16063,14 @@ export default {
           "distance_km": 19
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -16109,14 +16117,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "it": [
@@ -16129,6 +16129,14 @@ export default {
           "distance_km": 19
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -16175,14 +16183,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "nl": [
@@ -16195,6 +16195,14 @@ export default {
           "distance_km": 19
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -16241,14 +16249,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ]
     },
@@ -16263,6 +16263,14 @@ export default {
           "distance_km": 19
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -16309,14 +16317,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "de": [
@@ -16327,6 +16327,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 19
+        },
+        {
+          "id": "cz-prachatice",
+          "name": "Prachatitz",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
         },
         {
           "id": "cz-hluboka-nad-vltavou",
@@ -16375,14 +16383,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "en": [
@@ -16395,6 +16395,14 @@ export default {
           "distance_km": 19
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -16441,14 +16449,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "es": [
@@ -16461,6 +16461,14 @@ export default {
           "distance_km": 19
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -16507,14 +16515,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "fr": [
@@ -16527,6 +16527,14 @@ export default {
           "distance_km": 19
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -16573,14 +16581,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "it": [
@@ -16593,6 +16593,14 @@ export default {
           "distance_km": 19
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -16639,14 +16647,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "nl": [
@@ -16659,6 +16659,14 @@ export default {
           "distance_km": 19
         },
         {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -16705,6 +16713,50 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
+        }
+      ]
+    },
+    "cz-prachatice": {
+      "cs": [
+        {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
         },
         {
           "id": "cz-trebon",
@@ -16712,7 +16764,419 @@ export default {
           "route": "/places/czechia/trebon",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 69
+          "distance_km": 56
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klattau",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
         }
       ]
     }
