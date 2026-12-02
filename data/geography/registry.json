@@ -1070,6 +1070,39 @@
       ],
       "editorial_notes": "Historické husitské město; reprezentativní souřadnice odpovídají Žižkovu náměstí.",
       "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-jindrichuv-hradec",
+      "name": "Jindřichův Hradec",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/jindrichuv-hradec",
+      "source_file": "functions/[lang]/places/czechia/jindrichuv-hradec.js",
+      "coordinates": {
+        "lat": 49.144,
+        "lon": 15.003
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [
+        "Neuhaus"
+      ],
+      "editorial_notes": "Historické centrum s náměstím Míru a renesančním zámkem u rybníka Vajgar.",
+      "created_from": "new_destination_page"
     }
   ]
 }
