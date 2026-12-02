@@ -33,7 +33,7 @@ A destination landing page must:
 Landing pages contain curated editorial content and navigation between destinations. Their visible content is intentionally compact:
 - destination identity;
 - a distinctive editorial headline or subtitle;
-- one original introductory text;
+- one concise hero lead and, where the destination warrants it, a separate longer editorial story below the hero photograph;
 - a short, coverage-aware explanation of what visitors can discover in the map;
 - one primary map CTA;
 - a curated section of nearby and related destinations.
@@ -545,18 +545,22 @@ Preserve working technical behavior unless a separate change is explicitly appro
 
 - [ ] The page uses the shared Europe Explorer landing-page frame, rendered in the initial server response.\n- [ ] The raw HTML response contains all essential editorial content, metadata, structured data, CTA, and nearby destination links without requiring client-side JavaScript.\n- [ ] The CTA and nearby destination navigation use crawlable anchor elements with real href values.\n- [ ] Googlebot can fetch the page and its essential resources; status, robots directives, canonical, hreflang, and sitemap are correct.\n- [ ] The page remains substantively equivalent and useful with JavaScript disabled and on Google's mobile crawler.
 - [ ] The destination has a clear H1 and an original, distinctive editorial headline.
-- [ ] The introductory text reaches the Bruchsal quality benchmark: engaging, factual, specific, and compact.
+- [ ] The concise hero lead establishes the destination quickly; the longer story below the photograph adds original, verified depth without repeating the lead.
+- [ ] The longer story reaches the Bruchsal quality benchmark: engaging, factual, specific, and proportionate to the destination.
 - [ ] The page is not a long article, attraction catalogue, or database dump.
 - [ ] The map support sentence accurately reflects actual map coverage.
 - [ ] Exactly one primary map CTA is present and follows the map support sentence.
 - [ ] The CTA uses the existing validated map deep link; no map implementation was changed.
-- [ ] Nearby and related destinations are a curated mix of relevant towns and significant places.
+- [ ] The related-destination section uses a localized Europe-wide main heading while retaining the actual region as a smaller contextual label and a working region-page link.
+- [ ] Related destinations are a curated mix of relevant towns and significant places; cross-region or cross-border links are used when genuinely relevant.
 - [ ] All links point to published landing pages; displayed distances are verified and approximate where appropriate.
 - [ ] Relationships are precomputed, deterministic, and stored as static project data.
 - [ ] Manual include/exclude/order overrides survive regeneration.
 - [ ] All seven language versions are complete and naturally written.
 - [ ] Canonical, hreflang, metadata, structured data, redirects, and sitemap are correct.
 - [ ] Desktop and mobile layouts are checked.
+- [ ] The mobile hero order is breadcrumb, destination identity, concise lead, map support, primary CTA, and complete photograph; the longer story follows below.
+- [ ] The representative photograph preserves its natural aspect ratio and is not cropped by fixed dimensions or object-fit: cover.
 - [ ] Shared navigation and footer are consistent.
 - [ ] No postal codes, internal identifiers, or internal data structures appear in public copy.
 - [ ] The interactive map, its data, and its behavior remain untouched.
