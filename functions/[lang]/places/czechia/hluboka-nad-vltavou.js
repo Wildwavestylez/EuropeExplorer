@@ -161,6 +161,14 @@ export async function onRequestGet({ params }) {
   const jsonLd = [
     {
       '@context': 'https://schema.org',
+      '@type': 'City',
+      name: 'Hluboká nad Vltavou',
+      description: t.description,
+      url: canonical,
+      geo: { '@type': 'GeoCoordinates', latitude: Number(CENTER.lat), longitude: Number(CENTER.lon) }
+    },
+    {
+      '@context': 'https://schema.org',
       '@type': 'TouristAttraction',
       name: NAME,
       alternateName: 'Schloss Frauenberg',
