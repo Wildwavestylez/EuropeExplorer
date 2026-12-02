@@ -1,5 +1,5 @@
 {
-  "registry_version": 1,
+  "registry_version": 2,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-02",
   "supported_languages": [
@@ -1003,6 +1003,40 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-trebon",
+      "name": "Třeboň",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/trebon",
+      "source_file": "functions/[lang]/places/czechia/trebon.js",
+      "coordinates": {
+        "lat": 49.003951,
+        "lon": 14.770813
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [
+        "Trebon",
+        "Wittingau"
+      ],
+      "editorial_notes": "Historické město v krajině třeboňských rybníků; reprezentativní souřadnice odpovídají Masarykovu náměstí.",
+      "created_from": "new_destination_page"
     }
   ]
 }
