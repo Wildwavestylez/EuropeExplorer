@@ -288,6 +288,14 @@ Show an appropriate visible credit near the image, including the creator and lic
 
 Image selection and presentation:
 - Prefer a real photograph of the exact destination or landmark. Do not label a generic regional or stock photograph as a photograph of a specific monument.
+
+**Choose the city's defining landmark — not merely a pleasant view.**
+- Before searching for an image, identify the single place, structure, or landscape feature that most clearly represents the destination's identity. For a city with a widely recognized landmark, that landmark should normally be the subject of the main landing-page photograph.
+- The defining subject may be a cathedral, castle, historic square, city gate, bridge, distinctive building, or an exceptional natural feature. It must be genuinely and recognizably connected to the destination.
+- Select a photograph that actually shows that defining subject. A generic skyline, rooftops, distant panorama, or attractive street view is not an adequate substitute when the city has a clear, more characteristic landmark.
+- For smaller towns without a famous monument, choose the most distinctive real feature that best expresses the character of that particular place. Do not force a landmark where none exists.
+- Verify that the photograph depicts the claimed subject and that its source, creator, and reuse license are documented. Do not choose an inaccurate image simply because it is visually attractive or easy to source.
+- If no suitable, verifiable photograph of the defining subject can be found, omit the photograph rather than use an unrelated or misleading image.
 - Use only an image that is relevant, accurate, sufficiently clear, and suitable for the page's context.
 - A photograph is optional. Do not delay an otherwise complete landing page just because a suitable, properly licensed image has not yet been found.
 - Preserve the established mobile-first hierarchy: destination identity, editorial hook, map support copy, and the single primary map CTA form one compact opening block. Photography must never displace or visually separate the CTA from this opening block.
