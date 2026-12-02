@@ -138,6 +138,52 @@
       "indexing_status": "unknown"
     },
     {
+      "id": "cz-lipensko",
+      "name": "Lipensko",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "tourism",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lipensko",
+        "de": "Lipno-Gebiet",
+        "en": "Lipno Region",
+        "es": "Región de Lipno",
+        "fr": "Région de Lipno",
+        "it": "Regione di Lipno",
+        "nl": "Lipno-regio"
+      },
+      "aliases": [
+        "Lipno",
+        "Lipno Reservoir",
+        "Lipno-Stausee"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ]
+      },
+      "editorial_notes": "Turistická oblast kolem vodní nádrže Lipno a horní Vltavy. Výchozí mapový pohled používá střed 48.745, 14.107 u Černé v Pošumaví a zoom 9, aby zůstal viditelný širší rozsah přehrady; detailní místa se otevírají samostatně při zoomu 13.",
+      "created_from": "new_tourism_region_page",
+      "route": "/places/czechia/lipensko",
+      "source_file": "functions/[lang]/places/czechia/lipensko.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
       "id": "de-bavaria",
       "name": "Bavorsko",
       "country_codes": [
