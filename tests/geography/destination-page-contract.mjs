@@ -17,7 +17,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'tabor.js', slug: '/places/czechia/tabor', name: 'Tábor', lat: '49.4141', lon: '14.6587' },
   { file: 'jindrichuv-hradec.js', slug: '/places/czechia/jindrichuv-hradec', name: 'Jindřichův Hradec', lat: '49.1440', lon: '15.0030' },
   { file: 'slavonice.js', slug: '/places/czechia/slavonice', name: 'Slavonice', lat: '48.9979', lon: '15.3512' },
-  { file: 'pisek.js', slug: '/places/czechia/pisek', name: 'Písek', lat: '49.3085', lon: '14.1469' }
+  { file: 'pisek.js', slug: '/places/czechia/pisek', name: 'Písek', lat: '49.3085', lon: '14.1469' },
+  { file: 'strakonice.js', slug: '/places/czechia/strakonice', name: 'Strakonice', lat: '49.25816', lon: '13.90104' }
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon }) {
