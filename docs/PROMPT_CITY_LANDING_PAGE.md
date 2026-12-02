@@ -257,3 +257,11 @@ Na konci uveď:
 - co případně nebylo možné ověřit.
 
 **Základní pravidlo: Každé město musí působit jako součást jednoho profesionálního produktu Europe Explorer, nikoliv jako samostatný generický SEO web.**
+
+## TESTING AND TEMPLATE MAINTENANCE — MANDATORY
+
+Use the central executable page contract in `tests/geography/destination-page-contract.mjs`. Do not create city-specific copies of common SEO, layout, CTA, photo, language, or SSR tests. Shared requirements must be added or corrected once in the contract helper.
+
+A destination enters `CURRENT_DESTINATION_PAGES` only after its rendered server response passes the contract in all seven locales. Keep legacy pages explicitly outside that registry until migrated; never weaken the shared contract merely to make a legacy page pass. Keep destination-specific tests limited to genuinely unique factual requirements such as verified map coordinates, photo attribution, or special structured data.
+
+The long-term implementation target is `functions/_lib/destination-page-renderer.js`: shared page frame, metadata, responsive structure and common styles rendered once, with route files supplying localized destination data. Migrate in small verified batches. Preserve existing route URLs, SSR, canonical/hreflang, structured data, image attribution and map deep-link behavior. Do not modify the map application or map data as part of landing-page refactoring.
