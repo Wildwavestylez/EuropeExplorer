@@ -6,11 +6,11 @@ const NAME = 'Jindřichův Hradec'
 const CENTER = { lat: '49.1440', lon: '15.0030', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Jindrichuv_Hradec_Platz.jpg/1280px-Jindrichuv_Hradec_Platz.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Jindrichuv_Hradec_Platz.jpg',
-  author: 'Joergsam',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Jindrichuv_Hradec%2C_market_square_%281%29_%2826305579111%29.jpg/1280px-Jindrichuv_Hradec%2C_market_square_%281%29_%2826305579111%29.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Jindrichuv_Hradec,_market_square_(1)_(26305579111).jpg',
+  author: 'Richard Mortel',
+  license: 'CC BY 2.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by/2.0/'
 }
 const REGION = {
   cs: 'Jižní Čechy', de: 'Südböhmen', en: 'South Bohemia',
@@ -186,7 +186,7 @@ export async function onRequestGet({ params }) {
 <main>
 <section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span><a href="/${lang}${region.route}">${escapeHtml(REGION[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">${escapeHtml(NAME)}</span></nav>
 <div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>${escapeHtml(NAME)}</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="719" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="844" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 </main>
