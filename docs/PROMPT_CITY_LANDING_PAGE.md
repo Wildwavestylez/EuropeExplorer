@@ -181,6 +181,27 @@ Po dokončení průzkumu:
 
 Neprováděj nesouvisející změny aplikace.
 
+## 8.1 POVINNÉ ZAŘAZENÍ DO GEOGRAFICKÉ SÍTĚ
+
+**Nová landing page není dokončená jen tím, že existuje její HTML/SSR route.** Každou novou destinaci musíš v rámci stejného úkolu zapsat do geografického registru a ověřit, že se promítla do automatického systému souvisejících míst.
+
+Povinný postup:
+
+1. Načti `data/geography/README.md`, `registry.json`, `registry.schema.json`, `rules.json`, `overrides.json`, generátor, jeho testy a příkazy v `package.json`.
+2. V registru vyhledej název, alternativní názvy, route i možné existující ID. Pokud záznam existuje, aktualizuj jej; nikdy nezakládej duplicitu.
+3. Ověř skutečnou URL, zdrojový soubor, kanonický název, stát, typ destinace, rodičovský záznam a všech sedm jazyků. Zapiš stabilní ID.
+4. Zjisti a ověř reprezentativní souřadnice samotné destinace. Nezaměňuj je automaticky za souřadnice mapového výřezu, který může být záměrně posunutý na návštěvnickou oblast.
+5. Zapiš destinaci do `data/geography/registry.json`. Dokud není ověřená veřejná URL, ponech `publication_status: "source_implemented"` a `deployment_verified: false`. Samotný commit ani zelený CI build nejsou důkazem nasazení.
+6. Ověř JSON proti schématu, duplicity ID/URL, rozsah souřadnic a existenci route i source souboru.
+7. Spusť `npm run geography:preview`. Prohlédni nejen okolní místa nové stránky, ale také **zpětný dopad na již existující stránky**. Nová destinace se musí objevit v náhledu jejich vztahů, pokud splňuje pravidla vzdálenosti, jazyků a relevance.
+8. Zkontroluj pořadí od nejbližšího místa, vypočtené vzdálenosti a jejich zaokrouhlení. Vzdálenosti se počítají z ověřených souřadnic Haversinovou formulí; nikdy je ručně nevymýšlej ani neupravuj v generovaném souboru.
+9. Ověř, že veřejná komponenta souvisejících destinací skutečně čte generovaný výstup. Preview data nikdy nepřipojuj do veřejného renderování a nenahrazuj automatickou síť zastaralým ručním seznamem.
+10. Po nezávislém ověření veřejného nasazení nastav správný stav publikace a `deployment_verified: true`, spusť `npm run geography:generate` a commitni nově vygenerovaný produkční výstup.
+11. Ověř obě strany propojení: novou stránku i alespoň jednu existující blízkou stránku, na které se nová destinace musí objevit. Nestačí ověřit jen novou stránku.
+12. Ve výsledku výslovně uveď, zda je hotový pouze zdroj stránky, preview vztahů, veřejné nasazení, produkční generování, nebo skutečné zobrazení odkazu na existující stránce.
+
+**Důležité:** Destinace, která chybí v `registry.json`, nemůže být automaticky nalezena generátorem — i kdyby její landing page už byla veřejná. Novou stránku proto nikdy nepovažuj za geograficky integrovanou, dokud není v registru a není ověřen zpětný dopad do existujících stránek. Příkladem je Národní divadlo: jeho stránka sama o sobě nestačí; bez registrace se nemůže objevit mezi souvisejícími místy Karlových Varů.
+
 ## 9. KONTROLA A DOKONČENÍ
 
 Před dokončením ověř:
