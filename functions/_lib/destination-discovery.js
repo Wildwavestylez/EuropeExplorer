@@ -1,5 +1,5 @@
 import relationsData from "../../data/geography/relations-data.js";
-import regionRegistry from "../../data/geography/regions.json";
+import regionRegistry from "../../data/geography/regions.json" assert { type: "json" };
 
 const COPY={
  cs:{heading:"Pokračujte v objevování Evropy",intro:"Osm nejbližších dalších míst podle skutečné vzdálenosti – i za hranicemi států.",distance:"přibližně",current:"Právě prohlížíte"},
