@@ -5,8 +5,8 @@ const SLUG = '/places/czechia/domazlice'
 const CENTER = { lat: '49.4405', lon: '12.9298', zoom: '17' }
 
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Doma%C5%BElice%2C_n%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru%2C_kostel_Narozen%C3%AD_Panny_Marie_%288973%29.jpg/1280px-Doma%C5%BElice%2C_n%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru%2C_kostel_Narozen%C3%AD_Panny_Marie_%288973%29.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Doma%C5%BElice,_n%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru,_kostel_Narozen%C3%AD_Panny_Marie_(8973).jpg',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Doma%C5%BElice%2C_n%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_%288838%29.jpg/1280px-Doma%C5%BElice%2C_n%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_%288838%29.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Doma%C5%BElice,_n%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_(8838).jpg',
   author: 'Martin Strachoň',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
@@ -25,7 +25,7 @@ const LANGS = {
     story: 'Domažlice vyrostly na místě, kde se potkávaly obchodní cesty z českého vnitrozemí směrem k Řeznu a Bavorsku. Písemně jsou připomínány už v roce 993, skutečnou podobu královského pohraničního města však získaly v 60. letech 13. století za Přemysla Otakara II. Hradby, příkopy a soustava věží měly chránit důležitou cestu i západní hranici království. Pod pravomoc královských purkrabí patřily svobodné chodské vsi. Jejich obyvatelé – Chodové – střežili hranici a bezpečnost stezek výměnou za zvláštní královská privilegia. Právě z tohoto pohraničního poslání vyrostla kultura, která se udržela v nářečí, krojích, dudácké hudbě i lidových slavnostech. Když Chodové o svá privilegia přišli, stal se symbolem jejich odporu Jan Sladký Kozina, popravený v Plzni roku 1695. Dnešní Domažlice ale nejsou jen připomínkou dávného konfliktu: jejich podloubí, měšťanské domy a výrazná městská věž spojují středověký původ s každodenním životem pohraničního města.',
     factLabel: 'Věděli jste?',
     fact: 'Věž kostela Narození Panny Marie je od svislé osy vychýlena přibližně o 60 cm. Vyhlídkový ochoz se nachází 56 metrů nad náměstím.',
-    imageAlt: 'Kostel Narození Panny Marie s válcovou šikmou věží na náměstí Míru v Domažlicích',
+    imageAlt: 'Barevné podloubí náměstí Míru a válcová věž kostela v Domažlicích',
     back: 'Zpět na Europe Explorer'
   },
   de: {
@@ -40,7 +40,7 @@ const LANGS = {
     story: 'Taus entstand an einem Knotenpunkt der Handelswege, die das böhmische Binnenland mit Regensburg und Bayern verbanden. Schriftlich ist der Ort bereits 993 belegt; den Charakter einer befestigten Königsstadt an der westlichen Grenze erhielt er jedoch in den 1260er-Jahren unter Přemysl Ottokar II. Mauern, Gräben und zahlreiche Türme sollten die wichtige Straße und die Grenze des Königreichs sichern. Unter der Verwaltung königlicher Burggrafen standen die freien Chodendörfer. Ihre Bewohner, die Choden, bewachten die Grenze und die Handelswege und erhielten dafür besondere königliche Privilegien. Aus dieser Aufgabe entwickelte sich eine eigenständige Kultur, die bis heute in Trachten, Mundart, Dudelsackmusik und Festen weiterlebt. Als die Choden ihre alten Rechte verloren, wurde Jan Sladký Kozina zum Symbol ihres Widerstands; 1695 wurde er in Pilsen hingerichtet. Das heutige Taus ist jedoch nicht nur ein Ort der Erinnerung an diesen Konflikt: Arkadengänge, Bürgerhäuser und der markante Stadtturm verbinden den mittelalterlichen Ursprung mit dem Alltag einer lebendigen Grenzstadt.',
     factLabel: 'Schon gewusst?',
     fact: 'Der Turm der Marienkirche weicht rund 60 Zentimeter von der Senkrechten ab. Sein Aussichtsumgang liegt 56 Meter über dem Marktplatz.',
-    imageAlt: 'Marienkirche mit zylindrischem schiefem Turm am Friedensplatz in Taus',
+    imageAlt: 'Farbige Arkaden am Friedensplatz und der zylindrische Kirchturm in Taus',
     back: 'Zurück zu Europe Explorer'
   },
   en: {
@@ -55,7 +55,7 @@ const LANGS = {
     story: 'Domažlice grew where routes from inland Bohemia met the roads leading towards Regensburg and Bavaria. The settlement is recorded in writing as early as 993, but it took on the form of a fortified royal border town in the 1260s under King Ottokar II. Walls, ditches and a line of towers protected both the important trade route and the kingdom’s western frontier. The free Chod villages came under the authority of the royal burgraves. Their inhabitants, the Chod people, guarded the border and kept the roads safe in return for special royal privileges. That frontier role helped shape a distinctive culture, still heard in local speech and bagpipe music and seen in traditional dress and folk celebrations. When the Chods lost their old rights, Jan Sladký Kozina became a symbol of their resistance; he was executed in Plzeň in 1695. Modern Domažlice is more than a memorial to that struggle: its arcades, historic townhouses and unmistakable tower connect its medieval origins with the everyday life of a border town.',
     factLabel: 'Did you know?',
     fact: 'The tower of the Church of the Nativity of the Virgin Mary leans about 60 cm from the vertical. Its viewing gallery stands 56 metres above the square.',
-    imageAlt: 'Church of the Nativity of the Virgin Mary and its cylindrical leaning tower on Peace Square in Domažlice',
+    imageAlt: 'Colourful arcades on Peace Square and the cylindrical church tower in Domažlice',
     back: 'Back to Europe Explorer'
   },
   es: {
@@ -70,7 +70,7 @@ const LANGS = {
     story: 'Domažlice nació en un cruce de caminos que unía el interior de Bohemia con Ratisbona y Baviera. El asentamiento aparece en documentos ya en el año 993, aunque adquirió la forma de ciudad real fortificada en la frontera occidental durante la década de 1260, bajo el reinado de Přemysl Otakar II. Murallas, fosos y una serie de torres protegían tanto la importante ruta comercial como el límite occidental del reino. Las aldeas libres de los chod dependían de los burgraves reales. Sus habitantes, los chod, vigilaban la frontera y mantenían seguras las rutas a cambio de privilegios especiales concedidos por el monarca. De aquella misión fronteriza nació una cultura propia que aún pervive en el habla local, las gaitas, los trajes tradicionales y las fiestas populares. Cuando los chod perdieron sus antiguos derechos, Jan Sladký Kozina se convirtió en símbolo de su resistencia; fue ejecutado en Plzeň en 1695. La Domažlice actual es mucho más que el recuerdo de aquel conflicto: sus soportales, casas históricas y torre inconfundible enlazan el origen medieval con la vida cotidiana de una ciudad fronteriza.',
     factLabel: '¿Sabías que…?',
     fact: 'La torre de la iglesia de la Natividad de la Virgen María se desvía unos 60 cm de la vertical. Su mirador está a 56 metros sobre la plaza.',
-    imageAlt: 'Iglesia de la Natividad de la Virgen María con su torre cilíndrica inclinada en la plaza de la Paz de Domažlice',
+    imageAlt: 'Soportales de colores en la plaza de la Paz y la torre cilíndrica de la iglesia de Domažlice',
     back: 'Volver a Europe Explorer'
   },
   fr: {
@@ -85,7 +85,7 @@ const LANGS = {
     story: 'Domažlice s’est développée à la rencontre des routes reliant l’intérieur de la Bohême à Ratisbonne et à la Bavière. La localité est mentionnée par écrit dès 993, mais elle prend la forme d’une ville royale fortifiée à la frontière occidentale dans les années 1260, sous Přemysl Otakar II. Remparts, fossés et tours protégeaient à la fois cette importante voie commerciale et la limite occidentale du royaume. Les villages libres des Chod relevaient de l’autorité des burgraves royaux. Leurs habitants, les Chod, surveillaient la frontière et assuraient la sécurité des chemins en échange de privilèges accordés par le souverain. Cette mission a contribué à forger une culture particulière, toujours présente dans le parler local, les cornemuses, les costumes traditionnels et les fêtes populaires. Lorsque les Chod perdirent leurs anciens droits, Jan Sladký Kozina devint le symbole de leur résistance ; il fut exécuté à Plzeň en 1695. Domažlice ne se résume pourtant pas à cette histoire de révolte : ses arcades, ses maisons anciennes et sa tour emblématique relient les origines médiévales à la vie quotidienne d’une ville frontalière.',
     factLabel: 'Le saviez-vous ?',
     fact: 'La tour de l’église de la Nativité de la Vierge Marie est inclinée d’environ 60 cm par rapport à la verticale. Sa galerie se trouve à 56 mètres au-dessus de la place.',
-    imageAlt: 'Église de la Nativité de la Vierge Marie et sa tour cylindrique penchée sur la place de la Paix à Domažlice',
+    imageAlt: 'Arcades colorées de la place de la Paix et tour cylindrique de l’église à Domažlice',
     back: 'Retour à Europe Explorer'
   },
   it: {
@@ -100,7 +100,7 @@ const LANGS = {
     story: 'Domažlice si sviluppò nel punto in cui le vie dalla Boemia interna incontravano le strade dirette verso Ratisbona e la Baviera. L’insediamento è attestato per iscritto già nel 993, ma assunse la forma di città reale fortificata sul confine occidentale negli anni Sessanta del Duecento, sotto Přemysl Otakar II. Mura, fossati e una serie di torri proteggevano sia l’importante via commerciale sia il limite occidentale del regno. I villaggi liberi dei Chod dipendevano dall’autorità dei burgravi reali. I loro abitanti, i Chod, sorvegliavano la frontiera e garantivano la sicurezza delle strade in cambio di speciali privilegi concessi dal sovrano. Da questa funzione nacque una cultura distintiva, ancora presente nel dialetto locale, nelle cornamuse, nei costumi tradizionali e nelle feste popolari. Quando i Chod persero gli antichi diritti, Jan Sladký Kozina divenne il simbolo della loro resistenza; fu giustiziato a Plzeň nel 1695. Domažlice oggi è molto più del ricordo di quel conflitto: i portici, le case storiche e la torre inconfondibile legano le origini medievali alla vita quotidiana di una città di confine.',
     factLabel: 'Lo sapevi?',
     fact: 'La torre della chiesa della Natività della Vergine Maria è inclinata di circa 60 cm rispetto alla verticale. La terrazza panoramica si trova a 56 metri sopra la piazza.',
-    imageAlt: 'Chiesa della Natività della Vergine Maria con la sua torre cilindrica pendente in piazza della Pace a Domažlice',
+    imageAlt: 'Portici colorati di piazza della Pace e torre cilindrica della chiesa a Domažlice',
     back: 'Torna a Europe Explorer'
   },
   nl: {
@@ -115,7 +115,7 @@ const LANGS = {
     story: 'Domažlice groeide op een kruispunt van routes die het binnenland van Bohemen verbonden met Regensburg en Beieren. De nederzetting wordt al in 993 schriftelijk vermeld, maar kreeg in de jaren 1260 onder Přemysl Otakar II de vorm van een versterkte koningsstad aan de westgrens. Stadsmuren, grachten en een reeks torens beschermden zowel de belangrijke handelsroute als de westelijke grens van het koninkrijk. De vrije Chodendorpen vielen onder het gezag van de koninklijke burggraaf. Hun inwoners, de Choden, bewaakten de grens en hielden de wegen veilig in ruil voor bijzondere koninklijke privileges. Uit die taak groeide een eigen cultuur, die nog altijd voortleeft in de plaatselijke taal, doedelzakmuziek, klederdracht en volksfeesten. Toen de Choden hun oude rechten verloren, werd Jan Sladký Kozina het symbool van hun verzet; in 1695 werd hij in Plzeň terechtgesteld. Het huidige Domažlice is echter meer dan een herinnering aan die strijd: de arcades, historische koopmanshuizen en markante toren verbinden de middeleeuwse oorsprong met het dagelijks leven van een grensstad.',
     factLabel: 'Wist je dat?',
     fact: 'De toren van de Maria-Geboortekerk helt ongeveer 60 cm uit het lood. Het uitzichtplatform ligt 56 meter boven het plein.',
-    imageAlt: 'Kerk van de Geboorte van Maria met de cilindervormige scheve toren aan het Vredesplein in Domažlice',
+    imageAlt: 'Gekleurde arcades aan het Vredesplein en de cilindervormige kerktoren in Domažlice',
     back: 'Terug naar Europe Explorer'
   }
 }
