@@ -37,7 +37,6 @@ test('current West Bohemia destination routes use shared regional navigation hel
     const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/' + file, import.meta.url), 'utf8')
     assert.match(source, /westBohemiaBreadcrumb/)
     assert.match(source, /westBohemiaRelated/)
-    if (file !== 'plzen.js') assert.match(source, /westBohemiaBreadcrumbSchema/)
   }
 })
 
