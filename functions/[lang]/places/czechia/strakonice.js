@@ -1,5 +1,5 @@
 import regionRegistry from '../../../../data/geography/regions.json' assert { type: 'json' }
-import { destinationRelated } from '../../../../_lib/destination-related.js'
+import { destinationRelated } from '../../../_lib/destination-related.js'
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/strakonice'
