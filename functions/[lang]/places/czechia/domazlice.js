@@ -1,99 +1,122 @@
-import { westBohemiaBreadcrumb, westBohemiaRelated, westBohemiaBreadcrumbSchema } from '../../../_lib/west-bohemia-navigation.js'
+import { westBohemiaBreadcrumb, westBohemiaBreadcrumbSchema } from '../../../_lib/west-bohemia-navigation.js'
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/domazlice'
-const CENTER = { lat: '49.4405', lon: '12.9298', zoom: '16' }
+const CENTER = { lat: '49.4405', lon: '12.9298', zoom: '17' }
+
+const PHOTO = {
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Doma%C5%BElice%2C_n%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru%2C_kostel_Narozen%C3%AD_Panny_Marie_%288973%29.jpg/1280px-Doma%C5%BElice%2C_n%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru%2C_kostel_Narozen%C3%AD_Panny_Marie_%288973%29.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Doma%C5%BElice,_n%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru,_kostel_Narozen%C3%AD_Panny_Marie_(8973).jpg',
+  author: 'Martin Strachoň',
+  license: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+}
+
 const LANGS = {
   cs: {
     locale: 'cs_CZ',
-    title: 'Domažlice – historické srdce Chodska | Europe Explorer',
-    description: 'Poznejte Domažlice, královské město s Chodským hradem, šikmou věží a živou tradicí Chodska.',
-    kicker: 'Město, kde se české pohraničí proměnilo v živou tradici',
-    hook: 'Domažlice nejsou jen historickým městem na cestě k bavorské hranici. Po staletí byly správním a obchodním bodem na důležité trase mezi Čechami a Řeznem a zároveň centrem Chodska – kraje, jehož obyvatelé střežili zemskou hranici a uchovali si výraznou kulturní identitu. Přemysl Otakar II. povýšil město ve 13. století na královské a jeho středověký půdorys je dodnes čitelný v protáhlém náměstí, měšťanských domech i zbytcích opevnění. Nad střechami se zvedá válcová věž kostela Narození Panny Marie, jejíž nápadný sklon patří k charakteristickým siluetám města. Chodský hrad dnes hostí Muzeum Chodska a připomíná dobu, kdy Domažlice spravovaly okolní svobodné chodské vsi. Místní příběh ale nezůstal uzavřený v muzeu – dodnes ho oživují dudácká hudba, kroje a Chodské slavnosti.',
-    support: 'V mapě Europe Exploreru můžete prozkoumávat Domažlice i jejich širší okolí; dostupné zajímavosti postupně rozšiřujeme.',
+    title: 'Domažlice – šikmá věž, Chodsko a příběh českého pohraničí | Europe Explorer',
+    description: 'Objevte Domažlice, královské město s podloubím, šikmou věží kostela Narození Panny Marie a živou kulturou Chodska.',
+    kicker: 'Město, kde se středověká hranice proměnila v živou kulturu',
+    lead: 'Pod válcovou věží vychýlenou o šedesát centimetrů se rozkládá město, jehož podobu po staletí formovala cesta do Bavorska a svébytný svět Chodů.',
+    support: 'Na mapě Europe Exploreru můžete objevovat Domažlice i jejich okolí; mapové zajímavosti postupně doplňujeme.',
     cta: 'Prozkoumat na mapě',
-    back: 'Zpět na Europe Explorer',
-    tag: 'MAPA OBJEVŮ',
-    tagline: 'Místa, příběhy a nečekané objevy',
-    relatedIntro: 'Domažlicko propojuje středověké pohraniční dějiny s osobitou chodskou kulturou. Vydejte se dál k městům, lázeňským místům a památkám, které utvářejí západní Čechy.'
+    storyTitle: 'Na stráži české hranice',
+    story: 'Domažlice vyrostly na místě, kde se potkávaly obchodní cesty z českého vnitrozemí směrem k Řeznu a Bavorsku. Písemně jsou připomínány už v roce 993, skutečnou podobu královského pohraničního města však získaly v 60. letech 13. století za Přemysla Otakara II. Hradby, příkopy a soustava věží měly chránit důležitou cestu i západní hranici království. Pod pravomoc královských purkrabí patřily svobodné chodské vsi. Jejich obyvatelé – Chodové – střežili hranici a bezpečnost stezek výměnou za zvláštní královská privilegia. Právě z tohoto pohraničního poslání vyrostla kultura, která se udržela v nářečí, krojích, dudácké hudbě i lidových slavnostech. Když Chodové o svá privilegia přišli, stal se symbolem jejich odporu Jan Sladký Kozina, popravený v Plzni roku 1695. Dnešní Domažlice ale nejsou jen připomínkou dávného konfliktu: jejich podloubí, měšťanské domy a výrazná městská věž spojují středověký původ s každodenním životem pohraničního města.',
+    factLabel: 'Věděli jste?',
+    fact: 'Věž kostela Narození Panny Marie je od svislé osy vychýlena přibližně o 60 cm. Vyhlídkový ochoz se nachází 56 metrů nad náměstím.',
+    imageAlt: 'Kostel Narození Panny Marie s válcovou šikmou věží na náměstí Míru v Domažlicích',
+    back: 'Zpět na Europe Explorer'
   },
   de: {
     locale: 'de_DE',
-    title: 'Domažlice (Taus) – das historische Herz des Chodenlandes | Europe Explorer',
-    description: 'Entdecken Sie Domažlice (Taus), eine Königsstadt mit Chodenburg, schiefem Kirchturm und lebendiger Grenzlandkultur.',
-    kicker: 'Eine Stadt, in der das böhmische Grenzland lebendige Tradition blieb',
-    hook: 'Domažlice ist weit mehr als eine historische Stadt auf dem Weg zur bayerischen Grenze. Über Jahrhunderte war sie ein Verwaltungs- und Handelsplatz an einer wichtigen Route zwischen Böhmen und Regensburg und zugleich das Zentrum des Chodenlandes – einer Region, deren Bewohner die Landesgrenze bewachten und eine ausgeprägte kulturelle Identität bewahrten. Im 13. Jahrhundert erhob Přemysl Ottokar II. den Ort zur Königsstadt. Der mittelalterliche Stadtgrundriss ist noch heute am lang gestreckten Marktplatz, an den Bürgerhäusern und an Resten der Befestigung ablesbar. Über den Dächern erhebt sich der zylindrische Turm der Mariä-Geburt-Kirche, dessen auffällige Neigung zu den markantesten Ansichten der Stadt gehört. Die Chodenburg beherbergt heute das Chodenmuseum und erinnert an die Zeit, als Domažlice die umliegenden freien Chodendörfer verwaltete. Die regionale Kultur lebt jedoch nicht nur im Museum weiter: Dudelsackmusik, Trachten und die Chodenfesttage halten sie bis heute präsent.',
-    support: 'Entdecken Sie Domažlice und das weitere Umland auf der Europe-Explorer-Karte; die verfügbaren Sehenswürdigkeiten werden nach und nach ergänzt.',
+    title: 'Taus (Domažlice) – schiefer Turm und lebendige Kultur des Chodenlandes | Europe Explorer',
+    description: 'Entdecken Sie Taus mit seinen Arkaden, dem geneigten Turm der Marienkirche und der bis heute lebendigen Kultur des Chodenlandes.',
+    kicker: 'Eine Stadt, in der mittelalterlicher Grenzschutz zur lebendigen Kultur wurde',
+    lead: 'Unter dem zylindrischen Kirchturm, der um sechzig Zentimeter aus dem Lot steht, liegt eine Stadt, deren Geschichte von der Straße nach Bayern und der eigenständigen Kultur der Choden geprägt wurde.',
+    support: 'Entdecken Sie Taus und seine Umgebung auf der Europe-Explorer-Karte; die verfügbaren Sehenswürdigkeiten werden nach und nach ergänzt.',
     cta: 'Auf der Karte entdecken',
-    back: 'Zurück zu Europe Explorer',
-    tag: 'ENTDECKUNGSKARTE',
-    tagline: 'Orte, Geschichten und unerwartete Entdeckungen',
-    relatedIntro: 'Das Umland von Taus verbindet mittelalterliche Grenzgeschichte mit der eigenständigen Kultur der Choden. Entdecken Sie weitere Städte, Kurorte und Denkmäler, die Westböhmen prägen.'
+    storyTitle: 'Am westlichen Rand des Königreichs',
+    story: 'Taus entstand an einem Knotenpunkt der Handelswege, die das böhmische Binnenland mit Regensburg und Bayern verbanden. Schriftlich ist der Ort bereits 993 belegt; den Charakter einer befestigten Königsstadt an der westlichen Grenze erhielt er jedoch in den 1260er-Jahren unter Přemysl Ottokar II. Mauern, Gräben und zahlreiche Türme sollten die wichtige Straße und die Grenze des Königreichs sichern. Unter der Verwaltung königlicher Burggrafen standen die freien Chodendörfer. Ihre Bewohner, die Choden, bewachten die Grenze und die Handelswege und erhielten dafür besondere königliche Privilegien. Aus dieser Aufgabe entwickelte sich eine eigenständige Kultur, die bis heute in Trachten, Mundart, Dudelsackmusik und Festen weiterlebt. Als die Choden ihre alten Rechte verloren, wurde Jan Sladký Kozina zum Symbol ihres Widerstands; 1695 wurde er in Pilsen hingerichtet. Das heutige Taus ist jedoch nicht nur ein Ort der Erinnerung an diesen Konflikt: Arkadengänge, Bürgerhäuser und der markante Stadtturm verbinden den mittelalterlichen Ursprung mit dem Alltag einer lebendigen Grenzstadt.',
+    factLabel: 'Schon gewusst?',
+    fact: 'Der Turm der Marienkirche weicht rund 60 Zentimeter von der Senkrechten ab. Sein Aussichtsumgang liegt 56 Meter über dem Marktplatz.',
+    imageAlt: 'Marienkirche mit zylindrischem schiefem Turm am Friedensplatz in Taus',
+    back: 'Zurück zu Europe Explorer'
   },
   en: {
     locale: 'en_US',
-    title: 'Domažlice (Taus) – the historic heart of the Chod region | Europe Explorer',
-    description: 'Explore Domažlice, a royal town known for Chod Castle, its leaning church tower and the living traditions of the Chod people.',
-    kicker: 'A borderland town where tradition is still alive',
-    hook: 'Domažlice is more than a historic town on the road to the Bavarian border. For centuries it served as an administrative and trading centre on an important route between Bohemia and Regensburg, while also becoming the heart of the Chod region. Its Chod inhabitants guarded the kingdom’s frontier and developed a distinctive cultural identity. In the 13th century, King Ottokar II elevated the town to royal status, and its medieval plan can still be read in the unusually elongated main square, historic townhouses and surviving traces of the fortifications. Above the rooftops rises the cylindrical tower of the Church of the Nativity of the Virgin Mary, whose pronounced lean has become one of the town’s defining silhouettes. Chod Castle now houses the Chodsko Museum and recalls the period when Domažlice administered the surrounding free Chod villages. Yet the region’s identity is not confined to museum displays: bagpipe music, traditional dress and the annual Chod festivities keep it part of everyday cultural memory.',
-    support: 'Explore Domažlice and the surrounding area on the Europe Explorer map; available points of interest are being expanded over time.',
+    title: 'Domažlice (Taus) – a leaning tower and the living culture of the Chod region | Europe Explorer',
+    description: 'Discover Domažlice, a former royal border town with arcaded houses, a leaning church tower and the enduring traditions of the Chod people.',
+    kicker: 'A medieval border town where duty became a living culture',
+    lead: 'Below a cylindrical church tower that leans sixty centimetres from the vertical lies a town shaped by the old road to Bavaria and the distinctive world of the Chod people.',
+    support: 'Explore Domažlice and its surroundings on the Europe Explorer map; available points of interest are being expanded over time.',
     cta: 'Explore on the map',
-    back: 'Back to Europe Explorer',
-    tag: 'DISCOVERY MAP',
-    tagline: 'Places, stories and unexpected discoveries',
-    relatedIntro: 'The Domažlice area brings together medieval border history and the distinctive culture of the Chod people. Continue to the towns, spa destinations and landmarks that shape western Bohemia.'
+    storyTitle: 'Guardians of the Bohemian frontier',
+    story: 'Domažlice grew where routes from inland Bohemia met the roads leading towards Regensburg and Bavaria. The settlement is recorded in writing as early as 993, but it took on the form of a fortified royal border town in the 1260s under King Ottokar II. Walls, ditches and a line of towers protected both the important trade route and the kingdom’s western frontier. The free Chod villages came under the authority of the royal burgraves. Their inhabitants, the Chod people, guarded the border and kept the roads safe in return for special royal privileges. That frontier role helped shape a distinctive culture, still heard in local speech and bagpipe music and seen in traditional dress and folk celebrations. When the Chods lost their old rights, Jan Sladký Kozina became a symbol of their resistance; he was executed in Plzeň in 1695. Modern Domažlice is more than a memorial to that struggle: its arcades, historic townhouses and unmistakable tower connect its medieval origins with the everyday life of a border town.',
+    factLabel: 'Did you know?',
+    fact: 'The tower of the Church of the Nativity of the Virgin Mary leans about 60 cm from the vertical. Its viewing gallery stands 56 metres above the square.',
+    imageAlt: 'Church of the Nativity of the Virgin Mary and its cylindrical leaning tower on Peace Square in Domažlice',
+    back: 'Back to Europe Explorer'
   },
   es: {
     locale: 'es_ES',
-    title: 'Domažlice – el corazón histórico de la región de los chod | Europe Explorer',
-    description: 'Descubre Domažlice, ciudad real con el castillo Chodský, una torre inclinada y las tradiciones vivas de los chod.',
-    kicker: 'Una ciudad fronteriza donde la tradición sigue viva',
-    hook: 'Domažlice es mucho más que una ciudad histórica en el camino hacia la frontera bávara. Durante siglos fue un centro administrativo y comercial en una importante ruta entre Bohemia y Ratisbona, y también el corazón de la región de los chod, cuyos habitantes protegían la frontera del reino y conservaron una identidad cultural muy marcada. En el siglo XIII, Přemysl Otakar II la elevó a ciudad real. Su trazado medieval todavía se reconoce en la larga plaza principal, las casas burguesas y los restos de las antiguas fortificaciones. Sobre los tejados destaca la torre cilíndrica de la iglesia de la Natividad de la Virgen María, cuya inclinación se ha convertido en una de las siluetas más características de la ciudad. El castillo Chodský alberga hoy el Museo de Chodsko y recuerda la época en que Domažlice administraba las aldeas libres de los chod. Pero la cultura local no vive solo en las vitrinas: las gaitas, los trajes tradicionales y las fiestas de los chod mantienen viva esta herencia.',
+    title: 'Domažlice – torre inclinada y cultura viva de los chod | Europe Explorer',
+    description: 'Descubre Domažlice, antigua ciudad real fronteriza con soportales, una torre inclinada y las tradiciones vivas del pueblo chod.',
+    kicker: 'Una ciudad fronteriza medieval donde el deber se convirtió en cultura',
+    lead: 'Bajo una torre cilíndrica que se desvía sesenta centímetros de la vertical se extiende una ciudad marcada por el antiguo camino hacia Baviera y por la cultura singular de los chod.',
     support: 'Explora Domažlice y sus alrededores en el mapa de Europe Explorer; los puntos de interés disponibles se amplían progresivamente.',
     cta: 'Explorar en el mapa',
-    back: 'Volver a Europe Explorer',
-    tag: 'MAPA DE DESCUBRIMIENTOS',
-    tagline: 'Lugares, historias y descubrimientos inesperados',
-    relatedIntro: 'El entorno de Domažlice une la historia medieval de la frontera con la cultura singular de los chod. Sigue descubriendo ciudades, balnearios y monumentos de Bohemia occidental.'
+    storyTitle: 'Guardianes de la frontera de Bohemia',
+    story: 'Domažlice nació en un cruce de caminos que unía el interior de Bohemia con Ratisbona y Baviera. El asentamiento aparece en documentos ya en el año 993, aunque adquirió la forma de ciudad real fortificada en la frontera occidental durante la década de 1260, bajo el reinado de Přemysl Otakar II. Murallas, fosos y una serie de torres protegían tanto la importante ruta comercial como el límite occidental del reino. Las aldeas libres de los chod dependían de los burgraves reales. Sus habitantes, los chod, vigilaban la frontera y mantenían seguras las rutas a cambio de privilegios especiales concedidos por el monarca. De aquella misión fronteriza nació una cultura propia que aún pervive en el habla local, las gaitas, los trajes tradicionales y las fiestas populares. Cuando los chod perdieron sus antiguos derechos, Jan Sladký Kozina se convirtió en símbolo de su resistencia; fue ejecutado en Plzeň en 1695. La Domažlice actual es mucho más que el recuerdo de aquel conflicto: sus soportales, casas históricas y torre inconfundible enlazan el origen medieval con la vida cotidiana de una ciudad fronteriza.',
+    factLabel: '¿Sabías que…?',
+    fact: 'La torre de la iglesia de la Natividad de la Virgen María se desvía unos 60 cm de la vertical. Su mirador está a 56 metros sobre la plaza.',
+    imageAlt: 'Iglesia de la Natividad de la Virgen María con su torre cilíndrica inclinada en la plaza de la Paz de Domažlice',
+    back: 'Volver a Europe Explorer'
   },
   fr: {
     locale: 'fr_FR',
-    title: 'Domažlice – le cœur historique du pays chod | Europe Explorer',
-    description: 'Découvrez Domažlice, ville royale connue pour le château des Chod, sa tour penchée et les traditions vivantes du pays chod.',
-    kicker: 'Une ville frontière où la tradition est toujours vivante',
-    hook: 'Domažlice est bien davantage qu’une ville historique située sur la route de la frontière bavaroise. Pendant des siècles, elle fut un centre administratif et commercial sur un itinéraire important entre la Bohême et Ratisbonne, mais aussi le cœur du pays chod. Ses habitants, chargés de surveiller la frontière du royaume, ont préservé une identité culturelle singulière. Au XIIIe siècle, Přemysl Otakar II éleva la ville au rang de cité royale. Son plan médiéval se lit encore dans la longue place principale, les maisons bourgeoises et les vestiges des fortifications. Au-dessus des toits se dresse la tour cylindrique de l’église de la Nativité de la Vierge Marie, dont l’inclinaison est devenue l’une des silhouettes emblématiques de la ville. Le château des Chod abrite aujourd’hui le musée du Chodsko et rappelle l’époque où Domažlice administrait les villages libres des Chod. Cette culture ne vit pourtant pas seulement dans les collections : cornemuses, costumes traditionnels et fêtes des Chod la maintiennent bien présente.',
+    title: 'Domažlice – tour penchée et culture vivante des Chod | Europe Explorer',
+    description: 'Découvrez Domažlice, ancienne ville royale frontalière aux arcades historiques, à la tour inclinée et aux traditions vivantes des Chod.',
+    kicker: 'Une ville médiévale où la garde de la frontière est devenue une culture vivante',
+    lead: 'Au pied d’une tour cylindrique inclinée de soixante centimètres se déploie une ville façonnée par l’ancienne route de Bavière et par la culture singulière des Chod.',
     support: 'Explorez Domažlice et ses environs sur la carte Europe Explorer ; les lieux d’intérêt disponibles sont enrichis progressivement.',
     cta: 'Explorer sur la carte',
-    back: 'Retour à Europe Explorer',
-    tag: 'CARTE DES DÉCOUVERTES',
-    tagline: 'Lieux, histoires et découvertes inattendues',
-    relatedIntro: 'Les environs de Domažlice associent l’histoire médiévale des frontières à la culture singulière des Chod. Poursuivez vers les villes, stations thermales et monuments qui façonnent la Bohême occidentale.'
+    storyTitle: 'Aux confins occidentaux du royaume de Bohême',
+    story: 'Domažlice s’est développée à la rencontre des routes reliant l’intérieur de la Bohême à Ratisbonne et à la Bavière. La localité est mentionnée par écrit dès 993, mais elle prend la forme d’une ville royale fortifiée à la frontière occidentale dans les années 1260, sous Přemysl Otakar II. Remparts, fossés et tours protégeaient à la fois cette importante voie commerciale et la limite occidentale du royaume. Les villages libres des Chod relevaient de l’autorité des burgraves royaux. Leurs habitants, les Chod, surveillaient la frontière et assuraient la sécurité des chemins en échange de privilèges accordés par le souverain. Cette mission a contribué à forger une culture particulière, toujours présente dans le parler local, les cornemuses, les costumes traditionnels et les fêtes populaires. Lorsque les Chod perdirent leurs anciens droits, Jan Sladký Kozina devint le symbole de leur résistance ; il fut exécuté à Plzeň en 1695. Domažlice ne se résume pourtant pas à cette histoire de révolte : ses arcades, ses maisons anciennes et sa tour emblématique relient les origines médiévales à la vie quotidienne d’une ville frontalière.',
+    factLabel: 'Le saviez-vous ?',
+    fact: 'La tour de l’église de la Nativité de la Vierge Marie est inclinée d’environ 60 cm par rapport à la verticale. Sa galerie se trouve à 56 mètres au-dessus de la place.',
+    imageAlt: 'Église de la Nativité de la Vierge Marie et sa tour cylindrique penchée sur la place de la Paix à Domažlice',
+    back: 'Retour à Europe Explorer'
   },
   it: {
     locale: 'it_IT',
-    title: 'Domažlice – il cuore storico della regione dei Chod | Europe Explorer',
-    description: 'Scopri Domažlice, città reale con il castello dei Chod, la torre pendente e le vive tradizioni della regione.',
-    kicker: 'Una città di confine dove la tradizione è ancora viva',
-    hook: 'Domažlice è molto più di una città storica sulla strada verso il confine bavarese. Per secoli fu un centro amministrativo e commerciale lungo un’importante via tra la Boemia e Ratisbona, oltre a essere il cuore della regione dei Chod. I suoi abitanti sorvegliavano il confine del regno e conservarono un’identità culturale ben riconoscibile. Nel XIII secolo Přemysl Otakar II elevò la località al rango di città reale. La pianta medievale è ancora leggibile nella lunga piazza principale, nelle case borghesi e nei resti delle fortificazioni. Sopra i tetti si innalza la torre cilindrica della chiesa della Natività della Vergine Maria, la cui inclinazione è diventata una delle immagini simbolo della città. Il castello dei Chod ospita oggi il Museo del Chodsko e ricorda il periodo in cui Domažlice amministrava i villaggi liberi circostanti. La cultura locale, però, non vive soltanto nelle esposizioni: cornamuse, costumi tradizionali e feste dei Chod ne mantengono viva la presenza.',
+    title: 'Domažlice – la torre pendente e la cultura viva dei Chod | Europe Explorer',
+    description: 'Scopri Domažlice, antica città reale di confine con portici storici, una torre pendente e le tradizioni ancora vive dei Chod.',
+    kicker: 'Una città di frontiera medievale in cui il dovere è diventato cultura',
+    lead: 'Sotto una torre cilindrica inclinata di sessanta centimetri sorge una città segnata dall’antica strada verso la Baviera e dalla cultura particolare dei Chod.',
     support: 'Esplora Domažlice e i dintorni sulla mappa di Europe Explorer; i punti di interesse disponibili vengono ampliati progressivamente.',
     cta: 'Esplora sulla mappa',
-    back: 'Torna a Europe Explorer',
-    tag: 'MAPPA DELLE SCOPERTE',
-    tagline: 'Luoghi, storie e scoperte inaspettate',
-    relatedIntro: 'I dintorni di Domažlice uniscono la storia medievale della frontiera alla cultura particolare dei Chod. Continua verso città, località termali e monumenti della Boemia occidentale.'
+    storyTitle: 'Custodi della frontiera boema',
+    story: 'Domažlice si sviluppò nel punto in cui le vie dalla Boemia interna incontravano le strade dirette verso Ratisbona e la Baviera. L’insediamento è attestato per iscritto già nel 993, ma assunse la forma di città reale fortificata sul confine occidentale negli anni Sessanta del Duecento, sotto Přemysl Otakar II. Mura, fossati e una serie di torri proteggevano sia l’importante via commerciale sia il limite occidentale del regno. I villaggi liberi dei Chod dipendevano dall’autorità dei burgravi reali. I loro abitanti, i Chod, sorvegliavano la frontiera e garantivano la sicurezza delle strade in cambio di speciali privilegi concessi dal sovrano. Da questa funzione nacque una cultura distintiva, ancora presente nel dialetto locale, nelle cornamuse, nei costumi tradizionali e nelle feste popolari. Quando i Chod persero gli antichi diritti, Jan Sladký Kozina divenne il simbolo della loro resistenza; fu giustiziato a Plzeň nel 1695. Domažlice oggi è molto più del ricordo di quel conflitto: i portici, le case storiche e la torre inconfondibile legano le origini medievali alla vita quotidiana di una città di confine.',
+    factLabel: 'Lo sapevi?',
+    fact: 'La torre della chiesa della Natività della Vergine Maria è inclinata di circa 60 cm rispetto alla verticale. La terrazza panoramica si trova a 56 metri sopra la piazza.',
+    imageAlt: 'Chiesa della Natività della Vergine Maria con la sua torre cilindrica pendente in piazza della Pace a Domažlice',
+    back: 'Torna a Europe Explorer'
   },
   nl: {
     locale: 'nl_NL',
-    title: 'Domažlice – het historische hart van het Chodenland | Europe Explorer',
-    description: 'Ontdek Domažlice, een koningsstad met het Chodenkasteel, een scheve kerktoren en levende Chodentradities.',
-    kicker: 'Een grensstad waar tradities nog altijd leven',
-    hook: 'Domažlice is veel meer dan een historische stad op de route naar de Beierse grens. Eeuwenlang was het een bestuurlijk en handelscentrum aan een belangrijke verbinding tussen Bohemen en Regensburg, en tegelijk het hart van het Chodenland. De Choden bewaakten de landsgrens en behielden een uitgesproken culturele identiteit. In de dertiende eeuw verhief Přemysl Otakar II de plaats tot koningsstad. De middeleeuwse stadsstructuur is nog altijd herkenbaar aan het langgerekte marktplein, de historische koopmanshuizen en de overblijfselen van de stadsverdediging. Boven de daken rijst de cilindervormige toren van de Maria-Geboortekerk uit; de opvallende helling is een van de herkenbaarste silhouetten van de stad. In het Chodenkasteel is tegenwoordig het Chodsko Museum gevestigd, dat herinnert aan de tijd waarin Domažlice gezag uitoefende over de vrije Chodendorpen. De regionale cultuur leeft echter niet alleen in museumzalen: doedelzakmuziek, klederdracht en de Chodenfeesten houden haar springlevend.',
+    title: 'Domažlice (Taus) – scheve toren en levende cultuur van de Choden | Europe Explorer',
+    description: 'Ontdek Domažlice, een voormalige koningsstad aan de grens met historische arcades, een scheve kerktoren en levende Chodentradities.',
+    kicker: 'Een middeleeuwse grensstad waar plicht uitgroeide tot levende cultuur',
+    lead: 'Onder een cilindervormige kerktoren die zestig centimeter uit het lood staat, ligt een stad die gevormd werd door de oude route naar Beieren en de eigen cultuur van de Choden.',
     support: 'Verken Domažlice en de omgeving op de Europe Explorer-kaart; de beschikbare bezienswaardigheden worden geleidelijk uitgebreid.',
     cta: 'Ontdek op de kaart',
-    back: 'Terug naar Europe Explorer',
-    tag: 'ONTDEKKINGSKAART',
-    tagline: 'Plekken, verhalen en onverwachte ontdekkingen',
-    relatedIntro: 'Rond Domažlice komen middeleeuwse grensgeschiedenis en de eigen cultuur van de Choden samen. Ontdek verder de steden, kuuroorden en monumenten die West-Bohemen kenmerken.'
+    storyTitle: 'Bewakers van de Boheemse grens',
+    story: 'Domažlice groeide op een kruispunt van routes die het binnenland van Bohemen verbonden met Regensburg en Beieren. De nederzetting wordt al in 993 schriftelijk vermeld, maar kreeg in de jaren 1260 onder Přemysl Otakar II de vorm van een versterkte koningsstad aan de westgrens. Stadsmuren, grachten en een reeks torens beschermden zowel de belangrijke handelsroute als de westelijke grens van het koninkrijk. De vrije Chodendorpen vielen onder het gezag van de koninklijke burggraaf. Hun inwoners, de Choden, bewaakten de grens en hielden de wegen veilig in ruil voor bijzondere koninklijke privileges. Uit die taak groeide een eigen cultuur, die nog altijd voortleeft in de plaatselijke taal, doedelzakmuziek, klederdracht en volksfeesten. Toen de Choden hun oude rechten verloren, werd Jan Sladký Kozina het symbool van hun verzet; in 1695 werd hij in Plzeň terechtgesteld. Het huidige Domažlice is echter meer dan een herinnering aan die strijd: de arcades, historische koopmanshuizen en markante toren verbinden de middeleeuwse oorsprong met het dagelijks leven van een grensstad.',
+    factLabel: 'Wist je dat?',
+    fact: 'De toren van de Maria-Geboortekerk helt ongeveer 60 cm uit het lood. Het uitzichtplatform ligt 56 meter boven het plein.',
+    imageAlt: 'Kerk van de Geboorte van Maria met de cilindervormige scheve toren aan het Vredesplein in Domažlice',
+    back: 'Terug naar Europe Explorer'
   }
 }
 
@@ -115,15 +138,18 @@ export async function onRequestGet({ params }) {
   const canonical = SITE + '/' + lang + SLUG
   const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\n')
   const languageLinks = SUPPORTED.map(code => '<a href="/' + code + SLUG + '" hreflang="' + code + '" lang="' + code + '"' + (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>').join('')
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'City',
-    name: 'Domažlice',
-    alternateName: ['Taus'],
-    containedInPlace: { '@type': 'AdministrativeArea', name: 'Plzeň Region' },
-    description: t.description,
-    url: canonical
-  }
+  const jsonLd = [
+    { '@context': 'https://schema.org', '@type': 'City', name: 'Domažlice', alternateName: ['Taus'], containedInPlace: { '@type': 'AdministrativeArea', name: 'Plzeň Region' }, description: t.description, url: canonical },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: lang === 'cs' ? 'Česko' : lang === 'de' ? 'Tschechien' : lang === 'en' ? 'Czechia' : lang === 'es' ? 'Chequia' : lang === 'fr' ? 'Tchéquie' : lang === 'it' ? 'Cechia' : 'Tsjechië', item: SITE + '/' + lang + '/places/czechia' },
+        { '@type': 'ListItem', position: 2, name: lang === 'cs' ? 'Západní Čechy' : lang === 'de' ? 'Westböhmen' : lang === 'en' ? 'West Bohemia' : lang === 'es' ? 'Bohemia Occidental' : lang === 'fr' ? 'Bohême occidentale' : lang === 'it' ? 'Boemia occidentale' : 'West-Bohemen', item: SITE + '/' + lang + '/places/czechia/west-bohemia' },
+        { '@type': 'ListItem', position: 3, name: lang === 'de' ? 'Taus' : 'Domažlice', item: canonical }
+      ]
+    }
+  ]
   const html = `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -131,18 +157,28 @@ export async function onRequestGet({ params }) {
 <title>${escapeHtml(t.title)}</title><meta name="description" content="${escapeHtml(t.description)}">
 <link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="x-default" href="${SITE}/en${SLUG}">${alternates}
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${escapeHtml(t.title)}"><meta property="og:description" content="${escapeHtml(t.description)}"><meta property="og:url" content="${canonical}">
-<meta name="twitter:card" content="summary">
-<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>${westBohemiaBreadcrumbSchema(lang, 'cz-domazlice')}
+<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${escapeHtml(t.title)}"><meta property="og:description" content="${escapeHtml(t.description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${PHOTO.src}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${PHOTO.src}">
+<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-:root{font-family:'DM Sans',sans-serif;color:#e9edf0;background:#101c2b;font-synthesis:none;text-rendering:optimizeLegibility}*{box-sizing:border-box}body{margin:0;min-width:320px;background:#101c2b}.shell{max-width:1800px;margin:auto;min-height:100vh;background:#101c2b}.topbar{min-height:76px;padding:12px clamp(22px,5.5vw,90px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263647;gap:18px}.brand{display:flex;align-items:center;gap:11px;color:#f4f1e9;text-decoration:none;font:800 13px Manrope,sans-serif;letter-spacing:2px;white-space:nowrap}.mark{width:34px;height:34px;border:1px solid #496071;border-radius:50%;display:grid;place-items:center;color:#f2a65a;font-size:19px}.brand-light{font-weight:500;color:#9aabb7;margin-left:4px}.languages{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}.languages a{padding:7px 8px;color:#81919d;text-decoration:none;font:10px 'DM Mono',monospace;border-radius:4px}.languages a:hover,.languages a.active{color:#f2a65a;background:#263647}.hero{position:relative;overflow:hidden;min-height:510px;padding:clamp(58px,9vw,112px) clamp(24px,10vw,160px);display:flex;align-items:center;background:radial-gradient(ellipse at 78% 45%,#1e3548 0,transparent 42%),linear-gradient(115deg,#142334,#172b3e 65%,#101c2b)}.copy{max-width:790px;position:relative;z-index:2}.eyebrow,.kicker,.visual-label{font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}.eyebrow{display:flex;align-items:center;gap:10px;color:#f2a65a}.eyebrow a{color:inherit;text-decoration:none;border-bottom:1px solid #f2a65a66}.eyebrow a:hover,.eyebrow a:focus-visible{color:#fff;border-color:#fff}.eyebrow a:focus-visible{outline:2px solid #f2a65a;outline-offset:4px}.eyebrow [aria-current=page]{color:#aab7c0}.eyebrow:before{content:'';width:25px;height:1px;background:#f2a65a}.kicker{margin-top:29px;color:#9aabb7}.hero h1{font:600 clamp(42px,6vw,76px)/1.05 Manrope,sans-serif;letter-spacing:-3px;color:#f4f1e9;margin:17px 0 20px}.hook{max-width:750px;color:#c3cdd3;font-size:clamp(16px,1.7vw,19px);line-height:1.8;margin:0}.map-support{max-width:720px;color:#e3ad72;font-size:14px;line-height:1.65;margin:18px 0 0}.hero-action{margin-top:24px;display:flex;justify-content:flex-start}.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 22px;background:#f2a65a;color:#172536;text-decoration:none;font:700 13px Manrope,sans-serif;border-radius:3px;min-width:230px;min-height:50px;transition:background .15s,transform .15s}.cta:hover{background:#ffc17d;transform:translateY(-2px)}.cta:focus-visible{outline:3px solid #fff;outline-offset:3px}.cta span{font-size:19px}.art{position:absolute;right:7%;top:50%;transform:translateY(-50%);width:min(31vw,390px);height:300px;opacity:.92}.orb{position:absolute;inset:32px 50px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#42647a,#203b50 58%,#172a3b);box-shadow:inset -20px -12px 35px #0b1724,0 0 65px #294b6144}.grid{position:absolute;inset:0;border-radius:50%;background:repeating-linear-gradient(0deg,transparent 0 27px,#b1c1c51c 28px 29px),repeating-linear-gradient(90deg,transparent 0 27px,#b1c1c51c 28px 29px);transform:rotate(-18deg)}.orbit{position:absolute;left:14px;top:93px;width:360px;height:130px;border:1px solid #e3a35c66;border-radius:50%;transform:rotate(-28deg)}.orbit.two{transform:rotate(34deg);border-color:#8fa9b744}.pin{position:absolute;width:9px;height:9px;border-radius:50%;background:#f2a65a;box-shadow:0 0 0 7px #f2a65a25}.pin.one{top:83px;left:166px}.pin.two{top:153px;left:243px}.pin.three{top:194px;left:112px}.visual-label{position:absolute;color:#d2a36f;font-size:9px}.visual-label.a{right:0;top:15px}.visual-label.b{left:0;bottom:13px}.explore{padding:46px clamp(24px,10vw,160px) 68px}.explore h2{font:600 clamp(22px,3vw,31px) Manrope,sans-serif;letter-spacing:-.7px;color:#f0eee8;margin:0 0 13px}.explore p{font-size:15px;line-height:1.8;color:#aab7c0;margin:0;max-width:820px}.foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d;font:10px 'DM Mono',monospace;letter-spacing:.7px;text-transform:uppercase}.foot a{color:#c4d0d7;text-decoration:none}.foot a:hover{color:#f2a65a}@media(max-width:850px){.art{right:-55px;opacity:.28}.hero{min-height:450px}}@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.languages{justify-content:flex-start}.hero{padding:56px 23px 54px}.hero h1{letter-spacing:-1.8px}.art{right:-155px;top:52%;opacity:.2}.cta{width:100%}.explore{padding:38px 23px 52px}.foot{align-items:flex-start;flex-direction:column}}
+:root{font-family:'DM Sans',sans-serif;color:#e9edf0;background:#101c2b;font-synthesis:none;text-rendering:optimizeLegibility}*{box-sizing:border-box}body{margin:0;min-width:320px;background:#101c2b}.shell{max-width:1800px;margin:auto;min-height:100vh;background:#101c2b}.topbar{min-height:76px;padding:12px clamp(22px,5.5vw,90px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263647;gap:18px}.brand{display:flex;align-items:center;gap:11px;color:#f4f1e9;text-decoration:none;font:800 13px Manrope,sans-serif;letter-spacing:2px;white-space:nowrap}.mark{width:34px;height:34px;border:1px solid #496071;border-radius:50%;display:grid;place-items:center;color:#f2a65a;font-size:19px}.brand-light{font-weight:500;color:#9aabb7;margin-left:4px}.languages{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}.languages a{padding:7px 8px;color:#81919d;text-decoration:none;font:10px 'DM Mono',monospace;border-radius:4px}.languages a:hover,.languages a.active{color:#f2a65a;background:#263647}
+.hero{padding:48px clamp(24px,8vw,130px) 48px;background:radial-gradient(ellipse at 75% 35%,#20394d 0,transparent 45%),linear-gradient(115deg,#142334,#172b3e 65%,#101c2b)}.crumb{margin-bottom:26px}.eyebrow,.kicker{font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}.eyebrow{display:flex;align-items:center;gap:10px;color:#f2a65a}.eyebrow a{color:inherit;text-decoration:none;border-bottom:1px solid #f2a65a66}.eyebrow [aria-current=page]{color:#aab7c0}.eyebrow:before{content:'';width:25px;height:1px;background:#f2a65a}.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);gap:clamp(34px,5vw,76px);align-items:center}.copy{max-width:760px}.kicker{color:#9aabb7;margin:0 0 18px}.hero h1{font:600 clamp(42px,6vw,76px)/1.05 Manrope,sans-serif;letter-spacing:-3px;color:#f4f1e9;margin:0 0 20px}.lead{color:#e6edf0;font-size:clamp(17px,1.8vw,20px);line-height:1.7;margin:0 0 18px}.map-support{color:#e3ad72;font-size:14px;line-height:1.65;margin:18px 0 0}.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 22px;margin-top:22px;background:#f2a65a;color:#172536;text-decoration:none;font:700 13px Manrope,sans-serif;border-radius:3px;min-width:220px;min-height:50px}.cta:hover{background:#ffc17d}.cta:focus-visible{outline:3px solid #fff;outline-offset:3px}.cta span{font-size:19px}.hero-media{margin:0;min-width:0}.hero-photo{display:block;width:100%;height:auto;object-fit:contain;border:1px solid #40576a;background:#142437}.photo-credit{margin:10px 0 0;color:#91a2ae;font-size:11px;line-height:1.6}.photo-credit a{color:#d8b080;text-decoration:none}.photo-credit a:hover{text-decoration:underline}
+.story{max-width:1180px;margin:0 auto;padding:58px 28px 66px}.story h2{font:650 clamp(23px,3vw,34px)/1.2 Manrope,sans-serif;color:#f4f1e9;margin:0 0 17px}.story p{font-size:15px;line-height:1.9;color:#b9c6cf;margin:0 0 17px}.fact{margin-top:28px;padding:18px 22px;border-left:2px solid #f2a65a;background:#172b3e;color:#e8c69f;font-size:14px;line-height:1.7}
+.foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d;font:10px 'DM Mono',monospace;letter-spacing:.7px;text-transform:uppercase}.foot a{color:#c4d0d7;text-decoration:none}.foot a:hover{color:#f2a65a}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero{padding-top:38px}.hero-media{width:100%}}
+@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.languages{justify-content:flex-start}.hero{padding:32px 22px 36px}.hero h1{letter-spacing:-1.8px}.cta{width:100%}.story{padding:36px 22px 44px}.foot{align-items:flex-start;flex-direction:column}}
 </style>
 </head>
 <body><div class="shell">
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
-<main><section class="hero"><div class="copy">${westBohemiaBreadcrumb(lang, 'cz-domazlice')}<div class="kicker">${escapeHtml(t.kicker)}</div><h1>Domažlice</h1><p class="hook">${escapeHtml(t.hook)}</p><p class="map-support">${escapeHtml(t.support)}</p><div class="hero-action"><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div></div><div class="art" aria-hidden="true"><div class="orb"><div class="grid"></div><i class="pin one"></i><i class="pin two"></i><i class="pin three"></i></div><div class="orbit"></div><div class="orbit two"></div><span class="visual-label a">${escapeHtml(t.tag)}</span><span class="visual-label b">49.4405° N · 12.9298° E</span></div></section>
-${westBohemiaRelated(lang, 'cz-domazlice', t.relatedIntro)}</main>
+<main>
+<section class="hero"><div class="crumb">${westBohemiaBreadcrumb(lang, 'cz-domazlice')}</div><div class="hero-grid">
+<div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Domažlice</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
+<figure class="hero-media"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="853" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${escapeHtml(PHOTO.license)}</a></figcaption></figure>
+</div></section>
+<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
+</main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`
   return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300, s-maxage=1800', 'x-content-type-options': 'nosniff' } })
