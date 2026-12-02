@@ -20,6 +20,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'pisek.js', slug: '/places/czechia/pisek', name: 'Písek', lat: '49.3085', lon: '14.1469' },
   { file: 'strakonice.js', slug: '/places/czechia/strakonice', name: 'Strakonice', lat: '49.25816', lon: '13.90104' },
   { file: 'prachatice.js', slug: '/places/czechia/prachatice', name: 'Prachatice', lat: '49.012797', lon: '13.997767' },
+  { file: 'prague/old-town-square.js', slug: '/places/czechia/prague/old-town-square', name: 'Staroměstské náměstí', lat: '50.0870', lon: '14.4206', entityType: 'TouristAttraction' },
   { file: 'holasovice.js', slug: '/places/czechia/holasovice', name: 'Holašovice', lat: '48.9696389', lon: '14.2726111', entityType: 'TouristAttraction' }
 ])
 
