@@ -19,6 +19,8 @@ const LANGS = {
     regionDescription: 'Lázeňská města, historická sídla a krajina západního pohraničí.',
     southRegionName: 'Jižní Čechy',
     southRegionDescription: 'Rybníky, historická města, Vltava a romantické zámky.',
+    lipnoRegionName: 'Lipensko',
+    lipnoRegionDescription: 'Lipenská přehrada, šumavské břehy a příběh proměněného údolí Vltavy.',
     placesHeading: 'Města a místa, která stojí za objevování',
     placesIntro: 'Česká republika nabízí mnohem víc než jedinou známou trasu. Vyberte si město nebo místo a pokračujte k jeho příběhům i okolí.',
     back: 'Zpět na Europe Explorer', tag: 'PRŮVODCE ČESKEM'
@@ -38,6 +40,8 @@ const LANGS = {
     regionDescription: 'Kurorte, historische Städte und die Landschaften des westlichen Grenzlands.',
     southRegionName: 'Südböhmen',
     southRegionDescription: 'Teichlandschaften, historische Städte, die Moldau und romantische Schlösser.',
+    lipnoRegionName: 'Lipno-Gebiet',
+    lipnoRegionDescription: 'Der Lipno-Stausee, bewaldete Ufer und die Geschichte eines verwandelten Moldautals.',
     placesHeading: 'Städte und Orte, die es zu entdecken lohnt',
     placesIntro: 'Tschechien bietet weit mehr als eine einzige bekannte Reiseroute. Wählen Sie eine Stadt oder einen Ort und entdecken Sie seine Geschichten und Umgebung.',
     back: 'Zurück zu Europe Explorer', tag: 'TSCHECHIEN ENTDECKEN'
@@ -57,6 +61,8 @@ const LANGS = {
     regionDescription: 'Spa towns, historic settlements and the landscapes of the western borderlands.',
     southRegionName: 'South Bohemia',
     southRegionDescription: 'Fishpond landscapes, historic towns, the Vltava and romantic châteaux.',
+    lipnoRegionName: 'Lipno Region',
+    lipnoRegionDescription: 'The Lipno Reservoir, wooded shores and the story of a transformed Vltava valley.',
     placesHeading: 'Cities and places worth discovering',
     placesIntro: 'There is much more to Czechia than a single familiar itinerary. Choose a city or place and continue into its stories and surrounding area.',
     back: 'Back to Europe Explorer', tag: 'CZECHIA COUNTRY GUIDE'
@@ -76,6 +82,8 @@ const LANGS = {
     regionDescription: 'Ciudades balneario, localidades históricas y paisajes de la frontera occidental.',
     southRegionName: 'Bohemia del Sur',
     southRegionDescription: 'Estanques, ciudades históricas, el Moldava y castillos románticos.',
+    lipnoRegionName: 'Región de Lipno',
+    lipnoRegionDescription: 'El embalse de Lipno, orillas boscosas y la historia de un valle transformado.',
     placesHeading: 'Ciudades y lugares que merece la pena descubrir',
     placesIntro: 'Chequia ofrece mucho más que una sola ruta conocida. Elige una ciudad o un lugar y descubre sus historias y alrededores.',
     back: 'Volver a Europe Explorer', tag: 'GUÍA DE CHEQUIA'
@@ -95,6 +103,8 @@ const LANGS = {
     regionDescription: 'Villes thermales, cités historiques et paysages de la frontière occidentale.',
     southRegionName: 'Bohême du Sud',
     southRegionDescription: 'Étangs, villes historiques, Vltava et châteaux romantiques.',
+    lipnoRegionName: 'Région de Lipno',
+    lipnoRegionDescription: 'Le lac de retenue, ses rives boisées et l’histoire d’une vallée transformée.',
     placesHeading: 'Villes et lieux à découvrir',
     placesIntro: 'La Tchéquie ne se limite pas à un itinéraire bien connu. Choisissez une ville ou un lieu et partez à la découverte de son histoire et de ses environs.',
     back: 'Retour à Europe Explorer', tag: 'GUIDE DE LA TCHÉQUIE'
@@ -114,6 +124,8 @@ const LANGS = {
     regionDescription: 'Città termali, centri storici e paesaggi della frontiera occidentale.',
     southRegionName: 'Boemia meridionale',
     southRegionDescription: 'Stagni, città storiche, Moldava e castelli romantici.',
+    lipnoRegionName: 'Regione di Lipno',
+    lipnoRegionDescription: 'Il bacino di Lipno, le rive boscose e la storia di una valle trasformata.',
     placesHeading: 'Città e luoghi da scoprire',
     placesIntro: 'La Cechia offre molto più di un unico itinerario famoso. Scegli una città o un luogo e continua a esplorarne le storie e i dintorni.',
     back: 'Torna a Europe Explorer', tag: 'GUIDA DELLA CECHIA'
@@ -133,6 +145,8 @@ const LANGS = {
     regionDescription: 'Kuuroorden, historische steden en landschappen van het westelijke grensgebied.',
     southRegionName: 'Zuid-Bohemen',
     southRegionDescription: 'Vijverlandschappen, historische steden, de Moldau en romantische kastelen.',
+    lipnoRegionName: 'Lipno-regio',
+    lipnoRegionDescription: 'Het Lipnomeer, beboste oevers en het verhaal van een veranderd Moldaudal.',
     placesHeading: 'Steden en plekken om te ontdekken',
     placesIntro: 'Tsjechië biedt veel meer dan één bekende route. Kies een stad of plek en ontdek de verhalen en omgeving.',
     back: 'Terug naar Europe Explorer', tag: 'LANDENGIDS TSJECHIË'
@@ -172,7 +186,7 @@ export async function onRequestGet({ params }) {
     { '@context': 'https://schema.org', '@type': 'Country', name: 'Czechia', alternateName: ['Czech Republic', 'Česko', 'Česká republika'], containedInPlace: { '@type': 'Place', name: 'Central Europe' }, description: t.description, url: canonical },
     breadcrumb
   ]
-  const regionCards = '<div class="region-grid"><a class="region-card" href="/' + lang + '/places/czechia/west-bohemia"><span class="card-name">' + escapeHtml(t.regionName) + '</span><span class="card-description">' + escapeHtml(t.regionDescription) + '</span><span class="card-arrow" aria-hidden="true">↗</span></a><a class="region-card" href="/' + lang + '/places/czechia/south-bohemia"><span class="card-name">' + escapeHtml(t.southRegionName) + '</span><span class="card-description">' + escapeHtml(t.southRegionDescription) + '</span><span class="card-arrow" aria-hidden="true">↗</span></a></div>'
+  const regionCards = '<div class="region-grid"><a class="region-card" href="/' + lang + '/places/czechia/west-bohemia"><span class="card-name">' + escapeHtml(t.regionName) + '</span><span class="card-description">' + escapeHtml(t.regionDescription) + '</span><span class="card-arrow" aria-hidden="true">↗</span></a><a class="region-card" href="/' + lang + '/places/czechia/south-bohemia"><span class="card-name">' + escapeHtml(t.southRegionName) + '</span><span class="card-description">' + escapeHtml(t.southRegionDescription) + '</span><span class="card-arrow" aria-hidden="true">↗</span></a><a class="region-card" href="/' + lang + '/places/czechia/lipensko"><span class="card-name">' + escapeHtml(t.lipnoRegionName) + '</span><span class="card-description">' + escapeHtml(t.lipnoRegionDescription) + '</span><span class="card-arrow" aria-hidden="true">↗</span></a></div>'
   const placeCards = PLACES.map(place => '<a class="place-card" href="/' + lang + place.route + '"><span class="place-name">' + escapeHtml(place.name[lang]) + '</span><span class="place-description">' + escapeHtml(place.description[lang]) + '</span><span class="card-arrow" aria-hidden="true">↗</span></a>').join('')
   const html = `<!doctype html>
 <html lang="${lang}">
