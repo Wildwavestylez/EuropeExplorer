@@ -1,0 +1,42 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import { pragueBreadcrumb, pragueBreadcrumbSchema, pragueRelated } from '../../functions/_lib/prague-navigation.js'
+import relationsData from '../../data/geography/relations-data.js'
+
+const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
+const currentId = 'cz-prague-castle'
+
+test('Prague destination breadcrumb is localized and matches its structured data', () => {
+  for (const locale of locales) {
+    const breadcrumb = pragueBreadcrumb(locale)
+    const schema = pragueBreadcrumbSchema(locale)
+    assert.match(breadcrumb, new RegExp('/' + locale + '/places/czechia'))
+    assert.match(breadcrumb, new RegExp('/' + locale + '/places/czechia/prague'))
+    assert.match(breadcrumb, /aria-current="page"/)
+    assert.match(schema, /"@type":"BreadcrumbList"/)
+    assert.match(schema, new RegExp('/' + locale + '/places/czechia/prague/castle'))
+  }
+})
+
+test('Prague Castle renders exactly the generated eight nearest destinations in all locales', () => {
+  for (const locale of locales) {
+    const generated = relationsData.relations?.[currentId]?.[locale] ?? []
+    const html = pragueRelated(locale, currentId)
+    assert.equal(generated.length, 8)
+    assert.equal((html.match(/class="related-card"/g) || []).length, 8)
+    for (const item of generated) {
+      assert.ok(html.includes('href="/' + locale + item.route + '"'), item.id + ' route missing for ' + locale)
+      assert.ok(html.includes(String(item.distance_km) + ' km'), item.id + ' distance missing for ' + locale)
+    }
+    assert.ok(html.includes('/places/czechia/prague/old-town-square'))
+    assert.ok(!html.includes('/places/czechia/prague/old-town"'))
+  }
+})
+
+test('Prague Castle page uses the shared Prague navigation helpers', () => {
+  const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/prague/castle.js', import.meta.url), 'utf8')
+  assert.match(source, /pragueBreadcrumb\(lang\)/)
+  assert.match(source, /pragueBreadcrumbSchema\(lang\)/)
+  assert.match(source, /pragueRelated\(lang, 'cz-prague-castle'\)/)
+})
