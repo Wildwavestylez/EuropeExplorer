@@ -414,7 +414,6 @@ export async function onRequestGet({ params }) {
       ]
     }
   ]
-  const cards = t.cards.map(([name, description, route]) => '<a class="place-card" href="' + route + '&lang=' + lang + '"><span class="place-name">' + escapeHtml(name) + '</span><span class="place-description">' + escapeHtml(description) + '</span><span class="place-arrow" aria-hidden="true">↗</span></a>').join('')
 
   const html = `<!doctype html>
 <html lang="${lang}">
@@ -440,7 +439,7 @@ export async function onRequestGet({ params }) {
 </div></section>
 <figure class="hero-photo"><img src="${PHOTO.src}" width="1280" height="960" alt="${escapeHtml(lang === 'cs' ? 'Lipenská přehrada u Lipna nad Vltavou' : lang === 'de' ? 'Der Lipno-Stausee bei Lipno nad Vltavou' : lang === 'en' ? 'Lipno Reservoir near Lipno nad Vltavou' : lang === 'es' ? 'Embalse de Lipno cerca de Lipno nad Vltavou' : lang === 'fr' ? 'Le lac de retenue de Lipno près de Lipno nad Vltavou' : lang === 'it' ? 'Il bacino di Lipno vicino a Lipno nad Vltavou' : 'Het Lipnomeer bij Lipno nad Vltavou')}" loading="eager" decoding="async"><figcaption><a href="${PHOTO.filePage}">© JirkaSv / Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}">${PHOTO.license}</a></figcaption></figure>
 <section class="story"><p class="story-label">${escapeHtml(t.tag)}</p><h2>${escapeHtml(story.title)}</h2><p>${escapeHtml(story.text)}</p></section>
-<section class="discovery" aria-labelledby="discovery-heading"><p class="region-context">${escapeHtml(PARENT.name[lang])}</p><h2 id="discovery-heading">${escapeHtml(lang === 'cs' ? 'Pokračujte v objevování Evropy' : lang === 'de' ? 'Entdecken Sie weiter Europa' : lang === 'en' ? 'Keep exploring Europe' : lang === 'es' ? 'Sigue descubriendo Europa' : lang === 'fr' ? 'Continuez à explorer l’Europe' : lang === 'it' ? 'Continua a esplorare l’Europa' : 'Ontdek verder in Europa')}</h2><p class="discovery-intro">${escapeHtml(t.discoveryIntro)}</p><div class="place-grid">${cards}</div><a class="parent-link" href="/${lang}${PARENT.route}">${escapeHtml(lang === 'cs' ? 'Jižní Čechy – právě prohlížíte' : lang === 'de' ? 'Südböhmen – aktuelle Region' : lang === 'en' ? 'South Bohemia – current region' : lang === 'es' ? 'Bohemia del Sur – región actual' : lang === 'fr' ? 'Bohême du Sud – région actuelle' : lang === 'it' ? 'Boemia meridionale – regione attuale' : 'Zuid-Bohemen – huidige regio')} ↗</a></section></main>
+</main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`
   return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300, s-maxage=1800', 'x-content-type-options': 'nosniff' } })
