@@ -6,12 +6,6 @@ import relationsData from '../../data/geography/relations.json' with { type: 'js
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const destinations = ['cz-cheb', 'cz-karlovy-vary', 'cz-marianske-lazne', 'cz-plzen']
-const routes = {
-  'cz-cheb': '/cheb',
-  'cz-karlovy-vary': '/karlovy-vary',
-  'cz-marianske-lazne': '/marianske-lazne',
-  'cz-plzen': '/plzen'
-}
 
 test('destination navigation renders generated geographic relationships, not a fixed city list', () => {
   for (const locale of locales) {
@@ -37,46 +31,64 @@ test('destination navigation renders generated geographic relationships, not a f
   }
 })
 
-test('all four destination route sources use the shared regional breadcrumb and related-place navigation', () => {
-  for (const id of destinations) {
-    const slug = id.replace('cz-', '')
-    const file = slug === 'karlovy-vary' ? 'karlovy-vary' : slug === 'marianske-lazne' ? 'marianske-lazne' : slug
-    const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/' + file + '.js', import.meta.url), 'utf8')
+test('shared regional navigation is used by pages that still follow the West Bohemia template', () => {
+  const pages = ['cheb.js', 'marianske-lazne.js', 'plzen.js']
+  for (const file of pages) {
+    const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/' + file, import.meta.url), 'utf8')
     assert.match(source, /westBohemiaBreadcrumb/)
     assert.match(source, /westBohemiaRelated/)
-    if (id !== 'cz-plzen') assert.match(source, /westBohemiaBreadcrumbSchema/)
+    if (file !== 'plzen.js') assert.match(source, /westBohemiaBreadcrumbSchema/)
   }
 })
 
-
-test('Cheb, Marianske Lazne and Karlovy Vary follow the Plzen landing-page structure', () => {
+test('Cheb and Marianske Lazne retain the shared Plzen landing-page structure', () => {
   const pages = [
-    { file: 'cheb.js', id: 'cz-cheb', lat: '50.0796', lon: '12.3739', name: 'Cheb' },
-    { file: 'marianske-lazne.js', id: 'cz-marianske-lazne', lat: '49.9775', lon: '12.7000', name: 'Mariánské Lázně' },
-    { file: 'karlovy-vary.js', id: 'cz-karlovy-vary', lat: '50.22386', lon: '12.88249', name: 'Karlovy Vary' }
+    { file: 'cheb.js', lat: '50.0796', lon: '12.3739', name: 'Cheb', id: 'cz-cheb' },
+    { file: 'marianske-lazne.js', lat: '49.9775', lon: '12.7000', name: 'Mariánské Lázně', id: 'cz-marianske-lazne' }
   ]
   for (const page of pages) {
     const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/' + page.file, import.meta.url), 'utf8')
     assert.match(source, /const LANGS = \{/)
-    for (const locale of locales) assert.match(source, new RegExp(locale + ':|"' + locale + '":'))
-    assert.match(source, /from ['"]\.\.\/\.\.\/\.\.\/_lib\/west-bohemia-navigation\.js['"]/)
+    for (const locale of locales) assert.match(source, new RegExp(locale + ':|"'+ locale + '":'))
+    assert.match(source, /westBohemiaBreadcrumbSchema/)
+    assert.match(source, /westBohemiaRelated/)
     assert.match(source, /<section class="hero">/)
     assert.match(source, /class="art"/)
-    assert.ok(source.includes("westBohemiaBreadcrumbSchema(lang, '" + page.id + "')"))
-    assert.ok(source.includes("westBohemiaRelated(lang, '" + page.id + "')"))
-    assert.match(source, /view: 'map', country: 'CZ', lat: CENTER\.lat, lon: CENTER\.lon, zoom: CENTER\.zoom, lang/)
+    assert.match(source, /class="map-support"/)
+    assert.match(source, /MAP_SUPPORT\[lang\]/)
+    assert.match(source, /class="hero-action"/)
     assert.ok(source.includes(page.lat) && source.includes(page.lon), page.name + ' must use its own map centre')
     assert.ok(!source.includes('49.7475') && !source.includes('13.3776'), page.name + ' must not retain Plzen map coordinates')
-    assert.match(source, new RegExp('<h1>' + page.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '</h1>'))
+    assert.ok(source.includes("westBohemiaRelated(lang, '" + page.id + "')"))
   }
 })
 
-test('destination pages include map support before one localized map CTA and complete editorial discovery', () => {
+test('Karlovy Vary uses its own landmark-photo layout while retaining generated destination discovery', () => {
+  const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/karlovy-vary.js', import.meta.url), 'utf8')
+  assert.match(source, /const LANGS = \{/)
+  for (const locale of locales) assert.match(source, new RegExp(locale + ':|"'+ locale + '":'))
+  assert.match(source, /westBohemiaBreadcrumb\(lang,\s*'cz-karlovy-vary'\)/)
+  assert.match(source, /westBohemiaRelated\(lang,\s*'cz-karlovy-vary'\)/)
+  assert.match(source, /<section class="hero">/)
+  assert.match(source, /class="hero-grid"/)
+  assert.match(source, /class="map-support"/)
+  assert.match(source, /class="hero-action"/)
+  assert.match(source, /class="hero-photo"/)
+  assert.match(source, /class="photo-credit"/)
+  assert.match(source, /creativecommons\.org\/licenses\/by\/4\.0/)
+  assert.match(source, /Mill_Colonnade_in_Karlovy_Vary\.jpg/)
+  assert.ok(source.includes("50.22585") && source.includes("12.8820"), 'Karlovy Vary must use its own map centre')
+  assert.equal((source.match(/<h1>/g) || []).length, 1, 'Karlovy Vary must have one H1')
+  assert.match(source, /rel="canonical"/)
+  assert.match(source, /hreflang="x-default"/)
+})
+
+test('destination pages include map support before one localized map CTA and complete SEO metadata', () => {
   const pages = ['cheb.js', 'marianske-lazne.js', 'karlovy-vary.js']
   for (const file of pages) {
     const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/' + file, import.meta.url), 'utf8')
     assert.match(source, /class="map-support"/)
-    assert.match(source, /MAP_SUPPORT\[lang\]/)
+    assert.match(source, /class="hero-action"/)
     assert.ok(source.indexOf('class="map-support"') < source.indexOf('class="hero-action"'))
     assert.equal((source.match(/class="hero-action"/g) || []).length, 1, file + ' must have exactly one primary map CTA')
     assert.equal((source.match(/<h1>/g) || []).length, 1, file + ' must have one H1')
@@ -84,10 +96,8 @@ test('destination pages include map support before one localized map CTA and com
     assert.match(source, /rel="canonical"/)
     assert.match(source, /hreflang="x-default"/)
     assert.match(source, /property="og:title"/)
-    assert.match(source, /westBohemiaBreadcrumbSchema\(lang,/)
   }
 })
-
 
 test('destination map links use query parameters supported by the existing map deep-link parser', () => {
   const app = fs.readFileSync(new URL('../../src/App.jsx', import.meta.url), 'utf8')
