@@ -1,4 +1,4 @@
-import { westBohemiaBreadcrumb, westBohemiaBreadcrumbSchema } from '../../../_lib/west-bohemia-navigation.js'
+import { westBohemiaBreadcrumb } from '../../../_lib/west-bohemia-navigation.js'
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/domazlice'
