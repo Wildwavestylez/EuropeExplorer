@@ -25,7 +25,8 @@ const LANGS = {
       ['Karlovy Vary', 'Kolonády, termální prameny a lázeňská architektura.', '/places/czechia/karlovy-vary'],
       ['Mariánské Lázně', 'Parky, minerální prameny a elegantní lázeňské domy.', '/places/czechia/marianske-lazne'],
       ['Cheb', 'Výrazné středověké náměstí a příběhy česko-německého pohraničí.', '/places/czechia/cheb'],
-      ['Domažlice', 'Chodský hrad, šikmá věž a živá tradice Chodska.', '/places/czechia/domazlice']
+      ['Domažlice', 'Chodský hrad, šikmá věž a živá tradice Chodska.', '/places/czechia/domazlice'],
+      ['Klatovy', 'Černá věž, jezuitské katakomby a příběh slavné lékárny.', '/places/czechia/klatovy']
     ]
   },
   de: {
@@ -46,7 +47,8 @@ const LANGS = {
       ['Karlsbad', 'Kolonnaden, Thermalquellen und elegante Kurarchitektur.', '/places/czechia/karlovy-vary'],
       ['Marienbad', 'Parkanlagen, Mineralquellen und prachtvolle Kurhäuser.', '/places/czechia/marianske-lazne'],
       ['Eger', 'Ein eindrucksvoller mittelalterlicher Marktplatz und Grenzgeschichte.', '/places/czechia/cheb'],
-      ['Taus', 'Chodenburg, schiefer Kirchturm und lebendige Chodenkultur.', '/places/czechia/domazlice']
+      ['Taus', 'Chodenburg, schiefer Kirchturm und lebendige Chodenkultur.', '/places/czechia/domazlice'],
+      ['Klattau', 'Schwarzer Turm, Jesuitenkatakomben und die Geschichte einer berühmten Apotheke.', '/places/czechia/klatovy']
     ]
   },
   en: {
@@ -67,7 +69,8 @@ const LANGS = {
       ['Karlovy Vary', 'Colonnades, thermal springs and distinguished spa architecture.', '/places/czechia/karlovy-vary'],
       ['Mariánské Lázně', 'Landscaped parks, mineral springs and elegant spa houses.', '/places/czechia/marianske-lazne'],
       ['Cheb', 'A remarkable medieval square and the layered history of the borderlands.', '/places/czechia/cheb'],
-      ['Domažlice', 'Chod Castle, a leaning tower and the living culture of the Chod people.', '/places/czechia/domazlice']
+      ['Domažlice', 'Chod Castle, a leaning tower and the living culture of the Chod people.', '/places/czechia/domazlice'],
+      ['Klatovy', 'The Black Tower, Jesuit catacombs and the story of a celebrated pharmacy.', '/places/czechia/klatovy']
     ]
   },
   es: {
@@ -88,7 +91,8 @@ const LANGS = {
       ['Karlovy Vary', 'Columnatas, aguas termales y arquitectura balnearia.', '/places/czechia/karlovy-vary'],
       ['Mariánské Lázně', 'Parques, manantiales minerales y elegantes edificios termales.', '/places/czechia/marianske-lazne'],
       ['Cheb', 'Una plaza medieval excepcional y la historia de la frontera.', '/places/czechia/cheb'],
-      ['Domažlice', 'El castillo Chodský, una torre inclinada y la cultura viva de los chod.', '/places/czechia/domazlice']
+      ['Domažlice', 'El castillo Chodský, una torre inclinada y la cultura viva de los chod.', '/places/czechia/domazlice'],
+      ['Klatovy', 'La Torre Negra, las catacumbas jesuitas y la historia de una farmacia célebre.', '/places/czechia/klatovy']
     ]
   },
   fr: {
@@ -109,7 +113,8 @@ const LANGS = {
       ['Karlovy Vary', 'Colonnades, sources thermales et architecture de villégiature.', '/places/czechia/karlovy-vary'],
       ['Mariánské Lázně', 'Parcs, sources minérales et élégants édifices thermaux.', '/places/czechia/marianske-lazne'],
       ['Cheb', 'Une remarquable place médiévale et l’histoire des frontières.', '/places/czechia/cheb'],
-      ['Domažlice', 'Le château des Chod, une tour penchée et la culture vivante des Chod.', '/places/czechia/domazlice']
+      ['Domažlice', 'Le château des Chod, une tour penchée et la culture vivante des Chod.', '/places/czechia/domazlice'],
+      ['Klatovy', 'La Tour noire, les catacombes jésuites et l’histoire d’une pharmacie célèbre.', '/places/czechia/klatovy']
     ]
   },
   it: {
@@ -130,7 +135,8 @@ const LANGS = {
       ['Karlovy Vary', 'Colonnati, sorgenti termali e architettura elegante.', '/places/czechia/karlovy-vary'],
       ['Mariánské Lázně', 'Parchi, sorgenti minerali ed eleganti edifici termali.', '/places/czechia/marianske-lazne'],
       ['Cheb', 'Una piazza medievale suggestiva e la storia della frontiera.', '/places/czechia/cheb'],
-      ['Domažlice', 'Il castello dei Chod, una torre pendente e la cultura viva dei Chod.', '/places/czechia/domazlice']
+      ['Domažlice', 'Il castello dei Chod, una torre pendente e la cultura viva dei Chod.', '/places/czechia/domazlice'],
+      ['Klatovy', 'La Torre Nera, le catacombe dei gesuiti e la storia di una farmacia celebre.', '/places/czechia/klatovy']
     ]
   },
   nl: {
@@ -151,7 +157,8 @@ const LANGS = {
       ['Karlovy Vary', 'Colonnades, thermale bronnen en elegante kuurarchitectuur.', '/places/czechia/karlovy-vary'],
       ['Mariánské Lázně', 'Parken, mineraalbronnen en statige kuurgebouwen.', '/places/czechia/marianske-lazne'],
       ['Cheb', 'Een bijzonder middeleeuws plein en de geschiedenis van het grensland.', '/places/czechia/cheb'],
-      ['Domažlice', 'Het Chodenkasteel, een scheve toren en de levende Chodencultuur.', '/places/czechia/domazlice']
+      ['Domažlice', 'Het Chodenkasteel, een scheve toren en de levende Chodencultuur.', '/places/czechia/domazlice'],
+      ['Klatovy', 'De Zwarte Toren, jezuïetencatacomben en het verhaal van een beroemde apotheek.', '/places/czechia/klatovy']
     ]
   }
 }
