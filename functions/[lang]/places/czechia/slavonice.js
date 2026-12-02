@@ -6,8 +6,8 @@ const NAME = 'Slavonice'
 const CENTER = { lat: '48.9979', lon: '15.3512', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Slavonice_-_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_-_Renaissance_I.jpg/1280px-Slavonice_-_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_-_Renaissance_I.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Slavonice_-_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_-_Renaissance_I.jpg',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Slavonice_-_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_-_ICE_Fisheye_View.jpg/1280px-Slavonice_-_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_-_ICE_Fisheye_View.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Slavonice_-_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_-_ICE_Fisheye_View.jpg',
   author: 'Txllxt TxllxT',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
