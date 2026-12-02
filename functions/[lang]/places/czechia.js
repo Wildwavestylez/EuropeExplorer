@@ -185,9 +185,8 @@ export async function onRequestGet({ params }) {
   const regionCard = (name, href) => href
     ? '<a class="region-card" href="' + href + '"><span class="card-name">' + escapeHtml(name) + '</span><span class="card-arrow" aria-hidden="true">↗</span></a>'
     : '<div class="region-card is-planned" aria-disabled="true"><span class="card-name">' + escapeHtml(name) + '</span><span class="card-status">' + escapeHtml(t.soon) + '</span></div>'
-  const pragueMap = new URLSearchParams({ view: 'map', country: 'CZ', lat: 50.087, lon: 14.421, zoom: 11, lang })
   const regionCards = '<div class="region-rows">' +
-    '<div class="region-grid">' + regionCard(t.prague, '/?' + pragueMap.toString()) + regionCard(t.central, null) + '</div>' +
+    '<div class="region-grid">' + regionCard(t.prague, '/' + lang + '/places/czechia/prague') + regionCard(t.central, null) + '</div>' +
     '<div class="region-grid">' + regionCard(t.southRegionName, '/' + lang + '/places/czechia/south-bohemia') + regionCard(t.regionName, '/' + lang + '/places/czechia/west-bohemia') + '</div>' +
     '<div class="region-grid">' + regionCard(t.north, null) + regionCard(t.east, null) + '</div>' +
     '</div>'
