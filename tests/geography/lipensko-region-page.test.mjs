@@ -33,7 +33,7 @@ test("Lipensko is also an independent destination in the Europe-wide nearest-eig
 test("Lipensko page contains localized editorial story, verified photo credit and existing map deep link", () => {
   const page = read("../../functions/[lang]/places/czechia/lipensko.js");
   for (const locale of locales) {
-    assert.match(page, new RegExp("^\\s*" + locale + ": \\{", "m"));
+    assert.match(page, new RegExp("^\\s*[\"']?" + locale + "[\"']?: \\{", "m"));
     assert.ok(page.includes("title:") && page.includes("text:"), "story content must exist");
     assert.ok(page.includes("PARENT.name[lang]"));
   }
