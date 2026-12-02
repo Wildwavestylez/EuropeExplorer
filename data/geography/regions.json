@@ -90,27 +90,48 @@
         "CZ"
       ],
       "type": "geographic",
-      "record_status": "candidate",
-      "publication_status": "not_started",
+      "record_status": "active",
+      "publication_status": "source_implemented",
       "destination_ids": [
         "cz-ceske-budejovice",
         "cz-hluboka-nad-vltavou",
         "cz-cesky-krumlov"
       ],
       "child_region_ids": [],
-      "supported_languages": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
       "localized_names": {
+        "cs": "Jižní Čechy",
         "de": "Südböhmen",
-        "en": "South Bohemia"
+        "en": "South Bohemia",
+        "es": "Bohemia del Sur",
+        "fr": "Bohême du Sud",
+        "it": "Boemia meridionale",
+        "nl": "Zuid-Bohemen"
       },
-      "aliases": [],
+      "aliases": [
+        "Jižní Čechy",
+        "South Bohemia",
+        "Südböhmen"
+      ],
       "map_scope": {
         "country_codes": [
           "CZ"
         ]
       },
-      "editorial_notes": "Pilotní turisticko-geografický region. Členství destinací je počáteční redakční výběr, nikoli oficiální hranice regionu.",
-      "created_from": "regional_hub_pilot"
+      "editorial_notes": "Turisticko-geografická oblast, nikoli přesně vymezená správní jednotka. Pilotní stránka propojuje tři již existující destinace: České Budějovice, Český Krumlov a Hlubokou nad Vltavou.",
+      "created_from": "regional_hub_pilot",
+      "route": "/places/czechia/south-bohemia",
+      "source_file": "functions/[lang]/places/czechia/south-bohemia.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
     },
     {
       "id": "de-bavaria",
