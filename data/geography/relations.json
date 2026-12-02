@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 2,
+  "source_registry_version": 3,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 37,
+  "destination_count": 38,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -511,6 +511,14 @@
           "distance_km": 35
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipensko",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 37
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -533,14 +541,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "de": [
@@ -577,6 +577,14 @@
           "distance_km": 35
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-Gebiet",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 37
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -599,14 +607,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "en": [
@@ -643,6 +643,14 @@
           "distance_km": 35
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno Region",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 37
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -665,14 +673,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "es": [
@@ -709,6 +709,14 @@
           "distance_km": 35
         },
         {
+          "id": "cz-lipensko",
+          "name": "Región de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 37
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -731,14 +739,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "fr": [
@@ -775,6 +775,14 @@
           "distance_km": 35
         },
         {
+          "id": "cz-lipensko",
+          "name": "Région de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 37
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -797,14 +805,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "it": [
@@ -841,6 +841,14 @@
           "distance_km": 35
         },
         {
+          "id": "cz-lipensko",
+          "name": "Regione di Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 37
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -863,14 +871,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "nl": [
@@ -907,6 +907,14 @@
           "distance_km": 35
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-regio",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 37
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -929,20 +937,20 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ]
     },
     "cz-cesky-krumlov": {
       "cs": [
         {
+          "id": "cz-lipensko",
+          "name": "Lipensko",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 17
+        },
+        {
           "id": "cz-ceske-budejovice",
           "name": "České Budějovice",
           "route": "/places/czechia/ceske-budejovice",
@@ -997,17 +1005,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "de": [
+        {
+          "id": "cz-lipensko",
+          "name": "Lipno-Gebiet",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 17
+        },
         {
           "id": "cz-ceske-budejovice",
           "name": "České Budějovice",
@@ -1063,18 +1071,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "en": [
         {
+          "id": "cz-lipensko",
+          "name": "Lipno Region",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 17
+        },
+        {
           "id": "cz-ceske-budejovice",
           "name": "České Budějovice",
           "route": "/places/czechia/ceske-budejovice",
@@ -1129,18 +1137,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "es": [
         {
+          "id": "cz-lipensko",
+          "name": "Región de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 17
+        },
+        {
           "id": "cz-ceske-budejovice",
           "name": "České Budějovice",
           "route": "/places/czechia/ceske-budejovice",
@@ -1195,18 +1203,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "fr": [
         {
+          "id": "cz-lipensko",
+          "name": "Région de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 17
+        },
+        {
           "id": "cz-ceske-budejovice",
           "name": "České Budějovice",
           "route": "/places/czechia/ceske-budejovice",
@@ -1261,18 +1269,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "it": [
         {
+          "id": "cz-lipensko",
+          "name": "Regione di Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 17
+        },
+        {
           "id": "cz-ceske-budejovice",
           "name": "České Budějovice",
           "route": "/places/czechia/ceske-budejovice",
@@ -1327,18 +1335,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "nl": [
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-regio",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 17
+        },
+        {
           "id": "cz-ceske-budejovice",
           "name": "České Budějovice",
           "route": "/places/czechia/ceske-budejovice",
@@ -1393,14 +1401,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ]
     },
@@ -2375,6 +2375,14 @@
           "distance_km": 36
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipensko",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 42
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -2389,14 +2397,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 43
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "de": [
@@ -2441,6 +2441,14 @@
           "distance_km": 36
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-Gebiet",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 42
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -2455,14 +2463,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 43
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "en": [
@@ -2507,6 +2507,14 @@
           "distance_km": 36
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno Region",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 42
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -2521,14 +2529,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 43
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "es": [
@@ -2573,6 +2573,14 @@
           "distance_km": 36
         },
         {
+          "id": "cz-lipensko",
+          "name": "Región de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 42
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -2587,14 +2595,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 43
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "fr": [
@@ -2639,6 +2639,14 @@
           "distance_km": 36
         },
         {
+          "id": "cz-lipensko",
+          "name": "Région de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 42
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -2653,14 +2661,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 43
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "it": [
@@ -2705,6 +2705,14 @@
           "distance_km": 36
         },
         {
+          "id": "cz-lipensko",
+          "name": "Regione di Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 42
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -2719,14 +2727,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 43
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "nl": [
@@ -2771,6 +2771,14 @@
           "distance_km": 36
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-regio",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 42
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -2785,14 +2793,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 43
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ]
     },
@@ -3319,12 +3319,12 @@
           "distance_km": 91
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-lipensko",
+          "name": "Lipensko",
+          "route": "/places/czechia/lipensko",
           "country_code": "CZ",
-          "type": "city",
-          "distance_km": 97
+          "type": "destination_cluster",
+          "distance_km": 94
         }
       ],
       "de": [
@@ -3385,12 +3385,12 @@
           "distance_km": 91
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-lipensko",
+          "name": "Lipno-Gebiet",
+          "route": "/places/czechia/lipensko",
           "country_code": "CZ",
-          "type": "city",
-          "distance_km": 97
+          "type": "destination_cluster",
+          "distance_km": 94
         }
       ],
       "en": [
@@ -3451,12 +3451,12 @@
           "distance_km": 91
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-lipensko",
+          "name": "Lipno Region",
+          "route": "/places/czechia/lipensko",
           "country_code": "CZ",
-          "type": "city",
-          "distance_km": 97
+          "type": "destination_cluster",
+          "distance_km": 94
         }
       ],
       "es": [
@@ -3517,12 +3517,12 @@
           "distance_km": 91
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-lipensko",
+          "name": "Región de Lipno",
+          "route": "/places/czechia/lipensko",
           "country_code": "CZ",
-          "type": "city",
-          "distance_km": 97
+          "type": "destination_cluster",
+          "distance_km": 94
         }
       ],
       "fr": [
@@ -3583,12 +3583,12 @@
           "distance_km": 91
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-lipensko",
+          "name": "Région de Lipno",
+          "route": "/places/czechia/lipensko",
           "country_code": "CZ",
-          "type": "city",
-          "distance_km": 97
+          "type": "destination_cluster",
+          "distance_km": 94
         }
       ],
       "it": [
@@ -3649,12 +3649,12 @@
           "distance_km": 91
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-lipensko",
+          "name": "Regione di Lipno",
+          "route": "/places/czechia/lipensko",
           "country_code": "CZ",
-          "type": "city",
-          "distance_km": 97
+          "type": "destination_cluster",
+          "distance_km": 94
         }
       ],
       "nl": [
@@ -3715,12 +3715,12 @@
           "distance_km": 91
         },
         {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
+          "id": "cz-lipensko",
+          "name": "Lipno-regio",
+          "route": "/places/czechia/lipensko",
           "country_code": "CZ",
-          "type": "city",
-          "distance_km": 97
+          "type": "destination_cluster",
+          "distance_km": 94
         }
       ]
     },
@@ -8415,20 +8415,20 @@
           "distance_km": 249
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipensko",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 587
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 601
-        },
-        {
-          "id": "cz-prachatice",
-          "name": "Prachatice",
-          "route": "/places/czechia/prachatice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 612
         }
       ],
       "de": [
@@ -8481,20 +8481,20 @@
           "distance_km": 249
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-Gebiet",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 587
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 601
-        },
-        {
-          "id": "cz-prachatice",
-          "name": "Prachatitz",
-          "route": "/places/czechia/prachatice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 612
         }
       ],
       "en": [
@@ -8547,20 +8547,20 @@
           "distance_km": 249
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno Region",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 587
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 601
-        },
-        {
-          "id": "cz-prachatice",
-          "name": "Prachatice",
-          "route": "/places/czechia/prachatice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 612
         }
       ],
       "es": [
@@ -8613,20 +8613,20 @@
           "distance_km": 249
         },
         {
+          "id": "cz-lipensko",
+          "name": "Región de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 587
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 601
-        },
-        {
-          "id": "cz-prachatice",
-          "name": "Prachatice",
-          "route": "/places/czechia/prachatice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 612
         }
       ],
       "fr": [
@@ -8679,20 +8679,20 @@
           "distance_km": 249
         },
         {
+          "id": "cz-lipensko",
+          "name": "Région de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 587
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 601
-        },
-        {
-          "id": "cz-prachatice",
-          "name": "Prachatice",
-          "route": "/places/czechia/prachatice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 612
         }
       ],
       "it": [
@@ -8745,20 +8745,20 @@
           "distance_km": 249
         },
         {
+          "id": "cz-lipensko",
+          "name": "Regione di Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 587
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 601
-        },
-        {
-          "id": "cz-prachatice",
-          "name": "Prachatice",
-          "route": "/places/czechia/prachatice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 612
         }
       ],
       "nl": [
@@ -8811,20 +8811,20 @@
           "distance_km": 249
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-regio",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 587
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 601
-        },
-        {
-          "id": "cz-prachatice",
-          "name": "Prachatice",
-          "route": "/places/czechia/prachatice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 612
         }
       ]
     },
@@ -8879,20 +8879,20 @@
           "distance_km": 247
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipensko",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 781
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 783
         }
       ],
       "de": [
@@ -8945,20 +8945,20 @@
           "distance_km": 247
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-Gebiet",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 781
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 783
         }
       ],
       "en": [
@@ -9011,20 +9011,20 @@
           "distance_km": 247
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno Region",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 781
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 783
         }
       ],
       "es": [
@@ -9077,20 +9077,20 @@
           "distance_km": 247
         },
         {
+          "id": "cz-lipensko",
+          "name": "Región de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 781
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 783
         }
       ],
       "fr": [
@@ -9143,20 +9143,20 @@
           "distance_km": 247
         },
         {
+          "id": "cz-lipensko",
+          "name": "Région de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 781
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 783
         }
       ],
       "it": [
@@ -9209,20 +9209,20 @@
           "distance_km": 247
         },
         {
+          "id": "cz-lipensko",
+          "name": "Regione di Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 781
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 783
         }
       ],
       "nl": [
@@ -9275,20 +9275,20 @@
           "distance_km": 247
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-regio",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 781
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 783
         }
       ]
     },
@@ -9343,20 +9343,20 @@
           "distance_km": 249
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipensko",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 772
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "de": [
@@ -9409,20 +9409,20 @@
           "distance_km": 249
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-Gebiet",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 772
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "en": [
@@ -9475,20 +9475,20 @@
           "distance_km": 249
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno Region",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 772
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "es": [
@@ -9541,20 +9541,20 @@
           "distance_km": 249
         },
         {
+          "id": "cz-lipensko",
+          "name": "Región de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 772
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "fr": [
@@ -9607,20 +9607,20 @@
           "distance_km": 249
         },
         {
+          "id": "cz-lipensko",
+          "name": "Région de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 772
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "it": [
@@ -9673,20 +9673,20 @@
           "distance_km": 249
         },
         {
+          "id": "cz-lipensko",
+          "name": "Regione di Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 772
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "nl": [
@@ -9739,20 +9739,20 @@
           "distance_km": 249
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-regio",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 772
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ]
     },
@@ -9807,20 +9807,20 @@
           "distance_km": 247
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipensko",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 782
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "de": [
@@ -9873,20 +9873,20 @@
           "distance_km": 247
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-Gebiet",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 782
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "en": [
@@ -9939,20 +9939,20 @@
           "distance_km": 247
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno Region",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 782
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "es": [
@@ -10005,20 +10005,20 @@
           "distance_km": 247
         },
         {
+          "id": "cz-lipensko",
+          "name": "Región de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 782
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "fr": [
@@ -10071,20 +10071,20 @@
           "distance_km": 247
         },
         {
+          "id": "cz-lipensko",
+          "name": "Région de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 782
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "it": [
@@ -10137,20 +10137,20 @@
           "distance_km": 247
         },
         {
+          "id": "cz-lipensko",
+          "name": "Regione di Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 782
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "nl": [
@@ -10203,20 +10203,20 @@
           "distance_km": 247
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-regio",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 782
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ]
     },
@@ -10271,20 +10271,20 @@
           "distance_km": 246
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipensko",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 770
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 781
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 783
         }
       ],
       "de": [
@@ -10337,20 +10337,20 @@
           "distance_km": 246
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-Gebiet",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 770
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 781
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 783
         }
       ],
       "en": [
@@ -10403,20 +10403,20 @@
           "distance_km": 246
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno Region",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 770
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 781
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 783
         }
       ],
       "es": [
@@ -10469,20 +10469,20 @@
           "distance_km": 246
         },
         {
+          "id": "cz-lipensko",
+          "name": "Región de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 770
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 781
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 783
         }
       ],
       "fr": [
@@ -10535,20 +10535,20 @@
           "distance_km": 246
         },
         {
+          "id": "cz-lipensko",
+          "name": "Région de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 770
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 781
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 783
         }
       ],
       "it": [
@@ -10601,20 +10601,20 @@
           "distance_km": 246
         },
         {
+          "id": "cz-lipensko",
+          "name": "Regione di Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 770
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 781
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 783
         }
       ],
       "nl": [
@@ -10667,20 +10667,20 @@
           "distance_km": 246
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-regio",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 770
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 781
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 783
         }
       ]
     },
@@ -10735,20 +10735,20 @@
           "distance_km": 248
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipensko",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 772
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 785
         }
       ],
       "de": [
@@ -10801,20 +10801,20 @@
           "distance_km": 248
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-Gebiet",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 772
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 785
         }
       ],
       "en": [
@@ -10867,20 +10867,20 @@
           "distance_km": 248
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno Region",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 772
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 785
         }
       ],
       "es": [
@@ -10933,20 +10933,20 @@
           "distance_km": 248
         },
         {
+          "id": "cz-lipensko",
+          "name": "Región de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 772
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 785
         }
       ],
       "fr": [
@@ -10999,20 +10999,20 @@
           "distance_km": 248
         },
         {
+          "id": "cz-lipensko",
+          "name": "Région de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 772
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 785
         }
       ],
       "it": [
@@ -11065,20 +11065,20 @@
           "distance_km": 248
         },
         {
+          "id": "cz-lipensko",
+          "name": "Regione di Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 772
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 785
         }
       ],
       "nl": [
@@ -11131,20 +11131,20 @@
           "distance_km": 248
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-regio",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 772
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 785
         }
       ]
     },
@@ -11199,20 +11199,20 @@
           "distance_km": 246
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipensko",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 782
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "de": [
@@ -11265,20 +11265,20 @@
           "distance_km": 246
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-Gebiet",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 782
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "en": [
@@ -11331,20 +11331,20 @@
           "distance_km": 246
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno Region",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 782
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "es": [
@@ -11397,20 +11397,20 @@
           "distance_km": 246
         },
         {
+          "id": "cz-lipensko",
+          "name": "Región de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 782
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "fr": [
@@ -11463,20 +11463,20 @@
           "distance_km": 246
         },
         {
+          "id": "cz-lipensko",
+          "name": "Région de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 782
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "it": [
@@ -11529,20 +11529,20 @@
           "distance_km": 246
         },
         {
+          "id": "cz-lipensko",
+          "name": "Regione di Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 782
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ],
       "nl": [
@@ -11595,20 +11595,20 @@
           "distance_km": 246
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-regio",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 771
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 782
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 784
         }
       ]
     },
@@ -16311,12 +16311,12 @@
           "distance_km": 58
         },
         {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
+          "id": "cz-lipensko",
+          "name": "Lipensko",
+          "route": "/places/czechia/lipensko",
           "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
+          "type": "destination_cluster",
+          "distance_km": 60
         }
       ],
       "de": [
@@ -16377,12 +16377,12 @@
           "distance_km": 58
         },
         {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
+          "id": "cz-lipensko",
+          "name": "Lipno-Gebiet",
+          "route": "/places/czechia/lipensko",
           "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
+          "type": "destination_cluster",
+          "distance_km": 60
         }
       ],
       "en": [
@@ -16443,12 +16443,12 @@
           "distance_km": 58
         },
         {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
+          "id": "cz-lipensko",
+          "name": "Lipno Region",
+          "route": "/places/czechia/lipensko",
           "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
+          "type": "destination_cluster",
+          "distance_km": 60
         }
       ],
       "es": [
@@ -16509,12 +16509,12 @@
           "distance_km": 58
         },
         {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
+          "id": "cz-lipensko",
+          "name": "Región de Lipno",
+          "route": "/places/czechia/lipensko",
           "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
+          "type": "destination_cluster",
+          "distance_km": 60
         }
       ],
       "fr": [
@@ -16575,12 +16575,12 @@
           "distance_km": 58
         },
         {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
+          "id": "cz-lipensko",
+          "name": "Région de Lipno",
+          "route": "/places/czechia/lipensko",
           "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
+          "type": "destination_cluster",
+          "distance_km": 60
         }
       ],
       "it": [
@@ -16641,12 +16641,12 @@
           "distance_km": 58
         },
         {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
+          "id": "cz-lipensko",
+          "name": "Regione di Lipno",
+          "route": "/places/czechia/lipensko",
           "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
+          "type": "destination_cluster",
+          "distance_km": 60
         }
       ],
       "nl": [
@@ -16707,12 +16707,12 @@
           "distance_km": 58
         },
         {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
+          "id": "cz-lipensko",
+          "name": "Lipno-regio",
+          "route": "/places/czechia/lipensko",
           "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
+          "type": "destination_cluster",
+          "distance_km": 60
         }
       ]
     },
@@ -16725,6 +16725,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 28
+        },
+        {
+          "id": "cz-lipensko",
+          "name": "Lipensko",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 32
         },
         {
           "id": "cz-cesky-krumlov",
@@ -16770,14 +16778,6 @@
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
@@ -16793,6 +16793,14 @@
           "distance_km": 28
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-Gebiet",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 32
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
@@ -16836,14 +16844,6 @@
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klattau",
-          "route": "/places/czechia/klatovy",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
@@ -16859,6 +16859,14 @@
           "distance_km": 28
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno Region",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 32
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
@@ -16902,14 +16910,6 @@
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
@@ -16925,6 +16925,14 @@
           "distance_km": 28
         },
         {
+          "id": "cz-lipensko",
+          "name": "Región de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 32
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
@@ -16968,14 +16976,6 @@
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
@@ -16991,6 +16991,14 @@
           "distance_km": 28
         },
         {
+          "id": "cz-lipensko",
+          "name": "Région de Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 32
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
@@ -17034,14 +17042,6 @@
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
@@ -17057,6 +17057,14 @@
           "distance_km": 28
         },
         {
+          "id": "cz-lipensko",
+          "name": "Regione di Lipno",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 32
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
@@ -17100,14 +17108,6 @@
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
@@ -17123,6 +17123,14 @@
           "distance_km": 28
         },
         {
+          "id": "cz-lipensko",
+          "name": "Lipno-regio",
+          "route": "/places/czechia/lipensko",
+          "country_code": "CZ",
+          "type": "destination_cluster",
+          "distance_km": 32
+        },
+        {
           "id": "cz-cesky-krumlov",
           "name": "Český Krumlov",
           "route": "/places/czechia/cesky-krumlov",
@@ -17169,14 +17177,470 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
+        }
+      ]
+    },
+    "cz-lipensko": {
+      "cs": [
         {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 66
+          "distance_km": 17
+        },
+        {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        },
+        {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-prachatice",
+          "name": "Prachatitz",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        },
+        {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        },
+        {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        },
+        {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        },
+        {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        },
+        {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-prachatice",
+          "name": "Prachatice",
+          "route": "/places/czechia/prachatice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        },
+        {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
         }
       ]
     }
