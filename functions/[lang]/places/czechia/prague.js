@@ -10,7 +10,7 @@ const LANGS = {
   cs: {
     locale: "cs_CZ",
     title: "Praha – historické čtvrti, památky a příběhy hlavního města | Europe Explorer",
-    description: "Objevte Prahu: Staré Město pražské, Pražský hrad a Národní divadlo. Tři samostatné průvodce otevírají příběhy historického centra české metropole.",
+    description: "Objevte Prahu: Staroměstské náměstí, Pražský hrad a Národní divadlo. Tři samostatné průvodce otevírají příběhy historického centra české metropole.",
     eyebrow: "ČESKO · PRAHA",
     kicker: "Hlavní město s tisíciletou vrstvou příběhů",
     hook: "Praha je město, jehož panorama se skládá z věží, kopulí, mostů a střech, ale její skutečný příběh se odehrává v jednotlivých čtvrtích a památkách. Od středověkých uliček Starého Města přes rozsáhlý areál Pražského hradu až po Národní divadlo na břehu Vltavy se tu potkávají různé podoby českých dějin, architektury i kulturního života.",
@@ -22,7 +22,7 @@ const LANGS = {
     tag: "REGIONÁLNÍ PRŮVODCE",
     cards: [
       [
-        "Staré Město pražské",
+        "Staroměstské náměstí",
         "/places/czechia/prague/old-town"
       ],
       [
@@ -38,7 +38,7 @@ const LANGS = {
   de: {
     locale: "de_DE",
     title: "Prag – historische Viertel, Sehenswürdigkeiten und Geschichten der Hauptstadt | Europe Explorer",
-    description: "Entdecken Sie Prag: die Prager Altstadt, die Prager Burg und das Nationaltheater. Drei eigenständige Reiseführer erzählen von der tschechischen Hauptstadt.",
+    description: "Entdecken Sie Prag: die Altstädter Ring, die Prager Burg und das Nationaltheater. Drei eigenständige Reiseführer erzählen von der tschechischen Hauptstadt.",
     eyebrow: "TSCHECHIEN · PRAG",
     kicker: "Eine Hauptstadt voller Geschichte aus tausend Jahren",
     hook: "Prags Panorama wird von Türmen, Kuppeln, Brücken und Dächern geprägt. Die eigentliche Geschichte der Stadt entfaltet sich jedoch in ihren Vierteln und Sehenswürdigkeiten. Von den mittelalterlichen Gassen der Altstadt über die weitläufige Prager Burg bis zum Nationaltheater an der Moldau begegnen sich hier unterschiedliche Kapitel tschechischer Geschichte, Architektur und Kultur.",
@@ -50,7 +50,7 @@ const LANGS = {
     tag: "REGIONALFÜHRER",
     cards: [
       [
-        "Prager Altstadt",
+        "Altstädter Ring",
         "/places/czechia/prague/old-town"
       ],
       [
@@ -78,7 +78,7 @@ const LANGS = {
     tag: "REGIONAL GUIDE",
     cards: [
       [
-        "Prague Old Town",
+        "Old Town Square",
         "/places/czechia/prague/old-town"
       ],
       [
@@ -106,7 +106,7 @@ const LANGS = {
     tag: "GUÍA REGIONAL",
     cards: [
       [
-        "Casco antiguo de Praga",
+        "Plaza de la Ciudad Vieja",
         "/places/czechia/prague/old-town"
       ],
       [
@@ -134,7 +134,7 @@ const LANGS = {
     tag: "GUIDE RÉGIONAL",
     cards: [
       [
-        "Vieille Ville de Prague",
+        "Place de la Vieille-Ville",
         "/places/czechia/prague/old-town"
       ],
       [
@@ -162,7 +162,7 @@ const LANGS = {
     tag: "GUIDA REGIONALE",
     cards: [
       [
-        "Città Vecchia di Praga",
+        "Piazza della Città Vecchia",
         "/places/czechia/prague/old-town"
       ],
       [
