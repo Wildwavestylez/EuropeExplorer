@@ -6,7 +6,7 @@ const NAME = { cs: 'Pražský hrad', de: 'Prager Burg', en: 'Prague Castle', es:
 const CENTER = { lat: '50.0909', lon: '14.4005', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg/1280px-Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg/1280px-Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Night_view_of_the_Castle_and_Charles_Bridge,_Prague_-_8034.jpg',
   author: 'Jorge Royan',
   license: 'CC BY-SA 3.0',
