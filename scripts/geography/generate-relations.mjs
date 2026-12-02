@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const readJson = (relative) => JSON.parse(fs.readFileSync(path.join(ROOT, relative), "utf8"));
 const writeJson = (relative, value) => fs.writeFileSync(path.join(ROOT, relative), JSON.stringify(value, null, 2) + "\n");
-const writeModule = (relative, value) => fs.writeFileSync(path.join(ROOT, relative), "export default " + JSON.stringify(value, null, 2) + ";\\n");
+const writeModule = (relative, value) => fs.writeFileSync(path.join(ROOT, relative), "export default " + JSON.stringify(value, null, 2) + ";" + String.fromCharCode(10));
 
 export function haversineKm(a, b) {
   const rad = (n) => n * Math.PI / 180;
