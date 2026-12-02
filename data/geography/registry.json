@@ -173,6 +173,47 @@
       "created_from": "existing_page_inventory"
     },
     {
+      "id": "cz-domazlice",
+      "name": "Domažlice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/domazlice",
+      "source_file": "functions/[lang]/places/czechia/domazlice.js",
+      "coordinates": {
+        "lat": 49.4405,
+        "lon": 12.9298
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Domažlice",
+        "de": "Taus",
+        "en": "Domažlice",
+        "es": "Domažlice",
+        "fr": "Domažlice",
+        "it": "Domažlice",
+        "nl": "Domažlice"
+      },
+      "aliases": [
+        "Taus"
+      ],
+      "editorial_notes": "Historické královské město a kulturní centrum Chodska; městská památková rezervace.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
       "id": "cz-hluboka-nad-vltavou",
       "name": "Hluboká nad Vltavou",
       "country_code": "CZ",
@@ -233,6 +274,43 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-klatovy",
+      "name": "Klatovy",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/klatovy",
+      "source_file": "functions/[lang]/places/czechia/klatovy.js",
+      "coordinates": {
+        "lat": 49.395,
+        "lon": 13.295
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Klattau",
+        "en": "Klatovy",
+        "cs": "Klatovy"
+      },
+      "aliases": [
+        "Klattau"
+      ],
+      "editorial_notes": "Královské město na historické obchodní cestě do Bavorska; reprezentativní bod je historické centrum u Černé věže.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-kutna-hora",
@@ -359,68 +437,6 @@
       "created_from": "existing_page_inventory"
     },
     {
-      "id": "cz-trebic",
-      "name": "Třebíč",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/trebic",
-      "source_file": "functions/[lang]/places/czechia/trebic.js",
-      "coordinates": {
-        "lat": 49.2149,
-        "lon": 15.8817
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {},
-      "aliases": [],
-      "editorial_notes": "",
-      "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-usti-nad-labem",
-      "name": "Ústí nad Labem",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/usti-nad-labem",
-      "source_file": "functions/[lang]/places/czechia/usti-nad-labem.js",
-      "coordinates": {
-        "lat": 50.66016,
-        "lon": 14.04105
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {},
-      "aliases": [],
-      "editorial_notes": "",
-      "created_from": "existing_page_inventory"
-    },
-    {
       "id": "cz-prague-castle",
       "name": "Pražský hrad",
       "country_code": "CZ",
@@ -450,6 +466,47 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-prague-national-theatre",
+      "name": "Národní divadlo",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/national-theatre",
+      "source_file": "functions/[lang]/places/czechia/prague/national-theatre.js",
+      "coordinates": {
+        "lat": 50.081,
+        "lon": 14.4136
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Nationaltheater Prag",
+        "en": "National Theatre",
+        "es": "Teatro Nacional",
+        "fr": "Théâtre national",
+        "it": "Teatro Nazionale",
+        "nl": "Nationaal Theater"
+      },
+      "aliases": [
+        "National Theatre Prague",
+        "Národní divadlo v Praze"
+      ],
+      "editorial_notes": "Samostatná stránka pražské dominanty; souřadnice reprezentují samotnou budovu.",
+      "created_from": "new_destination_page"
     },
     {
       "id": "cz-prague-old-town",
@@ -499,6 +556,68 @@
         "lon": 16.5997
       },
       "parent_id": "cz-brno",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-trebic",
+      "name": "Třebíč",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/trebic",
+      "source_file": "functions/[lang]/places/czechia/trebic.js",
+      "coordinates": {
+        "lat": 49.2149,
+        "lon": 15.8817
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-usti-nad-labem",
+      "name": "Ústí nad Labem",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/usti-nad-labem",
+      "source_file": "functions/[lang]/places/czechia/usti-nad-labem.js",
+      "coordinates": {
+        "lat": 50.66016,
+        "lon": 14.04105
+      },
+      "parent_id": null,
       "supported_languages": [
         "cs",
         "de",
@@ -638,20 +757,20 @@
       "created_from": "existing_page_inventory"
     },
     {
-      "id": "it-rome-trastevere",
-      "name": "Trastevere",
+      "id": "it-rome-north-villa-borghese",
+      "name": "Severní Řím a Villa Borghese",
       "country_code": "IT",
-      "type": "neighbourhood",
+      "type": "historic_area",
       "significance_tier": "tier_3",
       "record_status": "active",
       "publication_status": "source_implemented",
       "deployment_verified": false,
       "indexing_status": "unknown",
-      "route": "/places/italy/rome/trastevere",
-      "source_file": "functions/[lang]/places/italy/rome/trastevere.js",
+      "route": "/places/italy/rome/tridente-borghese",
+      "source_file": "functions/[lang]/places/italy/rome/tridente-borghese.js",
       "coordinates": {
-        "lat": 41.8897,
-        "lon": 12.4692
+        "lat": 41.909,
+        "lon": 12.4795
       },
       "parent_id": "it-rome",
       "supported_languages": [
@@ -669,20 +788,20 @@
       "created_from": "existing_page_inventory"
     },
     {
-      "id": "it-rome-north-villa-borghese",
-      "name": "Severní Řím a Villa Borghese",
+      "id": "it-rome-trastevere",
+      "name": "Trastevere",
       "country_code": "IT",
-      "type": "historic_area",
+      "type": "neighbourhood",
       "significance_tier": "tier_3",
       "record_status": "active",
       "publication_status": "source_implemented",
       "deployment_verified": false,
       "indexing_status": "unknown",
-      "route": "/places/italy/rome/tridente-borghese",
-      "source_file": "functions/[lang]/places/italy/rome/tridente-borghese.js",
+      "route": "/places/italy/rome/trastevere",
+      "source_file": "functions/[lang]/places/italy/rome/trastevere.js",
       "coordinates": {
-        "lat": 41.909,
-        "lon": 12.4795
+        "lat": 41.8897,
+        "lon": 12.4692
       },
       "parent_id": "it-rome",
       "supported_languages": [
@@ -884,88 +1003,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-domazlice",
-      "name": "Domažlice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/domazlice",
-      "source_file": "functions/[lang]/places/czechia/domazlice.js",
-      "coordinates": {
-        "lat": 49.4405,
-        "lon": 12.9298
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Domažlice",
-        "de": "Taus",
-        "en": "Domažlice",
-        "es": "Domažlice",
-        "fr": "Domažlice",
-        "it": "Domažlice",
-        "nl": "Domažlice"
-      },
-      "aliases": [
-        "Taus"
-      ],
-      "editorial_notes": "Historické královské město a kulturní centrum Chodska; městská památková rezervace.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-prague-national-theatre",
-      "name": "Národní divadlo",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/prague/national-theatre",
-      "source_file": "functions/[lang]/places/czechia/prague/national-theatre.js",
-      "coordinates": {
-        "lat": 50.081,
-        "lon": 14.4136
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "de": "Nationaltheater Prag",
-        "en": "National Theatre",
-        "es": "Teatro Nacional",
-        "fr": "Théâtre national",
-        "it": "Teatro Nazionale",
-        "nl": "Nationaal Theater"
-      },
-      "aliases": [
-        "National Theatre Prague",
-        "Národní divadlo v Praze"
-      ],
-      "editorial_notes": "Samostatná stránka pražské dominanty; souřadnice reprezentují samotnou budovu.",
-      "created_from": "new_destination_page"
     }
   ]
 }
