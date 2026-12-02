@@ -133,18 +133,15 @@ export async function onRequestGet({ params }) {
   const canonical = SITE + '/' + lang + SLUG
   const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\\n')
   const languageLinks = SUPPORTED.map(code => '<a href="/' + code + SLUG + '" hreflang="' + code + '" lang="' + code + '"' + (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>').join('')
-  const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'City', name: 'Mariánské Lázně', alternateName: ['Marienbad'], containedInPlace: { '@type': 'AdministrativeArea', name: 'Karlovy Vary Region' }, description: t.description, url: canonical },
-    {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: lang === 'cs' ? 'Česko' : lang === 'de' ? 'Tschechien' : lang === 'en' ? 'Czechia' : lang === 'es' ? 'Chequia' : lang === 'fr' ? 'Tchéquie' : lang === 'it' ? 'Cechia' : 'Tsjechië', item: SITE + '/' + lang + '/places/czechia' },
-        { '@type': 'ListItem', position: 2, name: lang === 'cs' ? 'Západní Čechy' : lang === 'de' ? 'Westböhmen' : lang === 'en' ? 'West Bohemia' : lang === 'es' ? 'Bohemia occidental' : lang === 'fr' ? 'Bohême occidentale' : lang === 'it' ? 'Boemia occidentale' : 'West-Bohemen', item: SITE + '/' + lang + '/places/czechia/west-bohemia' },
-        { '@type': 'ListItem', position: 3, name: 'Mariánské Lázně', item: canonical }
-      ]
-    }
-  ]
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'City',
+    name: 'Mariánské Lázně',
+    alternateName: ['Marienbad'],
+    containedInPlace: { '@type': 'AdministrativeArea', name: 'Karlovy Vary Region' },
+    description: t.description,
+    url: canonical
+  }
   const html = `<!doctype html>
 <html lang="${lang}">
 <head>
