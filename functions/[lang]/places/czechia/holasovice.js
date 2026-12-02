@@ -15,11 +15,11 @@ const COUNTRY = {
   es: 'Chequia', fr: 'Tchéquie', it: 'Cechia', nl: 'Tsjechië'
 }
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Hola%C5%A1ovice_-_panoramio_%2811%29.jpg/1280px-Hola%C5%A1ovice_-_panoramio_%2811%29.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Hola%C5%A1ovice_-_panoramio_(11).jpg',
-  author: 'Mister No',
-  license: 'CC BY 3.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by/3.0/'
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Hola%C5%A1ovice_-_n%C3%A1ves.jpg/1280px-Hola%C5%A1ovice_-_n%C3%A1ves.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Hola%C5%A1ovice_-_n%C3%A1ves.jpg',
+  author: 'Lenka Janochová',
+  license: 'CC BY-SA 3.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
 }
 const LANGS = {
   cs: {
@@ -34,7 +34,7 @@ const LANGS = {
     story: 'Holašovice byly písemně doloženy už roku 1292 a jejich půdorys si uchoval středověké uspořádání. To, co dnes návštěvníka zaujme nejvíc, však vznikalo především v 19. století. Přibližně mezi lety 1840 a 1855 přestavovali místní hospodáři starší hospodářské objekty a dřevěné stodoly do reprezentativních zděných usedlostí. Jejich průčelí dostala široké volutové štíty, štukovou výzdobu, niky, pilastry a barevné detaily inspirované městskou a zámeckou architekturou. Tak vznikla podoba známá jako jihočeské selské baroko – nikoli kopie skutečných šlechtických paláců, ale osobitý venkovský jazyk, kterým bohatnoucí sedláci dávali najevo své postavení i vkus. Kolem rozlehlé obdélné návsi stojí soubor 23 historických usedlostí; prostor doplňuje kaple svatého Jana Nepomuckého, kovárna, kříž a rybníček. Výjimečná není jen výzdoba jednotlivých domů, ale také to, že se zachoval celek vesnice včetně historické parcelace a vztahu domů k návsi. Dne 5. prosince 1998 byly Holašovice zapsány na Seznam světového dědictví UNESCO. Přesto nejde o pouhou kulisu: řada usedlostí zůstává obydlená a vesnice si zachovává svůj každodenní rytmus.',
     factLabel: 'Věděli jste?',
     fact: 'Holašovice jsou na seznamu UNESCO od 5. prosince 1998. Oceněna nebyla jen výzdoba domů, ale také mimořádně zachovaný středověký půdorys vesnice.',
-    imageAlt: 'Historické selské usedlosti a návesní rybník v Holašovicích',
+    imageAlt: 'Historické selské usedlosti na návsi v Holašovicích',
     back: 'Zpět na Českou republiku'
   },
   de: {
@@ -49,7 +49,7 @@ const LANGS = {
     story: 'Holašovice ist bereits 1292 urkundlich belegt; der Grundriss des Dorfes bewahrt bis heute seine mittelalterliche Ordnung. Das Erscheinungsbild, das Besucher heute besonders beeindruckt, entstand jedoch vor allem im 19. Jahrhundert. Etwa zwischen 1840 und 1855 ließen die Bauern ältere Wirtschaftsgebäude und hölzerne Scheunen zu repräsentativen gemauerten Höfen umbauen. Die Fassaden erhielten breite Volutengiebel, Stuckschmuck, Nischen, Pilaster und farbige Details, die von städtischer und herrschaftlicher Architektur inspiriert waren. So entwickelte sich der südböhmische Bauernbarock – keine bloße Kopie adeliger Paläste, sondern eine eigenständige ländliche Formensprache, mit der wohlhabender werdende Bauern ihren Status und Geschmack zeigten. Rund um den großen rechteckigen Dorfplatz stehen 23 historische Gehöfte. Hinzu kommen die Kapelle des heiligen Johannes von Nepomuk, eine Schmiede, ein Kreuz und ein kleiner Teich. Außergewöhnlich ist nicht nur die Gestaltung einzelner Häuser, sondern der erhaltene Zusammenhang des Dorfes mit seiner historischen Parzellierung und der Beziehung der Höfe zum Dorfplatz. Am 5. Dezember 1998 wurden Holašovice in die UNESCO-Welterbeliste aufgenommen. Dennoch ist das Dorf keine bloße Kulisse: Viele Höfe sind weiterhin bewohnt, und der Alltag gehört nach wie vor zum Ortsbild.',
     factLabel: 'Schon gewusst?',
     fact: 'Holašovice gehören seit dem 5. Dezember 1998 zum UNESCO-Welterbe. Gewürdigt wurden nicht nur die Fassaden, sondern auch der außergewöhnlich gut erhaltene mittelalterliche Dorfgrundriss.',
-    imageAlt: 'Historische Bauernhöfe und Dorfteich in Holašovice',
+    imageAlt: 'Historische Bauernhöfe am Dorfplatz in Holašovice',
     back: 'Zurück zu Tschechien'
   },
   en: {
@@ -64,7 +64,7 @@ const LANGS = {
     story: 'Holašovice was first recorded in writing in 1292, and its layout still follows a medieval village plan. Yet the appearance that visitors admire today took shape mainly during the nineteenth century. Between about 1840 and 1855, local farmers transformed older agricultural buildings and wooden barns into substantial, carefully decorated farmsteads. Their façades acquired broad scroll-shaped gables, stucco ornament, niches, pilasters and colourful details inspired by urban and manor-house architecture. The result became known as South Bohemian Folk Baroque: not an imitation of aristocratic palaces, but a distinctive rural architectural language through which prosperous farmers expressed their standing and taste. Twenty-three historic farmsteads stand around the broad rectangular village green, accompanied by the Chapel of St John of Nepomuk, a forge, a cross and a small pond. The significance lies not only in the decoration of individual houses, but in the survival of the village as a coherent whole, including its historic plot layout and the relationship between the farmsteads and the green. On 5 December 1998, Holašovice was inscribed on the UNESCO World Heritage List. It is not simply an open-air museum, however: many of the farmsteads remain homes, and ordinary village life continues within this remarkable setting.',
     factLabel: 'Did you know?',
     fact: 'Holašovice joined the UNESCO World Heritage List on 5 December 1998. The recognition covers both its architecture and its exceptionally well-preserved medieval village layout.',
-    imageAlt: 'Historic Folk Baroque farmsteads and the village pond in Holašovice',
+    imageAlt: 'Historic Folk Baroque farmsteads on the village green in Holašovice',
     back: 'Back to Czechia'
   },
   es: {
@@ -79,7 +79,7 @@ const LANGS = {
     story: 'Holašovice aparece documentada por primera vez en 1292 y su trazado conserva la organización medieval del pueblo. Sin embargo, la imagen que hoy sorprende a los visitantes tomó forma sobre todo durante el siglo XIX. Aproximadamente entre 1840 y 1855, los campesinos locales transformaron antiguos edificios agrícolas y graneros de madera en grandes casas de labor de fábrica, cuidadosamente decoradas. Sus fachadas recibieron frontones de volutas, adornos de estuco, nichos, pilastras y detalles de color inspirados en la arquitectura urbana y señorial. Así nació el barroco popular de Bohemia del Sur: no una simple copia de los palacios aristocráticos, sino un lenguaje arquitectónico rural propio con el que los campesinos enriquecidos expresaban su posición y su gusto. Veintitrés granjas históricas rodean la amplia plaza rectangular, junto con la capilla de San Juan Nepomuceno, una herrería, una cruz y un pequeño estanque. Su valor no reside únicamente en la decoración de cada edificio, sino en la conservación del conjunto, incluido el parcelario histórico y la relación de las casas con la plaza. El 5 de diciembre de 1998, Holašovice fue inscrita en la Lista del Patrimonio Mundial de la UNESCO. Aun así, no es un museo al aire libre: muchas granjas siguen habitadas y la vida cotidiana continúa en este entorno excepcional.',
     factLabel: '¿Sabías que…?',
     fact: 'Holašovice forma parte del Patrimonio Mundial de la UNESCO desde el 5 de diciembre de 1998. Se reconocieron tanto su arquitectura como su trazado medieval excepcionalmente conservado.',
-    imageAlt: 'Granjas históricas de barroco popular y estanque en Holašovice',
+    imageAlt: 'Granjas históricas de barroco popular en la plaza de Holašovice',
     back: 'Volver a Chequia'
   },
   fr: {
@@ -94,7 +94,7 @@ const LANGS = {
     story: 'Holašovice est mentionné dans les documents dès 1292 et son plan conserve l’organisation médiévale du village. Pourtant, l’aspect qui impressionne aujourd’hui les visiteurs s’est surtout formé au XIXe siècle. Entre 1840 et 1855 environ, les agriculteurs locaux transformèrent d’anciens bâtiments agricoles et des granges en bois en fermes maçonnées plus imposantes et richement décorées. Les façades reçurent de larges pignons à volutes, des ornements en stuc, des niches, des pilastres et des détails colorés inspirés de l’architecture urbaine et seigneuriale. Ainsi naquit le baroque paysan de Bohême du Sud : non pas une simple copie des palais aristocratiques, mais un langage architectural rural original grâce auquel les paysans devenus plus aisés affichaient leur statut et leur goût. Vingt-trois fermes historiques entourent la vaste place rectangulaire, avec la chapelle Saint-Jean-Népomucène, une forge, une croix et un petit étang. La valeur du lieu tient autant à la décoration des maisons qu’à la conservation de l’ensemble du village, de son parcellaire historique et de l’organisation des fermes autour de la place. Le 5 décembre 1998, Holašovice a été inscrit sur la Liste du patrimoine mondial de l’UNESCO. Le village n’est pourtant pas un musée à ciel ouvert : de nombreuses fermes restent habitées et la vie quotidienne se poursuit dans ce décor remarquable.',
     factLabel: 'Le saviez-vous ?',
     fact: 'Holašovice est inscrit au patrimoine mondial de l’UNESCO depuis le 5 décembre 1998, pour son architecture et son plan médiéval remarquablement préservé.',
-    imageAlt: 'Fermes historiques de style baroque paysan et étang du village de Holašovice',
+    imageAlt: 'Fermes historiques de style baroque paysan sur la place de Holašovice',
     back: 'Retour en Tchéquie'
   },
   it: {
@@ -109,7 +109,7 @@ const LANGS = {
     story: 'Holašovice è attestata nei documenti già nel 1292 e conserva ancora l’impianto medievale del villaggio. L’aspetto che oggi colpisce i visitatori, tuttavia, prese forma soprattutto nel XIX secolo. Tra il 1840 e il 1855 circa, i contadini locali trasformarono vecchi edifici agricoli e fienili in legno in grandi fattorie in muratura, curate nei dettagli. Le facciate furono arricchite da ampi frontoni a volute, decorazioni in stucco, nicchie, lesene e dettagli colorati ispirati all’architettura urbana e signorile. Nacque così il barocco popolare della Boemia meridionale: non una semplice imitazione dei palazzi aristocratici, ma un linguaggio architettonico rurale originale con cui i contadini più agiati esprimevano il proprio prestigio e gusto. Ventitré fattorie storiche circondano la grande piazza rettangolare, insieme alla cappella di San Giovanni Nepomuceno, a una fucina, a una croce e a un piccolo stagno. Il valore del luogo non risiede soltanto nelle decorazioni delle singole case, ma nella conservazione dell’intero insieme, compresa la trama storica dei lotti e il rapporto delle fattorie con la piazza. Il 5 dicembre 1998 Holašovice è entrata nella Lista del patrimonio mondiale dell’UNESCO. Non è però un museo all’aperto: molte fattorie sono ancora abitate e la vita quotidiana continua in questo scenario speciale.',
     factLabel: 'Lo sapevi?',
     fact: 'Holašovice fa parte del patrimonio mondiale UNESCO dal 5 dicembre 1998, grazie all’architettura e all’impianto medievale del villaggio eccezionalmente conservato.',
-    imageAlt: 'Fattorie storiche in stile barocco popolare e stagno del villaggio a Holašovice',
+    imageAlt: 'Fattorie storiche in stile barocco popolare sulla piazza di Holašovice',
     back: 'Torna in Cechia'
   },
   nl: {
@@ -124,7 +124,7 @@ const LANGS = {
     story: 'Holašovice wordt al in 1292 schriftelijk vermeld en het dorp heeft zijn middeleeuwse plattegrond behouden. Het uiterlijk dat bezoekers vandaag zo bijzonder vinden, ontstond echter vooral in de negentiende eeuw. Tussen ongeveer 1840 en 1855 lieten plaatselijke boeren oudere bedrijfsgebouwen en houten schuren verbouwen tot grotere, rijk versierde stenen boerderijen. De gevels kregen brede krulgevels, stucwerk, nissen, pilasters en kleurige details die waren geïnspireerd op stedelijke en adellijke architectuur. Zo ontstond de Zuid-Boheemse volksbarok: geen eenvoudige kopie van adellijke paleizen, maar een eigen landelijke bouwstijl waarmee welvarender boeren hun positie en smaak lieten zien. Rond het ruime rechthoekige dorpsplein staan 23 historische boerderijen, samen met de kapel van de heilige Johannes Nepomuk, een smederij, een kruis en een kleine vijver. De bijzondere waarde ligt niet alleen in de versiering van afzonderlijke huizen, maar ook in het bewaard gebleven geheel, met de historische perceelindeling en de samenhang tussen de boerderijen en het plein. Op 5 december 1998 werd Holašovice opgenomen op de Werelderfgoedlijst van UNESCO. Toch is het dorp geen openluchtmuseum: veel boerderijen zijn nog bewoond en het gewone dorpsleven gaat hier gewoon door.',
     factLabel: 'Wist je dat?',
     fact: 'Holašovice staat sinds 5 december 1998 op de UNESCO-Werelderfgoedlijst. Zowel de architectuur als de uitzonderlijk goed bewaarde middeleeuwse dorpsplattegrond werden erkend.',
-    imageAlt: 'Historische boerderijen in volksbarokstijl en de dorpsvijver in Holašovice',
+    imageAlt: 'Historische boerderijen in volksbarokstijl aan het dorpsplein van Holašovice',
     back: 'Terug naar Tsjechië'
   }
 }
@@ -180,7 +180,7 @@ export async function onRequestGet({ params }) {
 <section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span><a href="/${lang}${region.route}">${escapeHtml(REGION[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">Holašovice</span></nav>
 <div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Holašovice</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
 </section>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1888" height="1080" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="960" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 </main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia">${escapeHtml(t.back)} ↗</a></footer>
