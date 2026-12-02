@@ -1,4 +1,4 @@
-import { westBohemiaBreadcrumb, westBohemiaRelated, westBohemiaBreadcrumbSchema } from '../../../../_lib/west-bohemia-navigation.js'
+import { westBohemiaBreadcrumb, westBohemiaRelated, westBohemiaBreadcrumbSchema } from '../../../_lib/west-bohemia-navigation.js'
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/marianske-lazne'
 const CENTER = { lat: '49.9775', lon: '12.7000', zoom: '16' }
