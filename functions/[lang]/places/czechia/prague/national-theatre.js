@@ -24,7 +24,7 @@ const LANGS = {
     ],
     fact:'Národní divadlo bylo poprvé otevřeno 11. června 1881, požár přišel 12. srpna téhož roku a obnovená budova se otevřela 18. listopadu 1883.',
     discover:'Objevujte další pražské památky', intro:'Národní divadlo stojí na hranici historických pražských čtvrtí. Odtud můžete pokračovat k nejznámějším místům na obou březích Vltavy.',
-    related:[['Pražský hrad','Královské sídlo nad Vltavou','/places/czechia/prague/castle'],['Staré Město','Orloj, náměstí a středověké uličky','/places/czechia/prague/old-town'],['Rudolfinum','Další významná stavba spojená se Zítkem','/places/czechia/prague/rudolfinum'],['Vyšehrad','Legendární místo českých dějin','/places/czechia/prague/vysehrad']]
+    related:[['Pražský hrad','Královské sídlo nad Vltavou','/places/czechia/prague/castle'],['Staré Město','Orloj, náměstí a středověké uličky','/places/czechia/prague/old-town']]]
   },
   de: {
     locale:'de_DE', title:'Nationaltheater Prag – Josef Zítek, Brand und Wiederaufbau | Europe Explorer',
@@ -48,7 +48,7 @@ const LANGS = {
     ],
     fact:'Das Nationaltheater wurde am 11. Juni 1881 eröffnet, brannte am 12. August desselben Jahres und öffnete am 18. November 1883 erneut.',
     discover:'Entdecken Sie weitere Prager Sehenswürdigkeiten', intro:'Das Nationaltheater liegt zwischen den historischen Prager Stadtteilen. Von hier aus führen Wege zu bekannten Orten an beiden Ufern der Moldau.',
-    related:[['Prager Burg','Königlicher Sitz über der Moldau','/places/czechia/prague/castle'],['Prager Altstadt','Astronomische Uhr und mittelalterliche Gassen','/places/czechia/prague/old-town'],['Rudolfinum','Ein weiteres bedeutendes Werk mit Zíteks Beteiligung','/places/czechia/prague/rudolfinum'],['Vyšehrad','Ein sagenumwobener Ort der tschechischen Geschichte','/places/czechia/prague/vysehrad']]
+    related:[['Prager Burg','Königlicher Sitz über der Moldau','/places/czechia/prague/castle'],['Prager Altstadt','Astronomische Uhr und mittelalterliche Gassen','/places/czechia/prague/old-town']]]
   },
   en: {
     locale:'en_US', title:'Prague National Theatre – Josef Zítek, the fire and a remarkable revival | Europe Explorer',
@@ -72,7 +72,7 @@ const LANGS = {
     ],
     fact:'The National Theatre first opened on 11 June 1881, was devastated by fire on 12 August, and reopened on 18 November 1883.',
     discover:'Discover more Prague landmarks', intro:'The National Theatre stands between Prague’s historic districts. From here, explore celebrated places on both banks of the Vltava.',
-    related:[['Prague Castle','The historic seat above the Vltava','/places/czechia/prague/castle'],['Prague Old Town','The Astronomical Clock and medieval streets','/places/czechia/prague/old-town'],['Rudolfinum','Another landmark connected with Zítek','/places/czechia/prague/rudolfinum'],['Vyšehrad','A legendary place in Czech history','/places/czechia/prague/vysehrad']]
+    related:[['Prague Castle','The historic seat above the Vltava','/places/czechia/prague/castle'],['Prague Old Town','The Astronomical Clock and medieval streets','/places/czechia/prague/old-town']]]
   },
   es: {
     locale:'es_ES', title:'Teatro Nacional de Praga – Josef Zítek, el incendio y la reconstrucción | Europe Explorer',
@@ -96,7 +96,7 @@ const LANGS = {
     ],
     fact:'El Teatro Nacional abrió el 11 de junio de 1881, sufrió un incendio el 12 de agosto y volvió a abrir el 18 de noviembre de 1883.',
     discover:'Descubre otros monumentos de Praga', intro:'El Teatro Nacional se encuentra entre los barrios históricos de Praga. Desde aquí puedes continuar hacia lugares emblemáticos de ambas orillas del Moldava.',
-    related:[['Castillo de Praga','La histórica residencia sobre el Moldava','/places/czechia/prague/castle'],['Ciudad Vieja de Praga','El reloj astronómico y las calles medievales','/places/czechia/prague/old-town'],['Rudolfinum','Otro edificio relacionado con Zítek','/places/czechia/prague/rudolfinum'],['Vyšehrad','Un lugar legendario de la historia checa','/places/czechia/prague/vysehrad']]
+    related:[['Castillo de Praga','La histórica residencia sobre el Moldava','/places/czechia/prague/castle'],['Ciudad Vieja de Praga','El reloj astronómico y las calles medievales','/places/czechia/prague/old-town']]]
   },
   fr: {
     locale:'fr_FR', title:'Théâtre national de Prague – Josef Zítek, l’incendie et la renaissance | Europe Explorer',
@@ -120,7 +120,7 @@ const LANGS = {
     ],
     fact:'Le Théâtre national ouvrit le 11 juin 1881, fut ravagé par un incendie le 12 août et rouvrit le 18 novembre 1883.',
     discover:'Découvrez d’autres monuments de Prague', intro:'Le Théâtre national se trouve entre les quartiers historiques de Prague. De là, partez à la découverte des deux rives de la Vltava.',
-    related:[['Château de Prague','La résidence historique au-dessus de la Vltava','/places/czechia/prague/castle'],['Vieille Ville de Prague','L’horloge astronomique et les ruelles médiévales','/places/czechia/prague/old-town'],['Rudolfinum','Un autre édifice lié à Zítek','/places/czechia/prague/rudolfinum'],['Vyšehrad','Un lieu légendaire de l’histoire tchèque','/places/czechia/prague/vysehrad']]
+    related:[['Château de Prague','La résidence historique au-dessus de la Vltava','/places/czechia/prague/castle'],['Vieille Ville de Prague','L’horloge astronomique et les ruelles médiévales','/places/czechia/prague/old-town']]]
   },
   it: {
     locale:'it_IT', title:'Teatro Nazionale di Praga – Josef Zítek, l’incendio e la rinascita | Europe Explorer',
@@ -144,7 +144,7 @@ const LANGS = {
     ],
     fact:'Il Teatro Nazionale aprì l’11 giugno 1881, fu devastato da un incendio il 12 agosto e riaprì il 18 novembre 1883.',
     discover:'Scopri altri monumenti di Praga', intro:'Il Teatro Nazionale si trova tra i quartieri storici di Praga. Da qui puoi proseguire alla scoperta di entrambe le rive della Moldava.',
-    related:[['Castello di Praga','La residenza storica sopra la Moldava','/places/czechia/prague/castle'],['Città Vecchia di Praga','Orologio astronomico e vicoli medievali','/places/czechia/prague/old-town'],['Rudolfinum','Un altro edificio legato a Zítek','/places/czechia/prague/rudolfinum'],['Vyšehrad','Un luogo leggendario della storia ceca','/places/czechia/prague/vysehrad']]
+    related:[['Castello di Praga','La residenza storica sopra la Moldava','/places/czechia/prague/castle'],['Città Vecchia di Praga','Orologio astronomico e vicoli medievali','/places/czechia/prague/old-town']]]
   },
   nl: {
     locale:'nl_NL', title:'Nationaal Theater Praag – Josef Zítek, de brand en de wederopbouw | Europe Explorer',
@@ -168,7 +168,7 @@ const LANGS = {
     ],
     fact:'Het Nationaal Theater opende op 11 juni 1881, werd op 12 augustus door brand verwoest en heropende op 18 november 1883.',
     discover:'Ontdek meer bezienswaardigheden in Praag', intro:'Het Nationaal Theater ligt tussen de historische wijken van Praag. Vanaf hier ontdek je bijzondere plekken aan beide oevers van de Moldau.',
-    related:[['Praagse Burcht','Historische residentie boven de Moldau','/places/czechia/prague/castle'],['Oude Stad van Praag','Astronomische klok en middeleeuwse straatjes','/places/czechia/prague/old-town'],['Rudolfinum','Een ander belangrijk gebouw met Zíteks bijdrage','/places/czechia/prague/rudolfinum'],['Vyšehrad','Een legendarische plek uit de Tsjechische geschiedenis','/places/czechia/prague/vysehrad']]
+    related:[['Praagse Burcht','Historische residentie boven de Moldau','/places/czechia/prague/castle'],['Oude Stad van Praag','Astronomische klok en middeleeuwse straatjes','/places/czechia/prague/old-town']]]
   }
 }
 const SUPPORTED = Object.keys(LANGS)
