@@ -4,6 +4,7 @@ import { destinationRelated } from '../../../_lib/destination-related.js'
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/strakonice'
 const NAME = 'Strakonice'
+// The map and registry focus on the castle at the confluence of the Otava and Volyňka.
 const CENTER = { lat: '49.25816', lon: '13.90104', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
