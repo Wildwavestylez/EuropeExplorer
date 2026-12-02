@@ -40,3 +40,18 @@ test('Prague Castle page uses the shared Prague navigation helpers', () => {
   assert.match(source, /pragueBreadcrumbSchema\(lang\)/)
   assert.match(source, /pragueRelated\(lang, 'cz-prague-castle'\)/)
 })
+
+
+test('Wenceslas Square page uses shared Prague navigation and generated nearest destinations', () => {
+  const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/prague/wenceslas-square.js', import.meta.url), 'utf8')
+  assert.match(source, /pragueBreadcrumb\\(lang\\)/)
+  assert.match(source, /pragueBreadcrumbSchema\\(lang\\)/)
+  assert.match(source, /pragueRelated\\(lang, 'cz-prague-wenceslas-square'\\)/)
+  for (const locale of locales) {
+    const generated = relationsData.relations?.['cz-prague-wenceslas-square']?.[locale] ?? []
+    const html = pragueRelated(locale, 'cz-prague-wenceslas-square')
+    assert.equal(generated.length, 8)
+    assert.equal((html.match(/class="related-card"/g) || []).length, 8)
+    assert.ok(html.includes('/places/czechia/prague/old-town-square'))
+  }
+})
