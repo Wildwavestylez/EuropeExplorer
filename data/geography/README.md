@@ -110,8 +110,6 @@ A source file or successful build does not prove production deployment. Only gen
 - Public rendering must use the generated output, not a manually maintained list or preview artifact.
 - Page requests must not calculate distances or query the registry to discover neighbours.
 
-The executable configuration and generator may still contain legacy pilot/radius behavior until the implementation migration is completed. Keep this status note accurate and update it only after the actual code, tests, generated files, and rendering have been verified.
-
 ## Regional hub registry
 
 Regional landing pages have a separate source registry:
