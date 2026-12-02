@@ -41,39 +41,68 @@ The registry has no fixed destination count, country count, or fixed tier ceilin
 
 Publication state is independent of significance tier. Changing a tier must not unpublish a page. Pausing or archiving a record must not silently delete its page, change its URL, or remove it from the sitemap.
 
-## Important implementation boundary
+## Relationship generator and approved network model
 
-This commit establishes the registry data foundation. It does not yet connect the registry to production page rendering, generate `relations.json`, change existing landing pages, alter sitemap generation, or deploy a release controller. Those are subsequent implementation steps and must be tested separately. The current landing-page routes and map application remain unchanged.
+The deterministic Node.js generator lives at `scripts/geography/generate-relations.mjs`. Generated relationship output is consumed by destination-page rendering and must never be edited by hand.
 
+### Approved product rule
 
-## Relationship generator
+The approved target behavior for the Europe Explorer destination network is:
 
-The deterministic Node.js generator lives at `scripts/geography/generate-relations.mjs`.
+- Every individual landing page is one destination with its own representative coordinates. A major city may therefore have several pages for its major landmarks and districts.
+- Each eligible destination receives the **eight nearest other eligible destinations in the entire registry**.
+- There is no maximum distance and no 250 km radius.
+- Country and regional borders do not restrict candidate selection.
+- Ranking uses only exact Haversine distance. Self-links and duplicate targets are excluded; equal distances use stable destination ID as a deterministic tie-break.
+- If fewer than eight eligible destinations exist, include all available ones. If at least eight exist, include exactly eight.
+- Parent-child relationships, destination type, significance tiers, manual includes/excludes, pinned order, and editorial relevance must not influence the eight-place selection.
+- A relevant registry or coordinate change triggers a complete regeneration for all eligible source destinations. A new closer destination can enter existing lists and displace the previous eighth-place destination.
+- As local coverage grows, nearby destinations naturally replace distant cities. This is expected behavior, not a manual editorial change.
+- Locale-specific output may include only destinations with a real published route in the same locale.
+- Public page requests read precomputed output; they never calculate distances or discover neighbours.
 
-- `npm run test:geography` runs the focused unit tests.
-- `npm run geography:generate` writes production `relations.json`; only active records with `publication_status: "published"` and `deployment_verified: true` are eligible.
-- `npm run geography:preview` is run manually when destination data or editorial overrides change. It writes `relations.preview.json` and additionally allows `source_implemented` records so relationships can be inspected before production verification. Preview output is explicitly marked and must never be wired into public rendering.
-- `npm run geography:pilot` is a narrowly scoped exception for an explicitly selected pilot group while destination pages are being verified. The CLI accepts one or more comma-separated source IDs, for example `node scripts/geography/generate-relations.mjs --pilot=cz-plzen,cz-cheb,cz-marianske-lazne,cz-karlovy-vary`. It writes only those selected source destinations to the production-consumed `relations.json`, using source-implemented destination pages. Do not treat this mode as the normal production generation path. After the pilot destinations are independently verified, mark their registry publication states accurately and switch to `npm run geography:generate`.
-- `npm run geography:generate` is also an explicit manual content operation. Commit the generated production `relations.json` with the registry/override change. Routine deployments and page requests do not regenerate relationships.
+Large cities may have multiple independent destination pages. Four or five major places is a useful editorial starting point, not a hard city-level cap. Existing groups such as Rome may retain six pages when each has a distinct editorial purpose. The eight-link rule applies to each page's outgoing list, not to the number of pages in a city.
 
-The first editable operating defaults are a 250 km radius and at most 8 links per page. These are pilot parameters, not fixed limits or Google guidance. The list is intentionally straightforward: select up to 8 eligible destinations and sort them from nearest to farthest by exact Haversine distance. Displayed distances are rounded to whole kilometres using standard rounding. Parent-child relationships and manual `include` entries may add relevant candidates beyond the radius, but do not change the nearest-first order. Manual `exclude` always wins. All relationships are locale-aware, self-links are excluded, and generation is a separate build/content operation; page requests never calculate distances or discover neighbours.
+The eight-nearest graph offers natural stepping stones across Europe, but nearest-neighbour selection alone does not mathematically guarantee that every node is reachable from every other node. Do not add a distant ninth link to force connectivity; report disconnected components as a separate network-coverage/navigation issue.
 
-Manual override format (optional `include` and `exclude` only):
+### Current implementation status — must be reconciled
 
-```json
-{
-  "version": 1,
-  "destinations": {
-    "cz-plzen": {
-      "include": ["cz-karlovy-vary"],
-      "exclude": ["cz-ostrava"]
-    }
-  }
-}
-```
+The repository's earlier implementation was a staged pilot: a 250 km radius, manual overrides, separate preview/pilot modes, and a generated output containing only selected pilot source pages. Those mechanics do **not** match the approved target rule above.
 
-The generator validates override IDs and fails closed if radius or link limits are not configured. It does not modify page functions, map data, sitemap, or runtime behavior.
+Until the generator, configuration, tests, generated output, and public page rendering have all been updated and verified, do not claim that the approved eight-nearest global behavior is already active. The documentation records the approved product rule; the code and generated data must be brought into alignment in a separate implementation change.
 
+### Adding a destination
+
+1. Assign a permanent unique `id` (country prefix plus stable slug is the current convention).
+2. Add the canonical name, ISO 3166-1 alpha-2 country code, destination type, and verified representative coordinates.
+3. Add the canonical route and source file when a page implementation exists.
+4. Set `record_status` and `publication_status` accurately. Do not mark a page `published` until its production URL has been verified.
+5. Add `parent_id` only when the parent record already exists. This is hierarchy metadata, not a ranking boost.
+6. Set only the languages that are actually implemented and published for the destination.
+7. Validate the JSON against `registry.schema.json`; check duplicate IDs/routes and likely duplicate places.
+8. Regenerate the complete network and inspect both the new page's list and the changed lists of existing pages.
+
+The registry has no fixed destination count, country count, or fixed tier ceiling. Adding a record must remain a data operation; it must not require changing generator source code.
+
+### Lifecycle and eligibility
+
+- `candidate`: optional planning record; not eligible for public links.
+- `active`: available for relationship generation once its public route and publication state qualify.
+- `paused`: temporarily excluded from new automatic relationships.
+- `archived`: retained for history and excluded from active relationship generation.
+
+A source file or successful build does not prove production deployment. Only genuinely published routes may appear as public clickable destinations. Publication state is independent of significance tier.
+
+### Runtime and validation
+
+- `npm run test:geography` runs the focused geographic-network unit tests.
+- The full relationship generation must run after relevant registry or coordinate changes and before the generated output is committed/deployed.
+- Tests must cover Haversine distance, global nearest-eight selection without a radius, cross-border candidates, locale filtering, self/duplicate exclusion, deterministic tie-breaking, full-network regeneration, and displacement of a former eighth-place destination when a closer one is added.
+- Tests must also cover multi-page cities: pages in the same city are separate candidates at their own coordinates, and parent-child metadata does not alter ranking.
+- Public rendering must use the generated output, not a manually maintained list or preview artifact.
+- Page requests must not calculate distances or query the registry to discover neighbours.
+
+The executable configuration and generator may still contain legacy pilot/radius behavior until the implementation migration is completed. Keep this status note accurate and update it only after the actual code, tests, generated files, and rendering have been verified.
 
 ## Regional hub registry
 
