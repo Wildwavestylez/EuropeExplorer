@@ -330,13 +330,7 @@ The network is generated before page delivery and stored as version-controlled p
 
 Each landing page represents one destination with its own verified representative coordinates. A large city may therefore have several distinct destination records and pages for its most important places.
 
-For example, Paris may have separate pages for:
-- Paris city centre;
-- the Eiffel Tower;
-- the Louvre;
-- Sacré-Cœur.
-
-These are four independent destinations in the network. The same principle applies to other major cities. A city does not need to be represented by only one page, and creating a landmark page must not be collapsed into the parent city's coordinates.
+A major city may have separate pages for its central area and for distinct, significant landmarks or districts. Each such page is an independent destination in the network. The same principle applies across all countries and cities: a city does not need to be represented by only one page, and creating a landmark page must not be collapsed into the parent city's coordinates.
 
 Use the coordinates of the actual subject represented by each page. Do not substitute the city-centre coordinates for a landmark, or the map viewport centre for the destination's representative point. Parent/administrative relationships may be stored for breadcrumbs and editorial context, but they do not influence geographic ranking.
 
@@ -361,11 +355,11 @@ Display distances may be rounded to whole kilometres using standard mathematical
 
 The network must adapt automatically as new destination pages are added.
 
-Example: during an early Paris rollout, four Paris pages may each show the other three Paris pages plus the five nearest eligible destinations elsewhere in Europe. The remaining places may initially include London, Luxembourg, Brussels, Amsterdam, or other destinations, depending entirely on the real coordinates and current registry.
+During an early rollout in any area, a destination page may show other nearby pages plus more distant eligible destinations elsewhere in Europe because the registry is still sparse.
 
-When a closer destination such as Reims Cathedral is added and becomes eligible, the generator recalculates the entire network. Reims enters the nearest-eight list wherever it qualifies and displaces the previous eighth-place candidate. It may therefore disappear from a more distant page's list, while remaining on pages for which it is still among the eight nearest.
+When a closer destination is added and becomes eligible, the generator recalculates the entire network. The new destination enters every nearest-eight list where it qualifies and displaces the previous eighth-place candidate. It may disappear from a more distant page's list while remaining on pages for which it is still among the eight nearest.
 
-As more destinations are added around Paris, the lists naturally become more local. Nearby towns, landmarks, and cultural destinations progressively replace distant major cities. The same process applies throughout Europe: early broad links are temporary consequences of sparse coverage, not permanent editorial choices.
+As coverage grows around a destination, its list naturally becomes more local. Nearby towns, landmarks, and cultural destinations progressively replace distant major cities. Early broad links are temporary consequences of sparse coverage, not permanent editorial choices.
 
 Every registry change that affects eligible destinations or their coordinates must trigger a full deterministic regeneration. Recompute relationships for **all** eligible source destinations, not only the newly added page. Commit the regenerated output together with the registry change so that existing pages receive the updated lists.
 
