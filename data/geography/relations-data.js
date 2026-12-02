@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 29,
+  "destination_count": 30,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -495,6 +495,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -533,14 +541,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 124
         }
       ],
       "de": [
@@ -559,6 +559,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 22
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klattau",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
         },
         {
           "id": "cz-trebic",
@@ -599,14 +607,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 124
         }
       ],
       "en": [
@@ -625,6 +625,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 22
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
         },
         {
           "id": "cz-trebic",
@@ -665,14 +673,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 124
         }
       ],
       "es": [
@@ -691,6 +691,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 22
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
         },
         {
           "id": "cz-trebic",
@@ -731,14 +739,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 124
         }
       ],
       "fr": [
@@ -757,6 +757,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 22
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
         },
         {
           "id": "cz-trebic",
@@ -797,14 +805,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 124
         }
       ],
       "it": [
@@ -823,6 +823,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 22
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
         },
         {
           "id": "cz-trebic",
@@ -863,14 +871,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 124
         }
       ],
       "nl": [
@@ -889,6 +889,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 22
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
         },
         {
           "id": "cz-trebic",
@@ -928,14 +936,6 @@ export default {
           "route": "/places/czechia/domazlice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 124
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
           "distance_km": 124
         }
       ]
@@ -959,6 +959,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 99
+        },
+        {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
@@ -997,14 +1005,6 @@ export default {
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 142
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 142
         }
       ],
       "de": [
@@ -1023,6 +1023,14 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 28
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klattau",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 99
         },
         {
           "id": "cz-domazlice",
@@ -1063,14 +1071,6 @@ export default {
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 142
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 142
         }
       ],
       "en": [
@@ -1089,6 +1089,14 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 28
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 99
         },
         {
           "id": "cz-domazlice",
@@ -1129,14 +1137,6 @@ export default {
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 142
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 142
         }
       ],
       "es": [
@@ -1155,6 +1155,14 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 28
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 99
         },
         {
           "id": "cz-domazlice",
@@ -1195,14 +1203,6 @@ export default {
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 142
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 142
         }
       ],
       "fr": [
@@ -1221,6 +1221,14 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 28
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 99
         },
         {
           "id": "cz-domazlice",
@@ -1261,14 +1269,6 @@ export default {
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 142
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 142
         }
       ],
       "it": [
@@ -1287,6 +1287,14 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 28
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 99
         },
         {
           "id": "cz-domazlice",
@@ -1327,14 +1335,6 @@ export default {
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 142
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 142
         }
       ],
       "nl": [
@@ -1353,6 +1353,14 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 28
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 99
         },
         {
           "id": "cz-domazlice",
@@ -1392,14 +1400,6 @@ export default {
           "route": "/places/czechia/prague/old-town",
           "country_code": "CZ",
           "type": "historic_area",
-          "distance_km": 142
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 142
         }
       ]
@@ -1439,6 +1439,14 @@ export default {
           "distance_km": 82
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 101
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1460,14 +1468,6 @@ export default {
           "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 146
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
           "distance_km": 146
         }
       ],
@@ -1505,6 +1505,14 @@ export default {
           "distance_km": 82
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klattau",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 101
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1526,14 +1534,6 @@ export default {
           "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 146
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
           "distance_km": 146
         }
       ],
@@ -1571,6 +1571,14 @@ export default {
           "distance_km": 82
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 101
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1592,14 +1600,6 @@ export default {
           "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 146
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
           "distance_km": 146
         }
       ],
@@ -1637,6 +1637,14 @@ export default {
           "distance_km": 82
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 101
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1658,14 +1666,6 @@ export default {
           "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 146
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
           "distance_km": 146
         }
       ],
@@ -1703,6 +1703,14 @@ export default {
           "distance_km": 82
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 101
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1724,14 +1732,6 @@ export default {
           "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 146
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
           "distance_km": 146
         }
       ],
@@ -1769,6 +1769,14 @@ export default {
           "distance_km": 82
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 101
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1790,14 +1798,6 @@ export default {
           "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 146
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
           "distance_km": 146
         }
       ],
@@ -1835,6 +1835,14 @@ export default {
           "distance_km": 82
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 101
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1857,14 +1865,470 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 146
+        }
+      ]
+    },
+    "cz-domazlice": {
+      "cs": [
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
         },
         {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
           "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 146
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 118
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 123
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 124
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-klatovy",
+          "name": "Klattau",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 118
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 123
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 124
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 118
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 123
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 124
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 118
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 123
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 124
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 118
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 123
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 124
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 118
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 123
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 124
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 118
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 123
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 124
         }
       ]
     },
@@ -1885,6 +2349,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 28
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 91
         },
         {
           "id": "cz-trebic",
@@ -1925,14 +2397,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 116
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "de": [
@@ -1951,6 +2415,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 28
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klattau",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 91
         },
         {
           "id": "cz-trebic",
@@ -1991,14 +2463,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 116
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "en": [
@@ -2017,6 +2481,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 28
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 91
         },
         {
           "id": "cz-trebic",
@@ -2057,14 +2529,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 116
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "es": [
@@ -2083,6 +2547,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 28
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 91
         },
         {
           "id": "cz-trebic",
@@ -2123,14 +2595,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 116
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "fr": [
@@ -2149,6 +2613,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 28
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 91
         },
         {
           "id": "cz-trebic",
@@ -2189,14 +2661,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 116
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "it": [
@@ -2215,6 +2679,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 28
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 91
         },
         {
           "id": "cz-trebic",
@@ -2255,14 +2727,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 116
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "nl": [
@@ -2281,6 +2745,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 28
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 91
         },
         {
           "id": "cz-trebic",
@@ -2320,14 +2792,6 @@ export default {
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 116
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
           "distance_km": 116
         }
       ]
@@ -2375,6 +2839,14 @@ export default {
           "distance_km": 95
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
@@ -2389,14 +2861,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 110
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 111
         }
       ],
       "de": [
@@ -2441,6 +2905,14 @@ export default {
           "distance_km": 95
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klattau",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
@@ -2455,14 +2927,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 110
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 111
         }
       ],
       "en": [
@@ -2507,6 +2971,14 @@ export default {
           "distance_km": 95
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
@@ -2521,14 +2993,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 110
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 111
         }
       ],
       "es": [
@@ -2573,6 +3037,14 @@ export default {
           "distance_km": 95
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
@@ -2587,14 +3059,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 110
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 111
         }
       ],
       "fr": [
@@ -2639,6 +3103,14 @@ export default {
           "distance_km": 95
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
@@ -2653,14 +3125,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 110
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 111
         }
       ],
       "it": [
@@ -2705,6 +3169,14 @@ export default {
           "distance_km": 95
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
@@ -2719,14 +3191,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 110
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 111
         }
       ],
       "nl": [
@@ -2771,6 +3235,14 @@ export default {
           "distance_km": 95
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
@@ -2785,14 +3257,470 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 110
+        }
+      ]
+    },
+    "cz-klatovy": {
+      "cs": [
+        {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
         },
         {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
           "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 111
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 91
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 99
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 101
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-domazlice",
+          "name": "Taus",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 91
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 99
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 101
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 91
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 99
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 101
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 91
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 99
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 101
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 91
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 99
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 101
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 91
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 99
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 101
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 91
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 99
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 101
         }
       ]
     },
@@ -3295,6 +4223,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -3316,14 +4252,6 @@ export default {
           "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
           "distance_km": 123
         }
       ],
@@ -3361,6 +4289,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klattau",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -3382,14 +4318,6 @@ export default {
           "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
           "distance_km": 123
         }
       ],
@@ -3427,6 +4355,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -3448,14 +4384,6 @@ export default {
           "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
           "distance_km": 123
         }
       ],
@@ -3493,6 +4421,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -3514,14 +4450,6 @@ export default {
           "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
           "distance_km": 123
         }
       ],
@@ -3559,6 +4487,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -3580,14 +4516,6 @@ export default {
           "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
           "distance_km": 123
         }
       ],
@@ -3625,6 +4553,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -3646,14 +4582,6 @@ export default {
           "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
           "distance_km": 123
         }
       ],
@@ -3691,6 +4619,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -3712,14 +4648,6 @@ export default {
           "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
           "distance_km": 123
         }
       ]
@@ -4191,6 +5119,14 @@ export default {
     "cz-plzen": {
       "cs": [
         {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
@@ -4245,17 +5181,17 @@ export default {
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 84
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 109
         }
       ],
       "de": [
+        {
+          "id": "cz-klatovy",
+          "name": "Klattau",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
         {
           "id": "cz-domazlice",
           "name": "Taus",
@@ -4311,17 +5247,17 @@ export default {
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 84
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 109
         }
       ],
       "en": [
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
         {
           "id": "cz-domazlice",
           "name": "Domažlice",
@@ -4377,17 +5313,17 @@ export default {
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 84
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 109
         }
       ],
       "es": [
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
         {
           "id": "cz-domazlice",
           "name": "Domažlice",
@@ -4443,17 +5379,17 @@ export default {
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 84
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 109
         }
       ],
       "fr": [
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
         {
           "id": "cz-domazlice",
           "name": "Domažlice",
@@ -4509,17 +5445,17 @@ export default {
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 84
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 109
         }
       ],
       "it": [
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
         {
           "id": "cz-domazlice",
           "name": "Domažlice",
@@ -4575,17 +5511,17 @@ export default {
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 84
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 109
         }
       ],
       "nl": [
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
         {
           "id": "cz-domazlice",
           "name": "Domažlice",
@@ -4641,6 +5577,66 @@ export default {
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 84
+        }
+      ]
+    },
+    "cz-prague-castle": {
+      "cs": [
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Národní divadlo",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 83
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 109
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
         },
         {
           "id": "cz-hluboka-nad-vltavou",
@@ -4648,7 +5644,1795 @@ export default {
           "route": "/places/czechia/hluboka-nad-vltavou",
           "country_code": "CZ",
           "type": "landmark",
+          "distance_km": 116
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaltheater Prag",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 83
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
           "distance_km": 109
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klattau",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 116
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "National Theatre",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 83
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 109
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 116
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nacional",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 83
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 109
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 116
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Théâtre national",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 83
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 109
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 116
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nazionale",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 83
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 109
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 116
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaal Theater",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 83
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 109
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 116
+        }
+      ]
+    },
+    "cz-prague-national-theatre": {
+      "cs": [
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 83
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 110
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 115
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 83
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 110
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klattau",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 115
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 83
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 110
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 115
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 83
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 110
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 115
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 83
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 110
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 115
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 83
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 110
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 115
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 83
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 110
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 115
+        }
+      ]
+    },
+    "cz-prague-old-town": {
+      "cs": [
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Národní divadlo",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 112
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 115
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaltheater Prag",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klattau",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 112
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 115
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "National Theatre",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 112
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 115
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nacional",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 112
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 115
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Théâtre national",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 112
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 115
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nazionale",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 112
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 115
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaal Theater",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 1
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 112
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 115
+        }
+      ]
+    },
+    "cz-spilberk": {
+      "cs": [
+        {
+          "id": "cz-brno",
+          "name": "Brno",
+          "route": "/places/czechia/brno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 0
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "sk-bratislava",
+          "name": "Bratislava",
+          "route": "/places/slovakia/bratislava",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 123
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 127
+        },
+        {
+          "id": "cz-ostrava",
+          "name": "Ostrava",
+          "route": "/places/czechia/ostrava",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 141
+        },
+        {
+          "id": "sk-bojnice-prievidza",
+          "name": "Bojnice a Prievidza",
+          "route": "/places/slovakia/bojnice-prievidza",
+          "country_code": "SK",
+          "type": "destination_cluster",
+          "distance_km": 153
+        },
+        {
+          "id": "sk-zilina",
+          "name": "Žilina",
+          "route": "/places/slovakia/zilina",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 155
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 157
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-brno",
+          "name": "Brno",
+          "route": "/places/czechia/brno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 0
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "sk-bratislava",
+          "name": "Bratislava",
+          "route": "/places/slovakia/bratislava",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 123
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 127
+        },
+        {
+          "id": "cz-ostrava",
+          "name": "Ostrava",
+          "route": "/places/czechia/ostrava",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 141
+        },
+        {
+          "id": "sk-bojnice-prievidza",
+          "name": "Bojnice a Prievidza",
+          "route": "/places/slovakia/bojnice-prievidza",
+          "country_code": "SK",
+          "type": "destination_cluster",
+          "distance_km": 153
+        },
+        {
+          "id": "sk-zilina",
+          "name": "Žilina",
+          "route": "/places/slovakia/zilina",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 155
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 157
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-brno",
+          "name": "Brno",
+          "route": "/places/czechia/brno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 0
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "sk-bratislava",
+          "name": "Bratislava",
+          "route": "/places/slovakia/bratislava",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 123
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 127
+        },
+        {
+          "id": "cz-ostrava",
+          "name": "Ostrava",
+          "route": "/places/czechia/ostrava",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 141
+        },
+        {
+          "id": "sk-bojnice-prievidza",
+          "name": "Bojnice a Prievidza",
+          "route": "/places/slovakia/bojnice-prievidza",
+          "country_code": "SK",
+          "type": "destination_cluster",
+          "distance_km": 153
+        },
+        {
+          "id": "sk-zilina",
+          "name": "Žilina",
+          "route": "/places/slovakia/zilina",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 155
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 157
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-brno",
+          "name": "Brno",
+          "route": "/places/czechia/brno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 0
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "sk-bratislava",
+          "name": "Bratislava",
+          "route": "/places/slovakia/bratislava",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 123
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 127
+        },
+        {
+          "id": "cz-ostrava",
+          "name": "Ostrava",
+          "route": "/places/czechia/ostrava",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 141
+        },
+        {
+          "id": "sk-bojnice-prievidza",
+          "name": "Bojnice a Prievidza",
+          "route": "/places/slovakia/bojnice-prievidza",
+          "country_code": "SK",
+          "type": "destination_cluster",
+          "distance_km": 153
+        },
+        {
+          "id": "sk-zilina",
+          "name": "Žilina",
+          "route": "/places/slovakia/zilina",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 155
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 157
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-brno",
+          "name": "Brno",
+          "route": "/places/czechia/brno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 0
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "sk-bratislava",
+          "name": "Bratislava",
+          "route": "/places/slovakia/bratislava",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 123
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 127
+        },
+        {
+          "id": "cz-ostrava",
+          "name": "Ostrava",
+          "route": "/places/czechia/ostrava",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 141
+        },
+        {
+          "id": "sk-bojnice-prievidza",
+          "name": "Bojnice a Prievidza",
+          "route": "/places/slovakia/bojnice-prievidza",
+          "country_code": "SK",
+          "type": "destination_cluster",
+          "distance_km": 153
+        },
+        {
+          "id": "sk-zilina",
+          "name": "Žilina",
+          "route": "/places/slovakia/zilina",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 155
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 157
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-brno",
+          "name": "Brno",
+          "route": "/places/czechia/brno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 0
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "sk-bratislava",
+          "name": "Bratislava",
+          "route": "/places/slovakia/bratislava",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 123
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 127
+        },
+        {
+          "id": "cz-ostrava",
+          "name": "Ostrava",
+          "route": "/places/czechia/ostrava",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 141
+        },
+        {
+          "id": "sk-bojnice-prievidza",
+          "name": "Bojnice a Prievidza",
+          "route": "/places/slovakia/bojnice-prievidza",
+          "country_code": "SK",
+          "type": "destination_cluster",
+          "distance_km": 153
+        },
+        {
+          "id": "sk-zilina",
+          "name": "Žilina",
+          "route": "/places/slovakia/zilina",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 155
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 157
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-brno",
+          "name": "Brno",
+          "route": "/places/czechia/brno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 0
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "sk-bratislava",
+          "name": "Bratislava",
+          "route": "/places/slovakia/bratislava",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 123
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 127
+        },
+        {
+          "id": "cz-ostrava",
+          "name": "Ostrava",
+          "route": "/places/czechia/ostrava",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 141
+        },
+        {
+          "id": "sk-bojnice-prievidza",
+          "name": "Bojnice a Prievidza",
+          "route": "/places/slovakia/bojnice-prievidza",
+          "country_code": "SK",
+          "type": "destination_cluster",
+          "distance_km": 153
+        },
+        {
+          "id": "sk-zilina",
+          "name": "Žilina",
+          "route": "/places/slovakia/zilina",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 155
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 157
         }
       ]
     },
@@ -5577,1398 +8361,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        }
-      ]
-    },
-    "cz-prague-castle": {
-      "cs": [
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 68
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 109
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
-        }
-      ],
-      "de": [
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 68
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 109
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
-        }
-      ],
-      "en": [
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 68
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 109
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
-        }
-      ],
-      "es": [
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 68
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 109
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
-        }
-      ],
-      "fr": [
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 68
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 109
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
-        }
-      ],
-      "it": [
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 68
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 109
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
-        }
-      ],
-      "nl": [
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 68
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 109
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
-        }
-      ]
-    },
-    "cz-prague-old-town": {
-      "cs": [
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 84
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        }
-      ],
-      "de": [
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 84
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        }
-      ],
-      "en": [
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 84
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        }
-      ],
-      "es": [
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 84
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        }
-      ],
-      "fr": [
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 84
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        }
-      ],
-      "it": [
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 84
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        }
-      ],
-      "nl": [
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 84
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        }
-      ]
-    },
-    "cz-spilberk": {
-      "cs": [
-        {
-          "id": "cz-brno",
-          "name": "Brno",
-          "route": "/places/czechia/brno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 0
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 127
-        },
-        {
-          "id": "cz-ostrava",
-          "name": "Ostrava",
-          "route": "/places/czechia/ostrava",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 141
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 157
-        }
-      ],
-      "de": [
-        {
-          "id": "cz-brno",
-          "name": "Brno",
-          "route": "/places/czechia/brno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 0
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 127
-        },
-        {
-          "id": "cz-ostrava",
-          "name": "Ostrava",
-          "route": "/places/czechia/ostrava",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 141
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 157
-        }
-      ],
-      "en": [
-        {
-          "id": "cz-brno",
-          "name": "Brno",
-          "route": "/places/czechia/brno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 0
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 127
-        },
-        {
-          "id": "cz-ostrava",
-          "name": "Ostrava",
-          "route": "/places/czechia/ostrava",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 141
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 157
-        }
-      ],
-      "es": [
-        {
-          "id": "cz-brno",
-          "name": "Brno",
-          "route": "/places/czechia/brno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 0
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 127
-        },
-        {
-          "id": "cz-ostrava",
-          "name": "Ostrava",
-          "route": "/places/czechia/ostrava",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 141
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 157
-        }
-      ],
-      "fr": [
-        {
-          "id": "cz-brno",
-          "name": "Brno",
-          "route": "/places/czechia/brno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 0
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 127
-        },
-        {
-          "id": "cz-ostrava",
-          "name": "Ostrava",
-          "route": "/places/czechia/ostrava",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 141
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 157
-        }
-      ],
-      "it": [
-        {
-          "id": "cz-brno",
-          "name": "Brno",
-          "route": "/places/czechia/brno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 0
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 127
-        },
-        {
-          "id": "cz-ostrava",
-          "name": "Ostrava",
-          "route": "/places/czechia/ostrava",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 141
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 157
-        }
-      ],
-      "nl": [
-        {
-          "id": "cz-brno",
-          "name": "Brno",
-          "route": "/places/czechia/brno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 0
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 127
-        },
-        {
-          "id": "cz-ostrava",
-          "name": "Ostrava",
-          "route": "/places/czechia/ostrava",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 141
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 157
         }
       ]
     },
@@ -8828,470 +10220,6 @@ export default {
         }
       ]
     },
-    "it-rome-trastevere": {
-      "cs": [
-        {
-          "id": "it-rome-historic-centre",
-          "name": "Historické centrum Říma",
-          "route": "/places/italy/rome/centro-storico",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "it-rome",
-          "name": "Řím",
-          "route": "/places/italy/rome",
-          "country_code": "IT",
-          "type": "city",
-          "distance_km": 2
-        },
-        {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 2
-        },
-        {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 2
-        },
-        {
-          "id": "it-rome-north-villa-borghese",
-          "name": "Severní Řím a Villa Borghese",
-          "route": "/places/italy/rome/tridente-borghese",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 2
-        },
-        {
-          "id": "it-prato",
-          "name": "Prato",
-          "route": "/places/italy/prato",
-          "country_code": "IT",
-          "type": "city",
-          "distance_km": 248
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 785
-        }
-      ],
-      "de": [
-        {
-          "id": "it-rome-historic-centre",
-          "name": "Historické centrum Říma",
-          "route": "/places/italy/rome/centro-storico",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "it-rome",
-          "name": "Řím",
-          "route": "/places/italy/rome",
-          "country_code": "IT",
-          "type": "city",
-          "distance_km": 2
-        },
-        {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 2
-        },
-        {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 2
-        },
-        {
-          "id": "it-rome-north-villa-borghese",
-          "name": "Severní Řím a Villa Borghese",
-          "route": "/places/italy/rome/tridente-borghese",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 2
-        },
-        {
-          "id": "it-prato",
-          "name": "Prato",
-          "route": "/places/italy/prato",
-          "country_code": "IT",
-          "type": "city",
-          "distance_km": 248
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 785
-        }
-      ],
-      "en": [
-        {
-          "id": "it-rome-historic-centre",
-          "name": "Historické centrum Říma",
-          "route": "/places/italy/rome/centro-storico",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "it-rome",
-          "name": "Řím",
-          "route": "/places/italy/rome",
-          "country_code": "IT",
-          "type": "city",
-          "distance_km": 2
-        },
-        {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 2
-        },
-        {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 2
-        },
-        {
-          "id": "it-rome-north-villa-borghese",
-          "name": "Severní Řím a Villa Borghese",
-          "route": "/places/italy/rome/tridente-borghese",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 2
-        },
-        {
-          "id": "it-prato",
-          "name": "Prato",
-          "route": "/places/italy/prato",
-          "country_code": "IT",
-          "type": "city",
-          "distance_km": 248
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 785
-        }
-      ],
-      "es": [
-        {
-          "id": "it-rome-historic-centre",
-          "name": "Historické centrum Říma",
-          "route": "/places/italy/rome/centro-storico",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "it-rome",
-          "name": "Řím",
-          "route": "/places/italy/rome",
-          "country_code": "IT",
-          "type": "city",
-          "distance_km": 2
-        },
-        {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 2
-        },
-        {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 2
-        },
-        {
-          "id": "it-rome-north-villa-borghese",
-          "name": "Severní Řím a Villa Borghese",
-          "route": "/places/italy/rome/tridente-borghese",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 2
-        },
-        {
-          "id": "it-prato",
-          "name": "Prato",
-          "route": "/places/italy/prato",
-          "country_code": "IT",
-          "type": "city",
-          "distance_km": 248
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 785
-        }
-      ],
-      "fr": [
-        {
-          "id": "it-rome-historic-centre",
-          "name": "Historické centrum Říma",
-          "route": "/places/italy/rome/centro-storico",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "it-rome",
-          "name": "Řím",
-          "route": "/places/italy/rome",
-          "country_code": "IT",
-          "type": "city",
-          "distance_km": 2
-        },
-        {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 2
-        },
-        {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 2
-        },
-        {
-          "id": "it-rome-north-villa-borghese",
-          "name": "Severní Řím a Villa Borghese",
-          "route": "/places/italy/rome/tridente-borghese",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 2
-        },
-        {
-          "id": "it-prato",
-          "name": "Prato",
-          "route": "/places/italy/prato",
-          "country_code": "IT",
-          "type": "city",
-          "distance_km": 248
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 785
-        }
-      ],
-      "it": [
-        {
-          "id": "it-rome-historic-centre",
-          "name": "Historické centrum Říma",
-          "route": "/places/italy/rome/centro-storico",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "it-rome",
-          "name": "Řím",
-          "route": "/places/italy/rome",
-          "country_code": "IT",
-          "type": "city",
-          "distance_km": 2
-        },
-        {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 2
-        },
-        {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 2
-        },
-        {
-          "id": "it-rome-north-villa-borghese",
-          "name": "Severní Řím a Villa Borghese",
-          "route": "/places/italy/rome/tridente-borghese",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 2
-        },
-        {
-          "id": "it-prato",
-          "name": "Prato",
-          "route": "/places/italy/prato",
-          "country_code": "IT",
-          "type": "city",
-          "distance_km": 248
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 785
-        }
-      ],
-      "nl": [
-        {
-          "id": "it-rome-historic-centre",
-          "name": "Historické centrum Říma",
-          "route": "/places/italy/rome/centro-storico",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "it-rome",
-          "name": "Řím",
-          "route": "/places/italy/rome",
-          "country_code": "IT",
-          "type": "city",
-          "distance_km": 2
-        },
-        {
-          "id": "it-vatican",
-          "name": "Vatikán",
-          "route": "/places/italy/rome/vatican",
-          "country_code": "VA",
-          "type": "landmark",
-          "distance_km": 2
-        },
-        {
-          "id": "it-rome-ancient",
-          "name": "Antický Řím",
-          "route": "/places/italy/rome/ancient-rome",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 2
-        },
-        {
-          "id": "it-rome-north-villa-borghese",
-          "name": "Severní Řím a Villa Borghese",
-          "route": "/places/italy/rome/tridente-borghese",
-          "country_code": "IT",
-          "type": "historic_area",
-          "distance_km": 2
-        },
-        {
-          "id": "it-prato",
-          "name": "Prato",
-          "route": "/places/italy/prato",
-          "country_code": "IT",
-          "type": "city",
-          "distance_km": 248
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 783
-        },
-        {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 785
-        }
-      ]
-    },
     "it-rome-north-villa-borghese": {
       "cs": [
         {
@@ -9753,6 +10681,470 @@ export default {
           "country_code": "SK",
           "type": "city",
           "distance_km": 783
+        }
+      ]
+    },
+    "it-rome-trastevere": {
+      "cs": [
+        {
+          "id": "it-rome-historic-centre",
+          "name": "Historické centrum Říma",
+          "route": "/places/italy/rome/centro-storico",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "it-rome",
+          "name": "Řím",
+          "route": "/places/italy/rome",
+          "country_code": "IT",
+          "type": "city",
+          "distance_km": 2
+        },
+        {
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-north-villa-borghese",
+          "name": "Severní Řím a Villa Borghese",
+          "route": "/places/italy/rome/tridente-borghese",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-prato",
+          "name": "Prato",
+          "route": "/places/italy/prato",
+          "country_code": "IT",
+          "type": "city",
+          "distance_km": 248
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 783
+        },
+        {
+          "id": "sk-bratislava",
+          "name": "Bratislava",
+          "route": "/places/slovakia/bratislava",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 785
+        }
+      ],
+      "de": [
+        {
+          "id": "it-rome-historic-centre",
+          "name": "Historické centrum Říma",
+          "route": "/places/italy/rome/centro-storico",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "it-rome",
+          "name": "Řím",
+          "route": "/places/italy/rome",
+          "country_code": "IT",
+          "type": "city",
+          "distance_km": 2
+        },
+        {
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-north-villa-borghese",
+          "name": "Severní Řím a Villa Borghese",
+          "route": "/places/italy/rome/tridente-borghese",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-prato",
+          "name": "Prato",
+          "route": "/places/italy/prato",
+          "country_code": "IT",
+          "type": "city",
+          "distance_km": 248
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 783
+        },
+        {
+          "id": "sk-bratislava",
+          "name": "Bratislava",
+          "route": "/places/slovakia/bratislava",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 785
+        }
+      ],
+      "en": [
+        {
+          "id": "it-rome-historic-centre",
+          "name": "Historické centrum Říma",
+          "route": "/places/italy/rome/centro-storico",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "it-rome",
+          "name": "Řím",
+          "route": "/places/italy/rome",
+          "country_code": "IT",
+          "type": "city",
+          "distance_km": 2
+        },
+        {
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-north-villa-borghese",
+          "name": "Severní Řím a Villa Borghese",
+          "route": "/places/italy/rome/tridente-borghese",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-prato",
+          "name": "Prato",
+          "route": "/places/italy/prato",
+          "country_code": "IT",
+          "type": "city",
+          "distance_km": 248
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 783
+        },
+        {
+          "id": "sk-bratislava",
+          "name": "Bratislava",
+          "route": "/places/slovakia/bratislava",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 785
+        }
+      ],
+      "es": [
+        {
+          "id": "it-rome-historic-centre",
+          "name": "Historické centrum Říma",
+          "route": "/places/italy/rome/centro-storico",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "it-rome",
+          "name": "Řím",
+          "route": "/places/italy/rome",
+          "country_code": "IT",
+          "type": "city",
+          "distance_km": 2
+        },
+        {
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-north-villa-borghese",
+          "name": "Severní Řím a Villa Borghese",
+          "route": "/places/italy/rome/tridente-borghese",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-prato",
+          "name": "Prato",
+          "route": "/places/italy/prato",
+          "country_code": "IT",
+          "type": "city",
+          "distance_km": 248
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 783
+        },
+        {
+          "id": "sk-bratislava",
+          "name": "Bratislava",
+          "route": "/places/slovakia/bratislava",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 785
+        }
+      ],
+      "fr": [
+        {
+          "id": "it-rome-historic-centre",
+          "name": "Historické centrum Říma",
+          "route": "/places/italy/rome/centro-storico",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "it-rome",
+          "name": "Řím",
+          "route": "/places/italy/rome",
+          "country_code": "IT",
+          "type": "city",
+          "distance_km": 2
+        },
+        {
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-north-villa-borghese",
+          "name": "Severní Řím a Villa Borghese",
+          "route": "/places/italy/rome/tridente-borghese",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-prato",
+          "name": "Prato",
+          "route": "/places/italy/prato",
+          "country_code": "IT",
+          "type": "city",
+          "distance_km": 248
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 783
+        },
+        {
+          "id": "sk-bratislava",
+          "name": "Bratislava",
+          "route": "/places/slovakia/bratislava",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 785
+        }
+      ],
+      "it": [
+        {
+          "id": "it-rome-historic-centre",
+          "name": "Historické centrum Říma",
+          "route": "/places/italy/rome/centro-storico",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "it-rome",
+          "name": "Řím",
+          "route": "/places/italy/rome",
+          "country_code": "IT",
+          "type": "city",
+          "distance_km": 2
+        },
+        {
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-north-villa-borghese",
+          "name": "Severní Řím a Villa Borghese",
+          "route": "/places/italy/rome/tridente-borghese",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-prato",
+          "name": "Prato",
+          "route": "/places/italy/prato",
+          "country_code": "IT",
+          "type": "city",
+          "distance_km": 248
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 783
+        },
+        {
+          "id": "sk-bratislava",
+          "name": "Bratislava",
+          "route": "/places/slovakia/bratislava",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 785
+        }
+      ],
+      "nl": [
+        {
+          "id": "it-rome-historic-centre",
+          "name": "Historické centrum Říma",
+          "route": "/places/italy/rome/centro-storico",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 1
+        },
+        {
+          "id": "it-rome",
+          "name": "Řím",
+          "route": "/places/italy/rome",
+          "country_code": "IT",
+          "type": "city",
+          "distance_km": 2
+        },
+        {
+          "id": "it-vatican",
+          "name": "Vatikán",
+          "route": "/places/italy/rome/vatican",
+          "country_code": "VA",
+          "type": "landmark",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-ancient",
+          "name": "Antický Řím",
+          "route": "/places/italy/rome/ancient-rome",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-rome-north-villa-borghese",
+          "name": "Severní Řím a Villa Borghese",
+          "route": "/places/italy/rome/tridente-borghese",
+          "country_code": "IT",
+          "type": "historic_area",
+          "distance_km": 2
+        },
+        {
+          "id": "it-prato",
+          "name": "Prato",
+          "route": "/places/italy/prato",
+          "country_code": "IT",
+          "type": "city",
+          "distance_km": 248
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 783
+        },
+        {
+          "id": "sk-bratislava",
+          "name": "Bratislava",
+          "route": "/places/slovakia/bratislava",
+          "country_code": "SK",
+          "type": "city",
+          "distance_km": 785
         }
       ]
     },
@@ -12537,934 +13929,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 208
-        }
-      ]
-    },
-    "cz-domazlice": {
-      "cs": [
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 118
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 124
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 128
-        }
-      ],
-      "de": [
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 118
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 124
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 128
-        }
-      ],
-      "en": [
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 118
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 124
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 128
-        }
-      ],
-      "es": [
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 118
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 124
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 128
-        }
-      ],
-      "fr": [
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 118
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 124
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 128
-        }
-      ],
-      "it": [
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 118
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 124
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 128
-        }
-      ],
-      "nl": [
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 118
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 124
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 128
-        }
-      ]
-    },
-    "cz-prague-national-theatre": {
-      "cs": [
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 110
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        }
-      ],
-      "de": [
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 110
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        }
-      ],
-      "en": [
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 110
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        }
-      ],
-      "es": [
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 110
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        }
-      ],
-      "fr": [
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 110
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        }
-      ],
-      "it": [
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 110
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
-        }
-      ],
-      "nl": [
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 1
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 110
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ]
     }
