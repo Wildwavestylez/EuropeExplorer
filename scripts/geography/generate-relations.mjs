@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const readJson = (relative) => JSON.parse(fs.readFileSync(path.join(ROOT, relative), "utf8"));
 const writeJson = (relative, value) => fs.writeFileSync(path.join(ROOT, relative), JSON.stringify(value, null, 2) + "\n");
+const writeModule = (relative, value) => fs.writeFileSync(path.join(ROOT, relative), "export default " + JSON.stringify(value, null, 2) + ";\\n");
 
 export function haversineKm(a, b) {
   const rad = (n) => n * Math.PI / 180;
@@ -126,5 +127,6 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   }
   const target = preview ? "data/geography/relations.preview.json" : "data/geography/relations.json";
   writeJson(target, output);
+  if (!preview) writeModule("data/geography/relations-data.js", output);
   console.log(`Generated ${target}: ${output.destination_count} source destinations (${output.generation_mode}).`);
 }

@@ -1,4 +1,4 @@
-import relationsData from '../../data/geography/relations.json'
+import relationsData from '../../data/geography/relations-data.js'
 
 
 const SITE_PATH = '/places/czechia'
