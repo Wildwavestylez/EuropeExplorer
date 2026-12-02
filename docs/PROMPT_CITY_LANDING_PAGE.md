@@ -104,14 +104,14 @@ CTA musí návštěvníka přivést do mapy Europe Exploreru.
 
 ### POVINNÉ UMÍSTĚNÍ CTA — MOBILE FIRST
 
-- Primární CTA musí být umístěno **bezprostředně pod úvodním hookem**, přímo v hero sekci stránky.
-- Na mobilním telefonu musí návštěvník po přečtení hooku vidět hlavní tlačítko hned pod ním, bez nutnosti scrollovat do další sekce.
-- Podpůrná věta a případný další obsah následují až po tomto prvním CTA.
+- Krátká podpůrná věta vysvětlující mapovou nabídku následuje bezprostředně po úvodním hooku; primární CTA je hned za ní. Všechny tři prvky zůstávají společně v hero sekci stránky.
+- Na mobilním telefonu musí návštěvník vidět H1, hook, krátkou podpůrnou větu a hlavní tlačítko jako jeden kompaktní úvodní blok, pokud možno bez nutnosti scrollovat.
+- Delší editorialní obsah a fotografie následují až po hlavním CTA; fotografie nesmí být vložena mezi hook a tlačítko.
 - CTA nesmí být na mobilu schované až pod hero sekcí ani až v další obsahové části stránky.
 - Použij pouze jedno primární CTA; nevytvářej jeho druhou duplicitní kopii v nižší části stránky.
 - CTA musí zůstat skutečným odkazem na správný mapový deep link a musí být pohodlně klikatelné na dotykovém displeji.
-- Rozvržení musí být responzivní. Na desktopu může být hero vzdušnější, ale pořadí obsahu musí zachovat jasnou hierarchii: hook → primární CTA → podpůrný text.
-- Při kontrole vždy ověř mobilní zobrazení: H1, celý hook a tlačítko mají tvořit bezprostředně navazující úvodní blok. Pokud tlačítko kvůli výšce obsahu není viditelné bez scrollování, uprav rozestupy a hero layout.
+- Rozvržení musí být responzivní. Pořadí obsahu musí zachovat jasnou hierarchii: hook → podpůrná věta → primární CTA.
+- Při kontrole vždy ověř mobilní zobrazení: H1, celý hook, podpůrná věta a tlačítko mají tvořit bezprostředně navazující úvodní blok. Pokud tlačítko kvůli výšce obsahu není viditelné bez scrollování, uprav délku textu, rozestupy a hero layout; neodstraňuj ani neskrývej CTA.
 
 Toto pravidlo je závazné pro všechna nová města i následné úpravy existujících landing pages.
 
