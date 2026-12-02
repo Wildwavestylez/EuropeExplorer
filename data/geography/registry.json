@@ -1376,6 +1376,50 @@
       ],
       "editorial_notes": "Vesnická památková rezervace UNESCO; 23 usedlostí kolem obdélné návsi, středověký půdorys a jihočeské selské baroko rozvíjené zejména v letech 1840–1855.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-prague-wenceslas-square",
+      "name": "Václavské náměstí",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/wenceslas-square",
+      "source_file": "functions/[lang]/places/czechia/prague/wenceslas-square.js",
+      "coordinates": {
+        "lat": 50.0798,
+        "lon": 14.4297
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Václavské náměstí",
+        "de": "Wenzelsplatz",
+        "en": "Wenceslas Square",
+        "es": "Plaza de Wenceslao",
+        "fr": "Place Venceslas",
+        "it": "Piazza San Venceslao",
+        "nl": "Wenceslausplein"
+      },
+      "aliases": [
+        "Koňský trh",
+        "Wenceslas Square",
+        "Wenzelsplatz",
+        "Place Venceslas"
+      ],
+      "editorial_notes": "Pražský historický bulvár založený roku 1348 jako Koňský trh; dominantu tvoří jezdecký pomník sv. Václava od J. V. Myslbeka. Samostatný průvodce vysvětluje život knížete Václava i význam náměstí v moderních českých dějinách.",
+      "created_from": "new_destination_page"
     }
   ]
 }
