@@ -1,4 +1,4 @@
-import { westBohemiaBreadcrumb, westBohemiaRelated, westBohemiaBreadcrumbSchema } from '../../../../_lib/west-bohemia-navigation.js'
+import { westBohemiaBreadcrumb, westBohemiaRelated, westBohemiaBreadcrumbSchema } from '../../../_lib/west-bohemia-navigation.js'
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/karlovy-vary'
 const CENTER = { lat: '50.22386', lon: '12.88249', zoom: '16' }
