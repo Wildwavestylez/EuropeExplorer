@@ -1,5 +1,4 @@
 import regionRegistry from '../../../../data/geography/regions.json' assert { type: 'json' }
-import { destinationRelated } from '../../../_lib/destination-related.js'
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/pisek'
@@ -190,7 +189,7 @@ export async function onRequestGet({ params }) {
 <figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="960" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
-${destinationRelated(lang, 'cz-pisek')}
+
 </main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`
