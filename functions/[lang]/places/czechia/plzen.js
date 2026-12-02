@@ -1,4 +1,4 @@
-import { westBohemiaBreadcrumb, westBohemiaRelated } from '../../../../_lib/west-bohemia-navigation.js'
+import { westBohemiaBreadcrumb, westBohemiaRelated } from '../../../_lib/west-bohemia-navigation.js'
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/plzen'
 const CENTER = { lat: '49.7475', lon: '13.3776', zoom: '16' }
