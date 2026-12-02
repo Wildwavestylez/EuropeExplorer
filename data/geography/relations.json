@@ -10,7 +10,7 @@
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 32,
+  "destination_count": 33,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -31,6 +31,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 117
+        },
+        {
           "id": "sk-bratislava",
           "name": "Bratislava",
           "route": "/places/slovakia/bratislava",
@@ -69,14 +77,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
         }
       ],
       "de": [
@@ -97,6 +97,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 117
+        },
+        {
           "id": "sk-bratislava",
           "name": "Bratislava",
           "route": "/places/slovakia/bratislava",
@@ -135,14 +143,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
         }
       ],
       "en": [
@@ -163,6 +163,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 117
+        },
+        {
           "id": "sk-bratislava",
           "name": "Bratislava",
           "route": "/places/slovakia/bratislava",
@@ -201,14 +209,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
         }
       ],
       "es": [
@@ -229,6 +229,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 117
+        },
+        {
           "id": "sk-bratislava",
           "name": "Bratislava",
           "route": "/places/slovakia/bratislava",
@@ -267,14 +275,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
         }
       ],
       "fr": [
@@ -295,6 +295,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 117
+        },
+        {
           "id": "sk-bratislava",
           "name": "Bratislava",
           "route": "/places/slovakia/bratislava",
@@ -333,14 +341,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
         }
       ],
       "it": [
@@ -361,6 +361,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 117
+        },
+        {
           "id": "sk-bratislava",
           "name": "Bratislava",
           "route": "/places/slovakia/bratislava",
@@ -399,14 +407,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
         }
       ],
       "nl": [
@@ -427,6 +427,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 117
+        },
+        {
           "id": "sk-bratislava",
           "name": "Bratislava",
           "route": "/places/slovakia/bratislava",
@@ -465,14 +473,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
         }
       ]
     },
@@ -501,6 +501,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 22
+        },
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
         },
         {
           "id": "cz-tabor",
@@ -533,14 +541,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 117
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "de": [
@@ -567,6 +567,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 22
+        },
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
         },
         {
           "id": "cz-tabor",
@@ -599,14 +607,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 117
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "en": [
@@ -635,6 +635,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -665,14 +673,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 117
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "es": [
@@ -701,6 +701,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -731,14 +739,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 117
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "fr": [
@@ -767,6 +767,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -797,14 +805,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 117
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "it": [
@@ -833,6 +833,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -863,14 +871,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 117
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "nl": [
@@ -899,6 +899,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -929,14 +937,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 117
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ]
     },
@@ -965,6 +965,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
+        },
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
         },
         {
           "id": "cz-tabor",
@@ -997,14 +1005,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 124
         }
       ],
       "de": [
@@ -1031,6 +1031,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
+        },
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
         },
         {
           "id": "cz-tabor",
@@ -1063,14 +1071,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 124
         }
       ],
       "en": [
@@ -1099,6 +1099,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -1129,14 +1137,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 124
         }
       ],
       "es": [
@@ -1165,6 +1165,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -1195,14 +1203,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 124
         }
       ],
       "fr": [
@@ -1231,6 +1231,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -1261,14 +1269,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 124
         }
       ],
       "it": [
@@ -1297,6 +1297,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -1327,14 +1335,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 124
         }
       ],
       "nl": [
@@ -1363,6 +1363,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -1393,14 +1401,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 124
         }
       ]
     },
@@ -2359,6 +2359,14 @@
           "distance_km": 28
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -2389,14 +2397,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 109
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "de": [
@@ -2423,6 +2423,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 28
+        },
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
         },
         {
           "id": "cz-tabor",
@@ -2455,14 +2463,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 109
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "en": [
@@ -2491,6 +2491,14 @@
           "distance_km": 28
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -2521,14 +2529,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 109
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "es": [
@@ -2557,6 +2557,14 @@
           "distance_km": 28
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -2587,14 +2595,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 109
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "fr": [
@@ -2623,6 +2623,14 @@
           "distance_km": 28
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -2653,14 +2661,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 109
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "it": [
@@ -2689,6 +2689,14 @@
           "distance_km": 28
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -2719,14 +2727,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 109
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "nl": [
@@ -2755,6 +2755,14 @@
           "distance_km": 28
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
@@ -2785,14 +2793,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 109
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ]
     },
@@ -3759,6 +3759,14 @@
           "distance_km": 74
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -3781,14 +3789,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 116
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 118
         }
       ],
       "de": [
@@ -3825,6 +3825,14 @@
           "distance_km": 74
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -3847,14 +3855,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 116
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 118
         }
       ],
       "en": [
@@ -3891,6 +3891,14 @@
           "distance_km": 74
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -3913,14 +3921,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 116
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 118
         }
       ],
       "es": [
@@ -3957,6 +3957,14 @@
           "distance_km": 74
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -3979,14 +3987,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 116
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 118
         }
       ],
       "fr": [
@@ -4023,6 +4023,14 @@
           "distance_km": 74
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -4045,14 +4053,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 116
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 118
         }
       ],
       "it": [
@@ -4089,6 +4089,14 @@
           "distance_km": 74
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -4111,14 +4119,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 116
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 118
         }
       ],
       "nl": [
@@ -4155,6 +4155,14 @@
           "distance_km": 74
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -4177,14 +4185,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 116
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 118
         }
       ]
     },
@@ -6991,6 +6991,14 @@
           "distance_km": 52
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 116
+        },
+        {
           "id": "sk-bratislava",
           "name": "Bratislava",
           "route": "/places/slovakia/bratislava",
@@ -7029,14 +7037,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
         }
       ],
       "de": [
@@ -7057,6 +7057,14 @@
           "distance_km": 52
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 116
+        },
+        {
           "id": "sk-bratislava",
           "name": "Bratislava",
           "route": "/places/slovakia/bratislava",
@@ -7095,14 +7103,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
         }
       ],
       "en": [
@@ -7123,6 +7123,14 @@
           "distance_km": 52
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 116
+        },
+        {
           "id": "sk-bratislava",
           "name": "Bratislava",
           "route": "/places/slovakia/bratislava",
@@ -7161,14 +7169,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
         }
       ],
       "es": [
@@ -7189,6 +7189,14 @@
           "distance_km": 52
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 116
+        },
+        {
           "id": "sk-bratislava",
           "name": "Bratislava",
           "route": "/places/slovakia/bratislava",
@@ -7227,14 +7235,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
         }
       ],
       "fr": [
@@ -7255,6 +7255,14 @@
           "distance_km": 52
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 116
+        },
+        {
           "id": "sk-bratislava",
           "name": "Bratislava",
           "route": "/places/slovakia/bratislava",
@@ -7293,14 +7301,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
         }
       ],
       "it": [
@@ -7321,6 +7321,14 @@
           "distance_km": 52
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 116
+        },
+        {
           "id": "sk-bratislava",
           "name": "Bratislava",
           "route": "/places/slovakia/bratislava",
@@ -7359,14 +7367,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
         }
       ],
       "nl": [
@@ -7387,6 +7387,14 @@
           "distance_km": 52
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 116
+        },
+        {
           "id": "sk-bratislava",
           "name": "Bratislava",
           "route": "/places/slovakia/bratislava",
@@ -7425,14 +7433,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "sk-bojnice-prievidza",
-          "name": "Bojnice a Prievidza",
-          "route": "/places/slovakia/bojnice-prievidza",
-          "country_code": "SK",
-          "type": "destination_cluster",
-          "distance_km": 153
         }
       ]
     },
@@ -7455,6 +7455,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -7493,14 +7501,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 107
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "de": [
@@ -7521,6 +7521,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -7559,14 +7567,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 107
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "en": [
@@ -7587,6 +7587,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -7625,14 +7633,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 107
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "es": [
@@ -7653,6 +7653,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -7691,14 +7699,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 107
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "fr": [
@@ -7719,6 +7719,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -7757,14 +7765,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 107
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "it": [
@@ -7785,6 +7785,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -7823,14 +7831,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 107
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "nl": [
@@ -7851,6 +7851,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -7889,14 +7897,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 107
-        },
-        {
-          "id": "cz-cesky-krumlov",
-          "name": "Český Krumlov",
-          "route": "/places/czechia/cesky-krumlov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ]
     },
@@ -12591,20 +12591,20 @@
           "distance_km": 169
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 191
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 197
-        },
-        {
-          "id": "cz-ostrava",
-          "name": "Ostrava",
-          "route": "/places/czechia/ostrava",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 207
         }
       ],
       "de": [
@@ -12657,20 +12657,20 @@
           "distance_km": 169
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 191
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 197
-        },
-        {
-          "id": "cz-ostrava",
-          "name": "Ostrava",
-          "route": "/places/czechia/ostrava",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 207
         }
       ],
       "en": [
@@ -12723,20 +12723,20 @@
           "distance_km": 169
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 191
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 197
-        },
-        {
-          "id": "cz-ostrava",
-          "name": "Ostrava",
-          "route": "/places/czechia/ostrava",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 207
         }
       ],
       "es": [
@@ -12789,20 +12789,20 @@
           "distance_km": 169
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 191
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 197
-        },
-        {
-          "id": "cz-ostrava",
-          "name": "Ostrava",
-          "route": "/places/czechia/ostrava",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 207
         }
       ],
       "fr": [
@@ -12855,20 +12855,20 @@
           "distance_km": 169
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 191
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 197
-        },
-        {
-          "id": "cz-ostrava",
-          "name": "Ostrava",
-          "route": "/places/czechia/ostrava",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 207
         }
       ],
       "it": [
@@ -12921,20 +12921,20 @@
           "distance_km": 169
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 191
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 197
-        },
-        {
-          "id": "cz-ostrava",
-          "name": "Ostrava",
-          "route": "/places/czechia/ostrava",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 207
         }
       ],
       "nl": [
@@ -12987,20 +12987,20 @@
           "distance_km": 169
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 191
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 197
-        },
-        {
-          "id": "cz-ostrava",
-          "name": "Ostrava",
-          "route": "/places/czechia/ostrava",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 207
         }
       ]
     },
@@ -13943,6 +13943,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -13989,14 +13997,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 116
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ],
       "de": [
@@ -14007,6 +14007,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 22
+        },
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
         },
         {
           "id": "cz-hluboka-nad-vltavou",
@@ -14055,14 +14063,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 116
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ],
       "en": [
@@ -14075,6 +14075,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -14121,14 +14129,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 116
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ],
       "es": [
@@ -14141,6 +14141,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -14187,14 +14195,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 116
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ],
       "fr": [
@@ -14207,6 +14207,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -14253,14 +14261,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 116
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ],
       "it": [
@@ -14273,6 +14273,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -14319,14 +14327,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 116
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ],
       "nl": [
@@ -14339,6 +14339,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -14385,19 +14393,19 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 116
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ]
     },
     "cz-tabor": {
       "cs": [
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 39
+        },
         {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
@@ -14453,17 +14461,17 @@
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 77
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 78
         }
       ],
       "de": [
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 39
+        },
         {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
@@ -14519,17 +14527,17 @@
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 77
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 78
         }
       ],
       "en": [
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 39
+        },
         {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
@@ -14585,17 +14593,17 @@
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 77
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 78
         }
       ],
       "es": [
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 39
+        },
         {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
@@ -14651,17 +14659,17 @@
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 77
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 78
         }
       ],
       "fr": [
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 39
+        },
         {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
@@ -14717,17 +14725,17 @@
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 77
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 78
         }
       ],
       "it": [
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 39
+        },
         {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
@@ -14783,17 +14791,17 @@
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 77
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 78
         }
       ],
       "nl": [
+        {
+          "id": "cz-jindrichuv-hradec",
+          "name": "Jindřichův Hradec",
+          "route": "/places/czechia/jindrichuv-hradec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 39
+        },
         {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
@@ -14849,14 +14857,470 @@
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 77
+        }
+      ]
+    },
+    "cz-jindrichuv-hradec": {
+      "cs": [
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
         },
         {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 78
+          "distance_km": 42
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Národní divadlo",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 113
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaltheater Prag",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 113
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "National Theatre",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 113
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nacional",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 113
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Théâtre national",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 113
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nazionale",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 113
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
+          "id": "cz-trebic",
+          "name": "Třebíč",
+          "route": "/places/czechia/trebic",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaal Theater",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 113
         }
       ]
     }
