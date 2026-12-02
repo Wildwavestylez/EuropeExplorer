@@ -123,6 +123,17 @@ Toto pravidlo je závazné pro všechna nová města i následné úpravy existu
 - Použij jedno responzivní umístění a jeden obrazový asset; nevytvářej duplicitní desktopovou a mobilní fotografii.
 - Zachovej přístupnost, stabilní poměr stran a výkon podle závazného standardu. Rozložení ověř na úzkém mobilu i širokém desktopu.
 
+### VÝBĚR HLAVNÍ FOTOGRAFIE — CHARAKTERISTICKÁ DOMINANTA MĚSTA
+
+- Před hledáním fotografie nejprve zjisti, co je pro dané město skutečně nejcharakterističtější a co ho nejlépe reprezentuje.
+- Pokud má město jasnou a významnou dominantu, hlavní fotografie má zobrazovat právě ji — například katedrálu, hrad, historické náměstí, městskou bránu, most, unikátní stavbu nebo výraznou přírodní dominantu.
+- Nevybírej pouze hezký obecný pohled na střechy, panorama nebo náhodnou ulici, pokud má město konkrétní dominantu, která je pro něj zásadní.
+- U menších obcí bez slavné památky vyber nejvýraznější skutečný prvek, který nejlépe vystihuje jejich vlastní charakter. Dominantu nevymýšlej ani násilně nehledávej.
+- Ověř, že fotografie skutečně zachycuje uváděnou památku nebo místo. Současně ověř autora, zdroj a konkrétní licenci pro použití.
+- Pokud se nepodaří najít vhodnou a právně ověřitelnou fotografii charakteristického místa, raději fotografii vynech. Náhodný nebo zavádějící obrázek není přijatelnou náhradou.
+
+Fotografie musí návštěvníkovi pomoci poznat, čím je právě toto město jedinečné. Nesmí být zaměnitelná s fotografií kteréhokoli jiného města.
+
 
 Zachovej konzistentní URL strukturu:
 
