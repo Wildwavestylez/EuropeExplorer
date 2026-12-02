@@ -10,7 +10,7 @@ const LANGS = {
   cs: {
     locale: "cs_CZ",
     title: "Praha – historické čtvrti, památky a příběhy hlavního města | Europe Explorer",
-    description: "Objevte Prahu: Staroměstské náměstí, Pražský hrad a Národní divadlo. Tři samostatné průvodce otevírají příběhy historického centra české metropole.",
+    description: "Objevte Prahu: Staroměstské náměstí, Pražský hrad, Národní divadlo, Karlův most a Václavské náměstí. Pět průvodců vypráví příběhy české metropole.",
     eyebrow: "ČESKO · PRAHA",
     kicker: "Hlavní město s tisíciletou vrstvou příběhů",
     hook: "Praha je město, jehož panorama se skládá z věží, kopulí, mostů a střech, ale její skutečný příběh se odehrává v jednotlivých čtvrtích a památkách. Od středověkých uliček Starého Města přes rozsáhlý areál Pražského hradu až po Národní divadlo na břehu Vltavy se tu potkávají různé podoby českých dějin, architektury i kulturního života.",
@@ -46,7 +46,7 @@ const LANGS = {
   de: {
     locale: "de_DE",
     title: "Prag – historische Viertel, Sehenswürdigkeiten und Geschichten der Hauptstadt | Europe Explorer",
-    description: "Entdecken Sie Prag: den Altstädter Ring, die Prager Burg und das Nationaltheater. Drei eigenständige Reiseführer erzählen von der tschechischen Hauptstadt.",
+    description: "Entdecken Sie Prag: den Altstädter Ring, die Prager Burg, das Nationaltheater, die Karlsbrücke und den Wenzelsplatz. Fünf Reiseführer erzählen die Geschichte der tschechischen Hauptstadt.",
     eyebrow: "TSCHECHIEN · PRAG",
     kicker: "Eine Hauptstadt voller Geschichte aus tausend Jahren",
     hook: "Prags Panorama wird von Türmen, Kuppeln, Brücken und Dächern geprägt. Die eigentliche Geschichte der Stadt entfaltet sich jedoch in ihren Vierteln und Sehenswürdigkeiten. Von den mittelalterlichen Gassen der Altstadt über die weitläufige Prager Burg bis zum Nationaltheater an der Moldau begegnen sich hier unterschiedliche Kapitel tschechischer Geschichte, Architektur und Kultur.",
@@ -82,7 +82,7 @@ const LANGS = {
   en: {
     locale: "en_US",
     title: "Prague – historic districts, landmarks and stories of the capital | Europe Explorer",
-    description: "Discover Prague through three dedicated guides to the Old Town, Prague Castle and the National Theatre, exploring the history of the Czech capital.",
+    description: "Discover Prague through five dedicated guides to Old Town Square, Prague Castle, the National Theatre, Charles Bridge and Wenceslas Square.",
     eyebrow: "CZECHIA · PRAGUE",
     kicker: "A capital shaped by a thousand years of stories",
     hook: "Prague’s skyline is formed by towers, domes, bridges and rooftops, but the city’s deeper story unfolds in its individual districts and landmarks. From the medieval lanes of the Old Town to the vast Prague Castle complex and the National Theatre on the Vltava, different chapters of Czech history, architecture and cultural life meet here.",
@@ -118,7 +118,7 @@ const LANGS = {
   es: {
     locale: "es_ES",
     title: "Praga – barrios históricos, monumentos e historias de la capital | Europe Explorer",
-    description: "Descubre Praga a través de tres guías dedicadas al casco antiguo, el Castillo de Praga y el Teatro Nacional.",
+    description: "Descubre Praga a través de cinco guías dedicadas a la Plaza de la Ciudad Vieja, el Castillo, el Teatro Nacional, el Puente de Carlos y la Plaza de Wenceslao.",
     eyebrow: "CHEQUIA · PRAGA",
     kicker: "Una capital marcada por mil años de historia",
     hook: "El perfil de Praga está formado por torres, cúpulas, puentes y tejados, pero la historia más profunda de la ciudad se descubre en sus barrios y monumentos. Desde las callejuelas medievales del casco antiguo hasta el extenso Castillo de Praga y el Teatro Nacional junto al Moldava, aquí se encuentran distintas etapas de la historia, la arquitectura y la vida cultural checas.",
@@ -154,7 +154,7 @@ const LANGS = {
   fr: {
     locale: "fr_FR",
     title: "Prague – quartiers historiques, monuments et récits de la capitale | Europe Explorer",
-    description: "Découvrez Prague à travers trois guides consacrés à la Vieille Ville, au château de Prague et au Théâtre national.",
+    description: "Découvrez Prague à travers cinq guides consacrés à la place de la Vieille-Ville, au château, au Théâtre national, au pont Charles et à la place Venceslas.",
     eyebrow: "TCHÉQUIE · PRAGUE",
     kicker: "Une capitale façonnée par mille ans d’histoire",
     hook: "La silhouette de Prague se compose de tours, de coupoles, de ponts et de toits, mais l’histoire profonde de la ville se découvre dans ses quartiers et ses monuments. Des ruelles médiévales de la Vieille Ville au vaste château de Prague et au Théâtre national sur les rives de la Vltava, différentes pages de l’histoire, de l’architecture et de la vie culturelle tchèques se rencontrent.",
@@ -190,7 +190,7 @@ const LANGS = {
   it: {
     locale: "it_IT",
     title: "Praga – quartieri storici, monumenti e storie della capitale | Europe Explorer",
-    description: "Scopri Praga con tre guide dedicate alla Città Vecchia, al Castello di Praga e al Teatro Nazionale.",
+    description: "Scopri Praga con cinque guide dedicate alla Piazza della Città Vecchia, al Castello, al Teatro Nazionale, al Ponte Carlo e a Piazza San Venceslao.",
     eyebrow: "CECHIA · PRAGA",
     kicker: "Una capitale plasmata da mille anni di storia",
     hook: "Il profilo di Praga è formato da torri, cupole, ponti e tetti, ma la storia più profonda della città si svela nei suoi quartieri e monumenti. Dai vicoli medievali della Città Vecchia al vasto complesso del Castello di Praga e al Teatro Nazionale sulle rive della Moldava, qui si incontrano diversi capitoli della storia, dell’architettura e della vita culturale ceca.",
@@ -226,7 +226,7 @@ const LANGS = {
   nl: {
     locale: "nl_NL",
     title: "Praag – historische wijken, bezienswaardigheden en verhalen van de hoofdstad | Europe Explorer",
-    description: "Ontdek Praag met drie gidsen over de oude binnenstad, de Praagse burcht en het Nationaal Theater.",
+    description: "Ontdek Praag met vijf gidsen over het Oude Stadsplein, de Praagse burcht, het Nationaal Theater, de Karelsbrug en het Wenceslausplein.",
     eyebrow: "TSJECHIË · PRAAG",
     kicker: "Een hoofdstad met duizend jaar aan verhalen",
     hook: "De skyline van Praag bestaat uit torens, koepels, bruggen en daken, maar het diepere verhaal van de stad ontvouwt zich in de afzonderlijke wijken en bezienswaardigheden. Van de middeleeuwse straatjes van de oude binnenstad via het uitgestrekte complex van de Praagse burcht tot het Nationaal Theater aan de Moldau komen hier verschillende hoofdstukken uit de Tsjechische geschiedenis, architectuur en cultuur samen.",
