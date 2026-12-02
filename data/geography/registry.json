@@ -1037,6 +1037,39 @@
       ],
       "editorial_notes": "Historické město v krajině třeboňských rybníků; reprezentativní souřadnice odpovídají Masarykovu náměstí.",
       "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-tabor",
+      "name": "Tábor",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/tabor",
+      "source_file": "functions/[lang]/places/czechia/tabor.js",
+      "coordinates": {
+        "lat": 49.4141,
+        "lon": 14.6587
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [
+        "Tabor"
+      ],
+      "editorial_notes": "Historické husitské město; reprezentativní souřadnice odpovídají Žižkovu náměstí.",
+      "created_from": "new_destination_page"
     }
   ]
 }
