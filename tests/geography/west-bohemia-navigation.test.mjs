@@ -41,3 +41,33 @@ test('all four destination route sources use the shared regional breadcrumb and 
     if (id !== 'cz-plzen') assert.match(source, /westBohemiaBreadcrumbSchema/)
   }
 })
+
+
+test('Cheb, Marianske Lazne and Karlovy Vary follow the Plzen landing-page structure', () => {
+  const pages = [
+    { file: 'cheb.js', id: 'cz-cheb', lat: '50.0796', lon: '12.3739', name: 'Cheb' },
+    { file: 'marianske-lazne.js', id: 'cz-marianske-lazne', lat: '49.9775', lon: '12.7000', name: 'Mariánské Lázně' },
+    { file: 'karlovy-vary.js', id: 'cz-karlovy-vary', lat: '50.22386', lon: '12.88249', name: 'Karlovy Vary' }
+  ]
+  for (const page of pages) {
+    const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/' + page.file, import.meta.url), 'utf8')
+    assert.match(source, /const LANGS = \{/)
+    for (const locale of locales) assert.match(source, new RegExp(locale + ':|"' + locale + '":'))
+    assert.match(source, /<section class="hero">/)
+    assert.match(source, /class="art"/)
+    assert.match(source, /westBohemiaBreadcrumbSchema\(lang, ['"]' + page.id + "['"]\)/)
+    assert.match(source, /westBohemiaRelated\(lang, ['"]' + page.id + "['"]\)/)
+    assert.match(source, /view: 'map', country: 'CZ', lat: CENTER\.lat, lon: CENTER\.lon, zoom: CENTER\.zoom, lang/)
+    assert.ok(source.includes(page.lat) && source.includes(page.lon), page.name + ' must use its own map centre')
+    assert.ok(!source.includes('49.7475') && !source.includes('13.3776'), page.name + ' must not retain Plzen map coordinates')
+    assert.match(source, new RegExp('<h1>' + page.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '</h1>'))
+  }
+})
+
+test('destination map links use query parameters supported by the existing map deep-link parser', () => {
+  const app = fs.readFileSync(new URL('../../src/App.jsx', import.meta.url), 'utf8')
+  for (const parameter of ['view', 'country', 'lat', 'lon', 'zoom', 'lang']) {
+    assert.ok(app.includes("params.get('" + parameter + "')"), 'map parser must read ' + parameter)
+  }
+  assert.match(app, /!\['CZ', 'IT', 'SK'\]\.includes\(country\)/)
+})
