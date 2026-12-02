@@ -1309,6 +1309,49 @@
       ],
       "editorial_notes": "Turistická oblast kolem vodní nádrže Lipno a horní Vltavy; reprezentativní bod je oficiální GPS poloha obce Černá v Pošumaví.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-holasovice",
+      "name": "Holašovice",
+      "country_code": "CZ",
+      "type": "historic_area",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/holasovice",
+      "source_file": "functions/[lang]/places/czechia/holasovice.js",
+      "coordinates": {
+        "lat": 48.969506,
+        "lon": 14.272214
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Holašovice",
+        "de": "Holašovice",
+        "en": "Holašovice",
+        "es": "Holašovice",
+        "fr": "Holašovice",
+        "it": "Holašovice",
+        "nl": "Holašovice"
+      },
+      "aliases": [
+        "Holasovice",
+        "Holašovice Historic Village",
+        "Holašovice Historic Village Reservation"
+      ],
+      "editorial_notes": "Vesnická památková rezervace UNESCO; 23 usedlostí kolem obdélné návsi, středověký půdorys a jihočeské selské baroko rozvíjené zejména v letech 1840–1855.",
+      "created_from": "new_destination_landing_page"
     }
   ]
 }
