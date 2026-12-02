@@ -5,7 +5,7 @@ const SLUG = '/places/czechia/lipensko'
 const NAME = 'Lipensko'
 const PARENT = { name: { cs: 'Jižní Čechy', de: 'Südböhmen', en: 'South Bohemia', es: 'Bohemia del Sur', fr: 'Bohême du Sud', it: 'Boemia meridionale', nl: 'Zuid-Bohemen' }, route: '/places/czechia/south-bohemia' }
 const COUNTRY = { cs: 'Česká republika', de: 'Tschechien', en: 'Czechia', es: 'Chequia', fr: 'Tchéquie', it: 'Cechia', nl: 'Tsjechië' }
-const CENTER = { lat: 48.745, lon: 14.107, zoom: 9 }
+const CENTER = { lat: 48.7379680987, lon: 14.1105410671, zoom: 9 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
 const PHOTO = {
@@ -69,7 +69,7 @@ const LANGS = {
       [
         "Černá v Pošumaví",
         "Poloostrovy, zátoky a výchozí bod pro poznávání centrální části Lipna.",
-        "/?view=map&country=CZ&lat=48.745&lon=14.107&zoom=13"
+        "/?view=map&country=CZ&lat=48.7379680987&lon=14.1105410671&zoom=13"
       ],
       [
         "Frymburk",
@@ -115,7 +115,7 @@ const LANGS = {
       [
         "Černá v Pošumaví",
         "Halbinseln, Buchten und ein guter Ausgangspunkt für den mittleren Seeabschnitt.",
-        "/?view=map&country=CZ&lat=48.745&lon=14.107&zoom=13"
+        "/?view=map&country=CZ&lat=48.7379680987&lon=14.1105410671&zoom=13"
       ],
       [
         "Frymburk",
@@ -161,7 +161,7 @@ const LANGS = {
       [
         "Černá v Pošumaví",
         "Peninsulas, coves and a useful starting point for the central reservoir.",
-        "/?view=map&country=CZ&lat=48.745&lon=14.107&zoom=13"
+        "/?view=map&country=CZ&lat=48.7379680987&lon=14.1105410671&zoom=13"
       ],
       [
         "Frymburk",
@@ -207,7 +207,7 @@ const LANGS = {
       [
         "Černá v Pošumaví",
         "Penínsulas, bahías y un buen punto de partida para la parte central del embalse.",
-        "/?view=map&country=CZ&lat=48.745&lon=14.107&zoom=13"
+        "/?view=map&country=CZ&lat=48.7379680987&lon=14.1105410671&zoom=13"
       ],
       [
         "Frymburk",
@@ -253,7 +253,7 @@ const LANGS = {
       [
         "Černá v Pošumaví",
         "Péninsules, anses et point de départ pratique pour le centre du lac.",
-        "/?view=map&country=CZ&lat=48.745&lon=14.107&zoom=13"
+        "/?view=map&country=CZ&lat=48.7379680987&lon=14.1105410671&zoom=13"
       ],
       [
         "Frymburk",
@@ -299,7 +299,7 @@ const LANGS = {
       [
         "Černá v Pošumaví",
         "Penisole, baie e un buon punto di partenza per la parte centrale del lago.",
-        "/?view=map&country=CZ&lat=48.745&lon=14.107&zoom=13"
+        "/?view=map&country=CZ&lat=48.7379680987&lon=14.1105410671&zoom=13"
       ],
       [
         "Frymburk",
@@ -345,7 +345,7 @@ const LANGS = {
       [
         "Černá v Pošumaví",
         "Schiereilanden, baaien en een goed vertrekpunt voor het centrale deel van het meer.",
-        "/?view=map&country=CZ&lat=48.745&lon=14.107&zoom=13"
+        "/?view=map&country=CZ&lat=48.7379680987&lon=14.1105410671&zoom=13"
       ],
       [
         "Frymburk",
