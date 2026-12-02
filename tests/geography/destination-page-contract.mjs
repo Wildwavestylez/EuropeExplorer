@@ -19,11 +19,11 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon }) {
   }
   const count = (pattern) => (html.match(pattern) || []).length
 
-  requireMatch(new RegExp('<html[^>]+lang=["\\']' + locale + '["\\']'), 'localized html lang')
+  if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
   requireMatch(/<title>[^<]+<\\/title>/, 'non-empty SEO title')
   requireMatch(/<meta name=["']description["'] content=["'][^"']+["']/, 'non-empty meta description')
   if (!html.includes('https://europe-explorer.org/' + locale + slug)) failures.push('localized canonical URL')
-  requireMatch(new RegExp('hreflang=["\\']x-default["\\']'), 'x-default alternate')
+  if (!html.includes('hreflang="x-default"')) failures.push('x-default alternate')
   requireMatch(/<meta property=["']og:title["']/, 'Open Graph title')
   requireMatch(/<meta property=["']og:description["']/, 'Open Graph description')
   if (count(/<h1(?:\\s|>)/g) !== 1) failures.push('exactly one H1')
