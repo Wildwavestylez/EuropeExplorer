@@ -6,7 +6,7 @@ const NAME = 'Jindřichův Hradec'
 const CENTER = { lat: '49.1440', lon: '15.0030', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Jindrichuv_Hradec_Platz.jpg/1280px-Jindrichuv_Hradec_Platz.jpg',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Jindrichuv_Hradec_Platz.jpg/1280px-Jindrichuv_Hradec_Platz.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Jindrichuv_Hradec_Platz.jpg',
   author: 'Joergsam',
   license: 'CC BY-SA 4.0',
