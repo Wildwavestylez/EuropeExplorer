@@ -111,7 +111,7 @@ const LANGS = {
 }
 const SUPPORTED = Object.keys(LANGS)
 const PHOTO = {
-  src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Mill_Colonnade_in_Karlovy_Vary.jpg/960px-Mill_Colonnade_in_Karlovy_Vary.jpg',
+  src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Mill_Colonnade_in_Karlovy_Vary.jpg/960px-Mill_Colonnade_in_Karlovy_Vary.jpg',
   filePage:'https://commons.wikimedia.org/wiki/File:Mill_Colonnade_in_Karlovy_Vary.jpg',
   author:'Mattsjc', license:'CC BY 4.0', licenseUrl:'https://creativecommons.org/licenses/by/4.0/'
 }
