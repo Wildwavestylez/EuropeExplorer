@@ -24,7 +24,8 @@ const LANGS = {
       ['Plzeň', 'Město čtyř řek, gotické věže a plzeňského ležáku.', '/places/czechia/plzen'],
       ['Karlovy Vary', 'Kolonády, termální prameny a lázeňská architektura.', '/places/czechia/karlovy-vary'],
       ['Mariánské Lázně', 'Parky, minerální prameny a elegantní lázeňské domy.', '/places/czechia/marianske-lazne'],
-      ['Cheb', 'Výrazné středověké náměstí a příběhy česko-německého pohraničí.', '/places/czechia/cheb']
+      ['Cheb', 'Výrazné středověké náměstí a příběhy česko-německého pohraničí.', '/places/czechia/cheb'],
+      ['Domažlice', 'Chodský hrad, šikmá věž a živá tradice Chodska.', '/places/czechia/domazlice']
     ]
   },
   de: {
@@ -44,7 +45,8 @@ const LANGS = {
       ['Pilsen', 'Stadt der vier Flüsse, gotischen Türme und des Pilsner Biers.', '/places/czechia/plzen'],
       ['Karlsbad', 'Kolonnaden, Thermalquellen und elegante Kurarchitektur.', '/places/czechia/karlovy-vary'],
       ['Marienbad', 'Parkanlagen, Mineralquellen und prachtvolle Kurhäuser.', '/places/czechia/marianske-lazne'],
-      ['Eger', 'Ein eindrucksvoller mittelalterlicher Marktplatz und Grenzgeschichte.', '/places/czechia/cheb']
+      ['Eger', 'Ein eindrucksvoller mittelalterlicher Marktplatz und Grenzgeschichte.', '/places/czechia/cheb'],
+      ['Taus', 'Chodenburg, schiefer Kirchturm und lebendige Chodenkultur.', '/places/czechia/domazlice']
     ]
   },
   en: {
@@ -64,7 +66,8 @@ const LANGS = {
       ['Plzeň', 'A city of four rivers, a Gothic tower and the birthplace of Pilsner.', '/places/czechia/plzen'],
       ['Karlovy Vary', 'Colonnades, thermal springs and distinguished spa architecture.', '/places/czechia/karlovy-vary'],
       ['Mariánské Lázně', 'Landscaped parks, mineral springs and elegant spa houses.', '/places/czechia/marianske-lazne'],
-      ['Cheb', 'A remarkable medieval square and the layered history of the borderlands.', '/places/czechia/cheb']
+      ['Cheb', 'A remarkable medieval square and the layered history of the borderlands.', '/places/czechia/cheb'],
+      ['Domažlice', 'Chod Castle, a leaning tower and the living culture of the Chod people.', '/places/czechia/domazlice']
     ]
   },
   es: {
@@ -84,7 +87,8 @@ const LANGS = {
       ['Plzeň', 'Ciudad de cuatro ríos, torre gótica y cuna de la cerveza pilsner.', '/places/czechia/plzen'],
       ['Karlovy Vary', 'Columnatas, aguas termales y arquitectura balnearia.', '/places/czechia/karlovy-vary'],
       ['Mariánské Lázně', 'Parques, manantiales minerales y elegantes edificios termales.', '/places/czechia/marianske-lazne'],
-      ['Cheb', 'Una plaza medieval excepcional y la historia de la frontera.', '/places/czechia/cheb']
+      ['Cheb', 'Una plaza medieval excepcional y la historia de la frontera.', '/places/czechia/cheb'],
+      ['Domažlice', 'El castillo Chodský, una torre inclinada y la cultura viva de los chod.', '/places/czechia/domazlice']
     ]
   },
   fr: {
@@ -104,7 +108,8 @@ const LANGS = {
       ['Plzeň', 'Ville aux quatre rivières, tour gothique et berceau de la pilsner.', '/places/czechia/plzen'],
       ['Karlovy Vary', 'Colonnades, sources thermales et architecture de villégiature.', '/places/czechia/karlovy-vary'],
       ['Mariánské Lázně', 'Parcs, sources minérales et élégants édifices thermaux.', '/places/czechia/marianske-lazne'],
-      ['Cheb', 'Une remarquable place médiévale et l’histoire des frontières.', '/places/czechia/cheb']
+      ['Cheb', 'Une remarquable place médiévale et l’histoire des frontières.', '/places/czechia/cheb'],
+      ['Domažlice', 'Le château des Chod, une tour penchée et la culture vivante des Chod.', '/places/czechia/domazlice']
     ]
   },
   it: {
@@ -124,7 +129,8 @@ const LANGS = {
       ['Plzeň', 'Città di quattro fiumi, torre gotica e patria della pilsner.', '/places/czechia/plzen'],
       ['Karlovy Vary', 'Colonnati, sorgenti termali e architettura elegante.', '/places/czechia/karlovy-vary'],
       ['Mariánské Lázně', 'Parchi, sorgenti minerali ed eleganti edifici termali.', '/places/czechia/marianske-lazne'],
-      ['Cheb', 'Una piazza medievale suggestiva e la storia della frontiera.', '/places/czechia/cheb']
+      ['Cheb', 'Una piazza medievale suggestiva e la storia della frontiera.', '/places/czechia/cheb'],
+      ['Domažlice', 'Il castello dei Chod, una torre pendente e la cultura viva dei Chod.', '/places/czechia/domazlice']
     ]
   },
   nl: {
@@ -144,7 +150,8 @@ const LANGS = {
       ['Plzeň', 'Stad van vier rivieren, een gotische toren en de bakermat van pils.', '/places/czechia/plzen'],
       ['Karlovy Vary', 'Colonnades, thermale bronnen en elegante kuurarchitectuur.', '/places/czechia/karlovy-vary'],
       ['Mariánské Lázně', 'Parken, mineraalbronnen en statige kuurgebouwen.', '/places/czechia/marianske-lazne'],
-      ['Cheb', 'Een bijzonder middeleeuws plein en de geschiedenis van het grensland.', '/places/czechia/cheb']
+      ['Cheb', 'Een bijzonder middeleeuws plein en de geschiedenis van het grensland.', '/places/czechia/cheb'],
+      ['Domažlice', 'Het Chodenkasteel, een scheve toren en de levende Chodencultuur.', '/places/czechia/domazlice']
     ]
   }
 }
