@@ -1224,6 +1224,48 @@
       ],
       "editorial_notes": "Historické město na soutoku Otavy a Volyňky; hrad spojený s johanity a maltézskými rytíři a dlouhá dudácká tradice.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-prachatice",
+      "name": "Prachatice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prachatice",
+      "source_file": "functions/[lang]/places/czechia/prachatice.js",
+      "coordinates": {
+        "lat": 49.012797,
+        "lon": 13.997767
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prachatice",
+        "de": "Prachatitz",
+        "en": "Prachatice",
+        "es": "Prachatice",
+        "fr": "Prachatice",
+        "it": "Prachatice",
+        "nl": "Prachatice"
+      },
+      "aliases": [
+        "Prachatitz",
+        "Prahatice"
+      ],
+      "editorial_notes": "Historické město na Zlaté stezce; reprezentativní souřadnice odpovídají Velkému náměstí.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
