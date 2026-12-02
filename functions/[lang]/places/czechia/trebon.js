@@ -6,11 +6,11 @@ const NAME = 'Třeboň'
 const CENTER = { lat: '49.003951', lon: '14.770813', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/1/17/Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_%28T%C5%99ebo%C5%88%29.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_%28T%C5%99ebo%C5%88%29.jpg',
-  author: 'Андрей Романенко',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/T%C5%99ebo%C5%88%2C_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_%28z%C3%A1%C5%99%C3%AD_2026%29.jpg/1280px-T%C5%99ebo%C5%88%2C_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_%28z%C3%A1%C5%99%C3%AD_2026%29.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:T%C5%99ebo%C5%88,_Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_(z%C3%A1%C5%99%C3%AD_2026).jpg',
+  author: 'Vojtasekd',
+  license: 'CC BY 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by/4.0/'
 }
 const REGION = {
   cs: 'Jižní Čechy', de: 'Südböhmen', en: 'South Bohemia',
