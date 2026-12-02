@@ -781,3 +781,15 @@ At completion, report:
 - any remaining implementation or connectivity limitations.
 
 Never claim deployment, visible public links, or Google indexing without checking that exact state.
+
+## 12. Automated destination-page contract
+
+The shared destination contract is executable and lives in `tests/geography/destination-page-contract.mjs`. It is the single source of truth for the current page-level SSR checks and the list of pages already migrated to the current standard.
+
+- A page is added to `CURRENT_DESTINATION_PAGES` only after all seven localized server-rendered variants satisfy the contract.
+- The contract checks rendered HTML rather than matching incidental source-code formatting. It covers localized document language, title and description, canonical and hreflang, Open Graph metadata, one H1, hero structure, map-support copy, one existing map deep-link CTA, a credited representative image, editorial story, structured data, and destination-specific map coordinates.
+- Shared requirements belong in the contract helper and must be changed once. Do not add a separate near-duplicate test for each city.
+- Destination-specific facts (coordinates, route, name, image attribution, and unique editorial content) remain destination data and may have focused factual tests where they cannot be validated generically.
+- Existing pages not yet listed remain legacy pages. They are not silently treated as compliant; migrate them to the current presentation contract before adding them to the registry.
+
+This test contract is the migration guardrail. It does not itself replace duplicated page templates. The next implementation step is to move shared HTML/CSS/document rendering into `functions/_lib/destination-page-renderer.js` and keep each route file focused on destination data. Migrate pages in small batches, preserving their SSR output, canonical URLs, hreflang, JSON-LD, and map deep-link semantics. Do not change the interactive map application as part of this refactor.
