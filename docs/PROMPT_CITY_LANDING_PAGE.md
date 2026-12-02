@@ -183,24 +183,43 @@ Neprováděj nesouvisející změny aplikace.
 
 ## 8.1 POVINNÉ ZAŘAZENÍ DO GEOGRAFICKÉ SÍTĚ
 
-**Nová landing page není dokončená jen tím, že existuje její HTML/SSR route.** Každou novou destinaci musíš v rámci stejného úkolu zapsat do geografického registru a ověřit, že se promítla do automatického systému souvisejících míst.
+**Každá nová landing page je samostatná destinace a musí být zapsána do centrálního registru.** Nestačí vytvořit SSR route ani ručně doplnit kartu na jiné stránce.
 
 Povinný postup:
 
-1. Načti `data/geography/README.md`, `registry.json`, `registry.schema.json`, `rules.json`, `overrides.json`, generátor, jeho testy a příkazy v `package.json`.
+1. Načti `data/geography/README.md`, `registry.json`, `registry.schema.json`, pravidla sítě, generátor, jeho testy a příkazy v `package.json`.
 2. V registru vyhledej název, alternativní názvy, route i možné existující ID. Pokud záznam existuje, aktualizuj jej; nikdy nezakládej duplicitu.
-3. Ověř skutečnou URL, zdrojový soubor, kanonický název, stát, typ destinace, rodičovský záznam a všech sedm jazyků. Zapiš stabilní ID.
-4. Zjisti a ověř reprezentativní souřadnice samotné destinace. Nezaměňuj je automaticky za souřadnice mapového výřezu, který může být záměrně posunutý na návštěvnickou oblast.
-5. Zapiš destinaci do `data/geography/registry.json`. Dokud není ověřená veřejná URL, ponech `publication_status: "source_implemented"` a `deployment_verified: false`. Samotný commit ani zelený CI build nejsou důkazem nasazení.
-6. Ověř JSON proti schématu, duplicity ID/URL, rozsah souřadnic a existenci route i source souboru.
-7. Spusť `npm run geography:preview`. Prohlédni nejen okolní místa nové stránky, ale také **zpětný dopad na již existující stránky**. Nová destinace se musí objevit v náhledu jejich vztahů, pokud splňuje pravidla vzdálenosti, jazyků a relevance.
-8. Zkontroluj pořadí od nejbližšího místa, vypočtené vzdálenosti a jejich zaokrouhlení. Vzdálenosti se počítají z ověřených souřadnic Haversinovou formulí; nikdy je ručně nevymýšlej ani neupravuj v generovaném souboru.
-9. Ověř, že veřejná komponenta souvisejících destinací skutečně čte generovaný výstup. Preview data nikdy nepřipojuj do veřejného renderování a nenahrazuj automatickou síť zastaralým ručním seznamem.
-10. Po nezávislém ověření veřejného nasazení nastav správný stav publikace a `deployment_verified: true`, spusť `npm run geography:generate` a commitni nově vygenerovaný produkční výstup.
-11. Ověř obě strany propojení: novou stránku i alespoň jednu existující blízkou stránku, na které se nová destinace musí objevit. Nestačí ověřit jen novou stránku.
-12. Ve výsledku výslovně uveď, zda je hotový pouze zdroj stránky, preview vztahů, veřejné nasazení, produkční generování, nebo skutečné zobrazení odkazu na existující stránce.
+3. Ověř kanonický název, stát, typ destinace, skutečnou route, zdrojový soubor a podporované jazykové verze.
+4. Zjisti a ověř reprezentativní souřadnice konkrétního místa, které stránka představuje. U stránky památky použij souřadnice památky, nikoliv automaticky centrum města. Nezaměňuj je za souřadnice mapového výřezu.
+5. Zapiš nebo aktualizuj stabilní záznam v `data/geography/registry.json`. Stav publikace a nasazení musí odpovídat skutečnosti. Samotný commit ani zelený CI build nejsou důkazem veřejného nasazení.
+6. Ověř schéma, jedinečnost ID a route, rozsah souřadnic a existenci zdrojové route.
+7. Spusť plný přepočet geografické sítě. Přepočítávají se **všechny** způsobilé destinace, nikoliv pouze nová stránka.
+8. Zkontroluj osm nejbližších destinací nové stránky i zpětný dopad na již existující stránky. Nové místo musí vstoupit do všech seznamů, kde patří mezi osm nejbližších, a případně vytlačit dosavadní osmou nejvzdálenější položku.
+9. Ověř pořadí podle nezaokrouhlené Haversinovy vzdálenosti. Zobrazenou vzdálenost lze zaokrouhlit na celé kilometry; zaokrouhlené hodnoty se nesmějí používat pro řazení.
+10. Ověř všech sedm jazyků samostatně. Do každé jazykové verze smějí vstoupit pouze cíle, které mají skutečnou publikovanou route v témže jazyce.
+11. Zkontroluj, že veřejné stránky čtou aktuální vygenerovaný výstup. Žádná stránka nesmí používat zastaralý ruční seznam jako náhradu automatické sítě.
+12. Po nasazení ověř novou stránku a alespoň jednu existující stránku, jejíž seznam se měl změnit. Výslovně rozliš zdrojovou implementaci, úspěšný build, veřejné nasazení, přepočet sítě a skutečné zobrazení odkazu.
 
-**Důležité:** Destinace, která chybí v `registry.json`, nemůže být automaticky nalezena generátorem — i kdyby její landing page už byla veřejná. Novou stránku proto nikdy nepovažuj za geograficky integrovanou, dokud není v registru a není ověřen zpětný dopad do existujících stránek. Příkladem je Národní divadlo: jeho stránka sama o sobě nestačí; bez registrace se nemůže objevit mezi souvisejícími místy Karlových Varů.
+### Závazná pravidla výběru osmi destinací
+
+- Každá stránka zobrazuje **přesně osm nejbližších jiných způsobilých destinací**, pokud jich v registru existuje alespoň osm. Pokud jich existuje méně, zobrazí všechny dostupné.
+- Kandidáti se hledají v celé evropské databázi bez ohledu na stát, region nebo hranice.
+- Neexistuje maximální vzdálenost ani okruh 250 km.
+- Rozhoduje výhradně přímá vzdálenost vypočítaná Haversinovou formulí z ověřených reprezentativních souřadnic.
+- Vlastní stránka a duplicitní cíle se vždy vyloučí.
+- Při shodné vzdálenosti rozhoduje stabilní ID, aby byl výsledek deterministický.
+- Rodičovská vazba, významnost, typ destinace, ruční relevance ani ruční pořadí nesmějí změnit výběr nebo pořadí osmi nejbližších.
+- Vzdálenosti se řadí podle přesné vypočtené hodnoty; případné zobrazení v celých kilometrech je pouze prezentační zaokrouhlení.
+
+### Síť se automaticky zpřesňuje s růstem databáze
+
+Velká města mohou mít více samostatných landing pages. Paříž může mít například širší centrum, Eiffelovu věž, Louvre a Sacré-Cœur. Každá z těchto stránek je samostatný bod s vlastními souřadnicemi. Obvykle počítej se čtyřmi až pěti zásadními stránkami pro velké město, ale nevynucuj pevný limit. Již existujících šest římských destinací může zůstat, pokud každá představuje samostatné významné místo.
+
+V počáteční fázi může stránka vedle ostatních pařížských míst zobrazovat i vzdálenější evropská města, protože v databázi zatím chybí bližší destinace. Jakmile přibudou další místa v okolí, plný přepočet je automaticky zařadí před vzdálenější kandidáty. Dosavadní osmá nejvzdálenější destinace vypadne, pokud už nepatří mezi osm nejbližších.
+
+Výsledkem má být postupně hustší a lokálnější síť. Vzdálená města se z okolních seznamů přirozeně vytratí, jakmile je nahradí nově zpracované bližší destinace. Neudržuj ručně seznamy sousedů a nevytvářej zvláštní výjimky pro jednotlivá města.
+
+Osm nejbližších míst vytváří přirozené kroky pro objevování Evropy. Samotný algoritmus nejbližších sousedů však matematicky nezaručuje souvislost celé sítě. Pokud kontrola odhalí oddělené části, nahlas to jako samostatný problém pokrytí nebo navigace; nepřidávej kvůli tomu vzdálený devátý odkaz a neporušuj pravidlo osmi nejbližších.
 
 ## 9. KONTROLA A DOKONČENÍ
 
