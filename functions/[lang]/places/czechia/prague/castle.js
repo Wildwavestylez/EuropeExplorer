@@ -6,11 +6,11 @@ const NAME = { cs: 'Pražský hrad', de: 'Prager Burg', en: 'Prague Castle', es:
 const CENTER = { lat: '50.0909', lon: '14.4005', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Panoramic_view_of_St._Vitus_Cathedral_and_Prague_Castle_grounds.jpg/1280px-Panoramic_view_of_St._Vitus_Cathedral_and_Prague_Castle_grounds.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Panoramic_view_of_St._Vitus_Cathedral_and_Prague_Castle_grounds.jpg',
-  author: 'Mattsjc',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg/1280px-Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Night_view_of_the_Castle_and_Charles_Bridge,_Prague_-_8034.jpg',
+  author: 'Jorge Royan',
+  license: 'CC BY-SA 3.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
 }
 const LANGS = {
   cs: {
@@ -165,7 +165,7 @@ ${pragueBreadcrumbSchema(lang)}
 <main>
 <section class="hero"><div class="crumb">${pragueBreadcrumb(lang)}</div><div class="hero-grid">
 <div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>${escapeHtml(NAME[lang])}</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="671" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="853" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 ${pragueRelated(lang, 'cz-prague-castle')}
