@@ -1142,6 +1142,47 @@
       "aliases": [],
       "editorial_notes": "Městská památková rezervace; renesanční měšťanské domy se sgrafity, náměstí Míru a Horní náměstí, kostel Nanebevzetí Panny Marie s městskou věží, středověké podzemí. Renesanční domy jsou na předběžném seznamu UNESCO, nikoli na Seznamu světového dědictví.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-pisek",
+      "name": "Písek",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/pisek",
+      "source_file": "functions/[lang]/places/czechia/pisek.js",
+      "coordinates": {
+        "lat": 49.3085,
+        "lon": 14.1469
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Písek",
+        "de": "Písek",
+        "en": "Písek",
+        "es": "Písek",
+        "fr": "Písek",
+        "it": "Písek",
+        "nl": "Písek"
+      },
+      "aliases": [
+        "Pisek"
+      ],
+      "editorial_notes": "Historické královské město na Otavě; reprezentativní fotografie Alšova náměstí.",
+      "created_from": "direct_destination_request"
     }
   ]
 }
