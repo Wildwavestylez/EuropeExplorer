@@ -5,6 +5,7 @@ import fs from "node:fs";
 const read = path => fs.readFileSync(new URL(path, import.meta.url), "utf8");
 const locales = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const regions = JSON.parse(read("../../data/geography/regions.json"));
+const destinations = JSON.parse(read("../../data/geography/registry.json"));
 const lipno = regions.regions.find(region => region.id === "cz-lipensko");
 
 test("Lipensko is a real localized child region of South Bohemia", () => {
@@ -17,6 +18,18 @@ test("Lipensko is a real localized child region of South Bohemia", () => {
   assert.deepEqual(lipno.supported_languages, locales);
 });
 
+test("Lipensko is also an independent destination in the Europe-wide nearest-eight network", () => {
+  const destination = destinations.destinations.find(item => item.id === "cz-lipensko");
+  assert.ok(destination);
+  assert.equal(destination.type, "destination_cluster");
+  assert.equal(destination.record_status, "active");
+  assert.equal(destination.publication_status, "source_implemented");
+  assert.equal(destination.route, "/places/czechia/lipensko");
+  assert.deepEqual(destination.coordinates, { lat: 48.7379680987, lon: 14.1105410671 });
+  assert.deepEqual(destination.supported_languages, locales);
+  assert.ok(lipno.destination_ids.includes("cz-lipensko"));
+});
+
 test("Lipensko page contains localized editorial story, verified photo credit and existing map deep link", () => {
   const page = read("../../functions/[lang]/places/czechia/lipensko.js");
   for (const locale of locales) {
@@ -24,7 +37,7 @@ test("Lipensko page contains localized editorial story, verified photo credit an
     assert.ok(page.includes("title:") && page.includes("text:"), "story content must exist");
     assert.ok(page.includes("PARENT.name[lang]"));
   }
-  assert.match(page, /zoom: 9/);
+  assert.match(page, /lat: 48\.7379680987, lon: 14\.1105410671, zoom: 9/);
   assert.match(page, /view: 'map', country: 'CZ', lat: CENTER\.lat, lon: CENTER\.lon, zoom: CENTER\.zoom, lang/);
   assert.ok(page.includes('https://commons.wikimedia.org/wiki/File:Vodní_nádrž_Lipno_01.jpg'));
   assert.match(page, /author: 'JirkaSv'/);
@@ -33,6 +46,7 @@ test("Lipensko page contains localized editorial story, verified photo credit an
   assert.match(page, /story\.text/);
   assert.match(page, /aria-label="Breadcrumb"/);
   assert.match(page, /south-bohemia/);
+  assert.match(page, /lat=48\.7379680987&lon=14\.1105410671/);
 });
 
 test("Czechia and South Bohemia navigation both expose Lipensko in every locale", () => {
