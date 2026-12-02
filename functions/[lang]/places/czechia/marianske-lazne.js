@@ -6,7 +6,7 @@ const LANGS = {
   "cs": {
     "locale": "cs_CZ",
     "title": "Mariánské Lázně – Kolonády, prameny a lázeňská elegance | Europe Explorer",
-    "description": "Mariánské Lázně se rozvinuly kolem minerálních pramenů v harmonii parků, kolonád a lázeňských budov. Spolu s Karlovými Vary a Františkovými Lázněmi…",
+    "description": "Poznejte Mariánské Lázně, lázeňské město parků, kolonád a minerálních pramenů, součást světového dědictví UNESCO.",
     "eyebrow": "ZÁPADNÍ ČECHY · ČESKO",
     "kicker": "Kolonády, prameny a lázeňská elegance",
     "hook": "Mariánské Lázně patří k nejmladším velkým lázeňským městům v Česku, jejich podoba je však výsledkem mimořádně promyšleného plánu. V údolí, kde místní znali minerální prameny už ve středověku, začal na počátku 19. století vznikat nový lázeňský areál. Lékař Johann Josef Nehr podpořil využití zdejších vod a opat Karel Kašpar Reitenberger pomohl prosadit rozvoj města. Zásadní roli sehráli také zahradník Václav Skalník, architekt Jiří Fischer a stavitel Anton Turner: někdejší mokřad proměnili v soustavu parků, pavilonů a kolonád. Právě spojení léčivých pramenů, architektury a kultivované krajiny přivedlo Mariánské Lázně v roce 2021 na seznam UNESCO.",
@@ -19,7 +19,7 @@ const LANGS = {
   "de": {
     "locale": "de_DE",
     "title": "Mariánské Lázně – Kolonnaden, Quellen und Kurort-Eleganz | Europe Explorer",
-    "description": "Mariánské Lázně entwickelte sich rund um Mineralquellen, eingebettet in eine harmonische Landschaft aus Parks, Kolonnaden und Kurgebäuden. Zusammen mit…",
+    "description": "Entdecke Mariánské Lázně mit seinen Parks, Kolonnaden und Mineralquellen – Teil des UNESCO-Welterbes Great Spa Towns of Europe.",
     "eyebrow": "WESTBÖHMEN · TSCHECHIEN",
     "kicker": "Kolonnaden, Quellen und Kurort-Eleganz",
     "hook": "Mariánské Lázně zählt zu den jüngeren großen Kurorten Tschechiens, doch seine Gestalt folgt einem bemerkenswert durchdachten Plan. In einem Tal, dessen Mineralquellen bereits im Mittelalter bekannt waren, entstand zu Beginn des 19. Jahrhunderts ein neues Kurbad. Der Arzt Johann Josef Nehr setzte sich für die Nutzung des Wassers ein, und Abt Karel Kašpar Reitenberger förderte die Entwicklung des Ortes. Eine entscheidende Rolle spielten auch der Gärtner Václav Skalník, der Architekt Jiří Fischer und der Baumeister Anton Turner: Sie verwandelten ein einst sumpfiges Tal in eine Landschaft aus Parks, Pavillons und Kolonnaden. Dieses Zusammenspiel von Quellen, Architektur und gestalteter Natur trug dazu bei, dass Mariánské Lázně 2021 in das UNESCO-Welterbe aufgenommen wurde.",
@@ -32,7 +32,7 @@ const LANGS = {
   "en": {
     "locale": "en_US",
     "title": "Mariánské Lázně – Colonnades, mineral springs and spa elegance | Europe Explorer",
-    "description": "Mariánské Lázně developed around mineral springs, among parks, colonnades and elegant spa buildings. Together with Karlovy Vary and Františkovy Lázně,…",
+    "description": "Explore Mariánské Lázně, a spa town of parks, colonnades and mineral springs, part of the UNESCO-listed Great Spa Towns of Europe.",
     "eyebrow": "WEST BOHEMIA · CZECHIA",
     "kicker": "Colonnades, mineral springs and spa elegance",
     "hook": "Mariánské Lázně is one of the younger major spa towns in Czechia, yet its appearance reflects an unusually deliberate plan. In a valley where local people had known the mineral springs since the Middle Ages, a new spa settlement began to take shape in the early 19th century. Physician Johann Josef Nehr advocated the use of the waters, while Abbot Karel Kašpar Reitenberger supported the town’s development. The gardener Václav Skalník, architect Jiří Fischer and builder Anton Turner helped transform what had been marshland into a carefully composed landscape of parks, pavilions and colonnades. This close relationship between mineral springs, architecture and designed nature is central to the town’s inclusion in the UNESCO World Heritage property in 2021.",
@@ -45,7 +45,7 @@ const LANGS = {
   "es": {
     "locale": "es_ES",
     "title": "Mariánské Lázně – Columnatas, manantiales y elegancia termal | Europe Explorer",
-    "description": "Mariánské Lázně se desarrolló alrededor de manantiales minerales, entre parques, columnatas y elegantes edificios termales. Junto con Karlovy Vary y…",
+    "description": "Descubre Mariánské Lázně, ciudad termal de parques, columnatas y manantiales minerales, incluida en el conjunto UNESCO Great Spa Towns of Europe.",
     "eyebrow": "BOHEMIA OCCIDENTAL · CHEQUIA",
     "kicker": "Columnatas, manantiales y elegancia termal",
     "hook": "Mariánské Lázně es una de las grandes ciudades balneario más jóvenes de Chequia, aunque su trazado responde a un proyecto extraordinariamente cuidado. En un valle donde los habitantes conocían los manantiales minerales desde la Edad Media, a comienzos del siglo XIX empezó a tomar forma un nuevo centro termal. El médico Johann Josef Nehr defendió el aprovechamiento de sus aguas y el abad Karel Kašpar Reitenberger impulsó el desarrollo del lugar. El jardinero Václav Skalník, el arquitecto Jiří Fischer y el constructor Anton Turner transformaron antiguos terrenos pantanosos en un paisaje ordenado de parques, pabellones y columnatas. La unión de manantiales, arquitectura y naturaleza diseñada explica buena parte de su inclusión en el conjunto del Patrimonio Mundial de la UNESCO en 2021.",
@@ -58,7 +58,7 @@ const LANGS = {
   "fr": {
     "locale": "fr_FR",
     "title": "Mariánské Lázně – Colonnades, sources et élégance thermale | Europe Explorer",
-    "description": "Mariánské Lázně s’est développée autour de sources minérales, au milieu de parcs, de colonnades et d’élégants édifices thermaux. Avec Karlovy Vary et…",
+    "description": "Découvrez Mariánské Lázně, ville thermale de parcs, colonnades et sources minérales, inscrite au patrimoine mondial des Great Spa Towns of Europe.",
     "eyebrow": "BOHÊME OCCIDENTALE · TCHÉQUIE",
     "kicker": "Colonnades, sources et élégance thermale",
     "hook": "Mariánské Lázně compte parmi les grandes villes thermales les plus récentes de Tchéquie, mais son paysage urbain est le fruit d’un projet particulièrement réfléchi. Dans une vallée où les habitants connaissaient les sources minérales depuis le Moyen Âge, une nouvelle station thermale prit forme au début du XIXe siècle. Le médecin Johann Josef Nehr défendit l’usage de ces eaux et l’abbé Karel Kašpar Reitenberger soutint le développement de la ville. Le jardinier Václav Skalník, l’architecte Jiří Fischer et le constructeur Anton Turner transformèrent d’anciens terrains marécageux en un ensemble de parcs, pavillons et colonnades. Cette alliance entre sources, architecture et paysage aménagé explique en grande partie l’inscription de la ville au patrimoine mondial de l’UNESCO en 2021.",
@@ -71,7 +71,7 @@ const LANGS = {
   "it": {
     "locale": "it_IT",
     "title": "Mariánské Lázně – Colonnati, sorgenti ed eleganza termale | Europe Explorer",
-    "description": "Mariánské Lázně si è sviluppata attorno alle sorgenti minerali, tra parchi, colonnati ed eleganti edifici termali. Insieme a Karlovy Vary e Františkovy…",
+    "description": "Scopri Mariánské Lázně, città termale di parchi, colonnati e sorgenti minerali, parte del sito UNESCO Great Spa Towns of Europe.",
     "eyebrow": "BOEMIA OCCIDENTALE · CECHIA",
     "kicker": "Colonnati, sorgenti ed eleganza termale",
     "hook": "Mariánské Lázně è una delle grandi città termali più giovani della Cechia, ma il suo aspetto nasce da un progetto urbanistico particolarmente attento. In una valle dove le sorgenti minerali erano note agli abitanti già nel Medioevo, all’inizio del XIX secolo prese forma un nuovo centro termale. Il medico Johann Josef Nehr sostenne l’utilizzo delle acque e l’abate Karel Kašpar Reitenberger favorì lo sviluppo della località. Il giardiniere Václav Skalník, l’architetto Jiří Fischer e il costruttore Anton Turner trasformarono un’area un tempo paludosa in un paesaggio ordinato di parchi, padiglioni e colonnati. Il legame tra sorgenti, architettura e natura progettata è uno dei motivi dell’iscrizione della città nel Patrimonio mondiale UNESCO nel 2021.",
@@ -84,7 +84,7 @@ const LANGS = {
   "nl": {
     "locale": "nl_NL",
     "title": "Mariánské Lázně – Colonnades, bronnen en kuuroordallure | Europe Explorer",
-    "description": "Mariánské Lázně ontwikkelde zich rond mineraalbronnen, te midden van parken, colonnades en elegante kuurgebouwen. Samen met Karlovy Vary en Františkovy…",
+    "description": "Ontdek Mariánské Lázně, een kuuroord met parken, colonnades en mineraalbronnen, onderdeel van het UNESCO-werelderfgoed Great Spa Towns of Europe.",
     "eyebrow": "WEST-BOHEMEN · TSJECHIË",
     "kicker": "Colonnades, bronnen en kuuroordallure",
     "hook": "Mariánské Lázně is een van de jongere grote kuuroorden van Tsjechië, maar de aanleg ervan getuigt van een opvallend doordacht plan. In een vallei waar de mineraalbronnen al sinds de middeleeuwen bekend waren, ontstond aan het begin van de 19e eeuw een nieuwe kuurplaats. Arts Johann Josef Nehr pleitte voor het gebruik van het bronwater en abt Karel Kašpar Reitenberger stimuleerde de ontwikkeling. Tuinarchitect Václav Skalník, architect Jiří Fischer en bouwmeester Anton Turner veranderden het vroegere moerasgebied in een zorgvuldig ontworpen landschap van parken, paviljoens en colonnades. De samenhang tussen bronnen, architectuur en aangelegd groen vormt een belangrijk onderdeel van de UNESCO-erkenning in 2021.",
