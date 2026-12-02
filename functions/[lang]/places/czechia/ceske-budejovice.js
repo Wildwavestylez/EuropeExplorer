@@ -5,9 +5,9 @@ const SLUG = '/places/czechia/ceske-budejovice'
 const CENTER = { lat: '48.97456', lon: '14.47428', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/P9056904_panorama.jpg/1280px-P9056904_panorama.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:P9056904_panorama.jpg',
-  author: 'ZdeněkK',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ottokar_II_Square_in_%C4%8Cesk%C3%A9_Bud%C4%9Bjovice.jpg/1280px-Ottokar_II_Square_in_%C4%8Cesk%C3%A9_Bud%C4%9Bjovice.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Ottokar_II_Square_in_%C4%8Cesk%C3%A9_Bud%C4%9Bjovice.jpg',
+  author: 'josefwonder',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
@@ -34,7 +34,7 @@ const LANGS = {
     story: 'České Budějovice nevznikaly postupným srůstáním vesnic. Král Přemysl Otakar II. zde roku 1265 založil nové královské město, které mělo upevnit panovnickou moc na jihu Čech a stát se protiváhou silných šlechtických rodů. Zvíkovský purkrabí Hirzo nechal vyměřit pravidelnou síť ulic kolem mimořádně rozlehlého náměstí. Tento středověký plán je v půdorysu centra čitelný dodnes. Město bohatlo z obchodu, řemesel i stříbra z nedalekého Rudolfova; jeho význam posílila poloha na cestách mezi Prahou, Lincem a alpským prostorem. Po ničivém požáru roku 1641 získalo centrum výraznou barokní podobu. Právě do této obnovy patří také Samsonova kašna, dokončená ve dvacátých letech 18. století. Její obrovská kamenná nádrž měla vedle reprezentativní funkce sloužit městskému vodovodu. O více než století později se Budějovice staly výchozím bodem koněspřežné železnice do Lince, otevřené roku 1832 – jedné z průkopnických evropských železničních tratí. Ve městě se tak potkává středověká urbanistická vize, barokní sebevědomí i technická odvaha 19. století.',
     factLabel: 'Věděli jste?',
     fact: 'Velký kamenný díl Samsonovy kašny se do města dopravoval mimořádně obtížně. Podle turistického portálu musela být kvůli průjezdu rozšířena Vídeňská brána a náklad táhlo 62 koní.',
-    imageAlt: 'Panoramatický pohled na náměstí Přemysla Otakara II. v Českých Budějovicích se Samsonovou kašnou, Černou věží a radnicí',
+    imageAlt: 'Náměstí Přemysla Otakara II. v Českých Budějovicích se Samsonovou kašnou a Černou věží',
     back: 'Zpět na Europe Explorer'
   },
   de: {
@@ -49,7 +49,7 @@ const LANGS = {
     story: 'Budweis entstand nicht durch das allmähliche Zusammenwachsen kleiner Dörfer. König Přemysl Otakar II. gründete hier 1265 eine neue Königsstadt, um die königliche Macht in Südböhmen zu festigen und den Einfluss mächtiger Adelsgeschlechter auszugleichen. Hirzo, Burggraf von Zvíkov, ließ ein regelmäßiges Straßennetz um einen ungewöhnlich großen Marktplatz abstecken. Dieser mittelalterliche Entwurf ist im Grundriss der Altstadt noch heute zu erkennen. Handel, Handwerk und der Silberbergbau im nahen Rudolfov brachten Wohlstand; zusätzlich profitierte die Stadt von den Verkehrswegen zwischen Prag, Linz und dem Alpenraum. Nach dem verheerenden Brand von 1641 erhielt das Zentrum über Jahrzehnte ein neues, barock geprägtes Gesicht. Aus dieser Epoche stammt auch der Samsonbrunnen, der in den 1720er-Jahren entstand. Sein großes steinernes Becken sollte nicht nur repräsentieren, sondern auch die städtische Wasserversorgung unterstützen. Gut ein Jahrhundert später wurde Budweis zum Ausgangspunkt der Pferdebahn nach Linz, die 1832 eröffnet wurde und zu den frühen Eisenbahnverbindungen Europas gehörte. So begegnen sich hier mittelalterliche Stadtplanung, barockes Selbstbewusstsein und der technische Aufbruch des 19. Jahrhunderts.',
     factLabel: 'Schon gewusst?',
     fact: 'Ein großes steinernes Bauteil des Samsonbrunnens ließ sich nur mit erheblichem Aufwand in die Stadt bringen. Laut dem offiziellen Tourismusportal musste dafür das Wiener Tor verbreitert werden; 62 Pferde zogen die Last.',
-    imageAlt: 'Panoramablick auf den Přemysl-Otakar-II.-Platz in Budweis mit Samsonbrunnen, Schwarzem Turm und Rathaus',
+    imageAlt: 'Der Přemysl-Otakar-II.-Platz in Budweis mit Samsonbrunnen und Schwarzem Turm',
     back: 'Zurück zu Europe Explorer'
   },
   en: {
@@ -64,7 +64,7 @@ const LANGS = {
     story: 'České Budějovice did not emerge through the gradual merging of neighbouring villages. In 1265, King Ottokar II of Bohemia founded a new royal town here to strengthen royal authority in the south and balance the power of the region’s great noble families. Hirzo, Burgrave of Zvíkov, laid out a regular street grid around an exceptionally broad square. That medieval plan is still legible in the shape of the historic centre. Trade, crafts and silver from nearby Rudolfov helped the town prosper, while its position on routes linking Prague, Linz and the Alpine lands added to its importance. After a devastating fire in 1641, the centre was rebuilt over many decades and took on much of its Baroque character. The Samson Fountain belongs to this period of renewal: completed in the 1720s, its monumental stone basin served both as civic ornament and as part of the town’s water supply. More than a century later, České Budějovice became the starting point of the horse-drawn railway to Linz, opened in 1832 and among Europe’s pioneering railway lines. The city brings together a medieval urban vision, Baroque ambition and the engineering confidence of the nineteenth century.',
     factLabel: 'Did you know?',
     fact: 'One of the large stone elements of Samson Fountain was difficult to bring into town. The official tourism portal says the Vienna Gate had to be widened and 62 horses were used to haul the load.',
-    imageAlt: 'Panoramic view of Přemysl Otakar II Square in České Budějovice with Samson Fountain, the Black Tower and the town hall',
+    imageAlt: 'Přemysl Otakar II Square in České Budějovice with Samson Fountain and the Black Tower',
     back: 'Back to Europe Explorer'
   },
   es: {
@@ -79,7 +79,7 @@ const LANGS = {
     story: 'České Budějovice no surgió de la unión gradual de aldeas vecinas. En 1265, el rey Přemysl Otakar II fundó aquí una nueva ciudad real para reforzar la autoridad de la Corona en el sur y contrarrestar el poder de las grandes familias nobles de la región. Hirzo, burgrave de Zvíkov, trazó una red regular de calles alrededor de una plaza excepcionalmente amplia. Aún hoy, el plano del centro histórico conserva la huella de aquel proyecto medieval. El comercio, los oficios y la plata extraída en la cercana Rudolfov impulsaron su prosperidad; también fue importante su posición en las rutas entre Praga, Linz y el espacio alpino. Tras el devastador incendio de 1641, el centro se reconstruyó durante décadas y adquirió buena parte de su carácter barroco. A esa renovación pertenece la fuente de Sansón, terminada en la década de 1720. Su gran pila de piedra no solo era ornamental: también formaba parte del abastecimiento de agua de la ciudad. Más de un siglo después, České Budějovice se convirtió en el punto de partida del ferrocarril de tracción animal hacia Linz, inaugurado en 1832 y pionero en la historia ferroviaria europea. Aquí conviven la visión urbanística medieval, la ambición barroca y el impulso técnico del siglo XIX.',
     factLabel: '¿Sabías que…?',
     fact: 'Uno de los grandes bloques de piedra de la fuente de Sansón fue muy difícil de transportar hasta la ciudad. Según el portal turístico oficial, hubo que ensanchar la Puerta de Viena y emplear 62 caballos.',
-    imageAlt: 'Vista panorámica de la plaza Přemysl Otakar II de České Budějovice con la fuente de Sansón, la Torre Negra y el ayuntamiento',
+    imageAlt: 'La plaza Přemysl Otakar II de České Budějovice con la fuente de Sansón y la Torre Negra',
     back: 'Volver a Europe Explorer'
   },
   fr: {
@@ -94,7 +94,7 @@ const LANGS = {
     story: 'České Budějovice n’est pas née de la réunion progressive de villages voisins. En 1265, le roi Přemysl Otakar II y fonda une nouvelle cité royale afin de renforcer l’autorité du souverain dans le sud et de contrebalancer les grandes familles nobles de la région. Hirzo, burgrave de Zvíkov, fit tracer un réseau régulier de rues autour d’une place exceptionnellement vaste. Ce plan médiéval reste lisible dans la forme du centre historique. Le commerce, l’artisanat et l’argent extrait près de Rudolfov contribuèrent à la prospérité de la ville ; sa position sur les routes entre Prague, Linz et les régions alpines renforça encore son importance. Après le grand incendie de 1641, le centre fut reconstruit pendant plusieurs décennies et prit une forte empreinte baroque. La fontaine de Samson appartient à cette période : achevée dans les années 1720, son immense bassin de pierre servait à la fois d’ornement civique et d’élément du réseau d’eau municipal. Plus d’un siècle plus tard, České Budějovice devint le point de départ du chemin de fer hippomobile vers Linz, inauguré en 1832 et pionnier à l’échelle européenne. La ville réunit ainsi vision urbaine médiévale, ambition baroque et audace technique du XIXe siècle.',
     factLabel: 'Le saviez-vous ?',
     fact: 'Un grand élément de pierre de la fontaine de Samson fut particulièrement difficile à transporter. Selon le portail touristique officiel, la porte de Vienne dut être élargie et 62 chevaux furent mobilisés.',
-    imageAlt: 'Vue panoramique de la place Přemysl Otakar II à České Budějovice avec la fontaine de Samson, la Tour noire et l’hôtel de ville',
+    imageAlt: 'La place Přemysl Otakar II à České Budějovice avec la fontaine de Samson et la Tour noire',
     back: 'Retour à Europe Explorer'
   },
   it: {
@@ -109,7 +109,7 @@ const LANGS = {
     story: 'České Budějovice non nacque dalla graduale fusione di villaggi vicini. Nel 1265 il re Přemysl Otakar II fondò qui una nuova città reale per rafforzare l’autorità della Corona nel sud e bilanciare il potere delle grandi famiglie nobili della regione. Hirzo, burgravio di Zvíkov, tracciò una rete regolare di strade attorno a una piazza insolitamente ampia. Quel progetto medievale è ancora leggibile nella forma del centro storico. Commercio, artigianato e argento estratto nella vicina Rudolfov contribuirono alla prosperità; importante fu anche la posizione sulle vie che collegavano Praga, Linz e l’area alpina. Dopo il devastante incendio del 1641, il centro venne ricostruito nel corso di decenni e assunse un marcato carattere barocco. A questa stagione appartiene la fontana di Sansone, completata negli anni Venti del Settecento. La grande vasca in pietra aveva una funzione ornamentale, ma contribuiva anche all’approvvigionamento idrico cittadino. Più di un secolo dopo, České Budějovice divenne il capolinea della ferrovia a cavalli per Linz, inaugurata nel 1832 e tra le prime linee ferroviarie europee. Qui si incontrano visione urbanistica medievale, ambizione barocca e audacia tecnica ottocentesca.',
     factLabel: 'Lo sapevi?',
     fact: 'Un grande elemento in pietra della fontana di Sansone fu difficile da trasportare in città. Secondo il portale turistico ufficiale, fu necessario allargare la Porta di Vienna e impiegare 62 cavalli.',
-    imageAlt: 'Veduta panoramica di piazza Přemysl Otakar II a České Budějovice con la fontana di Sansone, la Torre Nera e il municipio',
+    imageAlt: 'Piazza Přemysl Otakar II a České Budějovice con la fontana di Sansone e la Torre Nera',
     back: 'Torna a Europe Explorer'
   },
   nl: {
@@ -124,7 +124,7 @@ const LANGS = {
     story: 'České Budějovice ontstond niet door het geleidelijk samensmelten van naburige dorpen. In 1265 stichtte koning Přemysl Otakar II hier een nieuwe koningsstad om het koninklijk gezag in het zuiden te versterken en tegenwicht te bieden aan machtige adellijke families. Hirzo, burggraaf van Zvíkov, liet een regelmatig stratenpatroon uitzetten rond een uitzonderlijk groot plein. Dat middeleeuwse ontwerp is nog altijd herkenbaar in de plattegrond van het historische centrum. Handel, ambachten en zilver uit het nabijgelegen Rudolfov brachten welvaart; ook de ligging aan routes tussen Praag, Linz en de Alpen was belangrijk. Na de verwoestende brand van 1641 werd het centrum gedurende tientallen jaren herbouwd en kreeg het een uitgesproken barok karakter. De Samsonfontein hoort bij die vernieuwing: het monumentale stenen bekken werd in de jaren 1720 voltooid en diende niet alleen als stadsversiering, maar ook voor de watervoorziening. Ruim een eeuw later werd České Budějovice het beginpunt van de paardenspoorweg naar Linz, geopend in 1832 en een van de pioniers van de Europese spoorweggeschiedenis. Zo komen middeleeuwse stadsvisie, barokke ambitie en de technische durf van de negentiende eeuw hier samen.',
     factLabel: 'Wist je dat?',
     fact: 'Een groot stenen onderdeel van de Samsonfontein was lastig naar de stad te vervoeren. Volgens het officiële toeristische portaal moest de Weense Poort worden verbreed en trokken 62 paarden de lading.',
-    imageAlt: 'Panoramisch uitzicht op het Přemysl Otakar II-plein in České Budějovice met de Samsonfontein, de Zwarte Toren en het stadhuis',
+    imageAlt: 'Het Přemysl Otakar II-plein in České Budějovice met de Samsonfontein en de Zwarte Toren',
     back: 'Terug naar Europe Explorer'
   }
 }
@@ -188,7 +188,7 @@ export async function onRequestGet({ params }) {
 <main>
 <section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span><a href="/${lang}${region.route}">${escapeHtml(REGION[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">České Budějovice</span></nav>
 <div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>České Budějovice</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="310" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="853" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 </main>
