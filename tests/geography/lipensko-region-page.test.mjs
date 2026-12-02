@@ -26,7 +26,7 @@ test("Lipensko page contains localized editorial story, verified photo credit an
   }
   assert.match(page, /zoom: 9/);
   assert.match(page, /view: 'map', country: 'CZ', lat: CENTER\.lat, lon: CENTER\.lon, zoom: CENTER\.zoom, lang/);
-  assert.match(page, /commons\.wikimedia\.org\\/wiki\\/File:Vodní_nádrž_Lipno_01\.jpg/);
+  assert.ok(page.includes('https://commons.wikimedia.org/wiki/File:Vodní_nádrž_Lipno_01.jpg'));
   assert.match(page, /author: 'JirkaSv'/);
   assert.match(page, /license: 'CC BY-SA 4\.0'/);
   assert.match(page, /story\.title/);
