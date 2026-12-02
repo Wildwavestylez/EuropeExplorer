@@ -106,7 +106,7 @@ test('destination pages include map support before one localized map CTA and com
     const ctaIndex = source.search(/class="(?:hero-action|cta)"/)
     assert.ok(ctaIndex >= 0, file + ' must have a primary map CTA')
     assert.ok(source.indexOf('class="map-support"') < ctaIndex)
-    assert.equal((source.match(/class="(?:hero-action|cta)"/g) || []).length, 1, file + ' must have exactly one primary map CTA')
+    assert.equal((source.match(/<a class="cta"/g) || []).length, 1, file + ' must have exactly one primary map CTA link')
     assert.equal((source.match(/<h1>/g) || []).length, 1, file + ' must have one H1')
     assert.match(source, /<meta name="description"/)
     assert.match(source, /rel="canonical"/)
