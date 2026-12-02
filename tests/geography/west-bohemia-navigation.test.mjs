@@ -43,7 +43,6 @@ test('shared regional navigation is used by pages that still follow the West Boh
 
 test('Cheb and Marianske Lazne retain the shared Plzen landing-page structure', () => {
   const pages = [
-    { file: 'cheb.js', lat: '50.0796', lon: '12.3739', name: 'Cheb', id: 'cz-cheb' },
     { file: 'marianske-lazne.js', lat: '49.9775', lon: '12.7000', name: 'Mariánské Lázně', id: 'cz-marianske-lazne' }
   ]
   for (const page of pages) {
@@ -83,14 +82,31 @@ test('Karlovy Vary uses its own landmark-photo layout while retaining generated 
   assert.match(source, /hreflang="x-default"/)
 })
 
+test('Cheb uses the landmark-photo destination layout with correct Commons attribution', () => {
+  const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/cheb.js', import.meta.url), 'utf8')
+  assert.match(source, /<section class="hero">/)
+  assert.match(source, /class="hero-grid"/)
+  assert.match(source, /class="hero-photo"/)
+  assert.match(source, /class="photo-credit"/)
+  assert.match(source, /commons\.wikimedia\.org\/wiki\/File:%C5%A0pal%C3%AD%C4%8Dek\.JPG/)
+  assert.match(source, /Ondřej Žváček/)
+  assert.match(source, /creativecommons\.org\/licenses\/by-sa\/3\.0/)
+  assert.match(source, /class="map-support"/)
+  assert.match(source, /class="cta"/)
+  assert.match(source, /factLabel/)
+  assert.match(source, /fact/)
+  assert.ok(source.includes('50.0796') && source.includes('12.3739'), 'Cheb must use its own map centre')
+})
+
 test('destination pages include map support before one localized map CTA and complete SEO metadata', () => {
   const pages = ['cheb.js', 'marianske-lazne.js', 'karlovy-vary.js']
   for (const file of pages) {
     const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/' + file, import.meta.url), 'utf8')
     assert.match(source, /class="map-support"/)
-    assert.match(source, /class="hero-action"/)
-    assert.ok(source.indexOf('class="map-support"') < source.indexOf('class="hero-action"'))
-    assert.equal((source.match(/class="hero-action"/g) || []).length, 1, file + ' must have exactly one primary map CTA')
+    const ctaIndex = source.search(/class="(?:hero-action|cta)"/)
+    assert.ok(ctaIndex >= 0, file + ' must have a primary map CTA')
+    assert.ok(source.indexOf('class="map-support"') < ctaIndex)
+    assert.equal((source.match(/class="(?:hero-action|cta)"/g) || []).length, 1, file + ' must have exactly one primary map CTA')
     assert.equal((source.match(/<h1>/g) || []).length, 1, file + ' must have one H1')
     assert.match(source, /<meta name="description"/)
     assert.match(source, /rel="canonical"/)
