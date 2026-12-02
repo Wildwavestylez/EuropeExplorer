@@ -3,7 +3,8 @@
 **Status:** Updated editorial and UX standard  
 **Scope:** Public, indexable landing pages for cities, towns, regions, landmarks, cultural and historical places, and other meaningful European destinations.  
 **Languages:** Czech (cs), German (de), English (en), Spanish (es), French (fr), Italian (it), Dutch (nl).  
-**Primary reference:** Bruchsal — editorial and visual pilot page.  
+**Current structural and visual reference:** Plzeň — approved responsive hero, landmark photography, editorial story placement, and Europe-wide related-destination discovery.  
+**Editorial quality benchmark:** Bruchsal — distinctive, researched destination storytelling.  
 **Existing technical reference:** České Budějovice — SEO metadata, localized routes, and map deep-link baseline.
 
 ## 1. Purpose and product model
@@ -185,11 +186,11 @@ The headline must be specific to the destination. Do not use the same generic fo
 
 This is the heart of the landing page.
 
-Write one compact but substantial editorial introduction. The approved Bruchsal reference is the quality and approximate-length benchmark:
+Write a concise, engaging lead for the hero, then place the fuller destination story in a separate editorial section after the hero photograph. The approved Bruchsal reference is the quality and approximate-depth benchmark for the longer story:
 
 > Na první pohled může Bruchsal působit jako klidné jihoněmecké město, které zůstává trochu ve stínu nedalekého Karlsruhe. Jenže stačí zamířit k jeho baroknímu zámku a člověk rychle pochopí, že tohle místo má mnohem výraznější příběh. Reprezentativní sídlo špýrských knížecích biskupů patří k nejpůsobivějším barokním zámeckým areálům v jihozápadním Německu. Jeho slavné schodiště, slavnostní sály a promyšlená architektura připomínají dobu, kdy se zdejší kraj stal dějištěm církevní moci, uměleckých ambicí a reprezentace. Bruchsal přitom není jen kulisou jednoho velkého zámku – je to město, které stojí za to objevovat i mimo jeho nejznámější památku.
 
-The Bruchsal text is a benchmark, not reusable boilerplate. Every destination needs its own original text.
+The Bruchsal text is a benchmark, not reusable boilerplate. Every destination needs its own original text. The hero lead and the longer story serve different purposes: the lead quickly establishes the destination's identity; the story below the photograph develops its history and character without repeating the lead.
 
 Editorial requirements:
 - Aim for approximately the length and depth of the Bruchsal example. A little shorter or longer is acceptable when the subject warrants it.
@@ -233,37 +234,37 @@ The CTA must:
 
 Do not create a new map URL mechanism as part of this work. Do not change map behavior to accommodate a landing page.
 
-### G. Discovery introduction and nearby/related destinations
+### G. Editorial story and Europe-wide destination discovery
 
-The content block already present directly below the primary map CTA (currently headed **„Místa, příběhy a nečekané objevy“** on the Plzeň page) must be retained as a useful transition, but its generic paragraph must be rewritten for each destination. Do not simply delete the block, repeat the main introduction, or leave generic promotional copy unchanged.
+The approved Plzeň structure separates the compact opening from the longer editorial story and the onward discovery network. Preserve this distinction:
 
-The replacement paragraph should be brief (normally one or two sentences), destination-specific, and act as an editorial introduction to the recommendations immediately below it. It should invite visitors to continue exploring the wider area and, where appropriate, explain the geographic, historical, cultural, or thematic connection between the destination and the selected places. It must not repeat the map CTA or make unsupported claims about map coverage.
+1. The hero introduces the destination with its breadcrumb, short editorial kicker/headline, H1, concise localized lead, map-support sentence, and one primary map CTA.
+2. The representative photograph appears in the hero immediately after the CTA on mobile, or alongside the text on desktop.
+3. The longer destination-specific editorial story follows the hero and photograph. It adds historical, cultural, architectural, geographical, or human context rather than repeating the short lead.
+4. The related-destination section follows the story. It connects the current destination to a curated set of other published places.
 
-Immediately below this short introductory paragraph, show the curated list/grid of nearby and related destinations. The intended order is therefore:
+The longer story is not a generic promotional paragraph. It should deepen the visitor's understanding of the destination and remain original, fact-checked, readable, and proportionate to the subject. Do not turn it into an exhaustive attraction catalogue.
 
-1. Main editorial introduction.
-2. Map support sentence and primary map CTA.
-3. Existing lower discovery block, with its generic paragraph replaced by a short destination-specific transition.
-4. A visible, compact list/grid of concrete nearby or meaningfully related places, linked to their published landing pages.
+#### Europe-wide discovery heading and regional context
 
-The section heading may remain **„Místa, příběhy a nečekané objevy“** or be changed to a clearer localized heading such as **„Objevte také v okolí“** / **„Města a místa v okolí“**. Choose the wording that best fits the page design and destination; do not force one identical heading if a more natural editorial label is appropriate.
+Use a broad, Europe-wide invitation as the main discovery heading. Canonical Czech wording: **„Pokračujte v objevování Evropy“**. Localize the intent naturally in all supported languages. Do not make the main invitation specific to the current region, because the relationship network may later connect destinations across regional and national borders.
 
-Its purpose is to connect visitors to other relevant landing pages. It should include a curated mix of:
+Keep the actual geographic region visible as a smaller contextual label above the heading (for example, **„Západní Čechy“**). Preserve the real region page link below the destination cards (for example, **„Západní Čechy – Právě prohlížíte“**). The broad Europe-wide heading does not replace, rename, or remove the geographic hierarchy.
+
+The short discovery introduction should explain that the recommended places are connected by geographic, historical, cultural, or editorial relationships. It must not claim that all recommendations are in the same region or country when they are not.
+
+#### Curating related destinations
+
+The section should connect visitors to a carefully selected mix of:
 - nearby cities and towns;
 - significant landmarks and monuments;
 - historic centres and cultural locations;
 - important natural destinations;
-- other places with a meaningful geographic, historical, cultural, or visitor relationship.
+- destinations in other regions or countries where a genuine relationship exists.
 
-Do not restrict the section to cities only. A city page can link to a nearby castle, historic town, UNESCO site, landscape, or other important destination. A landmark page can link to its parent city and other relevant places.
+Do not restrict recommendations to the current administrative region or to cities only. A city page may link to a nearby castle, historic town, landscape, or a destination across a border. Equally, do not force international links merely to make the network look European: relevance and a real visitor-facing connection matter more than geographic novelty.
 
-Each item should:
-- link to a real, published landing page;
-- use its localized destination name;
-- optionally show an approximate distance when a meaningful geographic distance is available;
-- remain visually compact and easy to scan.
-
-Distances should normally be straight-line distances calculated from verified representative coordinates (Haversine), not driving distances. Label or explain them as approximate where appropriate. Never invent distances.
+Each item must link to a real, published landing page, use its localized destination name, and remain visually compact and easy to scan. An approximate straight-line distance may be shown when it is calculated from verified representative coordinates; label it as approximate and never invent it.
 
 Only show a curated selection. Do not display every nearby entity or turn the section into a directory. Relevance and significance matter as much as physical distance.
 
@@ -478,10 +479,11 @@ The landing page must feel like a native Europe Explorer experience on both desk
 ### 8.2 Mobile
 
 - Use a single-column reading flow.
-- Keep the H1, editorial headline, full introductory text, map support sentence, and primary CTA together as one clear opening sequence.
-- Place the CTA immediately after the map support sentence; do not make visitors scroll past unrelated content to find it.
-- Do not shorten or hide the editorial text on mobile merely to fit the screen. Reflow it naturally.
-- Present nearby destinations as a readable single-column list or a compact responsive layout.
+- Keep the breadcrumb, destination identity, concise hero lead, map-support sentence, and primary CTA together in that order.
+- Place the CTA immediately after the map-support sentence; do not make visitors scroll past unrelated content to find it.
+- Place the complete representative photograph directly after the CTA. Preserve its natural aspect ratio and do not crop the defining landmark.
+- Place the longer editorial story below the photograph. Do not force the full long-form story into the compact hero.
+- Present related destinations below the story as a readable single-column list or a compact responsive layout.
 - Ensure touch targets, text contrast, spacing, and navigation remain accessible.
 - The shared header and footer must work on narrow screens without horizontal overflow.
 
@@ -509,29 +511,33 @@ Before publication, verify:
 - shared header, menu, language switcher, and footer;
 - absence of postal codes, internal IDs, database details, and unapproved map changes.
 
-## 10. Bruchsal — first editorial and UX pilot
+## 10. Plzeň — current structural and visual reference
 
-Bruchsal should be created as the first page built to this updated standard and used as the practical reference for future destination pages.
+The approved Plzeň landing page is the current reference for the destination hero, representative landmark photograph, editorial story placement, and Europe-wide related-destination discovery.
 
-The goal is to refine the actual page until its editorial quality, layout, responsive behavior, shared frame, map handoff, and nearby-destination navigation are approved. Then use the finished Bruchsal page as the implementation reference for subsequent destinations.
+Its approved content flow is:
+1. localized breadcrumb with country and actual region context;
+2. short destination kicker/headline and canonical H1;
+3. concise localized hero lead;
+4. map-support sentence that reflects actual coverage;
+5. one prominent map CTA;
+6. one representative photograph, shown in full with its credit and license;
+7. a longer, destination-specific editorial story below the hero;
+8. a related-destination section with a Europe-wide main heading, a smaller actual-region label, curated destination cards, and a link back to the real region page.
 
-The Bruchsal pilot should validate:
-1. the shared page frame (header, menu, language switcher, footer, and Ko-fi link);
-2. the destination-specific content structure;
-3. the approved Bruchsal editorial headline and introductory text;
-4. the coverage-aware map support sentence and one primary CTA;
-5. the nearby/related destination section, with verified links and distances;
-6. all seven localized versions;
-7. desktop and mobile presentation;
-8. the existing map deep link without changing the map application.
+Desktop uses a two-column text-and-photo hero where space allows. Mobile stacks the text and CTA first, then the photograph. The longer story and discovery network follow below. The full photograph is shown without automatic cropping by default.
 
-The pilot is a landing-page implementation exercise only. It must not be used as a reason to modify the map layer.
+Plzeň is the structural and visual reference, not boilerplate. Preserve destination-specific editorial choices and adapt the layout when the subject or image requires it.
 
-## 11. Existing implementation references
+## 11. Bruchsal — editorial quality benchmark
 
-The existing České Budějovice and Brno pages are technical references for the current route structure, server-rendered HTML approach, localized metadata, canonical and hreflang handling, structured data, language switching, and map deep links.
+Bruchsal remains the editorial quality benchmark for original, engaging, researched destination storytelling. Its text is a model of depth and narrative quality, not a mandatory layout or reusable template.
 
-They are not the editorial or layout target for the new standard. Their current short generic copy and any older page-specific content structure should be evaluated against this document when those pages are later revised.
+Every destination needs its own original short hero lead and longer story. Do not copy the Bruchsal wording or force the same narrative structure onto unrelated places.
+
+## 12. Existing technical references
+
+The existing České Budějovice and Brno pages remain technical references for route structure, server-rendered HTML, localized metadata, canonical and hreflang handling, structured data, language switching, and map deep links.
 
 Preserve working technical behavior unless a separate change is explicitly approved.
 
