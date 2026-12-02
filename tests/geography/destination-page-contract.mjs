@@ -19,10 +19,11 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slavonice.js', slug: '/places/czechia/slavonice', name: 'Slavonice', lat: '48.9979', lon: '15.3512' },
   { file: 'pisek.js', slug: '/places/czechia/pisek', name: 'Písek', lat: '49.3085', lon: '14.1469' },
   { file: 'strakonice.js', slug: '/places/czechia/strakonice', name: 'Strakonice', lat: '49.25816', lon: '13.90104' },
-  { file: 'prachatice.js', slug: '/places/czechia/prachatice', name: 'Prachatice', lat: '49.012797', lon: '13.997767' }
+  { file: 'prachatice.js', slug: '/places/czechia/prachatice', name: 'Prachatice', lat: '49.012797', lon: '13.997767' },
+  { file: 'holasovice.js', slug: '/places/czechia/holasovice', name: 'Holašovice', lat: '48.969506', lon: '14.272214', entityType: 'TouristAttraction' }
 ])
 
-export function inspectDestinationHtml(html, { locale, slug, name, lat, lon }) {
+export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, entityType = 'City' }) {
   const failures = []
   const requireMatch = (pattern, label) => {
     if (!pattern.test(html)) failures.push(label)
