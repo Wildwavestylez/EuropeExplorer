@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 31,
+  "destination_count": 32,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -63,20 +63,20 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "sk-bojnice-prievidza",
           "name": "Bojnice a Prievidza",
           "route": "/places/slovakia/bojnice-prievidza",
           "country_code": "SK",
           "type": "destination_cluster",
           "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
         }
       ],
       "de": [
@@ -129,20 +129,20 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "sk-bojnice-prievidza",
           "name": "Bojnice a Prievidza",
           "route": "/places/slovakia/bojnice-prievidza",
           "country_code": "SK",
           "type": "destination_cluster",
           "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
         }
       ],
       "en": [
@@ -195,20 +195,20 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "sk-bojnice-prievidza",
           "name": "Bojnice a Prievidza",
           "route": "/places/slovakia/bojnice-prievidza",
           "country_code": "SK",
           "type": "destination_cluster",
           "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
         }
       ],
       "es": [
@@ -261,20 +261,20 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "sk-bojnice-prievidza",
           "name": "Bojnice a Prievidza",
           "route": "/places/slovakia/bojnice-prievidza",
           "country_code": "SK",
           "type": "destination_cluster",
           "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
         }
       ],
       "fr": [
@@ -327,20 +327,20 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "sk-bojnice-prievidza",
           "name": "Bojnice a Prievidza",
           "route": "/places/slovakia/bojnice-prievidza",
           "country_code": "SK",
           "type": "destination_cluster",
           "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
         }
       ],
       "it": [
@@ -393,20 +393,20 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "sk-bojnice-prievidza",
           "name": "Bojnice a Prievidza",
           "route": "/places/slovakia/bojnice-prievidza",
           "country_code": "SK",
           "type": "destination_cluster",
           "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
         }
       ],
       "nl": [
@@ -459,20 +459,20 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "sk-bojnice-prievidza",
           "name": "Bojnice a Prievidza",
           "route": "/places/slovakia/bojnice-prievidza",
           "country_code": "SK",
           "type": "destination_cluster",
           "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
         }
       ]
     },
@@ -501,6 +501,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 22
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
         },
         {
           "id": "cz-klatovy",
@@ -533,14 +541,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ],
       "de": [
@@ -567,6 +567,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 22
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
         },
         {
           "id": "cz-klatovy",
@@ -599,14 +607,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ],
       "en": [
@@ -633,6 +633,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 22
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
         },
         {
           "id": "cz-klatovy",
@@ -664,14 +672,6 @@ export default {
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 123
         }
       ],
@@ -701,6 +701,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -730,14 +738,6 @@ export default {
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 123
         }
       ],
@@ -767,6 +767,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -796,14 +804,6 @@ export default {
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 123
         }
       ],
@@ -833,6 +833,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -862,14 +870,6 @@ export default {
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 123
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 123
         }
       ],
@@ -899,6 +899,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -929,14 +937,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 123
         }
       ]
     },
@@ -965,6 +965,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
         },
         {
           "id": "cz-klatovy",
@@ -997,14 +1005,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 141
         }
       ],
       "de": [
@@ -1031,6 +1031,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
         },
         {
           "id": "cz-klatovy",
@@ -1063,14 +1071,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 141
         }
       ],
       "en": [
@@ -1099,6 +1099,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -1129,14 +1137,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 141
         }
       ],
       "es": [
@@ -1165,6 +1165,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -1195,14 +1203,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 141
         }
       ],
       "fr": [
@@ -1231,6 +1231,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -1261,14 +1269,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 141
         }
       ],
       "it": [
@@ -1297,6 +1297,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -1327,14 +1335,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 141
         }
       ],
       "nl": [
@@ -1363,6 +1363,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -1393,14 +1401,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 141
         }
       ]
     },
@@ -2359,6 +2359,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -2389,14 +2397,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 115
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 115
         }
       ],
       "de": [
@@ -2423,6 +2423,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 28
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
         },
         {
           "id": "cz-klatovy",
@@ -2455,14 +2463,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 115
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 115
         }
       ],
       "en": [
@@ -2489,6 +2489,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 28
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
         },
         {
           "id": "cz-klatovy",
@@ -2521,14 +2529,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 115
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 115
         }
       ],
       "es": [
@@ -2555,6 +2555,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 28
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
         },
         {
           "id": "cz-klatovy",
@@ -2587,14 +2595,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 115
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 115
         }
       ],
       "fr": [
@@ -2621,6 +2621,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 28
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
         },
         {
           "id": "cz-klatovy",
@@ -2653,14 +2661,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 115
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 115
         }
       ],
       "it": [
@@ -2687,6 +2687,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 28
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
         },
         {
           "id": "cz-klatovy",
@@ -2719,14 +2727,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 115
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 115
         }
       ],
       "nl": [
@@ -2753,6 +2753,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 28
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
         },
         {
           "id": "cz-klatovy",
@@ -2784,14 +2792,6 @@ export default {
           "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 115
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
           "distance_km": 115
         }
       ]
@@ -3319,12 +3319,12 @@ export default {
           "distance_km": 99
         },
         {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 101
+          "distance_km": 99
         }
       ],
       "de": [
@@ -3385,12 +3385,12 @@ export default {
           "distance_km": 99
         },
         {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 101
+          "distance_km": 99
         }
       ],
       "en": [
@@ -3451,12 +3451,12 @@ export default {
           "distance_km": 99
         },
         {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 101
+          "distance_km": 99
         }
       ],
       "es": [
@@ -3517,12 +3517,12 @@ export default {
           "distance_km": 99
         },
         {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 101
+          "distance_km": 99
         }
       ],
       "fr": [
@@ -3583,12 +3583,12 @@ export default {
           "distance_km": 99
         },
         {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 101
+          "distance_km": 99
         }
       ],
       "it": [
@@ -3649,12 +3649,12 @@ export default {
           "distance_km": 99
         },
         {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 101
+          "distance_km": 99
         }
       ],
       "nl": [
@@ -3715,12 +3715,12 @@ export default {
           "distance_km": 99
         },
         {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 101
+          "distance_km": 99
         }
       ]
     },
@@ -3751,6 +3751,14 @@ export default {
           "distance_km": 64
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -3781,14 +3789,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 118
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "de": [
@@ -3817,6 +3817,14 @@ export default {
           "distance_km": 64
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -3847,14 +3855,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 118
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "en": [
@@ -3883,6 +3883,14 @@ export default {
           "distance_km": 64
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -3913,14 +3921,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 118
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "es": [
@@ -3949,6 +3949,14 @@ export default {
           "distance_km": 64
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -3979,14 +3987,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 118
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "fr": [
@@ -4015,6 +4015,14 @@ export default {
           "distance_km": 64
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -4045,14 +4053,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 118
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "it": [
@@ -4081,6 +4081,14 @@ export default {
           "distance_km": 64
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -4111,14 +4119,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 118
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ],
       "nl": [
@@ -4147,6 +4147,14 @@ export default {
           "distance_km": 64
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -4177,14 +4185,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 118
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 123
         }
       ]
     },
@@ -5615,6 +5615,14 @@ export default {
           "distance_km": 68
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -5637,14 +5645,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
         }
       ],
       "de": [
@@ -5681,6 +5681,14 @@ export default {
           "distance_km": 68
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -5703,14 +5711,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
         }
       ],
       "en": [
@@ -5747,6 +5747,14 @@ export default {
           "distance_km": 68
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -5769,14 +5777,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
         }
       ],
       "es": [
@@ -5813,6 +5813,14 @@ export default {
           "distance_km": 68
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -5835,14 +5843,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
         }
       ],
       "fr": [
@@ -5879,6 +5879,14 @@ export default {
           "distance_km": 68
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -5901,14 +5909,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
         }
       ],
       "it": [
@@ -5945,6 +5945,14 @@ export default {
           "distance_km": 68
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -5967,14 +5975,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
         }
       ],
       "nl": [
@@ -6011,6 +6011,14 @@ export default {
           "distance_km": 68
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -6033,14 +6041,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 116
         }
       ]
     },
@@ -6079,6 +6079,14 @@ export default {
           "distance_km": 70
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -6101,14 +6109,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "de": [
@@ -6145,6 +6145,14 @@ export default {
           "distance_km": 70
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -6167,14 +6175,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "en": [
@@ -6211,6 +6211,14 @@ export default {
           "distance_km": 70
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -6233,14 +6241,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "es": [
@@ -6277,6 +6277,14 @@ export default {
           "distance_km": 70
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -6299,14 +6307,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "fr": [
@@ -6343,6 +6343,14 @@ export default {
           "distance_km": 70
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -6365,14 +6373,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "it": [
@@ -6409,6 +6409,14 @@ export default {
           "distance_km": 70
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -6431,14 +6439,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "nl": [
@@ -6475,6 +6475,14 @@ export default {
           "distance_km": 70
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -6497,14 +6505,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ]
     },
@@ -6543,6 +6543,14 @@ export default {
           "distance_km": 69
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 77
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -6565,14 +6573,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 112
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "de": [
@@ -6609,6 +6609,14 @@ export default {
           "distance_km": 69
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 77
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -6631,14 +6639,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 112
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "en": [
@@ -6675,6 +6675,14 @@ export default {
           "distance_km": 69
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 77
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -6697,14 +6705,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 112
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "es": [
@@ -6741,6 +6741,14 @@ export default {
           "distance_km": 69
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 77
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -6763,14 +6771,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 112
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "fr": [
@@ -6807,6 +6807,14 @@ export default {
           "distance_km": 69
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 77
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -6829,14 +6837,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 112
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "it": [
@@ -6873,6 +6873,14 @@ export default {
           "distance_km": 69
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 77
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -6895,14 +6903,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 112
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ],
       "nl": [
@@ -6939,6 +6939,14 @@ export default {
           "distance_km": 69
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 77
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -6961,14 +6969,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 112
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 115
         }
       ]
     },
@@ -7023,20 +7023,20 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "sk-bojnice-prievidza",
           "name": "Bojnice a Prievidza",
           "route": "/places/slovakia/bojnice-prievidza",
           "country_code": "SK",
           "type": "destination_cluster",
           "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
         }
       ],
       "de": [
@@ -7089,20 +7089,20 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "sk-bojnice-prievidza",
           "name": "Bojnice a Prievidza",
           "route": "/places/slovakia/bojnice-prievidza",
           "country_code": "SK",
           "type": "destination_cluster",
           "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
         }
       ],
       "en": [
@@ -7155,20 +7155,20 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "sk-bojnice-prievidza",
           "name": "Bojnice a Prievidza",
           "route": "/places/slovakia/bojnice-prievidza",
           "country_code": "SK",
           "type": "destination_cluster",
           "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
         }
       ],
       "es": [
@@ -7221,20 +7221,20 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "sk-bojnice-prievidza",
           "name": "Bojnice a Prievidza",
           "route": "/places/slovakia/bojnice-prievidza",
           "country_code": "SK",
           "type": "destination_cluster",
           "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
         }
       ],
       "fr": [
@@ -7287,20 +7287,20 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "sk-bojnice-prievidza",
           "name": "Bojnice a Prievidza",
           "route": "/places/slovakia/bojnice-prievidza",
           "country_code": "SK",
           "type": "destination_cluster",
           "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
         }
       ],
       "it": [
@@ -7353,20 +7353,20 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "sk-bojnice-prievidza",
           "name": "Bojnice a Prievidza",
           "route": "/places/slovakia/bojnice-prievidza",
           "country_code": "SK",
           "type": "destination_cluster",
           "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
         }
       ],
       "nl": [
@@ -7419,20 +7419,20 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 143
+        },
+        {
           "id": "sk-bojnice-prievidza",
           "name": "Bojnice a Prievidza",
           "route": "/places/slovakia/bojnice-prievidza",
           "country_code": "SK",
           "type": "destination_cluster",
           "distance_km": 153
-        },
-        {
-          "id": "sk-zilina",
-          "name": "Žilina",
-          "route": "/places/slovakia/zilina",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 155
         }
       ]
     },
@@ -7463,6 +7463,14 @@ export default {
           "distance_km": 84
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 91
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -7493,14 +7501,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 143
         }
       ],
       "de": [
@@ -7529,6 +7529,14 @@ export default {
           "distance_km": 84
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 91
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -7559,14 +7567,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 143
         }
       ],
       "en": [
@@ -7595,6 +7595,14 @@ export default {
           "distance_km": 84
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 91
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -7625,14 +7633,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 143
         }
       ],
       "es": [
@@ -7661,6 +7661,14 @@ export default {
           "distance_km": 84
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 91
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -7691,14 +7699,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 143
         }
       ],
       "fr": [
@@ -7727,6 +7727,14 @@ export default {
           "distance_km": 84
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 91
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -7757,14 +7765,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 143
         }
       ],
       "it": [
@@ -7793,6 +7793,14 @@ export default {
           "distance_km": 84
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 91
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -7823,14 +7831,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 143
         }
       ],
       "nl": [
@@ -7859,6 +7859,14 @@ export default {
           "distance_km": 84
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 91
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -7889,14 +7897,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 143
         }
       ]
     },
@@ -13959,6 +13959,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -13989,14 +13997,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 123
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 123
         }
       ],
       "de": [
@@ -14023,6 +14023,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
         },
         {
           "id": "cz-trebic",
@@ -14055,14 +14063,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 123
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 123
         }
       ],
       "en": [
@@ -14089,6 +14089,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
         },
         {
           "id": "cz-trebic",
@@ -14121,14 +14129,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 123
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 123
         }
       ],
       "es": [
@@ -14155,6 +14155,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
         },
         {
           "id": "cz-trebic",
@@ -14187,14 +14195,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 123
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 123
         }
       ],
       "fr": [
@@ -14221,6 +14221,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
         },
         {
           "id": "cz-trebic",
@@ -14253,14 +14261,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 123
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 123
         }
       ],
       "it": [
@@ -14287,6 +14287,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
         },
         {
           "id": "cz-trebic",
@@ -14319,14 +14327,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 123
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staré Město pražské",
-          "route": "/places/czechia/prague/old-town",
-          "country_code": "CZ",
-          "type": "historic_area",
-          "distance_km": 123
         }
       ],
       "nl": [
@@ -14353,6 +14353,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
         },
         {
           "id": "cz-trebic",
@@ -14385,6 +14393,58 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 123
+        }
+      ]
+    },
+    "cz-tabor": {
+      "cs": [
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Národní divadlo",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 76
         },
         {
           "id": "cz-prague-old-town",
@@ -14392,7 +14452,411 @@ export default {
           "route": "/places/czechia/prague/old-town",
           "country_code": "CZ",
           "type": "historic_area",
-          "distance_km": 123
+          "distance_km": 77
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 78
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaltheater Prag",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 77
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 78
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "National Theatre",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 77
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 78
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nacional",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 77
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 78
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Théâtre national",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 77
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 78
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nazionale",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 77
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 78
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-trebon",
+          "name": "Třeboň",
+          "route": "/places/czechia/trebon",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaal Theater",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staré Město pražské",
+          "route": "/places/czechia/prague/old-town",
+          "country_code": "CZ",
+          "type": "historic_area",
+          "distance_km": 77
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 78
         }
       ]
     }
