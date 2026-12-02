@@ -1,4 +1,5 @@
-import relationsData from '../../data/geography/relations.json' with { type: 'json' }
+import relationsData from '../../data/geography/relations.json'
+
 
 const SITE_PATH = '/places/czechia'
 const REGION_PATH = '/places/czechia/west-bohemia'
