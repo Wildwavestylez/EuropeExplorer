@@ -8,7 +8,7 @@ This directory contains the editable source data for the Europe Explorer geograp
 - `countries.json` — catalogue of implemented country-level editorial guide pages used by the welcome-page area picker.
 - `countries.schema.json` — JSON Schema for the country guide catalogue.
 - `registry.schema.json` — JSON Schema for validating the registry structure.
-- `overrides.json` — manual relationship decisions (include and exclude) that must survive regeneration.
+- `overrides.json` — retained legacy file; the global nearest-eight generator does not read or apply manual relationship overrides.
 
 Generated relationships will be stored separately (planned: `relations.json`). Never edit generated output by hand.
 
@@ -65,11 +65,19 @@ Large cities may have multiple independent destination pages. Four or five major
 
 The eight-nearest graph offers natural stepping stones across Europe, but nearest-neighbour selection alone does not mathematically guarantee that every node is reachable from every other node. Do not add a distant ninth link to force connectivity; report disconnected components as a separate network-coverage/navigation issue.
 
-### Current implementation status — must be reconciled
+### Current implementation status — 2 December 2026
 
-The repository's earlier implementation was a staged pilot: a 250 km radius, manual overrides, separate preview/pilot modes, and a generated output containing only selected pilot source pages. Those mechanics do **not** match the approved target rule above.
+The global nearest-eight implementation is now present in the repository:
 
-Until the generator, configuration, tests, generated output, and public page rendering have all been updated and verified, do not claim that the approved eight-nearest global behavior is already active. The documentation records the approved product rule; the code and generated data must be brought into alignment in a separate implementation change.
+- `scripts/geography/generate-relations.mjs` generates every active destination with a real source file and publication state `source_implemented` or `published`.
+- The generator has one full-network mode. The former 250 km radius, pilot selector, preview mode, parent-child boosts, and manual include/exclude/pin ranking have been removed from execution.
+- `data/geography/relations.json` and `relations-data.js` are generated from the complete registry. The current network includes all registered active destination pages, including the Prague National Theatre.
+- `functions/[lang]/places/_middleware.js` injects the localized generated discovery section into destination pages that do not already render the shared West Bohemia discovery section. The National Theatre's former manually maintained cards have been replaced by this generated section.
+- `npm run geography:generate` recalculates the entire network. GitHub Actions runs it before tests and build, then checks that the generated output was committed and is reproducible.
+- The eight-link selection is strict and global: no distance radius, no country restriction, no editorial or hierarchy weighting. Only active records with implemented/published source files are eligible; locale matching is applied per source page.
+- A successful build validates source implementation, not production deployment or Google indexing. Keep `deployment_verified` and `indexing_status` truthful; do not infer them from generated relationships.
+
+The legacy `overrides.json` file is retained for historical reference only and is not an input to the generator. Do not use it to change the nearest-eight list.
 
 ### Adding a destination
 
