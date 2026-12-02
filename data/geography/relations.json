@@ -6,10 +6,20 @@
     "maximum_radius_km": 250,
     "max_links_per_page": 8
   },
-  "destination_count": 4,
+  "destination_count": 5,
   "relations": {
     "cz-plzen": {
       "cs": [
+        {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 47,
+          "relation": "nearby"
+        },
         {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
@@ -78,21 +88,21 @@
           "type": "city",
           "significance_tier": "tier_2",
           "distance_km": 112,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 117,
           "relation": "nearby"
         }
       ],
       "de": [
         {
+          "id": "cz-domazlice",
+          "name": "Taus",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 47,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -160,21 +170,21 @@
           "type": "city",
           "significance_tier": "tier_2",
           "distance_km": 112,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 117,
           "relation": "nearby"
         }
       ],
       "en": [
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 47,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -242,21 +252,21 @@
           "type": "city",
           "significance_tier": "tier_2",
           "distance_km": 112,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 117,
           "relation": "nearby"
         }
       ],
       "es": [
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 47,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -324,21 +334,21 @@
           "type": "city",
           "significance_tier": "tier_2",
           "distance_km": 112,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 117,
           "relation": "nearby"
         }
       ],
       "fr": [
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 47,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -406,21 +416,21 @@
           "type": "city",
           "significance_tier": "tier_2",
           "distance_km": 112,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 117,
           "relation": "nearby"
         }
       ],
       "it": [
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 47,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -488,21 +498,21 @@
           "type": "city",
           "significance_tier": "tier_2",
           "distance_km": 112,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 117,
           "relation": "nearby"
         }
       ],
       "nl": [
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 47,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -570,16 +580,6 @@
           "type": "city",
           "significance_tier": "tier_2",
           "distance_km": 112,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 117,
           "relation": "nearby"
         }
       ]
@@ -617,6 +617,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 82,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -654,16 +664,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 188,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 195,
           "relation": "nearby"
         }
       ],
@@ -699,6 +699,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Taus",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 82,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -736,16 +746,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 188,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 195,
           "relation": "nearby"
         }
       ],
@@ -781,6 +781,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 82,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -818,16 +828,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 188,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 195,
           "relation": "nearby"
         }
       ],
@@ -863,6 +863,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 82,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -900,16 +910,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 188,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 195,
           "relation": "nearby"
         }
       ],
@@ -945,6 +945,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 82,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -982,16 +992,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 188,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 195,
           "relation": "nearby"
         }
       ],
@@ -1027,6 +1027,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 82,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1064,16 +1074,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 188,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 195,
           "relation": "nearby"
         }
       ],
@@ -1109,6 +1109,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 82,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1146,16 +1156,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 188,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 195,
           "relation": "nearby"
         }
       ]
@@ -1193,6 +1193,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 62,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1230,16 +1240,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 162,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 170,
           "relation": "nearby"
         }
       ],
@@ -1275,6 +1275,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Taus",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 62,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1312,16 +1322,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 162,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 170,
           "relation": "nearby"
         }
       ],
@@ -1357,6 +1357,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 62,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1394,16 +1404,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 162,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 170,
           "relation": "nearby"
         }
       ],
@@ -1439,6 +1439,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 62,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1476,16 +1486,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 162,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 170,
           "relation": "nearby"
         }
       ],
@@ -1521,6 +1521,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 62,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1558,16 +1568,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 162,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 170,
           "relation": "nearby"
         }
       ],
@@ -1603,6 +1603,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 62,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1640,16 +1650,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 162,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 170,
           "relation": "nearby"
         }
       ],
@@ -1685,6 +1685,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 62,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1722,16 +1732,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 162,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-ceske-budejovice",
-          "name": "České Budějovice",
-          "route": "/places/czechia/ceske-budejovice",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_2",
-          "distance_km": 170,
           "relation": "nearby"
         }
       ]
@@ -1769,6 +1769,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 87,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1806,16 +1816,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 172,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_3",
-          "distance_km": 173,
           "relation": "nearby"
         }
       ],
@@ -1851,6 +1851,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Taus",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 87,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1888,16 +1898,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 172,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_3",
-          "distance_km": 173,
           "relation": "nearby"
         }
       ],
@@ -1933,6 +1933,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 87,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1970,16 +1980,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 172,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_3",
-          "distance_km": 173,
           "relation": "nearby"
         }
       ],
@@ -2015,6 +2015,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 87,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -2052,16 +2062,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 172,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_3",
-          "distance_km": 173,
           "relation": "nearby"
         }
       ],
@@ -2097,6 +2097,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 87,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -2134,16 +2144,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 172,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_3",
-          "distance_km": 173,
           "relation": "nearby"
         }
       ],
@@ -2179,6 +2179,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 87,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -2216,16 +2226,6 @@
           "type": "landmark",
           "significance_tier": "tier_3",
           "distance_km": 172,
-          "relation": "nearby"
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "significance_tier": "tier_3",
-          "distance_km": 173,
           "relation": "nearby"
         }
       ],
@@ -2261,6 +2261,16 @@
           "relation": "nearby"
         },
         {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 87,
+          "relation": "nearby"
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -2299,15 +2309,581 @@
           "significance_tier": "tier_3",
           "distance_km": 172,
           "relation": "nearby"
+        }
+      ]
+    },
+    "cz-domazlice": {
+      "cs": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 47,
+          "relation": "nearby"
         },
         {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
           "country_code": "CZ",
           "type": "city",
           "significance_tier": "tier_3",
-          "distance_km": 173,
+          "distance_km": 62,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 82,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 87,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 118,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 123,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 124,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 128,
+          "relation": "nearby"
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 47,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 62,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 82,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 87,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 118,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 123,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 124,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 128,
+          "relation": "nearby"
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 47,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 62,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 82,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 87,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 118,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 123,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 124,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 128,
+          "relation": "nearby"
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 47,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 62,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 82,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 87,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 118,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 123,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 124,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 128,
+          "relation": "nearby"
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 47,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 62,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 82,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 87,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 118,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 123,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 124,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 128,
+          "relation": "nearby"
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 47,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 62,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 82,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 87,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 118,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 123,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 124,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 128,
+          "relation": "nearby"
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 47,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 62,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 82,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 87,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-hluboka-nad-vltavou",
+          "name": "Hluboká nad Vltavou",
+          "route": "/places/czechia/hluboka-nad-vltavou",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 118,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-cesky-krumlov",
+          "name": "Český Krumlov",
+          "route": "/places/czechia/cesky-krumlov",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_3",
+          "distance_km": 123,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-ceske-budejovice",
+          "name": "České Budějovice",
+          "route": "/places/czechia/ceske-budejovice",
+          "country_code": "CZ",
+          "type": "city",
+          "significance_tier": "tier_2",
+          "distance_km": 124,
+          "relation": "nearby"
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "significance_tier": "tier_3",
+          "distance_km": 128,
           "relation": "nearby"
         }
       ]

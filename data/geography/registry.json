@@ -1,7 +1,7 @@
 {
   "registry_version": 1,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "supported_languages": [
     "cs",
     "de",
@@ -884,6 +884,47 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-domazlice",
+      "name": "Domažlice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/domazlice",
+      "source_file": "functions/[lang]/places/czechia/domazlice.js",
+      "coordinates": {
+        "lat": 49.4405,
+        "lon": 12.9298
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Domažlice",
+        "de": "Taus",
+        "en": "Domažlice",
+        "es": "Domažlice",
+        "fr": "Domažlice",
+        "it": "Domažlice",
+        "nl": "Domažlice"
+      },
+      "aliases": [
+        "Taus"
+      ],
+      "editorial_notes": "Historické královské město a kulturní centrum Chodska; městská památková rezervace.",
+      "created_from": "new_destination_landing_page"
     }
   ]
 }

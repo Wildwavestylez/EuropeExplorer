@@ -66,7 +66,7 @@ export function buildRelations(registry, rules, overrides, { preview = false } =
 
         candidates.push({
           id: target.id,
-          name: target.name,
+          name: target.localized_names?.[locale] || target.name,
           route: target.route,
           country_code: target.country_code,
           type: target.type,
