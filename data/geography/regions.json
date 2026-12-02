@@ -1,7 +1,7 @@
 {
   "registry_version": 2,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "supported_languages": [
     "cs",
     "de",
@@ -245,6 +245,61 @@
       },
       "editorial_notes": "Turisticko-kulturní oblast; nesmí být zaměňována za administrativní region Provence-Alpes-Côte d’Azur. Přesný rozsah vyžaduje redakční vymezení.",
       "created_from": "regional_hub_pilot"
+    },
+    {
+      "id": "cz-prague",
+      "name": "Praha",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-prague-old-town",
+        "cz-prague-castle",
+        "cz-prague-national-theatre"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Praha",
+        "de": "Prag",
+        "en": "Prague",
+        "es": "Praga",
+        "fr": "Prague",
+        "it": "Praga",
+        "nl": "Praag"
+      },
+      "aliases": [
+        "Hlavní město Praha",
+        "Praha"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ],
+        "bbox": [
+          14.224,
+          49.941,
+          14.707,
+          50.178
+        ]
+      },
+      "editorial_notes": "Praha je samostatný administrativní regionální průvodce na úrovni krajské stránky. Jeho tři existující podřízené destination pages jsou Staré Město pražské, Pražský hrad a Národní divadlo. Mapa se otevírá přibližně na centrum Prahy; nejde o mapu oříznutou na hranice správního území.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague",
+      "source_file": "functions/[lang]/places/czechia/prague.js"
     }
   ]
 }
