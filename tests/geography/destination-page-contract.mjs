@@ -11,7 +11,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'karlovy-vary.js', slug: '/places/czechia/karlovy-vary', name: 'Karlovy Vary', lat: '50.22585', lon: '12.8820' },
   { file: 'marianske-lazne.js', slug: '/places/czechia/marianske-lazne', name: 'Mariánské Lázně', lat: '49.9773', lon: '12.7065' },
   { file: 'domazlice.js', slug: '/places/czechia/domazlice', name: 'Domažlice', lat: '49.4405', lon: '12.9298' },
-  { file: 'ceske-budejovice.js', slug: '/places/czechia/ceske-budejovice', name: 'České Budějovice', lat: '48.97456', lon: '14.47428' }
+  { file: 'ceske-budejovice.js', slug: '/places/czechia/ceske-budejovice', name: 'České Budějovice', lat: '48.97456', lon: '14.47428' },
+  { file: 'cesky-krumlov.js', slug: '/places/czechia/cesky-krumlov', name: 'Český Krumlov', lat: '48.8106', lon: '14.3150' }
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon }) {
