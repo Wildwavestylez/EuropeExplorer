@@ -14,16 +14,17 @@ const LANGS = {
     eyebrow: 'ČESKO · JIŽNÍ ČECHY',
     kicker: 'Krajina vody, věží, zámků a starých měst',
     hook: 'Jižní Čechy mají zvláštní rytmus. Vltava tu spojuje královské město České Budějovice s pohádkovou siluetou Českého Krumlova a zámkem Hluboká, zatímco mezi nimi a dál do kraje se rozprostírá mozaika rybníků, lesů, vesnic a historických městeček. Je to kraj, kde se vodní hospodářství po staletí otiskovalo do krajiny, kde renesanční domy a venkovské baroko vyprávějí příběhy někdejšího bohatství a kde se výlet od městských náměstí může během chvíle změnit v cestu podél řeky nebo do šumavských lesů.',
-    support: 'Jižní Čechy zde chápeme jako turisticko-geografickou oblast, nikoli jako přesnou správní hranici. Stránka propojuje tři hotové průvodce destinacemi, které už v Europe Exploreru můžeš otevřít samostatně.',
+    support: 'Jižní Čechy zde chápeme jako turisticko-geografickou oblast, nikoli jako přesnou správní hranici. Stránka propojuje čtyři hotové průvodce destinacemi, které už v Europe Exploreru můžeš otevřít samostatně.',
     cta: 'Prozkoumat Jižní Čechy na mapě',
-    discoveryHeading: 'Tři místa, kterými začít',
+    discoveryHeading: 'Čtyři místa, kterými začít',
     discoveryIntro: 'Každé z nich ukazuje jinou tvář jižních Čech: živé královské město, mimořádně zachované historické centrum a romantický zámek nad Vltavou.',
     back: 'Zpět na Českou republiku',
     tag: 'REGIONÁLNÍ PRŮVODCE',
     cards: [
       ['České Budějovice', 'Královské město na soutoku Vltavy a Malše, s rozlehlým náměstím a Černou věží.', '/places/czechia/ceske-budejovice'],
       ['Český Krumlov', 'Historické město sevřené meandrem Vltavy a areálem hradu a zámku zapsaným na seznamu UNESCO.', '/places/czechia/cesky-krumlov'],
-      ['Hluboká nad Vltavou', 'Novogotický zámek nad řekou, rozsáhlý park a příběh schwarzenberského sídla.', '/places/czechia/hluboka-nad-vltavou']
+      ['Hluboká nad Vltavou', 'Novogotický zámek nad řekou, rozsáhlý park a příběh schwarzenberského sídla.', '/places/czechia/hluboka-nad-vltavou'],
+      ['Třeboň', 'Renesanční město v krajině rybníků, s příběhem Rožmberků a historickým náměstím.', '/places/czechia/trebon']
     ]
   },
   de: {
@@ -33,16 +34,17 @@ const LANGS = {
     eyebrow: 'TSCHECHIEN · SÜDBÖHMEN',
     kicker: 'Eine Landschaft aus Wasser, Türmen, Schlössern und alten Städten',
     hook: 'Südböhmen hat seinen eigenen Rhythmus. Die Moldau verbindet die Königsstadt Budweis mit der märchenhaften Silhouette von Český Krumlov und dem Schloss Hluboká. Dazwischen und weit darüber hinaus liegt ein Mosaik aus Teichen, Wäldern, Dörfern und historischen Kleinstädten. Über Jahrhunderte hat die Wasserwirtschaft die Landschaft geprägt; Renaissancehäuser und ländlicher Barock erzählen von früherem Wohlstand. Von den Stadtplätzen aus ist es nie weit bis zu einem Flussufer oder den Wäldern des Böhmerwaldes.',
-    support: 'Südböhmen wird hier als touristisch-geografische Region verstanden, nicht als exakt abgegrenzte Verwaltungseinheit. Diese Seite verbindet drei eigenständige Destinationsführer von Europe Explorer.',
+    support: 'Südböhmen wird hier als touristisch-geografische Region verstanden, nicht als exakt abgegrenzte Verwaltungseinheit. Diese Seite verbindet vier eigenständige Destinationsführer von Europe Explorer.',
     cta: 'Südböhmen auf der Karte entdecken',
-    discoveryHeading: 'Drei Orte für den Anfang',
+    discoveryHeading: 'Vier Orte für den Anfang',
     discoveryIntro: 'Jeder Ort zeigt eine andere Seite Südböhmens: eine lebendige Königsstadt, eine außergewöhnlich erhaltene Altstadt und ein romantisches Schloss über der Moldau.',
     back: 'Zurück zu Tschechien',
     tag: 'REGIONALER REISEFÜHRER',
     cards: [
       ['Budweis', 'Königsstadt am Zusammenfluss von Moldau und Maltsch, mit großem Marktplatz und Schwarzem Turm.', '/places/czechia/ceske-budejovice'],
       ['Český Krumlov', 'Historische Stadt in einer Moldauschleife mit UNESCO-geschützter Burg- und Schlossanlage.', '/places/czechia/cesky-krumlov'],
-      ['Schloss Hluboká', 'Neugotisches Schloss über der Moldau, weitläufiger Park und Geschichte der Schwarzenberger.', '/places/czechia/hluboka-nad-vltavou']
+      ['Schloss Hluboká', 'Neugotisches Schloss über der Moldau, weitläufiger Park und Geschichte der Schwarzenberger.', '/places/czechia/hluboka-nad-vltavou'],
+      ['Třeboň', 'Renaissancestadt in einer Teichlandschaft mit Rosenberger Geschichte und historischem Marktplatz.', '/places/czechia/trebon']
     ]
   },
   en: {
@@ -52,16 +54,17 @@ const LANGS = {
     eyebrow: 'CZECHIA · SOUTH BOHEMIA',
     kicker: 'A landscape of water, towers, châteaux and old towns',
     hook: 'South Bohemia has a rhythm of its own. The Vltava links the royal town of České Budějovice with the storybook silhouette of Český Krumlov and the château of Hluboká. Beyond them stretches a patchwork of fishponds, forests, villages and small historic towns. Water management has shaped this landscape for centuries; Renaissance houses and rural Baroque architecture recall earlier periods of prosperity. From a lively town square, it is never far to a riverbank, a quiet pond or the forests of the Bohemian Forest.',
-    support: 'Here, South Bohemia is treated as a tourism and geographic area, not as a precisely drawn administrative boundary. This page connects three destination guides already available on Europe Explorer.',
+    support: 'Here, South Bohemia is treated as a tourism and geographic area, not as a precisely drawn administrative boundary. This page connects four destination guides already available on Europe Explorer.',
     cta: 'Explore South Bohemia on the map',
-    discoveryHeading: 'Three places to begin',
+    discoveryHeading: 'Four places to begin',
     discoveryIntro: 'Each offers a different perspective on South Bohemia: a lively royal town, an exceptionally preserved historic centre and a romantic château above the Vltava.',
     back: 'Back to Czechia',
     tag: 'REGIONAL GUIDE',
     cards: [
       ['České Budějovice', 'A royal town at the meeting of the Vltava and Malše, with a grand square and Black Tower.', '/places/czechia/ceske-budejovice'],
       ['Český Krumlov', 'A historic town embraced by a bend in the Vltava, with a castle and château complex on the UNESCO list.', '/places/czechia/cesky-krumlov'],
-      ['Hluboká nad Vltavou', 'A Neo-Gothic château above the river, landscaped grounds and the story of the Schwarzenbergs.', '/places/czechia/hluboka-nad-vltavou']
+      ['Hluboká nad Vltavou', 'A Neo-Gothic château above the river, landscaped grounds and the story of the Schwarzenbergs.', '/places/czechia/hluboka-nad-vltavou'],
+      ['Třeboň', 'A Renaissance town in a fishpond landscape, shaped by the Rosenbergs and its historic square.', '/places/czechia/trebon']
     ]
   },
   es: {
@@ -71,16 +74,17 @@ const LANGS = {
     eyebrow: 'CHEQUIA · BOHEMIA DEL SUR',
     kicker: 'Un paisaje de agua, torres, castillos y ciudades antiguas',
     hook: 'Bohemia del Sur tiene un ritmo propio. El Moldava une la ciudad real de České Budějovice con la silueta de cuento de Český Krumlov y el castillo de Hluboká. Más allá se extiende un mosaico de estanques, bosques, pueblos y pequeñas ciudades históricas. Durante siglos, la gestión del agua ha modelado este paisaje; las casas renacentistas y la arquitectura barroca rural recuerdan épocas de prosperidad. Desde las plazas urbanas se llega pronto a la orilla de un río, a un estanque tranquilo o a los bosques de Bohemia.',
-    support: 'Aquí, Bohemia del Sur se entiende como un territorio turístico y geográfico, no como una frontera administrativa exacta. Esta página conecta tres guías de destinos ya disponibles en Europe Explorer.',
+    support: 'Aquí, Bohemia del Sur se entiende como un territorio turístico y geográfico, no como una frontera administrativa exacta. Esta página conecta cuatro guías de destinos ya disponibles en Europe Explorer.',
     cta: 'Explorar Bohemia del Sur en el mapa',
-    discoveryHeading: 'Tres lugares para empezar',
+    discoveryHeading: 'Cuatro lugares para empezar',
     discoveryIntro: 'Cada uno muestra una faceta distinta de la región: una animada ciudad real, un centro histórico excepcionalmente conservado y un castillo romántico sobre el Moldava.',
     back: 'Volver a Chequia',
     tag: 'GUÍA REGIONAL',
     cards: [
       ['České Budějovice', 'Ciudad real en la confluencia del Moldava y el Malše, con una gran plaza y la Torre Negra.', '/places/czechia/ceske-budejovice'],
       ['Český Krumlov', 'Ciudad histórica rodeada por un meandro del Moldava y un conjunto monumental incluido en la lista de la UNESCO.', '/places/czechia/cesky-krumlov'],
-      ['Hluboká nad Vltavou', 'Castillo neogótico sobre el río, parque histórico y legado de los Schwarzenberg.', '/places/czechia/hluboka-nad-vltavou']
+      ['Hluboká nad Vltavou', 'Castillo neogótico sobre el río, parque histórico y legado de los Schwarzenberg.', '/places/czechia/hluboka-nad-vltavou'],
+      ['Třeboň', 'Ciudad renacentista entre estanques, con historia de los Rožmberk y una plaza histórica.', '/places/czechia/trebon']
     ]
   },
   fr: {
@@ -90,16 +94,17 @@ const LANGS = {
     eyebrow: 'TCHÉQUIE · BOHÊME DU SUD',
     kicker: 'Un paysage d’eau, de tours, de châteaux et de villes anciennes',
     hook: 'La Bohême du Sud possède son propre rythme. La Vltava relie la cité royale de České Budějovice à la silhouette de conte de fées de Český Krumlov et au château de Hluboká. Au-delà s’étend une mosaïque d’étangs, de forêts, de villages et de petites villes historiques. Depuis des siècles, la gestion de l’eau façonne le paysage ; les maisons Renaissance et l’architecture baroque rurale rappellent les périodes de prospérité. Depuis les places animées, on rejoint rapidement une rive, un étang paisible ou les forêts de Bohême.',
-    support: 'La Bohême du Sud est présentée ici comme un territoire touristique et géographique, et non comme une frontière administrative précisément tracée. Cette page relie trois guides de destination déjà publiés sur Europe Explorer.',
+    support: 'La Bohême du Sud est présentée ici comme un territoire touristique et géographique, et non comme une frontière administrative précisément tracée. Cette page relie quatre guides de destination déjà publiés sur Europe Explorer.',
     cta: 'Explorer la Bohême du Sud sur la carte',
-    discoveryHeading: 'Trois lieux pour commencer',
+    discoveryHeading: 'Quatre lieux pour commencer',
     discoveryIntro: 'Chacun révèle un visage différent de la région : une cité royale animée, un centre historique exceptionnellement préservé et un château romantique au-dessus de la Vltava.',
     back: 'Retour en Tchéquie',
     tag: 'GUIDE RÉGIONAL',
     cards: [
       ['České Budějovice', 'Cité royale au confluent de la Vltava et de la Malše, avec une grande place et la Tour noire.', '/places/czechia/ceske-budejovice'],
       ['Český Krumlov', 'Ville historique lovée dans un méandre de la Vltava, avec un ensemble de château inscrit à l’UNESCO.', '/places/czechia/cesky-krumlov'],
-      ['Hluboká nad Vltavou', 'Château néogothique au-dessus de la rivière, parc paysager et histoire des Schwarzenberg.', '/places/czechia/hluboka-nad-vltavou']
+      ['Hluboká nad Vltavou', 'Château néogothique au-dessus de la rivière, parc paysager et histoire des Schwarzenberg.', '/places/czechia/hluboka-nad-vltavou'],
+      ['Třeboň', 'Ville Renaissance au milieu des étangs, marquée par les Rosenberg et sa place historique.', '/places/czechia/trebon']
     ]
   },
   it: {
@@ -109,16 +114,17 @@ const LANGS = {
     eyebrow: 'CECHIA · BOEMIA MERIDIONALE',
     kicker: 'Un paesaggio di acque, torri, castelli e città antiche',
     hook: 'La Boemia meridionale ha un ritmo tutto suo. La Moldava collega la città reale di České Budějovice alla sagoma fiabesca di Český Krumlov e al castello di Hluboká. Oltre le città si apre un mosaico di stagni, foreste, villaggi e piccoli centri storici. Per secoli la gestione delle acque ha modellato il territorio; le case rinascimentali e l’architettura barocca rurale raccontano antiche stagioni di prosperità. Dalle piazze cittadine bastano pochi passi per raggiungere un fiume, uno stagno tranquillo o i boschi della Foresta Boema.',
-    support: 'Qui la Boemia meridionale è considerata un’area turistica e geografica, non un confine amministrativo tracciato con precisione. La pagina collega tre guide dedicate a destinazioni già presenti su Europe Explorer.',
+    support: 'Qui la Boemia meridionale è considerata un’area turistica e geografica, non un confine amministrativo tracciato con precisione. La pagina collega quattro guide dedicate a destinazioni già presenti su Europe Explorer.',
     cta: 'Esplora la Boemia meridionale sulla mappa',
-    discoveryHeading: 'Tre luoghi da cui iniziare',
+    discoveryHeading: 'Quattro luoghi da cui iniziare',
     discoveryIntro: 'Ognuno racconta un volto diverso della regione: una vivace città reale, un centro storico eccezionalmente conservato e un castello romantico sopra la Moldava.',
     back: 'Torna alla Cechia',
     tag: 'GUIDA REGIONALE',
     cards: [
       ['České Budějovice', 'Città reale alla confluenza della Moldava e della Malše, con una grande piazza e la Torre Nera.', '/places/czechia/ceske-budejovice'],
       ['Český Krumlov', 'Città storica abbracciata da un’ansa della Moldava, con il complesso del castello riconosciuto dall’UNESCO.', '/places/czechia/cesky-krumlov'],
-      ['Hluboká nad Vltavou', 'Castello neogotico sopra il fiume, parco paesaggistico e storia degli Schwarzenberg.', '/places/czechia/hluboka-nad-vltavou']
+      ['Hluboká nad Vltavou', 'Castello neogotico sopra il fiume, parco paesaggistico e storia degli Schwarzenberg.', '/places/czechia/hluboka-nad-vltavou'],
+      ['Třeboň', 'Città rinascimentale tra gli stagni, legata ai Rosenberg e alla sua piazza storica.', '/places/czechia/trebon']
     ]
   },
   nl: {
@@ -128,16 +134,17 @@ const LANGS = {
     eyebrow: 'TSJECHIË · ZUID-BOHEMEN',
     kicker: 'Een landschap van water, torens, kastelen en oude steden',
     hook: 'Zuid-Bohemen heeft een eigen ritme. De Moldau verbindt de koningsstad České Budějovice met het sprookjesachtige silhouet van Český Krumlov en het kasteel Hluboká. Verderop ligt een mozaïek van vijvers, bossen, dorpen en kleine historische steden. Eeuwenlang heeft waterbeheer het landschap gevormd; renaissancehuizen en landelijke barokarchitectuur herinneren aan vroegere welvaart. Vanaf de levendige stadspleinen is het nooit ver naar een rivier, een stille vijver of de bossen van het Bohemer Woud.',
-    support: 'Zuid-Bohemen wordt hier behandeld als een toeristisch en geografisch gebied, niet als een exact afgebakende bestuurlijke grens. Deze pagina verbindt drie bestemmingsgidsen die al op Europe Explorer beschikbaar zijn.',
+    support: 'Zuid-Bohemen wordt hier behandeld als een toeristisch en geografisch gebied, niet als een exact afgebakende bestuurlijke grens. Deze pagina verbindt vier bestemmingsgidsen die al op Europe Explorer beschikbaar zijn.',
     cta: 'Ontdek Zuid-Bohemen op de kaart',
-    discoveryHeading: 'Drie plekken om mee te beginnen',
+    discoveryHeading: 'Vier plekken om mee te beginnen',
     discoveryIntro: 'Elk laat een ander gezicht van Zuid-Bohemen zien: een levendige koningsstad, een uitzonderlijk goed bewaard historisch centrum en een romantisch kasteel boven de Moldau.',
     back: 'Terug naar Tsjechië',
     tag: 'REGIONALE GIDS',
     cards: [
       ['České Budějovice', 'Koningsstad aan de samenvloeiing van de Moldau en Malše, met een groot plein en de Zwarte Toren.', '/places/czechia/ceske-budejovice'],
       ['Český Krumlov', 'Historische stad in een bocht van de Moldau, met een kasteelcomplex op de UNESCO-lijst.', '/places/czechia/cesky-krumlov'],
-      ['Hluboká nad Vltavou', 'Neogotisch kasteel boven de rivier, een landschapspark en de geschiedenis van de Schwarzenbergs.', '/places/czechia/hluboka-nad-vltavou']
+      ['Hluboká nad Vltavou', 'Neogotisch kasteel boven de rivier, een landschapspark en de geschiedenis van de Schwarzenbergs.', '/places/czechia/hluboka-nad-vltavou'],
+      ['Třeboň', 'Renaissancestad tussen de vijvers, met de geschiedenis van de Rosenbergs en een historisch plein.', '/places/czechia/trebon']
     ]
   }
 }
