@@ -38,7 +38,7 @@ const LANGS = {
   de: {
     locale: "de_DE",
     title: "Prag – historische Viertel, Sehenswürdigkeiten und Geschichten der Hauptstadt | Europe Explorer",
-    description: "Entdecken Sie Prag: die Altstädter Ring, die Prager Burg und das Nationaltheater. Drei eigenständige Reiseführer erzählen von der tschechischen Hauptstadt.",
+    description: "Entdecken Sie Prag: den Altstädter Ring, die Prager Burg und das Nationaltheater. Drei eigenständige Reiseführer erzählen von der tschechischen Hauptstadt.",
     eyebrow: "TSCHECHIEN · PRAG",
     kicker: "Eine Hauptstadt voller Geschichte aus tausend Jahren",
     hook: "Prags Panorama wird von Türmen, Kuppeln, Brücken und Dächern geprägt. Die eigentliche Geschichte der Stadt entfaltet sich jedoch in ihren Vierteln und Sehenswürdigkeiten. Von den mittelalterlichen Gassen der Altstadt über die weitläufige Prager Burg bis zum Nationaltheater an der Moldau begegnen sich hier unterschiedliche Kapitel tschechischer Geschichte, Architektur und Kultur.",
