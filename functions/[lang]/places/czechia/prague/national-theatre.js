@@ -1,3 +1,5 @@
+import {destinationDiscoveryHtml} from "../../../../_lib/destination-discovery.js";
+
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/prague/national-theatre'
 const CENTER = { lat: '50.0810', lon: '14.4136', zoom: '17' }
@@ -24,7 +26,7 @@ const LANGS = {
     ],
     fact:'Národní divadlo bylo poprvé otevřeno 11. června 1881, požár přišel 12. srpna téhož roku a obnovená budova se otevřela 18. listopadu 1883.',
     discover:'Objevujte další pražské památky', intro:'Národní divadlo stojí na hranici historických pražských čtvrtí. Odtud můžete pokračovat k nejznámějším místům na obou březích Vltavy.',
-    related:[['Pražský hrad','Královské sídlo nad Vltavou','/places/czechia/prague/castle'],['Staroměstské náměstí','Staroměstská radnice a orloj','/places/czechia/prague/old-town-square']]
+
   },
   de: {
     locale:'de_DE', title:'Nationaltheater Prag – Josef Zítek, Brand und Wiederaufbau | Europe Explorer',
@@ -48,7 +50,7 @@ const LANGS = {
     ],
     fact:'Das Nationaltheater wurde am 11. Juni 1881 eröffnet, brannte am 12. August desselben Jahres und öffnete am 18. November 1883 erneut.',
     discover:'Entdecken Sie weitere Prager Sehenswürdigkeiten', intro:'Das Nationaltheater liegt zwischen den historischen Prager Stadtteilen. Von hier aus führen Wege zu bekannten Orten an beiden Ufern der Moldau.',
-    related:[['Prager Burg','Königlicher Sitz über der Moldau','/places/czechia/prague/castle'],['Altstädter Ring','Altes Rathaus und Astronomische Uhr','/places/czechia/prague/old-town-square']]
+
   },
   en: {
     locale:'en_US', title:'Prague National Theatre – Josef Zítek, the fire and a remarkable revival | Europe Explorer',
@@ -72,7 +74,7 @@ const LANGS = {
     ],
     fact:'The National Theatre first opened on 11 June 1881, was devastated by fire on 12 August, and reopened on 18 November 1883.',
     discover:'Discover more Prague landmarks', intro:'The National Theatre stands between Prague’s historic districts. From here, explore celebrated places on both banks of the Vltava.',
-    related:[['Prague Castle','The historic seat above the Vltava','/places/czechia/prague/castle'],['Old Town Square','The Old Town Hall and Astronomical Clock','/places/czechia/prague/old-town-square']]
+
   },
   es: {
     locale:'es_ES', title:'Teatro Nacional de Praga – Josef Zítek, el incendio y la reconstrucción | Europe Explorer',
@@ -96,7 +98,7 @@ const LANGS = {
     ],
     fact:'El Teatro Nacional abrió el 11 de junio de 1881, sufrió un incendio el 12 de agosto y volvió a abrir el 18 de noviembre de 1883.',
     discover:'Descubre otros monumentos de Praga', intro:'El Teatro Nacional se encuentra entre los barrios históricos de Praga. Desde aquí puedes continuar hacia lugares emblemáticos de ambas orillas del Moldava.',
-    related:[['Castillo de Praga','La histórica residencia sobre el Moldava','/places/czechia/prague/castle'],['Plaza de la Ciudad Vieja','El Ayuntamiento Viejo y el reloj astronómico','/places/czechia/prague/old-town-square']]
+
   },
   fr: {
     locale:'fr_FR', title:'Théâtre national de Prague – Josef Zítek, l’incendie et la renaissance | Europe Explorer',
@@ -120,7 +122,7 @@ const LANGS = {
     ],
     fact:'Le Théâtre national ouvrit le 11 juin 1881, fut ravagé par un incendie le 12 août et rouvrit le 18 novembre 1883.',
     discover:'Découvrez d’autres monuments de Prague', intro:'Le Théâtre national se trouve entre les quartiers historiques de Prague. De là, partez à la découverte des deux rives de la Vltava.',
-    related:[['Château de Prague','La résidence historique au-dessus de la Vltava','/places/czechia/prague/castle'],['Place de la Vieille-Ville','L’ancien hôtel de ville et l’horloge astronomique','/places/czechia/prague/old-town-square']]
+
   },
   it: {
     locale:'it_IT', title:'Teatro Nazionale di Praga – Josef Zítek, l’incendio e la rinascita | Europe Explorer',
@@ -144,7 +146,7 @@ const LANGS = {
     ],
     fact:'Il Teatro Nazionale aprì l’11 giugno 1881, fu devastato da un incendio il 12 agosto e riaprì il 18 novembre 1883.',
     discover:'Scopri altri monumenti di Praga', intro:'Il Teatro Nazionale si trova tra i quartieri storici di Praga. Da qui puoi proseguire alla scoperta di entrambe le rive della Moldava.',
-    related:[['Castello di Praga','La residenza storica sopra la Moldava','/places/czechia/prague/castle'],['Piazza della Città Vecchia','Municipio Vecchio e orologio astronomico','/places/czechia/prague/old-town-square']]
+
   },
   nl: {
     locale:'nl_NL', title:'Nationaal Theater Praag – Josef Zítek, de brand en de wederopbouw | Europe Explorer',
@@ -168,7 +170,7 @@ const LANGS = {
     ],
     fact:'Het Nationaal Theater opende op 11 juni 1881, werd op 12 augustus door brand verwoest en heropende op 18 november 1883.',
     discover:'Ontdek meer bezienswaardigheden in Praag', intro:'Het Nationaal Theater ligt tussen de historische wijken van Praag. Vanaf hier ontdek je bijzondere plekken aan beide oevers van de Moldau.',
-    related:[['Praagse Burcht','Historische residentie boven de Moldau','/places/czechia/prague/castle'],['Oudestadsplein','Het Oude Stadhuis en de astronomische klok','/places/czechia/prague/old-town-square']]
+
   }
 }
 const SUPPORTED = Object.keys(LANGS)
@@ -193,8 +195,9 @@ export async function onRequestGet({params}) {
   const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\n')
   const langLinks = SUPPORTED.map(code => '<a href="/' + code + SLUG + '" hreflang="' + code + '" lang="' + code + '"' + (code===lang?' class="active" aria-current="page"':'') + '>' + code.toUpperCase() + '</a>').join('')
   const paragraphs = t.paragraphs.map(p => '<p>' + esc(p) + '</p>').join('')
+  const discovery = destinationDiscoveryHtml(lang, 'cz-prague-national-theatre')
   const second = t.second.map(p => '<p>' + esc(p) + '</p>').join('')
-  const cards = t.related.map(([name,note,href]) => '<a class="card" href="/' + lang + href + '"><strong>' + esc(name) + '</strong><span>' + esc(note) + '</span></a>').join('')
+
   const jsonLd = [
     {'@context':'https://schema.org','@type':'TouristAttraction','name':t.current,'description':t.description,'url':canonical,'geo':{'@type':'GeoCoordinates','latitude':CENTER.lat,'longitude':CENTER.lon}},
     {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[
@@ -228,7 +231,7 @@ export async function onRequestGet({params}) {
 <figure class="hero-media"><img class="hero-photo" src="${PHOTO.src}" alt="${esc(t.alt)}" width="1280" height="960" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.file}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </section>
 <section class="story" aria-labelledby="story-title"><div class="story-inner"><h2 id="story-title">${esc(t.storyTitle)}</h2>${paragraphs}<h3>${esc(t.secondTitle)}</h3>${second}<div class="fact"><strong>${lang==='cs'?'Věděli jste?':lang==='de'?'Schon gewusst?':lang==='en'?'Did you know?':lang==='es'?'¿Sabías que…?':lang==='fr'?'Le saviez-vous ?':lang==='it'?'Lo sapevi?':'Wist je dat?'}</strong> ${esc(t.fact)}</div></div></section>
-<!-- Shared destination middleware injects the generated nearest-eight discovery list. -->
+${discovery}
 </main><footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/">${esc(t.back)} ↗</a></footer>
 </div></body></html>`
   return new Response(html,{headers:{'content-type':'text/html; charset=utf-8','cache-control':'public, max-age=300, s-maxage=1800','x-content-type-options':'nosniff'}})
