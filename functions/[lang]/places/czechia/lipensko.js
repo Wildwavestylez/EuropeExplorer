@@ -372,7 +372,7 @@ export async function onRequestGet({ params }) {
       ]
     }
   ]
-  const cards = t.cards.map(([name, description, route]) => '<a class="place-card" href="/' + lang + route + '"><span class="place-name">' + escapeHtml(name) + '</span><span class="place-description">' + escapeHtml(description) + '</span><span class="place-arrow" aria-hidden="true">↗</span></a>').join('')
+  const cards = t.cards.map(([name, description, route]) => '<a class="place-card" href="' + route + '&lang=' + lang + '"><span class="place-name">' + escapeHtml(name) + '</span><span class="place-description">' + escapeHtml(description) + '</span><span class="place-arrow" aria-hidden="true">↗</span></a>').join('')
 
   const html = `<!doctype html>
 <html lang="${lang}">
