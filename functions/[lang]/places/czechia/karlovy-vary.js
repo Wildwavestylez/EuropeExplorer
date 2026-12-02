@@ -9,9 +9,9 @@ const LANGS = {
     description: 'Poznejte Karlovy Vary, slavné lázeňské město s termálními prameny, ikonickými kolonádami a památkami zapsanými na seznamu UNESCO.',
     eyebrow: 'ZÁPADNÍ ČECHY · ČESKO',
     kicker: 'Lázeňská elegance v údolí řeky Teplé',
-    hook: 'Karlovy Vary vyrostly kolem horkých minerálních pramenů, jejichž objev je podle pověsti spojen s císařem Karlem IV. Kolonády, lázeňské paláce a jedinečná atmosféra města jsou součástí světového dědictví UNESCO od roku 2021.',
+    hook: "Karlovy Vary se zrodily z pramenů v hlubokém údolí řeky Teplé, kde se lázeňská architektura postupně přizpůsobila strmým svahům i lesům nad městem. Podle známé pověsti objevil horký pramen při lovu doprovod císaře Karla IV.; historické jádro města se začalo formovat ve 14. století a roku 1370 získalo městská privilegia. Dnešní podobu centra však výrazně utvářel především rozkvět 18. a 19. století: kolonády, lázeňské domy, divadlo i reprezentativní hotely vytvořily jedinečné prostředí pro léčebné pobyty a společenský život. Karlovy Vary jsou od roku 2021 součástí sériové památky UNESCO Slavná lázeňská města Evropy.",
     support: 'Projděte se kolem Vřídla, historických kolonád i méně známých míst a příběhů, které utvářejí zdejší lázeňskou tradici.',
-    cta: 'Prozkoumat město', back: 'Zpět na Europe Explorer', tag: 'MAPA OBJEVŮ',
+    cta: "Prozkoumat na mapě",
     tagline: 'Místa, příběhy a nečekané objevy'
   },
   de: {
@@ -20,9 +20,9 @@ const LANGS = {
     description: 'Entdecke Karlsbad mit seinen heißen Mineralquellen, prachtvollen Kolonnaden und dem UNESCO-Welterbe der europäischen Kurstädte.',
     eyebrow: 'WESTBÖHMEN · TSCHECHIEN',
     kicker: 'Elegante Kurarchitektur im Tal der Teplá',
-    hook: 'Karlsbad entstand rund um seine heißen Mineralquellen, deren Entdeckung der Überlieferung nach mit Kaiser Karl IV. verbunden ist. Kolonnaden, Kurpaläste und die besondere Atmosphäre der Stadt gehören seit 2021 zum UNESCO-Welterbe der Great Spa Towns of Europe.',
+    hook: "Karlsbad entstand aus den heißen Quellen im tief eingeschnittenen Tal der Teplá, wo sich die Kurarchitektur nach und nach an steile Hänge und die bewaldeten Höhen über der Stadt anpasste. Der Überlieferung nach entdeckte das Gefolge Kaiser Karls IV. die Quelle während einer Jagd; der Ort entwickelte sich im 14. Jahrhundert und erhielt 1370 Stadtrechte. Sein heutiges Erscheinungsbild wurde jedoch vor allem von der Blütezeit des 18. und 19. Jahrhunderts geprägt. Kolonnaden, Kurhäuser, Theater und repräsentative Hotels schufen eine besondere Bühne für Heilaufenthalte und gesellschaftliches Leben. Seit 2021 gehört Karlsbad zur seriellen UNESCO-Welterbestätte Great Spa Towns of Europe.",
     support: 'Entdecke die Sprudelquelle, historische Kolonnaden und weniger bekannte Orte und Geschichten, die Karlsbads Kurtradition prägen.',
-    cta: 'Stadt erkunden', back: 'Zurück zu Europe Explorer', tag: 'ENTDECKUNGSKARTE',
+    cta: "Auf der Karte entdecken",
     tagline: 'Orte, Geschichten und unerwartete Entdeckungen'
   },
   en: {
@@ -31,9 +31,9 @@ const LANGS = {
     description: 'Explore Karlovy Vary, the celebrated Czech spa town known for its thermal springs, elegant colonnades and UNESCO-listed spa heritage.',
     eyebrow: 'WEST BOHEMIA · CZECHIA',
     kicker: 'Spa elegance in the valley of the Teplá',
-    hook: 'Karlovy Vary grew around its hot mineral springs, whose discovery is traditionally linked to Emperor Charles IV. Its colonnades, grand spa buildings and distinctive atmosphere have formed part of the UNESCO-listed Great Spa Towns of Europe since 2021.',
+    hook: "Karlovy Vary grew from hot springs in the steep-sided valley of the Teplá River, where spa architecture gradually adapted to the slopes and the wooded heights above the town. According to the familiar legend, members of Emperor Charles IV’s hunting party discovered the spring; the settlement took shape in the 14th century and received town privileges in 1370. Much of the centre’s present character, however, dates from the prosperous 18th and 19th centuries. Colonnades, spa houses, a theatre and grand hotels created a distinctive setting for treatment, leisure and social life. Since 2021, Karlovy Vary has formed part of the UNESCO World Heritage property Great Spa Towns of Europe.",
     support: 'Explore the Hot Spring, historic colonnades and quieter places and stories that reveal the town’s remarkable spa heritage.',
-    cta: 'Explore the city', back: 'Back to Europe Explorer', tag: 'DISCOVERY MAP',
+    cta: "Explore on the map",
     tagline: 'Places, stories and unexpected discoveries'
   },
   es: {
@@ -42,9 +42,9 @@ const LANGS = {
     description: 'Descubre Karlovy Vary, la célebre ciudad balneario checa de aguas termales, elegantes columnatas y patrimonio reconocido por la UNESCO.',
     eyebrow: 'BOHEMIA OCCIDENTAL · CHEQUIA',
     kicker: 'Elegancia termal en el valle del río Teplá',
-    hook: 'Karlovy Vary creció alrededor de sus fuentes minerales calientes, cuyo descubrimiento se vincula tradicionalmente con el emperador Carlos IV. Sus columnatas, edificios balnearios y su singular ambiente forman parte del conjunto de Grandes Ciudades Balneario de Europa, inscrito por la UNESCO en 2021.',
+    hook: "Karlovy Vary nació alrededor de fuentes termales en el profundo valle del río Teplá, donde la arquitectura balnearia se adaptó poco a poco a las laderas y a los bosques que dominan la ciudad. Según la conocida leyenda, miembros del séquito de Carlos IV descubrieron el manantial durante una cacería; el asentamiento tomó forma en el siglo XIV y recibió privilegios urbanos en 1370. Sin embargo, buena parte del aspecto actual del centro procede del auge de los siglos XVIII y XIX. Columnatas, casas de baños, un teatro y hoteles monumentales crearon un escenario singular para los tratamientos, el ocio y la vida social. Desde 2021, Karlovy Vary forma parte del conjunto Patrimonio Mundial de la UNESCO Great Spa Towns of Europe.",
     support: 'Explora el géiser Vřídlo, las históricas columnatas y rincones e historias menos conocidos que revelan la tradición balnearia de la ciudad.',
-    cta: 'Explorar la ciudad', back: 'Volver a Europe Explorer', tag: 'MAPA DE DESCUBRIMIENTOS',
+    cta: "Explorar en el mapa",
     tagline: 'Lugares, historias y descubrimientos inesperados'
   },
   fr: {
@@ -53,9 +53,9 @@ const LANGS = {
     description: 'Explorez Karlovy Vary, célèbre ville thermale tchèque, connue pour ses sources chaudes, ses élégantes colonnades et son patrimoine UNESCO.',
     eyebrow: 'BOHÊME DE L’OUEST · TCHÉQUIE',
     kicker: 'L’élégance thermale dans la vallée de la Teplá',
-    hook: 'Karlovy Vary s’est développée autour de ses sources minérales chaudes, dont la découverte est traditionnellement associée à l’empereur Charles IV. Ses colonnades, ses palais thermaux et son atmosphère singulière font partie des Grandes villes d’eaux d’Europe inscrites à l’UNESCO depuis 2021.',
+    hook: "Karlovy Vary s’est développée autour de sources chaudes dans la vallée encaissée de la Teplá, où l’architecture thermale s’est progressivement adaptée aux pentes et aux forêts qui dominent la ville. Selon la légende bien connue, des membres de la suite de Charles IV découvrirent la source lors d’une chasse ; la localité prit forme au XIVe siècle et reçut des privilèges urbains en 1370. Le visage actuel du centre doit toutefois beaucoup à l’essor des XVIIIe et XIXe siècles. Colonnades, établissements thermaux, théâtre et grands hôtels composèrent un décor singulier pour les cures, les loisirs et la vie mondaine. Depuis 2021, Karlovy Vary fait partie du bien en série Great Spa Towns of Europe inscrit au patrimoine mondial de l’UNESCO.",
     support: 'Partez à la découverte du geyser Vřídlo, des colonnades historiques et de lieux et récits plus discrets qui racontent la tradition thermale de la ville.',
-    cta: 'Explorer la ville', back: 'Retour à Europe Explorer', tag: 'CARTE DES DÉCOUVERTES',
+    cta: "Explorer sur la carte",
     tagline: 'Lieux, histoires et découvertes inattendues'
   },
   it: {
@@ -64,9 +64,9 @@ const LANGS = {
     description: 'Esplora Karlovy Vary, celebre città termale ceca con sorgenti calde, eleganti colonnati e un patrimonio riconosciuto dall’UNESCO.',
     eyebrow: 'BOEMIA OCCIDENTALE · CECHIA',
     kicker: 'Eleganza termale nella valle del fiume Teplá',
-    hook: 'Karlovy Vary si è sviluppata intorno alle sue sorgenti minerali calde, la cui scoperta è tradizionalmente legata all’imperatore Carlo IV. I colonnati, gli edifici termali e l’atmosfera particolare della città fanno parte delle Grandi città termali d’Europa, iscritte dall’UNESCO nel 2021.',
+    hook: "Karlovy Vary nacque attorno alle sorgenti calde nella profonda valle del fiume Teplá, dove l’architettura termale si adattò gradualmente ai pendii e ai boschi che sovrastano la città. Secondo la nota leggenda, alcuni membri del seguito di Carlo IV scoprirono la sorgente durante una battuta di caccia; l’abitato prese forma nel XIV secolo e ottenne i privilegi cittadini nel 1370. L’aspetto attuale del centro, tuttavia, deve molto soprattutto al periodo di prosperità del XVIII e XIX secolo. Colonnati, edifici termali, un teatro e grandi alberghi crearono uno scenario particolare per le cure, il tempo libero e la vita sociale. Dal 2021 Karlovy Vary fa parte del sito seriale UNESCO Great Spa Towns of Europe.",
     support: 'Scopri il geyser Vřídlo, gli storici colonnati e luoghi e storie meno conosciuti che raccontano la tradizione termale della città.',
-    cta: 'Esplora la città', back: 'Torna a Europe Explorer', tag: 'MAPPA DELLE SCOPERTE',
+    cta: "Esplora sulla mappa",
     tagline: 'Luoghi, storie e scoperte inaspettate'
   },
   nl: {
@@ -75,9 +75,9 @@ const LANGS = {
     description: 'Ontdek Karlovy Vary, de beroemde Tsjechische kuurstad met thermale bronnen, elegante colonnades en UNESCO-werelderfgoed.',
     eyebrow: 'WEST-BOHEMEN · TSJECHIË',
     kicker: 'Kuuroordallure in het dal van de Teplá',
-    hook: 'Karlovy Vary ontwikkelde zich rond de hete mineraalbronnen, waarvan de ontdekking volgens de overlevering verbonden is met keizer Karel IV. De colonnades, kuurpaleizen en bijzondere sfeer van de stad maken sinds 2021 deel uit van het UNESCO-werelderfgoed Great Spa Towns of Europe.',
+    hook: "Karlovy Vary ontstond rond warme bronnen in het diepe dal van de Teplá, waar de kuurarchitectuur zich geleidelijk aanpaste aan de hellingen en de beboste hoogten boven de stad. Volgens de bekende overlevering ontdekten leden van het gevolg van keizer Karel IV de bron tijdens een jachtpartij; de nederzetting kreeg in de 14e eeuw vorm en ontving in 1370 stadsrechten. Het huidige aanzien van het centrum werd vooral bepaald door de bloeiperiode in de 18e en 19e eeuw. Colonnades, kuurgebouwen, een theater en statige hotels vormden een bijzonder decor voor behandelingen, ontspanning en sociaal leven. Sinds 2021 maakt Karlovy Vary deel uit van het UNESCO-werelderfgoed Great Spa Towns of Europe.",
     support: 'Ontdek de geiser Vřídlo, historische colonnades en minder bekende plekken en verhalen die de kuurtraditie van de stad laten zien.',
-    cta: 'Verken de stad', back: 'Terug naar Europe Explorer', tag: 'ONTDEKKINGSKAART',
+    cta: "Verken op de kaart",
     tagline: 'Plekken, verhalen en onverwachte ontdekkingen'
   }
 }
