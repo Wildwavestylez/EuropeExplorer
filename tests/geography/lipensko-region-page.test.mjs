@@ -49,12 +49,12 @@ test("Lipensko page contains localized editorial story, verified photo credit an
   assert.match(page, /lat=48\.7379680987&lon=14\.1105410671/);
 });
 
-test("Czechia and South Bohemia navigation both expose Lipensko in every locale", () => {
+test("Lipensko is linked from South Bohemia but intentionally omitted from the Czechia country directory", () => {
   const country = read("../../functions/[lang]/places/czechia.js");
   const south = read("../../functions/[lang]/places/czechia/south-bohemia.js");
-  assert.match(country, /lipnoRegionName/);
-  assert.match(country, /places\/czechia\/lipensko/);
-  assert.match(south, /places\/czechia\/lipensko/);
+  assert.doesNotMatch(country, /lipnoRegionName/);
+  assert.doesNotMatch(country, /places\\/czechia\\/lipensko/);
+  assert.match(south, /places\\/czechia\\/lipensko/);
   for (const locale of locales) {
     assert.ok(country.includes("  " + locale + ": {"));
     assert.ok(south.includes("  " + locale + ": {"));
