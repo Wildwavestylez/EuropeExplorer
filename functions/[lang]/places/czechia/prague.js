@@ -17,7 +17,7 @@ const LANGS = {
     support: "Tato stránka slouží jako regionální rozcestník Prahy. Vyberte si některou z připravených destinací a pokračujte k jejímu vlastnímu příběhu i zajímavostem v okolí.",
     cta: "Prozkoumat Prahu na mapě",
     discoveryHeading: "Pražská místa, která stojí za objevování",
-    discoveryIntro: "Začněte třemi samostatnými průvodci po nejvýraznějších pražských místech.",
+    discoveryIntro: "Vyberte si z pěti samostatných průvodců po nejvýraznějších pražských místech.",
     back: "Zpět na Českou republiku",
     tag: "REGIONÁLNÍ PRŮVODCE",
     cards: [
@@ -32,6 +32,14 @@ const LANGS = {
       [
         "Národní divadlo",
         "/places/czechia/prague/national-theatre"
+      ],
+      [
+        "Karlův most",
+        "/places/czechia/prague/charles-bridge"
+      ],
+      [
+        "Václavské náměstí",
+        "/places/czechia/prague/wenceslas-square"
       ]
     ],
   },
@@ -45,7 +53,7 @@ const LANGS = {
     support: "Diese Seite ist der regionale Einstieg zu Prag. Wählen Sie einen der vorhandenen Reiseführer und entdecken Sie seine eigene Geschichte sowie die Sehenswürdigkeiten der Umgebung.",
     cta: "Prag auf der Karte entdecken",
     discoveryHeading: "Sehenswerte Orte in Prag",
-    discoveryIntro: "Beginnen Sie mit drei eigenständigen Führern zu besonders prägenden Orten der Stadt.",
+    discoveryIntro: "Entdecken Sie fünf eigenständige Reiseführer zu den prägendsten Orten Prags.",
     back: "Zurück zu Tschechien",
     tag: "REGIONALFÜHRER",
     cards: [
@@ -60,6 +68,14 @@ const LANGS = {
       [
         "Nationaltheater",
         "/places/czechia/prague/national-theatre"
+      ],
+      [
+        "Karlsbrücke",
+        "/places/czechia/prague/charles-bridge"
+      ],
+      [
+        "Wenzelsplatz",
+        "/places/czechia/prague/wenceslas-square"
       ]
     ],
   },
@@ -73,7 +89,7 @@ const LANGS = {
     support: "This page is Prague’s regional directory. Choose one of the existing destination guides to explore its own story and the places around it.",
     cta: "Explore Prague on the map",
     discoveryHeading: "Places to discover in Prague",
-    discoveryIntro: "Start with three dedicated guides to some of the city’s most distinctive places.",
+    discoveryIntro: "Choose from five dedicated guides to some of Prague’s most distinctive places.",
     back: "Back to Czechia",
     tag: "REGIONAL GUIDE",
     cards: [
@@ -88,6 +104,14 @@ const LANGS = {
       [
         "National Theatre",
         "/places/czechia/prague/national-theatre"
+      ],
+      [
+        "Charles Bridge",
+        "/places/czechia/prague/charles-bridge"
+      ],
+      [
+        "Wenceslas Square",
+        "/places/czechia/prague/wenceslas-square"
       ]
     ],
   },
@@ -101,7 +125,7 @@ const LANGS = {
     support: "Esta página es el directorio regional de Praga. Elige una de las guías de destinos disponibles y descubre su historia y los lugares de los alrededores.",
     cta: "Explorar Praga en el mapa",
     discoveryHeading: "Lugares de Praga por descubrir",
-    discoveryIntro: "Empieza con tres guías dedicadas a algunos de los lugares más representativos de la ciudad.",
+    discoveryIntro: "Elige entre cinco guías dedicadas a algunos de los lugares más representativos de Praga.",
     back: "Volver a Chequia",
     tag: "GUÍA REGIONAL",
     cards: [
@@ -116,6 +140,14 @@ const LANGS = {
       [
         "Teatro Nacional",
         "/places/czechia/prague/national-theatre"
+      ],
+      [
+        "Puente de Carlos",
+        "/places/czechia/prague/charles-bridge"
+      ],
+      [
+        "Plaza de Wenceslao",
+        "/places/czechia/prague/wenceslas-square"
       ]
     ],
   },
@@ -129,7 +161,7 @@ const LANGS = {
     support: "Cette page est le répertoire régional de Prague. Choisissez l’un des guides de destination existants pour découvrir son histoire et les lieux alentour.",
     cta: "Explorer Prague sur la carte",
     discoveryHeading: "Les lieux de Prague à découvrir",
-    discoveryIntro: "Commencez par trois guides consacrés à certains des lieux les plus emblématiques de la ville.",
+    discoveryIntro: "Choisissez parmi cinq guides consacrés aux lieux les plus emblématiques de Prague.",
     back: "Retour en Tchéquie",
     tag: "GUIDE RÉGIONAL",
     cards: [
@@ -144,6 +176,14 @@ const LANGS = {
       [
         "Théâtre national",
         "/places/czechia/prague/national-theatre"
+      ],
+      [
+        "Pont Charles",
+        "/places/czechia/prague/charles-bridge"
+      ],
+      [
+        "Place Venceslas",
+        "/places/czechia/prague/wenceslas-square"
       ]
     ],
   },
@@ -157,7 +197,7 @@ const LANGS = {
     support: "Questa pagina è il punto di accesso regionale a Praga. Scegli una delle guide dedicate alle destinazioni già disponibili e scopri la loro storia e i dintorni.",
     cta: "Esplora Praga sulla mappa",
     discoveryHeading: "Luoghi di Praga da scoprire",
-    discoveryIntro: "Inizia con tre guide dedicate ad alcuni dei luoghi più rappresentativi della città.",
+    discoveryIntro: "Scegli tra cinque guide dedicate ad alcuni dei luoghi più rappresentativi di Praga.",
     back: "Torna alla Cechia",
     tag: "GUIDA REGIONALE",
     cards: [
@@ -172,6 +212,14 @@ const LANGS = {
       [
         "Teatro Nazionale",
         "/places/czechia/prague/national-theatre"
+      ],
+      [
+        "Ponte Carlo",
+        "/places/czechia/prague/charles-bridge"
+      ],
+      [
+        "Piazza San Venceslao",
+        "/places/czechia/prague/wenceslas-square"
       ]
     ],
   },
@@ -185,7 +233,7 @@ const LANGS = {
     support: "Deze pagina is de regionale wegwijzer voor Praag. Kies een van de bestaande bestemmingsgidsen en ontdek het eigen verhaal en de bezienswaardigheden in de omgeving.",
     cta: "Ontdek Praag op de kaart",
     discoveryHeading: "Praagse plekken om te ontdekken",
-    discoveryIntro: "Begin met drie aparte gidsen over enkele van de meest kenmerkende plekken van de stad.",
+    discoveryIntro: "Kies uit vijf aparte gidsen over enkele van de meest kenmerkende plekken van Praag.",
     back: "Terug naar Tsjechië",
     tag: "REGIONALE GIDS",
     cards: [
@@ -200,6 +248,14 @@ const LANGS = {
       [
         "Nationaal Theater",
         "/places/czechia/prague/national-theatre"
+      ],
+      [
+        "Karelsbrug",
+        "/places/czechia/prague/charles-bridge"
+      ],
+      [
+        "Wenceslausplein",
+        "/places/czechia/prague/wenceslas-square"
       ]
     ],
   }
