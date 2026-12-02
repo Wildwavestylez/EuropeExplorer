@@ -5,7 +5,7 @@ const SLUG = '/places/czechia/ceske-budejovice'
 const CENTER = { lat: '48.97456', lon: '14.47428', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ottokar_II_Square_in_%C4%8Cesk%C3%A9_Bud%C4%9Bjovice.jpg/1280px-Ottokar_II_Square_in_%C4%8Cesk%C3%A9_Bud%C4%9Bjovice.jpg',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/7/7d/Ottokar_II_Square_in_%C4%8Cesk%C3%A9_Bud%C4%9Bjovice.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Ottokar_II_Square_in_%C4%8Cesk%C3%A9_Bud%C4%9Bjovice.jpg',
   author: 'josefwonder',
   license: 'CC BY-SA 4.0',
@@ -188,7 +188,7 @@ export async function onRequestGet({ params }) {
 <main>
 <section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span><a href="/${lang}${region.route}">${escapeHtml(REGION[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">České Budějovice</span></nav>
 <div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>České Budějovice</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="853" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="6000" height="4000" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 </main>
