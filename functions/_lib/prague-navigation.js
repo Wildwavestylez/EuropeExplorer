@@ -23,19 +23,18 @@ const TYPE = {
   nl: { city: 'stad', landmark: 'bezienswaardigheid', historic_area: 'historisch gebied', museum: 'museum', natural_place: 'natuurgebied', other: 'bestemming' }
 }
 const CURRENT = {
-  cs: 'Pražský hrad', de: 'Prager Burg', en: 'Prague Castle',
-  es: 'Castillo de Praga', fr: 'Château de Prague',
-  it: 'Castello di Praga', nl: 'Praagse Burcht'
+  'cz-prague-castle': { names: { cs: 'Pražský hrad', de: 'Prager Burg', en: 'Prague Castle', es: 'Castillo de Praga', fr: 'Château de Prague', it: 'Castello di Praga', nl: 'Praagse Burcht' }, slug: '/castle' },
+  'cz-prague-wenceslas-square': { names: { cs: 'Václavské náměstí', de: 'Wenzelsplatz', en: 'Wenceslas Square', es: 'Plaza de Wenceslao', fr: 'Place Venceslas', it: 'Piazza San Venceslao', nl: 'Wenceslausplein' }, slug: '/wenceslas-square' }
 }
 function esc(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
 }
-export function pragueBreadcrumb(lang) {
+export function pragueBreadcrumb(lang, currentId = 'cz-prague-castle') {
   const t = COPY[lang]
   if (!t) return ''
-  return '<nav aria-label="Breadcrumb" class="eyebrow"><a href="/' + lang + COUNTRY_PATH + '">' + esc(t.country) + '</a><span aria-hidden="true">›</span><a href="/' + lang + REGION_PATH + '">' + esc(t.region) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + esc(CURRENT[lang]) + '</span></nav>'
+  return '<nav aria-label="Breadcrumb" class="eyebrow"><a href="/' + lang + COUNTRY_PATH + '">' + esc(t.country) + '</a><span aria-hidden="true">›</span><a href="/' + lang + REGION_PATH + '">' + esc(t.region) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + esc(CURRENT[currentId]?.names?.[lang] || CURRENT['cz-prague-castle'].names[lang]) + '</span></nav>'
 }
-export function pragueBreadcrumbSchema(lang) {
+export function pragueBreadcrumbSchema(lang, currentId = 'cz-prague-castle') {
   const t = COPY[lang]
   if (!t) return ''
   const data = {
@@ -44,7 +43,7 @@ export function pragueBreadcrumbSchema(lang) {
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: t.country, item: SITE + '/' + lang + COUNTRY_PATH },
       { '@type': 'ListItem', position: 2, name: t.region, item: SITE + '/' + lang + REGION_PATH },
-      { '@type': 'ListItem', position: 3, name: CURRENT[lang], item: SITE + '/' + lang + REGION_PATH + '/castle' }
+      { '@type': 'ListItem', position: 3, name: CURRENT[currentId]?.names?.[lang] || CURRENT['cz-prague-castle'].names[lang], item: SITE + '/' + lang + REGION_PATH + (CURRENT[currentId]?.slug || '/castle') }
     ]
   }
   return '<script type="application/ld+json">' + JSON.stringify(data).replace(/</g, '\\u003c') + '</script>'
