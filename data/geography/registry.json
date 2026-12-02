@@ -1,7 +1,7 @@
 {
   "registry_version": 3,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "supported_languages": [
     "cs",
     "de",
@@ -510,10 +510,10 @@
     },
     {
       "id": "cz-prague-old-town",
-      "name": "Staré Město pražské",
+      "name": "Staroměstské náměstí",
       "country_code": "CZ",
-      "type": "historic_area",
-      "significance_tier": "tier_3",
+      "type": "landmark",
+      "significance_tier": "tier_2",
       "record_status": "active",
       "publication_status": "source_implemented",
       "deployment_verified": false,
@@ -534,9 +534,21 @@
         "it",
         "nl"
       ],
-      "localized_names": {},
-      "aliases": [],
-      "editorial_notes": "",
+      "localized_names": {
+        "cs": "Staroměstské náměstí",
+        "de": "Altstädter Ring",
+        "en": "Old Town Square",
+        "es": "Plaza de la Ciudad Vieja",
+        "fr": "Place de la Vieille-Ville",
+        "it": "Piazza della Città Vecchia",
+        "nl": "Oudestadsplein"
+      },
+      "aliases": [
+        "Staroměstský orloj",
+        "Old Town Square",
+        "Prague Astronomical Clock"
+      ],
+      "editorial_notes": "Samostatná turistická destinace zaměřená výhradně na Staroměstské náměstí, Staroměstskou radnici a orloj; nepokrývá celé Staré Město.",
       "created_from": "existing_page_inventory"
     },
     {
