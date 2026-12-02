@@ -53,8 +53,8 @@ test("Lipensko is linked from South Bohemia but intentionally omitted from the C
   const country = read("../../functions/[lang]/places/czechia.js");
   const south = read("../../functions/[lang]/places/czechia/south-bohemia.js");
   assert.doesNotMatch(country, /lipnoRegionName/);
-  assert.doesNotMatch(country, /places\\/czechia\\/lipensko/);
-  assert.match(south, /places\\/czechia\\/lipensko/);
+  assert.ok(!country.includes("/places/czechia/lipensko"));
+  assert.ok(south.includes("/places/czechia/lipensko"));
   for (const locale of locales) {
     assert.ok(country.includes("  " + locale + ": {"));
     assert.ok(south.includes("  " + locale + ": {"));
