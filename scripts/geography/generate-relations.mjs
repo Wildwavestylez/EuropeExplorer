@@ -61,7 +61,7 @@ function progressiveRadii(searchRules) {
   if (!Number.isFinite(factor) || factor <= 1 || !Number.isFinite(maximum) || maximum < initial[initial.length - 1]) {
     throw Error("Invalid progressive search expansion settings.");
   }
-  const radii = [...initial.filter(radius => radius < maximum), maximum];
+  const radii = [...initial];
   while (radii[radii.length - 1] < maximum) {
     const next = Math.min(maximum, radii[radii.length - 1] * factor);
     if (next <= radii[radii.length - 1]) break;
