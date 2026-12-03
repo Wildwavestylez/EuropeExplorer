@@ -1,5 +1,5 @@
 {
-  "registry_version": 15,
+  "registry_version": 16,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -2355,6 +2355,48 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-most",
+      "name": "Most",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/most",
+      "source_file": "functions/[lang]/places/czechia/most.js",
+      "coordinates": {
+        "lat": 50.503066,
+        "lon": 13.64035
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Most",
+        "de": "Brüx",
+        "en": "Most",
+        "es": "Most",
+        "fr": "Most",
+        "it": "Most",
+        "nl": "Most"
+      },
+      "aliases": [
+        "Brüx",
+        "Brux"
+      ],
+      "editorial_notes": "Severočeské město s mimořádným příběhem zániku historického centra kvůli těžbě hnědého uhlí a záchrany pozdně gotického kostela Nanebevzetí Panny Marie jeho přesunem v roce 1975. Reprezentativní bod je u budovy magistrátu a turistického informačního centra na 1. náměstí.",
+      "created_from": "new_destination_landing_page"
     }
   ]
 }
