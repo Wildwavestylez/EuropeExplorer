@@ -25,8 +25,8 @@ test('all seven localized routes render the established map deep link, breadcrum
     assert.ok(html.includes('<html lang="' + lang + '"'), lang)
     assert.ok(html.includes('view=map&country=CZ&lat=50.1200&lon=12.3515&zoom=16&lang=' + lang), lang)
     assert.ok(html.includes('/' + lang + '/places/czechia/west-bohemia'), lang)
-    assert.ok(html.includes('Franti%C5%A1kovy_L%C3%A1zn%C4%9B_kolon%C3%A1da.jpg'), lang)
-    assert.ok(html.includes('Lubor Ferenc'), lang)
+    assert.ok(html.includes('Franti%C5%A1kovy_L%C3%A1zn%C4%9B_dvorana_Glauberov%C3%BDch_pramen%C5%AF_%287%29.jpg'), lang)
+    assert.ok(html.includes('Vojtěch Dočkal'), lang)
     assert.ok(html.includes('CC BY-SA 4.0'), lang)
     assert.ok(html.includes('"latitude":50.117222,"longitude":12.350556'), lang)
   }
