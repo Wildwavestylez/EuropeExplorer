@@ -21,6 +21,8 @@ jobs:
         run: npm install
       - name: Regenerate complete global nearest-eight network
         run: npm run geography:generate
+      - name: Test global nearest-eight generator
+        run: node --test tests/geography/generator.test.mjs
       - name: Test only the destination changed in this commit
         env:
           PUSH_BEFORE: ${{ github.event.before }}
