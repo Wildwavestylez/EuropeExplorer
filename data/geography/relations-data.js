@@ -122,7 +122,7 @@ export default {
         },
         {
           "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
+          "name": "Kuttenberg",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
@@ -4778,7 +4778,7 @@ export default {
         },
         {
           "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
+          "name": "Kuttenberg",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
@@ -5682,7 +5682,7 @@ export default {
         },
         {
           "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
+          "name": "Kuttenberg",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
@@ -6146,7 +6146,7 @@ export default {
         },
         {
           "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
+          "name": "Kuttenberg",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
@@ -6610,7 +6610,7 @@ export default {
         },
         {
           "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
+          "name": "Kuttenberg",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
@@ -7082,7 +7082,7 @@ export default {
         },
         {
           "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
+          "name": "Kuttenberg",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
@@ -7554,7 +7554,7 @@ export default {
         },
         {
           "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
+          "name": "Kuttenberg",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
@@ -8026,7 +8026,7 @@ export default {
         },
         {
           "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
+          "name": "Kuttenberg",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
@@ -18210,7 +18210,7 @@ export default {
         },
         {
           "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
+          "name": "Kuttenberg",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
@@ -18674,7 +18674,7 @@ export default {
         },
         {
           "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
+          "name": "Kuttenberg",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
