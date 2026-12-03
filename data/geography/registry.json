@@ -1771,6 +1771,48 @@
       ],
       "editorial_notes": "Historické královské město s pozdně gotickými městskými branami, kostelem sv. Bartoloměje a tradicí chmelařství a pivovarnictví.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-beroun",
+      "name": "Beroun",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/beroun",
+      "source_file": "functions/[lang]/places/czechia/beroun.js",
+      "coordinates": {
+        "lat": 49.964079,
+        "lon": 14.074586
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Beroun",
+        "de": "Beraun",
+        "en": "Beroun",
+        "es": "Beroun",
+        "fr": "Beroun",
+        "it": "Beroun",
+        "nl": "Beroun"
+      },
+      "aliases": [
+        "Beraun",
+        "Verona"
+      ],
+      "editorial_notes": "Historické královské město na trase Praha–Plzeň; Plzeňská brána, středověké hradby a tradice berounské keramiky.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
