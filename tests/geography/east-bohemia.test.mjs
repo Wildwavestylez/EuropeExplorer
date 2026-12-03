@@ -28,7 +28,7 @@ test('East Bohemia hub renders in all seven supported languages without linking 
     assert.equal(response.status, 200, `unexpected status for ${lang}`)
     const html = await response.text()
     assert.match(html, new RegExp(`<html lang="${lang}"`))
-    assert.match(html, /Krkonoše|Riesengebirge|Bohemian Paradise|Krkonoše y sus estribaciones/)
+    assert.match(html, /Krkonoše|Riesengebirge|Bohemian Paradise|Krkonoše y sus estribaciones|Monts des Géants|Reuzengebergte/)
     assert.match(html, /Hradec Králové|Königgrätz|Hradec Králové Region/)
     assert.match(html, /Pardubice|Pardubitz/)
     assert.match(html, /rel="canonical"/)
