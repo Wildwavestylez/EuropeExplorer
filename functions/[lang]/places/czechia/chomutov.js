@@ -5,7 +5,7 @@ const SLUG = '/places/czechia/chomutov'
 const CENTER = { lat: '50.46083', lon: '13.41722', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Chomutov%2C_radnice_-_b%C3%BDv._komenda_%C5%98%C3%A1du_n%C4%9Bmeck%C3%BDch_ryt%C3%AD%C5%99%C5%AF%2C_s_kostelem_sv._Kate%C5%99iny_Dm441155-885_IMG_2719_2022-08-02_07.51.jpg/1280px-Chomutov%2C_radnice_-_b%C3%BDv._komenda_%C5%98%C3%A1du_n%C4%9Bmeck%C3%BDch_ryt%C3%AD%C5%99%C5%AF%2C_s_kostelem_sv._Kate%C5%99iny_Dm441155-885_IMG_2719_2022-08-02_07.51.jpg',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Chomutov%2C_radnice_-_b%C3%BDv._komenda_%C5%98%C3%A1du_n%C4%9Bmeck%C3%BDch_ryt%C3%AD%C5%99%C5%AF%2C_s_kostelem_sv._Kate%C5%99iny_Dm441155-885_IMG_2719_2022-08-02_07.51.jpg/1280px-Chomutov%2C_radnice_-_b%C3%BDv._komenda_%C5%98%C3%A1du_n%C4%9Bmeck%C3%BDch_ryt%C3%AD%C5%99%C5%AF%2C_s_kostelem_sv._Kate%C5%99iny_Dm441155-885_IMG_2719_2022-08-02_07.51.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Chomutov,_radnice_-_b%C3%BDv._komenda_%C5%98%C3%A1du_n%C4%9Bmeck%C3%BDch_ryt%C3%AD%C5%99%C5%AF,_s_kostelem_sv._Kate%C5%99iny_Dm441155-885_IMG_2719_2022-08-02_07.51.jpg',
   author: 'Michielverbeek',
   license: 'CC BY-SA 4.0',
