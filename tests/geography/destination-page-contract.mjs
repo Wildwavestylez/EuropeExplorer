@@ -24,7 +24,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'prague/castle.js', slug: '/places/czechia/prague/castle', name: 'Pražský hrad', lat: '50.0909', lon: '14.4005', entityType: 'TouristAttraction' },
   { file: 'prague/wenceslas-square.js', slug: '/places/czechia/prague/wenceslas-square', name: 'Václavské náměstí', lat: '50.0798', lon: '14.4297', entityType: 'TouristAttraction' },
   { file: 'prague/charles-bridge.js', slug: '/places/czechia/prague/charles-bridge', name: 'Karlův most', lat: '50.0865', lon: '14.4114', entityType: 'TouristAttraction' },
-  { file: 'holasovice.js', slug: '/places/czechia/holasovice', name: 'Holašovice', lat: '48.9696389', lon: '14.2726111', entityType: 'TouristAttraction' }
+  { file: 'holasovice.js', slug: '/places/czechia/holasovice', name: 'Holašovice', lat: '48.9696389', lon: '14.2726111', entityType: 'TouristAttraction' },
+  { file: 'kutna-hora.js', slug: '/places/czechia/kutna-hora', name: 'Kutná Hora', lat: '49.9489', lon: '15.2683', entityType: 'TouristDestination' }
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, entityType = 'City' }) {
