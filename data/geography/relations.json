@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 12,
+  "source_registry_version": 13,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 59,
+  "destination_count": 60,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -2375,6 +2375,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -2389,14 +2397,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 81
-        },
-        {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
         }
       ],
       "de": [
@@ -2441,6 +2441,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-kadan",
+          "name": "Kaaden",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -2455,14 +2463,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 81
-        },
-        {
-          "id": "cz-domazlice",
-          "name": "Taus",
-          "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
         }
       ],
       "en": [
@@ -2507,6 +2507,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -2521,14 +2529,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 81
-        },
-        {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
         }
       ],
       "es": [
@@ -2573,6 +2573,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -2587,14 +2595,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 81
-        },
-        {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
         }
       ],
       "fr": [
@@ -2639,6 +2639,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -2653,14 +2661,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 81
-        },
-        {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
         }
       ],
       "it": [
@@ -2705,6 +2705,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -2719,14 +2727,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 81
-        },
-        {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
         }
       ],
       "nl": [
@@ -2771,6 +2771,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -2785,14 +2793,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 81
-        },
-        {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
         }
       ]
     },
@@ -3303,6 +3303,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -3317,14 +3325,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 84
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 85
         }
       ],
       "de": [
@@ -3369,6 +3369,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-kadan",
+          "name": "Kaaden",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -3383,14 +3391,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 84
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Komotau",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 85
         }
       ],
       "en": [
@@ -3435,6 +3435,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -3449,14 +3457,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 84
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 85
         }
       ],
       "es": [
@@ -3501,6 +3501,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -3515,14 +3523,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 84
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 85
         }
       ],
       "fr": [
@@ -3567,6 +3567,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -3581,14 +3589,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 84
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 85
         }
       ],
       "it": [
@@ -3633,6 +3633,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -3647,14 +3655,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 84
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 85
         }
       ],
       "nl": [
@@ -3699,6 +3699,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -3713,14 +3721,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 84
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 85
         }
       ]
     },
@@ -5135,6 +5135,14 @@
           "distance_km": 30
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -5173,14 +5181,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "de": [
@@ -5199,6 +5199,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
+        },
+        {
+          "id": "cz-kadan",
+          "name": "Kaaden",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
         },
         {
           "id": "cz-cheb",
@@ -5239,14 +5247,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakonitz",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "en": [
@@ -5267,6 +5267,14 @@
           "distance_km": 30
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -5305,14 +5313,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "es": [
@@ -5333,6 +5333,14 @@
           "distance_km": 30
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -5371,14 +5379,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "fr": [
@@ -5399,6 +5399,14 @@
           "distance_km": 30
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -5437,14 +5445,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "it": [
@@ -5465,6 +5465,14 @@
           "distance_km": 30
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -5503,14 +5511,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "nl": [
@@ -5531,6 +5531,14 @@
           "distance_km": 30
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -5569,14 +5577,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ]
     },
@@ -8423,12 +8423,12 @@
           "distance_km": 55
         },
         {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 62
+          "distance_km": 60
         }
       ],
       "de": [
@@ -8489,12 +8489,12 @@
           "distance_km": 55
         },
         {
-          "id": "cz-domazlice",
-          "name": "Taus",
-          "route": "/places/czechia/domazlice",
+          "id": "cz-kadan",
+          "name": "Kaaden",
+          "route": "/places/czechia/kadan",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 62
+          "distance_km": 60
         }
       ],
       "en": [
@@ -8555,12 +8555,12 @@
           "distance_km": 55
         },
         {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 62
+          "distance_km": 60
         }
       ],
       "es": [
@@ -8621,12 +8621,12 @@
           "distance_km": 55
         },
         {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 62
+          "distance_km": 60
         }
       ],
       "fr": [
@@ -8687,12 +8687,12 @@
           "distance_km": 55
         },
         {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 62
+          "distance_km": 60
         }
       ],
       "it": [
@@ -8753,12 +8753,12 @@
           "distance_km": 55
         },
         {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 62
+          "distance_km": 60
         }
       ],
       "nl": [
@@ -8819,12 +8819,12 @@
           "distance_km": 55
         },
         {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 62
+          "distance_km": 60
         }
       ]
     },
@@ -11207,12 +11207,12 @@
           "distance_km": 50
         },
         {
-          "id": "cz-pribram",
-          "name": "Příbram",
-          "route": "/places/czechia/pribram",
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 52
+          "distance_km": 50
         }
       ],
       "de": [
@@ -11273,12 +11273,12 @@
           "distance_km": 50
         },
         {
-          "id": "cz-pribram",
-          "name": "Příbram",
-          "route": "/places/czechia/pribram",
+          "id": "cz-kadan",
+          "name": "Kaaden",
+          "route": "/places/czechia/kadan",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 52
+          "distance_km": 50
         }
       ],
       "en": [
@@ -11339,12 +11339,12 @@
           "distance_km": 50
         },
         {
-          "id": "cz-pribram",
-          "name": "Příbram",
-          "route": "/places/czechia/pribram",
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 52
+          "distance_km": 50
         }
       ],
       "es": [
@@ -11405,12 +11405,12 @@
           "distance_km": 50
         },
         {
-          "id": "cz-pribram",
-          "name": "Příbram",
-          "route": "/places/czechia/pribram",
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 52
+          "distance_km": 50
         }
       ],
       "fr": [
@@ -11471,12 +11471,12 @@
           "distance_km": 50
         },
         {
-          "id": "cz-pribram",
-          "name": "Příbram",
-          "route": "/places/czechia/pribram",
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 52
+          "distance_km": 50
         }
       ],
       "it": [
@@ -11537,12 +11537,12 @@
           "distance_km": 50
         },
         {
-          "id": "cz-pribram",
-          "name": "Příbram",
-          "route": "/places/czechia/pribram",
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 52
+          "distance_km": 50
         }
       ],
       "nl": [
@@ -11603,12 +11603,12 @@
           "distance_km": 50
         },
         {
-          "id": "cz-pribram",
-          "name": "Příbram",
-          "route": "/places/czechia/pribram",
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 52
+          "distance_km": 50
         }
       ]
     },
@@ -16295,6 +16295,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-chomutov",
           "name": "Chomutov",
           "route": "/places/czechia/chomutov",
@@ -16309,14 +16317,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 48
         }
       ],
       "de": [
@@ -16361,6 +16361,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-kadan",
+          "name": "Kaaden",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-chomutov",
           "name": "Komotau",
           "route": "/places/czechia/chomutov",
@@ -16375,14 +16383,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prager Burg",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 48
         }
       ],
       "en": [
@@ -16427,6 +16427,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-chomutov",
           "name": "Chomutov",
           "route": "/places/czechia/chomutov",
@@ -16441,14 +16449,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prague Castle",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 48
         }
       ],
       "es": [
@@ -16493,6 +16493,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-chomutov",
           "name": "Chomutov",
           "route": "/places/czechia/chomutov",
@@ -16507,14 +16515,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castillo de Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 48
         }
       ],
       "fr": [
@@ -16559,6 +16559,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-chomutov",
           "name": "Chomutov",
           "route": "/places/czechia/chomutov",
@@ -16573,14 +16581,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Château de Prague",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 48
         }
       ],
       "it": [
@@ -16625,6 +16625,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-chomutov",
           "name": "Chomutov",
           "route": "/places/czechia/chomutov",
@@ -16639,14 +16647,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castello di Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 48
         }
       ],
       "nl": [
@@ -16691,6 +16691,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-chomutov",
           "name": "Chomutov",
           "route": "/places/czechia/chomutov",
@@ -16705,14 +16713,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Praagse Burcht",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 48
         }
       ]
     },
@@ -17687,6 +17687,14 @@
           "distance_km": 43
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -17701,14 +17709,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 71
         }
       ],
       "de": [
@@ -17753,6 +17753,14 @@
           "distance_km": 43
         },
         {
+          "id": "cz-kadan",
+          "name": "Kaaden",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -17767,14 +17775,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 71
         }
       ],
       "en": [
@@ -17819,6 +17819,14 @@
           "distance_km": 43
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -17833,14 +17841,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 71
         }
       ],
       "es": [
@@ -17885,6 +17885,14 @@
           "distance_km": 43
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -17899,14 +17907,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 71
         }
       ],
       "fr": [
@@ -17951,6 +17951,14 @@
           "distance_km": 43
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -17965,14 +17973,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 71
         }
       ],
       "it": [
@@ -18017,6 +18017,14 @@
           "distance_km": 43
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -18031,14 +18039,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 71
         }
       ],
       "nl": [
@@ -18083,6 +18083,14 @@
           "distance_km": 43
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -18097,14 +18105,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 71
         }
       ]
     },
@@ -20919,6 +20919,14 @@
           "distance_km": 57
         },
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -20949,14 +20957,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 69
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staroměstské náměstí",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 69
         }
       ],
       "de": [
@@ -20983,6 +20983,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
+        },
+        {
+          "id": "cz-kadan",
+          "name": "Kaaden",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
         },
         {
           "id": "cz-rakovnik",
@@ -21015,14 +21023,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 69
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Altstädter Ring",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 69
         }
       ],
       "en": [
@@ -21049,6 +21049,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
+        },
+        {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
         },
         {
           "id": "cz-rakovnik",
@@ -21081,14 +21089,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 69
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Old Town Square",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 69
         }
       ],
       "es": [
@@ -21115,6 +21115,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
+        },
+        {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
         },
         {
           "id": "cz-rakovnik",
@@ -21147,14 +21155,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 69
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Plaza de la Ciudad Vieja",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 69
         }
       ],
       "fr": [
@@ -21181,6 +21181,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
+        },
+        {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
         },
         {
           "id": "cz-rakovnik",
@@ -21213,14 +21221,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 69
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Place de la Vieille-Ville",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 69
         }
       ],
       "it": [
@@ -21247,6 +21247,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
+        },
+        {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
         },
         {
           "id": "cz-rakovnik",
@@ -21279,14 +21287,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 69
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Piazza della Città Vecchia",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 69
         }
       ],
       "nl": [
@@ -21313,6 +21313,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
+        },
+        {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
         },
         {
           "id": "cz-rakovnik",
@@ -21342,14 +21350,6 @@
           "id": "cz-prague-charles-bridge",
           "name": "Karelsbrug",
           "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 69
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Oudestadsplein",
-          "route": "/places/czechia/prague/old-town-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 69
@@ -26927,6 +26927,14 @@
     "cz-chomutov": {
       "cs": [
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 14
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -26981,17 +26989,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "de": [
+        {
+          "id": "cz-kadan",
+          "name": "Kaaden",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 14
+        },
         {
           "id": "cz-rakovnik",
           "name": "Rakonitz",
@@ -27047,18 +27055,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "en": [
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 14
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -27113,18 +27121,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "es": [
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 14
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -27179,18 +27187,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "fr": [
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 14
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -27245,18 +27253,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "it": [
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 14
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -27311,18 +27319,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "nl": [
         {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 14
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -27377,6 +27385,50 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
+        }
+      ]
+    },
+    "cz-kadan": {
+      "cs": [
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 14
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
         },
         {
           "id": "cz-marianske-lazne",
@@ -27384,7 +27436,419 @@
           "route": "/places/czechia/marianske-lazne",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 74
+          "distance_km": 60
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-chomutov",
+          "name": "Komotau",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 14
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 14
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 14
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 14
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 14
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 14
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
         }
       ]
     }
