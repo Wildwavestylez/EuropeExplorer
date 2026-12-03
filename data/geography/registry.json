@@ -1,5 +1,5 @@
 {
-  "registry_version": 30,
+  "registry_version": 31,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -164,6 +164,49 @@
       "created_from": "existing_page_inventory"
     },
     {
+      "id": "cz-ceska-lipa",
+      "name": "Česká Lípa",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/ceska-lipa",
+      "source_file": "functions/[lang]/places/czechia/ceska-lipa.js",
+      "coordinates": {
+        "lat": 50.6864319,
+        "lon": 14.5378875
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Česká Lípa",
+        "de": "Böhmisch Leipa",
+        "en": "Česká Lípa",
+        "es": "Česká Lípa",
+        "fr": "Česká Lípa",
+        "it": "Česká Lípa",
+        "nl": "Česká Lípa"
+      },
+      "aliases": [
+        "Ceska Lipa",
+        "Böhmisch-Leipa",
+        "Böhmisch Leipa"
+      ],
+      "editorial_notes": "Historické město na Ploučnici s vodním hradem Lipý, renesančním Červeným domem z roku 1583 a augustiniánským klášterem založeným z podnětu Albrechta z Valdštejna roku 1624. Reprezentativní bod je u Regionálního turistického informačního centra v historickém centru.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-ceske-budejovice",
       "name": "České Budějovice",
       "country_code": "CZ",
@@ -299,6 +342,48 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "cz-decin",
+      "name": "Děčín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/decin",
+      "source_file": "functions/[lang]/places/czechia/decin.js",
+      "coordinates": {
+        "lat": 50.78066,
+        "lon": 14.21346
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Děčín",
+        "de": "Tetschen",
+        "en": "Děčín",
+        "es": "Děčín",
+        "fr": "Děčín",
+        "it": "Děčín",
+        "nl": "Děčín"
+      },
+      "aliases": [
+        "Tetschen",
+        "Decin"
+      ],
+      "editorial_notes": "Statutární město na Labi u soutoku s Ploučnicí; přemyslovské hradiště a první písemná zmínka roku 993, královské město založené Přemyslem Otakarem II., zámek spojený s rodem Thun-Hohensteinů do roku 1932, Tyršův most z roku 1933, spojení Děčína a Podmokel roku 1942 a via ferrata na Pastýřské stěně otevřená roku 2014.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-domazlice",
       "name": "Domažlice",
       "country_code": "CZ",
@@ -382,6 +467,49 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "cz-frydlant",
+      "name": "Frýdlant",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/frydlant",
+      "source_file": "functions/[lang]/places/czechia/frydlant.js",
+      "coordinates": {
+        "lat": 50.92148,
+        "lon": 15.07869
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frýdlant",
+        "de": "Friedland",
+        "en": "Frýdlant",
+        "es": "Frýdlant",
+        "fr": "Frýdlant",
+        "it": "Frýdlant",
+        "nl": "Frýdlant"
+      },
+      "aliases": [
+        "Friedland",
+        "Friedland im Isergebirge",
+        "Frýdlant u Liberce"
+      ],
+      "editorial_notes": "Historické město pod hradem a renesančním zámkem na čedičové skále nad Smědou; panství Bibrštejnů, Redernů a Albrechta z Valdštejna (Terra Felix), nejstarší hradní muzeum ve střední Evropě zpřístupněné roku 1801. Reprezentativní bod je na náměstí T. G. Masaryka.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-hluboka-nad-vltavou",
       "name": "Hluboká nad Vltavou",
       "country_code": "CZ",
@@ -454,6 +582,134 @@
       ],
       "editorial_notes": "Vesnická památková rezervace UNESCO; 23 usedlostí kolem obdélné návsi, středověký půdorys a jihočeské selské baroko rozvíjené zejména v letech 1840–1855.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-hradec-kralove",
+      "name": "Hradec Králové",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/hradec-kralove",
+      "source_file": "functions/[lang]/places/czechia/hradec-kralove.js",
+      "coordinates": {
+        "lat": 50.2095,
+        "lon": 15.8323
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hradec Králové",
+        "de": "Königgrätz",
+        "en": "Hradec Králové",
+        "es": "Hradec Králové",
+        "fr": "Hradec Králové",
+        "it": "Hradec Králové",
+        "nl": "Hradec Králové"
+      },
+      "aliases": [
+        "Königgrätz",
+        "Kralove Hradec"
+      ],
+      "editorial_notes": "Historické královské věnné město na soutoku Labe a Orlice; katedrála sv. Ducha, Bílá věž a urbanistický rozvoj 20. století spojený s Janem Kotěrou a Josefem Gočárem. Reprezentativní bod je historické centrum u Velkého náměstí.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-jablonec-nad-nisou",
+      "name": "Jablonec nad Nisou",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/jablonec-nad-nisou",
+      "source_file": "functions/[lang]/places/czechia/jablonec-nad-nisou.js",
+      "coordinates": {
+        "lat": 50.72405,
+        "lon": 15.17045
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jablonec nad Nisou",
+        "de": "Gablonz an der Neiße",
+        "en": "Jablonec nad Nisou",
+        "es": "Jablonec nad Nisou",
+        "fr": "Jablonec nad Nisou",
+        "it": "Jablonec nad Nisou",
+        "nl": "Jablonec nad Nisou"
+      },
+      "aliases": [
+        "Gablonz",
+        "Gablonz an der Neiße",
+        "Jablonec"
+      ],
+      "editorial_notes": "Historické severočeské centrum sklářství a bižuterie s mezinárodním exportem; Nová radnice na Mírovém náměstí, Státní muzeum skla a bižuterie a přehrada Mšeno (Jablonecké moře). Reprezentativní bod je u Nové radnice na Mírovém náměstí.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-jicin",
+      "name": "Jičín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/jicin",
+      "source_file": "functions/[lang]/places/czechia/jicin.js",
+      "coordinates": {
+        "lat": 50.4368836,
+        "lon": 15.3516667
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jičín",
+        "de": "Gitschin",
+        "en": "Jičín",
+        "es": "Jičín",
+        "fr": "Jičín",
+        "it": "Jičín",
+        "nl": "Jičín"
+      },
+      "aliases": [
+        "Jitschin",
+        "Gitschin",
+        "Jicin"
+      ],
+      "editorial_notes": "Historické město v Českém ráji, jehož podobu výrazně utvářel Albrecht z Valdštejna jako centrum frýdlantského vévodství; Valdštejnovo náměstí s podloubím, zámkem a renesanční Valdickou bránou, dále Valdštejnská lodžie a komponovaná krajina pod Zebínem. Reprezentativní bod je na Valdštejnově náměstí.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-jindrichuv-hradec",
@@ -768,6 +1024,48 @@
       "created_from": "destination_page_rework"
     },
     {
+      "id": "cz-liberec",
+      "name": "Liberec",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/liberec",
+      "source_file": "functions/[lang]/places/czechia/liberec.js",
+      "coordinates": {
+        "lat": 50.7698611,
+        "lon": 15.0583056
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Liberec",
+        "de": "Reichenberg",
+        "en": "Liberec",
+        "es": "Liberec",
+        "fr": "Liberec",
+        "it": "Liberec",
+        "nl": "Liberec"
+      },
+      "aliases": [
+        "Reichenberg",
+        "Reichenberk"
+      ],
+      "editorial_notes": "Historické severočeské město pod Ještědem. Reprezentativní bod je na náměstí Dr. E. Beneše u novorenesanční radnice; stránka propojuje textilní průmyslové dědictví, Valdštejnské domky a moderní architekturu Ještědu.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "cz-lipensko",
       "name": "Lipensko",
       "country_code": "CZ",
@@ -809,6 +1107,47 @@
       ],
       "editorial_notes": "Turistická oblast kolem vodní nádrže Lipno a horní Vltavy; reprezentativní bod je oficiální GPS poloha obce Černá v Pošumaví.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-litomerice",
+      "name": "Litoměřice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/litomerice",
+      "source_file": "functions/[lang]/places/czechia/litomerice.js",
+      "coordinates": {
+        "lat": 50.53348,
+        "lon": 14.13181
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Litoměřice",
+        "de": "Leitmeritz",
+        "en": "Litoměřice",
+        "es": "Litoměřice",
+        "fr": "Litoměřice",
+        "it": "Litoměřice",
+        "nl": "Litoměřice"
+      },
+      "aliases": [
+        "Leitmeritz",
+        "Litomerice"
+      ],
+      "editorial_notes": "Královské město na soutoku Labe a Ohře; přemyslovské hradiště a kapitula sv. Štěpána založená roku 1057, městská práva roku 1219, historické centrum s Domem U Kalicha, katedrála sv. Štěpána, biskupství od roku 1655, gotické podzemí a Karel Hynek Mácha."
     },
     {
       "id": "cz-louny",
@@ -967,6 +1306,89 @@
       ],
       "editorial_notes": "Historické město nad Jizerou s hradem založeným ve druhé polovině 10. století, palácem Templ a Staroměstským náměstím; zároveň rodiště automobilové tradice Laurin & Klement, jejíž dílna zde začala v prosinci 1895.",
       "created_from": "new_central_bohemia_destination"
+    },
+    {
+      "id": "cz-most",
+      "name": "Most",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/most",
+      "source_file": "functions/[lang]/places/czechia/most.js",
+      "coordinates": {
+        "lat": 50.503066,
+        "lon": 13.64035
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Most",
+        "de": "Brüx",
+        "en": "Most",
+        "es": "Most",
+        "fr": "Most",
+        "it": "Most",
+        "nl": "Most"
+      },
+      "aliases": [
+        "Brüx",
+        "Brux"
+      ],
+      "editorial_notes": "Severočeské město s mimořádným příběhem zániku historického centra kvůli těžbě hnědého uhlí a záchrany pozdně gotického kostela Nanebevzetí Panny Marie jeho přesunem v roce 1975. Reprezentativní bod je u budovy magistrátu a turistického informačního centra na 1. náměstí.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-nachod",
+      "name": "Náchod",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/nachod",
+      "source_file": "functions/[lang]/places/czechia/nachod.js",
+      "coordinates": {
+        "lat": 50.417313,
+        "lon": 16.162809
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Náchod",
+        "de": "Nachod",
+        "en": "Náchod",
+        "es": "Náchod",
+        "fr": "Náchod",
+        "it": "Náchod",
+        "nl": "Náchod"
+      },
+      "aliases": [
+        "Nachod"
+      ],
+      "editorial_notes": "Okresní město na česko-polské hranici, založené pod stejnojmenným hradem v polovině 13. století. Náchodský hrad a zámek střežil obchodní cestu do Kladska; jeho podobu ovlivnili Smiřičtí a Piccolominiové. Historické centrum s kostelem sv. Vavřince a Masarykovým náměstím je městskou památkovou zónou; rodiště Josefa Škvoreckého.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-nymburk",
@@ -1620,6 +2042,91 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-rumburk",
+      "name": "Rumburk",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/rumburk",
+      "source_file": "functions/[lang]/places/czechia/rumburk.js",
+      "coordinates": {
+        "lat": 50.9515918,
+        "lon": 14.5593316
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rumburk",
+        "de": "Rumburg",
+        "en": "Rumburk",
+        "es": "Rumburk",
+        "fr": "Rumburk",
+        "it": "Rumburk",
+        "nl": "Rumburk"
+      },
+      "aliases": [
+        "Rumburg",
+        "Rumburk"
+      ],
+      "editorial_notes": "Historické město ve Šluknovském výběžku; barokní Loreta s kapucínským klášterem a kostelem sv. Vavřince (1704–1709), podstávkové tkalcovské domy ve Šmilovského ulici, morový sloup z roku 1681 a rozhledna na Dymníku z roku 1896. Reprezentativní bod je u Městského informačního centra na Lužickém náměstí.",
+      "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-semily",
+      "name": "Semily",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/semily",
+      "source_file": "functions/[lang]/places/czechia/semily.js",
+      "coordinates": {
+        "lat": 50.602897,
+        "lon": 15.334678
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Semily",
+        "de": "Semily",
+        "en": "Semily",
+        "es": "Semily",
+        "fr": "Semily",
+        "it": "Semily",
+        "nl": "Semily"
+      },
+      "aliases": [
+        "Semily",
+        "Semil",
+        "Semille"
+      ],
+      "editorial_notes": "Historické město v Horním Pojizeří na Jizeře; novorománský kostel sv. Petra a Pavla z roku 1911 s vyhlídkovým ochozem, Jílovecké roubenky a expozice pilníkářství a lidového léčitelství, Muzeum a Pojizerská galerie v rodném domě Ivana Olbrachta, vazby na Antala Staška a Františka Ladislava Riegra. Reprezentativní bod je u Riegrova náměstí.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-slavonice",
       "name": "Slavonice",
       "country_code": "CZ",
@@ -1847,6 +2354,49 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "cz-teplice",
+      "name": "Teplice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/teplice",
+      "source_file": "functions/[lang]/places/czechia/teplice.js",
+      "coordinates": {
+        "lat": 50.637778,
+        "lon": 13.825306
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Teplice",
+        "de": "Teplitz",
+        "en": "Teplice",
+        "es": "Teplice",
+        "fr": "Teplice",
+        "it": "Teplice",
+        "nl": "Teplice"
+      },
+      "aliases": [
+        "Teplitz",
+        "Teplitz-Schönau",
+        "Teplitz-Schonau"
+      ],
+      "editorial_notes": "Historické lázeňské město s minerálními prameny; románské pozůstatky kláštera založeného královnou Juditou ve 2. polovině 12. století, teplický zámek a Regionální muzeum, lázeňské domy a přezdívka Malá Paříž; rodiště polárníka a malíře Julia Payera.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-trebic",
       "name": "Třebíč",
       "country_code": "CZ",
@@ -1923,6 +2473,89 @@
       "created_from": "new_destination_page"
     },
     {
+      "id": "cz-trutnov",
+      "name": "Trutnov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/trutnov",
+      "source_file": "functions/[lang]/places/czechia/trutnov.js",
+      "coordinates": {
+        "lat": 50.5611078,
+        "lon": 15.9132431
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trutnov",
+        "de": "Trautenau",
+        "en": "Trutnov",
+        "es": "Trutnov",
+        "fr": "Trutnov",
+        "it": "Trutnov",
+        "nl": "Trutnov"
+      },
+      "aliases": [
+        "Trautenau",
+        "Trutnov"
+      ],
+      "editorial_notes": "Historické věnné město českých královen v údolí Úpy pod Krkonošemi. Krakonošovo náměstí ze 13. století se zachovaným půdorysem a podloubím, Stará radnice s věží spojenou s dračí pověstí, kostel Narození Panny Marie a městská památková zóna vyhlášená roku 1990. Reprezentativní bod je na Krakonošově náměstí.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-turnov",
+      "name": "Turnov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/turnov",
+      "source_file": "functions/[lang]/places/czechia/turnov.js",
+      "coordinates": {
+        "lat": 50.5874406,
+        "lon": 15.1581
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Turnov",
+        "de": "Turnau",
+        "en": "Turnov",
+        "es": "Turnov",
+        "fr": "Turnov",
+        "it": "Turnov",
+        "nl": "Turnov"
+      },
+      "aliases": [
+        "Turnau",
+        "Turnov"
+      ],
+      "editorial_notes": "Historické město na Jizeře a přirozená brána do Českého ráje; světové centrum broušení drahokamů a výroby šperků s českými granáty, kamenářské bratrstvo (1715), odborná šperkařská škola (1884), Muzeum Českého ráje (1886), synagoga a Dlaskův statek v Dolánkách."
+    },
+    {
       "id": "cz-usti-nad-labem",
       "name": "Ústí nad Labem",
       "country_code": "CZ",
@@ -1952,6 +2585,48 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-varnsdorf",
+      "name": "Varnsdorf",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/varnsdorf",
+      "source_file": "functions/[lang]/places/czechia/varnsdorf.js",
+      "coordinates": {
+        "lat": 50.9121494,
+        "lon": 14.6205708
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Varnsdorf",
+        "de": "Warnsdorf",
+        "en": "Varnsdorf",
+        "es": "Varnsdorf",
+        "fr": "Varnsdorf",
+        "it": "Varnsdorf",
+        "nl": "Varnsdorf"
+      },
+      "aliases": [
+        "Warnsdorf",
+        "Varnsdorf"
+      ],
+      "editorial_notes": "Pohraniční město v údolí Mandavy; textilní průmysl, liturgická premiéra Beethovenovy Missy solemnis v kostele sv. Petra a Pavla roku 1830, starokatolické biskupství od roku 1872 a výletní restaurace s rozhlednou Hrádek z roku 1904. Reprezentativní bod je u kostela sv. Petra a Pavla na náměstí E. Beneše.",
+      "created_from": "new_destination_page"
     },
     {
       "id": "cz-zatec",
@@ -2366,640 +3041,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-most",
-      "name": "Most",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/most",
-      "source_file": "functions/[lang]/places/czechia/most.js",
-      "coordinates": {
-        "lat": 50.503066,
-        "lon": 13.64035
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Most",
-        "de": "Brüx",
-        "en": "Most",
-        "es": "Most",
-        "fr": "Most",
-        "it": "Most",
-        "nl": "Most"
-      },
-      "aliases": [
-        "Brüx",
-        "Brux"
-      ],
-      "editorial_notes": "Severočeské město s mimořádným příběhem zániku historického centra kvůli těžbě hnědého uhlí a záchrany pozdně gotického kostela Nanebevzetí Panny Marie jeho přesunem v roce 1975. Reprezentativní bod je u budovy magistrátu a turistického informačního centra na 1. náměstí.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-teplice",
-      "name": "Teplice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/teplice",
-      "source_file": "functions/[lang]/places/czechia/teplice.js",
-      "coordinates": {
-        "lat": 50.637778,
-        "lon": 13.825306
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Teplice",
-        "de": "Teplitz",
-        "en": "Teplice",
-        "es": "Teplice",
-        "fr": "Teplice",
-        "it": "Teplice",
-        "nl": "Teplice"
-      },
-      "aliases": [
-        "Teplitz",
-        "Teplitz-Schönau",
-        "Teplitz-Schonau"
-      ],
-      "editorial_notes": "Historické lázeňské město s minerálními prameny; románské pozůstatky kláštera založeného královnou Juditou ve 2. polovině 12. století, teplický zámek a Regionální muzeum, lázeňské domy a přezdívka Malá Paříž; rodiště polárníka a malíře Julia Payera.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-litomerice",
-      "name": "Litoměřice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/litomerice",
-      "source_file": "functions/[lang]/places/czechia/litomerice.js",
-      "coordinates": {
-        "lat": 50.53348,
-        "lon": 14.13181
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Litoměřice",
-        "de": "Leitmeritz",
-        "en": "Litoměřice",
-        "es": "Litoměřice",
-        "fr": "Litoměřice",
-        "it": "Litoměřice",
-        "nl": "Litoměřice"
-      },
-      "aliases": [
-        "Leitmeritz",
-        "Litomerice"
-      ],
-      "editorial_notes": "Královské město na soutoku Labe a Ohře; přemyslovské hradiště a kapitula sv. Štěpána založená roku 1057, městská práva roku 1219, historické centrum s Domem U Kalicha, katedrála sv. Štěpána, biskupství od roku 1655, gotické podzemí a Karel Hynek Mácha."
-    },
-    {
-      "id": "cz-decin",
-      "name": "Děčín",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/decin",
-      "source_file": "functions/[lang]/places/czechia/decin.js",
-      "coordinates": {
-        "lat": 50.78066,
-        "lon": 14.21346
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Děčín",
-        "de": "Tetschen",
-        "en": "Děčín",
-        "es": "Děčín",
-        "fr": "Děčín",
-        "it": "Děčín",
-        "nl": "Děčín"
-      },
-      "aliases": [
-        "Tetschen",
-        "Decin"
-      ],
-      "editorial_notes": "Statutární město na Labi u soutoku s Ploučnicí; přemyslovské hradiště a první písemná zmínka roku 993, královské město založené Přemyslem Otakarem II., zámek spojený s rodem Thun-Hohensteinů do roku 1932, Tyršův most z roku 1933, spojení Děčína a Podmokel roku 1942 a via ferrata na Pastýřské stěně otevřená roku 2014.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-ceska-lipa",
-      "name": "Česká Lípa",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/ceska-lipa",
-      "source_file": "functions/[lang]/places/czechia/ceska-lipa.js",
-      "coordinates": {
-        "lat": 50.6864319,
-        "lon": 14.5378875
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Česká Lípa",
-        "de": "Böhmisch Leipa",
-        "en": "Česká Lípa",
-        "es": "Česká Lípa",
-        "fr": "Česká Lípa",
-        "it": "Česká Lípa",
-        "nl": "Česká Lípa"
-      },
-      "aliases": [
-        "Ceska Lipa",
-        "Böhmisch-Leipa",
-        "Böhmisch Leipa"
-      ],
-      "editorial_notes": "Historické město na Ploučnici s vodním hradem Lipý, renesančním Červeným domem z roku 1583 a augustiniánským klášterem založeným z podnětu Albrechta z Valdštejna roku 1624. Reprezentativní bod je u Regionálního turistického informačního centra v historickém centru.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-liberec",
-      "name": "Liberec",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/liberec",
-      "source_file": "functions/[lang]/places/czechia/liberec.js",
-      "coordinates": {
-        "lat": 50.7698611,
-        "lon": 15.0583056
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Liberec",
-        "de": "Reichenberg",
-        "en": "Liberec",
-        "es": "Liberec",
-        "fr": "Liberec",
-        "it": "Liberec",
-        "nl": "Liberec"
-      },
-      "aliases": [
-        "Reichenberg",
-        "Reichenberk"
-      ],
-      "editorial_notes": "Historické severočeské město pod Ještědem. Reprezentativní bod je na náměstí Dr. E. Beneše u novorenesanční radnice; stránka propojuje textilní průmyslové dědictví, Valdštejnské domky a moderní architekturu Ještědu.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "cz-frydlant",
-      "name": "Frýdlant",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/frydlant",
-      "source_file": "functions/[lang]/places/czechia/frydlant.js",
-      "coordinates": {
-        "lat": 50.92148,
-        "lon": 15.07869
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Frýdlant",
-        "de": "Friedland",
-        "en": "Frýdlant",
-        "es": "Frýdlant",
-        "fr": "Frýdlant",
-        "it": "Frýdlant",
-        "nl": "Frýdlant"
-      },
-      "aliases": [
-        "Friedland",
-        "Friedland im Isergebirge",
-        "Frýdlant u Liberce"
-      ],
-      "editorial_notes": "Historické město pod hradem a renesančním zámkem na čedičové skále nad Smědou; panství Bibrštejnů, Redernů a Albrechta z Valdštejna (Terra Felix), nejstarší hradní muzeum ve střední Evropě zpřístupněné roku 1801. Reprezentativní bod je na náměstí T. G. Masaryka.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-jablonec-nad-nisou",
-      "name": "Jablonec nad Nisou",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/jablonec-nad-nisou",
-      "source_file": "functions/[lang]/places/czechia/jablonec-nad-nisou.js",
-      "coordinates": {
-        "lat": 50.72405,
-        "lon": 15.17045
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Jablonec nad Nisou",
-        "de": "Gablonz an der Neiße",
-        "en": "Jablonec nad Nisou",
-        "es": "Jablonec nad Nisou",
-        "fr": "Jablonec nad Nisou",
-        "it": "Jablonec nad Nisou",
-        "nl": "Jablonec nad Nisou"
-      },
-      "aliases": [
-        "Gablonz",
-        "Gablonz an der Neiße",
-        "Jablonec"
-      ],
-      "editorial_notes": "Historické severočeské centrum sklářství a bižuterie s mezinárodním exportem; Nová radnice na Mírovém náměstí, Státní muzeum skla a bižuterie a přehrada Mšeno (Jablonecké moře). Reprezentativní bod je u Nové radnice na Mírovém náměstí.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-turnov",
-      "name": "Turnov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/turnov",
-      "source_file": "functions/[lang]/places/czechia/turnov.js",
-      "coordinates": {
-        "lat": 50.5874406,
-        "lon": 15.1581
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Turnov",
-        "de": "Turnau",
-        "en": "Turnov",
-        "es": "Turnov",
-        "fr": "Turnov",
-        "it": "Turnov",
-        "nl": "Turnov"
-      },
-      "aliases": [
-        "Turnau",
-        "Turnov"
-      ],
-      "editorial_notes": "Historické město na Jizeře a přirozená brána do Českého ráje; světové centrum broušení drahokamů a výroby šperků s českými granáty, kamenářské bratrstvo (1715), odborná šperkařská škola (1884), Muzeum Českého ráje (1886), synagoga a Dlaskův statek v Dolánkách."
-    },
-    {
-      "id": "cz-semily",
-      "name": "Semily",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/semily",
-      "source_file": "functions/[lang]/places/czechia/semily.js",
-      "coordinates": {
-        "lat": 50.602897,
-        "lon": 15.334678
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Semily",
-        "de": "Semily",
-        "en": "Semily",
-        "es": "Semily",
-        "fr": "Semily",
-        "it": "Semily",
-        "nl": "Semily"
-      },
-      "aliases": [
-        "Semily",
-        "Semil",
-        "Semille"
-      ],
-      "editorial_notes": "Historické město v Horním Pojizeří na Jizeře; novorománský kostel sv. Petra a Pavla z roku 1911 s vyhlídkovým ochozem, Jílovecké roubenky a expozice pilníkářství a lidového léčitelství, Muzeum a Pojizerská galerie v rodném domě Ivana Olbrachta, vazby na Antala Staška a Františka Ladislava Riegra. Reprezentativní bod je u Riegrova náměstí.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-rumburk",
-      "name": "Rumburk",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/rumburk",
-      "source_file": "functions/[lang]/places/czechia/rumburk.js",
-      "coordinates": {
-        "lat": 50.9515918,
-        "lon": 14.5593316
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rumburk",
-        "de": "Rumburg",
-        "en": "Rumburk",
-        "es": "Rumburk",
-        "fr": "Rumburk",
-        "it": "Rumburk",
-        "nl": "Rumburk"
-      },
-      "aliases": [
-        "Rumburg",
-        "Rumburk"
-      ],
-      "editorial_notes": "Historické město ve Šluknovském výběžku; barokní Loreta s kapucínským klášterem a kostelem sv. Vavřince (1704–1709), podstávkové tkalcovské domy ve Šmilovského ulici, morový sloup z roku 1681 a rozhledna na Dymníku z roku 1896. Reprezentativní bod je u Městského informačního centra na Lužickém náměstí.",
-      "created_from": "new_destination_page"
-    },
-    {
-      "id": "cz-varnsdorf",
-      "name": "Varnsdorf",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/varnsdorf",
-      "source_file": "functions/[lang]/places/czechia/varnsdorf.js",
-      "coordinates": {
-        "lat": 50.9121494,
-        "lon": 14.6205708
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Varnsdorf",
-        "de": "Warnsdorf",
-        "en": "Varnsdorf",
-        "es": "Varnsdorf",
-        "fr": "Varnsdorf",
-        "it": "Varnsdorf",
-        "nl": "Varnsdorf"
-      },
-      "aliases": [
-        "Warnsdorf",
-        "Varnsdorf"
-      ],
-      "editorial_notes": "Pohraniční město v údolí Mandavy; textilní průmysl, liturgická premiéra Beethovenovy Missy solemnis v kostele sv. Petra a Pavla roku 1830, starokatolické biskupství od roku 1872 a výletní restaurace s rozhlednou Hrádek z roku 1904. Reprezentativní bod je u kostela sv. Petra a Pavla na náměstí E. Beneše.",
-      "created_from": "new_destination_page"
-    },
-    {
-      "id": "cz-hradec-kralove",
-      "name": "Hradec Králové",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/hradec-kralove",
-      "source_file": "functions/[lang]/places/czechia/hradec-kralove.js",
-      "coordinates": {
-        "lat": 50.2095,
-        "lon": 15.8323
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hradec Králové",
-        "de": "Königgrätz",
-        "en": "Hradec Králové",
-        "es": "Hradec Králové",
-        "fr": "Hradec Králové",
-        "it": "Hradec Králové",
-        "nl": "Hradec Králové"
-      },
-      "aliases": [
-        "Königgrätz",
-        "Kralove Hradec"
-      ],
-      "editorial_notes": "Historické královské věnné město na soutoku Labe a Orlice; katedrála sv. Ducha, Bílá věž a urbanistický rozvoj 20. století spojený s Janem Kotěrou a Josefem Gočárem. Reprezentativní bod je historické centrum u Velkého náměstí.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-jicin",
-      "name": "Jičín",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/jicin",
-      "source_file": "functions/[lang]/places/czechia/jicin.js",
-      "coordinates": {
-        "lat": 50.4368836,
-        "lon": 15.3516667
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Jičín",
-        "de": "Gitschin",
-        "en": "Jičín",
-        "es": "Jičín",
-        "fr": "Jičín",
-        "it": "Jičín",
-        "nl": "Jičín"
-      },
-      "aliases": [
-        "Jitschin",
-        "Gitschin",
-        "Jicin"
-      ],
-      "editorial_notes": "Historické město v Českém ráji, jehož podobu výrazně utvářel Albrecht z Valdštejna jako centrum frýdlantského vévodství; Valdštejnovo náměstí s podloubím, zámkem a renesanční Valdickou bránou, dále Valdštejnská lodžie a komponovaná krajina pod Zebínem. Reprezentativní bod je na Valdštejnově náměstí.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-trutnov",
-      "name": "Trutnov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/trutnov",
-      "source_file": "functions/[lang]/places/czechia/trutnov.js",
-      "coordinates": {
-        "lat": 50.5611078,
-        "lon": 15.9132431
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Trutnov",
-        "de": "Trautenau",
-        "en": "Trutnov",
-        "es": "Trutnov",
-        "fr": "Trutnov",
-        "it": "Trutnov",
-        "nl": "Trutnov"
-      },
-      "aliases": [
-        "Trautenau",
-        "Trutnov"
-      ],
-      "editorial_notes": "Historické věnné město českých královen v údolí Úpy pod Krkonošemi. Krakonošovo náměstí ze 13. století se zachovaným půdorysem a podloubím, Stará radnice s věží spojenou s dračí pověstí, kostel Narození Panny Marie a městská památková zóna vyhlášená roku 1990. Reprezentativní bod je na Krakonošově náměstí.",
-      "created_from": "new_city_landing_page"
     }
   ]
 }
