@@ -11,7 +11,8 @@ const routes = [
   '/places/czechia/cheb',
   '/places/czechia/domazlice',
   '/places/czechia/klatovy',
-  '/places/czechia/prestice'
+  '/places/czechia/prestice',
+  '/places/czechia/plasy'
 ]
 
 test('West Bohemia regional page keeps all seven localized variants and existing destination links', () => {
