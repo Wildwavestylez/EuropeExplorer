@@ -36,3 +36,15 @@ test("spatial index handles candidates across the antimeridian",()=>{
   assert.deepEqual(out.relations.source.cs.map(x=>x.id),["across"]);
   assert.ok(out.relations.source.cs[0].distance_km<120);
 });
+
+test("retains a candidate first discovered by a radius bounding box until its exact distance qualifies",()=>{
+  const source=destination("source",{coordinates:{lat:50,lon:14}});
+  const edge=destination("edge",{coordinates:{lat:50.25,lon:14.30}});
+  const exactDistance=haversineKm(source.coordinates,edge.coordinates);
+  assert.ok(exactDistance>30&&exactDistance<50);
+  const out=buildRelations(registry([source,edge]),{
+    selection:{max_links_per_page:8},
+    search:{initial_radii_km:[30,50],expansion_factor:2,maximum_radius_km:50}
+  });
+  assert.deepEqual(out.relations.source.cs.map(x=>x.id),["edge"]);
+});
