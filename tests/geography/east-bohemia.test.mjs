@@ -12,7 +12,7 @@ test('East Bohemia remains one geographic hub with city destinations, not admini
   assert.equal(east.type, 'geographic')
   assert.equal(east.record_status, 'active')
   assert.equal(east.publication_status, 'source_implemented')
-  assert.deepEqual(east.destination_ids, ['cz-hradec-kralove'])
+  assert.deepEqual(east.destination_ids, ['cz-hradec-kralove', 'cz-nachod', 'cz-trutnov'])
   assert.deepEqual(east.child_region_ids, [])
   assert.equal(regions.regions.some(region => ['cz-kralovehradecky-kraj', 'cz-pardubicky-kraj'].includes(region.id)), false)
 })
@@ -29,6 +29,7 @@ test('East Bohemia hub lists the district towns and links only to the implemente
     assert.match(html, /Chrudim/)
     assert.match(html, /rel="canonical"/)
     assert.match(html, new RegExp(`href="/${lang}/places/czechia/hradec-kralove"`))
+    assert.match(html, new RegExp(`href="/${lang}/places/czechia/nachod"`))
     assert.doesNotMatch(html, /kralovehradecky-kraj|pardubicky-kraj/)
   }
 })
