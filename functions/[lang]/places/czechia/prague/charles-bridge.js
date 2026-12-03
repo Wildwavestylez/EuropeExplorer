@@ -7,7 +7,7 @@ const CENTER = { lat: '50.0865', lon: '14.4114', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const NAME = { cs: 'Karlův most', de: 'Karlsbrücke', en: 'Charles Bridge', es: 'Puente de Carlos', fr: 'Pont Charles', it: 'Ponte Carlo', nl: 'Karelsbrug' }
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Charles_Bridge_in_Old_Prague.jpg/1280px-Charles_Bridge_in_Old_Prague.jpg',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Charles_Bridge_in_Old_Prague.jpg/1280px-Charles_Bridge_in_Old_Prague.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Charles_Bridge_in_Old_Prague.jpg',
   author: 'Flukes69',
   license: 'CC BY-SA 4.0',
