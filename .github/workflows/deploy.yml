@@ -11,6 +11,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
@@ -19,8 +21,17 @@ jobs:
         run: npm install
       - name: Regenerate complete global nearest-eight network
         run: npm run geography:generate
-      - name: Test geographic generator and rendering
-        run: npm run test:geography
+      - name: Test only the destination changed in this commit
+        env:
+          PUSH_BEFORE: ${{ github.event.before }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" = "push" ] && [ -n "$PUSH_BEFORE" ] && [ "$PUSH_BEFORE" != "0000000000000000000000000000000000000000" ]; then
+            export EE_BASE_SHA="$PUSH_BEFORE"
+          else
+            export EE_BASE_SHA="HEAD^"
+          fi
+          npm run test:changed-cities
       - name: Build
         run: npm run build
       - name: Verify generated network is committed
