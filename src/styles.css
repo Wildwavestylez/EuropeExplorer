@@ -443,3 +443,16 @@
 .report-success{display:flex;flex-direction:column;gap:20px;padding:18px;border:1px solid #547c68;border-radius:5px;background:#1b3b35;color:#d6eee2;font-size:13px;line-height:1.6}
 .report-success button{align-self:flex-end;min-width:76px}
 @media(max-width:600px){.report-backdrop{align-items:end;padding:10px}.report-dialog{max-height:calc(100dvh - 20px);padding:27px 20px 20px;border-radius:12px 12px 8px 8px}.report-dialog h2{font-size:25px}.report-form textarea{min-height:110px}.report-actions button{flex:1}}
+
+
+/* Europe Explorer Gold Symbols — image-based category markers */
+.fact-pin-image{
+  display:block;
+  width:30px;
+  height:34px;
+  margin:0 auto;
+  object-fit:contain;
+  filter:drop-shadow(0 2px 3px #101c2bcc);
+  transform-origin:50% 85%;
+}
+.fact-pin-icon:hover .fact-pin-image{transform:scale(1.12)}
