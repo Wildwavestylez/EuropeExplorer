@@ -27,7 +27,7 @@ const LANGS = {
     ],
     placesHeading: 'Města s průvodcem Europe Explorer',
     placesIntro: 'Průvodce městy a dalšími cíli v obou krajích budeme postupně rozšiřovat. Aktuálně můžete pokračovat do Ústí nad Labem.',
-    cards: [['Ústí nad Labem', 'Město nad Labem pod výšinami Českého středohoří.', '/places/czechia/usti-nad-labem']],
+    cards: [['Ústí nad Labem', 'Město nad Labem pod výšinami Českého středohoří.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Historické město s komendou německých rytířů a Kamencovým jezerem.', '/places/czechia/chomutov']],
     back: 'Zpět na Českou republiku'
   },
   de: {
@@ -50,7 +50,7 @@ const LANGS = {
     ],
     placesHeading: 'Städte mit einem Europe-Explorer-Reiseführer',
     placesIntro: 'Wir werden Reiseführer zu weiteren Städten und Zielen in beiden Regionen schrittweise ergänzen. Derzeit können Sie mit Aussig an der Elbe beginnen.',
-    cards: [['Aussig an der Elbe', 'Eine Stadt an der Elbe am Fuß des Böhmischen Mittelgebirges.', '/places/czechia/usti-nad-labem']],
+    cards: [['Aussig an der Elbe', 'Eine Stadt an der Elbe am Fuß des Böhmischen Mittelgebirges.', '/places/czechia/usti-nad-labem'], ['Komotau', 'Eine historische Stadt mit Ordenskommende und Alaunsee.', '/places/czechia/chomutov']],
     back: 'Zurück zu Tschechien'
   },
   en: {
@@ -73,7 +73,7 @@ const LANGS = {
     ],
     placesHeading: 'Cities with a Europe Explorer guide',
     placesIntro: 'We will gradually add guides to more towns and destinations across both regions. For now, continue to Ústí nad Labem.',
-    cards: [['Ústí nad Labem', 'A city on the Elbe beneath the heights of the Bohemian Central Uplands.', '/places/czechia/usti-nad-labem']],
+    cards: [['Ústí nad Labem', 'A city on the Elbe beneath the heights of the Bohemian Central Uplands.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'A historic town with a Teutonic commandery and Alum Lake.', '/places/czechia/chomutov']],
     back: 'Back to Czechia'
   },
   es: {
@@ -96,7 +96,7 @@ const LANGS = {
     ],
     placesHeading: 'Ciudades con guía de Europe Explorer',
     placesIntro: 'Iremos incorporando guías de más ciudades y destinos de ambas regiones. Por ahora puedes continuar por Ústí nad Labem.',
-    cards: [['Ústí nad Labem', 'Una ciudad junto al Elba bajo las alturas de las Tierras Altas Centrales de Bohemia.', '/places/czechia/usti-nad-labem']],
+    cards: [['Ústí nad Labem', 'Una ciudad junto al Elba bajo las alturas de las Tierras Altas Centrales de Bohemia.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Una ciudad histórica con una encomienda teutónica y un lago de alumbre.', '/places/czechia/chomutov']],
     back: 'Volver a Chequia'
   },
   fr: {
@@ -119,7 +119,7 @@ const LANGS = {
     ],
     placesHeading: 'Villes avec un guide Europe Explorer',
     placesIntro: 'Nous ajouterons progressivement des guides consacrés à d’autres villes et destinations des deux régions. Pour le moment, découvrez Ústí nad Labem.',
-    cards: [['Ústí nad Labem', 'Une ville sur l’Elbe au pied des hauteurs centrales de Bohême.', '/places/czechia/usti-nad-labem']],
+    cards: [['Ústí nad Labem', 'Une ville sur l’Elbe au pied des hauteurs centrales de Bohême.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Une ville historique avec une ancienne commanderie teutonique et un lac d’alun.', '/places/czechia/chomutov']],
     back: 'Retour à la Tchéquie'
   },
   it: {
@@ -142,7 +142,7 @@ const LANGS = {
     ],
     placesHeading: 'Città con una guida Europe Explorer',
     placesIntro: 'Aggiungeremo gradualmente guide per altre città e destinazioni di entrambe le regioni. Per ora puoi proseguire con Ústí nad Labem.',
-    cards: [['Ústí nad Labem', 'Una città sull’Elba ai piedi degli altipiani centrali boemi.', '/places/czechia/usti-nad-labem']],
+    cards: [['Ústí nad Labem', 'Una città sull’Elba ai piedi degli altipiani centrali boemi.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Una città storica con una commenda teutonica e un lago di allume.', '/places/czechia/chomutov']],
     back: 'Torna alla Cechia'
   },
   nl: {
@@ -165,7 +165,7 @@ const LANGS = {
     ],
     placesHeading: 'Steden met een Europe Explorer-gids',
     placesIntro: 'We voegen geleidelijk gidsen toe voor meer steden en bestemmingen in beide regio’s. Op dit moment kun je verder naar Ústí nad Labem.',
-    cards: [['Ústí nad Labem', 'Een stad aan de Elbe onder de hoogten van het Boheems Middelgebergte.', '/places/czechia/usti-nad-labem']],
+    cards: [['Ústí nad Labem', 'Een stad aan de Elbe onder de hoogten van het Boheems Middelgebergte.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Een historische stad met een commanderij van de Duitse Orde en het Aluinmeer.', '/places/czechia/chomutov']],
     back: 'Terug naar Tsjechië'
   }
 }
