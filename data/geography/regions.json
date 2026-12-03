@@ -302,6 +302,55 @@
       "indexing_status": "unknown",
       "route": "/places/czechia/prague",
       "source_file": "functions/[lang]/places/czechia/prague.js"
+    },
+    {
+      "id": "cz-central-bohemia",
+      "name": "Středočeský kraj",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-kutna-hora"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Středočeský kraj",
+        "de": "Mittelböhmische Region",
+        "en": "Central Bohemian Region",
+        "es": "Región de Bohemia Central",
+        "fr": "Région de Bohême centrale",
+        "it": "Regione della Boemia centrale",
+        "nl": "Midden-Boheemse Regio"
+      },
+      "aliases": [
+        "Střední Čechy",
+        "Středočeský kraj",
+        "Central Bohemia",
+        "Mittelböhmen"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ]
+      },
+      "editorial_notes": "Samostatný administrativní kraj, který ze všech stran obklopuje Hlavní město Praha; Praha sama do jeho území nepatří. Průvodce se bude postupně rozšiřovat o ověřené destinace. Aktuálně odkazuje pouze na existující průvodce Kutnou Horou.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/central-bohemia",
+      "source_file": "functions/[lang]/places/czechia/central-bohemia.js"
     }
   ]
 }
