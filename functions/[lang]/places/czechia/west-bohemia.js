@@ -29,7 +29,8 @@ const LANGS = {
       ['Klatovy', 'Černá věž, jezuitské katakomby a příběh slavné lékárny.', '/places/czechia/klatovy'],
       ['Přeštice', 'Monumentální barokní chrám Nanebevzetí Panny Marie.', '/places/czechia/prestice'],
       ['Plasy', 'Santiniho klášter na dubových pilotech ve vodě.', '/places/czechia/plasy'],
-      ['Rokycany', 'Gotický chrám, středověké hradby a Muchův obraz na radnici.', '/places/czechia/rokycany']
+      ['Rokycany', 'Gotický chrám, středověké hradby a Muchův obraz na radnici.', '/places/czechia/rokycany'],
+      ['Tachov', 'Královské město s dochovanými středověkými hradbami a jízdárnou ve Světcích.', '/places/czechia/tachov']
     ]
   },
   de: {
@@ -54,7 +55,8 @@ const LANGS = {
       ['Klattau', 'Schwarzer Turm, Jesuitenkatakomben und die Geschichte einer berühmten Apotheke.', '/places/czechia/klatovy'],
       ['Přeštice', 'Monumentale Barockkirche Mariä Himmelfahrt.', '/places/czechia/prestice'],
       ['Plass', 'Santinis Kloster auf Eichenpfählen im Wasser.', '/places/czechia/plasy'],
-      ['Rokycany', 'Gotische Kirche, mittelalterliche Befestigung und ein Mucha-Gemälde im Rathaus.', '/places/czechia/rokycany']
+      ['Rokycany', 'Gotische Kirche, mittelalterliche Befestigung und ein Mucha-Gemälde im Rathaus.', '/places/czechia/rokycany'],
+      ['Tachau', 'Königsstadt mit mittelalterlicher Stadtmauer und der Reithalle in Světce.', '/places/czechia/tachov']
     ]
   },
   en: {
@@ -79,7 +81,8 @@ const LANGS = {
       ['Klatovy', 'The Black Tower, Jesuit catacombs and the story of a celebrated pharmacy.', '/places/czechia/klatovy'],
       ['Přeštice', 'A monumental Baroque Church of the Assumption.', '/places/czechia/prestice'],
       ['Plasy', 'Santini’s monastery on oak piles in water.', '/places/czechia/plasy'],
-      ['Rokycany', 'A Gothic church, medieval fortifications and a Mucha painting in the town hall.', '/places/czechia/rokycany']
+      ['Rokycany', 'A Gothic church, medieval fortifications and a Mucha painting in the town hall.', '/places/czechia/rokycany'],
+      ['Tachov', 'A royal town with medieval walls and the Světce riding hall.', '/places/czechia/tachov']
     ]
   },
   es: {
@@ -104,7 +107,8 @@ const LANGS = {
       ['Klatovy', 'La Torre Negra, las catacumbas jesuitas y la historia de una farmacia célebre.', '/places/czechia/klatovy'],
       ['Přeštice', 'La monumental iglesia barroca de la Asunción.', '/places/czechia/prestice'],
       ['Plasy', 'El monasterio de Santini sobre pilotes de roble bajo el agua.', '/places/czechia/plasy'],
-      ['Rokycany', 'Una iglesia gótica, fortificaciones medievales y un cuadro de Mucha en el ayuntamiento.', '/places/czechia/rokycany']
+      ['Rokycany', 'Una iglesia gótica, fortificaciones medievales y un cuadro de Mucha en el ayuntamiento.', '/places/czechia/rokycany'],
+      ['Tachov', 'Ciudad real con murallas medievales y la escuela ecuestre de Světce.', '/places/czechia/tachov']
     ]
   },
   fr: {
@@ -129,7 +133,8 @@ const LANGS = {
       ['Klatovy', 'La Tour noire, les catacombes jésuites et l’histoire d’une pharmacie célèbre.', '/places/czechia/klatovy'],
       ['Přeštice', 'La monumentale église baroque de l’Assomption.', '/places/czechia/prestice'],
       ['Plasy', 'Le monastère de Santini sur des pilotis de chêne immergés.', '/places/czechia/plasy'],
-      ['Rokycany', 'Église gothique, fortifications médiévales et tableau de Mucha à l’hôtel de ville.', '/places/czechia/rokycany']
+      ['Rokycany', 'Église gothique, fortifications médiévales et tableau de Mucha à l’hôtel de ville.', '/places/czechia/rokycany'],
+      ['Tachov', 'Cité royale aux remparts médiévaux et au manège de Světce.', '/places/czechia/tachov']
     ]
   },
   it: {
@@ -154,7 +159,8 @@ const LANGS = {
       ['Klatovy', 'La Torre Nera, le catacombe dei gesuiti e la storia di una farmacia celebre.', '/places/czechia/klatovy'],
       ['Přeštice', 'La monumentale chiesa barocca dell’Assunzione.', '/places/czechia/prestice'],
       ['Plasy', 'Il monastero di Santini su pali di quercia immersi nell’acqua.', '/places/czechia/plasy'],
-      ['Rokycany', 'Chiesa gotica, fortificazioni medievali e un dipinto di Mucha nel municipio.', '/places/czechia/rokycany']
+      ['Rokycany', 'Chiesa gotica, fortificazioni medievali e un dipinto di Mucha nel municipio.', '/places/czechia/rokycany'],
+      ['Tachov', 'Città reale con mura medievali e il maneggio di Světce.', '/places/czechia/tachov']
     ]
   },
   nl: {
@@ -179,7 +185,8 @@ const LANGS = {
       ['Klatovy', 'De Zwarte Toren, jezuïetencatacomben en het verhaal van een beroemde apotheek.', '/places/czechia/klatovy'],
       ['Přeštice', 'De monumentale barokke Maria-Hemelvaartkerk.', '/places/czechia/prestice'],
       ['Plasy', 'Santini’s klooster op eiken palen onder water.', '/places/czechia/plasy'],
-      ['Rokycany', 'Een gotische kerk, middeleeuwse verdedigingswerken en een Mucha-schilderij in het stadhuis.', '/places/czechia/rokycany']
+      ['Rokycany', 'Een gotische kerk, middeleeuwse verdedigingswerken en een Mucha-schilderij in het stadhuis.', '/places/czechia/rokycany'],
+      ['Tachov', 'Koningsstad met middeleeuwse stadsmuren en de manege van Světce.', '/places/czechia/tachov']
     ]
   }
 }
