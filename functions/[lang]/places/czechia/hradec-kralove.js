@@ -6,11 +6,11 @@ const CENTER = { lat: '50.2095', lon: '15.8323', zoom: '16' }
 const COORDS = { lat: 50.2095, lon: 15.8323 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Pohled_na_Hradec_Kr%C3%A1lov%C3%A9_z_dronu.jpg/1280px-Pohled_na_Hradec_Kr%C3%A1lov%C3%A9_z_dronu.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Pohled_na_Hradec_Kr%C3%A1lov%C3%A9_z_dronu.jpg',
-  author: 'Vít Luštinec, Wikipedia',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Hradec_Kr%C3%A1lov%C3%A9%2C_Katedr%C3%A1la_svat%C3%A9ho_Ducha_Dm205706-424_en_de_B%C3%ADl%C3%A1_v%C4%9B%C5%BE_IMG_6831_2018-08-06_09.40.jpg/960px-Hradec_Kr%C3%A1lov%C3%A9%2C_Katedr%C3%A1la_svat%C3%A9ho_Ducha_Dm205706-424_en_de_B%C3%ADl%C3%A1_v%C4%9B%C5%BE_IMG_6831_2018-08-06_09.40.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Hradec_Kr%C3%A1lov%C3%A9,_Katedr%C3%A1la_svat%C3%A9ho_Ducha_Dm205706-424_en_de_B%C3%ADl%C3%A1_v%C4%9B%C5%BE_IMG_6831_2018-08-06_09.40.jpg",
+  "author": "Michielverbeek",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
 }
 const REGION = {
   cs: 'Východní Čechy', de: 'Ostböhmen', en: 'East Bohemia',
@@ -35,7 +35,7 @@ const LANGS = {
     story: 'Hradec Králové patří k nejstarším českým městům: jako město je doložen už v listině Přemysla Otakara I. z roku 1225. Ve 14. století se stal královským věnným městem a jeho osudy se propojily s českými královnami, především s Eliškou Rejčkou. S ní je spojována stavba gotického chrámu svatého Ducha, který spolu s Bílou věží a starou radnicí tvoří siluetu Velkého náměstí. Renesanční Bílá věž začala vznikat z měšťanských darů roku 1574. Později město svazovala vojenská pevnost; její zrušení otevřelo cestu k nové výstavbě. Jan Kotěra vtiskl Hradci moderní tvář a Josef Gočár plánem z let 1926–1928 propojil historické jádro s novými čtvrtěmi, zelenými pásy a veřejnými budovami. Spojení gotiky, renesance a promyšleného urbanismu vyneslo městu přezdívku Salon republiky.',
     factLabel: 'Věděli jste?',
     fact: 'Regulační plán Josefa Gočára z let 1926–1928 rozdělil nové městské čtvrti do pěti sektorů oddělených zelenými pásy. Dodnes patří k zásadním dokumentům moderního urbanismu v Česku.',
-    imageAlt: 'Letecký pohled na centrum Hradce Králové s řekou Labe, Tyršovým mostem, Muzeem východních Čech, katedrálou sv. Ducha a Bílou věží',
+    imageAlt: "Katedrála svatého Ducha a Bílá věž na Velkém náměstí v Hradci Králové",
     back: 'Zpět na Europe Explorer'
   },
   de: {
@@ -50,7 +50,7 @@ const LANGS = {
     story: 'Hradec Králové, deutsch Königgrätz, gehört zu Böhmens ältesten Städten: Eine Urkunde von Přemysl Otakar I. aus dem Jahr 1225 belegt es bereits als Stadt. Im 14. Jahrhundert wurde es zur königlichen Leibgedingstadt und mit Königin Elisabeth Richenza verbunden. Ihr wird die gotische Heilig-Geist-Kirche zugeschrieben, die mit dem Weißen Turm und dem alten Rathaus den Großen Platz prägt. Der Renaissance-Turm entstand ab 1574 mit Spenden der Bürger. Nach der Aufhebung der Festung konnte sich die Stadt erweitern. Jan Kotěra gab ihr eine moderne Identität. Josef Gočárs Bebauungsplan von 1926 bis 1928 verband die Altstadt mit neuen Vierteln, Grünzügen und öffentlichen Gebäuden. Diese Verbindung von Geschichte und moderner Stadtplanung brachte Hradec den Beinamen Salon der Republik ein.',
     factLabel: 'Schon gewusst?',
     fact: 'Josef Gočárs Bebauungsplan von 1926–1928 gliederte die neuen Stadtviertel in fünf Bereiche, die durch grüne Korridore voneinander getrennt waren.',
-    imageAlt: 'Luftaufnahme des Zentrums von Hradec Králové mit der Elbe, der Tyrš-Brücke, dem Museum Ostböhmens, dem Heilig-Geist-Dom und dem Weißen Turm',
+    imageAlt: "Der Heilig-Geist-Dom und der Weiße Turm am Großen Platz in Hradec Králové",
     back: 'Zurück zu Europe Explorer'
   },
   en: {
@@ -65,7 +65,7 @@ const LANGS = {
     story: 'Hradec Králové is among Bohemia’s oldest towns: a charter of King Ottokar I from 1225 already records it as a town. In the 14th century it became a royal dowry town, linked with queens such as Elizabeth Richeza. She is associated with the Gothic Church of the Holy Spirit, which, with the White Tower and old town hall, defines Great Square. The Renaissance White Tower was begun in 1574 with donations from townspeople. After the military fortress was abolished, the city could expand. Architect Jan Kotěra gave Hradec a modern character, while Josef Gočár’s 1926–1928 master plan connected the historic core with new districts, green belts and civic buildings. The blend of medieval heritage and modern urban planning earned the city its nickname, the Salon of the Republic.',
     factLabel: 'Did you know?',
     fact: 'Josef Gočár’s 1926–1928 master plan divided the new districts into five sectors separated by green belts, shaping the city’s modern urban identity.',
-    imageAlt: 'Aerial view of central Hradec Králové with the Elbe River, Tyrš Bridge, Museum of Eastern Bohemia, Cathedral of the Holy Spirit and White Tower',
+    imageAlt: "The Cathedral of the Holy Spirit and the White Tower on the main square in Hradec Králové",
     back: 'Back to Europe Explorer'
   },
   es: {
@@ -80,7 +80,7 @@ const LANGS = {
     story: 'Hradec Králové es una de las ciudades más antiguas de Bohemia: una carta de Přemysl Otakar I de 1225 ya la menciona como ciudad. En el siglo XIV se convirtió en ciudad de dote real y quedó vinculada a reinas como Isabel Richeza. A ella se asocia la iglesia gótica del Espíritu Santo, que junto con la Torre Blanca y el antiguo ayuntamiento domina la Gran Plaza. La Torre Blanca renacentista comenzó a construirse en 1574 gracias a donaciones vecinales. Tras desaparecer la fortaleza militar, la ciudad pudo expandirse. Jan Kotěra aportó una marcada dimensión moderna y Josef Gočár, con su plan de 1926–1928, conectó el centro histórico con nuevos barrios, zonas verdes y edificios públicos. La mezcla de patrimonio medieval y urbanismo moderno dio a la ciudad su apodo de Salón de la República.',
     factLabel: '¿Sabías que…?',
     fact: 'El plan de Josef Gočár de 1926–1928 organizó los nuevos barrios en cinco sectores separados por franjas verdes.',
-    imageAlt: 'Vista aérea del centro de Hradec Králové con el río Elba, el puente Tyrš, el Museo de Bohemia Oriental, la catedral del Espíritu Santo y la Torre Blanca',
+    imageAlt: "La catedral del Espíritu Santo y la Torre Blanca en la plaza principal de Hradec Králové",
     back: 'Volver a Europe Explorer'
   },
   fr: {
@@ -95,7 +95,7 @@ const LANGS = {
     story: 'Hradec Králové compte parmi les plus anciennes villes de Bohême : un acte de Přemysl Otakar Ier de 1225 l’atteste comme ville. Au XIVe siècle, elle devient une ville de douaire royal, liée notamment à Élisabeth Richeza. On associe à cette reine l’église gothique du Saint-Esprit, qui, avec la Tour blanche et l’ancien hôtel de ville, caractérise la Grande Place. La Tour blanche Renaissance fut commencée en 1574 grâce aux dons des habitants. Après la suppression de la forteresse, la ville put se développer. Jan Kotěra lui donna une identité moderne ; le plan de Josef Gočár, élaboré de 1926 à 1928, relia le centre historique aux nouveaux quartiers, aux espaces verts et aux bâtiments publics. Ce dialogue entre patrimoine et urbanisme moderne valut à Hradec son surnom de Salon de la République.',
     factLabel: 'Le saviez-vous ?',
     fact: 'Le plan de Josef Gočár de 1926–1928 répartissait les nouveaux quartiers en cinq secteurs séparés par des espaces verts.',
-    imageAlt: 'Vue aérienne du centre de Hradec Králové avec l’Elbe, le pont Tyrš, le musée de Bohême orientale, la cathédrale du Saint-Esprit et la Tour blanche',
+    imageAlt: "La cathédrale du Saint-Esprit et la Tour blanche sur la place principale de Hradec Králové",
     back: 'Retour à Europe Explorer'
   },
   it: {
@@ -110,7 +110,7 @@ const LANGS = {
     story: 'Hradec Králové è una delle città più antiche della Boemia: un documento di Přemysl Otakar I del 1225 la cita già come città. Nel XIV secolo divenne una città reale dotale, legata a regine come Elisabetta Richeza. A lei è associata la chiesa gotica dello Spirito Santo, che con la Torre Bianca e il vecchio municipio caratterizza la Grande Piazza. La Torre Bianca rinascimentale fu iniziata nel 1574 grazie alle donazioni dei cittadini. Dopo l’abolizione della fortezza militare, la città poté espandersi. Jan Kotěra le diede un’impronta moderna e il piano di Josef Gočár del 1926–1928 collegò il centro storico ai nuovi quartieri, alle aree verdi e agli edifici pubblici. L’incontro tra patrimonio medievale e urbanistica moderna valse alla città il soprannome di Salone della Repubblica.',
     factLabel: 'Lo sapevi?',
     fact: 'Il piano di Josef Gočár del 1926–1928 organizzò i nuovi quartieri in cinque settori separati da fasce verdi.',
-    imageAlt: 'Veduta aerea del centro di Hradec Králové con il fiume Elba, il ponte Tyrš, il Museo della Boemia orientale, la cattedrale dello Spirito Santo e la Torre Bianca',
+    imageAlt: "La cattedrale dello Spirito Santo e la Torre Bianca nella piazza principale di Hradec Králové",
     back: 'Torna a Europe Explorer'
   },
   nl: {
@@ -125,7 +125,7 @@ const LANGS = {
     story: 'Hradec Králové behoort tot de oudste steden van Bohemen: een oorkonde van Přemysl Otakar I uit 1225 noemt de plaats al stad. In de veertiende eeuw werd het een koninklijke weduwestad, verbonden met koninginnen als Elizabeth Richeza. Met haar wordt de stichting van de gotische Heilige-Geestkerk in verband gebracht; samen met de Witte Toren en het oude stadhuis bepaalt deze kerk het Grote Plein. De renaissancistische Witte Toren werd in 1574 met giften van burgers gebouwd. Na de opheffing van de vesting kon de stad uitbreiden. Architect Jan Kotěra gaf Hradec een modern karakter. Het plan van Josef Gočár uit 1926–1928 verbond de historische kern met nieuwe wijken, groen en openbare gebouwen. Gotisch erfgoed en moderne stedenbouw bezorgden de stad de bijnaam Salon van de Republiek.',
     factLabel: 'Wist je dat?',
     fact: 'Het plan van Josef Gočár uit 1926–1928 verdeelde de nieuwe wijken in vijf sectoren, gescheiden door groene zones.',
-    imageAlt: 'Luchtfoto van het centrum van Hradec Králové met de Elbe, de Tyršbrug, het Museum van Oost-Bohemen, de Heilige-Geestkathedraal en de Witte Toren',
+    imageAlt: "De Heilige-Geestkathedraal en de Witte Toren aan het Grote Plein in Hradec Králové",
     back: 'Terug naar Europe Explorer'
   }
 }
@@ -189,7 +189,7 @@ export async function onRequestGet({ params }) {
 <main>
 <section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span><a href="/${lang}${region.route}">${escapeHtml(REGION[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">Hradec Králové</span></nav>
 <div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Hradec Králové</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="720" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="960" height="1371" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 </main>
