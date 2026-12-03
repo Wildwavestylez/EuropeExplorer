@@ -80,7 +80,33 @@ function buildSpatialIndex(destinations) {
  * a cell may be reached by a radius bounding box before its destinations
  * are within the exact Haversine radius.
  */
-function collectNewCellCandidates(index, origin, radiusKm, visitedCellKeys) {
+function subtractLongitudeRanges(currentRanges, previousRanges) {
+  const addedRanges = [];
+
+  for (const [currentStart, currentEnd] of currentRanges) {
+    let cursor = currentStart;
+
+    for (const [previousStart, previousEnd] of previousRanges) {
+      if (previousEnd < cursor || previousStart > currentEnd) continue;
+      if (previousStart > cursor) {
+        addedRanges.push([cursor, Math.min(currentEnd, previousStart - 1)]);
+      }
+      cursor = Math.max(cursor, previousEnd + 1);
+      if (cursor > currentEnd) break;
+    }
+
+    if (cursor <= currentEnd) addedRanges.push([cursor, currentEnd]);
+  }
+
+  return addedRanges;
+}
+
+/**
+ * Visit only the newly added rows and columns of the expanding grid rectangle.
+ * The bounding rectangles are nested as the radius grows. Previously visited
+ * rows/columns are not iterated again, and candidates remain cached by caller.
+ */
+function collectNewCellCandidates(index, origin, radiusKm, previousBounds) {
   const latDelta = radiusKm / 110.574;
   const minLat = Math.max(-90, origin.lat - latDelta);
   const maxLat = Math.min(90, origin.lat + latDelta);
@@ -108,18 +134,43 @@ function collectNewCellCandidates(index, origin, radiusKm, visitedCellKeys) {
       })();
 
   const newlyFound = [];
-  for (let latCell = firstLatCell; latCell <= lastLatCell; latCell++) {
-    for (const [firstLonCell, lastLonCell] of lonRanges) {
-      for (let lonCell = firstLonCell; lonCell <= lastLonCell; lonCell++) {
-        const key = latCell + ":" + lonCell;
-        if (visitedCellKeys.has(key)) continue;
-        visitedCellKeys.add(key);
-        for (const destination of index.cells.get(key) || []) newlyFound.push(destination);
+  const scanRows = (firstRow, lastRow, ranges) => {
+    for (let latCell = firstRow; latCell <= lastRow; latCell++) {
+      for (const [firstLonCell, lastLonCell] of ranges) {
+        for (let lonCell = firstLonCell; lonCell <= lastLonCell; lonCell++) {
+          const key = latCell + ":" + lonCell;
+          for (const destination of index.cells.get(key) || []) newlyFound.push(destination);
+        }
       }
+    }
+  };
+
+  if (!previousBounds) {
+    scanRows(firstLatCell, lastLatCell, lonRanges);
+  } else {
+    // The newly exposed top and bottom latitude bands use the full current
+    // longitude range. The overlapping rows use only newly exposed columns.
+    const newLatitudeBands = [
+      [firstLatCell, Math.min(lastLatCell, previousBounds.firstLatCell - 1)],
+      [Math.max(firstLatCell, previousBounds.lastLatCell + 1), lastLatCell]
+    ];
+
+    for (const [firstRow, lastRow] of newLatitudeBands) {
+      if (firstRow <= lastRow) scanRows(firstRow, lastRow, lonRanges);
+    }
+
+    const overlapFirst = Math.max(firstLatCell, previousBounds.firstLatCell);
+    const overlapLast = Math.min(lastLatCell, previousBounds.lastLatCell);
+    if (overlapFirst <= overlapLast) {
+      const newLongitudeBands = subtractLongitudeRanges(lonRanges, previousBounds.lonRanges);
+      if (newLongitudeBands.length) scanRows(overlapFirst, overlapLast, newLongitudeBands);
     }
   }
 
-  return newlyFound;
+  return {
+    candidates: newlyFound,
+    bounds: {firstLatCell, lastLatCell, lonRanges}
+  };
 }
 
 function progressiveRadii(searchRules) {
@@ -178,18 +229,20 @@ export function buildRelations(registry, rules) {
   const relations = {};
 
   for (const source of active) {
-    const visitedCellKeys = new Set();
+    let previousBounds = null;
     const discovered = new Map();
     const pendingLocales = new Set(source.supported_languages);
     const selectedByLocale = new Map();
 
     for (const radius of radii) {
-      const newCandidates = collectNewCellCandidates(
+      const expansion = collectNewCellCandidates(
         index,
         source.coordinates,
         radius,
-        visitedCellKeys
+        previousBounds
       );
+      previousBounds = expansion.bounds;
+      const newCandidates = expansion.candidates;
 
       // Each destination's exact distance is calculated once per source page,
       // regardless of how many locales or radius expansions need it.
