@@ -12,6 +12,7 @@ test('Rumburk satisfies the destination-page contract in all seven locales', asy
       locale,
       slug: '/places/czechia/rumburk',
       name: 'Rumburk',
+      entityType: 'TouristDestination',
       lat: '50.9515918',
       lon: '14.5593316'
     })
