@@ -18,7 +18,7 @@ const LANGS = {
     story: 'Příběh Františkových Lázní začal dávno před vznikem samotného města. O zdejších minerálních vodách existuje písemná zmínka už z roku 1502, ale skutečný rozvoj lázní přišel na konci 18. století. Roku 1793 byla založena nová lázeňská osada a dvorským dekretem z 27. dubna získala jméno odkazující na císaře Františka. Za jejím vznikem stál také chebský lékař Bernhard Adler, který usiloval o zpřístupnění pramenů a organizaci lázeňského provozu. Město se postupně rozvíjelo jako pravidelně komponovaný celek s lázeňskými domy, kolonádami, pavilony a parky. Právě tato jednota architektury a krajiny je jedním z důvodů, proč byly Františkovy Lázně v roce 2021 zapsány spolu s dalšími deseti evropskými lázeňskými městy na seznam světového dědictví UNESCO. Mezi charakteristické stavby patří kolonáda s budovou uhličitých lázní i pavilony minerálních pramenů. Symbolem města se stal František – socha chlapce s rybou od chebského sochaře Karla Mayerla. Františkovy Lázně tak nejsou jen místem léčebných procedur, ale pozoruhodným dokladem toho, jak se kolem vody zrodila celá městská kultura.',
     factLabel: 'Věděli jste?',
     fact: 'Františkovy Lázně byly roku 1865 povýšeny na město. Jejich lázeňské centrum je od roku 1992 městskou památkovou rezervací.',
-    imageAlt: 'Klasicistní kolonáda s budovou uhličitých lázní na náměstí Míru ve Františkových Lázních',
+    imageAlt: 'Dvorana Glauberových pramenů ve Františkových Lázních',
     back: 'Zpět na Europe Explorer'
   },
   de: {
@@ -34,7 +34,7 @@ const LANGS = {
     story: 'Die Geschichte von Franzensbad begann lange vor der Gründung der Stadt. Eine schriftliche Erwähnung der Mineralquellen in der Umgebung stammt bereits aus dem Jahr 1502; zum eigentlichen Aufschwung kam es jedoch erst gegen Ende des 18. Jahrhunderts. 1793 wurde eine neue Kuranlage gegründet. Ein Hofdekret vom 27. April gab ihr den Namen zu Ehren von Kaiser Franz. Zu den Wegbereitern gehörte auch der Egerer Arzt Bernhard Adler, der sich für den Zugang zu den Quellen und eine geordnete Kureinrichtung einsetzte. Nach und nach entstand ein planmäßig angelegter Ort mit Kurhäusern, Kolonnaden, Quellenpavillons und Parkanlagen. Das Zusammenspiel von Architektur und Landschaft gehört zu den prägenden Merkmalen des Kurortes. Deshalb wurde Franzensbad 2021 gemeinsam mit zehn weiteren europäischen Kurstädten als Teil der Great Spa Towns of Europe in die UNESCO-Welterbeliste aufgenommen. Zu den markanten Bauwerken zählen die Kolonnade mit dem Gebäude der Gasbäder und die Pavillons der Mineralquellen. Ein bekanntes Wahrzeichen ist der František – die Statue eines Jungen mit einem Fisch, geschaffen vom Egerer Bildhauer Karel Mayerl. Franzensbad ist damit nicht nur ein Ort für Kuranwendungen, sondern ein eindrucksvolles Zeugnis einer Stadtkultur, die rund um das Wasser entstand.',
     factLabel: 'Wussten Sie schon?',
     fact: '1865 wurde Franzensbad zur Stadt erhoben. Das historische Kurzentrum steht seit 1992 unter Denkmalschutz als städtisches Denkmalreservat.',
-    imageAlt: 'Klassizistische Kolonnade mit dem Gebäude der Gasbäder am Friedensplatz in Franzensbad',
+    imageAlt: 'Die Wandelhalle der Glauber-Quellen in Franzensbad',
     back: 'Zurück zu Europe Explorer'
   },
   en: {
@@ -50,7 +50,7 @@ const LANGS = {
     story: 'The story of Františkovy Lázně began long before the town itself was founded. Mineral waters in the area were mentioned in writing as early as 1502, but the spa’s real development came at the end of the eighteenth century. A new spa settlement was established in 1793, and a court decree dated 27 April gave it a name honouring Emperor Francis. One of the people behind its development was Bernhard Adler, a physician from nearby Cheb who worked to make the springs accessible and organise the spa facilities. The settlement gradually took shape as a carefully planned ensemble of spa houses, colonnades, spring pavilions and parks. This relationship between architecture and landscape is one of the town’s defining qualities. In 2021, Františkovy Lázně was inscribed alongside ten other European spa towns as part of the Great Spa Towns of Europe UNESCO World Heritage property. Distinctive buildings include the colonnade and gas-bath complex, as well as the pavilions protecting individual springs. The town’s best-known symbol is František, a statue of a boy holding a fish by the Cheb sculptor Karel Mayerl. Františkovy Lázně is therefore more than a place for spa treatments: it is a remarkable record of an urban culture that grew around water.',
     factLabel: 'Did you know?',
     fact: 'Františkovy Lázně was granted town status in 1865. Its historic spa centre has been a municipal heritage reservation since 1992.',
-    imageAlt: 'Classical colonnade and gas-bath building on Míru Square in Františkovy Lázně',
+    imageAlt: 'The Glauber Springs Hall in Františkovy Lázně',
     back: 'Back to Europe Explorer'
   },
   es: {
@@ -66,7 +66,7 @@ const LANGS = {
     story: 'La historia de Františkovy Lázně comenzó mucho antes de que existiera la ciudad. Las aguas minerales de la zona aparecen mencionadas por escrito ya en 1502, aunque el verdadero desarrollo del balneario llegó a finales del siglo XVIII. En 1793 se fundó un nuevo asentamiento termal y un decreto de la corte fechado el 27 de abril le dio un nombre en honor al emperador Francisco. Entre las personas decisivas para su desarrollo estuvo Bernhard Adler, médico de la cercana Cheb, que trabajó para facilitar el acceso a los manantiales y organizar las instalaciones balnearias. Poco a poco surgió una ciudad planificada con casas de baños, columnatas, pabellones de fuentes y parques. La relación entre arquitectura y paisaje es una de sus características más reconocibles. En 2021, Františkovy Lázně fue inscrita junto con otras diez ciudades termales europeas en el bien UNESCO de las Grandes Ciudades Balneario de Europa. Entre sus edificios característicos destacan la columnata y el conjunto de los baños de gas, además de los pabellones que protegen los manantiales. El símbolo más conocido de la ciudad es František, la estatua de un niño con un pez realizada por el escultor de Cheb Karel Mayerl. Así, Františkovy Lázně es mucho más que un lugar de tratamientos: conserva el testimonio de una cultura urbana que nació alrededor del agua.',
     factLabel: '¿Sabías que…?',
     fact: 'Františkovy Lázně obtuvo el título de ciudad en 1865. Su centro termal histórico es reserva monumental urbana desde 1992.',
-    imageAlt: 'Columnata clásica y edificio de los baños de gas en la plaza Míru de Františkovy Lázně',
+    imageAlt: 'Pabellón de las fuentes Glauber en Františkovy Lázně',
     back: 'Volver a Europe Explorer'
   },
   fr: {
@@ -82,7 +82,7 @@ const LANGS = {
     story: 'L’histoire de Františkovy Lázně a commencé bien avant la fondation de la ville. Les eaux minérales de la région sont mentionnées par écrit dès 1502, mais le véritable essor thermal date de la fin du XVIIIe siècle. Une nouvelle station fut fondée en 1793 et un décret de la cour du 27 avril lui donna un nom en hommage à l’empereur François. Le médecin Bernhard Adler, originaire de Cheb toute proche, joua un rôle important dans son développement en œuvrant pour rendre les sources accessibles et organiser les installations thermales. Peu à peu, une ville au plan régulier prit forme autour des maisons de cure, des colonnades, des pavillons de sources et des parcs. L’union de l’architecture et du paysage constitue l’un de ses traits les plus caractéristiques. En 2021, Františkovy Lázně fut inscrite avec dix autres villes thermales européennes au patrimoine mondial de l’UNESCO sous le nom des Grandes villes d’eaux d’Europe. Parmi les bâtiments marquants figurent la colonnade et l’ensemble des bains gazeux, ainsi que les pavillons protégeant les différentes sources. Le symbole le plus connu de la ville est František, une statue de garçon tenant un poisson, réalisée par le sculpteur de Cheb Karel Mayerl. Františkovy Lázně est ainsi bien plus qu’un lieu de soins : c’est un témoignage remarquable d’une culture urbaine née autour de l’eau.',
     factLabel: 'Le saviez-vous ?',
     fact: 'Františkovy Lázně a obtenu le statut de ville en 1865. Son centre thermal historique est une zone de conservation du patrimoine urbain depuis 1992.',
-    imageAlt: 'Colonnade classique et bâtiment des bains gazeux sur la place Míru à Františkovy Lázně',
+    imageAlt: 'La galerie des sources Glauber à Františkovy Lázně',
     back: 'Retour à Europe Explorer'
   },
   it: {
@@ -98,7 +98,7 @@ const LANGS = {
     story: 'La storia di Františkovy Lázně iniziò molto prima della fondazione della città. Le acque minerali della zona sono documentate per iscritto già nel 1502, ma il vero sviluppo termale arrivò alla fine del Settecento. Nel 1793 fu fondato un nuovo insediamento termale e un decreto di corte del 27 aprile gli assegnò un nome in onore dell’imperatore Francesco. Tra i protagonisti della sua nascita vi fu Bernhard Adler, medico della vicina Cheb, che si impegnò per rendere accessibili le sorgenti e organizzare le strutture termali. Nel tempo prese forma una città pianificata, con case di cura, colonnati, padiglioni delle sorgenti e parchi. Il rapporto tra architettura e paesaggio è uno degli elementi che più la caratterizzano. Nel 2021 Františkovy Lázně è stata iscritta, insieme ad altre dieci città termali europee, nel sito UNESCO delle Grandi città termali d’Europa. Tra gli edifici più riconoscibili figurano il colonnato con il complesso dei bagni gassosi e i padiglioni che proteggono le diverse sorgenti. Il simbolo più famoso della città è František, la statua di un ragazzo con un pesce realizzata dallo scultore di Cheb Karel Mayerl. Františkovy Lázně è quindi molto più di una località per trattamenti: è una testimonianza significativa di una cultura urbana nata intorno all’acqua.',
     factLabel: 'Lo sapevi?',
     fact: 'Františkovy Lázně ottenne il titolo di città nel 1865. Il suo centro termale storico è riserva monumentale urbana dal 1992.',
-    imageAlt: 'Colonnato classico e edificio dei bagni gassosi in piazza Míru a Františkovy Lázně',
+    imageAlt: 'La sala delle sorgenti Glauber a Františkovy Lázně',
     back: 'Torna a Europe Explorer'
   },
   nl: {
@@ -114,15 +114,15 @@ const LANGS = {
     story: 'De geschiedenis van Františkovy Lázně begon lang voordat de stad zelf werd gesticht. De mineraalbronnen in de omgeving werden al in 1502 schriftelijk vermeld, maar de echte ontwikkeling als kuuroord kwam pas aan het einde van de achttiende eeuw. In 1793 werd een nieuwe kuurnederzetting gesticht. Een hofdecreet van 27 april gaf haar een naam ter ere van keizer Frans. Ook de arts Bernhard Adler uit het nabijgelegen Cheb speelde een belangrijke rol: hij zette zich in om de bronnen toegankelijk te maken en de kuurvoorzieningen te organiseren. Geleidelijk ontstond een planmatig aangelegde plaats met kuurhuizen, colonnades, bronpaviljoens en parken. Juist de samenhang tussen architectuur en landschap bepaalt het karakter van de stad. In 2021 werd Františkovy Lázně samen met tien andere Europese kuursteden opgenomen in het UNESCO-werelderfgoed Great Spa Towns of Europe. Tot de kenmerkende gebouwen behoren de colonnade met het complex van de gasbaden en de paviljoens rond de minerale bronnen. Het bekendste symbool van de stad is František: een beeld van een jongen met een vis, gemaakt door de beeldhouwer Karel Mayerl uit Cheb. Františkovy Lázně is daarmee veel meer dan een plaats voor kuurbehandelingen; het is een bijzonder voorbeeld van een stedelijke cultuur die rond water is ontstaan.',
     factLabel: 'Wist je dat?',
     fact: 'Františkovy Lázně kreeg in 1865 stadsrechten. Het historische kuurcentrum is sinds 1992 een beschermd stadsgezicht.',
-    imageAlt: 'Classicistische colonnade met het gebouw van de gasbaden aan het Míru-plein in Františkovy Lázně',
+    imageAlt: 'De bronhal van de Glauberbronnen in Františkovy Lázně',
     back: 'Terug naar Europe Explorer'
   }
 }
 
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Franti%C5%A1kovy_L%C3%A1zn%C4%9B_kolon%C3%A1da.jpg/1280px-Franti%C5%A1kovy_L%C3%A1zn%C4%9B_kolon%C3%A1da.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Franti%C5%A1kovy_L%C3%A1zn%C4%9B_kolon%C3%A1da.jpg',
-  author: 'Lubor Ferenc',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Franti%C5%A1kovy_L%C3%A1zn%C4%9B_dvorana_Glauberov%C3%BDch_pramen%C5%AF_%287%29.jpg/1280px-Franti%C5%A1kovy_L%C3%A1zn%C4%9B_dvorana_Glauberov%C3%BDch_pramen%C5%AF_%287%29.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Franti%C5%A1kovy_L%C3%A1zn%C4%9B_dvorana_Glauberov%C3%BDch_pramen%C5%AF_(7).jpg',
+  author: 'Vojtěch Dočkal',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
@@ -183,7 +183,7 @@ export async function onRequestGet({ params }) {
 <main>
 <section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(countryName)}</a><span aria-hidden="true">›</span><a href="/${lang}/places/czechia/west-bohemia">${escapeHtml(regionName)}</a><span aria-hidden="true">›</span><span aria-current="page">${escapeHtml(currentName)}</span></nav>
 <div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Františkovy Lázně</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="853" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="960" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 </main>
