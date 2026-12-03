@@ -1,7 +1,7 @@
 export default {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 11,
+  "source_registry_version": 12,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 58,
+  "destination_count": 59,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -3319,12 +3319,12 @@ export default {
           "distance_km": 84
         },
         {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 86
+          "distance_km": 85
         }
       ],
       "de": [
@@ -3385,12 +3385,12 @@ export default {
           "distance_km": 84
         },
         {
-          "id": "cz-domazlice",
-          "name": "Taus",
-          "route": "/places/czechia/domazlice",
+          "id": "cz-chomutov",
+          "name": "Komotau",
+          "route": "/places/czechia/chomutov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 86
+          "distance_km": 85
         }
       ],
       "en": [
@@ -3451,12 +3451,12 @@ export default {
           "distance_km": 84
         },
         {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 86
+          "distance_km": 85
         }
       ],
       "es": [
@@ -3517,12 +3517,12 @@ export default {
           "distance_km": 84
         },
         {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 86
+          "distance_km": 85
         }
       ],
       "fr": [
@@ -3583,12 +3583,12 @@ export default {
           "distance_km": 84
         },
         {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 86
+          "distance_km": 85
         }
       ],
       "it": [
@@ -3649,12 +3649,12 @@ export default {
           "distance_km": 84
         },
         {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 86
+          "distance_km": 85
         }
       ],
       "nl": [
@@ -3715,12 +3715,12 @@ export default {
           "distance_km": 84
         },
         {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 86
+          "distance_km": 85
         }
       ]
     },
@@ -5151,6 +5151,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -5173,14 +5181,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "de": [
@@ -5217,6 +5217,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-chomutov",
+          "name": "Komotau",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -5239,14 +5247,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "en": [
@@ -5283,6 +5283,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -5305,14 +5313,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "es": [
@@ -5349,6 +5349,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -5371,14 +5379,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "fr": [
@@ -5415,6 +5415,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -5437,14 +5445,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "it": [
@@ -5481,6 +5481,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -5503,14 +5511,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "nl": [
@@ -5547,6 +5547,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
@@ -5569,14 +5577,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-plzen",
-          "name": "Plzeň",
-          "route": "/places/czechia/plzen",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ]
     },
@@ -16295,6 +16295,14 @@ export default {
           "distance_km": 41
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -16306,14 +16314,6 @@ export default {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 48
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Karlův most",
-          "route": "/places/czechia/prague/charles-bridge",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 48
@@ -16361,6 +16361,14 @@ export default {
           "distance_km": 41
         },
         {
+          "id": "cz-chomutov",
+          "name": "Komotau",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -16372,14 +16380,6 @@ export default {
           "id": "cz-prague-castle",
           "name": "Prager Burg",
           "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 48
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Karlsbrücke",
-          "route": "/places/czechia/prague/charles-bridge",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 48
@@ -16427,6 +16427,14 @@ export default {
           "distance_km": 41
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -16438,14 +16446,6 @@ export default {
           "id": "cz-prague-castle",
           "name": "Prague Castle",
           "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 48
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Charles Bridge",
-          "route": "/places/czechia/prague/charles-bridge",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 48
@@ -16493,6 +16493,14 @@ export default {
           "distance_km": 41
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -16504,14 +16512,6 @@ export default {
           "id": "cz-prague-castle",
           "name": "Castillo de Praga",
           "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 48
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Puente de Carlos",
-          "route": "/places/czechia/prague/charles-bridge",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 48
@@ -16559,6 +16559,14 @@ export default {
           "distance_km": 41
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -16570,14 +16578,6 @@ export default {
           "id": "cz-prague-castle",
           "name": "Château de Prague",
           "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 48
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Pont Charles",
-          "route": "/places/czechia/prague/charles-bridge",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 48
@@ -16625,6 +16625,14 @@ export default {
           "distance_km": 41
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -16636,14 +16644,6 @@ export default {
           "id": "cz-prague-castle",
           "name": "Castello di Praga",
           "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 48
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Ponte Carlo",
-          "route": "/places/czechia/prague/charles-bridge",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 48
@@ -16691,6 +16691,14 @@ export default {
           "distance_km": 41
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -16702,14 +16710,6 @@ export default {
           "id": "cz-prague-castle",
           "name": "Praagse Burcht",
           "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 48
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Karelsbrug",
-          "route": "/places/czechia/prague/charles-bridge",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 48
@@ -17695,20 +17695,20 @@ export default {
           "distance_km": 60
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 71
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "de": [
@@ -17761,20 +17761,20 @@ export default {
           "distance_km": 60
         },
         {
+          "id": "cz-chomutov",
+          "name": "Komotau",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 71
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakonitz",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "en": [
@@ -17827,20 +17827,20 @@ export default {
           "distance_km": 60
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 71
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "es": [
@@ -17893,20 +17893,20 @@ export default {
           "distance_km": 60
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 71
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "fr": [
@@ -17959,20 +17959,20 @@ export default {
           "distance_km": 60
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 71
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "it": [
@@ -18025,20 +18025,20 @@ export default {
           "distance_km": 60
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 71
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "nl": [
@@ -18091,20 +18091,20 @@ export default {
           "distance_km": 60
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 71
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ]
     },
@@ -20903,6 +20903,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -20949,14 +20957,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 69
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 70
         }
       ],
       "de": [
@@ -20967,6 +20967,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Komotau",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
         },
         {
           "id": "cz-kladno",
@@ -21015,14 +21023,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 69
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 70
         }
       ],
       "en": [
@@ -21033,6 +21033,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
         },
         {
           "id": "cz-kladno",
@@ -21081,14 +21089,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 69
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 70
         }
       ],
       "es": [
@@ -21099,6 +21099,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
         },
         {
           "id": "cz-kladno",
@@ -21147,14 +21155,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 69
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 70
         }
       ],
       "fr": [
@@ -21165,6 +21165,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
         },
         {
           "id": "cz-kladno",
@@ -21213,14 +21221,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 69
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 70
         }
       ],
       "it": [
@@ -21231,6 +21231,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
         },
         {
           "id": "cz-kladno",
@@ -21279,14 +21287,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 69
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 70
         }
       ],
       "nl": [
@@ -21297,6 +21297,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
         },
         {
           "id": "cz-kladno",
@@ -21345,14 +21353,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 69
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 70
         }
       ]
     },
@@ -26921,6 +26921,470 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 208
+        }
+      ]
+    },
+    "cz-chomutov": {
+      "cs": [
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 59
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 59
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beraun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 59
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 59
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 59
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 59
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 59
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
         }
       ]
     }
