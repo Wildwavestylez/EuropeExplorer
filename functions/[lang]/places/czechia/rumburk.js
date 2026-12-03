@@ -5,9 +5,9 @@ const SLUG = '/places/czechia/rumburk'
 const CENTER = { lat: '50.9515918', lon: '14.5593316', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Loreta_Rumburk%2C_2025_%2809%29.jpg/960px-Loreta_Rumburk%2C_2025_%2809%29.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Loreta_Rumburk,_2025_(09).jpg',
-  author: 'Draceane',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Rumburk_n%C3%A1m%C4%9Bst%C3%AD_a_sloup_1.jpg/960px-Rumburk_n%C3%A1m%C4%9Bst%C3%AD_a_sloup_1.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Rumburk_n%C3%A1m%C4%9Bst%C3%AD_a_sloup_1.jpg',
+  author: 'VitVit',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
@@ -25,7 +25,7 @@ const LANGS = {
     "storyTitle": "Rumburk – město obchodu, tkalců a barokní Lorety",
     "factLabel": "Věděli jste?",
     "fact": "Rumburská Loreta vznikala v letech 1704–1709 a patří k nejvýznamnějším barokním loretánským stavbám v Česku.",
-    "imageAlt": "Barokní loretánská kaple v Rumburku s bohatou sochařskou výzdobou",
+    "imageAlt": "Lužické náměstí v Rumburku s mariánským sloupem a historickými domy",
     "back": "Zpět na Česko",
     "story": "Rumburk je doložen už roku 1298 jako tržní osada na severním okraji Čech; městská práva získal roku 1377. Poloha ve Šluknovském výběžku podporovala obchod se Saskem i tkalcovství. Cech pláteníků tu vznikl už roku 1515 a textilní výroba pak po staletí formovala místní život. Nejvýraznější památkou je barokní areál kapucínského kláštera s kostelem sv. Vavřince a loretánskou kaplí, budovanou v letech 1704–1709. Její štuková a sochařská výzdoba vychází z italského vzoru; na návrzích areálu se podílel vídeňský architekt Johann Lucas von Hildebrandt. Na Lužickém náměstí stojí morový sloup z roku 1681, později doplněný sochami světců. Řemeslnou minulost připomínají podstávkové domy ve Šmilovského ulici. Nad městem se zvedá Dymník s cihlovou rozhlednou otevřenou roku 1896."
   },
@@ -40,7 +40,7 @@ const LANGS = {
     "storyTitle": "Rumburk – Handel, Weberei und barocke Wallfahrt",
     "factLabel": "Schon gewusst?",
     "fact": "Die Loreto-Kapelle von Rumburk entstand zwischen 1704 und 1709 und zählt zu den bedeutendsten Barock-Loreto-Kapellen Tschechiens.",
-    "imageAlt": "Barocke Loreto-Kapelle in Rumburk mit reicher Skulpturenschmuck",
+    "imageAlt": "Der Lužické náměstí in Rumburk mit Mariensäule und historischen Bürgerhäusern",
     "back": "Zurück zu Tschechien",
     "story": "Rumburk ist seit 1298 als Marktort am Nordrand Böhmens belegt; 1377 erhielt es Stadtrecht. Die Lage im Schluckenauer Zipfel förderte den Handel mit Sachsen und die Weberei. Die Leinenweberzunft entstand bereits 1515 und prägte das örtliche Leben über Jahrhunderte. Das bedeutendste Denkmal ist die barocke Kapuzineranlage mit der Laurentiuskirche und der Loreto-Kapelle, die 1704–1709 errichtet wurde. Ihr Stuck- und Skulpturenschmuck folgt einem italienischen Vorbild; an den Entwürfen wirkte der Wiener Architekt Johann Lucas von Hildebrandt mit. Auf dem Lužické náměstí erinnert eine Pestsäule von 1681, später mit Heiligenfiguren ergänzt, an die Barockzeit. Die handwerkliche Vergangenheit zeigen die Umgebindehäuser in der Šmilovského-Straße."
   },
@@ -55,7 +55,7 @@ const LANGS = {
     "storyTitle": "Rumburk – trade, weaving and a Baroque place of pilgrimage",
     "factLabel": "Did you know?",
     "fact": "Rumburk’s Loreto Chapel was built between 1704 and 1709 and is one of the most notable Baroque Loreto buildings in Czechia.",
-    "imageAlt": "Baroque Loreto Chapel in Rumburk with its richly decorated exterior",
+    "imageAlt": "Lužické Square in Rumburk with its Marian column and historic buildings",
     "back": "Back to Czechia",
     "story": "Rumburk is recorded as a market settlement in 1298 on the northern edge of Bohemia; it received town status in 1377. Its position in the Šluknov Hook encouraged trade with Saxony and weaving. The local linen-weavers’ guild was founded in 1515, and textiles shaped the town for centuries. Its most remarkable landmark is the Baroque Capuchin complex, with the Church of St Lawrence and a Loreto Chapel built between 1704 and 1709. The chapel’s stucco and sculptural decoration follows an Italian model; the Viennese architect Johann Lucas von Hildebrandt contributed to the complex’s design. On Lužické Square, a plague column from 1681, later adorned with statues of saints, recalls the Baroque era. Traditional timber-framed houses in Šmilovského Street preserve the town’s craft heritage."
   },
@@ -70,7 +70,7 @@ const LANGS = {
     "storyTitle": "Rumburk – comercio, tejedores y peregrinación barroca",
     "factLabel": "¿Sabías que…?",
     "fact": "La capilla de Loreto de Rumburk se construyó entre 1704 y 1709 y es uno de los ejemplos barrocos más notables de su tipo en Chequia.",
-    "imageAlt": "Capilla barroca de Loreto en Rumburk con su rica decoración escultórica",
+    "imageAlt": "La plaza Lužické de Rumburk con su columna mariana y edificios históricos",
     "back": "Volver a Chequia",
     "story": "Rumburk aparece documentado en 1298 como mercado en el extremo norte de Bohemia; obtuvo el rango de ciudad en 1377. Su posición en el saliente de Šluknov favoreció el comercio con Sajonia y el tejido. El gremio local de tejedores de lino se fundó en 1515, y la industria textil marcó la vida de la ciudad durante siglos. Su monumento barroco más destacado es el conjunto capuchino, con la iglesia de San Lorenzo y la capilla de Loreto, construida entre 1704 y 1709. La decoración de estuco y esculturas sigue un modelo italiano; en el proyecto participó el arquitecto vienés Johann Lucas von Hildebrandt. En la plaza Lužické náměstí, una columna contra la peste de 1681, adornada después con santos, recuerda aquella época."
   },
@@ -85,7 +85,7 @@ const LANGS = {
     "storyTitle": "Rumburk – commerce, tissage et pèlerinage baroque",
     "factLabel": "Le saviez-vous ?",
     "fact": "La chapelle de Lorette de Rumburk fut construite entre 1704 et 1709 et compte parmi les édifices baroques de ce type les plus remarquables de Tchéquie.",
-    "imageAlt": "Chapelle baroque de Lorette à Rumburk et sa riche décoration sculptée",
+    "imageAlt": "La place Lužické à Rumburk avec sa colonne mariale et ses bâtiments historiques",
     "back": "Retour en Tchéquie",
     "story": "Rumburk est attestée dès 1298 comme bourg marchand à l’extrémité nord de la Bohême ; elle obtient le statut de ville en 1377. Sa situation dans le saillant de Šluknov favorise les échanges avec la Saxe et le tissage. La corporation des tisserands de lin est fondée en 1515 et marque la vie locale pendant des siècles. Le monument baroque majeur est l’ensemble capucin, avec l’église Saint-Laurent et la chapelle de Lorette, édifiée entre 1704 et 1709. Son décor de stucs et de sculptures s’inspire d’un modèle italien ; l’architecte viennois Johann Lucas von Hildebrandt participe aux projets. Sur la place Lužické náměstí, une colonne contre la peste de 1681, enrichie plus tard de statues de saints, rappelle cette époque."
   },
@@ -100,7 +100,7 @@ const LANGS = {
     "storyTitle": "Rumburk – commercio, tessitura e pellegrinaggio barocco",
     "factLabel": "Lo sapevi?",
     "fact": "La cappella di Loreto di Rumburk fu costruita tra il 1704 e il 1709 ed è uno degli esempi barocchi più notevoli del suo genere in Cechia.",
-    "imageAlt": "Cappella barocca di Loreto a Rumburk con ricche decorazioni scultoree",
+    "imageAlt": "Piazza Lužické a Rumburk con la colonna mariana e gli edifici storici",
     "back": "Torna in Cechia",
     "story": "Rumburk è documentata dal 1298 come mercato all’estremità settentrionale della Boemia; ottenne lo status di città nel 1377. La posizione nella propaggine di Šluknov favorì gli scambi con la Sassonia e la tessitura. La corporazione dei tessitori di lino nacque nel 1515 e segnò la vita locale per secoli. Il monumento barocco più importante è il complesso cappuccino con la chiesa di San Lorenzo e la cappella di Loreto, costruita tra il 1704 e il 1709. La decorazione in stucco e le sculture seguono un modello italiano; al progetto contribuì l’architetto viennese Johann Lucas von Hildebrandt. In piazza Lužické náměstí, una colonna contro la peste del 1681, arricchita in seguito da statue di santi, ricorda quell’epoca."
   },
@@ -115,7 +115,7 @@ const LANGS = {
     "storyTitle": "Rumburk – handel, wevers en barokke bedevaart",
     "factLabel": "Wist je dat?",
     "fact": "De Loreto-kapel van Rumburk werd tussen 1704 en 1709 gebouwd en behoort tot de bijzonderste barokke Loreto-gebouwen in Tsjechië.",
-    "imageAlt": "Barokke Loreto-kapel in Rumburk met rijk versierde gevel",
+    "imageAlt": "Het Lužické náměstí in Rumburk met de Mariakolom en historische gebouwen",
     "back": "Terug naar Tsjechië",
     "story": "Rumburk wordt al in 1298 vermeld als marktplaats aan de noordrand van Bohemen; in 1377 kreeg het stadsrechten. De ligging in de Šluknov-uitloper bevorderde de handel met Saksen en het weven. Het linnenweversgilde werd al in 1515 opgericht en bepaalde eeuwenlang het plaatselijke leven. Het belangrijkste barokke monument is het kapucijnenklooster met de Sint-Laurentiuskerk en de Loreto-kapel, gebouwd tussen 1704 en 1709. Het stuc- en beeldhouwwerk volgt een Italiaans voorbeeld; de Weense architect Johann Lucas von Hildebrandt werkte mee aan het ontwerp. Op het Lužické náměstí herinnert een pestzuil uit 1681, later aangevuld met heiligenbeelden, aan die periode. De vakwerkhuizen in de Šmilovského-straat bewaren de ambachtelijke geschiedenis."
   }
@@ -159,7 +159,7 @@ export async function onRequestGet({ params }) {
     '<header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">' + languageLinks + '</nav></header>\n' +
     '<main><section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/' + lang + '/places/czechia">' + escapeHtml(COUNTRY[lang]) + '</a><span aria-hidden="true">›</span><a href="/' + lang + region.route + '">' + escapeHtml(REGION[lang]) + '</a><span aria-hidden="true">›</span><span aria-current="page">Rumburk</span></nav>\n' +
     '<div class="hero-grid"><div class="copy"><div class="kicker">' + escapeHtml(t.kicker) + '</div><h1>Rumburk</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div>\n' +
-    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="960" height="640" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>\n' +
+    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="960" height="572" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>\n' +
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section></main>\n' +
     '<footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/' + lang + '/places/czechia">' + escapeHtml(t.back) + ' ↗</a></footer>\n' +
     '</div></body></html>'
