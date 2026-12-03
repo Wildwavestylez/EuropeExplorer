@@ -1,9 +1,10 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { onRequestGet } from '../../functions/[lang]/places/czechia/rumburk.js'
+import { onRequestGet as onNorthBohemiaGet } from '../../functions/[lang]/places/czechia/north-bohemia.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
-test('Rumburk satisfies the destination-page contract in all seven locales', async () => {
+test('Rumburk satisfies the destination-page contract and regional navigation in all seven locales', async () => {
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale)
@@ -21,5 +22,9 @@ test('Rumburk satisfies the destination-page contract in all seven locales', asy
     assert.ok(storyMatch, locale + ': editorial story exists')
     const storyText = storyMatch[1].replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
     assert.ok(storyText.length >= 700 && storyText.length <= 800, locale + ': story length ' + storyText.length)
+    const regionResponse = await onNorthBohemiaGet({ params: { lang: locale } })
+    assert.equal(regionResponse.status, 200, locale + ': Northern Bohemia page')
+    const regionHtml = await regionResponse.text()
+    assert.ok(regionHtml.includes('href=\"/' + locale + '/places/czechia/rumburk\"'), locale + ': Rumburk regional card link')
   }
 })
