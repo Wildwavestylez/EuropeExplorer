@@ -145,10 +145,17 @@ Fotografie musí návštěvníkovi pomoci poznat, čím je právě toto město j
 - Po hero sekci a fotografii zařaď samostatný editorialní příběh o cílové délce **700–800 znaků včetně mezer v každém jazyce**. Jde o stručný příběh, nikoli dlouhý článek. Vyber jen několik nejsilnějších ověřených detailů a propojuj je do čtivého odstavce; neopakuj hero lead, nevypisuj katalog památek a text uměle nenatahuj. Pokud by přesný rozsah vedl k vatě nebo opakování, upřednostni přirozený kvalitní text, ale bezdůvodně nepřekračuj 800 znaků.
 - Pod příběhem se automaticky zobrazí společná sekce **„Pokračujte v objevování Evropy“**, lokalizovaná do všech sedmi jazyků. Nepřipravuj pro jednotlivé stránky vlastní ruční seznam sousedů.
 - Obsah sekce pochází výhradně z vygenerovaných dat `data/geography/relations-data.js` a z centrálního registru `data/geography/registry.json`. Stránka musí být v registru a její route musí odpovídat skutečné implementaci.
-- Každá stránka zobrazuje přesně osm nejbližších jiných způsobilých destinací z celé evropské sítě, pokud jich existuje alespoň osm; jinak zobrazí všechny dostupné. Neexistuje limit 250 km ani omezení státními či regionálními hranicemi.
-- Pořadí určuje výhradně nezaokrouhlená Haversinova vzdálenost mezi ověřenými reprezentativními souřadnicemi jednotlivých stránek. Vlastní stránka a duplicity jsou vyloučeny. Rodičovská vazba, významnost, typ destinace, ruční relevance ani redakční preference pořadí nemění.
+- Každá stránka zobrazuje **přesně osm nejbližších jiných způsobilých destinací**, pokud jich existuje alespoň osm; jinak zobrazí všechny dostupné. Osm je pevný cílový počet, nikoliv počet pro každé jednotlivé kolo.
+- Kandidáty vyhledávej progresivně v geografických prstencích se vzrůstajícím poloměrem: **30 km → 50 km → 70 km → 100 km → 150 km → 200 km → 300 km → 500 km → 750 km → 1 000 km**. Pokud ani poté není osm způsobilých kandidátů, pokračuj rozšířením na celý zbývající evropský registr.
+- Každé další kolo prohledává pouze nový prstenec mezi předchozím a aktuálním poloměrem (například po kole 30 km následuje oblast **nad 30 km až do 50 km**). Již prohledané vnitřní oblasti se znovu neprohledávají a již nalezené kandidáty zachovej.
+- Po každém kole přičti pouze nové, dosud nezařazené a způsobilé destinace. Jakmile součet dosáhne osmi, **okamžitě ukonči hledání**. Neprováděj žádná další kola ani zbytečné načítání vzdálenějších oblastí.
+- Příklad: v okruhu 30 km najdeš 2 místa; v prstenci 30–50 km další 2; v prstenci 50–70 km další 3; v prstenci 70–100 km poslední 1. Výsledkem je přesně 8 míst a hledání končí.
+- Pořadí konečných osmi míst určuje výhradně nezaokrouhlená Haversinova vzdálenost od reprezentativních souřadnic zdrojové stránky. Kandidáty po každém kole udržuj seřazené podle této vzdálenosti. Vlastní stránka a duplicity jsou vyloučeny. Rodičovská vazba, významnost, typ destinace, ruční relevance ani redakční preference pořadí nemění.
+- Pravidlo prstenců platí napříč celou Evropou bez omezení státními či regionálními hranicemi. Neexistuje pevný maximální dosah; při nedostatku kandidátů se hledání rozšiřuje až na celý zbývající registr.
 - Každá samostatná stránka památky, historické oblasti, čtvrti nebo jiné části velkého města je samostatným bodem s vlastními ověřenými souřadnicemi. Neslučuj různé stránky do jednoho městského bodu.
-- Síť se při přidání, odebrání, pozastavení nebo změně souřadnic destinace kompletně přepočítá. Nové bližší místo se zařadí a může vytlačit dosavadní osmou nejvzdálenější položku. Jak se databáze zahušťuje, vzdálenější města přirozeně nahrazují bližší místa v okolí.
+- Při přidání, odebrání, pozastavení nebo změně souřadnic destinace aktualizuj geografické výsledky **inkrementálně**: přepočítej novou/změněnou destinaci a pouze ty existující stránky, jejichž osm nejbližších výsledků může být změnou ovlivněno. Nespouštěj automaticky úplný přepočet a opakované prohledání celé Evropy při každé změně.
+- Nová bližší destinace se musí zařadit na správné místo a může vytlačit dosavadní osmou nejvzdálenější položku. Jak se databáze zahušťuje, vzdálenější místa přirozeně ustupují bližším.
+- Pokud současný generátor neumí bezpečně určit a aktualizovat všechny dotčené stránky inkrementálně, označ to jako technický nedostatek generátoru. Nepředstírej, že progresivní načítání funguje, pokud se ve skutečnosti stále provádí úplný globální přepočet.
 - Do konkrétní jazykové verze patří pouze cíle se skutečně implementovanou a odpovídající jazykovou route. Nikdy nevymýšlej chybějící jazykovou variantu ani veřejný odkaz.
 - Regionální štítek a odkaz na regionální stránku mohou zůstat jako samostatná navigační vrstva, pokud je daná stránka skutečně implementovaná. Nesmějí ovlivňovat ani nahrazovat automatický seznam osmi nejbližších destinací.
 - Vzdálenost zobrazená na kartě může být zaokrouhlena na celé kilometry; samotné pořadí musí vycházet z přesné vypočtené hodnoty.
@@ -196,8 +203,8 @@ Povinný postup:
 4. Zjisti a ověř reprezentativní souřadnice konkrétního místa, které stránka představuje. U stránky památky použij souřadnice památky, nikoliv automaticky centrum města. Nezaměňuj je za souřadnice mapového výřezu.
 5. Zapiš nebo aktualizuj stabilní záznam v `data/geography/registry.json`. Stav publikace a nasazení musí odpovídat skutečnosti. Samotný commit ani zelený CI build nejsou důkazem veřejného nasazení.
 6. Ověř schéma, jedinečnost ID a route, rozsah souřadnic a existenci zdrojové route.
-7. Spusť plný přepočet geografické sítě. Přepočítávají se **všechny** způsobilé destinace, nikoliv pouze nová stránka.
-8. Zkontroluj osm nejbližších destinací nové stránky i zpětný dopad na již existující stránky. Nové místo musí vstoupit do všech seznamů, kde patří mezi osm nejbližších, a případně vytlačit dosavadní osmou nejvzdálenější položku.
+7. Pro novou stránku spusť progresivní vyhledávání geografických prstenců 30 → 50 → 70 → 100 → 150 → 200 → 300 → 500 → 750 → 1 000 km. Každé kolo prohledává pouze nově přidaný prstenec; skonči okamžitě po nalezení osmi způsobilých destinací. Pokud jich ani po 1 000 km není osm, prohledej zbývající evropský registr.
+8. Při změně registru aktualizuj inkrementálně pouze stránky, jejichž výsledky mohou být změnou dotčeny. Ověř, že nová destinace vstoupí do všech relevantních seznamů a případně vytlačí dosavadní osmou nejvzdálenější položku. Neprováděj bezdůvodný úplný přepočet všech stránek.
 9. Ověř pořadí podle nezaokrouhlené Haversinovy vzdálenosti. Zobrazenou vzdálenost lze zaokrouhlit na celé kilometry; zaokrouhlené hodnoty se nesmějí používat pro řazení.
 10. Ověř všech sedm jazyků samostatně. Do každé jazykové verze smějí vstoupit pouze cíle, které mají skutečnou publikovanou route v témže jazyce.
 11. Zkontroluj, že veřejné stránky čtou aktuální vygenerovaný výstup. Žádná stránka nesmí používat zastaralý ruční seznam jako náhradu automatické sítě.
@@ -206,8 +213,9 @@ Povinný postup:
 ### Závazná pravidla výběru osmi destinací
 
 - Každá stránka zobrazuje **přesně osm nejbližších jiných způsobilých destinací**, pokud jich v registru existuje alespoň osm. Pokud jich existuje méně, zobrazí všechny dostupné.
-- Kandidáti se hledají v celé evropské databázi bez ohledu na stát, region nebo hranice.
-- Neexistuje maximální vzdálenost ani okruh 250 km.
+- Kandidáti se hledají v celé evropské databázi bez ohledu na stát, region nebo hranice, ale **nikoliv jedním plošným prohledáním**. Použij progresivní geografické prstence 30 → 50 → 70 → 100 → 150 → 200 → 300 → 500 → 750 → 1 000 km.
+- Každé další kolo prohledává pouze nový prstenec mezi předchozím a aktuálním poloměrem. Již prohledané oblasti a nalezené kandidáty neopakuj.
+- Jakmile je nalezeno osm způsobilých destinací, hledání okamžitě ukonči. Pokud jich ani v okruhu 1 000 km není osm, teprve potom prohledej celý zbývající evropský registr. Pevný maximální dosah neexistuje.
 - Rozhoduje výhradně přímá vzdálenost vypočítaná Haversinovou formulí z ověřených reprezentativních souřadnic.
 - Vlastní stránka a duplicitní cíle se vždy vyloučí.
 - Při shodné vzdálenosti rozhoduje stabilní ID, aby byl výsledek deterministický.
@@ -218,7 +226,7 @@ Povinný postup:
 
 Velká města mohou mít více samostatných landing pages pro své hlavní památky, historické oblasti, čtvrti nebo jiné významné části. Každá stránka je samostatný bod s vlastními ověřenými souřadnicemi. Obvykle počítej se čtyřmi až pěti zásadními stránkami pro velké město, ale nevynucuj pevný limit. Již existujících šest římských destinací může zůstat, pokud každá představuje samostatné významné místo.
 
-V počáteční fázi může stránka zobrazovat i vzdálenější evropské destinace, protože v databázi zatím chybí bližší místa. Jakmile přibudou další destinace v okolí, plný přepočet je automaticky zařadí před vzdálenější kandidáty. Dosavadní osmá nejvzdálenější destinace vypadne, pokud už nepatří mezi osm nejbližších.
+V počáteční fázi může stránka zobrazovat i vzdálenější evropské destinace, protože v databázi zatím chybí bližší místa. Při přidání nových destinací se dotčené seznamy aktualizují inkrementálně: nová bližší místa se zařadí před vzdálenější kandidáty a dosavadní osmá nejvzdálenější destinace vypadne, pokud už nepatří mezi osm nejbližších. Neopakuj kvůli tomu plošné prohledávání celé Evropy pro všechny stránky.
 
 Výsledkem má být postupně hustší a lokálnější síť. Vzdálená města se z okolních seznamů přirozeně vytratí, jakmile je nahradí nově zpracované bližší destinace. Neudržuj ručně seznamy sousedů a nevytvářej zvláštní výjimky pro jednotlivá města.
 
