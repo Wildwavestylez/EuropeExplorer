@@ -13,6 +13,7 @@ test('Chomutov renders its Teutonic commandery story, credited landmark photo an
     assert.equal(response.status, 200, locale)
     const html = await response.text()
     assert.ok(html.includes('Chomutov,_radnice_-_b%C3%BDv._komenda'), locale + ': representative Commons image')
+    assert.ok(html.includes('/thumb/f/f0/'), locale + ': verified Wikimedia thumbnail hash')
     assert.ok(html.includes('Photo: Michielverbeek'), locale + ': creator attribution')
     assert.ok(html.includes('CC BY-SA 4.0'), locale + ': exact image license')
     assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'), locale + ': license URL')
