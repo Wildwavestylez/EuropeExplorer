@@ -9,6 +9,7 @@ const PHOTO = {
   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Hradec_Kr%C3%A1lov%C3%A9%2C_Katedr%C3%A1la_svat%C3%A9ho_Ducha_Dm205706-424_en_de_B%C3%ADl%C3%A1_v%C4%9B%C5%BE_IMG_6831_2018-08-06_09.40.jpg/960px-Hradec_Kr%C3%A1lov%C3%A9%2C_Katedr%C3%A1la_svat%C3%A9ho_Ducha_Dm205706-424_en_de_B%C3%ADl%C3%A1_v%C4%9B%C5%BE_IMG_6831_2018-08-06_09.40.jpg",
   "filePage": "https://commons.wikimedia.org/wiki/File:Hradec_Kr%C3%A1lov%C3%A9,_Katedr%C3%A1la_svat%C3%A9ho_Ducha_Dm205706-424_en_de_B%C3%ADl%C3%A1_v%C4%9B%C5%BE_IMG_6831_2018-08-06_09.40.jpg",
   "author": "Michielverbeek",
+  "authorUrl": "https://commons.wikimedia.org/wiki/User:Michielverbeek",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
 }
