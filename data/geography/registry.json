@@ -1560,6 +1560,48 @@
       ],
       "editorial_notes": "Historické město na Labi spojené s českým králem Jiřím z Poděbrad a s lázeňskou tradicí zahájenou po objevu uhličité minerální vody v roce 1905.",
       "created_from": "new_central_bohemia_destination"
+    },
+    {
+      "id": "cz-nymburk",
+      "name": "Nymburk",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/nymburk",
+      "source_file": "functions/[lang]/places/czechia/nymburk.js",
+      "coordinates": {
+        "lat": 50.1862,
+        "lon": 15.0411
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nymburk",
+        "de": "Nymburk",
+        "en": "Nymburk",
+        "es": "Nymburk",
+        "fr": "Nymburk",
+        "it": "Nymburk",
+        "nl": "Nymburk"
+      },
+      "aliases": [
+        "Neuenburch",
+        "Nimburg"
+      ],
+      "editorial_notes": "Královské město na Labi založené Přemyslem Otakarem II., charakteristické dochovanými cihlovými gotickými hradbami, kostelem sv. Jiljí a spojením s Bohumilem Hrabalem.",
+      "created_from": "new_central_bohemia_destination"
     }
   ]
 }
