@@ -65,7 +65,8 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   const requireMatch = (pattern, label) => {
     if (!pattern.test(html)) failures.push(label)
   }
-  const count = (pattern) => (html.match(pattern) || []).length
+  const count = (pattern) => (html.match(pattern) || [  { file: 'trutnov.js', slug: '/places/czechia/trutnov', name: 'Trutnov', lat: '50.5611078', lon: '15.9132431', mapLat: '50.5611078', mapLon: '15.9132431' },
+]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
   requireMatch(/<title>[^<]+<\/title>/, 'non-empty SEO title')
