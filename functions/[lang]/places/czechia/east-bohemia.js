@@ -20,7 +20,7 @@ const LANGS = {
     intro: 'Východní Čechy se mění od horských hřebenů na severu přes skalní města a říční údolí až po historická města a klidnou krajinu na jihu.',
     regionsHeading: 'Okresní města Východních Čech',
     regionsIntro: 'Východní Čechy budeme postupně představovat prostřednictvím jejich okresních měst. Další městské průvodce budou přibývat postupně.',
-    back: 'Zpět na Českou republiku', soon: 'Krajský průvodce připravujeme'
+    back: 'Zpět na Českou republiku'
   },
   de: {
     locale: 'de_DE', country: 'TSCHECHIEN', tag: 'TOURISTISCH-GEOGRAFISCHE REGION',
@@ -34,7 +34,7 @@ const LANGS = {
     intro: 'Ostböhmen reicht von den nördlichen Gebirgskämmen über Felsenstädte und Flusstäler bis zu historischen Städten und ruhigen Landschaften im Süden.',
     regionsHeading: 'Die Kreisstädte Ostböhmens',
     regionsIntro: 'Ostböhmen wird nach und nach anhand seiner Kreisstädte vorgestellt. Weitere Stadtführer kommen schrittweise hinzu.',
-    back: 'Zurück zu Tschechien', soon: 'Regionalführer in Vorbereitung'
+    back: 'Zurück zu Tschechien'
   },
   en: {
     locale: 'en_US', country: 'CZECHIA', tag: 'TOURISM AND GEOGRAPHIC REGION',
@@ -48,7 +48,7 @@ const LANGS = {
     intro: 'East Bohemia shifts from northern mountain ridges to sandstone rock formations and river valleys, then to historic towns and quieter southern landscapes.',
     regionsHeading: 'The district towns of East Bohemia',
     regionsIntro: 'East Bohemia will be introduced gradually through its district towns. More city guides will be added over time.',
-    back: 'Back to Czechia', soon: 'Regional guide in preparation'
+    back: 'Back to Czechia'
   },
   es: {
     locale: 'es_ES', country: 'CHEQUIA', tag: 'REGIÓN TURÍSTICA Y GEOGRÁFICA',
@@ -62,7 +62,7 @@ const LANGS = {
     intro: 'Bohemia Oriental pasa de las montañas del norte a los paisajes rocosos y valles fluviales, y después a ciudades históricas y zonas rurales más tranquilas.',
     regionsHeading: 'Las ciudades distritales de Bohemia Oriental',
     regionsIntro: 'Bohemia Oriental se presentará gradualmente a través de sus ciudades distritales. Se añadirán más guías urbanas poco a poco.',
-    back: 'Volver a Chequia', soon: 'Guía regional en preparación'
+    back: 'Volver a Chequia'
   },
   fr: {
     locale: 'fr_FR', country: 'TCHÉQUIE', tag: 'RÉGION TOURISTIQUE ET GÉOGRAPHIQUE',
@@ -76,7 +76,7 @@ const LANGS = {
     intro: 'La Bohême orientale s’étend des crêtes montagneuses du nord aux formations de grès et aux vallées fluviales, puis aux villes historiques et aux campagnes du sud.',
     regionsHeading: 'Les villes chefs-lieux de district de Bohême orientale',
     regionsIntro: 'La Bohême orientale sera présentée progressivement à travers ses villes chefs-lieux de district. D’autres guides urbains suivront.',
-    back: 'Retour en Tchéquie', soon: 'Guide régional en préparation'
+    back: 'Retour en Tchéquie'
   },
   it: {
     locale: 'it_IT', country: 'CECHIA', tag: 'REGIONE TURISTICA E GEOGRAFICA',
@@ -90,7 +90,7 @@ const LANGS = {
     intro: 'La Boemia orientale passa dalle creste montuose del nord ai paesaggi di arenaria e alle valli fluviali, fino alle città storiche e alle campagne più tranquille del sud.',
     regionsHeading: 'Le città capoluogo dei distretti della Boemia orientale',
     regionsIntro: 'La Boemia orientale sarà presentata gradualmente attraverso le città capoluogo dei suoi distretti. Altre guide cittadine seguiranno.',
-    back: 'Torna alla Cechia', soon: 'Guida regionale in preparazione'
+    back: 'Torna alla Cechia'
   },
   nl: {
     locale: 'nl_NL', country: 'TSJECHIË', tag: 'TOERISTISCHE EN GEOGRAFISCHE REGIO',
@@ -104,7 +104,7 @@ const LANGS = {
     intro: 'Oost-Bohemen loopt van noordelijke bergruggen via rotslandschappen en rivierdalen naar historische steden en rustigere landschappen in het zuiden.',
     regionsHeading: 'De districtssteden van Oost-Bohemen',
     regionsIntro: 'Oost-Bohemen wordt stap voor stap voorgesteld aan de hand van de districtssteden. Meer stadsgidsen volgen geleidelijk.',
-    back: 'Terug naar Tsjechië', soon: 'Regiogids in voorbereiding'
+    back: 'Terug naar Tsjechië'
   }
 }
 
