@@ -84,7 +84,7 @@ const LANGS = {
 }
 
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Plasy%2C_kl%C3%A1%C5%A1ter.jpg/960px-Plasy%2C_kl%C3%A1%C5%A1ter.jpg',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Plasy%2C_kl%C3%A1%C5%A1ter.jpg/960px-Plasy%2C_kl%C3%A1%C5%A1ter.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Plasy,_kl%C3%A1%C5%A1ter.jpg',
   author: 'Stanislav Dusík',
   license: 'CC BY-SA 4.0',
