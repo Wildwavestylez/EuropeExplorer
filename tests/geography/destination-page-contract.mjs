@@ -15,6 +15,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'liberec.js', slug: '/places/czechia/liberec', name: 'Liberec', lat: '50.7698611', lon: '15.0583056' },
   { file: 'jablonec-nad-nisou.js', slug: '/places/czechia/jablonec-nad-nisou', name: 'Jablonec nad Nisou', lat: '50.72405', lon: '15.17045' },
   { file: 'turnov.js', slug: '/places/czechia/turnov', name: 'Turnov', lat: '50.5874406', lon: '15.1581' },
+  { file: 'semily.js', slug: '/places/czechia/semily', name: 'Semily', lat: '50.602897', lon: '15.334678' },
   { file: 'usti-nad-labem.js', slug: '/places/czechia/usti-nad-labem', name: 'Ústí nad Labem', lat: '50.66016', lon: '14.04105' },
   { file: 'chomutov.js', slug: '/places/czechia/chomutov', name: 'Chomutov', lat: '50.46083', lon: '13.41722' },
   { file: 'kadan.js', slug: '/places/czechia/kadan', name: 'Kadaň', lat: '50.375918', lon: '13.270654' },
