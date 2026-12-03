@@ -5,6 +5,7 @@ import registry from '../../data/geography/registry.json' assert { type: 'json' 
 import relations from '../../data/geography/relations-data.js'
 import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
 import { onRequestGet } from '../../functions/[lang]/places/czechia/trebic.js'
+import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
@@ -47,4 +48,20 @@ test('Třebíč has eight localized Europe-wide discovery destinations and sitem
   }
   const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
   for (const lang of locales) assert.ok(sitemap.includes('https://europe-explorer.org/' + lang + '/places/czechia/trebic'))
+})
+
+test('Třebíč passes the shared SSR destination contract in all seven locales', async () => {
+  for (const locale of locales) {
+    const response = await onRequestGet({ params: { lang: locale } })
+    const html = await response.text()
+    const failures = inspectDestinationHtml(html, {
+      locale,
+      slug: '/places/czechia/trebic',
+      name: 'Třebíč',
+      lat: '49.2149',
+      lon: '15.8817'
+    })
+    assert.deepEqual(failures, [], locale + ': ' + failures.join(', '))
+    for (const alternate of locales) assert.ok(html.includes('hreflang="' + alternate + '"'), locale + ': missing ' + alternate)
+  }
 })
