@@ -13,7 +13,7 @@ test("Central Bohemia is registered as a separate active administrative region",
   assert.equal(region.type, "administrative");
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
-  assert.deepEqual(region.destination_ids, ["cz-kutna-hora"]);
+  assert.deepEqual(region.destination_ids, ["cz-kolin", "cz-kutna-hora"]);
   assert.ok(!region.destination_ids.some(id => id.startsWith("cz-prague-")));
 });
 
@@ -29,9 +29,9 @@ test("Central Bohemia page has all seven localized variants and correct route", 
 });
 
 test("Central Bohemia links only to an existing destination guide", () => {
-  const linkedRoutes = [...page.matchAll(/\['Kutná Hora',[\s\S]*?'(\/places\/czechia\/[^']+)'\]/g)].map(match => match[1]);
-  assert.deepEqual(linkedRoutes, ["/places/czechia/kutna-hora"]);
-  assert.ok(destinations.destinations.some(item => item.id === "cz-kutna-hora" && item.route === linkedRoutes[0]));
+  const linkedRoutes = [...page.matchAll(/\['(?:Kutná Hora|Kolín)',[\s\S]*?'(\/places\/czechia\/[^']+)'\]/g)].map(match => match[1]);
+  assert.deepEqual(linkedRoutes.sort(), ["/places/czechia/kolin", "/places/czechia/kutna-hora"].sort());
+  for (const route of linkedRoutes) assert.ok(destinations.destinations.some(item => item.route === route));
 });
 
 test("Czechia country hub links to the Central Bohemia guide", () => {
