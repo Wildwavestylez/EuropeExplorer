@@ -34,6 +34,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'kladno.js', slug: '/places/czechia/kladno', name: 'Kladno', lat: '50.14731', lon: '14.10345', entityType: 'TouristDestination' },
   { file: 'pribram.js', slug: '/places/czechia/pribram', name: 'Příbram', lat: '49.688514', lon: '14.009773', entityType: 'TouristDestination' },
   { file: 'benesov.js', slug: '/places/czechia/benesov', name: 'Benešov', lat: '49.7831', lon: '14.68976', entityType: 'TouristDestination' },
+  { file: 'prestice.js', slug: '/places/czechia/prestice', name: 'Přeštice', lat: '49.570022', lon: '13.328608' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, entityType = 'City' }) {
