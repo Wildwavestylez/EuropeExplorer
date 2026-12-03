@@ -10,3 +10,29 @@ test("equal distances use stable ID tie-break",()=>{const out=buildRelations(reg
 test("only active implemented or published destinations participate",()=>{const out=buildRelations(registry([destination("live"),destination("source",{publication_status:"source_implemented",deployment_verified:false}),destination("paused",{record_status:"paused"}),destination("candidate",{record_status:"candidate",publication_status:"not_started"}),destination("retired",{publication_status:"retired"})]),rules);assert.deepEqual(Object.keys(out.relations).sort(),["live","source"]);});
 test("registry validation rejects duplicate IDs, routes and invalid coordinates",()=>{assert.throws(()=>validateRegistry(registry([destination("a"),destination("a")])),/duplicate destination ID/);assert.throws(()=>validateRegistry(registry([destination("a"),destination("b",{route:"/places/a"})])),/duplicate destination route/);assert.throws(()=>validateRegistry(registry([destination("bad",{coordinates:{lat:91,lon:14}})])),/Invalid representative coordinates/);});
 test("selection count is locked to eight",()=>{assert.throws(()=>buildRelations(registry([destination("a")]),{selection:{max_links_per_page:7}}),/exactly 8/);});
+
+test("progressive search expands beyond 150 km until eight eligible destinations are found",()=>{
+  const source=destination("source");
+  const targets=Array.from({length:10},(_,i)=>destination("far-"+i,{coordinates:{lat:50+(i+1)*2,lon:14}}));
+  const out=buildRelations(registry([source,...targets]),{selection:{max_links_per_page:8},search:{initial_radii_km:[30,50,70,100,150],expansion_factor:1.5,maximum_radius_km:20020}});
+  const links=out.relations.source.cs;
+  assert.equal(links.length,8);
+  assert.deepEqual(links.map(x=>x.id),targets.slice(0,8).map(x=>x.id));
+  assert.ok(links[0].distance_km>150);
+  assert.equal(out.settings.progressive_search,true);
+});
+test("progressive search continues separately until a locale has eight matching routes",()=>{
+  const source=destination("source");
+  const near=Array.from({length:7},(_,i)=>destination("near-"+i,{coordinates:{lat:50+(i+1)*.05,lon:14},supported_languages:["en"]}));
+  const farther=destination("farther",{coordinates:{lat:51,lon:14},supported_languages:["cs","en"]});
+  const out=buildRelations(registry([source,...near,farther]),{selection:{max_links_per_page:8},search:{initial_radii_km:[30,50,70],expansion_factor:2,maximum_radius_km:20020}});
+  assert.equal(out.relations.source.cs.length,1);
+  assert.equal(out.relations.source.en.length,8);
+});
+test("spatial index handles candidates across the antimeridian",()=>{
+  const source=destination("source",{coordinates:{lat:0,lon:179.5}});
+  const across=destination("across",{coordinates:{lat:0,lon:-179.5}});
+  const out=buildRelations(registry([source,across]),{selection:{max_links_per_page:8},search:{initial_radii_km:[30,150],expansion_factor:2,maximum_radius_km:20020}});
+  assert.deepEqual(out.relations.source.cs.map(x=>x.id),["across"]);
+  assert.ok(out.relations.source.cs[0].distance_km<120);
+});
