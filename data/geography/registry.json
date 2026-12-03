@@ -1,5 +1,5 @@
 {
-  "registry_version": 24,
+  "registry_version": 25,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -2735,6 +2735,49 @@
         "Turnov"
       ],
       "editorial_notes": "Historické město na Jizeře a přirozená brána do Českého ráje; světové centrum broušení drahokamů a výroby šperků s českými granáty, kamenářské bratrstvo (1715), odborná šperkařská škola (1884), Muzeum Českého ráje (1886), synagoga a Dlaskův statek v Dolánkách."
+    },
+    {
+      "id": "cz-semily",
+      "name": "Semily",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/semily",
+      "source_file": "functions/[lang]/places/czechia/semily.js",
+      "coordinates": {
+        "lat": 50.602897,
+        "lon": 15.334678
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Semily",
+        "de": "Semily",
+        "en": "Semily",
+        "es": "Semily",
+        "fr": "Semily",
+        "it": "Semily",
+        "nl": "Semily"
+      },
+      "aliases": [
+        "Semily",
+        "Semil",
+        "Semille"
+      ],
+      "editorial_notes": "Historické město v Horním Pojizeří na Jizeře; novorománský kostel sv. Petra a Pavla z roku 1911 s vyhlídkovým ochozem, Jílovecké roubenky a expozice pilníkářství a lidového léčitelství, Muzeum a Pojizerská galerie v rodném domě Ivana Olbrachta, vazby na Antala Staška a Františka Ladislava Riegra. Reprezentativní bod je u Riegrova náměstí.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
