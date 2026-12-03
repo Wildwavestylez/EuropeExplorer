@@ -27,7 +27,8 @@ const LANGS = {
       ['Cheb', 'Výrazné středověké náměstí a příběhy česko-německého pohraničí.', '/places/czechia/cheb'],
       ['Domažlice', 'Chodský hrad, šikmá věž a živá tradice Chodska.', '/places/czechia/domazlice'],
       ['Klatovy', 'Černá věž, jezuitské katakomby a příběh slavné lékárny.', '/places/czechia/klatovy'],
-      ['Přeštice', 'Monumentální barokní chrám Nanebevzetí Panny Marie.', '/places/czechia/prestice']
+      ['Přeštice', 'Monumentální barokní chrám Nanebevzetí Panny Marie.', '/places/czechia/prestice'],
+      ['Plasy', 'Santiniho klášter na dubových pilotech ve vodě.', '/places/czechia/plasy']
     ]
   },
   de: {
@@ -50,7 +51,8 @@ const LANGS = {
       ['Eger', 'Ein eindrucksvoller mittelalterlicher Marktplatz und Grenzgeschichte.', '/places/czechia/cheb'],
       ['Taus', 'Chodenburg, schiefer Kirchturm und lebendige Chodenkultur.', '/places/czechia/domazlice'],
       ['Klattau', 'Schwarzer Turm, Jesuitenkatakomben und die Geschichte einer berühmten Apotheke.', '/places/czechia/klatovy'],
-      ['Přeštice', 'Monumentale Barockkirche Mariä Himmelfahrt.', '/places/czechia/prestice']
+      ['Přeštice', 'Monumentale Barockkirche Mariä Himmelfahrt.', '/places/czechia/prestice'],
+      ['Plass', 'Santinis Kloster auf Eichenpfählen im Wasser.', '/places/czechia/plasy']
     ]
   },
   en: {
@@ -73,7 +75,8 @@ const LANGS = {
       ['Cheb', 'A remarkable medieval square and the layered history of the borderlands.', '/places/czechia/cheb'],
       ['Domažlice', 'Chod Castle, a leaning tower and the living culture of the Chod people.', '/places/czechia/domazlice'],
       ['Klatovy', 'The Black Tower, Jesuit catacombs and the story of a celebrated pharmacy.', '/places/czechia/klatovy'],
-      ['Přeštice', 'A monumental Baroque Church of the Assumption.', '/places/czechia/prestice']
+      ['Přeštice', 'A monumental Baroque Church of the Assumption.', '/places/czechia/prestice'],
+      ['Plasy', 'Santini’s monastery on oak piles in water.', '/places/czechia/plasy']
     ]
   },
   es: {
@@ -96,7 +99,8 @@ const LANGS = {
       ['Cheb', 'Una plaza medieval excepcional y la historia de la frontera.', '/places/czechia/cheb'],
       ['Domažlice', 'El castillo Chodský, una torre inclinada y la cultura viva de los chod.', '/places/czechia/domazlice'],
       ['Klatovy', 'La Torre Negra, las catacumbas jesuitas y la historia de una farmacia célebre.', '/places/czechia/klatovy'],
-      ['Přeštice', 'La monumental iglesia barroca de la Asunción.', '/places/czechia/prestice']
+      ['Přeštice', 'La monumental iglesia barroca de la Asunción.', '/places/czechia/prestice'],
+      ['Plasy', 'El monasterio de Santini sobre pilotes de roble bajo el agua.', '/places/czechia/plasy']
     ]
   },
   fr: {
@@ -119,7 +123,8 @@ const LANGS = {
       ['Cheb', 'Une remarquable place médiévale et l’histoire des frontières.', '/places/czechia/cheb'],
       ['Domažlice', 'Le château des Chod, une tour penchée et la culture vivante des Chod.', '/places/czechia/domazlice'],
       ['Klatovy', 'La Tour noire, les catacombes jésuites et l’histoire d’une pharmacie célèbre.', '/places/czechia/klatovy'],
-      ['Přeštice', 'La monumentale église baroque de l’Assomption.', '/places/czechia/prestice']
+      ['Přeštice', 'La monumentale église baroque de l’Assomption.', '/places/czechia/prestice'],
+      ['Plasy', 'Le monastère de Santini sur des pilotis de chêne immergés.', '/places/czechia/plasy']
     ]
   },
   it: {
@@ -142,7 +147,8 @@ const LANGS = {
       ['Cheb', 'Una piazza medievale suggestiva e la storia della frontiera.', '/places/czechia/cheb'],
       ['Domažlice', 'Il castello dei Chod, una torre pendente e la cultura viva dei Chod.', '/places/czechia/domazlice'],
       ['Klatovy', 'La Torre Nera, le catacombe dei gesuiti e la storia di una farmacia celebre.', '/places/czechia/klatovy'],
-      ['Přeštice', 'La monumentale chiesa barocca dell’Assunzione.', '/places/czechia/prestice']
+      ['Přeštice', 'La monumentale chiesa barocca dell’Assunzione.', '/places/czechia/prestice'],
+      ['Plasy', 'Il monastero di Santini su pali di quercia immersi nell’acqua.', '/places/czechia/plasy']
     ]
   },
   nl: {
@@ -165,7 +171,8 @@ const LANGS = {
       ['Cheb', 'Een bijzonder middeleeuws plein en de geschiedenis van het grensland.', '/places/czechia/cheb'],
       ['Domažlice', 'Het Chodenkasteel, een scheve toren en de levende Chodencultuur.', '/places/czechia/domazlice'],
       ['Klatovy', 'De Zwarte Toren, jezuïetencatacomben en het verhaal van een beroemde apotheek.', '/places/czechia/klatovy'],
-      ['Přeštice', 'De monumentale barokke Maria-Hemelvaartkerk.', '/places/czechia/prestice']
+      ['Přeštice', 'De monumentale barokke Maria-Hemelvaartkerk.', '/places/czechia/prestice'],
+      ['Plasy', 'Santini’s klooster op eiken palen onder water.', '/places/czechia/plasy']
     ]
   }
 }
