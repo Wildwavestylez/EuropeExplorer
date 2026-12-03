@@ -5,7 +5,7 @@ const SLUG = '/places/czechia/zatec'
 const CENTER = { lat: '50.33004', lon: '13.54424', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/%C5%BDatec_-_pohled_z_radnice_na_n%C3%A1m%C4%9Bst%C3%AD._Zatec_-_view_from_Town_Hall_Square._-_panoramio.jpg/1280px-%C5%BDatec_-_pohled_z_radnice_na_n%C3%A1m%C4%9Bst%C3%AD._Zatec_-_view_from_Town_Hall_Square._-_panoramio.jpg',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/%C5%BDatec_-_pohled_z_radnice_na_n%C3%A1m%C4%9Bst%C3%AD._Zatec_-_view_from_Town_Hall_Square._-_panoramio.jpg/1280px-%C5%BDatec_-_pohled_z_radnice_na_n%C3%A1m%C4%9Bst%C3%AD._Zatec_-_view_from_Town_Hall_Square._-_panoramio.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:%C5%BDatec_-_pohled_z_radnice_na_n%C3%A1m%C4%9Bst%C3%AD._Zatec_-_view_from_Town_Hall_Square._-_panoramio.jpg',
   author: 'samsonet dodo',
   license: 'CC BY 3.0',
