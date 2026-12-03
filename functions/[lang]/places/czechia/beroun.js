@@ -5,7 +5,7 @@ const SLUG='/places/czechia/beroun'
 const CENTER={lat:'49.964079',lon:'14.074586',zoom:'16'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={
- src:'https://upload.wikimedia.org/wikipedia/commons/4/4e/Beroun_CZ_main_square_01.JPG',
+ src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Beroun_CZ_main_square_01.JPG/1280px-Beroun_CZ_main_square_01.JPG',
  filePage:'https://commons.wikimedia.org/wiki/File:Beroun_CZ_main_square_01.JPG',
  author:'Miaow Miaow',
  license:'Public domain',
