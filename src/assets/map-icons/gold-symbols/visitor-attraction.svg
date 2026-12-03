@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+<title id="title">Europe Explorer — Gold Symbols — Visitor attraction</title>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5a8"/><stop offset=".24" stop-color="#ffd83d"/><stop offset=".62" stop-color="#f2a900"/><stop offset="1" stop-color="#b96b00"/></linearGradient>
+ <linearGradient id="lightGold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff8c6"/><stop offset=".48" stop-color="#ffcf32"/><stop offset="1" stop-color="#d88700"/></linearGradient>
+ <linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#183d59"/><stop offset="1" stop-color="#071a2c"/></linearGradient>
+ <filter id="blueGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<!-- subtle deep-blue halo -->
+<g fill="none" stroke="#0874b5" stroke-width="15" opacity=".35" filter="url(#blueGlow)">
+ <circle cx="105" cy="99" r="75"/><path d="M75 167l-31 63M135 167l30 63M167 167h74"/>
+</g>
+<!-- ferris wheel rim and spokes -->
+<g stroke="#10243a" stroke-linecap="round" stroke-linejoin="round">
+ <circle cx="105" cy="99" r="76" fill="url(#navy)" stroke-width="11"/>
+ <circle cx="105" cy="99" r="69" fill="none" stroke="url(#gold)" stroke-width="10"/>
+ <g stroke="url(#lightGold)" stroke-width="7">
+  <path d="M105 30v138M36 99h138M56 50l98 98M154 50L56 148"/>
+ </g>
+ <circle cx="105" cy="99" r="17" fill="url(#gold)" stroke-width="6"/>
+</g>
+<!-- gondolas -->
+<g fill="url(#lightGold)" stroke="#10243a" stroke-width="5" stroke-linejoin="round">
+ <rect x="88" y="12" width="34" height="28" rx="11"/>
+ <rect x="158" y="82" width="34" height="28" rx="11"/>
+ <rect x="88" y="158" width="34" height="28" rx="11"/>
+ <rect x="18" y="82" width="34" height="28" rx="11"/>
+ <rect x="39" y="32" width="34" height="28" rx="11"/>
+ <rect x="137" y="32" width="34" height="28" rx="11"/>
+ <rect x="39" y="138" width="34" height="28" rx="11"/>
+</g>
+<g stroke="#fff4b0" stroke-width="3" stroke-linecap="round">
+ <path d="M95 19h20M165 89h20M95 165h20M25 89h20M46 39h20M144 39h20M46 145h20"/>
+</g>
+<!-- support legs -->
+<g stroke="#10243a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M82 166l-36 69M128 166l34 69" fill="none"/>
+ <path d="M48 232h113" stroke="url(#gold)" stroke-width="11"/>
+</g>
+<!-- ticket booth -->
+<g stroke="#10243a" stroke-width="6" stroke-linejoin="round">
+ <path d="M177 133h66v95h-66z" fill="url(#gold)"/>
+ <path d="M168 134l42-31 42 31z" fill="url(#lightGold)"/>
+ <path d="M171 136h78v13h-78z" fill="url(#gold)"/>
+ <path d="M184 151h52v10h-52z" fill="url(#navy)"/>
+ <path d="M190 171h40v42h-40z" fill="url(#navy)"/>
+ <path d="M185 228h50" stroke="url(#lightGold)" stroke-width="9"/>
+</g>
+<!-- striped awning -->
+<path d="M171 135h78l-5 19q-8 9-16 0-8 9-16 0-8 9-16 0-8 9-16 0z" fill="url(#lightGold)" stroke="#10243a" stroke-width="5" stroke-linejoin="round"/>
+<path d="M190 137l-2 17M211 137v19M232 137l3 17" stroke="#fff4b0" stroke-width="4"/>
+<!-- ticket foreground -->
+<g transform="rotate(-12 105 208)" stroke="#10243a" stroke-width="6" stroke-linejoin="round">
+ <path d="M24 187h128v44H24q8-11 0-22 8-11 0-22z" fill="url(#gold)"/>
+ <path d="M35 196h106v26H35z" fill="none" stroke="#fff0a0" stroke-width="3"/>
+ <path d="M89 199l5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2z" fill="#10243a" stroke="none"/>
+</g>
+</svg>
