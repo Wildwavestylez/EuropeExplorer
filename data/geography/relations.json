@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 28,
+  "source_registry_version": 29,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -18,7 +18,7 @@
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 75,
+  "destination_count": 76,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -7943,6 +7943,14 @@
           "distance_km": 46
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -7965,14 +7973,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 55
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staroměstské náměstí",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 56
         }
       ],
       "de": [
@@ -8009,6 +8009,14 @@
           "distance_km": 46
         },
         {
+          "id": "cz-jicin",
+          "name": "Gitschin",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Jungbunzlau",
           "route": "/places/czechia/mlada-boleslav",
@@ -8031,14 +8039,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 55
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Altstädter Ring",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 56
         }
       ],
       "en": [
@@ -8075,6 +8075,14 @@
           "distance_km": 46
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8097,14 +8105,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 55
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Old Town Square",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 56
         }
       ],
       "es": [
@@ -8141,6 +8141,14 @@
           "distance_km": 46
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8163,14 +8171,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 55
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Plaza de la Ciudad Vieja",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 56
         }
       ],
       "fr": [
@@ -8207,6 +8207,14 @@
           "distance_km": 46
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8229,14 +8237,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 55
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Place de la Vieille-Ville",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 56
         }
       ],
       "it": [
@@ -8273,6 +8273,14 @@
           "distance_km": 46
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8295,14 +8303,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 55
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Piazza della Città Vecchia",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 56
         }
       ],
       "nl": [
@@ -8339,6 +8339,14 @@
           "distance_km": 46
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8361,14 +8369,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 55
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Oudestadsplein",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 56
         }
       ]
     },
@@ -8415,6 +8415,14 @@
           "distance_km": 50
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8426,14 +8434,6 @@
           "id": "cz-prague-wenceslas-square",
           "name": "Václavské náměstí",
           "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staroměstské náměstí",
-          "route": "/places/czechia/prague/old-town-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 62
@@ -8481,6 +8481,14 @@
           "distance_km": 50
         },
         {
+          "id": "cz-jicin",
+          "name": "Gitschin",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Jungbunzlau",
           "route": "/places/czechia/mlada-boleslav",
@@ -8492,14 +8500,6 @@
           "id": "cz-prague-wenceslas-square",
           "name": "Wenzelsplatz",
           "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Altstädter Ring",
-          "route": "/places/czechia/prague/old-town-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 62
@@ -8547,6 +8547,14 @@
           "distance_km": 50
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8558,14 +8566,6 @@
           "id": "cz-prague-wenceslas-square",
           "name": "Wenceslas Square",
           "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Old Town Square",
-          "route": "/places/czechia/prague/old-town-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 62
@@ -8613,6 +8613,14 @@
           "distance_km": 50
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8624,14 +8632,6 @@
           "id": "cz-prague-wenceslas-square",
           "name": "Plaza de Wenceslao",
           "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Plaza de la Ciudad Vieja",
-          "route": "/places/czechia/prague/old-town-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 62
@@ -8679,6 +8679,14 @@
           "distance_km": 50
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8690,14 +8698,6 @@
           "id": "cz-prague-wenceslas-square",
           "name": "Place Venceslas",
           "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Place de la Vieille-Ville",
-          "route": "/places/czechia/prague/old-town-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 62
@@ -8745,6 +8745,14 @@
           "distance_km": 50
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8756,14 +8764,6 @@
           "id": "cz-prague-wenceslas-square",
           "name": "Piazza San Venceslao",
           "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Piazza della Città Vecchia",
-          "route": "/places/czechia/prague/old-town-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 62
@@ -8811,6 +8811,14 @@
           "distance_km": 50
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8822,14 +8830,6 @@
           "id": "cz-prague-wenceslas-square",
           "name": "Wenceslausplein",
           "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Oudestadsplein",
-          "route": "/places/czechia/prague/old-town-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 62
@@ -10719,6 +10719,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -10749,14 +10757,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 41
         }
       ],
       "de": [
@@ -10783,6 +10783,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 31
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Gitschin",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
         },
         {
           "id": "cz-podebrady",
@@ -10815,14 +10823,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Reichenberg",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 41
         }
       ],
       "en": [
@@ -10851,6 +10851,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -10881,14 +10889,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 41
         }
       ],
       "es": [
@@ -10917,6 +10917,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -10947,14 +10955,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 41
         }
       ],
       "fr": [
@@ -10983,6 +10983,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -11013,14 +11021,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 41
         }
       ],
       "it": [
@@ -11049,6 +11049,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -11079,14 +11087,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 41
         }
       ],
       "nl": [
@@ -11115,6 +11115,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -11145,14 +11153,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 41
         }
       ]
     },
@@ -11191,6 +11191,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 36
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -11213,14 +11221,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staroměstské náměstí",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 46
         }
       ],
       "de": [
@@ -11257,6 +11257,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-jicin",
+          "name": "Gitschin",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 36
+        },
+        {
           "id": "cz-melnik",
           "name": "Melnik",
           "route": "/places/czechia/melnik",
@@ -11279,14 +11287,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Altstädter Ring",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 46
         }
       ],
       "en": [
@@ -11323,6 +11323,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 36
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -11345,14 +11353,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Old Town Square",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 46
         }
       ],
       "es": [
@@ -11389,6 +11389,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 36
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -11411,14 +11419,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Plaza de la Ciudad Vieja",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 46
         }
       ],
       "fr": [
@@ -11455,6 +11455,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 36
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -11477,14 +11485,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Place de la Vieille-Ville",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 46
         }
       ],
       "it": [
@@ -11521,6 +11521,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 36
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -11543,14 +11551,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Piazza della Città Vecchia",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 46
         }
       ],
       "nl": [
@@ -11587,6 +11587,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 36
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -11609,14 +11617,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Oudestadsplein",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 46
         }
       ]
     },
@@ -13511,6 +13511,14 @@
           "distance_km": 34
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Václavské náměstí",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -13532,14 +13540,6 @@
           "route": "/places/czechia/prague/old-town-square",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-benesov",
-          "name": "Benešov",
-          "route": "/places/czechia/benesov",
-          "country_code": "CZ",
-          "type": "city",
           "distance_km": 50
         }
       ],
@@ -13577,6 +13577,14 @@
           "distance_km": 34
         },
         {
+          "id": "cz-jicin",
+          "name": "Gitschin",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Wenzelsplatz",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -13598,14 +13606,6 @@
           "route": "/places/czechia/prague/old-town-square",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-benesov",
-          "name": "Beneschau",
-          "route": "/places/czechia/benesov",
-          "country_code": "CZ",
-          "type": "city",
           "distance_km": 50
         }
       ],
@@ -13643,6 +13643,14 @@
           "distance_km": 34
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Wenceslas Square",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -13664,14 +13672,6 @@
           "route": "/places/czechia/prague/old-town-square",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-benesov",
-          "name": "Benešov",
-          "route": "/places/czechia/benesov",
-          "country_code": "CZ",
-          "type": "city",
           "distance_km": 50
         }
       ],
@@ -13709,6 +13709,14 @@
           "distance_km": 34
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Plaza de Wenceslao",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -13730,14 +13738,6 @@
           "route": "/places/czechia/prague/old-town-square",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-benesov",
-          "name": "Benešov",
-          "route": "/places/czechia/benesov",
-          "country_code": "CZ",
-          "type": "city",
           "distance_km": 50
         }
       ],
@@ -13775,6 +13775,14 @@
           "distance_km": 34
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Place Venceslas",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -13796,14 +13804,6 @@
           "route": "/places/czechia/prague/old-town-square",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-benesov",
-          "name": "Benešov",
-          "route": "/places/czechia/benesov",
-          "country_code": "CZ",
-          "type": "city",
           "distance_km": 50
         }
       ],
@@ -13841,6 +13841,14 @@
           "distance_km": 34
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Piazza San Venceslao",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -13862,14 +13870,6 @@
           "route": "/places/czechia/prague/old-town-square",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-benesov",
-          "name": "Benešov",
-          "route": "/places/czechia/benesov",
-          "country_code": "CZ",
-          "type": "city",
           "distance_km": 50
         }
       ],
@@ -13907,6 +13907,14 @@
           "distance_km": 34
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Wenceslausplein",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -13928,14 +13936,6 @@
           "route": "/places/czechia/prague/old-town-square",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-benesov",
-          "name": "Benešov",
-          "route": "/places/czechia/benesov",
-          "country_code": "CZ",
-          "type": "city",
           "distance_km": 50
         }
       ]
@@ -31631,12 +31631,12 @@
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 58
+          "distance_km": 57
         }
       ],
       "de": [
@@ -31697,12 +31697,12 @@
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Jungbunzlau",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-jicin",
+          "name": "Gitschin",
+          "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 58
+          "distance_km": 57
         }
       ],
       "en": [
@@ -31763,12 +31763,12 @@
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 58
+          "distance_km": 57
         }
       ],
       "es": [
@@ -31829,12 +31829,12 @@
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 58
+          "distance_km": 57
         }
       ],
       "fr": [
@@ -31895,12 +31895,12 @@
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 58
+          "distance_km": 57
         }
       ],
       "it": [
@@ -31961,12 +31961,12 @@
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 58
+          "distance_km": 57
         }
       ],
       "nl": [
@@ -32027,12 +32027,12 @@
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 58
+          "distance_km": 57
         }
       ]
     },
@@ -32071,6 +32071,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -32093,14 +32101,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-rumburk",
-          "name": "Rumburk",
-          "route": "/places/czechia/rumburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "de": [
@@ -32137,6 +32137,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-jicin",
+          "name": "Gitschin",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Jungbunzlau",
           "route": "/places/czechia/mlada-boleslav",
@@ -32159,14 +32167,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-rumburk",
-          "name": "Rumburg",
-          "route": "/places/czechia/rumburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "en": [
@@ -32203,6 +32203,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -32225,14 +32233,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-rumburk",
-          "name": "Rumburk",
-          "route": "/places/czechia/rumburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "es": [
@@ -32269,6 +32269,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -32291,14 +32299,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-rumburk",
-          "name": "Rumburk",
-          "route": "/places/czechia/rumburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "fr": [
@@ -32335,6 +32335,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -32357,14 +32365,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-rumburk",
-          "name": "Rumburk",
-          "route": "/places/czechia/rumburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "it": [
@@ -32401,6 +32401,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -32423,14 +32431,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-rumburk",
-          "name": "Rumburk",
-          "route": "/places/czechia/rumburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "nl": [
@@ -32467,6 +32467,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -32489,14 +32497,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-rumburk",
-          "name": "Rumburk",
-          "route": "/places/czechia/rumburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ]
     },
@@ -32527,6 +32527,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -32557,14 +32565,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "de": [
@@ -32591,6 +32591,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Gitschin",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
         },
         {
           "id": "cz-mlada-boleslav",
@@ -32623,14 +32631,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Podiebrad",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "en": [
@@ -32659,6 +32659,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -32689,14 +32697,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "es": [
@@ -32725,6 +32725,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -32755,14 +32763,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "fr": [
@@ -32791,6 +32791,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -32821,14 +32829,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "it": [
@@ -32857,6 +32857,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -32887,14 +32895,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "nl": [
@@ -32923,6 +32923,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -32953,14 +32961,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ]
     },
@@ -32978,6 +32978,14 @@
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 18
@@ -33021,14 +33029,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 53
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "de": [
@@ -33044,6 +33044,14 @@
           "id": "cz-jablonec-nad-nisou",
           "name": "Gablonz an der Neiße",
           "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Gitschin",
+          "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 18
@@ -33087,14 +33095,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 53
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Königgrätz",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "en": [
@@ -33115,6 +33115,14 @@
           "distance_km": 18
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-liberec",
           "name": "Liberec",
           "route": "/places/czechia/liberec",
@@ -33153,14 +33161,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 53
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "es": [
@@ -33181,6 +33181,14 @@
           "distance_km": 18
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-liberec",
           "name": "Liberec",
           "route": "/places/czechia/liberec",
@@ -33219,14 +33227,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 53
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "fr": [
@@ -33247,6 +33247,14 @@
           "distance_km": 18
         },
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-liberec",
           "name": "Liberec",
           "route": "/places/czechia/liberec",
@@ -33285,14 +33293,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 53
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "it": [
@@ -33313,67 +33313,9 @@
           "distance_km": 18
         },
         {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 27
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 37
-        },
-        {
-          "id": "cz-frydlant",
-          "name": "Frýdlant",
-          "route": "/places/czechia/frydlant",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 40
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 53
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
-        }
-      ],
-      "nl": [
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 13
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 18
@@ -33417,14 +33359,72 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 53
-        },
+        }
+      ],
+      "nl": [
         {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 56
+          "distance_km": 13
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
         }
       ]
     },
@@ -34359,6 +34359,14 @@
     "cz-hradec-kralove": {
       "cs": [
         {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-kolin",
           "name": "Kolín",
           "route": "/places/czechia/kolin",
@@ -34413,17 +34421,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "de": [
+        {
+          "id": "cz-jicin",
+          "name": "Gitschin",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
         {
           "id": "cz-kolin",
           "name": "Kolín",
@@ -34479,6 +34487,430 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        }
+      ]
+    },
+    "cz-jicin": {
+      "cs": [
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 36
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnau",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
         },
         {
           "id": "cz-jablonec-nad-nisou",
@@ -34486,49 +34918,49 @@
           "route": "/places/czechia/jablonec-nad-nisou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 74
+          "distance_km": 34
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 36
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Podiebrad",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Reichenberg",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Königgrätz",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
         }
       ],
       "en": [
         {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
-        },
-        {
           "id": "cz-semily",
           "name": "Semily",
           "route": "/places/czechia/semily",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 56
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
+          "distance_km": 18
         },
         {
           "id": "cz-turnov",
@@ -34536,7 +34968,7 @@
           "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 64
+          "distance_km": 22
         },
         {
           "id": "cz-mlada-boleslav",
@@ -34544,7 +34976,7 @@
           "route": "/places/czechia/mlada-boleslav",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 70
+          "distance_km": 32
         },
         {
           "id": "cz-jablonec-nad-nisou",
@@ -34552,49 +34984,49 @@
           "route": "/places/czechia/jablonec-nad-nisou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 74
+          "distance_km": 34
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 36
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
         }
       ],
       "es": [
         {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
-        },
-        {
           "id": "cz-semily",
           "name": "Semily",
           "route": "/places/czechia/semily",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 56
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
+          "distance_km": 18
         },
         {
           "id": "cz-turnov",
@@ -34602,7 +35034,7 @@
           "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 64
+          "distance_km": 22
         },
         {
           "id": "cz-mlada-boleslav",
@@ -34610,7 +35042,7 @@
           "route": "/places/czechia/mlada-boleslav",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 70
+          "distance_km": 32
         },
         {
           "id": "cz-jablonec-nad-nisou",
@@ -34618,49 +35050,49 @@
           "route": "/places/czechia/jablonec-nad-nisou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 74
+          "distance_km": 34
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 36
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
         }
       ],
       "fr": [
         {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
-        },
-        {
           "id": "cz-semily",
           "name": "Semily",
           "route": "/places/czechia/semily",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 56
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
+          "distance_km": 18
         },
         {
           "id": "cz-turnov",
@@ -34668,7 +35100,7 @@
           "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 64
+          "distance_km": 22
         },
         {
           "id": "cz-mlada-boleslav",
@@ -34676,7 +35108,7 @@
           "route": "/places/czechia/mlada-boleslav",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 70
+          "distance_km": 32
         },
         {
           "id": "cz-jablonec-nad-nisou",
@@ -34684,49 +35116,49 @@
           "route": "/places/czechia/jablonec-nad-nisou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 74
+          "distance_km": 34
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 36
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
         }
       ],
       "it": [
         {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
-        },
-        {
           "id": "cz-semily",
           "name": "Semily",
           "route": "/places/czechia/semily",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 56
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
+          "distance_km": 18
         },
         {
           "id": "cz-turnov",
@@ -34734,7 +35166,7 @@
           "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 64
+          "distance_km": 22
         },
         {
           "id": "cz-mlada-boleslav",
@@ -34742,7 +35174,7 @@
           "route": "/places/czechia/mlada-boleslav",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 70
+          "distance_km": 32
         },
         {
           "id": "cz-jablonec-nad-nisou",
@@ -34750,49 +35182,49 @@
           "route": "/places/czechia/jablonec-nad-nisou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 74
+          "distance_km": 34
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 36
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
         }
       ],
       "nl": [
         {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
-        },
-        {
           "id": "cz-semily",
           "name": "Semily",
           "route": "/places/czechia/semily",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 56
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
+          "distance_km": 18
         },
         {
           "id": "cz-turnov",
@@ -34800,7 +35232,7 @@
           "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 64
+          "distance_km": 22
         },
         {
           "id": "cz-mlada-boleslav",
@@ -34808,7 +35240,7 @@
           "route": "/places/czechia/mlada-boleslav",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 70
+          "distance_km": 32
         },
         {
           "id": "cz-jablonec-nad-nisou",
@@ -34816,7 +35248,39 @@
           "route": "/places/czechia/jablonec-nad-nisou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 74
+          "distance_km": 34
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 36
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
         }
       ]
     }
