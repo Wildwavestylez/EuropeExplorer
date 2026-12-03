@@ -13,7 +13,7 @@ test("Central Bohemia is registered as a separate active administrative region",
   assert.equal(region.type, "administrative");
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
-  assert.deepEqual(region.destination_ids, ["cz-kolin", "cz-kutna-hora", "cz-podebrady"]);
+  assert.deepEqual(region.destination_ids, ["cz-kolin", "cz-kutna-hora", "cz-podebrady", "cz-nymburk"]);
   assert.ok(!region.destination_ids.some(id => id.startsWith("cz-prague-")));
 });
 
@@ -29,12 +29,13 @@ test("Central Bohemia page has all seven localized variants and correct route", 
 });
 
 test("Central Bohemia links only to existing destination guides", () => {
-  for (const route of ["/places/czechia/kutna-hora", "/places/czechia/kolin", "/places/czechia/podebrady"]) {
+  for (const route of ["/places/czechia/kutna-hora", "/places/czechia/kolin", "/places/czechia/podebrady", "/places/czechia/nymburk"]) {
     assert.ok(page.includes(route), "missing regional destination card " + route);
     assert.ok(destinations.destinations.some(item => item.route === route), "route is not registered: " + route);
   }
   assert.equal((page.match(/\/places\/czechia\/kolin/g) || []).length, 7, "Kolín card must be localized in all seven languages");
   assert.equal((page.match(/\/places\/czechia\/podebrady/g) || []).length, 7, "Poděbrady card must be localized in all seven languages");
+  assert.equal((page.match(/\/places\/czechia\/nymburk/g) || []).length, 7, "Nymburk card must be localized in all seven languages");
 });
 test("Czechia country hub links to the Central Bohemia guide", () => {
   const countryHub = readFileSync(new URL("../../functions/[lang]/places/czechia.js", import.meta.url), "utf8");
@@ -45,5 +46,12 @@ test("all seven localized Poděbrady routes are present in the sitemap", () => {
   const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
   for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
     assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/czechia/podebrady"));
+  }
+});
+
+test("all seven localized Nymburk routes are present in the sitemap", () => {
+  const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
+  for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
+    assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/czechia/nymburk"));
   }
 });
