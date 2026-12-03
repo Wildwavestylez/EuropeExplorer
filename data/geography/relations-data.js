@@ -1,7 +1,7 @@
 export default {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 17,
+  "source_registry_version": 18,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 64,
+  "destination_count": 65,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -9327,6 +9327,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
@@ -9349,14 +9357,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 37
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 38
         }
       ],
       "de": [
@@ -9393,6 +9393,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-litomerice",
+          "name": "Leitmeritz",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplitz",
           "route": "/places/czechia/teplice",
@@ -9415,14 +9423,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 37
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 38
         }
       ],
       "en": [
@@ -9459,6 +9459,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
@@ -9481,14 +9489,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 37
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 38
         }
       ],
       "es": [
@@ -9525,6 +9525,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
@@ -9547,14 +9555,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 37
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 38
         }
       ],
       "fr": [
@@ -9591,6 +9591,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
@@ -9613,14 +9621,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 37
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 38
         }
       ],
       "it": [
@@ -9657,6 +9657,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
@@ -9679,14 +9687,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 37
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 38
         }
       ],
       "nl": [
@@ -9723,6 +9723,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
@@ -9745,14 +9753,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 37
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 38
         }
       ]
     },
@@ -10271,20 +10271,20 @@ export default {
           "distance_km": 31
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 35
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 44
         }
       ],
       "de": [
@@ -10337,20 +10337,20 @@ export default {
           "distance_km": 31
         },
         {
+          "id": "cz-litomerice",
+          "name": "Leitmeritz",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 35
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 44
         }
       ],
       "en": [
@@ -10403,20 +10403,20 @@ export default {
           "distance_km": 31
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 35
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 44
         }
       ],
       "es": [
@@ -10469,20 +10469,20 @@ export default {
           "distance_km": 31
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 35
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 44
         }
       ],
       "fr": [
@@ -10535,20 +10535,20 @@ export default {
           "distance_km": 31
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 35
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 44
         }
       ],
       "it": [
@@ -10601,20 +10601,20 @@ export default {
           "distance_km": 31
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 35
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 44
         }
       ],
       "nl": [
@@ -10667,20 +10667,20 @@ export default {
           "distance_km": 31
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 35
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 44
         }
       ]
     },
@@ -22295,6 +22295,14 @@ export default {
           "distance_km": 15
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -22341,14 +22349,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kadan",
-          "name": "Kadaň",
-          "route": "/places/czechia/kadan",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "de": [
@@ -22356,6 +22356,14 @@ export default {
           "id": "cz-teplice",
           "name": "Teplitz",
           "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Leitmeritz",
+          "route": "/places/czechia/litomerice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 15
@@ -22407,14 +22415,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kadan",
-          "name": "Kaaden",
-          "route": "/places/czechia/kadan",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "en": [
@@ -22427,6 +22427,14 @@ export default {
           "distance_km": 15
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -22473,14 +22481,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kadan",
-          "name": "Kadaň",
-          "route": "/places/czechia/kadan",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "es": [
@@ -22493,6 +22493,14 @@ export default {
           "distance_km": 15
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -22539,14 +22547,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kadan",
-          "name": "Kadaň",
-          "route": "/places/czechia/kadan",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "fr": [
@@ -22559,6 +22559,14 @@ export default {
           "distance_km": 15
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -22605,14 +22613,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kadan",
-          "name": "Kadaň",
-          "route": "/places/czechia/kadan",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "it": [
@@ -22625,67 +22625,9 @@ export default {
           "distance_km": 15
         },
         {
-          "id": "cz-most",
-          "name": "Most",
-          "route": "/places/czechia/most",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 33
-        },
-        {
-          "id": "cz-louny",
-          "name": "Louny",
-          "route": "/places/czechia/louny",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 38
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
-        },
-        {
-          "id": "cz-zatec",
-          "name": "Žatec",
-          "route": "/places/czechia/zatec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 57
-        },
-        {
-          "id": "cz-kadan",
-          "name": "Kadaň",
-          "route": "/places/czechia/kadan",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
-        }
-      ],
-      "nl": [
-        {
-          "id": "cz-teplice",
-          "name": "Teplice",
-          "route": "/places/czechia/teplice",
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 15
@@ -22737,14 +22679,72 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
+        }
+      ],
+      "nl": [
         {
-          "id": "cz-kadan",
-          "name": "Kadaň",
-          "route": "/places/czechia/kadan",
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 63
+          "distance_km": 15
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-zatec",
+          "name": "Žatec",
+          "route": "/places/czechia/zatec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
         }
       ]
     },
@@ -28831,20 +28831,20 @@ export default {
           "distance_km": 33
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "de": [
@@ -28897,20 +28897,20 @@ export default {
           "distance_km": 33
         },
         {
+          "id": "cz-litomerice",
+          "name": "Leitmeritz",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakonitz",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "en": [
@@ -28963,20 +28963,20 @@ export default {
           "distance_km": 33
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "es": [
@@ -29029,20 +29029,20 @@ export default {
           "distance_km": 33
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "fr": [
@@ -29095,20 +29095,20 @@ export default {
           "distance_km": 33
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "it": [
@@ -29161,20 +29161,20 @@ export default {
           "distance_km": 33
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "nl": [
@@ -29227,20 +29227,20 @@ export default {
           "distance_km": 33
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ]
     },
@@ -29261,6 +29261,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 20
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
         },
         {
           "id": "cz-louny",
@@ -29301,14 +29309,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "de": [
@@ -29327,6 +29327,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 20
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Leitmeritz",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
         },
         {
           "id": "cz-louny",
@@ -29367,14 +29375,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "en": [
@@ -29395,6 +29395,14 @@ export default {
           "distance_km": 20
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
           "id": "cz-louny",
           "name": "Louny",
           "route": "/places/czechia/louny",
@@ -29433,14 +29441,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "es": [
@@ -29461,6 +29461,14 @@ export default {
           "distance_km": 20
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
           "id": "cz-louny",
           "name": "Louny",
           "route": "/places/czechia/louny",
@@ -29499,14 +29507,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "fr": [
@@ -29527,6 +29527,14 @@ export default {
           "distance_km": 20
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
           "id": "cz-louny",
           "name": "Louny",
           "route": "/places/czechia/louny",
@@ -29565,14 +29573,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "it": [
@@ -29593,6 +29593,14 @@ export default {
           "distance_km": 20
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
           "id": "cz-louny",
           "name": "Louny",
           "route": "/places/czechia/louny",
@@ -29631,14 +29639,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "nl": [
@@ -29659,6 +29659,14 @@ export default {
           "distance_km": 20
         },
         {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
           "id": "cz-louny",
           "name": "Louny",
           "route": "/places/czechia/louny",
@@ -29697,6 +29705,50 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
+        }
+      ]
+    },
+    "cz-litomerice": {
+      "cs": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
         },
         {
           "id": "cz-kladno",
@@ -29704,7 +29756,419 @@ export default {
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 58
+          "distance_km": 43
+        },
+        {
+          "id": "cz-zatec",
+          "name": "Žatec",
+          "route": "/places/czechia/zatec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplitz",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
+          "id": "cz-louny",
+          "name": "Laun",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Melnik",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-most",
+          "name": "Brüx",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-zatec",
+          "name": "Saaz",
+          "route": "/places/czechia/zatec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Komotau",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-zatec",
+          "name": "Žatec",
+          "route": "/places/czechia/zatec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-zatec",
+          "name": "Žatec",
+          "route": "/places/czechia/zatec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-zatec",
+          "name": "Žatec",
+          "route": "/places/czechia/zatec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-zatec",
+          "name": "Žatec",
+          "route": "/places/czechia/zatec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-zatec",
+          "name": "Žatec",
+          "route": "/places/czechia/zatec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
         }
       ]
     }

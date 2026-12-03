@@ -1,5 +1,5 @@
 {
-  "registry_version": 17,
+  "registry_version": 18,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -2440,6 +2440,47 @@
       ],
       "editorial_notes": "Historické lázeňské město s minerálními prameny; románské pozůstatky kláštera založeného královnou Juditou ve 2. polovině 12. století, teplický zámek a Regionální muzeum, lázeňské domy a přezdívka Malá Paříž; rodiště polárníka a malíře Julia Payera.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-litomerice",
+      "name": "Litoměřice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/litomerice",
+      "source_file": "functions/[lang]/places/czechia/litomerice.js",
+      "coordinates": {
+        "lat": 50.53348,
+        "lon": 14.13181
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Litoměřice",
+        "de": "Leitmeritz",
+        "en": "Litoměřice",
+        "es": "Litoměřice",
+        "fr": "Litoměřice",
+        "it": "Litoměřice",
+        "nl": "Litoměřice"
+      },
+      "aliases": [
+        "Leitmeritz",
+        "Litomerice"
+      ],
+      "editorial_notes": "Královské město na soutoku Labe a Ohře; přemyslovské hradiště a kapitula sv. Štěpána založená roku 1057, městská práva roku 1219, historické centrum s Domem U Kalicha, katedrála sv. Štěpána, biskupství od roku 1655, gotické podzemí a Karel Hynek Mácha."
     }
   ]
 }
