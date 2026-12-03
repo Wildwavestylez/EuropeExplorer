@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 29,
+  "source_registry_version": 30,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -21,7 +21,7 @@
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 76,
+  "destination_count": 77,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -11682,12 +11682,12 @@
           "distance_km": 187
         },
         {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
           "type": "city",
-          "distance_km": 207
+          "distance_km": 188
         }
       ],
       "de": [
@@ -11748,12 +11748,12 @@
           "distance_km": 187
         },
         {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
+          "id": "cz-trutnov",
+          "name": "Trautenau",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
           "type": "city",
-          "distance_km": 207
+          "distance_km": 188
         }
       ],
       "en": [
@@ -11814,12 +11814,12 @@
           "distance_km": 187
         },
         {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
           "type": "city",
-          "distance_km": 207
+          "distance_km": 188
         }
       ],
       "es": [
@@ -11880,12 +11880,12 @@
           "distance_km": 187
         },
         {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
           "type": "city",
-          "distance_km": 207
+          "distance_km": 188
         }
       ],
       "fr": [
@@ -11946,12 +11946,12 @@
           "distance_km": 187
         },
         {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
           "type": "city",
-          "distance_km": 207
+          "distance_km": 188
         }
       ],
       "it": [
@@ -12012,12 +12012,12 @@
           "distance_km": 187
         },
         {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
           "type": "city",
-          "distance_km": 207
+          "distance_km": 188
         }
       ],
       "nl": [
@@ -12078,12 +12078,12 @@
           "distance_km": 187
         },
         {
-          "id": "sk-bratislava",
-          "name": "Bratislava",
-          "route": "/places/slovakia/bratislava",
-          "country_code": "SK",
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
           "type": "city",
-          "distance_km": 207
+          "distance_km": 188
         }
       ]
     },
@@ -33018,20 +33018,20 @@
           "distance_km": 40
         },
         {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 53
         }
       ],
       "de": [
@@ -33084,20 +33084,20 @@
           "distance_km": 40
         },
         {
+          "id": "cz-trutnov",
+          "name": "Trautenau",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Podiebrad",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 53
         }
       ],
       "en": [
@@ -33150,20 +33150,20 @@
           "distance_km": 40
         },
         {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 53
         }
       ],
       "es": [
@@ -33216,20 +33216,20 @@
           "distance_km": 40
         },
         {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 53
         }
       ],
       "fr": [
@@ -33282,20 +33282,20 @@
           "distance_km": 40
         },
         {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 53
         }
       ],
       "it": [
@@ -33348,20 +33348,20 @@
           "distance_km": 40
         },
         {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 53
         }
       ],
       "nl": [
@@ -33414,20 +33414,20 @@
           "distance_km": 40
         },
         {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 53
         }
       ]
     },
@@ -34362,6 +34362,14 @@
     "cz-hradec-kralove": {
       "cs": [
         {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -34416,17 +34424,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
         }
       ],
       "de": [
+        {
+          "id": "cz-trutnov",
+          "name": "Trautenau",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
         {
           "id": "cz-jicin",
           "name": "Gitschin",
@@ -34482,18 +34490,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Jungbunzlau",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
         }
       ],
       "en": [
         {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -34548,18 +34556,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
         }
       ],
       "es": [
         {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -34614,18 +34622,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
         }
       ],
       "fr": [
         {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -34680,18 +34688,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
         }
       ],
       "it": [
         {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -34746,18 +34754,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
         }
       ],
       "nl": [
         {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -34812,14 +34820,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
         }
       ]
     },
@@ -34874,17 +34874,17 @@
           "distance_km": 37
         },
         {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
         },
         {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
@@ -34940,17 +34940,17 @@
           "distance_km": 37
         },
         {
-          "id": "cz-liberec",
-          "name": "Reichenberg",
-          "route": "/places/czechia/liberec",
+          "id": "cz-trutnov",
+          "name": "Trautenau",
+          "route": "/places/czechia/trutnov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
         },
         {
-          "id": "cz-hradec-kralove",
-          "name": "Königgrätz",
-          "route": "/places/czechia/hradec-kralove",
+          "id": "cz-liberec",
+          "name": "Reichenberg",
+          "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
@@ -35006,17 +35006,17 @@
           "distance_km": 37
         },
         {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
         },
         {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
@@ -35072,17 +35072,17 @@
           "distance_km": 37
         },
         {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
         },
         {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
@@ -35138,17 +35138,17 @@
           "distance_km": 37
         },
         {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
         },
         {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
@@ -35204,17 +35204,17 @@
           "distance_km": 37
         },
         {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
         },
         {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
@@ -35270,20 +35270,484 @@
           "distance_km": 37
         },
         {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-liberec",
           "name": "Liberec",
           "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
+        }
+      ]
+    },
+    "cz-trutnov": {
+      "cs": [
         {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
           "distance_km": 42
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 65
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 73
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Königgrätz",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Gitschin",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnau",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Gablonz an der Neiße",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Reichenberg",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 65
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Friedland",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Podiebrad",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 73
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 65
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 73
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 65
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 73
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 65
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 73
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 65
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 73
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 65
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 73
         }
       ]
     }
