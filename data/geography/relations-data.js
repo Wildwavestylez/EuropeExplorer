@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 48,
+  "destination_count": 49,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -1455,20 +1455,20 @@ export default {
           "distance_km": 101
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 122
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "de": [
@@ -1521,20 +1521,20 @@ export default {
           "distance_km": 101
         },
         {
+          "id": "cz-beroun",
+          "name": "Beraun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 122
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "en": [
@@ -1587,20 +1587,20 @@ export default {
           "distance_km": 101
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 122
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "es": [
@@ -1653,20 +1653,20 @@ export default {
           "distance_km": 101
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 122
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "fr": [
@@ -1719,20 +1719,20 @@ export default {
           "distance_km": 101
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 122
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "it": [
@@ -1785,20 +1785,20 @@ export default {
           "distance_km": 101
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 122
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "nl": [
@@ -1851,20 +1851,20 @@ export default {
           "distance_km": 101
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 122
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 124
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ]
     },
@@ -2847,20 +2847,20 @@ export default {
           "distance_km": 87
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 90
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 95
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 97
         }
       ],
       "de": [
@@ -2913,20 +2913,20 @@ export default {
           "distance_km": 87
         },
         {
+          "id": "cz-beroun",
+          "name": "Beraun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 90
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 95
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klattau",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 97
         }
       ],
       "en": [
@@ -2979,20 +2979,20 @@ export default {
           "distance_km": 87
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 90
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 95
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 97
         }
       ],
       "es": [
@@ -3045,20 +3045,20 @@ export default {
           "distance_km": 87
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 90
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 95
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 97
         }
       ],
       "fr": [
@@ -3111,20 +3111,20 @@ export default {
           "distance_km": 87
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 90
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 95
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 97
         }
       ],
       "it": [
@@ -3177,20 +3177,20 @@ export default {
           "distance_km": 87
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 90
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 95
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 97
         }
       ],
       "nl": [
@@ -3243,20 +3243,20 @@ export default {
           "distance_km": 87
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 90
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 95
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 97
         }
       ]
     },
@@ -3311,19 +3311,19 @@ export default {
           "distance_km": 78
         },
         {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 85
         },
         {
-          "id": "cz-holasovice",
-          "name": "Holašovice",
-          "route": "/places/czechia/holasovice",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
-          "type": "historic_area",
+          "type": "city",
           "distance_km": 85
         }
       ],
@@ -3377,19 +3377,19 @@ export default {
           "distance_km": 78
         },
         {
-          "id": "cz-rakovnik",
-          "name": "Rakonitz",
-          "route": "/places/czechia/rakovnik",
+          "id": "cz-beroun",
+          "name": "Beraun",
+          "route": "/places/czechia/beroun",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 85
         },
         {
-          "id": "cz-holasovice",
-          "name": "Holašovice",
-          "route": "/places/czechia/holasovice",
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
-          "type": "historic_area",
+          "type": "city",
           "distance_km": 85
         }
       ],
@@ -3443,19 +3443,19 @@ export default {
           "distance_km": 78
         },
         {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 85
         },
         {
-          "id": "cz-holasovice",
-          "name": "Holašovice",
-          "route": "/places/czechia/holasovice",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
-          "type": "historic_area",
+          "type": "city",
           "distance_km": 85
         }
       ],
@@ -3509,19 +3509,19 @@ export default {
           "distance_km": 78
         },
         {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 85
         },
         {
-          "id": "cz-holasovice",
-          "name": "Holašovice",
-          "route": "/places/czechia/holasovice",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
-          "type": "historic_area",
+          "type": "city",
           "distance_km": 85
         }
       ],
@@ -3575,19 +3575,19 @@ export default {
           "distance_km": 78
         },
         {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 85
         },
         {
-          "id": "cz-holasovice",
-          "name": "Holašovice",
-          "route": "/places/czechia/holasovice",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
-          "type": "historic_area",
+          "type": "city",
           "distance_km": 85
         }
       ],
@@ -3641,19 +3641,19 @@ export default {
           "distance_km": 78
         },
         {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 85
         },
         {
-          "id": "cz-holasovice",
-          "name": "Holašovice",
-          "route": "/places/czechia/holasovice",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
-          "type": "historic_area",
+          "type": "city",
           "distance_km": 85
         }
       ],
@@ -3707,19 +3707,19 @@ export default {
           "distance_km": 78
         },
         {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 85
         },
         {
-          "id": "cz-holasovice",
-          "name": "Holašovice",
-          "route": "/places/czechia/holasovice",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
-          "type": "historic_area",
+          "type": "city",
           "distance_km": 85
         }
       ]
@@ -4239,20 +4239,20 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 102
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 118
         }
       ],
       "de": [
@@ -4305,20 +4305,20 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-beroun",
+          "name": "Beraun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 102
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 118
         }
       ],
       "en": [
@@ -4371,20 +4371,20 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 102
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 118
         }
       ],
       "es": [
@@ -4437,20 +4437,20 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 102
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 118
         }
       ],
       "fr": [
@@ -4503,20 +4503,20 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 102
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 118
         }
       ],
       "it": [
@@ -4569,20 +4569,20 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 102
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 118
         }
       ],
       "nl": [
@@ -4635,20 +4635,20 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 98
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 102
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 118
         }
       ]
     },
@@ -5151,6 +5151,14 @@ export default {
           "distance_km": 55
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -5173,14 +5181,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 68
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "de": [
@@ -5217,6 +5217,14 @@ export default {
           "distance_km": 55
         },
         {
+          "id": "cz-beroun",
+          "name": "Beraun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -5239,14 +5247,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 68
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "en": [
@@ -5283,6 +5283,14 @@ export default {
           "distance_km": 55
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -5305,14 +5313,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 68
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "es": [
@@ -5349,6 +5349,14 @@ export default {
           "distance_km": 55
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -5371,14 +5379,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 68
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "fr": [
@@ -5415,6 +5415,14 @@ export default {
           "distance_km": 55
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -5437,14 +5445,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 68
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "it": [
@@ -5481,6 +5481,14 @@ export default {
           "distance_km": 55
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -5503,14 +5511,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 68
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "nl": [
@@ -5547,6 +5547,14 @@ export default {
           "distance_km": 55
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -5569,14 +5577,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 68
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ]
     },
@@ -5623,6 +5623,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -5637,14 +5645,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "de": [
@@ -5689,6 +5689,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-beroun",
+          "name": "Beraun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Melnik",
           "route": "/places/czechia/melnik",
@@ -5703,14 +5711,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakonitz",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "en": [
@@ -5755,6 +5755,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -5769,14 +5777,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "es": [
@@ -5821,6 +5821,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -5835,14 +5843,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "fr": [
@@ -5887,6 +5887,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -5901,14 +5909,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "it": [
@@ -5953,6 +5953,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -5967,14 +5975,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "nl": [
@@ -6019,6 +6019,14 @@ export default {
           "distance_km": 22
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6033,14 +6041,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ]
     },
@@ -6087,6 +6087,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6101,14 +6109,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "de": [
@@ -6153,6 +6153,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-beroun",
+          "name": "Beraun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Melnik",
           "route": "/places/czechia/melnik",
@@ -6167,14 +6175,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakonitz",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "en": [
@@ -6219,6 +6219,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6233,14 +6241,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "es": [
@@ -6285,6 +6285,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6299,14 +6307,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "fr": [
@@ -6351,6 +6351,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6365,14 +6373,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "it": [
@@ -6417,6 +6417,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6431,14 +6439,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "nl": [
@@ -6483,6 +6483,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6497,14 +6505,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ]
     },
@@ -6551,6 +6551,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6565,14 +6573,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "de": [
@@ -6617,6 +6617,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-beroun",
+          "name": "Beraun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Melnik",
           "route": "/places/czechia/melnik",
@@ -6631,14 +6639,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakonitz",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "en": [
@@ -6683,6 +6683,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6697,14 +6705,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "es": [
@@ -6749,6 +6749,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6763,14 +6771,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "fr": [
@@ -6815,6 +6815,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6829,14 +6837,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "it": [
@@ -6881,6 +6881,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6895,14 +6903,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "nl": [
@@ -6947,6 +6947,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6961,14 +6969,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ]
     },
@@ -18151,6 +18151,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18165,14 +18173,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "de": [
@@ -18217,6 +18217,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-beroun",
+          "name": "Beraun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Melnik",
           "route": "/places/czechia/melnik",
@@ -18231,14 +18239,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Podiebrad",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "en": [
@@ -18283,6 +18283,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18297,14 +18305,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "es": [
@@ -18349,6 +18349,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18363,14 +18371,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "fr": [
@@ -18415,6 +18415,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18429,14 +18437,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "it": [
@@ -18481,6 +18481,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18495,14 +18503,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "nl": [
@@ -18547,6 +18547,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18561,14 +18569,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ]
     },
@@ -18615,6 +18615,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18629,14 +18637,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "de": [
@@ -18681,6 +18681,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-beroun",
+          "name": "Beraun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Melnik",
           "route": "/places/czechia/melnik",
@@ -18695,14 +18703,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakonitz",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "en": [
@@ -18747,6 +18747,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18761,14 +18769,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "es": [
@@ -18813,6 +18813,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18827,14 +18835,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "fr": [
@@ -18879,6 +18879,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18893,14 +18901,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "it": [
@@ -18945,6 +18945,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18959,14 +18967,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "nl": [
@@ -19011,6 +19011,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -19025,14 +19033,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ]
     },
@@ -21359,6 +21359,14 @@ export default {
     "cz-kladno": {
       "cs": [
         {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
@@ -21413,17 +21421,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 35
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 57
         }
       ],
       "de": [
+        {
+          "id": "cz-beroun",
+          "name": "Beraun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
         {
           "id": "cz-prague-castle",
           "name": "Prager Burg",
@@ -21479,17 +21487,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 35
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 57
         }
       ],
       "en": [
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
         {
           "id": "cz-prague-castle",
           "name": "Prague Castle",
@@ -21545,17 +21553,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 35
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 57
         }
       ],
       "es": [
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
         {
           "id": "cz-prague-castle",
           "name": "Castillo de Praga",
@@ -21611,17 +21619,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 35
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 57
         }
       ],
       "fr": [
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
         {
           "id": "cz-prague-castle",
           "name": "Château de Prague",
@@ -21677,17 +21685,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 35
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 57
         }
       ],
       "it": [
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
         {
           "id": "cz-prague-castle",
           "name": "Castello di Praga",
@@ -21743,17 +21751,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 35
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 57
         }
       ],
       "nl": [
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
         {
           "id": "cz-prague-castle",
           "name": "Praagse Burcht",
@@ -21809,14 +21817,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 35
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 57
         }
       ]
     },
@@ -21829,6 +21829,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 27
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
         },
         {
           "id": "cz-plzen",
@@ -21877,14 +21885,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 59
         }
       ],
       "de": [
@@ -21895,6 +21895,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 27
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beraun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
         },
         {
           "id": "cz-plzen",
@@ -21943,14 +21951,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Melnik",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 59
         }
       ],
       "en": [
@@ -21961,6 +21961,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 27
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
         },
         {
           "id": "cz-plzen",
@@ -22009,14 +22017,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 59
         }
       ],
       "es": [
@@ -22027,6 +22027,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 27
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
         },
         {
           "id": "cz-plzen",
@@ -22075,14 +22083,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 59
         }
       ],
       "fr": [
@@ -22093,6 +22093,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 27
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
         },
         {
           "id": "cz-plzen",
@@ -22141,14 +22149,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 59
         }
       ],
       "it": [
@@ -22159,6 +22159,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 27
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
         },
         {
           "id": "cz-plzen",
@@ -22207,14 +22215,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 59
         }
       ],
       "nl": [
@@ -22225,6 +22225,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 27
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
         },
         {
           "id": "cz-plzen",
@@ -22273,6 +22281,66 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
+        }
+      ]
+    },
+    "cz-beroun": {
+      "cs": [
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Národní divadlo",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karlův most",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staroměstské náměstí",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Václavské náměstí",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
         },
         {
           "id": "cz-melnik",
@@ -22280,7 +22348,403 @@ export default {
           "route": "/places/czechia/melnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 59
+          "distance_km": 52
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Prager Burg",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaltheater Prag",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karlsbrücke",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Altstädter Ring",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenzelsplatz",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Melnik",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Prague Castle",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "National Theatre",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Charles Bridge",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Old Town Square",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslas Square",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Castillo de Praga",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nacional",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Puente de Carlos",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Plaza de la Ciudad Vieja",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Plaza de Wenceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Château de Prague",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Théâtre national",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Pont Charles",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Place de la Vieille-Ville",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Place Venceslas",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Castello di Praga",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nazionale",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Ponte Carlo",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Piazza della Città Vecchia",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Piazza San Venceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Praagse Burcht",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaal Theater",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karelsbrug",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Oudestadsplein",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslausplein",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
         }
       ]
     }
