@@ -28,12 +28,13 @@ test("Central Bohemia page has all seven localized variants and correct route", 
   assert.match(page, /'@type': 'BreadcrumbList'/);
 });
 
-test("Central Bohemia links only to an existing destination guide", () => {
-  const linkedRoutes = [...page.matchAll(/\['(?:Kutná Hora|Kolín)',[\s\S]*?'(\/places\/czechia\/[^']+)'\]/g)].map(match => match[1]);
-  assert.deepEqual(linkedRoutes.sort(), ["/places/czechia/kolin", "/places/czechia/kutna-hora"].sort());
-  for (const route of linkedRoutes) assert.ok(destinations.destinations.some(item => item.route === route));
+test("Central Bohemia links only to existing destination guides", () => {
+  for (const route of ["/places/czechia/kutna-hora", "/places/czechia/kolin"]) {
+    assert.ok(page.includes(route), "missing regional destination card " + route);
+    assert.ok(destinations.destinations.some(item => item.route === route), "route is not registered: " + route);
+  }
+  assert.equal((page.match(/\/places\/czechia\/kolin/g) || []).length, 7, "Kolín card must be localized in all seven languages");
 });
-
 test("Czechia country hub links to the Central Bohemia guide", () => {
   const countryHub = readFileSync(new URL("../../functions/[lang]/places/czechia.js", import.meta.url), "utf8");
   assert.match(countryHub, /regionCard\(t\.central, '\/' \+ lang \+ '\/places\/czechia\/central-bohemia'\)/);
