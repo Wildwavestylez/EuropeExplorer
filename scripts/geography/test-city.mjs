@@ -5,7 +5,6 @@ import { fileURLToPath } from 'node:url'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const testsDir = path.join(root, 'tests/geography')
-const routesDir = path.join(root, 'functions/[lang]/places/czechia')
 
 function runTest(file) {
   console.log('\n▶ Testing current destination: ' + path.basename(file))
@@ -43,20 +42,33 @@ if (args.length === 1 && args[0] !== '--changed') {
     process.exit(2)
   }
 
-  const slugs = [...new Set(changed
-    .map(file => file.match(/^functions\/\[lang\]\/places\/czechia\/([^/]+)\.js$/)?.[1])
-    .filter(Boolean))]
+  const selected = new Set()
 
-  const focusedTests = slugs
-    .map(slug => path.join(testsDir, slug + '.test.mjs'))
-    .filter(file => fs.existsSync(file))
+  // A changed city route selects only that city's focused test.
+  for (const file of changed) {
+    const match = file.match(/^functions\/\[lang\]\/places\/czechia\/([^/]+)\.js$/)
+    if (!match) continue
+    const testFile = path.join(testsDir, match[1] + '.test.mjs')
+    if (fs.existsSync(testFile)) selected.add(testFile)
+  }
 
+  // Also support workflows where the city test is committed after its route.
+  for (const file of changed) {
+    const match = file.match(/^tests\/geography\/([^/]+)\.test\.mjs$/)
+    if (!match) continue
+    const name = match[1]
+    if (['countries', 'destination-discovery', 'destination-page-contract', 'generator'].includes(name)) continue
+    if (name.endsWith('-region-page') || name.endsWith('-release-contract')) continue
+    selected.add(path.join(root, file))
+  }
+
+  const focusedTests = [...selected].sort()
   if (focusedTests.length === 0) {
-    console.log('No destination landing-page test is needed: this change does not modify a city page with a focused test.')
+    console.log('No city landing-page test is needed: this commit does not change a city route or its focused test.')
     process.exit(0)
   }
 
-  console.log('Running focused tests only: ' + focusedTests.map(file => path.basename(file)).join(', '))
+  console.log('Running focused city tests only: ' + focusedTests.map(file => path.basename(file)).join(', '))
   for (const file of focusedTests) runTest(file)
 } else {
   console.error('Usage: node scripts/geography/test-city.mjs <city-slug> | --changed')
