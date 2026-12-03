@@ -1939,6 +1939,48 @@
       ],
       "editorial_notes": "Historické město na Karlově s pozůstatky gotického minoritského kláštera, piaristickým kolegiem a kostelem sv. Anny; významné vazby na zámek Konopiště a Františka Ferdinanda d’Este. Reprezentativní bod je v oblasti Masarykova náměstí.",
       "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-prestice",
+      "name": "Přeštice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prestice",
+      "source_file": "functions/[lang]/places/czechia/prestice.js",
+      "coordinates": {
+        "lat": 49.570022,
+        "lon": 13.328608
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Přeštice",
+        "de": "Přeštice",
+        "en": "Přeštice",
+        "es": "Přeštice",
+        "fr": "Přeštice",
+        "it": "Přeštice",
+        "nl": "Přeštice"
+      },
+      "aliases": [
+        "Prestice",
+        "Pschestitz"
+      ],
+      "editorial_notes": "Město v okrese Plzeň-jih reprezentované dominantním barokním chrámem Nanebevzetí Panny Marie. Reprezentativní bod je u chrámu; nejde o mapový výřez.",
+      "created_from": "new_destination_page"
     }
   ]
 }
