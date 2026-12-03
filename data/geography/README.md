@@ -65,7 +65,7 @@ Large cities may have multiple independent destination pages. Four or five major
 
 The eight-nearest graph offers natural stepping stones across Europe, but nearest-neighbour selection alone does not mathematically guarantee that every node is reachable from every other node. Do not add a distant ninth link to force connectivity; report disconnected components as a separate network-coverage/navigation issue.
 
-### Current implementation status — 2 December 2026
+### Current implementation status — 4 December 2026
 
 The global nearest-eight implementation is now present in the repository:
 
