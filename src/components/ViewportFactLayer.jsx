@@ -9,6 +9,7 @@ import religiousSiteIcon from '../assets/map-icons/gold-symbols/religious-site.s
 import historicalMonumentIcon from '../assets/map-icons/gold-symbols/historical-monument.svg'
 import architectureIcon from '../assets/map-icons/gold-symbols/architecture.svg'
 import historicCityIcon from '../assets/map-icons/gold-symbols/historic-city.svg'
+import museumIcon from '../assets/map-icons/gold-symbols/museum.svg'
 
 // Add a country here only when its published source is ready.
 // Broad envelopes decide which country sources may intersect the viewport;
@@ -127,6 +128,7 @@ const MAP_CATEGORY_IMAGES = {
   historical_monument: { src: historicalMonumentIcon, alt: 'Historical monument' },
   architecture: { src: architectureIcon, alt: 'Architecture' },
   historic_city: { src: historicCityIcon, alt: 'Historic city' },
+  museum: { src: museumIcon, alt: 'Museum' },
 }
 
 const MAP_CATEGORY_ICONS = {
