@@ -1,5 +1,5 @@
 {
-  "registry_version": 11,
+  "registry_version": 12,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -2188,6 +2188,48 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-chomutov",
+      "name": "Chomutov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/chomutov",
+      "source_file": "functions/[lang]/places/czechia/chomutov.js",
+      "coordinates": {
+        "lat": 50.46083,
+        "lon": 13.41722
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chomutov",
+        "de": "Komotau",
+        "en": "Chomutov",
+        "es": "Chomutov",
+        "fr": "Chomutov",
+        "it": "Chomutov",
+        "nl": "Chomutov"
+      },
+      "aliases": [
+        "Chomutov",
+        "Komotau"
+      ],
+      "editorial_notes": "Historické město na úpatí Krušných hor; bývalá komenda řádu německých rytířů s kostelem sv. Kateřiny, jezuitský areál a Kamencové jezero vzniklé zatopením kamencového dolu kolem roku 1809.",
+      "created_from": "new_destination_landing_page"
     }
   ]
 }
