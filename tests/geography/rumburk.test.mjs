@@ -4,7 +4,7 @@ import { onRequestGet } from '../../functions/[lang]/places/czechia/rumburk.js'
 import { onRequestGet as onNorthBohemiaGet } from '../../functions/[lang]/places/czechia/north-bohemia.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
-test('Rumburk satisfies the destination-page contract and regional navigation in all seven locales', async () => {
+// Keep the city check scoped to Rumburk while also verifying its regional card.\ntest('Rumburk satisfies the destination-page contract and regional navigation in all seven locales', async () => {
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale)
