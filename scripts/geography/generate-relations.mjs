@@ -33,7 +33,7 @@ function candidatesInRadius(index, origin, radiusKm) {
         const minLon = origin.lon - lonDelta;
         const maxLon = origin.lon + lonDelta;
         if (minLon < -180) return [[0, Math.floor(maxLon + 180)], [Math.floor(minLon + 540), 359]];
-        if (maxLon >= 180) return [[0, Math.floor(maxLon - 180 + 180)], [Math.floor(minLon + 180), 359]];
+        if (maxLon >= 180) return [[0, Math.floor(maxLon - 180)], [Math.floor(minLon + 180), 359]];
         return [[Math.max(0, Math.floor(minLon + 180)), Math.min(359, Math.floor(maxLon + 180))]];
       })();
 
