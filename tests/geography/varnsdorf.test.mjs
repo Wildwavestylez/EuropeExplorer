@@ -30,10 +30,14 @@ test('Varnsdorf satisfies the destination-page contract, regional navigation and
     const regionHtml = await regionResponse.text()
     assert.ok(regionHtml.includes('href="/' + locale + '/places/czechia/varnsdorf"'), locale + ': Varnsdorf regional card link')
 
+    assert.ok(html.includes('Draceane'), locale + ': image author credit')
+    assert.ok(html.includes('CC BY-SA 4.0'), locale + ': image license credit')
+    assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'), locale + ': image license URL')
+
     const discovery = destinationDiscoveryHtml(locale, 'cz-varnsdorf')
     assert.ok(discovery.includes('destination-discovery'), locale + ': generated discovery section exists')
     assert.equal((discovery.match(/class="destination-discovery-card"/g) || []).length, 8, locale + ': exactly eight nearby cards')
     assert.ok(!discovery.includes('/places/czechia/varnsdorf"'), locale + ': no self-link in nearby cards')
-    assert.equal(relationsData.relations.cz-varnsdorf[locale].length, 8, locale + ': generated eight-nearest data')
+    assert.equal(relationsData.relations['cz-varnsdorf'][locale].length, 8, locale + ': generated eight-nearest data')
   }
 })
