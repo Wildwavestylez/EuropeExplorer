@@ -13,7 +13,7 @@ const LANGS = {
     factLabel:'Věděli jste?', fact:'Z původních 26 hradebních věží se v Tachově dochovalo 21, alespoň ve fragmentech. Samotné městské opevnění vznikalo už kolem roku 1300.',
     support:'Na mapě Europe Exploreru můžete prozkoumat historické centrum, hradby, zámek i cestu k jízdárně ve Světcích.',
     cta:'Prozkoumat Tachov na mapě', back:'Zpět na Europe Explorer',
-    imageAlt:'Nádvoří zámku Tachov, historická památka v centru města'
+    imageAlt:'Náměstí Republiky v Tachově s kostelem Nanebevzetí Panny Marie'
   },
   de: {
     locale:'de_DE', title:'Tachov – Königsstadt mit mittelalterlicher Stadtmauer und Reithalle Světce | Europe Explorer',
@@ -24,7 +24,7 @@ const LANGS = {
     factLabel:'Schon gewusst?', fact:'Von den ursprünglich 26 Türmen der Stadtmauer sind in Tachov 21 erhalten geblieben – zumindest als Fragmente. Die Befestigung entstand bereits um 1300.',
     support:'Entdecken Sie auf der Europe-Explorer-Karte die Altstadt, die Stadtmauer, das Schloss und den Weg zur Reithalle in Světce.',
     cta:'Tachov auf der Karte entdecken', back:'Zurück zu Europe Explorer',
-    imageAlt:'Der Innenhof des Schlosses Tachov im historischen Stadtzentrum'
+    imageAlt:'Der Platz der Republik in Tachov mit der Mariä-Himmelfahrt-Kirche'
   },
   en: {
     locale:'en_US', title:'Tachov – a royal town with medieval walls and the Světce riding hall | Europe Explorer',
@@ -35,7 +35,7 @@ const LANGS = {
     factLabel:'Did you know?', fact:'Of the original 26 defensive towers, 21 have survived in Tachov, at least in fragmentary form. The town’s fortifications began to take shape around 1300.',
     support:'Explore Tachov’s historic centre, medieval walls, château and the route to the riding hall at Světce on the Europe Explorer map.',
     cta:'Explore Tachov on the map', back:'Back to Europe Explorer',
-    imageAlt:'The courtyard of Tachov Château, a historic landmark in the town centre'
+    imageAlt:'Republic Square in Tachov with the Church of the Assumption of the Virgin Mary'
   },
   es: {
     locale:'es_ES', title:'Tachov – ciudad real con murallas medievales y la escuela ecuestre de Světce | Europe Explorer',
@@ -46,7 +46,7 @@ const LANGS = {
     factLabel:'¿Sabías que…?', fact:'De las 26 torres originales de las murallas de Tachov se conservan 21, al menos parcialmente. La construcción de las fortificaciones comenzó hacia 1300.',
     support:'Explora en el mapa de Europe Explorer el centro histórico, las murallas, el palacio y el camino hacia la escuela ecuestre de Světce.',
     cta:'Explorar Tachov en el mapa', back:'Volver a Europe Explorer',
-    imageAlt:'El patio del palacio de Tachov, monumento histórico del centro de la ciudad'
+    imageAlt:'La plaza de la República de Tachov con la iglesia de la Asunción de la Virgen María'
   },
   fr: {
     locale:'fr_FR', title:'Tachov – cité royale aux remparts médiévaux et au manège de Světce | Europe Explorer',
@@ -57,7 +57,7 @@ const LANGS = {
     factLabel:'Le saviez-vous ?', fact:'Sur les 26 tours d’origine des remparts de Tachov, 21 sont encore visibles, au moins sous forme de vestiges. La construction des fortifications a commencé vers 1300.',
     support:'Explorez sur la carte Europe Explorer le centre historique, les remparts, le château et le chemin vers le manège de Světce.',
     cta:'Explorer Tachov sur la carte', back:'Retour à Europe Explorer',
-    imageAlt:'La cour du château de Tachov, monument historique du centre-ville'
+    imageAlt:'La place de la République à Tachov avec l’église de l’Assomption de la Vierge'
   },
   it: {
     locale:'it_IT', title:'Tachov – città reale con mura medievali e maneggio di Světce | Europe Explorer',
@@ -68,7 +68,7 @@ const LANGS = {
     factLabel:'Lo sapevi?', fact:'Delle 26 torri originarie delle mura di Tachov, 21 sono ancora conservate, almeno in parte. La costruzione delle fortificazioni iniziò intorno al 1300.',
     support:'Esplora sulla mappa di Europe Explorer il centro storico, le mura, il castello e il percorso verso il maneggio di Světce.',
     cta:'Esplora Tachov sulla mappa', back:'Torna a Europe Explorer',
-    imageAlt:'Il cortile del castello di Tachov, monumento storico nel centro cittadino'
+    imageAlt:'Piazza della Repubblica a Tachov con la chiesa dell’Assunzione della Vergine Maria'
   },
   nl: {
     locale:'nl_NL', title:'Tachov – koningsstad met middeleeuwse stadsmuren en de manege van Světce | Europe Explorer',
@@ -79,13 +79,13 @@ const LANGS = {
     factLabel:'Wist je dat?', fact:'Van de oorspronkelijke 26 verdedigingstorens zijn er in Tachov 21 bewaard gebleven, ten minste als fragment. De bouw van de stadsmuren begon rond 1300.',
     support:'Ontdek op de Europe Explorer-kaart het historische centrum, de stadsmuren, het kasteel en de route naar de manege in Světce.',
     cta:'Ontdek Tachov op de kaart', back:'Terug naar Europe Explorer',
-    imageAlt:'De binnenplaats van kasteel Tachov, een historisch monument in het stadscentrum'
+    imageAlt:'Het Plein van de Republiek in Tachov met de Maria-Tenhemelopnemingkerk'
   }
 }
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Tachov_Castle_2024.jpg/960px-Tachov_Castle_2024.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Tachov_Castle_2024.jpg',
-  author: 'YjM',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Impression_from_Tachov_%284%29.jpg/960px-Impression_from_Tachov_%284%29.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Impression_from_Tachov_(4).jpg',
+  author: 'MOs810',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
@@ -126,7 +126,7 @@ export async function onRequestGet({ params }) {
 </head>
 <body><div class="shell"><header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
 <main><section class="hero"><div class="eyebrow">${westBohemiaBreadcrumb(lang,'cz-tachov')}</div><div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Tachov</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
-<figure><img class="hero-photo" src="${PHOTO.src}" width="960" height="540" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></section>
+<figure><img class="hero-photo" src="${PHOTO.src}" width="960" height="720" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.kicker)}</h2><p>${escapeHtml(t.hook)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 ${westBohemiaRelated(lang,'cz-tachov')}</main><footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/">${escapeHtml(t.back)} ↗</a></footer></div></body></html>`
   return new Response(html,{headers:{'content-type':'text/html; charset=utf-8','cache-control':'public, max-age=300, s-maxage=1800','x-content-type-options':'nosniff'}})
