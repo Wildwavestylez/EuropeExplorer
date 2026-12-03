@@ -5,11 +5,11 @@ const SLUG = '/places/czechia/usti-nad-labem'
 const CENTER = { lat: '50.66016', lon: '14.04105', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/%C3%9Ast%C3%AD_nad_Labem%2C_St%C5%99ekovsk%C3%BD_hrad.jpg/1280px-%C3%9Ast%C3%AD_nad_Labem%2C_St%C5%99ekovsk%C3%BD_hrad.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:%C3%9Ast%C3%AD_nad_Labem,_St%C5%99ekovsk%C3%BD_hrad.jpg',
-  author: 'Aktron',
-  license: 'CC BY 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by/4.0/'
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/%C3%9Ast%C3%AD_nad_Labem%2C_d%C4%9Bkansk%C3%BD_kostel_Panny_Marie_a_sv._Vojt%C4%9Bcha.JPG/1280px-%C3%9Ast%C3%AD_nad_Labem%2C_d%C4%9Bkansk%C3%BD_kostel_Panny_Marie_a_sv._Vojt%C4%9Bcha.JPG',
+  filePage: 'https://commons.wikimedia.org/wiki/File:%C3%9Ast%C3%AD_nad_Labem,_d%C4%9Bkansk%C3%BD_kostel_Panny_Marie_a_sv._Vojt%C4%9Bcha.JPG',
+  author: 'Dobroš',
+  license: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
 const REGION = {
   cs: 'Severní Čechy', de: 'Nordböhmen', en: 'Northern Bohemia',
@@ -34,7 +34,7 @@ const LANGS = {
     story: 'První písemná zmínka o Ústí nad Labem pochází z let 1056–1057. Už na počátku roku 1249 se město objevuje jako královské a jeho poloha na Labi mu dávala význam jako obchodnímu i dopravnímu bodu mezi Čechami a Saskem. Nad pravým břehem řeky vznikl na počátku 14. století hrad Střekov, který měl střežit zdejší obchodní cestu. Jeho romantická silueta později přitahovala malíře i hudebníky – mezi obdivovateli byl také Richard Wagner. V druhé polovině 19. století se Ústí proměnilo v jedno z nejvýznamnějších průmyslových a obchodních center Čech. Řeka přitom zůstala jeho hlavní osou: pod hradem vyrostlo v letech 1923–1936 Masarykovo zdymadlo s plavební komorou a elektrárnou. Dnešní město tak vedle historických památek ukazuje i technické stavby a vrstvy průmyslové minulosti, které vysvětlují jeho osobitý charakter.',
     factLabel: 'Věděli jste?',
     fact: 'Věž kostela Nanebevzetí Panny Marie se po náletu v dubnu 1945 vychýlila od svislé osy o přibližně 2,09 metru.',
-    imageAlt: 'Hrad Střekov na skalním ostrohu vysoko nad řekou Labem v Ústí nad Labem',
+    imageAlt: 'Gotický děkanský kostel Panny Marie a sv. Vojtěcha v Ústí nad Labem, pohled od severozápadu',
     back: 'Zpět na Europe Explorer'
   },
   de: {
@@ -49,7 +49,7 @@ const LANGS = {
     story: 'Die erste schriftliche Erwähnung von Ústí nad Labem stammt aus den Jahren 1056–1057. Bereits Anfang 1249 wird der Ort als Königsstadt bezeichnet. Seine Lage an der Elbe machte ihn zu einem wichtigen Handels- und Verkehrspunkt zwischen Böhmen und Sachsen. Zu Beginn des 14. Jahrhunderts entstand oberhalb des rechten Elbufers die Burg Střekov, die den Handelsweg sichern sollte. Ihre romantische Silhouette zog später Maler und Musiker an; zu ihren Bewunderern gehörte auch Richard Wagner. In der zweiten Hälfte des 19. Jahrhunderts entwickelte sich Ústí zu einem der bedeutendsten Industrie- und Handelszentren Böhmens. Der Fluss blieb dabei die Lebensader der Stadt: Unterhalb der Burg entstand zwischen 1923 und 1936 das Masaryk-Stauwehr mit Schleuse und Kraftwerk. Heute stehen historische Bauwerke neben technischen Zeugnissen und Spuren der Industriegeschichte – gemeinsam erklären sie den besonderen Charakter der Stadt.',
     factLabel: 'Wussten Sie schon?',
     fact: 'Der Turm der Mariä-Himmelfahrt-Kirche wurde beim Luftangriff im April 1945 beschädigt und ist heute an seiner Spitze etwa 2,09 Meter aus dem Lot.',
-    imageAlt: 'Burg Střekov auf einem Felsvorsprung hoch über der Elbe in Ústí nad Labem',
+    imageAlt: 'Gotische Dekanatskirche der Jungfrau Maria und des heiligen Adalbert in Ústí nad Labem, Ansicht von Nordwesten',
     back: 'Zurück zu Europe Explorer'
   },
   en: {
@@ -64,7 +64,7 @@ const LANGS = {
     story: 'The first written record of Ústí nad Labem dates from 1056–1057. By early 1249 it was already described as a royal town, and its position on the Elbe made it an important point on trade and transport routes between Bohemia and Saxony. Střekov Castle was built above the river’s right bank in the early fourteenth century to guard this route. Its romantic silhouette later attracted painters and musicians, including Richard Wagner. During the second half of the nineteenth century, Ústí became one of Bohemia’s major industrial and commercial centres. The river remained central to its development: between 1923 and 1936, the Masaryk lock and weir complex, complete with a navigation lock and power station, was built below the castle. The city today brings historic landmarks together with engineering works and traces of its industrial past, all of which help explain its distinctive character.',
     factLabel: 'Did you know?',
     fact: 'The tower of the Church of the Assumption was damaged in the April 1945 air raid and now leans by about 2.09 metres at its top.',
-    imageAlt: 'Střekov Castle on a rocky outcrop high above the Elbe River in Ústí nad Labem',
+    imageAlt: 'Gothic deanery Church of the Virgin Mary and Saint Adalbert in Ústí nad Labem, viewed from the northwest',
     back: 'Back to Europe Explorer'
   },
   es: {
@@ -79,7 +79,7 @@ const LANGS = {
     story: 'La primera mención escrita de Ústí nad Labem data de 1056–1057. A comienzos de 1249 ya aparece como ciudad real, y su posición junto al Elba la convirtió en un punto importante para el comercio y el transporte entre Bohemia y Sajonia. A principios del siglo XIV se construyó el castillo de Střekov sobre la margen derecha del río para proteger esta ruta comercial. Su silueta romántica atrajo más tarde a pintores y músicos, entre ellos Richard Wagner. Durante la segunda mitad del siglo XIX, Ústí se convirtió en uno de los principales centros industriales y comerciales de Bohemia. El río siguió siendo el eje de su desarrollo: entre 1923 y 1936 se construyó bajo el castillo el complejo de la presa de Masaryk, con esclusa de navegación y central eléctrica. Hoy conviven en la ciudad monumentos históricos, obras de ingeniería y huellas de su pasado industrial, que juntas explican su carácter singular.',
     factLabel: '¿Sabías que…?',
     fact: 'La torre de la iglesia de la Asunción sufrió daños durante el bombardeo de abril de 1945 y hoy se desvía unos 2,09 metros de la vertical en su extremo superior.',
-    imageAlt: 'El castillo de Střekov sobre un espolón rocoso por encima del río Elba en Ústí nad Labem',
+    imageAlt: 'Iglesia gótica decanal de la Virgen María y san Adalberto en Ústí nad Labem, vista desde el noroeste',
     back: 'Volver a Europe Explorer'
   },
   fr: {
@@ -94,7 +94,7 @@ const LANGS = {
     story: 'La première mention écrite d’Ústí nad Labem remonte à 1056–1057. Au début de 1249, la ville est déjà mentionnée comme ville royale. Sa position sur l’Elbe en faisait un point important des échanges et des transports entre la Bohême et la Saxe. Au début du XIVe siècle, le château de Střekov fut construit au-dessus de la rive droite afin de protéger cette route commerciale. Sa silhouette romantique attira ensuite des peintres et des musiciens, dont Richard Wagner. Dans la seconde moitié du XIXe siècle, Ústí devint l’un des principaux centres industriels et commerciaux de Bohême. Le fleuve resta au cœur de son développement : entre 1923 et 1936, le complexe du barrage Masaryk, doté d’une écluse et d’une centrale électrique, fut construit au pied du château. Aujourd’hui, monuments historiques, ouvrages techniques et traces du passé industriel coexistent et donnent à la ville son identité particulière.',
     factLabel: 'Le saviez-vous ?',
     fact: 'La tour de l’église de l’Assomption a été endommagée lors du bombardement d’avril 1945 et son sommet est aujourd’hui décalé d’environ 2,09 mètres par rapport à la verticale.',
-    imageAlt: 'Le château de Střekov sur un éperon rocheux au-dessus de l’Elbe à Ústí nad Labem',
+    imageAlt: 'Église gothique décanale de la Vierge Marie et de saint Adalbert à Ústí nad Labem, vue du nord-ouest',
     back: 'Retour à Europe Explorer'
   },
   it: {
@@ -109,7 +109,7 @@ const LANGS = {
     story: 'La prima menzione scritta di Ústí nad Labem risale al 1056–1057. All’inizio del 1249 la località era già indicata come città reale e la sua posizione sull’Elba la rendeva un importante punto commerciale e di trasporto tra Boemia e Sassonia. All’inizio del XIV secolo, sopra la riva destra del fiume fu costruito il castello di Střekov per proteggere questa rotta. La sua sagoma romantica attirò in seguito pittori e musicisti, tra cui Richard Wagner. Nella seconda metà dell’Ottocento Ústí divenne uno dei principali centri industriali e commerciali della Boemia. Il fiume rimase al centro del suo sviluppo: tra il 1923 e il 1936, ai piedi del castello fu realizzato il complesso della diga Masaryk, con conca di navigazione e centrale elettrica. Oggi la città unisce monumenti storici, opere ingegneristiche e tracce del passato industriale, elementi che ne definiscono il carattere.',
     factLabel: 'Lo sapevi?',
     fact: 'La torre della chiesa dell’Assunzione fu danneggiata nel bombardamento dell’aprile 1945 e oggi la sua sommità è fuori asse di circa 2,09 metri.',
-    imageAlt: 'Il castello di Střekov su uno sperone roccioso sopra il fiume Elba a Ústí nad Labem',
+    imageAlt: 'Chiesa gotica decanale della Vergine Maria e di sant’Adalberto a Ústí nad Labem, vista da nord-ovest',
     back: 'Torna a Europe Explorer'
   },
   nl: {
@@ -124,7 +124,7 @@ const LANGS = {
     story: 'De eerste schriftelijke vermelding van Ústí nad Labem dateert uit 1056–1057. Begin 1249 wordt de plaats al als koningsstad genoemd. Door de ligging aan de Elbe was zij een belangrijk handels- en vervoersknooppunt tussen Bohemen en Saksen. Begin veertiende eeuw werd boven de rechteroever kasteel Střekov gebouwd om deze handelsroute te bewaken. De romantische contouren trokken later schilders en musici aan, onder wie Richard Wagner. In de tweede helft van de negentiende eeuw groeide Ústí uit tot een van de belangrijkste industriële en commerciële centra van Bohemen. De rivier bleef de levensader: tussen 1923 en 1936 werd onder het kasteel het Masaryk-stuwcomplex met schutsluis en elektriciteitscentrale gebouwd. Tegenwoordig staan historische monumenten naast technische bouwwerken en sporen van het industriële verleden. Samen geven ze de stad haar eigen karakter.',
     factLabel: 'Wist je dat?',
     fact: 'De toren van de Maria-Hemelvaartkerk raakte beschadigd bij het bombardement van april 1945 en wijkt aan de top tegenwoordig ongeveer 2,09 meter uit het lood.',
-    imageAlt: 'Kasteel Střekov op een rotsuitloper hoog boven de Elbe in Ústí nad Labem',
+    imageAlt: 'Gotische dekenale kerk van de Maagd Maria en Sint-Adalbert in Ústí nad Labem, gezien vanuit het noordwesten',
     back: 'Terug naar Europe Explorer'
   }
 }
@@ -185,7 +185,7 @@ export async function onRequestGet({ params }) {
 <main>
 <section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span>${regionIsLinkable ? '<a href="/' + lang + region.route + '">' + escapeHtml(REGION[lang]) + '</a><span aria-hidden="true">›</span>' : ''}<span aria-current="page">Ústí nad Labem</span></nav>
 <div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Ústí nad Labem</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="854" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="1707" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 </main>
