@@ -5,11 +5,11 @@ const SLUG = '/places/czechia/chomutov'
 const CENTER = { lat: '50.46083', lon: '13.41722', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Chomutov%2C_radnice_-_b%C3%BDv._komenda_%C5%98%C3%A1du_n%C4%9Bmeck%C3%BDch_ryt%C3%AD%C5%99%C5%AF%2C_s_kostelem_sv._Kate%C5%99iny_Dm441155-885_IMG_2719_2022-08-02_07.51.jpg/1280px-Chomutov%2C_radnice_-_b%C3%BDv._komenda_%C5%98%C3%A1du_n%C4%9Bmeck%C3%BDch_ryt%C3%AD%C5%99%C5%AF%2C_s_kostelem_sv._Kate%C5%99iny_Dm441155-885_IMG_2719_2022-08-02_07.51.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Chomutov,_radnice_-_b%C3%BDv._komenda_%C5%98%C3%A1du_n%C4%9Bmeck%C3%BDch_ryt%C3%AD%C5%99%C5%AF,_s_kostelem_sv._Kate%C5%99iny_Dm441155-885_IMG_2719_2022-08-02_07.51.jpg',
-  author: 'Michielverbeek',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Chomutov_M%C4%9Bstsk%C3%A1_V%C4%9B%C5%BE_-_panoramio.jpg/1280px-Chomutov_M%C4%9Bstsk%C3%A1_V%C4%9B%C5%BE_-_panoramio.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Chomutov_M%C4%9Bstsk%C3%A1_V%C4%9B%C5%BE_-_panoramio.jpg',
+  author: 'samsonet dodo',
+  license: 'CC BY 3.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by/3.0/'
 }
 const REGION = {
   cs: 'Severní Čechy', de: 'Nordböhmen', en: 'Northern Bohemia',
@@ -33,7 +33,7 @@ const LANGS = {
     "story": "První písemná zpráva o Chomutově pochází z roku 1252. Tehdy Bedřich z Chomutova daroval městečko řádu německých rytířů, který zde vybudoval opevněnou komendu a kostel svaté Kateřiny. Ten patří k nejstarším stavebním památkám města a jeho počátky se kladou přibližně k roku 1260. Areál později prošel proměnou v šlechtické sídlo a po vykoupení města z poddanství roku 1605 se Chomutov stal svobodným královským městem. Zámek byl následně přestavěn na radnici, která dodnes tvoří jeden z nejvýraznějších historických celků náměstí 1. máje. Jižní část centra připomíná další kapitolu zdejších dějin – rozsáhlý jezuitský areál s kostelem svatého Ignáce. Ve druhé polovině 19. století přinesla těžba uhlí, železářství a železnice rychlý průmyslový rozvoj. Chomutov má ale i nečekaně klidnou tvář: Kamencové jezero vzniklo kolem roku 1809 zatopením starého kamencového dolu. Jeho voda s obsahem kamence a plocha téměř šestnácti hektarů z něj udělaly mimořádný přírodní a rekreační fenomén Krušnohoří.",
     "factLabel": "Věděli jste?",
     "fact": "Kamencové jezero vzniklo přibližně v roce 1809 zatopením starého kamencového dolu a jeho vodní plocha má téměř 16 hektarů.",
-    "imageAlt": "Historická radnice, bývalá komenda řádu německých rytířů, s gotickým kostelem svaté Kateřiny na náměstí 1. máje v Chomutově",
+    "imageAlt": "Městská věž a historické náměstí v Chomutově, pohled na panorama centra",
     "back": "Zpět na Česko"
   },
   "de": {
@@ -48,7 +48,7 @@ const LANGS = {
     "story": "Die erste schriftliche Nachricht über Komotau stammt aus dem Jahr 1252. Damals schenkte Friedrich von Chomutov den Ort dem Deutschen Orden, der hier eine befestigte Kommende und die Katharinenkirche errichtete. Die Kirche gehört zu den ältesten Baudenkmälern der Stadt; ihre Anfänge werden ungefähr auf das Jahr 1260 datiert. Später wurde der Komplex zum Adelssitz umgestaltet. Nachdem sich die Stadt 1605 aus der Grundherrschaft freigekauft hatte, wurde Komotau zur freien königlichen Stadt. Das Schloss wurde anschließend zum Rathaus umgebaut und prägt bis heute das historische Ensemble am Platz des 1. Mai. Im südlichen Teil der Altstadt erzählt die weitläufige Jesuitenanlage mit der Ignatiuskirche von einer weiteren Epoche der Stadtgeschichte. In der zweiten Hälfte des 19. Jahrhunderts sorgten Kohlebergbau, Eisenindustrie und Eisenbahn für einen raschen wirtschaftlichen Aufschwung. Komotau besitzt jedoch auch eine überraschend ruhige Seite: Der Alaunsee entstand um 1809 durch die Flutung eines alten Alaunbergwerks. Sein alaunhaltiges Wasser und eine Wasserfläche von fast sechzehn Hektar machen ihn zu einer ungewöhnlichen Natur- und Freizeitlandschaft am Erzgebirge.",
     "factLabel": "Wussten Sie schon?",
     "fact": "Der Alaunsee entstand um 1809 durch die Flutung eines alten Alaunbergwerks und umfasst eine Wasserfläche von knapp 16 Hektar.",
-    "imageAlt": "Historisches Rathaus, ehemalige Kommende des Deutschen Ordens, mit der gotischen Katharinenkirche am Platz des 1. Mai in Komotau",
+    "imageAlt": "Stadtturm und historischer Platz im Zentrum von Komotau",
     "back": "Zurück nach Tschechien"
   },
   "en": {
@@ -63,7 +63,7 @@ const LANGS = {
     "story": "The first written record of Chomutov dates from 1252, when Frederick of Chomutov granted the settlement to the Teutonic Order. The order established a fortified commandery here, together with the Church of St Catherine. The church is among the town’s oldest architectural monuments, with origins dating to around 1260. The complex later became an aristocratic residence. After the town bought its freedom from manorial rule in 1605, Chomutov became a free royal town; the former castle was subsequently converted into the town hall, which remains a defining part of the ensemble around 1 May Square. The extensive Jesuit complex and the Church of St Ignatius mark another important chapter in the southern part of the historic centre. Coal mining, ironmaking and the railway brought rapid industrial growth in the second half of the nineteenth century. Yet Chomutov also has a surprisingly tranquil side. Alum Lake was formed around 1809 when an abandoned alum mine flooded. Its alum-rich water and a surface area of almost sixteen hectares have made it an unusual natural and recreational landmark at the edge of the Ore Mountains.",
     "factLabel": "Did you know?",
     "fact": "Alum Lake formed around 1809 when an old alum mine flooded; its water surface covers almost 16 hectares.",
-    "imageAlt": "Historic town hall, formerly a Teutonic Order commandery, beside the Gothic Church of St Catherine in Chomutov’s 1 May Square",
+    "imageAlt": "Town tower and historic square in the centre of Chomutov",
     "back": "Back to Czechia"
   },
   "es": {
@@ -78,7 +78,7 @@ const LANGS = {
     "story": "La primera referencia escrita a Chomutov data de 1252, cuando Federico de Chomutov donó el asentamiento a la Orden Teutónica. La orden estableció aquí una encomienda fortificada junto con la iglesia de Santa Catalina. Esta iglesia se cuenta entre los monumentos arquitectónicos más antiguos de la ciudad y sus orígenes se sitúan alrededor de 1260. Más tarde, el conjunto se transformó en residencia señorial. En 1605, tras comprar su libertad del dominio señorial, Chomutov se convirtió en ciudad real libre; el antiguo castillo fue transformado posteriormente en ayuntamiento y sigue siendo una pieza esencial del conjunto de la plaza del 1 de Mayo. En la parte sur del centro histórico, el amplio complejo jesuita y la iglesia de San Ignacio recuerdan otra etapa importante. La minería del carbón, la siderurgia y el ferrocarril impulsaron un rápido crecimiento industrial durante la segunda mitad del siglo XIX. Pero Chomutov también tiene un lado sorprendentemente tranquilo: el lago de alumbre se formó hacia 1809 al inundarse una antigua mina. Sus aguas con contenido de alumbre y una superficie de casi dieciséis hectáreas lo convierten en un paisaje natural y recreativo singular al pie de los Montes Metálicos.",
     "factLabel": "¿Sabías que…?",
     "fact": "El lago de alumbre se formó hacia 1809 al inundarse una antigua mina y ocupa una superficie de agua de casi 16 hectáreas.",
-    "imageAlt": "Ayuntamiento histórico, antigua encomienda de la Orden Teutónica, junto a la iglesia gótica de Santa Catalina en Chomutov",
+    "imageAlt": "Torre municipal y plaza histórica en el centro de Chomutov",
     "back": "Volver a Chequia"
   },
   "fr": {
@@ -93,7 +93,7 @@ const LANGS = {
     "story": "La première mention écrite de Chomutov remonte à 1252, lorsque Frédéric de Chomutov fit don du bourg à l’Ordre teutonique. Celui-ci y établit une commanderie fortifiée ainsi que l’église Sainte-Catherine. Cette église compte parmi les plus anciens monuments de la ville et ses origines sont situées vers 1260. L’ensemble fut ensuite transformé en résidence seigneuriale. En 1605, après avoir racheté sa liberté de la tutelle seigneuriale, Chomutov devint une ville royale libre ; l’ancien château fut par la suite transformé en hôtel de ville, qui demeure un élément majeur de la place du 1er Mai. Au sud du centre historique, le vaste ensemble jésuite et l’église Saint-Ignace témoignent d’une autre période importante. L’exploitation du charbon, la sidérurgie et le chemin de fer entraînèrent un développement industriel rapide dans la seconde moitié du XIXe siècle. Chomutov possède pourtant un visage étonnamment paisible : le lac d’alun s’est formé vers 1809 à la suite de l’inondation d’une ancienne mine. Son eau contenant de l’alun et sa superficie de près de seize hectares en font un site naturel et de loisirs singulier au pied des monts Métallifères.",
     "factLabel": "Le saviez-vous ?",
     "fact": "Le lac d’alun s’est formé vers 1809 après l’inondation d’une ancienne mine et couvre près de 16 hectares.",
-    "imageAlt": "Hôtel de ville historique, ancienne commanderie de l’Ordre teutonique, avec l’église gothique Sainte-Catherine à Chomutov",
+    "imageAlt": "Tour municipale et place historique au centre de Chomutov",
     "back": "Retour en Tchéquie"
   },
   "it": {
@@ -108,7 +108,7 @@ const LANGS = {
     "story": "La prima testimonianza scritta di Chomutov risale al 1252, quando Federico di Chomutov donò l’insediamento all’Ordine Teutonico. L’ordine vi fondò una commenda fortificata insieme alla chiesa di Santa Caterina. La chiesa è tra i monumenti architettonici più antichi della città e le sue origini vengono collocate intorno al 1260. In seguito il complesso fu trasformato in residenza signorile. Nel 1605, dopo aver riscattato la propria libertà dal dominio feudale, Chomutov divenne città regia libera; l’antico castello fu poi trasformato in municipio e ancora oggi caratterizza l’insieme di piazza 1° Maggio. Nella parte meridionale del centro storico, il vasto complesso gesuitico e la chiesa di Sant’Ignazio raccontano un altro capitolo importante. L’estrazione del carbone, la siderurgia e la ferrovia favorirono una rapida crescita industriale nella seconda metà dell’Ottocento. Chomutov ha però anche un volto sorprendentemente tranquillo: il lago di allume si formò intorno al 1809 quando una vecchia miniera venne allagata. Le sue acque contenenti allume e la superficie di quasi sedici ettari ne fanno un luogo naturale e ricreativo insolito ai piedi dei Monti Metalliferi.",
     "factLabel": "Lo sapevi?",
     "fact": "Il lago di allume si formò intorno al 1809 dopo l’allagamento di una vecchia miniera e ha una superficie di quasi 16 ettari.",
-    "imageAlt": "Municipio storico, un tempo commenda dell’Ordine Teutonico, con la chiesa gotica di Santa Caterina a Chomutov",
+    "imageAlt": "Torre civica e piazza storica nel centro di Chomutov",
     "back": "Torna in Cechia"
   },
   "nl": {
@@ -123,7 +123,7 @@ const LANGS = {
     "story": "De eerste schriftelijke vermelding van Chomutov dateert uit 1252. In dat jaar schonk Frederik van Chomutov de plaats aan de Duitse Orde, die hier een versterkte commanderij en de Sint-Catharinakerk bouwde. De kerk behoort tot de oudste architectonische monumenten van de stad; haar oorsprong wordt rond 1260 geplaatst. Later werd het complex omgevormd tot een adellijke residentie. Nadat de stad zich in 1605 had vrijgekocht van het heerlijke gezag, werd Chomutov een vrije koninklijke stad. Het voormalige kasteel werd vervolgens verbouwd tot stadhuis en vormt nog steeds een belangrijk onderdeel van het historische ensemble rond het 1 Mei-plein. In het zuidelijke deel van de oude stad herinneren het omvangrijke jezuïetencomplex en de Sint-Ignatiuskerk aan een andere belangrijke periode. Kolenwinning, ijzerindustrie en spoorwegen brachten in de tweede helft van de negentiende eeuw een snelle industriële groei. Toch heeft Chomutov ook een verrassend rustige kant: het Aluinmeer ontstond rond 1809 toen een oude alu mijn onder water liep. Het aluinrijke water en een oppervlakte van bijna zestien hectare maken het tot een bijzonder natuur- en recreatiegebied aan de voet van het Ertsgebergte.",
     "factLabel": "Wist je dat?",
     "fact": "Het Aluinmeer ontstond rond 1809 toen een oude alu mijn volliep; het wateroppervlak is bijna 16 hectare groot.",
-    "imageAlt": "Historisch stadhuis, voormalige commanderij van de Duitse Orde, met de gotische Sint-Catharinakerk in Chomutov",
+    "imageAlt": "Stadstoren en historisch plein in het centrum van Chomutov",
     "back": "Terug naar Tsjechië"
   }
 }
@@ -184,7 +184,7 @@ export async function onRequestGet({ params }) {
 <main>
 <section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span>${regionIsLinkable ? '<a href="/' + lang + region.route + '">' + escapeHtml(REGION[lang]) + '</a><span aria-hidden="true">›</span>' : ''}<span aria-current="page">Chomutov</span></nav>
 <div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Chomutov</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="819" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="960" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 </main>
