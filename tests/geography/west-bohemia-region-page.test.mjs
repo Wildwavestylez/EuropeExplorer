@@ -21,8 +21,8 @@ test('West Bohemia regional page keeps all seven localized variants and existing
     assert.ok(page.includes(route), 'missing West Bohemia destination card ' + route)
     assert.equal(page.split(route).length - 1, 7, route + ' must appear in all seven locales')
   }
-  assert.match(page, /const SLUG = '\\/places\\/czechia\\/west-bohemia'/)
-  assert.match(page, /const SUPPORTED = \\['cs', 'de', 'en', 'es', 'fr', 'it', 'nl'\\]/)
+  assert.ok(page.includes("const SLUG = '/places/czechia/west-bohemia'"))
+  assert.ok(page.includes("const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']"))
 })
 
 test('West Bohemia destination cards use the compact responsive regional layout', () => {
