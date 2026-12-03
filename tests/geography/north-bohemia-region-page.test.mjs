@@ -39,6 +39,7 @@ test('Northern Bohemia page has seven localized variants, metadata and the regio
     assert.ok(html.includes(lang === 'de' ? 'Kaaden' : 'Kadaň'), lang + ': localized Kadaň card')
     assert.ok(html.includes(lang === 'de' ? 'Saaz' : 'Žatec'), lang + ': localized Žatec card')
     assert.ok(html.includes(lang === 'de' ? 'Laun' : 'Louny'), lang + ': localized Louny card')
+    assert.ok(html.includes(lang === 'de' ? 'Reichenberg' : 'Liberec'), lang + ': localized Liberec card')
   }
 })
 
