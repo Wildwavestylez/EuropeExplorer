@@ -108,3 +108,14 @@ test("all seven localized Rakovník routes are present in the sitemap", () => {
     assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/czechia/rakovnik"));
   }
 });
+
+test("Příbram and Benešov are separate localized Central Bohemia destination cards", () => {
+  for (const route of ["/places/czechia/pribram", "/places/czechia/benesov"]) {
+    assert.ok(page.includes(route), "missing regional destination card " + route);
+    assert.ok(destinations.destinations.some(item => item.route === route), "route is not registered: " + route);
+    assert.equal(page.split(route).length - 1, 7, "destination card must appear in all seven locales");
+  }
+  for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
+    assert.match(page, new RegExp(locale + ": \\{[\\s\\S]*?Benešov"));
+  }
+});
