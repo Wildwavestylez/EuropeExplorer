@@ -1,5 +1,5 @@
 {
-  "registry_version": 27,
+  "registry_version": 28,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -2862,6 +2862,48 @@
       ],
       "editorial_notes": "Pohraniční město v údolí Mandavy; textilní průmysl, liturgická premiéra Beethovenovy Missy solemnis v kostele sv. Petra a Pavla roku 1830, starokatolické biskupství od roku 1872 a výletní restaurace s rozhlednou Hrádek z roku 1904. Reprezentativní bod je u kostela sv. Petra a Pavla na náměstí E. Beneše.",
       "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-hradec-kralove",
+      "name": "Hradec Králové",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/hradec-kralove",
+      "source_file": "functions/[lang]/places/czechia/hradec-kralove.js",
+      "coordinates": {
+        "lat": 50.2095,
+        "lon": 15.8323
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hradec Králové",
+        "de": "Königgrätz",
+        "en": "Hradec Králové",
+        "es": "Hradec Králové",
+        "fr": "Hradec Králové",
+        "it": "Hradec Králové",
+        "nl": "Hradec Králové"
+      },
+      "aliases": [
+        "Königgrätz",
+        "Kralove Hradec"
+      ],
+      "editorial_notes": "Historické královské věnné město na soutoku Labe a Orlice; katedrála sv. Ducha, Bílá věž a urbanistický rozvoj 20. století spojený s Janem Kotěrou a Josefem Gočárem. Reprezentativní bod je historické centrum u Velkého náměstí.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
