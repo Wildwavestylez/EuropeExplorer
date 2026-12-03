@@ -26,7 +26,8 @@ const LANGS = {
       ['Mariánské Lázně', 'Parky, minerální prameny a elegantní lázeňské domy.', '/places/czechia/marianske-lazne'],
       ['Cheb', 'Výrazné středověké náměstí a příběhy česko-německého pohraničí.', '/places/czechia/cheb'],
       ['Domažlice', 'Chodský hrad, šikmá věž a živá tradice Chodska.', '/places/czechia/domazlice'],
-      ['Klatovy', 'Černá věž, jezuitské katakomby a příběh slavné lékárny.', '/places/czechia/klatovy']
+      ['Klatovy', 'Černá věž, jezuitské katakomby a příběh slavné lékárny.', '/places/czechia/klatovy'],
+      ['Přeštice', 'Monumentální barokní chrám Nanebevzetí Panny Marie.', '/places/czechia/prestice']
     ]
   },
   de: {
@@ -48,7 +49,8 @@ const LANGS = {
       ['Marienbad', 'Parkanlagen, Mineralquellen und prachtvolle Kurhäuser.', '/places/czechia/marianske-lazne'],
       ['Eger', 'Ein eindrucksvoller mittelalterlicher Marktplatz und Grenzgeschichte.', '/places/czechia/cheb'],
       ['Taus', 'Chodenburg, schiefer Kirchturm und lebendige Chodenkultur.', '/places/czechia/domazlice'],
-      ['Klattau', 'Schwarzer Turm, Jesuitenkatakomben und die Geschichte einer berühmten Apotheke.', '/places/czechia/klatovy']
+      ['Klattau', 'Schwarzer Turm, Jesuitenkatakomben und die Geschichte einer berühmten Apotheke.', '/places/czechia/klatovy'],
+      ['Přeštice', 'Monumentale Barockkirche Mariä Himmelfahrt.', '/places/czechia/prestice']
     ]
   },
   en: {
@@ -70,7 +72,8 @@ const LANGS = {
       ['Mariánské Lázně', 'Landscaped parks, mineral springs and elegant spa houses.', '/places/czechia/marianske-lazne'],
       ['Cheb', 'A remarkable medieval square and the layered history of the borderlands.', '/places/czechia/cheb'],
       ['Domažlice', 'Chod Castle, a leaning tower and the living culture of the Chod people.', '/places/czechia/domazlice'],
-      ['Klatovy', 'The Black Tower, Jesuit catacombs and the story of a celebrated pharmacy.', '/places/czechia/klatovy']
+      ['Klatovy', 'The Black Tower, Jesuit catacombs and the story of a celebrated pharmacy.', '/places/czechia/klatovy'],
+      ['Přeštice', 'A monumental Baroque Church of the Assumption.', '/places/czechia/prestice']
     ]
   },
   es: {
@@ -92,7 +95,8 @@ const LANGS = {
       ['Mariánské Lázně', 'Parques, manantiales minerales y elegantes edificios termales.', '/places/czechia/marianske-lazne'],
       ['Cheb', 'Una plaza medieval excepcional y la historia de la frontera.', '/places/czechia/cheb'],
       ['Domažlice', 'El castillo Chodský, una torre inclinada y la cultura viva de los chod.', '/places/czechia/domazlice'],
-      ['Klatovy', 'La Torre Negra, las catacumbas jesuitas y la historia de una farmacia célebre.', '/places/czechia/klatovy']
+      ['Klatovy', 'La Torre Negra, las catacumbas jesuitas y la historia de una farmacia célebre.', '/places/czechia/klatovy'],
+      ['Přeštice', 'La monumental iglesia barroca de la Asunción.', '/places/czechia/prestice']
     ]
   },
   fr: {
@@ -114,7 +118,8 @@ const LANGS = {
       ['Mariánské Lázně', 'Parcs, sources minérales et élégants édifices thermaux.', '/places/czechia/marianske-lazne'],
       ['Cheb', 'Une remarquable place médiévale et l’histoire des frontières.', '/places/czechia/cheb'],
       ['Domažlice', 'Le château des Chod, une tour penchée et la culture vivante des Chod.', '/places/czechia/domazlice'],
-      ['Klatovy', 'La Tour noire, les catacombes jésuites et l’histoire d’une pharmacie célèbre.', '/places/czechia/klatovy']
+      ['Klatovy', 'La Tour noire, les catacombes jésuites et l’histoire d’une pharmacie célèbre.', '/places/czechia/klatovy'],
+      ['Přeštice', 'La monumentale église baroque de l’Assomption.', '/places/czechia/prestice']
     ]
   },
   it: {
@@ -136,7 +141,8 @@ const LANGS = {
       ['Mariánské Lázně', 'Parchi, sorgenti minerali ed eleganti edifici termali.', '/places/czechia/marianske-lazne'],
       ['Cheb', 'Una piazza medievale suggestiva e la storia della frontiera.', '/places/czechia/cheb'],
       ['Domažlice', 'Il castello dei Chod, una torre pendente e la cultura viva dei Chod.', '/places/czechia/domazlice'],
-      ['Klatovy', 'La Torre Nera, le catacombe dei gesuiti e la storia di una farmacia celebre.', '/places/czechia/klatovy']
+      ['Klatovy', 'La Torre Nera, le catacombe dei gesuiti e la storia di una farmacia celebre.', '/places/czechia/klatovy'],
+      ['Přeštice', 'La monumentale chiesa barocca dell’Assunzione.', '/places/czechia/prestice']
     ]
   },
   nl: {
@@ -158,7 +164,8 @@ const LANGS = {
       ['Mariánské Lázně', 'Parken, mineraalbronnen en statige kuurgebouwen.', '/places/czechia/marianske-lazne'],
       ['Cheb', 'Een bijzonder middeleeuws plein en de geschiedenis van het grensland.', '/places/czechia/cheb'],
       ['Domažlice', 'Het Chodenkasteel, een scheve toren en de levende Chodencultuur.', '/places/czechia/domazlice'],
-      ['Klatovy', 'De Zwarte Toren, jezuïetencatacomben en het verhaal van een beroemde apotheek.', '/places/czechia/klatovy']
+      ['Klatovy', 'De Zwarte Toren, jezuïetencatacomben en het verhaal van een beroemde apotheek.', '/places/czechia/klatovy'],
+      ['Přeštice', 'De monumentale barokke Maria-Hemelvaartkerk.', '/places/czechia/prestice']
     ]
   }
 }
