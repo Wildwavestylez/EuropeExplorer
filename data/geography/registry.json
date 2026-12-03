@@ -1,5 +1,5 @@
 {
-  "registry_version": 8,
+  "registry_version": 9,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -2063,6 +2063,47 @@
       ],
       "editorial_notes": "Historické královské město v okrese Rokycany. Reprezentativní bod je na náměstí Josefa Urbana u kostela Panny Marie Sněžné a Mariánského sloupu; městskou památkovou zónu doplňuje radnice s monumentálním obrazem Jana Rokycany od Alfonse Muchy.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-tachov",
+      "name": "Tachov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/tachov",
+      "source_file": "functions/[lang]/places/czechia/tachov.js",
+      "coordinates": {
+        "lat": 49.795,
+        "lon": 12.6335
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tachov",
+        "de": "Tachau",
+        "en": "Tachov",
+        "es": "Tachov",
+        "fr": "Tachov",
+        "it": "Tachov",
+        "nl": "Tachov"
+      },
+      "aliases": [
+        "Tachau"
+      ],
+      "editorial_notes": "Historické královské město v okrese Tachov. Reprezentativní bod je v historickém centru u gotického kostela Nanebevzetí Panny Marie; významnými motivy jsou dochované městské hradby a jízdárna ve Světcích.",
+      "created_from": "new_destination_landing_page"
     }
   ]
 }
