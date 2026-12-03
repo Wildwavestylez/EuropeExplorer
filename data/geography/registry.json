@@ -1,5 +1,5 @@
 {
-  "registry_version": 13,
+  "registry_version": 14,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -2272,6 +2272,48 @@
       ],
       "editorial_notes": "Historické královské město na Ohři s hradem, městským opevněním, Katovou uličkou a františkánským klášterem Čtrnácti svatých pomocníků.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-zatec",
+      "name": "Žatec",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zatec",
+      "source_file": "functions/[lang]/places/czechia/zatec.js",
+      "coordinates": {
+        "lat": 50.33004,
+        "lon": 13.54424
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Žatec",
+        "de": "Saaz",
+        "en": "Žatec",
+        "es": "Žatec",
+        "fr": "Žatec",
+        "it": "Žatec",
+        "nl": "Žatec"
+      },
+      "aliases": [
+        "Saaz",
+        "Zatec"
+      ],
+      "editorial_notes": "Královské město s první písemnou zmínkou z roku 1004; historické centrum a Pražské předměstí tvoří městskou část památky UNESCO Žatec a krajina žateckého chmele (zápis 2023). Klíčové téma je více než sedmisetletá tradice pěstování, zpracování a obchodu se žateckým chmelem.",
+      "created_from": "new_destination_page"
     }
   ]
 }
