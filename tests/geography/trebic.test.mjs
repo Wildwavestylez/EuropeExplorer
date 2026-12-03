@@ -59,7 +59,9 @@ test('Třebíč passes the shared SSR destination contract in all seven locales'
       slug: '/places/czechia/trebic',
       name: 'Třebíč',
       lat: '49.2149',
-      lon: '15.8817'
+      lon: '15.8817',
+      mapLat: '49.2172',
+      mapLon: '15.8789'
     })
     assert.deepEqual(failures, [], locale + ': ' + failures.join(', '))
     for (const alternate of locales) assert.ok(html.includes('hreflang="' + alternate + '"'), locale + ': missing ' + alternate)
