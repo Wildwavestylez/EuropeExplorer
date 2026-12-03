@@ -1688,6 +1688,48 @@
       ],
       "editorial_notes": "Historické královské věnné město na ostrohu nad soutokem Labe a Vltavy; raně středověké hradiště Pšovanů, kněžna Emma a její denáry, chrám sv. Petra a Pavla, zámek a staletá vinařská tradice.",
       "created_from": "new_central_bohemia_destination"
+    },
+    {
+      "id": "cz-kladno",
+      "name": "Kladno",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kladno",
+      "source_file": "functions/[lang]/places/czechia/kladno.js",
+      "coordinates": {
+        "lat": 50.14731,
+        "lon": 14.10345
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kladno",
+        "de": "Kladno",
+        "en": "Kladno",
+        "es": "Kladno",
+        "fr": "Kladno",
+        "it": "Kladno",
+        "nl": "Kladno"
+      },
+      "aliases": [
+        "Kladno",
+        "Kladen"
+      ],
+      "editorial_notes": "Středočeské město s barokním zámkem přestavěným podle K. I. Dientzenhofera, radnicí na náměstí Starosty Pavla a průmyslovým dědictvím spojeným s nálezem uhlí roku 1846, hutí Poldi a hornickým skanzenem Mayrau.",
+      "created_from": "new_central_bohemia_destination"
     }
   ]
 }
