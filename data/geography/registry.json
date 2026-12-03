@@ -1,5 +1,5 @@
 {
-  "registry_version": 9,
+  "registry_version": 10,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -2103,6 +2103,48 @@
         "Tachau"
       ],
       "editorial_notes": "Historické královské město v okrese Tachov. Reprezentativní bod je v historickém centru u gotického kostela Nanebevzetí Panny Marie; významnými motivy jsou dochované městské hradby a jízdárna ve Světcích.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-sokolov",
+      "name": "Sokolov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/sokolov",
+      "source_file": "functions/[lang]/places/czechia/sokolov.js",
+      "coordinates": {
+        "lat": 50.180583,
+        "lon": 12.639028
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sokolov",
+        "de": "Sokolov",
+        "en": "Sokolov",
+        "es": "Sokolov",
+        "fr": "Sokolov",
+        "it": "Sokolov",
+        "nl": "Sokolov"
+      },
+      "aliases": [
+        "Falknov nad Ohří",
+        "Falkenau an der Eger"
+      ],
+      "editorial_notes": "Historické město na soutoku Ohře a Svatavy. Reprezentativním bodem je Staré náměstí; hlavními motivy jsou klasicistní zámek s Muzeem Sokolov, městská kašna se sokolníkem a dědictví těžby hnědého uhlí.",
       "created_from": "new_destination_landing_page"
     }
   ]
