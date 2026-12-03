@@ -142,7 +142,7 @@ Fotografie musí návštěvníkovi pomoci poznat, čím je právě toto město j
 
 ### DELŠÍ EDITORIALNÍ PŘÍBĚH A AUTOMATICKÁ EVROPSKÁ SÍŤ DESTINACÍ
 
-- Po hero sekci a fotografii zařaď samostatný editorialní příběh přiměřeného rozsahu. Rozvíjej historii, kulturu, architekturu, geografii nebo osobitost místa; neopakuj pouze hero lead a nepřeháněj délku.
+- Po hero sekci a fotografii zařaď samostatný editorialní příběh o cílové délce **700–800 znaků včetně mezer v každém jazyce**. Jde o stručný příběh, nikoli dlouhý článek. Vyber jen několik nejsilnějších ověřených detailů a propojuj je do čtivého odstavce; neopakuj hero lead, nevypisuj katalog památek a text uměle nenatahuj. Pokud by přesný rozsah vedl k vatě nebo opakování, upřednostni přirozený kvalitní text, ale bezdůvodně nepřekračuj 800 znaků.
 - Pod příběhem se automaticky zobrazí společná sekce **„Pokračujte v objevování Evropy“**, lokalizovaná do všech sedmi jazyků. Nepřipravuj pro jednotlivé stránky vlastní ruční seznam sousedů.
 - Obsah sekce pochází výhradně z vygenerovaných dat `data/geography/relations-data.js` a z centrálního registru `data/geography/registry.json`. Stránka musí být v registru a její route musí odpovídat skutečné implementaci.
 - Každá stránka zobrazuje přesně osm nejbližších jiných způsobilých destinací z celé evropské sítě, pokud jich existuje alespoň osm; jinak zobrazí všechny dostupné. Neexistuje limit 250 km ani omezení státními či regionálními hranicemi.
