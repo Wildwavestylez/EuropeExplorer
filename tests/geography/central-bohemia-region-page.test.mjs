@@ -1,0 +1,40 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+
+const readJson = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
+const regions = readJson("../../data/geography/regions.json");
+const destinations = readJson("../../data/geography/registry.json");
+const page = readFileSync(new URL("../../functions/[lang]/places/czechia/central-bohemia.js", import.meta.url), "utf8");
+const region = regions.regions.find(item => item.id === "cz-central-bohemia");
+
+test("Central Bohemia is registered as a separate active administrative region", () => {
+  assert.ok(region);
+  assert.equal(region.type, "administrative");
+  assert.equal(region.record_status, "active");
+  assert.equal(region.publication_status, "source_implemented");
+  assert.deepEqual(region.destination_ids, ["cz-kutna-hora"]);
+  assert.ok(!region.destination_ids.some(id => id.startsWith("cz-prague-")));
+});
+
+test("Central Bohemia page has all seven localized variants and correct route", () => {
+  for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
+    assert.match(page, new RegExp("^\\s*" + locale + ": \\{", "m"), "missing locale " + locale);
+  }
+  assert.match(page, /const SLUG = '\/places\/czechia\/central-bohemia'/);
+  assert.match(page, /const SUPPORTED = \['cs', 'de', 'en', 'es', 'fr', 'it', 'nl'\]/);
+  assert.match(page, /class="map-support"/);
+  assert.match(page, /'@type': 'TouristDestination'/);
+  assert.match(page, /'@type': 'BreadcrumbList'/);
+});
+
+test("Central Bohemia links only to an existing destination guide", () => {
+  const linkedRoutes = [...page.matchAll(/\['Kutná Hora',[\s\S]*?'(\/places\/czechia\/[^']+)'\]/g)].map(match => match[1]);
+  assert.deepEqual(linkedRoutes, ["/places/czechia/kutna-hora"]);
+  assert.ok(destinations.destinations.some(item => item.id === "cz-kutna-hora" && item.route === linkedRoutes[0]));
+});
+
+test("Czechia country hub links to the Central Bohemia guide", () => {
+  const countryHub = readFileSync(new URL("../../functions/[lang]/places/czechia.js", import.meta.url), "utf8");
+  assert.match(countryHub, /regionCard\(t\.central, '\/' \+ lang \+ '\/places\/czechia\/central-bohemia'\)/);
+});
