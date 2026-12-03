@@ -26,7 +26,7 @@ const LANGS = {
       ['Křišťálové údolí', 'Sklářská a šperkařská tradice Liberecka a Jablonecka propojuje dílny, muzea, školy i současné tvůrce.']
     ],
     placesHeading: 'Města s průvodcem Europe Explorer',
-    placesIntro: "Průvodce městy a dalšími cíli v obou krajích postupně rozšiřujeme. Pokračovat můžete do Ústí nad Labem, Chomutova, Kadaně, Žatce, Loun, Litoměřic, Děčína i České Lípy.",
+    placesIntro: "Průvodce městy a dalšími cíli v obou krajích postupně rozšiřujeme. Pokračovat můžete do Ústí nad Labem, Chomutova, Kadaně, Žatce, Loun, Litoměřic, Děčína, České Lípy i Liberce.",
     cards: [['Ústí nad Labem', 'Město nad Labem pod výšinami Českého středohoří.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Historické město s komendou německých rytířů a Kamencovým jezerem.', '/places/czechia/chomutov'], ['Kadaň', 'Středověké královské město s hradem, hradbami a Katovou uličkou.', '/places/czechia/kadan'], ['Žatec', 'Královské město s chmelařskou tradicí a krajinou UNESCO.', '/places/czechia/zatec'], ['Louny', 'Královské město na Ohři s pozdně gotickým chrámem sv. Mikuláše.', '/places/czechia/louny'], ['Litoměřice', 'Královské město na soutoku Labe a Ohře s katedrálou sv. Štěpána.', '/places/czechia/litomerice'], ['Děčín', 'Zámek nad soutokem Labe a Ploučnice, Pastýřská stěna a vstup do Labského kaňonu.', '/places/czechia/decin'], ['Česká Lípa', 'Město s hradem Lipý, renesančním Červeným domem a valdštejnským klášterem.', '/places/czechia/ceska-lipa'], ['Liberec', 'Historické textilní centrum pod Ještědem s novorenesanční radnicí.', '/places/czechia/liberec']],
     back: 'Zpět na Českou republiku'
   },
@@ -49,7 +49,7 @@ const LANGS = {
       ['Kristalltal', 'Die Glas- und Schmucktradition der Region Liberec und Gablonz verbindet Werkstätten, Museen, Schulen und Kunsthandwerker.']
     ],
     placesHeading: 'Städte mit einem Europe-Explorer-Reiseführer',
-    placesIntro: "Wir erweitern die Reiseführer zu Städten und Zielen in beiden Regionen schrittweise. Entdecken Sie bereits Aussig an der Elbe, Komotau, Kaaden, Saaz, Laun, Leitmeritz, Tetschen und Böhmisch Leipa.",
+    placesIntro: "Wir erweitern die Reiseführer zu Städten und Zielen in beiden Regionen schrittweise. Entdecken Sie bereits Aussig an der Elbe, Komotau, Kaaden, Saaz, Laun, Leitmeritz, Tetschen und Reichenberg.",
     cards: [['Aussig an der Elbe', 'Eine Stadt an der Elbe am Fuß des Böhmischen Mittelgebirges.', '/places/czechia/usti-nad-labem'], ['Komotau', 'Eine historische Stadt mit Ordenskommende und Alaunsee.', '/places/czechia/chomutov'], ['Kaaden', 'Eine mittelalterliche Königsstadt mit Burg, Stadtmauer und Henkergässchen.', '/places/czechia/kadan'], ['Saaz', 'Königsstadt mit Hopfentradition und UNESCO-Kulturlandschaft.', '/places/czechia/zatec'], ['Laun', 'Königsstadt an der Eger mit spätgotischer St.-Nikolaus-Kirche.', '/places/czechia/louny'], ['Leitmeritz', 'Königsstadt am Zusammenfluss von Elbe und Eger mit der St.-Stephans-Kathedrale.', '/places/czechia/litomerice'], ['Tetschen', 'Schloss am Zusammenfluss von Elbe und Polzen, Schäferwand und Tor zum Elbtal.', '/places/czechia/decin'], ['Böhmisch Leipa', 'Eine Stadt mit der Wasserburg Lipý, dem Renaissancebau Rotes Haus und dem Wallenstein-Kloster.', '/places/czechia/ceska-lipa'], ['Reichenberg', 'Historisches Textilzentrum am Fuß des Jeschken mit prächtigem Rathaus.', '/places/czechia/liberec']],
     back: 'Zurück zu Tschechien'
   },
@@ -72,7 +72,7 @@ const LANGS = {
       ['Crystal Valley', 'The glassmaking and jewellery heritage of the Liberec and Jablonec area connects workshops, museums, schools and contemporary makers.']
     ],
     placesHeading: 'Cities with a Europe Explorer guide',
-    placesIntro: "We are gradually expanding our guides to towns and destinations across both regions. Explore Ústí nad Labem, Chomutov, Kadaň, Žatec, Louny, Litoměřice, Děčín and Česká Lípa.",
+    placesIntro: "We are gradually expanding our guides to towns and destinations across both regions. Explore Ústí nad Labem, Chomutov, Kadaň, Žatec, Louny, Litoměřice, Děčín, Česká Lípa and Liberec.",
     cards: [['Ústí nad Labem', 'A city on the Elbe beneath the heights of the Bohemian Central Uplands.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'A historic town with a Teutonic commandery and Alum Lake.', '/places/czechia/chomutov'], ['Kadaň', 'A medieval royal town with a castle, fortifications and Executioner’s Lane.', '/places/czechia/kadan'], ['Žatec', 'A royal town shaped by hops and a UNESCO-listed landscape.', '/places/czechia/zatec'], ['Louny', 'Ciudad real junto al Ohře con una iglesia gótica tardía excepcional.', '/places/czechia/louny'], ['Litoměřice', 'Ciudad real en la confluencia del Elba y el Ohře, con la catedral de San Esteban.', '/places/czechia/litomerice'], ['Děčín', 'A castle above the Elbe–Ploučnice confluence, Shepherd’s Wall and gateway to the Elbe canyon.', '/places/czechia/decin'], ['Česká Lípa', 'A historic town with Lipý Castle, the Renaissance Red House and Wallenstein’s monastery.', '/places/czechia/ceska-lipa'], ['Liberec', 'A historic textile city beneath Ještěd, crowned by its Neo-Renaissance Town Hall.', '/places/czechia/liberec']],
     back: 'Back to Czechia'
   },
@@ -141,7 +141,7 @@ const LANGS = {
       ['Valle del Cristallo', 'La tradizione del vetro e della gioielleria tra Liberec e Jablonec unisce laboratori, musei, scuole e creatori contemporanei.']
     ],
     placesHeading: 'Città con una guida Europe Explorer',
-    placesIntro: "Stiamo ampliando gradualmente le guide delle città e delle destinazioni delle due regioni. Scopri Ústí nad Labem, Chomutov, Kadaň, Žatec, Louny, Litoměřice, Děčín e Česká Lípa.",
+    placesIntro: "Stiamo ampliando gradualmente le guide delle città e delle destinazioni delle due regioni. Scopri Ústí nad Labem, Chomutov, Kadaň, Žatec, Louny, Litoměřice, Děčín, Česká Lípa e Liberec.",
     cards: [['Ústí nad Labem', 'Una città sull’Elba ai piedi degli altipiani centrali boemi.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Una città storica con una commenda teutonica e un lago di allume.', '/places/czechia/chomutov'], ['Kadaň', 'Una città regia medievale con castello, mura e il Vicolo del Boia.', '/places/czechia/kadan'], ['Žatec', 'Città regia legata al luppolo e a un paesaggio patrimonio UNESCO.', '/places/czechia/zatec'], ['Louny', 'Koninklijke stad aan de Ohře met een bijzondere laatgotische kerk.', '/places/czechia/louny'], ['Litoměřice', 'Koninklijke stad aan de samenvloeiing van Elbe en Ohře, met de Sint-Stefanuskathedraal.', '/places/czechia/litomerice'], ['Děčín', 'Castello alla confluenza tra Elba e Ploučnice, Parete del Pastore e porta del canyon dell’Elba.', '/places/czechia/decin'], ['Česká Lípa', 'Una città storica con il castello di Lipý, la Casa Rossa rinascimentale e il monastero di Wallenstein.', '/places/czechia/ceska-lipa'], ['Liberec', 'Storica città tessile ai piedi dello Ještěd, con il municipio neorinascimentale.', '/places/czechia/liberec']],
     back: 'Torna alla Cechia'
   },
