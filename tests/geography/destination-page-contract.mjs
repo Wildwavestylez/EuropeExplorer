@@ -39,6 +39,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'rokycany.js', slug: '/places/czechia/rokycany', name: 'Rokycany', lat: '49.742278', lon: '13.596000' },
   { file: 'tachov.js', slug: '/places/czechia/tachov', name: 'Tachov', lat: '49.7950', lon: '12.6335' },
   { file: 'sokolov.js', slug: '/places/czechia/sokolov', name: 'Sokolov', lat: '50.180583', lon: '12.639028' },
+  { file: 'frantiskovy-lazne.js', slug: '/places/czechia/frantiskovy-lazne', name: 'Františkovy Lázně', lat: '50.1200', lon: '12.3515' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, entityType = 'City' }) {
