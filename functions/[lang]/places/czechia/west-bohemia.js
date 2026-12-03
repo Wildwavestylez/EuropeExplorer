@@ -28,7 +28,8 @@ const LANGS = {
       ['Domažlice', 'Chodský hrad, šikmá věž a živá tradice Chodska.', '/places/czechia/domazlice'],
       ['Klatovy', 'Černá věž, jezuitské katakomby a příběh slavné lékárny.', '/places/czechia/klatovy'],
       ['Přeštice', 'Monumentální barokní chrám Nanebevzetí Panny Marie.', '/places/czechia/prestice'],
-      ['Plasy', 'Santiniho klášter na dubových pilotech ve vodě.', '/places/czechia/plasy']
+      ['Plasy', 'Santiniho klášter na dubových pilotech ve vodě.', '/places/czechia/plasy'],
+      ['Rokycany', 'Gotický chrám, středověké hradby a Muchův obraz na radnici.', '/places/czechia/rokycany']
     ]
   },
   de: {
@@ -52,7 +53,8 @@ const LANGS = {
       ['Taus', 'Chodenburg, schiefer Kirchturm und lebendige Chodenkultur.', '/places/czechia/domazlice'],
       ['Klattau', 'Schwarzer Turm, Jesuitenkatakomben und die Geschichte einer berühmten Apotheke.', '/places/czechia/klatovy'],
       ['Přeštice', 'Monumentale Barockkirche Mariä Himmelfahrt.', '/places/czechia/prestice'],
-      ['Plass', 'Santinis Kloster auf Eichenpfählen im Wasser.', '/places/czechia/plasy']
+      ['Plass', 'Santinis Kloster auf Eichenpfählen im Wasser.', '/places/czechia/plasy'],
+      ['Rokycany', 'Gotische Kirche, mittelalterliche Befestigung und ein Mucha-Gemälde im Rathaus.', '/places/czechia/rokycany']
     ]
   },
   en: {
@@ -76,7 +78,8 @@ const LANGS = {
       ['Domažlice', 'Chod Castle, a leaning tower and the living culture of the Chod people.', '/places/czechia/domazlice'],
       ['Klatovy', 'The Black Tower, Jesuit catacombs and the story of a celebrated pharmacy.', '/places/czechia/klatovy'],
       ['Přeštice', 'A monumental Baroque Church of the Assumption.', '/places/czechia/prestice'],
-      ['Plasy', 'Santini’s monastery on oak piles in water.', '/places/czechia/plasy']
+      ['Plasy', 'Santini’s monastery on oak piles in water.', '/places/czechia/plasy'],
+      ['Rokycany', 'A Gothic church, medieval fortifications and a Mucha painting in the town hall.', '/places/czechia/rokycany']
     ]
   },
   es: {
@@ -100,7 +103,8 @@ const LANGS = {
       ['Domažlice', 'El castillo Chodský, una torre inclinada y la cultura viva de los chod.', '/places/czechia/domazlice'],
       ['Klatovy', 'La Torre Negra, las catacumbas jesuitas y la historia de una farmacia célebre.', '/places/czechia/klatovy'],
       ['Přeštice', 'La monumental iglesia barroca de la Asunción.', '/places/czechia/prestice'],
-      ['Plasy', 'El monasterio de Santini sobre pilotes de roble bajo el agua.', '/places/czechia/plasy']
+      ['Plasy', 'El monasterio de Santini sobre pilotes de roble bajo el agua.', '/places/czechia/plasy'],
+      ['Rokycany', 'Una iglesia gótica, fortificaciones medievales y un cuadro de Mucha en el ayuntamiento.', '/places/czechia/rokycany']
     ]
   },
   fr: {
@@ -124,7 +128,8 @@ const LANGS = {
       ['Domažlice', 'Le château des Chod, une tour penchée et la culture vivante des Chod.', '/places/czechia/domazlice'],
       ['Klatovy', 'La Tour noire, les catacombes jésuites et l’histoire d’une pharmacie célèbre.', '/places/czechia/klatovy'],
       ['Přeštice', 'La monumentale église baroque de l’Assomption.', '/places/czechia/prestice'],
-      ['Plasy', 'Le monastère de Santini sur des pilotis de chêne immergés.', '/places/czechia/plasy']
+      ['Plasy', 'Le monastère de Santini sur des pilotis de chêne immergés.', '/places/czechia/plasy'],
+      ['Rokycany', 'Église gothique, fortifications médiévales et tableau de Mucha à l’hôtel de ville.', '/places/czechia/rokycany']
     ]
   },
   it: {
@@ -148,7 +153,8 @@ const LANGS = {
       ['Domažlice', 'Il castello dei Chod, una torre pendente e la cultura viva dei Chod.', '/places/czechia/domazlice'],
       ['Klatovy', 'La Torre Nera, le catacombe dei gesuiti e la storia di una farmacia celebre.', '/places/czechia/klatovy'],
       ['Přeštice', 'La monumentale chiesa barocca dell’Assunzione.', '/places/czechia/prestice'],
-      ['Plasy', 'Il monastero di Santini su pali di quercia immersi nell’acqua.', '/places/czechia/plasy']
+      ['Plasy', 'Il monastero di Santini su pali di quercia immersi nell’acqua.', '/places/czechia/plasy'],
+      ['Rokycany', 'Chiesa gotica, fortificazioni medievali e un dipinto di Mucha nel municipio.', '/places/czechia/rokycany']
     ]
   },
   nl: {
@@ -172,7 +178,8 @@ const LANGS = {
       ['Domažlice', 'Het Chodenkasteel, een scheve toren en de levende Chodencultuur.', '/places/czechia/domazlice'],
       ['Klatovy', 'De Zwarte Toren, jezuïetencatacomben en het verhaal van een beroemde apotheek.', '/places/czechia/klatovy'],
       ['Přeštice', 'De monumentale barokke Maria-Hemelvaartkerk.', '/places/czechia/prestice'],
-      ['Plasy', 'Santini’s klooster op eiken palen onder water.', '/places/czechia/plasy']
+      ['Plasy', 'Santini’s klooster op eiken palen onder water.', '/places/czechia/plasy'],
+      ['Rokycany', 'Een gotische kerk, middeleeuwse verdedigingswerken en een Mucha-schilderij in het stadhuis.', '/places/czechia/rokycany']
     ]
   }
 }
