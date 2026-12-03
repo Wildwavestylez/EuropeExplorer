@@ -1,5 +1,5 @@
 {
-  "registry_version": 25,
+  "registry_version": 26,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -2778,6 +2778,48 @@
       ],
       "editorial_notes": "Historické město v Horním Pojizeří na Jizeře; novorománský kostel sv. Petra a Pavla z roku 1911 s vyhlídkovým ochozem, Jílovecké roubenky a expozice pilníkářství a lidového léčitelství, Muzeum a Pojizerská galerie v rodném domě Ivana Olbrachta, vazby na Antala Staška a Františka Ladislava Riegra. Reprezentativní bod je u Riegrova náměstí.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-rumburk",
+      "name": "Rumburk",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/rumburk",
+      "source_file": "functions/[lang]/places/czechia/rumburk.js",
+      "coordinates": {
+        "lat": 50.9515918,
+        "lon": 14.5593316
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rumburk",
+        "de": "Rumburg",
+        "en": "Rumburk",
+        "es": "Rumburk",
+        "fr": "Rumburk",
+        "it": "Rumburk",
+        "nl": "Rumburk"
+      },
+      "aliases": [
+        "Rumburg",
+        "Rumburk"
+      ],
+      "editorial_notes": "Historické město ve Šluknovském výběžku; barokní Loreta s kapucínským klášterem a kostelem sv. Vavřince (1704–1709), podstávkové tkalcovské domy ve Šmilovského ulici, morový sloup z roku 1681 a rozhledna na Dymníku z roku 1896. Reprezentativní bod je u Městského informačního centra na Lužickém náměstí.",
+      "created_from": "new_destination_page"
     }
   ]
 }
