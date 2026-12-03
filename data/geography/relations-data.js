@@ -1,7 +1,7 @@
 export default {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 21,
+  "source_registry_version": 22,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 68,
+  "destination_count": 69,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -30687,20 +30687,20 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-louny",
-          "name": "Louny",
-          "route": "/places/czechia/louny",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "de": [
@@ -30753,20 +30753,20 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-frydlant",
+          "name": "Friedland",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplitz",
           "route": "/places/czechia/teplice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-louny",
-          "name": "Laun",
-          "route": "/places/czechia/louny",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "en": [
@@ -30819,20 +30819,20 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-louny",
-          "name": "Louny",
-          "route": "/places/czechia/louny",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "es": [
@@ -30885,20 +30885,20 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-louny",
-          "name": "Louny",
-          "route": "/places/czechia/louny",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "fr": [
@@ -30951,20 +30951,20 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-louny",
-          "name": "Louny",
-          "route": "/places/czechia/louny",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "it": [
@@ -31017,20 +31017,20 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-louny",
-          "name": "Louny",
-          "route": "/places/czechia/louny",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "nl": [
@@ -31083,25 +31083,33 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-louny",
-          "name": "Louny",
-          "route": "/places/czechia/louny",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ]
     },
     "cz-liberec": {
       "cs": [
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
         {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
@@ -31157,17 +31165,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 73
         }
       ],
       "de": [
+        {
+          "id": "cz-frydlant",
+          "name": "Friedland",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
         {
           "id": "cz-ceska-lipa",
           "name": "Böhmisch Leipa",
@@ -31223,18 +31231,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 73
         }
       ],
       "en": [
         {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31289,18 +31297,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 73
         }
       ],
       "es": [
         {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31355,18 +31363,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 73
         }
       ],
       "fr": [
         {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31421,18 +31429,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 73
         }
       ],
       "it": [
         {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31487,18 +31495,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 73
         }
       ],
       "nl": [
         {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31553,6 +31561,50 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
+        }
+      ]
+    },
+    "cz-frydlant": {
+      "cs": [
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
         },
         {
           "id": "cz-usti-nad-labem",
@@ -31560,7 +31612,419 @@ export default {
           "route": "/places/czechia/usti-nad-labem",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 73
+          "distance_km": 79
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-liberec",
+          "name": "Reichenberg",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Böhmisch Leipa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-decin",
+          "name": "Tetschen",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Melnik",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Leitmeritz",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
         }
       ]
     }
