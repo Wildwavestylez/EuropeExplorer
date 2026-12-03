@@ -23,6 +23,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'prague/old-town-square.js', slug: '/places/czechia/prague/old-town-square', name: 'Staroměstské náměstí', lat: '50.0870', lon: '14.4206', entityType: 'TouristAttraction' },
   { file: 'prague/castle.js', slug: '/places/czechia/prague/castle', name: 'Pražský hrad', lat: '50.0909', lon: '14.4005', entityType: 'TouristAttraction' },
   { file: 'prague/wenceslas-square.js', slug: '/places/czechia/prague/wenceslas-square', name: 'Václavské náměstí', lat: '50.0798', lon: '14.4297', entityType: 'TouristAttraction' },
+  { file: 'prague/charles-bridge.js', slug: '/places/czechia/prague/charles-bridge', name: 'Karlův most', lat: '50.0865', lon: '14.4114', entityType: 'TouristAttraction' },
   { file: 'holasovice.js', slug: '/places/czechia/holasovice', name: 'Holašovice', lat: '48.9696389', lon: '14.2726111', entityType: 'TouristAttraction' }
 ])
 
