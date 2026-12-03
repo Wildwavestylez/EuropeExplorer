@@ -1,5 +1,5 @@
 {
-  "registry_version": 9,
+  "registry_version": 10,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -442,11 +442,10 @@
       "type": "geographic",
       "record_status": "active",
       "publication_status": "source_implemented",
-      "destination_ids": [],
-      "child_region_ids": [
-        "cz-kralovehradecky-kraj",
-        "cz-pardubicky-kraj"
+      "destination_ids": [
+        "cz-hradec-kralove"
       ],
+      "child_region_ids": [],
       "supported_languages": [
         "cs",
         "de",
@@ -481,80 +480,12 @@
           51.2
         ]
       },
-      "editorial_notes": "Turisticko-geografická oblast zahrnující Královéhradecký a Pardubický kraj; nejde o samostatnou správní jednotku ani přesně úředně vymezenou hranici. Regionální rozcestník nejprve představuje krajinné celky a oba správní kraje; konkrétní města a cíle budou doplňovány podle toho, jak vzniknou jejich samostatné průvodce.",
+      "editorial_notes": "Východní Čechy jsou zde vedeny jako společná turisticko-geografická oblast bez rozdělení na samostatné krajské rozcestníky. Pod tímto regionálním průvodcem budou postupně přibývat samostatné stránky okresních měst a dalších významných destinací.",
       "created_from": "regional_hub_pilot",
       "route": "/places/czechia/east-bohemia",
       "source_file": "functions/[lang]/places/czechia/east-bohemia.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
-    },
-    {
-      "id": "cz-kralovehradecky-kraj",
-      "name": "Královéhradecký kraj",
-      "country_codes": [
-        "CZ"
-      ],
-      "type": "administrative",
-      "record_status": "candidate",
-      "publication_status": "not_started",
-      "destination_ids": [],
-      "child_region_ids": [],
-      "supported_languages": [],
-      "localized_names": {
-        "cs": "Královéhradecký kraj",
-        "de": "Region Königgrätz",
-        "en": "Hradec Králové Region",
-        "es": "Región de Hradec Králové",
-        "fr": "Région de Hradec Králové",
-        "it": "Regione di Hradec Králové",
-        "nl": "Regio Hradec Králové"
-      },
-      "aliases": [
-        "Královéhradecký kraj",
-        "Hradec Králové Region",
-        "Region Königgrätz"
-      ],
-      "map_scope": {
-        "country_codes": [
-          "CZ"
-        ]
-      },
-      "editorial_notes": "Administrativní kraj. Samostatný regionální průvodce bude vytvořen v navazující fázi; do té doby zůstává záznam pouze plánovací.",
-      "created_from": "east_bohemia_hub_planning"
-    },
-    {
-      "id": "cz-pardubicky-kraj",
-      "name": "Pardubický kraj",
-      "country_codes": [
-        "CZ"
-      ],
-      "type": "administrative",
-      "record_status": "candidate",
-      "publication_status": "not_started",
-      "destination_ids": [],
-      "child_region_ids": [],
-      "supported_languages": [],
-      "localized_names": {
-        "cs": "Pardubický kraj",
-        "de": "Region Pardubitz",
-        "en": "Pardubice Region",
-        "es": "Región de Pardubice",
-        "fr": "Région de Pardubice",
-        "it": "Regione di Pardubice",
-        "nl": "Regio Pardubice"
-      },
-      "aliases": [
-        "Pardubický kraj",
-        "Pardubice Region",
-        "Region Pardubitz"
-      ],
-      "map_scope": {
-        "country_codes": [
-          "CZ"
-        ]
-      },
-      "editorial_notes": "Administrativní kraj. Samostatný regionální průvodce bude vytvořen v navazující fázi; do té doby zůstává záznam pouze plánovací.",
-      "created_from": "east_bohemia_hub_planning"
     }
   ]
 }
