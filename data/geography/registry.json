@@ -1856,6 +1856,47 @@
       ],
       "editorial_notes": "Gotický císařský hrad založený Karlem IV. roku 1348 jako reprezentativní sídlo a pokladnice pro svaté relikvie a korunovační klenoty; kaple sv. Kříže s 129 deskovými obrazy Mistra Theodorika.",
       "created_from": "new_landmark_landing_page"
+    },
+    {
+      "id": "cz-pribram",
+      "name": "Příbram",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/pribram",
+      "source_file": "functions/[lang]/places/czechia/pribram.js",
+      "coordinates": {
+        "lat": 49.688514,
+        "lon": 14.009773
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Příbram",
+        "de": "Příbram",
+        "en": "Příbram",
+        "es": "Příbram",
+        "fr": "Příbram",
+        "it": "Příbram",
+        "nl": "Příbram"
+      },
+      "aliases": [
+        "Pribram"
+      ],
+      "editorial_notes": "Okresní město na úpatí Brd s významným dědictvím těžby stříbra, olova a uranu; královské horní město od roku 1579. Dominantou města je barokní poutní areál Svatá Hora; reprezentativní souřadnice ukazují na náměstí T. G. Masaryka.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
