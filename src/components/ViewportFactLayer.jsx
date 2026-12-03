@@ -20,6 +20,7 @@ import visitorAttractionIcon from '../assets/map-icons/gold-symbols/visitor-attr
 import localCultureIcon from '../assets/map-icons/gold-symbols/local-culture.svg'
 import scienceSiteIcon from '../assets/map-icons/gold-symbols/science-site.svg'
 import personalityIcon from '../assets/map-icons/gold-symbols/personality.svg'
+import sportsVenueIcon from '../assets/map-icons/gold-symbols/sports-venue.svg'
 
 // Add a country here only when its published source is ready.
 // Broad envelopes decide which country sources may intersect the viewport;
@@ -149,6 +150,7 @@ const MAP_CATEGORY_IMAGES = {
   local_culture: { src: localCultureIcon, alt: 'Local culture' },
   science_site: { src: scienceSiteIcon, alt: 'Science site' },
   personality: { src: personalityIcon, alt: 'Personality' },
+  sports_venue: { src: sportsVenueIcon, alt: 'Sports venue' },
 }
 
 const MAP_CATEGORY_ICONS = {
