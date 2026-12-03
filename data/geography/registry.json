@@ -1,5 +1,5 @@
 {
-  "registry_version": 5,
+  "registry_version": 6,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -1897,6 +1897,48 @@
       ],
       "editorial_notes": "Okresní město na úpatí Brd s významným dědictvím těžby stříbra, olova a uranu; královské horní město od roku 1579. Dominantou města je barokní poutní areál Svatá Hora; reprezentativní souřadnice ukazují na náměstí T. G. Masaryka.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-benesov",
+      "name": "Benešov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/benesov",
+      "source_file": "functions/[lang]/places/czechia/benesov.js",
+      "coordinates": {
+        "lat": 49.7831,
+        "lon": 14.68976
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Benešov",
+        "de": "Beneschau",
+        "en": "Benešov",
+        "es": "Benešov",
+        "fr": "Benešov",
+        "it": "Benešov",
+        "nl": "Benešov"
+      },
+      "aliases": [
+        "Beneschau",
+        "Benesov"
+      ],
+      "editorial_notes": "Historické město na Karlově s pozůstatky gotického minoritského kláštera, piaristickým kolegiem a kostelem sv. Anny; významné vazby na zámek Konopiště a Františka Ferdinanda d’Este. Reprezentativní bod je v oblasti Masarykova náměstí.",
+      "created_from": "new_destination_page"
     }
   ]
 }
