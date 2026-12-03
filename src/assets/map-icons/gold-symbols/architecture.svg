@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">Europe Explorer Gold Symbols — Architecture</title>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5a8"/><stop offset=".22" stop-color="#ffd83d"/><stop offset=".58" stop-color="#f2a900"/><stop offset="1" stop-color="#b96b00"/></linearGradient>
+ <linearGradient id="side" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe98a"/><stop offset="1" stop-color="#c97900"/></linearGradient>
+ <linearGradient id="window" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#294d69"/><stop offset="1" stop-color="#10243a"/></linearGradient>
+</defs>
+<!-- silhouette and dome -->
+<g stroke="#10243a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M111 43L128 8l17 35" fill="url(#gold)"/>
+ <path d="M108 45h40l-5 13h-30z" fill="url(#side)"/>
+ <path d="M91 85a37 37 0 0 1 74 0v42H91z" fill="url(#gold)"/>
+ <path d="M101 84a27 27 0 0 1 54 0" fill="none" stroke="#fff0a0" stroke-width="4"/>
+ <path d="M128 50v74M105 67l-7 54M151 67l7 54" fill="none" stroke="#e18c00" stroke-width="4"/>
+ <path d="M84 119h88v14H84z" fill="url(#side)"/>
+ <!-- main building mass -->
+ <path d="M20 124h216v116H20z" fill="url(#gold)"/>
+ <!-- roof and pediment -->
+ <path d="M12 124l116-55 116 55v13H12z" fill="url(#gold)"/>
+ <path d="M91 116l37-19 37 19-37 11z" fill="url(#side)" stroke-width="5"/>
+ <path d="M108 114q20-18 40 0M128 99v17" fill="none" stroke="#10243a" stroke-width="3"/>
+ <!-- upper cornice -->
+ <path d="M12 129h232v15H12zM17 145h222v9H17z" fill="url(#side)"/>
+ <!-- lower base -->
+ <path d="M12 233h232v13H12zM6 246h244v8H6z" fill="url(#side)"/>
+ <!-- side pilasters -->
+ <path d="M24 151h17v79H24zM215 151h17v79h-17z" fill="url(#side)"/>
+ <path d="M19 147h27v9H19zM210 147h27v9h-27zM18 226h29v10H18zM209 226h29v10h-29z" fill="url(#side)"/>
+ <!-- central columns -->
+ <path d="M67 151h15v79H67zM174 151h15v79h-15z" fill="url(#side)"/>
+ <path d="M61 146h27v12H61zM168 146h27v12h-27zM60 225h29v11H60zM166 225h29v11h-29z" fill="url(#side)"/>
+</g>
+<!-- windows -->
+<g stroke="#10243a" stroke-width="4" fill="url(#window)">
+ <path d="M48 164a11 11 0 0 1 22 0v39H48z"/>
+ <path d="M186 164a11 11 0 0 1 22 0v39h-22z"/>
+ <path d="M96 151a12 12 0 0 1 24 0v42H96zM136 151a12 12 0 0 1 24 0v42h-24z"/>
+ <path d="M48 207h22v18H48zM186 207h22v18h-22z"/>
+</g>
+<g fill="none" stroke="#ffd95a" stroke-width="3">
+ <path d="M59 153v50M197 153v50M108 147v46M148 147v46M48 184h22M186 184h22"/>
+</g>
+<!-- entrance -->
+<path d="M108 239v-40a20 20 0 0 1 40 0v40z" fill="url(#window)" stroke="#10243a" stroke-width="6"/>
+<path d="M128 181v58M111 216h34" stroke="#ffd95a" stroke-width="3"/>
+<!-- balustrade and finials -->
+<g fill="url(#gold)" stroke="#10243a" stroke-width="4">
+ <path d="M25 117h35v7H25zM196 117h35v7h-35z"/>
+ <path d="M31 108h7v10h-7zM47 108h7v10h-7zM202 108h7v10h-7zM218 108h7v10h-7z"/>
+ <circle cx="42" cy="106" r="6"/><circle cx="214" cy="106" r="6"/>
+</g>
+</svg>
