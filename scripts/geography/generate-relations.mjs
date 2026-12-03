@@ -114,7 +114,7 @@ function collectNewCellCandidates(index, origin, radiusKm, previousBounds) {
   const lastLatCell = Math.min(179, Math.floor(Math.min(89.999999, maxLat) + 90));
   const maxAbsLat = Math.max(Math.abs(minLat), Math.abs(maxLat));
   const cosine = Math.cos(maxAbsLat * Math.PI / 180);
-  const lonDelta = cosine <= 0 ? 180 : radiusKm / (111.32 * cosine);
+  const lonDelta = cosine <= 0 ? 180 : radiusKm / (110.574 * cosine);
 
   const lonRanges = lonDelta >= 180
     ? [[0, 359]]
