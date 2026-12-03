@@ -13,7 +13,7 @@ test("Central Bohemia is registered as a separate active administrative region",
   assert.equal(region.type, "administrative");
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
-  assert.deepEqual(region.destination_ids, ["cz-kolin", "cz-kutna-hora", "cz-podebrady", "cz-nymburk", "cz-mlada-boleslav", "cz-melnik"]);
+  assert.deepEqual(region.destination_ids, ["cz-kolin", "cz-kutna-hora", "cz-podebrady", "cz-nymburk", "cz-mlada-boleslav", "cz-melnik", "cz-kladno"]);
   assert.ok(!region.destination_ids.some(id => id.startsWith("cz-prague-")));
 });
 
@@ -29,7 +29,7 @@ test("Central Bohemia page has all seven localized variants and correct route", 
 });
 
 test("Central Bohemia links only to existing destination guides", () => {
-  for (const route of ["/places/czechia/kutna-hora", "/places/czechia/kolin", "/places/czechia/podebrady", "/places/czechia/nymburk", "/places/czechia/melnik"]) {
+  for (const route of ["/places/czechia/kutna-hora", "/places/czechia/kolin", "/places/czechia/podebrady", "/places/czechia/nymburk", "/places/czechia/melnik", "/places/czechia/kladno"]) {
     assert.ok(page.includes(route), "missing regional destination card " + route);
     assert.ok(destinations.destinations.some(item => item.route === route), "route is not registered: " + route);
   }
@@ -79,5 +79,18 @@ test("all seven localized Mělník routes are present in the sitemap", () => {
   const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
   for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
     assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/czechia/melnik"));
+  }
+});
+
+test("Kladno is linked from Central Bohemia in all seven localized variants", () => {
+  const route = "/places/czechia/kladno";
+  assert.ok(page.includes(route));
+  assert.ok(destinations.destinations.some(item => item.id === "cz-kladno" && item.route === route));
+  assert.equal(page.split(route).length - 1, 7);
+});
+test("all seven localized Kladno routes are present in the sitemap", () => {
+  const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
+  for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
+    assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/czechia/kladno"));
   }
 });
