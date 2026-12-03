@@ -10,7 +10,7 @@
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 46,
+  "destination_count": 47,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -1447,6 +1447,14 @@
           "distance_km": 101
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 124
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1461,14 +1469,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 145
         }
       ],
       "de": [
@@ -1513,6 +1513,14 @@
           "distance_km": 101
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 124
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1527,14 +1535,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prager Burg",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 145
         }
       ],
       "en": [
@@ -1579,6 +1579,14 @@
           "distance_km": 101
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 124
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1593,14 +1601,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prague Castle",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 145
         }
       ],
       "es": [
@@ -1645,6 +1645,14 @@
           "distance_km": 101
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 124
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1659,14 +1667,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castillo de Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 145
         }
       ],
       "fr": [
@@ -1711,6 +1711,14 @@
           "distance_km": 101
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 124
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1725,14 +1733,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Château de Prague",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 145
         }
       ],
       "it": [
@@ -1777,6 +1777,14 @@
           "distance_km": 101
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 124
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1791,14 +1799,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castello di Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 145
         }
       ],
       "nl": [
@@ -1843,6 +1843,14 @@
           "distance_km": 101
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 124
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -1857,14 +1865,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 143
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Praagse Burcht",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 145
         }
       ]
     },
@@ -2831,6 +2831,14 @@
           "distance_km": 87
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -2853,14 +2861,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 109
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Karlův most",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 110
         }
       ],
       "de": [
@@ -2897,6 +2897,14 @@
           "distance_km": 87
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -2919,14 +2927,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 109
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Karlsbrücke",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 110
         }
       ],
       "en": [
@@ -2963,6 +2963,14 @@
           "distance_km": 87
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -2985,14 +2993,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 109
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Charles Bridge",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 110
         }
       ],
       "es": [
@@ -3029,6 +3029,14 @@
           "distance_km": 87
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -3051,14 +3059,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 109
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Puente de Carlos",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 110
         }
       ],
       "fr": [
@@ -3095,6 +3095,14 @@
           "distance_km": 87
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -3117,14 +3125,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 109
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Pont Charles",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 110
         }
       ],
       "it": [
@@ -3161,6 +3161,14 @@
           "distance_km": 87
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -3183,14 +3191,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 109
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Ponte Carlo",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 110
         }
       ],
       "nl": [
@@ -3227,6 +3227,14 @@
           "distance_km": 87
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
           "id": "cz-usti-nad-labem",
           "name": "Ústí nad Labem",
           "route": "/places/czechia/usti-nad-labem",
@@ -3249,14 +3257,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 109
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Karelsbrug",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 110
         }
       ]
     },
@@ -4231,6 +4231,14 @@
           "distance_km": 78
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -4244,14 +4252,6 @@
           "route": "/places/czechia/usti-nad-labem",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 122
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 122
         }
       ],
@@ -4297,6 +4297,14 @@
           "distance_km": 78
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -4310,14 +4318,6 @@
           "route": "/places/czechia/usti-nad-labem",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 122
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prager Burg",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 122
         }
       ],
@@ -4363,6 +4363,14 @@
           "distance_km": 78
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -4376,14 +4384,6 @@
           "route": "/places/czechia/usti-nad-labem",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 122
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prague Castle",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 122
         }
       ],
@@ -4429,6 +4429,14 @@
           "distance_km": 78
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -4442,14 +4450,6 @@
           "route": "/places/czechia/usti-nad-labem",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 122
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castillo de Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 122
         }
       ],
@@ -4495,6 +4495,14 @@
           "distance_km": 78
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -4508,14 +4516,6 @@
           "route": "/places/czechia/usti-nad-labem",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 122
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Château de Prague",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 122
         }
       ],
@@ -4561,6 +4561,14 @@
           "distance_km": 78
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -4574,14 +4582,6 @@
           "route": "/places/czechia/usti-nad-labem",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 122
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castello di Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 122
         }
       ],
@@ -4627,6 +4627,14 @@
           "distance_km": 78
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -4640,14 +4648,6 @@
           "route": "/places/czechia/usti-nad-labem",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 122
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Praagse Burcht",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 122
         }
       ]
@@ -5159,6 +5159,14 @@
           "distance_km": 66
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -5173,14 +5181,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 81
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 83
         }
       ],
       "de": [
@@ -5225,6 +5225,14 @@
           "distance_km": 66
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -5239,14 +5247,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 81
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prager Burg",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 83
         }
       ],
       "en": [
@@ -5291,6 +5291,14 @@
           "distance_km": 66
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -5305,14 +5313,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 81
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prague Castle",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 83
         }
       ],
       "es": [
@@ -5357,6 +5357,14 @@
           "distance_km": 66
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -5371,14 +5379,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 81
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castillo de Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 83
         }
       ],
       "fr": [
@@ -5423,6 +5423,14 @@
           "distance_km": 66
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -5437,14 +5445,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 81
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Château de Prague",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 83
         }
       ],
       "it": [
@@ -5489,6 +5489,14 @@
           "distance_km": 66
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -5503,14 +5511,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 81
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castello di Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 83
         }
       ],
       "nl": [
@@ -5555,6 +5555,14 @@
           "distance_km": 66
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
@@ -5569,14 +5577,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 81
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Praagse Burcht",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 83
         }
       ]
     },
@@ -5615,6 +5615,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -5637,14 +5645,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "de": [
@@ -5681,6 +5681,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-melnik",
           "name": "Melnik",
           "route": "/places/czechia/melnik",
@@ -5703,14 +5711,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Podiebrad",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "en": [
@@ -5747,6 +5747,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -5769,14 +5777,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "es": [
@@ -5813,6 +5813,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -5835,14 +5843,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "fr": [
@@ -5879,6 +5879,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -5901,14 +5909,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "it": [
@@ -5945,6 +5945,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -5967,14 +5975,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "nl": [
@@ -6011,6 +6011,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6033,14 +6041,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ]
     },
@@ -6079,6 +6079,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6101,14 +6109,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "de": [
@@ -6145,6 +6145,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-melnik",
           "name": "Melnik",
           "route": "/places/czechia/melnik",
@@ -6167,14 +6175,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Podiebrad",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "en": [
@@ -6211,6 +6211,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6233,14 +6241,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "es": [
@@ -6277,6 +6277,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6299,14 +6307,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "fr": [
@@ -6343,6 +6343,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6365,14 +6373,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "it": [
@@ -6409,6 +6409,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6431,14 +6439,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "nl": [
@@ -6475,6 +6475,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6497,14 +6505,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ]
     },
@@ -6543,6 +6543,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6562,14 +6570,6 @@
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
@@ -6609,6 +6609,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
           "id": "cz-melnik",
           "name": "Melnik",
           "route": "/places/czechia/melnik",
@@ -6628,14 +6636,6 @@
           "id": "cz-mlada-boleslav",
           "name": "Jungbunzlau",
           "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Podiebrad",
-          "route": "/places/czechia/podebrady",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
@@ -6675,6 +6675,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6694,14 +6702,6 @@
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
@@ -6741,6 +6741,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6760,14 +6768,6 @@
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
@@ -6807,6 +6807,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6826,14 +6834,6 @@
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
@@ -6873,6 +6873,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6892,14 +6900,6 @@
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
@@ -6939,6 +6939,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -6958,14 +6966,6 @@
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
@@ -7911,6 +7911,14 @@
           "distance_km": 46
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -7957,14 +7965,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 70
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 88
         }
       ],
       "de": [
@@ -7975,6 +7975,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
         },
         {
           "id": "cz-mlada-boleslav",
@@ -8023,14 +8031,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 70
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 88
         }
       ],
       "en": [
@@ -8041,6 +8041,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
         },
         {
           "id": "cz-mlada-boleslav",
@@ -8089,14 +8097,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 70
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 88
         }
       ],
       "es": [
@@ -8107,6 +8107,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
         },
         {
           "id": "cz-mlada-boleslav",
@@ -8155,14 +8163,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 70
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 88
         }
       ],
       "fr": [
@@ -8173,6 +8173,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
         },
         {
           "id": "cz-mlada-boleslav",
@@ -8221,14 +8229,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 70
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 88
         }
       ],
       "it": [
@@ -8239,6 +8239,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
         },
         {
           "id": "cz-mlada-boleslav",
@@ -8287,14 +8295,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 70
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 88
         }
       ],
       "nl": [
@@ -8305,6 +8305,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
         },
         {
           "id": "cz-mlada-boleslav",
@@ -8353,14 +8361,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 70
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 88
         }
       ]
     },
@@ -18143,6 +18143,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18162,14 +18170,6 @@
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
@@ -18209,6 +18209,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
           "id": "cz-melnik",
           "name": "Melnik",
           "route": "/places/czechia/melnik",
@@ -18228,14 +18236,6 @@
           "id": "cz-podebrady",
           "name": "Podiebrad",
           "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Jungbunzlau",
-          "route": "/places/czechia/mlada-boleslav",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
@@ -18275,6 +18275,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18294,14 +18302,6 @@
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
@@ -18341,6 +18341,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18360,14 +18368,6 @@
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
@@ -18407,6 +18407,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18426,14 +18434,6 @@
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
@@ -18473,6 +18473,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18492,14 +18500,6 @@
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
@@ -18539,6 +18539,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18558,14 +18566,6 @@
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
@@ -18607,6 +18607,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18629,14 +18637,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "de": [
@@ -18673,6 +18673,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-melnik",
           "name": "Melnik",
           "route": "/places/czechia/melnik",
@@ -18695,14 +18703,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Podiebrad",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "en": [
@@ -18739,6 +18739,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18761,14 +18769,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "es": [
@@ -18805,6 +18805,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18827,14 +18835,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "fr": [
@@ -18871,6 +18871,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18893,14 +18901,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "it": [
@@ -18937,6 +18937,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -18959,14 +18967,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "nl": [
@@ -19003,6 +19003,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -19025,14 +19033,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ]
     },
@@ -20943,20 +20943,20 @@
           "distance_km": 31
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "de": [
@@ -21009,20 +21009,20 @@
           "distance_km": 31
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "en": [
@@ -21075,20 +21075,20 @@
           "distance_km": 31
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "es": [
@@ -21141,20 +21141,20 @@
           "distance_km": 31
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "fr": [
@@ -21207,20 +21207,20 @@
           "distance_km": 31
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "it": [
@@ -21273,20 +21273,20 @@
           "distance_km": 31
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "nl": [
@@ -21339,12 +21339,72 @@
           "distance_km": 31
         },
         {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
+        }
+      ]
+    },
+    "cz-kladno": {
+      "cs": [
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 22
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karlův most",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Národní divadlo",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staroměstské náměstí",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Václavské náměstí",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
         },
         {
           "id": "cz-usti-nad-labem",
@@ -21352,7 +21412,411 @@
           "route": "/places/czechia/usti-nad-labem",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 46
+          "distance_km": 57
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-prague-castle",
+          "name": "Prager Burg",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 22
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karlsbrücke",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaltheater Prag",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Altstädter Ring",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenzelsplatz",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Melnik",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-prague-castle",
+          "name": "Prague Castle",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 22
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Charles Bridge",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "National Theatre",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Old Town Square",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslas Square",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-prague-castle",
+          "name": "Castillo de Praga",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 22
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Puente de Carlos",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nacional",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Plaza de la Ciudad Vieja",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Plaza de Wenceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-prague-castle",
+          "name": "Château de Prague",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 22
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Pont Charles",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Théâtre national",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Place de la Vieille-Ville",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Place Venceslas",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-prague-castle",
+          "name": "Castello di Praga",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 22
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Ponte Carlo",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nazionale",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Piazza della Città Vecchia",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Piazza San Venceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-prague-castle",
+          "name": "Praagse Burcht",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 22
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karelsbrug",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaal Theater",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Oudestadsplein",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslausplein",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
         }
       ]
     }
