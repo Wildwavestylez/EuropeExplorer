@@ -10,6 +10,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'most.js', slug: '/places/czechia/most', name: 'Most', lat: '50.5075', lon: '13.6440' },
   { file: 'teplice.js', slug: '/places/czechia/teplice', name: 'Teplice', lat: '50.637778', lon: '13.825306' },
   { file: 'litomerice.js', slug: '/places/czechia/litomerice', name: 'Litoměřice', lat: '50.53348', lon: '14.13181' },
+  { file: 'decin.js', slug: '/places/czechia/decin', name: 'Děčín', lat: '50.78066', lon: '14.21346' },
   { file: 'usti-nad-labem.js', slug: '/places/czechia/usti-nad-labem', name: 'Ústí nad Labem', lat: '50.66016', lon: '14.04105' },
   { file: 'chomutov.js', slug: '/places/czechia/chomutov', name: 'Chomutov', lat: '50.46083', lon: '13.41722' },
   { file: 'kadan.js', slug: '/places/czechia/kadan', name: 'Kadaň', lat: '50.375918', lon: '13.270654' },

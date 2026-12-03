@@ -1,5 +1,5 @@
 {
-  "registry_version": 18,
+  "registry_version": 19,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -2481,6 +2481,48 @@
         "Litomerice"
       ],
       "editorial_notes": "Královské město na soutoku Labe a Ohře; přemyslovské hradiště a kapitula sv. Štěpána založená roku 1057, městská práva roku 1219, historické centrum s Domem U Kalicha, katedrála sv. Štěpána, biskupství od roku 1655, gotické podzemí a Karel Hynek Mácha."
+    },
+    {
+      "id": "cz-decin",
+      "name": "Děčín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/decin",
+      "source_file": "functions/[lang]/places/czechia/decin.js",
+      "coordinates": {
+        "lat": 50.78066,
+        "lon": 14.21346
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Děčín",
+        "de": "Tetschen",
+        "en": "Děčín",
+        "es": "Děčín",
+        "fr": "Děčín",
+        "it": "Děčín",
+        "nl": "Děčín"
+      },
+      "aliases": [
+        "Tetschen",
+        "Decin"
+      ],
+      "editorial_notes": "Statutární město na Labi u soutoku s Ploučnicí; přemyslovské hradiště a první písemná zmínka roku 993, královské město založené Přemyslem Otakarem II., zámek spojený s rodem Thun-Hohensteinů do roku 1932, Tyršův most z roku 1933, spojení Děčína a Podmokel roku 1942 a via ferrata na Pastýřské stěně otevřená roku 2014.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }

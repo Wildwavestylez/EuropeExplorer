@@ -1,7 +1,7 @@
 export default {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 18,
+  "source_registry_version": 19,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 65,
+  "destination_count": 66,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -22303,6 +22303,14 @@ export default {
           "distance_km": 15
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -22341,14 +22349,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 57
         }
       ],
       "de": [
@@ -22367,6 +22367,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 15
+        },
+        {
+          "id": "cz-decin",
+          "name": "Tetschen",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
         },
         {
           "id": "cz-most",
@@ -22407,14 +22415,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 57
         }
       ],
       "en": [
@@ -22435,6 +22435,14 @@ export default {
           "distance_km": 15
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -22473,14 +22481,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 57
         }
       ],
       "es": [
@@ -22501,6 +22501,14 @@ export default {
           "distance_km": 15
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -22539,14 +22547,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 57
         }
       ],
       "fr": [
@@ -22567,6 +22567,14 @@ export default {
           "distance_km": 15
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -22605,14 +22613,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 57
         }
       ],
       "it": [
@@ -22633,6 +22633,14 @@ export default {
           "distance_km": 15
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -22671,14 +22679,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 57
         }
       ],
       "nl": [
@@ -22699,6 +22699,14 @@ export default {
           "distance_km": 15
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -22737,14 +22745,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 57
         }
       ]
     },
@@ -29279,6 +29279,14 @@ export default {
           "distance_km": 31
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-chomutov",
           "name": "Chomutov",
           "route": "/places/czechia/chomutov",
@@ -29301,14 +29309,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "de": [
@@ -29345,6 +29345,14 @@ export default {
           "distance_km": 31
         },
         {
+          "id": "cz-decin",
+          "name": "Tetschen",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-chomutov",
           "name": "Komotau",
           "route": "/places/czechia/chomutov",
@@ -29367,14 +29375,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Melnik",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "en": [
@@ -29411,6 +29411,14 @@ export default {
           "distance_km": 31
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-chomutov",
           "name": "Chomutov",
           "route": "/places/czechia/chomutov",
@@ -29433,14 +29441,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "es": [
@@ -29477,6 +29477,14 @@ export default {
           "distance_km": 31
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-chomutov",
           "name": "Chomutov",
           "route": "/places/czechia/chomutov",
@@ -29499,14 +29507,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "fr": [
@@ -29543,6 +29543,14 @@ export default {
           "distance_km": 31
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-chomutov",
           "name": "Chomutov",
           "route": "/places/czechia/chomutov",
@@ -29565,14 +29573,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "it": [
@@ -29609,6 +29609,14 @@ export default {
           "distance_km": 31
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-chomutov",
           "name": "Chomutov",
           "route": "/places/czechia/chomutov",
@@ -29631,14 +29639,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "nl": [
@@ -29675,6 +29675,14 @@ export default {
           "distance_km": 31
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-chomutov",
           "name": "Chomutov",
           "route": "/places/czechia/chomutov",
@@ -29697,14 +29705,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ]
     },
@@ -29725,6 +29725,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 25
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
         },
         {
           "id": "cz-louny",
@@ -29765,14 +29773,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "de": [
@@ -29791,6 +29791,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 25
+        },
+        {
+          "id": "cz-decin",
+          "name": "Tetschen",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
         },
         {
           "id": "cz-louny",
@@ -29831,14 +29839,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Komotau",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "en": [
@@ -29859,6 +29859,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-louny",
           "name": "Louny",
           "route": "/places/czechia/louny",
@@ -29897,14 +29905,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "es": [
@@ -29925,6 +29925,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-louny",
           "name": "Louny",
           "route": "/places/czechia/louny",
@@ -29963,14 +29971,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "fr": [
@@ -29991,6 +29991,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-louny",
           "name": "Louny",
           "route": "/places/czechia/louny",
@@ -30029,14 +30037,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "it": [
@@ -30057,6 +30057,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-louny",
           "name": "Louny",
           "route": "/places/czechia/louny",
@@ -30095,14 +30103,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "nl": [
@@ -30123,6 +30123,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-louny",
           "name": "Louny",
           "route": "/places/czechia/louny",
@@ -30161,6 +30169,66 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
+        }
+      ]
+    },
+    "cz-decin": {
+      "cs": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
         },
         {
           "id": "cz-chomutov",
@@ -30168,7 +30236,403 @@ export default {
           "route": "/places/czechia/chomutov",
           "country_code": "CZ",
           "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Leitmeritz",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplitz",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-most",
+          "name": "Brüx",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
           "distance_km": 51
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Melnik",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-louny",
+          "name": "Laun",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Komotau",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
         }
       ]
     }
