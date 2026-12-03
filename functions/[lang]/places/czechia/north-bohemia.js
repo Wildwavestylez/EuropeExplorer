@@ -26,8 +26,8 @@ const LANGS = {
       ['Křišťálové údolí', 'Sklářská a šperkařská tradice Liberecka a Jablonecka propojuje dílny, muzea, školy i současné tvůrce.']
     ],
     placesHeading: 'Města s průvodcem Europe Explorer',
-    placesIntro: 'Průvodce městy a dalšími cíli v obou krajích budeme postupně rozšiřovat. Aktuálně můžete pokračovat do Ústí nad Labem, Chomutova a Kadaně.',
-    cards: [['Ústí nad Labem', 'Město nad Labem pod výšinami Českého středohoří.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Historické město s komendou německých rytířů a Kamencovým jezerem.', '/places/czechia/chomutov'], ['Kadaň', 'Středověké královské město s hradem, hradbami a Katovou uličkou.', '/places/czechia/kadan']],
+    placesIntro: 'Průvodce městy a dalšími cíli v obou krajích budeme postupně rozšiřovat. Aktuálně můžete pokračovat do Ústí nad Labem, Chomutova a Kadaně a Žatec.',
+    cards: [['Ústí nad Labem', 'Město nad Labem pod výšinami Českého středohoří.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Historické město s komendou německých rytířů a Kamencovým jezerem.', '/places/czechia/chomutov'], ['Kadaň', 'Středověké královské město s hradem, hradbami a Katovou uličkou.', '/places/czechia/kadan'], ['Žatec', 'Královské město s chmelařskou tradicí a krajinou UNESCO.', '/places/czechia/zatec']],
     back: 'Zpět na Českou republiku'
   },
   de: {
@@ -49,8 +49,8 @@ const LANGS = {
       ['Kristalltal', 'Die Glas- und Schmucktradition der Region Liberec und Gablonz verbindet Werkstätten, Museen, Schulen und Kunsthandwerker.']
     ],
     placesHeading: 'Städte mit einem Europe-Explorer-Reiseführer',
-    placesIntro: 'Wir werden Reiseführer zu weiteren Städten und Zielen in beiden Regionen schrittweise ergänzen. Derzeit können Sie Aussig an der Elbe, Komotau und Kaaden entdecken.',
-    cards: [['Aussig an der Elbe', 'Eine Stadt an der Elbe am Fuß des Böhmischen Mittelgebirges.', '/places/czechia/usti-nad-labem'], ['Komotau', 'Eine historische Stadt mit Ordenskommende und Alaunsee.', '/places/czechia/chomutov'], ['Kaaden', 'Eine mittelalterliche Königsstadt mit Burg, Stadtmauer und Henkergässchen.', '/places/czechia/kadan']],
+    placesIntro: 'Wir werden Reiseführer zu weiteren Städten und Zielen in beiden Regionen schrittweise ergänzen. Derzeit können Sie Aussig an der Elbe, Komotau und Kaaden und Saaz entdecken.',
+    cards: [['Aussig an der Elbe', 'Eine Stadt an der Elbe am Fuß des Böhmischen Mittelgebirges.', '/places/czechia/usti-nad-labem'], ['Komotau', 'Eine historische Stadt mit Ordenskommende und Alaunsee.', '/places/czechia/chomutov'], ['Kaaden', 'Eine mittelalterliche Königsstadt mit Burg, Stadtmauer und Henkergässchen.', '/places/czechia/kadan'], ['Saaz', 'Königsstadt mit Hopfentradition und UNESCO-Kulturlandschaft.', '/places/czechia/zatec']],
     back: 'Zurück zu Tschechien'
   },
   en: {
@@ -72,8 +72,8 @@ const LANGS = {
       ['Crystal Valley', 'The glassmaking and jewellery heritage of the Liberec and Jablonec area connects workshops, museums, schools and contemporary makers.']
     ],
     placesHeading: 'Cities with a Europe Explorer guide',
-    placesIntro: 'We will gradually add guides to more towns and destinations across both regions. You can currently explore Ústí nad Labem, Chomutov and Kadaň.',
-    cards: [['Ústí nad Labem', 'A city on the Elbe beneath the heights of the Bohemian Central Uplands.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'A historic town with a Teutonic commandery and Alum Lake.', '/places/czechia/chomutov'], ['Kadaň', 'A medieval royal town with a castle, fortifications and Executioner’s Lane.', '/places/czechia/kadan']],
+    placesIntro: 'We will gradually add guides to more towns and destinations across both regions. You can currently explore Ústí nad Labem, Chomutov and Kadaň and Žatec.',
+    cards: [['Ústí nad Labem', 'A city on the Elbe beneath the heights of the Bohemian Central Uplands.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'A historic town with a Teutonic commandery and Alum Lake.', '/places/czechia/chomutov'], ['Kadaň', 'A medieval royal town with a castle, fortifications and Executioner’s Lane.', '/places/czechia/kadan'], ['Žatec', 'A royal town shaped by hops and a UNESCO-listed landscape.', '/places/czechia/zatec']],
     back: 'Back to Czechia'
   },
   es: {
@@ -95,8 +95,8 @@ const LANGS = {
       ['Valle del Cristal', 'La tradición del vidrio y la joyería de Liberec y Jablonec conecta talleres, museos, escuelas y creadores actuales.']
     ],
     placesHeading: 'Ciudades con guía de Europe Explorer',
-    placesIntro: 'Iremos incorporando guías de más ciudades y destinos de ambas regiones. Actualmente puedes descubrir Ústí nad Labem, Chomutov y Kadaň.',
-    cards: [['Ústí nad Labem', 'Una ciudad junto al Elba bajo las alturas de las Tierras Altas Centrales de Bohemia.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Una ciudad histórica con una encomienda teutónica y un lago de alumbre.', '/places/czechia/chomutov'], ['Kadaň', 'Una ciudad real medieval con castillo, murallas y el Callejón del Verdugo.', '/places/czechia/kadan']],
+    placesIntro: 'Iremos incorporando guías de más ciudades y destinos de ambas regiones. Actualmente puedes descubrir Ústí nad Labem, Chomutov y Kadaň et Žatec.',
+    cards: [['Ústí nad Labem', 'Una ciudad junto al Elba bajo las alturas de las Tierras Altas Centrales de Bohemia.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Una ciudad histórica con una encomienda teutónica y un lago de alumbre.', '/places/czechia/chomutov'], ['Kadaň', 'Una ciudad real medieval con castillo, murallas y el Callejón del Verdugo.', '/places/czechia/kadan'], ['Žatec', 'Ciudad real marcada por el lúpulo y un paisaje declarado Patrimonio Mundial por la UNESCO.', '/places/czechia/zatec']],
     back: 'Volver a Chequia'
   },
   fr: {
@@ -118,8 +118,8 @@ const LANGS = {
       ['Vallée du Cristal', 'Le patrimoine du verre et de la bijouterie autour de Liberec et Jablonec relie ateliers, musées, écoles et créateurs contemporains.']
     ],
     placesHeading: 'Villes avec un guide Europe Explorer',
-    placesIntro: 'Nous ajouterons progressivement des guides consacrés à d’autres villes et destinations des deux régions. Vous pouvez actuellement découvrir Ústí nad Labem, Chomutov et Kadaň.',
-    cards: [['Ústí nad Labem', 'Une ville sur l’Elbe au pied des hauteurs centrales de Bohême.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Une ville historique avec une ancienne commanderie teutonique et un lac d’alun.', '/places/czechia/chomutov'], ['Kadaň', 'Une cité royale médiévale avec château, remparts et ruelle du Bourreau.', '/places/czechia/kadan']],
+    placesIntro: 'Nous ajouterons progressivement des guides consacrés à d’autres villes et destinations des deux régions. Vous pouvez actuellement découvrir Ústí nad Labem, Chomutov et Kadaň e Žatec.',
+    cards: [['Ústí nad Labem', 'Une ville sur l’Elbe au pied des hauteurs centrales de Bohême.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Une ville historique avec une ancienne commanderie teutonique et un lac d’alun.', '/places/czechia/chomutov'], ['Kadaň', 'Une cité royale médiévale avec château, remparts et ruelle du Bourreau.', '/places/czechia/kadan'], ['Žatec', 'Ville royale façonnée par le houblon et un paysage inscrit à l’UNESCO.', '/places/czechia/zatec']],
     back: 'Retour à la Tchéquie'
   },
   it: {
@@ -141,8 +141,8 @@ const LANGS = {
       ['Valle del Cristallo', 'La tradizione del vetro e della gioielleria tra Liberec e Jablonec unisce laboratori, musei, scuole e creatori contemporanei.']
     ],
     placesHeading: 'Città con una guida Europe Explorer',
-    placesIntro: 'Aggiungeremo gradualmente guide per altre città e destinazioni di entrambe le regioni. Al momento puoi scoprire Ústí nad Labem, Chomutov e Kadaň.',
-    cards: [['Ústí nad Labem', 'Una città sull’Elba ai piedi degli altipiani centrali boemi.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Una città storica con una commenda teutonica e un lago di allume.', '/places/czechia/chomutov'], ['Kadaň', 'Una città regia medievale con castello, mura e il Vicolo del Boia.', '/places/czechia/kadan']],
+    placesIntro: 'Aggiungeremo gradualmente guide per altre città e destinazioni di entrambe le regioni. Al momento puoi scoprire Ústí nad Labem, Chomutov e Kadaň en Žatec.',
+    cards: [['Ústí nad Labem', 'Una città sull’Elba ai piedi degli altipiani centrali boemi.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Una città storica con una commenda teutonica e un lago di allume.', '/places/czechia/chomutov'], ['Kadaň', 'Una città regia medievale con castello, mura e il Vicolo del Boia.', '/places/czechia/kadan'], ['Žatec', 'Città regia legata al luppolo e a un paesaggio patrimonio UNESCO.', '/places/czechia/zatec']],
     back: 'Torna alla Cechia'
   },
   nl: {
@@ -165,7 +165,7 @@ const LANGS = {
     ],
     placesHeading: 'Steden met een Europe Explorer-gids',
     placesIntro: 'We voegen geleidelijk gidsen toe voor meer steden en bestemmingen in beide regio’s. Je kunt nu Ústí nad Labem, Chomutov en Kadaň ontdekken.',
-    cards: [['Ústí nad Labem', 'Een stad aan de Elbe onder de hoogten van het Boheems Middelgebergte.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Een historische stad met een commanderij van de Duitse Orde en het Aluinmeer.', '/places/czechia/chomutov'], ['Kadaň', 'Een middeleeuwse koninklijke stad met kasteel, stadsmuren en de Beulsteeg.', '/places/czechia/kadan']],
+    cards: [['Ústí nad Labem', 'Een stad aan de Elbe onder de hoogten van het Boheems Middelgebergte.', '/places/czechia/usti-nad-labem'], ['Chomutov', 'Een historische stad met een commanderij van de Duitse Orde en het Aluinmeer.', '/places/czechia/chomutov'], ['Kadaň', 'Een middeleeuwse koninklijke stad met kasteel, stadsmuren en de Beulsteeg.', '/places/czechia/kadan'], ['Žatec', 'Koninklijke stad van de hop met een UNESCO-cultuurlandschap.', '/places/czechia/zatec']],
     back: 'Terug naar Tsjechië'
   }
 }
