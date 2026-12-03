@@ -1476,6 +1476,48 @@
       ],
       "editorial_notes": "Gotický kamenný most přes Vltavu spojující Staré Město a Malou Stranu; stavba zahájena roku 1357 za Karla IV. Průvodce pokrývá mostecké věže, sochařskou výzdobu, povodně a legendu o Janu Nepomuckém.",
       "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-kolin",
+      "name": "Kolín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kolin",
+      "source_file": "functions/[lang]/places/czechia/kolin.js",
+      "coordinates": {
+        "lat": 50.0269,
+        "lon": 15.202
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kolín",
+        "de": "Kolín",
+        "en": "Kolín",
+        "es": "Kolín",
+        "fr": "Kolín",
+        "it": "Kolín",
+        "nl": "Kolín"
+      },
+      "aliases": [
+        "Colonia Nova ad Albim",
+        "Köln an der Elbe"
+      ],
+      "editorial_notes": "Královské město na Labi s gotickým chrámem sv. Bartoloměje, historickou židovskou čtvrtí a vazbou na bitvu u Kolína roku 1757; reprezentativní bod v historickém centru.",
+      "created_from": "new_destination_page"
     }
   ]
 }
