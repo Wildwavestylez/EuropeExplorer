@@ -1,7 +1,7 @@
 export default {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 25,
+  "source_registry_version": 26,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 72,
+  "destination_count": 73,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -22343,9 +22343,9 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
@@ -22409,9 +22409,9 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-chomutov",
-          "name": "Komotau",
-          "route": "/places/czechia/chomutov",
+          "id": "cz-rumburk",
+          "name": "Rumburg",
+          "route": "/places/czechia/rumburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
@@ -22475,9 +22475,9 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
@@ -22541,9 +22541,9 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
@@ -22607,9 +22607,9 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
@@ -22673,9 +22673,9 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
@@ -22739,9 +22739,9 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
@@ -30199,6 +30199,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
@@ -30229,14 +30237,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 59
         }
       ],
       "de": [
@@ -30263,6 +30263,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 28
+        },
+        {
+          "id": "cz-rumburk",
+          "name": "Rumburg",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
         },
         {
           "id": "cz-teplice",
@@ -30295,14 +30303,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Reichenberg",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 59
         }
       ],
       "en": [
@@ -30331,6 +30331,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
@@ -30361,14 +30369,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 59
         }
       ],
       "es": [
@@ -30397,6 +30397,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
@@ -30427,14 +30435,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 59
         }
       ],
       "fr": [
@@ -30463,6 +30463,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
@@ -30493,14 +30501,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 59
         }
       ],
       "it": [
@@ -30529,6 +30529,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
@@ -30559,14 +30567,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 59
         }
       ],
       "nl": [
@@ -30595,6 +30595,14 @@ export default {
           "distance_km": 28
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-teplice",
           "name": "Teplice",
           "route": "/places/czechia/teplice",
@@ -30625,14 +30633,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 59
         }
       ]
     },
@@ -30645,6 +30645,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 25
+        },
+        {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
         },
         {
           "id": "cz-litomerice",
@@ -30693,14 +30701,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "de": [
@@ -30711,6 +30711,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 25
+        },
+        {
+          "id": "cz-rumburk",
+          "name": "Rumburg",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
         },
         {
           "id": "cz-litomerice",
@@ -30759,14 +30767,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnau",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "en": [
@@ -30777,6 +30777,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 25
+        },
+        {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
         },
         {
           "id": "cz-litomerice",
@@ -30822,14 +30830,6 @@ export default {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
@@ -30845,6 +30845,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
           "id": "cz-litomerice",
           "name": "Litoměřice",
           "route": "/places/czechia/litomerice",
@@ -30888,14 +30896,6 @@ export default {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
@@ -30911,6 +30911,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
           "id": "cz-litomerice",
           "name": "Litoměřice",
           "route": "/places/czechia/litomerice",
@@ -30954,14 +30962,6 @@ export default {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
@@ -30977,6 +30977,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
           "id": "cz-litomerice",
           "name": "Litoměřice",
           "route": "/places/czechia/litomerice",
@@ -31020,14 +31028,6 @@ export default {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
@@ -31043,6 +31043,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
           "id": "cz-litomerice",
           "name": "Litoměřice",
           "route": "/places/czechia/litomerice",
@@ -31086,14 +31094,6 @@ export default {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
@@ -31143,6 +31143,14 @@ export default {
           "distance_km": 38
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -31157,14 +31165,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 59
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "de": [
@@ -31209,6 +31209,14 @@ export default {
           "distance_km": 38
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburg",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Jungbunzlau",
           "route": "/places/czechia/mlada-boleslav",
@@ -31223,14 +31231,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 59
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Melnik",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "en": [
@@ -31275,6 +31275,14 @@ export default {
           "distance_km": 38
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -31289,14 +31297,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 59
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "es": [
@@ -31341,6 +31341,14 @@ export default {
           "distance_km": 38
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -31355,14 +31363,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 59
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "fr": [
@@ -31407,6 +31407,14 @@ export default {
           "distance_km": 38
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -31421,14 +31429,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 59
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "it": [
@@ -31473,6 +31473,14 @@ export default {
           "distance_km": 38
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -31487,14 +31495,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 59
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "nl": [
@@ -31539,6 +31539,14 @@ export default {
           "distance_km": 38
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -31553,14 +31561,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 59
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ]
     },
@@ -31581,6 +31581,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 23
+        },
+        {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
         },
         {
           "id": "cz-turnov",
@@ -31621,14 +31629,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 76
         }
       ],
       "de": [
@@ -31647,6 +31647,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 23
+        },
+        {
+          "id": "cz-rumburk",
+          "name": "Rumburg",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
         },
         {
           "id": "cz-turnov",
@@ -31687,14 +31695,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Melnik",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 76
         }
       ],
       "en": [
@@ -31715,6 +31715,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-turnov",
           "name": "Turnov",
           "route": "/places/czechia/turnov",
@@ -31753,14 +31761,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 76
         }
       ],
       "es": [
@@ -31781,6 +31781,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-turnov",
           "name": "Turnov",
           "route": "/places/czechia/turnov",
@@ -31819,14 +31827,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 76
         }
       ],
       "fr": [
@@ -31847,6 +31847,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-turnov",
           "name": "Turnov",
           "route": "/places/czechia/turnov",
@@ -31885,14 +31893,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 76
         }
       ],
       "it": [
@@ -31913,6 +31913,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-turnov",
           "name": "Turnov",
           "route": "/places/czechia/turnov",
@@ -31951,14 +31959,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 76
         }
       ],
       "nl": [
@@ -31979,6 +31979,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-turnov",
           "name": "Turnov",
           "route": "/places/czechia/turnov",
@@ -32017,14 +32025,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 76
         }
       ]
     },
@@ -32079,20 +32079,20 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 61
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "de": [
@@ -32145,20 +32145,20 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburg",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 61
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Melnik",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "en": [
@@ -32211,20 +32211,20 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 61
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "es": [
@@ -32277,20 +32277,20 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 61
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "fr": [
@@ -32343,20 +32343,20 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 61
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "it": [
@@ -32409,20 +32409,20 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 61
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "nl": [
@@ -32475,20 +32475,20 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-rumburk",
+          "name": "Rumburk",
+          "route": "/places/czechia/rumburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-nymburk",
           "name": "Nymburk",
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 61
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ]
     },
@@ -33417,6 +33417,470 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
+        }
+      ]
+    },
+    "cz-rumburk": {
+      "cs": [
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Böhmisch Leipa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-decin",
+          "name": "Tetschen",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Friedland",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Reichenberg",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Gablonz an der Neiße",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Leitmeritz",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnau",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
         }
       ]
     }
