@@ -1026,7 +1026,7 @@ export default {
         },
         {
           "id": "cz-trebic",
-          "name": "Třebíč",
+          "name": "Trebitsch",
           "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
@@ -5250,7 +5250,7 @@ export default {
         },
         {
           "id": "cz-trebic",
-          "name": "Třebíč",
+          "name": "Trebitsch",
           "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
@@ -11738,7 +11738,7 @@ export default {
         },
         {
           "id": "cz-trebic",
-          "name": "Třebíč",
+          "name": "Trebitsch",
           "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
@@ -18666,7 +18666,7 @@ export default {
         },
         {
           "id": "cz-trebic",
-          "name": "Třebíč",
+          "name": "Trebitsch",
           "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
@@ -19586,7 +19586,7 @@ export default {
         },
         {
           "id": "cz-trebic",
-          "name": "Třebíč",
+          "name": "Trebitsch",
           "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
@@ -26594,7 +26594,7 @@ export default {
         },
         {
           "id": "cz-trebic",
-          "name": "Třebíč",
+          "name": "Trebitsch",
           "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
@@ -27058,7 +27058,7 @@ export default {
         },
         {
           "id": "cz-trebic",
-          "name": "Třebíč",
+          "name": "Trebitsch",
           "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
@@ -27490,7 +27490,7 @@ export default {
         },
         {
           "id": "cz-trebic",
-          "name": "Třebíč",
+          "name": "Trebitsch",
           "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
@@ -27986,7 +27986,7 @@ export default {
         },
         {
           "id": "cz-trebic",
-          "name": "Třebíč",
+          "name": "Trebitsch",
           "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
@@ -28450,7 +28450,7 @@ export default {
         },
         {
           "id": "cz-trebic",
-          "name": "Třebíč",
+          "name": "Trebitsch",
           "route": "/places/czechia/trebic",
           "country_code": "CZ",
           "type": "city",
