@@ -1,7 +1,7 @@
 export default {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 16,
+  "source_registry_version": 17,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 63,
+  "destination_count": 64,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -2831,6 +2831,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -2853,14 +2861,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-plasy",
-          "name": "Plasy",
-          "route": "/places/czechia/plasy",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 59
         }
       ],
       "de": [
@@ -2897,6 +2897,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplitz",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakonitz",
           "route": "/places/czechia/rakovnik",
@@ -2919,14 +2927,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-plasy",
-          "name": "Plasy",
-          "route": "/places/czechia/plasy",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 59
         }
       ],
       "en": [
@@ -2963,6 +2963,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -2985,14 +2993,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-plasy",
-          "name": "Plasy",
-          "route": "/places/czechia/plasy",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 59
         }
       ],
       "es": [
@@ -3029,6 +3029,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -3051,14 +3059,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-plasy",
-          "name": "Plasy",
-          "route": "/places/czechia/plasy",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 59
         }
       ],
       "fr": [
@@ -3095,6 +3095,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -3117,14 +3125,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-plasy",
-          "name": "Plasy",
-          "route": "/places/czechia/plasy",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 59
         }
       ],
       "it": [
@@ -3161,6 +3161,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -3183,14 +3191,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-plasy",
-          "name": "Plasy",
-          "route": "/places/czechia/plasy",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 59
         }
       ],
       "nl": [
@@ -3227,6 +3227,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -3249,14 +3257,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-plasy",
-          "name": "Plasy",
-          "route": "/places/czechia/plasy",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 59
         }
       ]
     },
@@ -5631,19 +5631,19 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-sokolov",
-          "name": "Sokolov",
-          "route": "/places/czechia/sokolov",
-          "country_code": "CZ",
-          "type": "city",
           "distance_km": 50
         }
       ],
@@ -5697,19 +5697,19 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplitz",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-sokolov",
-          "name": "Sokolov",
-          "route": "/places/czechia/sokolov",
-          "country_code": "CZ",
-          "type": "city",
           "distance_km": 50
         }
       ],
@@ -5763,19 +5763,19 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-sokolov",
-          "name": "Sokolov",
-          "route": "/places/czechia/sokolov",
-          "country_code": "CZ",
-          "type": "city",
           "distance_km": 50
         }
       ],
@@ -5829,19 +5829,19 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-sokolov",
-          "name": "Sokolov",
-          "route": "/places/czechia/sokolov",
-          "country_code": "CZ",
-          "type": "city",
           "distance_km": 50
         }
       ],
@@ -5895,19 +5895,19 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-sokolov",
-          "name": "Sokolov",
-          "route": "/places/czechia/sokolov",
-          "country_code": "CZ",
-          "type": "city",
           "distance_km": 50
         }
       ],
@@ -5961,19 +5961,19 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-sokolov",
-          "name": "Sokolov",
-          "route": "/places/czechia/sokolov",
-          "country_code": "CZ",
-          "type": "city",
           "distance_km": 50
         }
       ],
@@ -6027,19 +6027,19 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-plasy",
           "name": "Plasy",
           "route": "/places/czechia/plasy",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-sokolov",
-          "name": "Sokolov",
-          "route": "/places/czechia/sokolov",
-          "country_code": "CZ",
-          "type": "city",
           "distance_km": 50
         }
       ]
@@ -9327,6 +9327,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -9349,14 +9357,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 38
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "de": [
@@ -9393,6 +9393,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplitz",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -9415,14 +9423,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 38
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beraun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "en": [
@@ -9459,6 +9459,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -9481,14 +9489,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 38
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "es": [
@@ -9525,6 +9525,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -9547,14 +9555,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 38
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "fr": [
@@ -9591,6 +9591,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -9613,14 +9621,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 38
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "it": [
@@ -9657,6 +9657,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -9679,14 +9687,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 38
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "nl": [
@@ -9723,6 +9723,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -9745,14 +9753,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 38
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ]
     },
@@ -22287,6 +22287,14 @@ export default {
     "cz-usti-nad-labem": {
       "cs": [
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -22341,17 +22349,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "de": [
+        {
+          "id": "cz-teplice",
+          "name": "Teplitz",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
         {
           "id": "cz-most",
           "name": "Brüx",
@@ -22407,18 +22415,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakonitz",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "en": [
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -22473,18 +22481,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "es": [
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -22539,18 +22547,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "fr": [
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -22605,18 +22613,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "it": [
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -22671,18 +22679,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "nl": [
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -22737,14 +22745,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ]
     },
@@ -22791,6 +22791,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -22805,14 +22813,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 45
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "de": [
@@ -22857,6 +22857,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplitz",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -22871,14 +22879,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 45
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "en": [
@@ -22923,6 +22923,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -22937,14 +22945,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 45
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "es": [
@@ -22989,6 +22989,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -23003,14 +23011,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 45
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "fr": [
@@ -23055,6 +23055,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -23069,14 +23077,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 45
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "it": [
@@ -23121,6 +23121,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -23135,14 +23143,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 45
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "nl": [
@@ -23187,6 +23187,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -23201,14 +23209,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 45
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ]
     },
@@ -28799,6 +28799,14 @@ export default {
           "distance_km": 20
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
           "id": "cz-zatec",
           "name": "Žatec",
           "route": "/places/czechia/zatec",
@@ -28837,14 +28845,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 61
         }
       ],
       "de": [
@@ -28860,6 +28860,14 @@ export default {
           "id": "cz-louny",
           "name": "Laun",
           "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplitz",
+          "route": "/places/czechia/teplice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 20
@@ -28903,14 +28911,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Melnik",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 61
         }
       ],
       "en": [
@@ -28931,6 +28931,14 @@ export default {
           "distance_km": 20
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
           "id": "cz-zatec",
           "name": "Žatec",
           "route": "/places/czechia/zatec",
@@ -28969,14 +28977,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 61
         }
       ],
       "es": [
@@ -28997,6 +28997,14 @@ export default {
           "distance_km": 20
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
           "id": "cz-zatec",
           "name": "Žatec",
           "route": "/places/czechia/zatec",
@@ -29035,14 +29043,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 61
         }
       ],
       "fr": [
@@ -29063,6 +29063,14 @@ export default {
           "distance_km": 20
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
           "id": "cz-zatec",
           "name": "Žatec",
           "route": "/places/czechia/zatec",
@@ -29101,14 +29109,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 61
         }
       ],
       "it": [
@@ -29129,6 +29129,14 @@ export default {
           "distance_km": 20
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
           "id": "cz-zatec",
           "name": "Žatec",
           "route": "/places/czechia/zatec",
@@ -29167,14 +29175,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 61
         }
       ],
       "nl": [
@@ -29195,6 +29195,14 @@ export default {
           "distance_km": 20
         },
         {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
           "id": "cz-zatec",
           "name": "Žatec",
           "route": "/places/czechia/zatec",
@@ -29233,6 +29241,58 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
+        }
+      ]
+    },
+    "cz-teplice": {
+      "cs": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-zatec",
+          "name": "Žatec",
+          "route": "/places/czechia/zatec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
         },
         {
           "id": "cz-melnik",
@@ -29240,7 +29300,411 @@ export default {
           "route": "/places/czechia/melnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 61
+          "distance_km": 56
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
+          "id": "cz-most",
+          "name": "Brüx",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-louny",
+          "name": "Laun",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Komotau",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-zatec",
+          "name": "Saaz",
+          "route": "/places/czechia/zatec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-kadan",
+          "name": "Kaaden",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Melnik",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-zatec",
+          "name": "Žatec",
+          "route": "/places/czechia/zatec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-zatec",
+          "name": "Žatec",
+          "route": "/places/czechia/zatec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-zatec",
+          "name": "Žatec",
+          "route": "/places/czechia/zatec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-zatec",
+          "name": "Žatec",
+          "route": "/places/czechia/zatec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 15
+        },
+        {
+          "id": "cz-most",
+          "name": "Most",
+          "route": "/places/czechia/most",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-chomutov",
+          "name": "Chomutov",
+          "route": "/places/czechia/chomutov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-zatec",
+          "name": "Žatec",
+          "route": "/places/czechia/zatec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-kadan",
+          "name": "Kadaň",
+          "route": "/places/czechia/kadan",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "registry_version": 16,
+  "registry_version": 17,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -2397,6 +2397,49 @@
       ],
       "editorial_notes": "Severočeské město s mimořádným příběhem zániku historického centra kvůli těžbě hnědého uhlí a záchrany pozdně gotického kostela Nanebevzetí Panny Marie jeho přesunem v roce 1975. Reprezentativní bod je u budovy magistrátu a turistického informačního centra na 1. náměstí.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-teplice",
+      "name": "Teplice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/teplice",
+      "source_file": "functions/[lang]/places/czechia/teplice.js",
+      "coordinates": {
+        "lat": 50.637778,
+        "lon": 13.825306
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Teplice",
+        "de": "Teplitz",
+        "en": "Teplice",
+        "es": "Teplice",
+        "fr": "Teplice",
+        "it": "Teplice",
+        "nl": "Teplice"
+      },
+      "aliases": [
+        "Teplitz",
+        "Teplitz-Schönau",
+        "Teplitz-Schonau"
+      ],
+      "editorial_notes": "Historické lázeňské město s minerálními prameny; románské pozůstatky kláštera založeného královnou Juditou ve 2. polovině 12. století, teplický zámek a Regionální muzeum, lázeňské domy a přezdívka Malá Paříž; rodiště polárníka a malíře Julia Payera.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
