@@ -1,5 +1,5 @@
 {
-  "registry_version": 10,
+  "registry_version": 11,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -48,6 +48,90 @@
     "retired"
   ],
   "destinations": [
+    {
+      "id": "cz-benesov",
+      "name": "Benešov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/benesov",
+      "source_file": "functions/[lang]/places/czechia/benesov.js",
+      "coordinates": {
+        "lat": 49.7831,
+        "lon": 14.68976
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Benešov",
+        "de": "Beneschau",
+        "en": "Benešov",
+        "es": "Benešov",
+        "fr": "Benešov",
+        "it": "Benešov",
+        "nl": "Benešov"
+      },
+      "aliases": [
+        "Beneschau",
+        "Benesov"
+      ],
+      "editorial_notes": "Historické město na Karlově s pozůstatky gotického minoritského kláštera, piaristickým kolegiem a kostelem sv. Anny; významné vazby na zámek Konopiště a Františka Ferdinanda d’Este. Reprezentativní bod je v oblasti Masarykova náměstí.",
+      "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-beroun",
+      "name": "Beroun",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/beroun",
+      "source_file": "functions/[lang]/places/czechia/beroun.js",
+      "coordinates": {
+        "lat": 49.964079,
+        "lon": 14.074586
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Beroun",
+        "de": "Beraun",
+        "en": "Beroun",
+        "es": "Beroun",
+        "fr": "Beroun",
+        "it": "Beroun",
+        "nl": "Beroun"
+      },
+      "aliases": [
+        "Beraun",
+        "Verona"
+      ],
+      "editorial_notes": "Historické královské město na trase Praha–Plzeň; Plzeňská brána, středověké hradby a tradice berounské keramiky.",
+      "created_from": "new_city_landing_page"
+    },
     {
       "id": "cz-brno",
       "name": "Brno",
@@ -214,6 +298,48 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "cz-frantiskovy-lazne",
+      "name": "Františkovy Lázně",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/frantiskovy-lazne",
+      "source_file": "functions/[lang]/places/czechia/frantiskovy-lazne.js",
+      "coordinates": {
+        "lat": 50.117222,
+        "lon": 12.350556
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Františkovy Lázně",
+        "de": "Franzensbad",
+        "en": "Františkovy Lázně",
+        "es": "Františkovy Lázně",
+        "fr": "Františkovy Lázně",
+        "it": "Františkovy Lázně",
+        "nl": "Františkovy Lázně"
+      },
+      "aliases": [
+        "Franzensbad",
+        "Frantiskovy Lazne"
+      ],
+      "editorial_notes": "UNESCO World Heritage component of The Great Spa Towns of Europe. Representative coordinates follow the UNESCO component-point location; the map viewport is separately centred on the historic spa centre.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
       "id": "cz-hluboka-nad-vltavou",
       "name": "Hluboká nad Vltavou",
       "country_code": "CZ",
@@ -245,6 +371,82 @@
       "created_from": "existing_page_inventory"
     },
     {
+      "id": "cz-holasovice",
+      "name": "Holašovice",
+      "country_code": "CZ",
+      "type": "historic_area",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/holasovice",
+      "source_file": "functions/[lang]/places/czechia/holasovice.js",
+      "coordinates": {
+        "lat": 48.9696389,
+        "lon": 14.2726111
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Holašovice",
+        "de": "Holašovice",
+        "en": "Holašovice",
+        "es": "Holašovice",
+        "fr": "Holašovice",
+        "it": "Holašovice",
+        "nl": "Holašovice"
+      },
+      "aliases": [
+        "Holasovice",
+        "Holašovice Historic Village",
+        "Holašovice Historic Village Reservation"
+      ],
+      "editorial_notes": "Vesnická památková rezervace UNESCO; 23 usedlostí kolem obdélné návsi, středověký půdorys a jihočeské selské baroko rozvíjené zejména v letech 1840–1855.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-jindrichuv-hradec",
+      "name": "Jindřichův Hradec",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/jindrichuv-hradec",
+      "source_file": "functions/[lang]/places/czechia/jindrichuv-hradec.js",
+      "coordinates": {
+        "lat": 49.144,
+        "lon": 15.003
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [
+        "Neuhaus"
+      ],
+      "editorial_notes": "Historické centrum s náměstím Míru a renesančním zámkem u rybníka Vajgar.",
+      "created_from": "new_destination_page"
+    },
+    {
       "id": "cz-karlovy-vary",
       "name": "Karlovy Vary",
       "country_code": "CZ",
@@ -274,6 +476,91 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-karlstejn",
+      "name": "Hrad Karlštejn",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/karlstejn",
+      "source_file": "functions/[lang]/places/czechia/karlstejn.js",
+      "coordinates": {
+        "lat": 49.939444,
+        "lon": 14.188333
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Karlštejn",
+        "de": "Burg Karlštejn",
+        "en": "Karlštejn Castle",
+        "es": "Castillo de Karlštejn",
+        "fr": "Château de Karlštejn",
+        "it": "Castello di Karlštejn",
+        "nl": "Burcht Karlštejn"
+      },
+      "aliases": [
+        "Karlštejn",
+        "Karlstein Castle",
+        "Burg Karlstein"
+      ],
+      "editorial_notes": "Gotický císařský hrad založený Karlem IV. roku 1348 jako reprezentativní sídlo a pokladnice pro svaté relikvie a korunovační klenoty; kaple sv. Kříže s 129 deskovými obrazy Mistra Theodorika.",
+      "created_from": "new_landmark_landing_page"
+    },
+    {
+      "id": "cz-kladno",
+      "name": "Kladno",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kladno",
+      "source_file": "functions/[lang]/places/czechia/kladno.js",
+      "coordinates": {
+        "lat": 50.14731,
+        "lon": 14.10345
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kladno",
+        "de": "Kladno",
+        "en": "Kladno",
+        "es": "Kladno",
+        "fr": "Kladno",
+        "it": "Kladno",
+        "nl": "Kladno"
+      },
+      "aliases": [
+        "Kladno",
+        "Kladen"
+      ],
+      "editorial_notes": "Středočeské město s barokním zámkem přestavěným podle K. I. Dientzenhofera, radnicí na náměstí Starosty Pavla a průmyslovým dědictvím spojeným s nálezem uhlí roku 1846, hutí Poldi a hornickým skanzenem Mayrau.",
+      "created_from": "new_central_bohemia_destination"
     },
     {
       "id": "cz-klatovy",
@@ -311,6 +598,48 @@
       ],
       "editorial_notes": "Královské město na historické obchodní cestě do Bavorska; reprezentativní bod je historické centrum u Černé věže.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-kolin",
+      "name": "Kolín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kolin",
+      "source_file": "functions/[lang]/places/czechia/kolin.js",
+      "coordinates": {
+        "lat": 50.02663,
+        "lon": 15.20177
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kolín",
+        "de": "Kolín",
+        "en": "Kolín",
+        "es": "Kolín",
+        "fr": "Kolín",
+        "it": "Kolín",
+        "nl": "Kolín"
+      },
+      "aliases": [
+        "Colonia Nova ad Albim",
+        "Köln an der Elbe"
+      ],
+      "editorial_notes": "Královské město na Labi s gotickým chrámem sv. Bartoloměje, historickou židovskou čtvrtí a vazbou na bitvu u Kolína roku 1757; reprezentativní bod v historickém centru.",
+      "created_from": "new_destination_page"
     },
     {
       "id": "cz-kutna-hora",
@@ -355,6 +684,49 @@
       "created_from": "destination_page_rework"
     },
     {
+      "id": "cz-lipensko",
+      "name": "Lipensko",
+      "country_code": "CZ",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/lipensko",
+      "source_file": "functions/[lang]/places/czechia/lipensko.js",
+      "coordinates": {
+        "lat": 48.7379680987,
+        "lon": 14.1105410671
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lipensko",
+        "de": "Lipno-Gebiet",
+        "en": "Lipno Region",
+        "es": "Región de Lipno",
+        "fr": "Région de Lipno",
+        "it": "Regione di Lipno",
+        "nl": "Lipno-regio"
+      },
+      "aliases": [
+        "Lipno",
+        "Lipno Reservoir",
+        "Lipno-Stausee"
+      ],
+      "editorial_notes": "Turistická oblast kolem vodní nádrže Lipno a horní Vltavy; reprezentativní bod je oficiální GPS poloha obce Černá v Pošumaví.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
       "id": "cz-marianske-lazne",
       "name": "Mariánské Lázně",
       "country_code": "CZ",
@@ -384,6 +756,134 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-melnik",
+      "name": "Mělník",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/melnik",
+      "source_file": "functions/[lang]/places/czechia/melnik.js",
+      "coordinates": {
+        "lat": 50.35056,
+        "lon": 14.47417
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mělník",
+        "de": "Melnik",
+        "en": "Mělník",
+        "es": "Mělník",
+        "fr": "Mělník",
+        "it": "Mělník",
+        "nl": "Mělník"
+      },
+      "aliases": [
+        "Melnik",
+        "Melnick",
+        "Mielnik"
+      ],
+      "editorial_notes": "Historické královské věnné město na ostrohu nad soutokem Labe a Vltavy; raně středověké hradiště Pšovanů, kněžna Emma a její denáry, chrám sv. Petra a Pavla, zámek a staletá vinařská tradice.",
+      "created_from": "new_central_bohemia_destination"
+    },
+    {
+      "id": "cz-mlada-boleslav",
+      "name": "Mladá Boleslav",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/mlada-boleslav",
+      "source_file": "functions/[lang]/places/czechia/mlada-boleslav.js",
+      "coordinates": {
+        "lat": 50.4102,
+        "lon": 14.9026
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mladá Boleslav",
+        "de": "Jungbunzlau",
+        "en": "Mladá Boleslav",
+        "es": "Mladá Boleslav",
+        "fr": "Mladá Boleslav",
+        "it": "Mladá Boleslav",
+        "nl": "Mladá Boleslav"
+      },
+      "aliases": [
+        "Jungbunzlau",
+        "Jung-Bunzlau",
+        "Mlada Boleslav"
+      ],
+      "editorial_notes": "Historické město nad Jizerou s hradem založeným ve druhé polovině 10. století, palácem Templ a Staroměstským náměstím; zároveň rodiště automobilové tradice Laurin & Klement, jejíž dílna zde začala v prosinci 1895.",
+      "created_from": "new_central_bohemia_destination"
+    },
+    {
+      "id": "cz-nymburk",
+      "name": "Nymburk",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/nymburk",
+      "source_file": "functions/[lang]/places/czechia/nymburk.js",
+      "coordinates": {
+        "lat": 50.1862,
+        "lon": 15.0411
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nymburk",
+        "de": "Nymburk",
+        "en": "Nymburk",
+        "es": "Nymburk",
+        "fr": "Nymburk",
+        "it": "Nymburk",
+        "nl": "Nymburk"
+      },
+      "aliases": [
+        "Neuenburch",
+        "Nimburg"
+      ],
+      "editorial_notes": "Královské město na Labi založené Přemyslem Otakarem II., charakteristické dochovanými cihlovými gotickými hradbami, kostelem sv. Jiljí a spojením s Bohumilem Hrabalem.",
+      "created_from": "new_central_bohemia_destination"
     },
     {
       "id": "cz-ostrava",
@@ -417,6 +917,88 @@
       "created_from": "existing_page_inventory"
     },
     {
+      "id": "cz-pisek",
+      "name": "Písek",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/pisek",
+      "source_file": "functions/[lang]/places/czechia/pisek.js",
+      "coordinates": {
+        "lat": 49.3085,
+        "lon": 14.1469
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Písek",
+        "de": "Písek",
+        "en": "Písek",
+        "es": "Písek",
+        "fr": "Písek",
+        "it": "Písek",
+        "nl": "Písek"
+      },
+      "aliases": [
+        "Pisek"
+      ],
+      "editorial_notes": "Historické královské město na Otavě; reprezentativní fotografie Alšova náměstí.",
+      "created_from": "direct_destination_request"
+    },
+    {
+      "id": "cz-plasy",
+      "name": "Plasy",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/plasy",
+      "source_file": "functions/[lang]/places/czechia/plasy.js",
+      "coordinates": {
+        "lat": 49.934548,
+        "lon": 13.390104
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Plasy",
+        "de": "Plasy",
+        "en": "Plasy",
+        "es": "Plasy",
+        "fr": "Plasy",
+        "it": "Plasy",
+        "nl": "Plasy"
+      },
+      "aliases": [
+        "Plass"
+      ],
+      "editorial_notes": "Město a areál bývalého cisterciáckého kláštera v okrese Plzeň-sever. Reprezentativní bod je u monumentálního konventu Jana Blažeje Santiniho-Aichela; základy tvoří přibližně 5 100 dubových pilotů udržovaných pod vodou.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
       "id": "cz-plzen",
       "name": "Plzeň",
       "country_code": "CZ",
@@ -446,6 +1028,90 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-podebrady",
+      "name": "Poděbrady",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/podebrady",
+      "source_file": "functions/[lang]/places/czechia/podebrady.js",
+      "coordinates": {
+        "lat": 50.142,
+        "lon": 15.1184
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poděbrady",
+        "de": "Podiebrad",
+        "en": "Poděbrady",
+        "es": "Poděbrady",
+        "fr": "Poděbrady",
+        "it": "Poděbrady",
+        "nl": "Poděbrady"
+      },
+      "aliases": [
+        "Podiebrad",
+        "Podebrady"
+      ],
+      "editorial_notes": "Historické město na Labi spojené s českým králem Jiřím z Poděbrad a s lázeňskou tradicí zahájenou po objevu uhličité minerální vody v roce 1905.",
+      "created_from": "new_central_bohemia_destination"
+    },
+    {
+      "id": "cz-prachatice",
+      "name": "Prachatice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prachatice",
+      "source_file": "functions/[lang]/places/czechia/prachatice.js",
+      "coordinates": {
+        "lat": 49.012797,
+        "lon": 13.997767
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prachatice",
+        "de": "Prachatitz",
+        "en": "Prachatice",
+        "es": "Prachatice",
+        "fr": "Prachatice",
+        "it": "Prachatice",
+        "nl": "Prachatice"
+      },
+      "aliases": [
+        "Prachatitz",
+        "Prahatice"
+      ],
+      "editorial_notes": "Historické město na Zlaté stezce; reprezentativní souřadnice odpovídají Velkému náměstí.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-prague-castle",
@@ -489,6 +1155,51 @@
       ],
       "editorial_notes": "Významný hradní komplex a historické sídlo českých panovníků i prezidentů; samostatná turistická destinace zahrnující katedrálu sv. Víta, Starý královský palác, baziliku sv. Jiří a Zlatou uličku.",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-prague-charles-bridge",
+      "name": "Karlův most",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/charles-bridge",
+      "source_file": "functions/[lang]/places/czechia/prague/charles-bridge.js",
+      "coordinates": {
+        "lat": 50.0865,
+        "lon": 14.4114
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Karlův most",
+        "de": "Karlsbrücke",
+        "en": "Charles Bridge",
+        "es": "Puente de Carlos",
+        "fr": "Pont Charles",
+        "it": "Ponte Carlo",
+        "nl": "Karelsbrug"
+      },
+      "aliases": [
+        "Kamenný most",
+        "Pražský most",
+        "Charles Bridge",
+        "Karlsbrücke",
+        "Pont Charles"
+      ],
+      "editorial_notes": "Gotický kamenný most přes Vltavu spojující Staré Město a Malou Stranu; stavba zahájena roku 1357 za Karla IV. Průvodce pokrývá mostecké věže, sochařskou výzdobu, povodně a legendu o Janu Nepomuckém.",
+      "created_from": "new_destination_page"
     },
     {
       "id": "cz-prague-national-theatre",
@@ -575,6 +1286,296 @@
       "created_from": "existing_page_inventory"
     },
     {
+      "id": "cz-prague-wenceslas-square",
+      "name": "Václavské náměstí",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/wenceslas-square",
+      "source_file": "functions/[lang]/places/czechia/prague/wenceslas-square.js",
+      "coordinates": {
+        "lat": 50.0798,
+        "lon": 14.4297
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Václavské náměstí",
+        "de": "Wenzelsplatz",
+        "en": "Wenceslas Square",
+        "es": "Plaza de Wenceslao",
+        "fr": "Place Venceslas",
+        "it": "Piazza San Venceslao",
+        "nl": "Wenceslausplein"
+      },
+      "aliases": [
+        "Koňský trh",
+        "Wenceslas Square",
+        "Wenzelsplatz",
+        "Place Venceslas"
+      ],
+      "editorial_notes": "Pražský historický bulvár založený roku 1348 jako Koňský trh; dominantu tvoří jezdecký pomník sv. Václava od J. V. Myslbeka. Samostatný průvodce vysvětluje život knížete Václava i význam náměstí v moderních českých dějinách.",
+      "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-prestice",
+      "name": "Přeštice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prestice",
+      "source_file": "functions/[lang]/places/czechia/prestice.js",
+      "coordinates": {
+        "lat": 49.570022,
+        "lon": 13.328608
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Přeštice",
+        "de": "Přeštice",
+        "en": "Přeštice",
+        "es": "Přeštice",
+        "fr": "Přeštice",
+        "it": "Přeštice",
+        "nl": "Přeštice"
+      },
+      "aliases": [
+        "Prestice",
+        "Pschestitz"
+      ],
+      "editorial_notes": "Město v okrese Plzeň-jih reprezentované dominantním barokním chrámem Nanebevzetí Panny Marie. Reprezentativní bod je u chrámu; nejde o mapový výřez.",
+      "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-pribram",
+      "name": "Příbram",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/pribram",
+      "source_file": "functions/[lang]/places/czechia/pribram.js",
+      "coordinates": {
+        "lat": 49.688514,
+        "lon": 14.009773
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Příbram",
+        "de": "Příbram",
+        "en": "Příbram",
+        "es": "Příbram",
+        "fr": "Příbram",
+        "it": "Příbram",
+        "nl": "Příbram"
+      },
+      "aliases": [
+        "Pribram"
+      ],
+      "editorial_notes": "Okresní město na úpatí Brd s významným dědictvím těžby stříbra, olova a uranu; královské horní město od roku 1579. Dominantou města je barokní poutní areál Svatá Hora; reprezentativní souřadnice ukazují na náměstí T. G. Masaryka.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-rakovnik",
+      "name": "Rakovník",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/rakovnik",
+      "source_file": "functions/[lang]/places/czechia/rakovnik.js",
+      "coordinates": {
+        "lat": 50.1036,
+        "lon": 13.7336
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rakovník",
+        "de": "Rakonitz",
+        "en": "Rakovník",
+        "es": "Rakovník",
+        "fr": "Rakovník",
+        "it": "Rakovník",
+        "nl": "Rakovník"
+      },
+      "aliases": [
+        "Rakonitz"
+      ],
+      "editorial_notes": "Historické královské město s pozdně gotickými městskými branami, kostelem sv. Bartoloměje a tradicí chmelařství a pivovarnictví.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-rokycany",
+      "name": "Rokycany",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/rokycany",
+      "source_file": "functions/[lang]/places/czechia/rokycany.js",
+      "coordinates": {
+        "lat": 49.742278,
+        "lon": 13.596
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rokycany",
+        "de": "Rokycany",
+        "en": "Rokycany",
+        "es": "Rokycany",
+        "fr": "Rokycany",
+        "it": "Rokycany",
+        "nl": "Rokycany"
+      },
+      "aliases": [
+        "Rokitzan"
+      ],
+      "editorial_notes": "Historické královské město v okrese Rokycany. Reprezentativní bod je na náměstí Josefa Urbana u kostela Panny Marie Sněžné a Mariánského sloupu; městskou památkovou zónu doplňuje radnice s monumentálním obrazem Jana Rokycany od Alfonse Muchy.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-slavonice",
+      "name": "Slavonice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/slavonice",
+      "source_file": "functions/[lang]/places/czechia/slavonice.js",
+      "coordinates": {
+        "lat": 48.9979,
+        "lon": 15.3512
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Slavonice",
+        "de": "Slavonice",
+        "en": "Slavonice",
+        "es": "Slavonice",
+        "fr": "Slavonice",
+        "it": "Slavonice",
+        "nl": "Slavonice"
+      },
+      "aliases": [],
+      "editorial_notes": "Městská památková rezervace; renesanční měšťanské domy se sgrafity, náměstí Míru a Horní náměstí, kostel Nanebevzetí Panny Marie s městskou věží, středověké podzemí. Renesanční domy jsou na předběžném seznamu UNESCO, nikoli na Seznamu světového dědictví.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-sokolov",
+      "name": "Sokolov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/sokolov",
+      "source_file": "functions/[lang]/places/czechia/sokolov.js",
+      "coordinates": {
+        "lat": 50.180583,
+        "lon": 12.639028
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sokolov",
+        "de": "Sokolov",
+        "en": "Sokolov",
+        "es": "Sokolov",
+        "fr": "Sokolov",
+        "it": "Sokolov",
+        "nl": "Sokolov"
+      },
+      "aliases": [
+        "Falknov nad Ohří",
+        "Falkenau an der Eger"
+      ],
+      "editorial_notes": "Historické město na soutoku Ohře a Svatavy. Reprezentativním bodem je Staré náměstí; hlavními motivy jsou klasicistní zámek s Muzeem Sokolov, městská kašna se sokolníkem a dědictví těžby hnědého uhlí.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
       "id": "cz-spilberk",
       "name": "Špilberk",
       "country_code": "CZ",
@@ -606,6 +1607,121 @@
       "created_from": "existing_page_inventory"
     },
     {
+      "id": "cz-strakonice",
+      "name": "Strakonice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/strakonice",
+      "source_file": "functions/[lang]/places/czechia/strakonice.js",
+      "coordinates": {
+        "lat": 49.25816,
+        "lon": 13.90104
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Strakonice",
+        "de": "Strakonice",
+        "en": "Strakonice",
+        "es": "Strakonice",
+        "fr": "Strakonice",
+        "it": "Strakonice",
+        "nl": "Strakonice"
+      },
+      "aliases": [
+        "Strakonitz"
+      ],
+      "editorial_notes": "Historické město na soutoku Otavy a Volyňky; hrad spojený s johanity a maltézskými rytíři a dlouhá dudácká tradice.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-tabor",
+      "name": "Tábor",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/tabor",
+      "source_file": "functions/[lang]/places/czechia/tabor.js",
+      "coordinates": {
+        "lat": 49.4141,
+        "lon": 14.6587
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [
+        "Tabor"
+      ],
+      "editorial_notes": "Historické husitské město; reprezentativní souřadnice odpovídají Žižkovu náměstí.",
+      "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-tachov",
+      "name": "Tachov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/tachov",
+      "source_file": "functions/[lang]/places/czechia/tachov.js",
+      "coordinates": {
+        "lat": 49.795,
+        "lon": 12.6335
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tachov",
+        "de": "Tachau",
+        "en": "Tachov",
+        "es": "Tachov",
+        "fr": "Tachov",
+        "it": "Tachov",
+        "nl": "Tachov"
+      },
+      "aliases": [
+        "Tachau"
+      ],
+      "editorial_notes": "Historické královské město v okrese Tachov. Reprezentativní bod je v historickém centru u gotického kostela Nanebevzetí Panny Marie; významnými motivy jsou dochované městské hradby a jízdárna ve Světcích.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
       "id": "cz-trebic",
       "name": "Třebíč",
       "country_code": "CZ",
@@ -635,6 +1751,40 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-trebon",
+      "name": "Třeboň",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/trebon",
+      "source_file": "functions/[lang]/places/czechia/trebon.js",
+      "coordinates": {
+        "lat": 49.003951,
+        "lon": 14.770813
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [
+        "Trebon",
+        "Wittingau"
+      ],
+      "editorial_notes": "Historické město v krajině třeboňských rybníků; reprezentativní souřadnice odpovídají Masarykovu náměstí.",
+      "created_from": "new_destination_page"
     },
     {
       "id": "cz-usti-nad-labem",
@@ -1038,1114 +2188,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-trebon",
-      "name": "Třeboň",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/trebon",
-      "source_file": "functions/[lang]/places/czechia/trebon.js",
-      "coordinates": {
-        "lat": 49.003951,
-        "lon": 14.770813
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {},
-      "aliases": [
-        "Trebon",
-        "Wittingau"
-      ],
-      "editorial_notes": "Historické město v krajině třeboňských rybníků; reprezentativní souřadnice odpovídají Masarykovu náměstí.",
-      "created_from": "new_destination_page"
-    },
-    {
-      "id": "cz-tabor",
-      "name": "Tábor",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/tabor",
-      "source_file": "functions/[lang]/places/czechia/tabor.js",
-      "coordinates": {
-        "lat": 49.4141,
-        "lon": 14.6587
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {},
-      "aliases": [
-        "Tabor"
-      ],
-      "editorial_notes": "Historické husitské město; reprezentativní souřadnice odpovídají Žižkovu náměstí.",
-      "created_from": "new_destination_page"
-    },
-    {
-      "id": "cz-jindrichuv-hradec",
-      "name": "Jindřichův Hradec",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/jindrichuv-hradec",
-      "source_file": "functions/[lang]/places/czechia/jindrichuv-hradec.js",
-      "coordinates": {
-        "lat": 49.144,
-        "lon": 15.003
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {},
-      "aliases": [
-        "Neuhaus"
-      ],
-      "editorial_notes": "Historické centrum s náměstím Míru a renesančním zámkem u rybníka Vajgar.",
-      "created_from": "new_destination_page"
-    },
-    {
-      "id": "cz-slavonice",
-      "name": "Slavonice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/slavonice",
-      "source_file": "functions/[lang]/places/czechia/slavonice.js",
-      "coordinates": {
-        "lat": 48.9979,
-        "lon": 15.3512
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Slavonice",
-        "de": "Slavonice",
-        "en": "Slavonice",
-        "es": "Slavonice",
-        "fr": "Slavonice",
-        "it": "Slavonice",
-        "nl": "Slavonice"
-      },
-      "aliases": [],
-      "editorial_notes": "Městská památková rezervace; renesanční měšťanské domy se sgrafity, náměstí Míru a Horní náměstí, kostel Nanebevzetí Panny Marie s městskou věží, středověké podzemí. Renesanční domy jsou na předběžném seznamu UNESCO, nikoli na Seznamu světového dědictví.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-pisek",
-      "name": "Písek",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/pisek",
-      "source_file": "functions/[lang]/places/czechia/pisek.js",
-      "coordinates": {
-        "lat": 49.3085,
-        "lon": 14.1469
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Písek",
-        "de": "Písek",
-        "en": "Písek",
-        "es": "Písek",
-        "fr": "Písek",
-        "it": "Písek",
-        "nl": "Písek"
-      },
-      "aliases": [
-        "Pisek"
-      ],
-      "editorial_notes": "Historické královské město na Otavě; reprezentativní fotografie Alšova náměstí.",
-      "created_from": "direct_destination_request"
-    },
-    {
-      "id": "cz-strakonice",
-      "name": "Strakonice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/strakonice",
-      "source_file": "functions/[lang]/places/czechia/strakonice.js",
-      "coordinates": {
-        "lat": 49.25816,
-        "lon": 13.90104
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Strakonice",
-        "de": "Strakonice",
-        "en": "Strakonice",
-        "es": "Strakonice",
-        "fr": "Strakonice",
-        "it": "Strakonice",
-        "nl": "Strakonice"
-      },
-      "aliases": [
-        "Strakonitz"
-      ],
-      "editorial_notes": "Historické město na soutoku Otavy a Volyňky; hrad spojený s johanity a maltézskými rytíři a dlouhá dudácká tradice.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-prachatice",
-      "name": "Prachatice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/prachatice",
-      "source_file": "functions/[lang]/places/czechia/prachatice.js",
-      "coordinates": {
-        "lat": 49.012797,
-        "lon": 13.997767
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Prachatice",
-        "de": "Prachatitz",
-        "en": "Prachatice",
-        "es": "Prachatice",
-        "fr": "Prachatice",
-        "it": "Prachatice",
-        "nl": "Prachatice"
-      },
-      "aliases": [
-        "Prachatitz",
-        "Prahatice"
-      ],
-      "editorial_notes": "Historické město na Zlaté stezce; reprezentativní souřadnice odpovídají Velkému náměstí.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-lipensko",
-      "name": "Lipensko",
-      "country_code": "CZ",
-      "type": "destination_cluster",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/lipensko",
-      "source_file": "functions/[lang]/places/czechia/lipensko.js",
-      "coordinates": {
-        "lat": 48.7379680987,
-        "lon": 14.1105410671
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lipensko",
-        "de": "Lipno-Gebiet",
-        "en": "Lipno Region",
-        "es": "Región de Lipno",
-        "fr": "Région de Lipno",
-        "it": "Regione di Lipno",
-        "nl": "Lipno-regio"
-      },
-      "aliases": [
-        "Lipno",
-        "Lipno Reservoir",
-        "Lipno-Stausee"
-      ],
-      "editorial_notes": "Turistická oblast kolem vodní nádrže Lipno a horní Vltavy; reprezentativní bod je oficiální GPS poloha obce Černá v Pošumaví.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-holasovice",
-      "name": "Holašovice",
-      "country_code": "CZ",
-      "type": "historic_area",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/holasovice",
-      "source_file": "functions/[lang]/places/czechia/holasovice.js",
-      "coordinates": {
-        "lat": 48.9696389,
-        "lon": 14.2726111
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Holašovice",
-        "de": "Holašovice",
-        "en": "Holašovice",
-        "es": "Holašovice",
-        "fr": "Holašovice",
-        "it": "Holašovice",
-        "nl": "Holašovice"
-      },
-      "aliases": [
-        "Holasovice",
-        "Holašovice Historic Village",
-        "Holašovice Historic Village Reservation"
-      ],
-      "editorial_notes": "Vesnická památková rezervace UNESCO; 23 usedlostí kolem obdélné návsi, středověký půdorys a jihočeské selské baroko rozvíjené zejména v letech 1840–1855.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-prague-wenceslas-square",
-      "name": "Václavské náměstí",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/prague/wenceslas-square",
-      "source_file": "functions/[lang]/places/czechia/prague/wenceslas-square.js",
-      "coordinates": {
-        "lat": 50.0798,
-        "lon": 14.4297
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Václavské náměstí",
-        "de": "Wenzelsplatz",
-        "en": "Wenceslas Square",
-        "es": "Plaza de Wenceslao",
-        "fr": "Place Venceslas",
-        "it": "Piazza San Venceslao",
-        "nl": "Wenceslausplein"
-      },
-      "aliases": [
-        "Koňský trh",
-        "Wenceslas Square",
-        "Wenzelsplatz",
-        "Place Venceslas"
-      ],
-      "editorial_notes": "Pražský historický bulvár založený roku 1348 jako Koňský trh; dominantu tvoří jezdecký pomník sv. Václava od J. V. Myslbeka. Samostatný průvodce vysvětluje život knížete Václava i význam náměstí v moderních českých dějinách.",
-      "created_from": "new_destination_page"
-    },
-    {
-      "id": "cz-prague-charles-bridge",
-      "name": "Karlův most",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/prague/charles-bridge",
-      "source_file": "functions/[lang]/places/czechia/prague/charles-bridge.js",
-      "coordinates": {
-        "lat": 50.0865,
-        "lon": 14.4114
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Karlův most",
-        "de": "Karlsbrücke",
-        "en": "Charles Bridge",
-        "es": "Puente de Carlos",
-        "fr": "Pont Charles",
-        "it": "Ponte Carlo",
-        "nl": "Karelsbrug"
-      },
-      "aliases": [
-        "Kamenný most",
-        "Pražský most",
-        "Charles Bridge",
-        "Karlsbrücke",
-        "Pont Charles"
-      ],
-      "editorial_notes": "Gotický kamenný most přes Vltavu spojující Staré Město a Malou Stranu; stavba zahájena roku 1357 za Karla IV. Průvodce pokrývá mostecké věže, sochařskou výzdobu, povodně a legendu o Janu Nepomuckém.",
-      "created_from": "new_destination_page"
-    },
-    {
-      "id": "cz-kolin",
-      "name": "Kolín",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/kolin",
-      "source_file": "functions/[lang]/places/czechia/kolin.js",
-      "coordinates": {
-        "lat": 50.02663,
-        "lon": 15.20177
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kolín",
-        "de": "Kolín",
-        "en": "Kolín",
-        "es": "Kolín",
-        "fr": "Kolín",
-        "it": "Kolín",
-        "nl": "Kolín"
-      },
-      "aliases": [
-        "Colonia Nova ad Albim",
-        "Köln an der Elbe"
-      ],
-      "editorial_notes": "Královské město na Labi s gotickým chrámem sv. Bartoloměje, historickou židovskou čtvrtí a vazbou na bitvu u Kolína roku 1757; reprezentativní bod v historickém centru.",
-      "created_from": "new_destination_page"
-    },
-    {
-      "id": "cz-podebrady",
-      "name": "Poděbrady",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/podebrady",
-      "source_file": "functions/[lang]/places/czechia/podebrady.js",
-      "coordinates": {
-        "lat": 50.142,
-        "lon": 15.1184
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Poděbrady",
-        "de": "Podiebrad",
-        "en": "Poděbrady",
-        "es": "Poděbrady",
-        "fr": "Poděbrady",
-        "it": "Poděbrady",
-        "nl": "Poděbrady"
-      },
-      "aliases": [
-        "Podiebrad",
-        "Podebrady"
-      ],
-      "editorial_notes": "Historické město na Labi spojené s českým králem Jiřím z Poděbrad a s lázeňskou tradicí zahájenou po objevu uhličité minerální vody v roce 1905.",
-      "created_from": "new_central_bohemia_destination"
-    },
-    {
-      "id": "cz-nymburk",
-      "name": "Nymburk",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/nymburk",
-      "source_file": "functions/[lang]/places/czechia/nymburk.js",
-      "coordinates": {
-        "lat": 50.1862,
-        "lon": 15.0411
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Nymburk",
-        "de": "Nymburk",
-        "en": "Nymburk",
-        "es": "Nymburk",
-        "fr": "Nymburk",
-        "it": "Nymburk",
-        "nl": "Nymburk"
-      },
-      "aliases": [
-        "Neuenburch",
-        "Nimburg"
-      ],
-      "editorial_notes": "Královské město na Labi založené Přemyslem Otakarem II., charakteristické dochovanými cihlovými gotickými hradbami, kostelem sv. Jiljí a spojením s Bohumilem Hrabalem.",
-      "created_from": "new_central_bohemia_destination"
-    },
-    {
-      "id": "cz-mlada-boleslav",
-      "name": "Mladá Boleslav",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/mlada-boleslav",
-      "source_file": "functions/[lang]/places/czechia/mlada-boleslav.js",
-      "coordinates": {
-        "lat": 50.4102,
-        "lon": 14.9026
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mladá Boleslav",
-        "de": "Jungbunzlau",
-        "en": "Mladá Boleslav",
-        "es": "Mladá Boleslav",
-        "fr": "Mladá Boleslav",
-        "it": "Mladá Boleslav",
-        "nl": "Mladá Boleslav"
-      },
-      "aliases": [
-        "Jungbunzlau",
-        "Jung-Bunzlau",
-        "Mlada Boleslav"
-      ],
-      "editorial_notes": "Historické město nad Jizerou s hradem založeným ve druhé polovině 10. století, palácem Templ a Staroměstským náměstím; zároveň rodiště automobilové tradice Laurin & Klement, jejíž dílna zde začala v prosinci 1895.",
-      "created_from": "new_central_bohemia_destination"
-    },
-    {
-      "id": "cz-melnik",
-      "name": "Mělník",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/melnik",
-      "source_file": "functions/[lang]/places/czechia/melnik.js",
-      "coordinates": {
-        "lat": 50.35056,
-        "lon": 14.47417
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mělník",
-        "de": "Melnik",
-        "en": "Mělník",
-        "es": "Mělník",
-        "fr": "Mělník",
-        "it": "Mělník",
-        "nl": "Mělník"
-      },
-      "aliases": [
-        "Melnik",
-        "Melnick",
-        "Mielnik"
-      ],
-      "editorial_notes": "Historické královské věnné město na ostrohu nad soutokem Labe a Vltavy; raně středověké hradiště Pšovanů, kněžna Emma a její denáry, chrám sv. Petra a Pavla, zámek a staletá vinařská tradice.",
-      "created_from": "new_central_bohemia_destination"
-    },
-    {
-      "id": "cz-kladno",
-      "name": "Kladno",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/kladno",
-      "source_file": "functions/[lang]/places/czechia/kladno.js",
-      "coordinates": {
-        "lat": 50.14731,
-        "lon": 14.10345
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kladno",
-        "de": "Kladno",
-        "en": "Kladno",
-        "es": "Kladno",
-        "fr": "Kladno",
-        "it": "Kladno",
-        "nl": "Kladno"
-      },
-      "aliases": [
-        "Kladno",
-        "Kladen"
-      ],
-      "editorial_notes": "Středočeské město s barokním zámkem přestavěným podle K. I. Dientzenhofera, radnicí na náměstí Starosty Pavla a průmyslovým dědictvím spojeným s nálezem uhlí roku 1846, hutí Poldi a hornickým skanzenem Mayrau.",
-      "created_from": "new_central_bohemia_destination"
-    },
-    {
-      "id": "cz-rakovnik",
-      "name": "Rakovník",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/rakovnik",
-      "source_file": "functions/[lang]/places/czechia/rakovnik.js",
-      "coordinates": {
-        "lat": 50.1036,
-        "lon": 13.7336
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rakovník",
-        "de": "Rakonitz",
-        "en": "Rakovník",
-        "es": "Rakovník",
-        "fr": "Rakovník",
-        "it": "Rakovník",
-        "nl": "Rakovník"
-      },
-      "aliases": [
-        "Rakonitz"
-      ],
-      "editorial_notes": "Historické královské město s pozdně gotickými městskými branami, kostelem sv. Bartoloměje a tradicí chmelařství a pivovarnictví.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-beroun",
-      "name": "Beroun",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/beroun",
-      "source_file": "functions/[lang]/places/czechia/beroun.js",
-      "coordinates": {
-        "lat": 49.964079,
-        "lon": 14.074586
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Beroun",
-        "de": "Beraun",
-        "en": "Beroun",
-        "es": "Beroun",
-        "fr": "Beroun",
-        "it": "Beroun",
-        "nl": "Beroun"
-      },
-      "aliases": [
-        "Beraun",
-        "Verona"
-      ],
-      "editorial_notes": "Historické královské město na trase Praha–Plzeň; Plzeňská brána, středověké hradby a tradice berounské keramiky.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-karlstejn",
-      "name": "Hrad Karlštejn",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/karlstejn",
-      "source_file": "functions/[lang]/places/czechia/karlstejn.js",
-      "coordinates": {
-        "lat": 49.939444,
-        "lon": 14.188333
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hrad Karlštejn",
-        "de": "Burg Karlštejn",
-        "en": "Karlštejn Castle",
-        "es": "Castillo de Karlštejn",
-        "fr": "Château de Karlštejn",
-        "it": "Castello di Karlštejn",
-        "nl": "Burcht Karlštejn"
-      },
-      "aliases": [
-        "Karlštejn",
-        "Karlstein Castle",
-        "Burg Karlstein"
-      ],
-      "editorial_notes": "Gotický císařský hrad založený Karlem IV. roku 1348 jako reprezentativní sídlo a pokladnice pro svaté relikvie a korunovační klenoty; kaple sv. Kříže s 129 deskovými obrazy Mistra Theodorika.",
-      "created_from": "new_landmark_landing_page"
-    },
-    {
-      "id": "cz-pribram",
-      "name": "Příbram",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/pribram",
-      "source_file": "functions/[lang]/places/czechia/pribram.js",
-      "coordinates": {
-        "lat": 49.688514,
-        "lon": 14.009773
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Příbram",
-        "de": "Příbram",
-        "en": "Příbram",
-        "es": "Příbram",
-        "fr": "Příbram",
-        "it": "Příbram",
-        "nl": "Příbram"
-      },
-      "aliases": [
-        "Pribram"
-      ],
-      "editorial_notes": "Okresní město na úpatí Brd s významným dědictvím těžby stříbra, olova a uranu; královské horní město od roku 1579. Dominantou města je barokní poutní areál Svatá Hora; reprezentativní souřadnice ukazují na náměstí T. G. Masaryka.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-benesov",
-      "name": "Benešov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/benesov",
-      "source_file": "functions/[lang]/places/czechia/benesov.js",
-      "coordinates": {
-        "lat": 49.7831,
-        "lon": 14.68976
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Benešov",
-        "de": "Beneschau",
-        "en": "Benešov",
-        "es": "Benešov",
-        "fr": "Benešov",
-        "it": "Benešov",
-        "nl": "Benešov"
-      },
-      "aliases": [
-        "Beneschau",
-        "Benesov"
-      ],
-      "editorial_notes": "Historické město na Karlově s pozůstatky gotického minoritského kláštera, piaristickým kolegiem a kostelem sv. Anny; významné vazby na zámek Konopiště a Františka Ferdinanda d’Este. Reprezentativní bod je v oblasti Masarykova náměstí.",
-      "created_from": "new_destination_page"
-    },
-    {
-      "id": "cz-prestice",
-      "name": "Přeštice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/prestice",
-      "source_file": "functions/[lang]/places/czechia/prestice.js",
-      "coordinates": {
-        "lat": 49.570022,
-        "lon": 13.328608
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Přeštice",
-        "de": "Přeštice",
-        "en": "Přeštice",
-        "es": "Přeštice",
-        "fr": "Přeštice",
-        "it": "Přeštice",
-        "nl": "Přeštice"
-      },
-      "aliases": [
-        "Prestice",
-        "Pschestitz"
-      ],
-      "editorial_notes": "Město v okrese Plzeň-jih reprezentované dominantním barokním chrámem Nanebevzetí Panny Marie. Reprezentativní bod je u chrámu; nejde o mapový výřez.",
-      "created_from": "new_destination_page"
-    },
-    {
-      "id": "cz-plasy",
-      "name": "Plasy",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/plasy",
-      "source_file": "functions/[lang]/places/czechia/plasy.js",
-      "coordinates": {
-        "lat": 49.934548,
-        "lon": 13.390104
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Plasy",
-        "de": "Plasy",
-        "en": "Plasy",
-        "es": "Plasy",
-        "fr": "Plasy",
-        "it": "Plasy",
-        "nl": "Plasy"
-      },
-      "aliases": [
-        "Plass"
-      ],
-      "editorial_notes": "Město a areál bývalého cisterciáckého kláštera v okrese Plzeň-sever. Reprezentativní bod je u monumentálního konventu Jana Blažeje Santiniho-Aichela; základy tvoří přibližně 5 100 dubových pilotů udržovaných pod vodou.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-rokycany",
-      "name": "Rokycany",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/rokycany",
-      "source_file": "functions/[lang]/places/czechia/rokycany.js",
-      "coordinates": {
-        "lat": 49.742278,
-        "lon": 13.596
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rokycany",
-        "de": "Rokycany",
-        "en": "Rokycany",
-        "es": "Rokycany",
-        "fr": "Rokycany",
-        "it": "Rokycany",
-        "nl": "Rokycany"
-      },
-      "aliases": [
-        "Rokitzan"
-      ],
-      "editorial_notes": "Historické královské město v okrese Rokycany. Reprezentativní bod je na náměstí Josefa Urbana u kostela Panny Marie Sněžné a Mariánského sloupu; městskou památkovou zónu doplňuje radnice s monumentálním obrazem Jana Rokycany od Alfonse Muchy.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-tachov",
-      "name": "Tachov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/tachov",
-      "source_file": "functions/[lang]/places/czechia/tachov.js",
-      "coordinates": {
-        "lat": 49.795,
-        "lon": 12.6335
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Tachov",
-        "de": "Tachau",
-        "en": "Tachov",
-        "es": "Tachov",
-        "fr": "Tachov",
-        "it": "Tachov",
-        "nl": "Tachov"
-      },
-      "aliases": [
-        "Tachau"
-      ],
-      "editorial_notes": "Historické královské město v okrese Tachov. Reprezentativní bod je v historickém centru u gotického kostela Nanebevzetí Panny Marie; významnými motivy jsou dochované městské hradby a jízdárna ve Světcích.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-sokolov",
-      "name": "Sokolov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/sokolov",
-      "source_file": "functions/[lang]/places/czechia/sokolov.js",
-      "coordinates": {
-        "lat": 50.180583,
-        "lon": 12.639028
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Sokolov",
-        "de": "Sokolov",
-        "en": "Sokolov",
-        "es": "Sokolov",
-        "fr": "Sokolov",
-        "it": "Sokolov",
-        "nl": "Sokolov"
-      },
-      "aliases": [
-        "Falknov nad Ohří",
-        "Falkenau an der Eger"
-      ],
-      "editorial_notes": "Historické město na soutoku Ohře a Svatavy. Reprezentativním bodem je Staré náměstí; hlavními motivy jsou klasicistní zámek s Muzeem Sokolov, městská kašna se sokolníkem a dědictví těžby hnědého uhlí.",
-      "created_from": "new_destination_landing_page"
     }
   ]
 }
