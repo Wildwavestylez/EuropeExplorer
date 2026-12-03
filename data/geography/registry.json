@@ -1,5 +1,5 @@
 {
-  "registry_version": 14,
+  "registry_version": 15,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -257,6 +257,48 @@
       "created_from": "existing_page_inventory"
     },
     {
+      "id": "cz-chomutov",
+      "name": "Chomutov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/chomutov",
+      "source_file": "functions/[lang]/places/czechia/chomutov.js",
+      "coordinates": {
+        "lat": 50.46083,
+        "lon": 13.41722
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chomutov",
+        "de": "Komotau",
+        "en": "Chomutov",
+        "es": "Chomutov",
+        "fr": "Chomutov",
+        "it": "Chomutov",
+        "nl": "Chomutov"
+      },
+      "aliases": [
+        "Chomutov",
+        "Komotau"
+      ],
+      "editorial_notes": "Historické město na úpatí Krušných hor; bývalá komenda řádu německých rytířů s kostelem sv. Kateřiny, jezuitský areál a Kamencové jezero vzniklé zatopením kamencového dolu kolem roku 1809.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
       "id": "cz-domazlice",
       "name": "Domažlice",
       "country_code": "CZ",
@@ -445,6 +487,48 @@
       ],
       "editorial_notes": "Historické centrum s náměstím Míru a renesančním zámkem u rybníka Vajgar.",
       "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-kadan",
+      "name": "Kadaň",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kadan",
+      "source_file": "functions/[lang]/places/czechia/kadan.js",
+      "coordinates": {
+        "lat": 50.375918,
+        "lon": 13.270654
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kadaň",
+        "de": "Kaaden",
+        "en": "Kadaň",
+        "es": "Kadaň",
+        "fr": "Kadaň",
+        "it": "Kadaň",
+        "nl": "Kadaň"
+      },
+      "aliases": [
+        "Kadaň",
+        "Kaaden"
+      ],
+      "editorial_notes": "Historické královské město na Ohři s hradem, městským opevněním, Katovou uličkou a františkánským klášterem Čtrnácti svatých pomocníků.",
+      "created_from": "new_destination_landing_page"
     },
     {
       "id": "cz-karlovy-vary",
@@ -724,6 +808,47 @@
         "Lipno-Stausee"
       ],
       "editorial_notes": "Turistická oblast kolem vodní nádrže Lipno a horní Vltavy; reprezentativní bod je oficiální GPS poloha obce Černá v Pošumaví.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-louny",
+      "name": "Louny",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/louny",
+      "source_file": "functions/[lang]/places/czechia/louny.js",
+      "coordinates": {
+        "lat": 50.35712,
+        "lon": 13.79571
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Louny",
+        "de": "Laun",
+        "en": "Louny",
+        "es": "Louny",
+        "fr": "Louny",
+        "it": "Louny",
+        "nl": "Louny"
+      },
+      "aliases": [
+        "Laun"
+      ],
+      "editorial_notes": "Královské město na Ohři s pozdně gotickým chrámem sv. Mikuláše spojovaným s Benediktem Rejtem, Žateckou branou a dochovanými úseky městského opevnění; první písemná zmínka 1115, královské město ve 13. století.",
       "created_from": "new_destination_landing_page"
     },
     {
@@ -1818,6 +1943,48 @@
       "created_from": "existing_page_inventory"
     },
     {
+      "id": "cz-zatec",
+      "name": "Žatec",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zatec",
+      "source_file": "functions/[lang]/places/czechia/zatec.js",
+      "coordinates": {
+        "lat": 50.33004,
+        "lon": 13.54424
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Žatec",
+        "de": "Saaz",
+        "en": "Žatec",
+        "es": "Žatec",
+        "fr": "Žatec",
+        "it": "Žatec",
+        "nl": "Žatec"
+      },
+      "aliases": [
+        "Saaz",
+        "Zatec"
+      ],
+      "editorial_notes": "Královské město s první písemnou zmínkou z roku 1004; historické centrum a Pražské předměstí tvoří městskou část památky UNESCO Žatec a krajina žateckého chmele (zápis 2023). Klíčové téma je více než sedmisetletá tradice pěstování, zpracování a obchodu se žateckým chmelem.",
+      "created_from": "new_destination_page"
+    },
+    {
       "id": "it-prato",
       "name": "Prato",
       "country_code": "IT",
@@ -2188,132 +2355,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-chomutov",
-      "name": "Chomutov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/chomutov",
-      "source_file": "functions/[lang]/places/czechia/chomutov.js",
-      "coordinates": {
-        "lat": 50.46083,
-        "lon": 13.41722
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Chomutov",
-        "de": "Komotau",
-        "en": "Chomutov",
-        "es": "Chomutov",
-        "fr": "Chomutov",
-        "it": "Chomutov",
-        "nl": "Chomutov"
-      },
-      "aliases": [
-        "Chomutov",
-        "Komotau"
-      ],
-      "editorial_notes": "Historické město na úpatí Krušných hor; bývalá komenda řádu německých rytířů s kostelem sv. Kateřiny, jezuitský areál a Kamencové jezero vzniklé zatopením kamencového dolu kolem roku 1809.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-kadan",
-      "name": "Kadaň",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/kadan",
-      "source_file": "functions/[lang]/places/czechia/kadan.js",
-      "coordinates": {
-        "lat": 50.375918,
-        "lon": 13.270654
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kadaň",
-        "de": "Kaaden",
-        "en": "Kadaň",
-        "es": "Kadaň",
-        "fr": "Kadaň",
-        "it": "Kadaň",
-        "nl": "Kadaň"
-      },
-      "aliases": [
-        "Kadaň",
-        "Kaaden"
-      ],
-      "editorial_notes": "Historické královské město na Ohři s hradem, městským opevněním, Katovou uličkou a františkánským klášterem Čtrnácti svatých pomocníků.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-zatec",
-      "name": "Žatec",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/zatec",
-      "source_file": "functions/[lang]/places/czechia/zatec.js",
-      "coordinates": {
-        "lat": 50.33004,
-        "lon": 13.54424
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Žatec",
-        "de": "Saaz",
-        "en": "Žatec",
-        "es": "Žatec",
-        "fr": "Žatec",
-        "it": "Žatec",
-        "nl": "Žatec"
-      },
-      "aliases": [
-        "Saaz",
-        "Zatec"
-      ],
-      "editorial_notes": "Královské město s první písemnou zmínkou z roku 1004; historické centrum a Pražské předměstí tvoří městskou část památky UNESCO Žatec a krajina žateckého chmele (zápis 2023). Klíčové téma je více než sedmisetletá tradice pěstování, zpracování a obchodu se žateckým chmelem.",
-      "created_from": "new_destination_page"
     }
   ]
 }
