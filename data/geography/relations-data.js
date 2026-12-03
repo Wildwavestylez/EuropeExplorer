@@ -28317,4 +28317,4 @@ export default {
       ]
     }
   }
-}
+};
