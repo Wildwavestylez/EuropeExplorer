@@ -1,5 +1,4 @@
 import regionRegistry from '../../../../data/geography/regions.json' assert { type: 'json' }
-import relationsData from '../../../../data/geography/relations-data.js'
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/litomerice'
@@ -122,41 +121,12 @@ const LANGS = {
     "back": "Terug naar Tsjechië"
   }
 }
-const RELATED_COPY = {
-cs:{heading:'Pokračujte v objevování Evropy',intro:'Osm nejbližších dalších destinací podle přímé vzdálenosti, bez ohledu na hranice regionů a států.'},
-de:{heading:'Europa weiter entdecken',intro:'Die acht nächstgelegenen weiteren Ziele nach Luftlinienentfernung – unabhängig von Regional- und Staatsgrenzen.'},
-en:{heading:'Keep exploring Europe',intro:'The eight closest other destinations by straight-line distance, regardless of regional or national borders.'},
-es:{heading:'Sigue descubriendo Europa',intro:'Los otros ocho destinos más cercanos en línea recta, sin importar las fronteras regionales o nacionales.'},
-fr:{heading:'Continuez à explorer l’Europe',intro:'Les huit autres destinations les plus proches à vol d’oiseau, sans tenir compte des frontières régionales ou nationales.'},
-it:{heading:'Continua a esplorare l’Europa',intro:'Le altre otto destinazioni più vicine in linea d’aria, senza considerare i confini regionali o nazionali.'},
-nl:{heading:'Ontdek verder in Europa',intro:'De acht dichtstbijzijnde andere bestemmingen in vogelvlucht, ongeacht regionale of landsgrenzen.'}
-}
-const DISTANCE = { cs:'přibližně', de:'ca.', en:'approx.', es:'aprox.', fr:'env.', it:'circa', nl:'ca.' }
-const TYPE = {
-cs:{city:'město',landmark:'památka',historic_area:'historická oblast',museum:'muzeum',natural_place:'přírodní místo',other:'destinace'},
-de:{city:'Stadt',landmark:'Sehenswürdigkeit',historic_area:'historisches Gebiet',museum:'Museum',natural_place:'Naturgebiet',other:'Reiseziel'},
-en:{city:'city',landmark:'landmark',historic_area:'historic area',museum:'museum',natural_place:'natural place',other:'destination'},
-es:{city:'ciudad',landmark:'monumento',historic_area:'zona histórica',museum:'museo',natural_place:'espacio natural',other:'destino'},
-fr:{city:'ville',landmark:'monument',historic_area:'quartier historique',museum:'musée',natural_place:'site naturel',other:'destination'},
-it:{city:'città',landmark:'monumento',historic_area:'area storica',museum:'museo',natural_place:'luogo naturale',other:'destinazione'},
-nl:{city:'stad',landmark:'bezienswaardigheid',historic_area:'historisch gebied',museum:'museum',natural_place:'natuurgebied',other:'bestemming'}
-}
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[char])
 }
 function mapUrl(lang) {
   const params = new URLSearchParams({ view:'map', country:'CZ', lat:CENTER.lat, lon:CENTER.lon, zoom:CENTER.zoom, lang })
   return '/?' + params.toString()
-}
-function relatedHtml(lang) {
-  const copy = RELATED_COPY[lang]
-  const links = relationsData.relations?.['cz-litomerice']?.[lang] ?? []
-  if (!copy || !links.length) return ''
-  const cards = links.map(item => {
-    const type = TYPE[lang][item.type] || TYPE[lang].other
-    return '<a class="related-card" href="/' + lang + escapeHtml(item.route) + '"><strong>' + escapeHtml(item.name) + '</strong><span>' + escapeHtml(type) + '</span><small>' + escapeHtml(DISTANCE[lang]) + ' ' + item.distance_km + ' km</small></a>'
-  }).join('')
-  return '<section class="related" aria-labelledby="related-title"><div class="related-inner"><h2 id="related-title">' + escapeHtml(copy.heading) + '</h2><p class="related-intro">' + escapeHtml(copy.intro) + '</p><div class="related-grid">' + cards + '</div></div></section>'
 }
 export async function onRequestGet({ params }) {
   const lang = SUPPORTED.includes(String(params.lang || '').toLowerCase()) ? String(params.lang).toLowerCase() : null
@@ -207,7 +177,6 @@ export async function onRequestGet({ params }) {
 <figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="2100" height="1367" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
-${relatedHtml(lang)}
 </main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`
