@@ -84,9 +84,9 @@ const LANGS = {
 }
 
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Kostel_Nanebevzet%C3%AD_Panny_Marie_v_P%C5%99e%C5%A1tic%C3%ADch.JPG/960px-Kostel_Nanebevzet%C3%AD_Panny_Marie_v_P%C5%99e%C5%A1tic%C3%ADch.JPG',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Kostel_Nanebevzet%C3%AD_Panny_Marie_v_P%C5%99e%C5%A1tic%C3%ADch.JPG',
-  author: 'Roy147',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/P%C5%99e%C5%A1tice%2C_kostel.jpg/960px-P%C5%99e%C5%A1tice%2C_kostel.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:P%C5%99e%C5%A1tice,_kostel.jpg',
+  author: 'Juandev',
   license: 'CC BY-SA 3.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
 }
