@@ -4,6 +4,7 @@ import L from 'leaflet'
 import 'leaflet.markercluster'
 import 'leaflet.markercluster/dist/MarkerCluster.css'
 import 'leaflet.markercluster/dist/MarkerCluster.Default.css'
+import castleIcon from '../assets/map-icons/gold-symbols/castle.svg'
 
 // Add a country here only when its published source is ready.
 // Broad envelopes decide which country sources may intersect the viewport;
@@ -116,6 +117,10 @@ async function queryCountry(source, bounds, zoom, signal) {
   return normalizeRows(allRows, source.code)
 }
 
+const MAP_CATEGORY_IMAGES = {
+  castle: { src: castleIcon, alt: 'Castle' },
+}
+
 const MAP_CATEGORY_ICONS = {
   castle: '🏰',
   religious_site: '⛪',
@@ -146,11 +151,15 @@ function makeMarker(point, zoom, lang) {
     })
   }
   const category = point.map_category || point.category
+  const image = MAP_CATEGORY_IMAGES[category]
   const icon = MAP_CATEGORY_ICONS[category] || '📍'
+  const markerHtml = image
+    ? '<img class="fact-pin-image" src="' + image.src + '" alt="' + image.alt + '" />'
+    : '<span class="fact-pin-emoji" role="img" aria-label="' + icon + '">' + icon + '</span>'
   return L.marker([point.lat, point.lon], {
     icon: L.divIcon({
       className: 'fact-pin-icon',
-      html: '<span class="fact-pin-emoji" role="img" aria-label="' + icon + '">' + icon + '</span>',
+      html: markerHtml,
       iconSize: [34, 38],
       iconAnchor: [17, 34],
     }),
