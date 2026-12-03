@@ -89,6 +89,60 @@
       "source_file": "functions/[lang]/places/czechia/west-bohemia.js"
     },
     {
+      "id": "cz-north-bohemia",
+      "name": "Severní Čechy",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "geographic",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-usti-nad-labem"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Severní Čechy",
+        "de": "Nordböhmen",
+        "en": "Northern Bohemia",
+        "es": "Bohemia del Norte",
+        "fr": "Bohême du Nord",
+        "it": "Boemia settentrionale",
+        "nl": "Noord-Bohemen"
+      },
+      "aliases": [
+        "Severní Čechy",
+        "Northern Bohemia",
+        "Nordböhmen"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ],
+        "bbox": [
+          12,
+          50.4,
+          15.4,
+          51.1
+        ]
+      },
+      "editorial_notes": "Turisticko-geografická oblast spojující Ústecký a Liberecký kraj; nejde o správní jednotku. Zahrnuje České Švýcarsko, Labské pískovce, České středohoří, Krušné hory, Lužické a Jizerské hory, Ještěd, Máchův kraj a Křišťálové údolí. V destination_ids jsou pouze aktuálně implementované průvodce; další města a cíle se přidávají po ověření a vytvoření vlastních stránek.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/north-bohemia",
+      "source_file": "functions/[lang]/places/czechia/north-bohemia.js"
+    },
+    {
       "id": "cz-south-bohemia",
       "name": "Jižní Čechy",
       "country_codes": [
