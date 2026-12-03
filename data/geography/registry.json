@@ -317,7 +317,7 @@
       "name": "Kutná Hora",
       "country_code": "CZ",
       "type": "city",
-      "significance_tier": "tier_3",
+      "significance_tier": "tier_2",
       "record_status": "active",
       "publication_status": "source_implemented",
       "deployment_verified": false,
@@ -328,7 +328,7 @@
         "lat": 49.9489,
         "lon": 15.2683
       },
-      "parent_id": null,
+      "parent_id": "cz-central-bohemia",
       "supported_languages": [
         "cs",
         "de",
@@ -338,10 +338,21 @@
         "it",
         "nl"
       ],
-      "localized_names": {},
-      "aliases": [],
-      "editorial_notes": "",
-      "created_from": "existing_page_inventory"
+      "localized_names": {
+        "cs": "Kutná Hora",
+        "de": "Kuttenberg",
+        "en": "Kutná Hora",
+        "es": "Kutná Hora",
+        "fr": "Kutná Hora",
+        "it": "Kutná Hora",
+        "nl": "Kutná Hora"
+      },
+      "aliases": [
+        "Kuttenberg",
+        "Cuthna antiqua"
+      ],
+      "editorial_notes": "Historické královské horní město a součást statku UNESCO společně s chrámem sv. Barbory a katedrálou v Sedlci; reprezentativní bod města u historického jádra.",
+      "created_from": "destination_page_rework"
     },
     {
       "id": "cz-marianske-lazne",
