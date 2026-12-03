@@ -31,7 +31,7 @@ test('Hradec Králové landing page renders SEO, East Bohemia breadcrumb and map
     assert.match(html, new RegExp(`hreflang="${lang}"`))
     assert.match(html, /Hradec Králové/)
     assert.match(html, /960px-Hradec_Kr%C3%A1lov%C3%A9/)
-    assert.match(html, /Michielverbeek/)
+    assert.ok(html.includes('href="https://commons.wikimedia.org/wiki/User:Michielverbeek"') && html.includes('>Michielverbeek</a>'))
     assert.match(html, /width="960" height="1371"/)
     assert.match(html, /Wikimedia Commons/)
     assert.match(html, /CC BY-SA 4.0/)
