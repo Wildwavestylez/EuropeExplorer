@@ -15,7 +15,7 @@ test('Northern Bohemia is registered as a geographic travel region, not an admin
   assert.equal(region.publication_status, 'source_implemented')
   assert.equal(region.deployment_verified, false)
   assert.deepEqual(region.country_codes, ['CZ'])
-  assert.deepEqual(region.destination_ids, ['cz-usti-nad-labem'])
+  assert.deepEqual(region.destination_ids, ['cz-usti-nad-labem', 'cz-chomutov'])
   assert.deepEqual(region.supported_languages, ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl'])
   assert.equal(region.route, '/places/czechia/north-bohemia')
   assert.deepEqual(region.map_scope.bbox, [12, 50.4, 15.4, 51.1])
@@ -35,14 +35,17 @@ test('Northern Bohemia page has seven localized variants, metadata and the regio
     assert.ok(html.includes('TouristDestination'), lang)
     assert.ok(html.includes('BreadcrumbList'), lang)
     assert.ok(html.includes('Ústí nad Labem') || lang === 'de', lang)
+    assert.ok(html.includes(lang === 'de' ? 'Komotau' : 'Chomutov'), lang + ': localized Chomutov card')
   }
 })
 
 test('Northern Bohemia links only to registered implemented destination pages', () => {
-  const route = '/places/czechia/usti-nad-labem'
-  assert.ok(destinations.destinations.some(item => item.route === route && item.publication_status === 'source_implemented'))
+  const routes = ['/places/czechia/usti-nad-labem', '/places/czechia/chomutov']
+  for (const route of routes) {
+    assert.ok(destinations.destinations.some(item => item.route === route && item.publication_status === 'source_implemented'))
+    assert.equal(page.split(route).length - 1, 7, route + ' must be linked in all seven locales')
+  }
   assert.ok(region.destination_ids.every(id => destinations.destinations.some(item => item.id === id)))
-  assert.equal(page.split(route).length - 1, 7)
   assert.doesNotMatch(page, /href="[^"]*(liberec|decin|litomerice|jablonec|ceska-lipa|turnov)[^"]*"/i)
 })
 
