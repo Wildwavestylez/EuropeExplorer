@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 47,
+  "destination_count": 48,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -1439,6 +1439,14 @@ export default {
           "distance_km": 82
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -1461,14 +1469,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "de": [
@@ -1505,6 +1505,14 @@ export default {
           "distance_km": 82
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klattau",
           "route": "/places/czechia/klatovy",
@@ -1527,14 +1535,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "en": [
@@ -1571,6 +1571,14 @@ export default {
           "distance_km": 82
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -1593,14 +1601,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "es": [
@@ -1637,6 +1637,14 @@ export default {
           "distance_km": 82
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -1659,14 +1667,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "fr": [
@@ -1703,6 +1703,14 @@ export default {
           "distance_km": 82
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -1725,14 +1733,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "it": [
@@ -1769,6 +1769,14 @@ export default {
           "distance_km": 82
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -1791,14 +1799,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ],
       "nl": [
@@ -1835,6 +1835,14 @@ export default {
           "distance_km": 82
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 97
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -1857,14 +1865,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 143
         }
       ]
     },
@@ -2815,6 +2815,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -2853,14 +2861,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 109
         }
       ],
       "de": [
@@ -2879,6 +2879,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
         },
         {
           "id": "cz-plzen",
@@ -2919,14 +2927,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prager Burg",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 109
         }
       ],
       "en": [
@@ -2947,6 +2947,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -2985,14 +2993,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prague Castle",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 109
         }
       ],
       "es": [
@@ -3013,6 +3013,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -3051,14 +3059,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castillo de Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 109
         }
       ],
       "fr": [
@@ -3079,6 +3079,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -3117,14 +3125,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Château de Prague",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 109
         }
       ],
       "it": [
@@ -3145,6 +3145,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -3183,14 +3191,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castello di Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 109
         }
       ],
       "nl": [
@@ -3211,6 +3211,14 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 62
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -3249,14 +3257,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Praagse Burcht",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 109
         }
       ]
     },
@@ -3311,20 +3311,20 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 85
+        },
+        {
           "id": "cz-holasovice",
           "name": "Holašovice",
           "route": "/places/czechia/holasovice",
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 85
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 91
         }
       ],
       "de": [
@@ -3377,20 +3377,20 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 85
+        },
+        {
           "id": "cz-holasovice",
           "name": "Holašovice",
           "route": "/places/czechia/holasovice",
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 85
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 91
         }
       ],
       "en": [
@@ -3443,20 +3443,20 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 85
+        },
+        {
           "id": "cz-holasovice",
           "name": "Holašovice",
           "route": "/places/czechia/holasovice",
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 85
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 91
         }
       ],
       "es": [
@@ -3509,20 +3509,20 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 85
+        },
+        {
           "id": "cz-holasovice",
           "name": "Holašovice",
           "route": "/places/czechia/holasovice",
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 85
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 91
         }
       ],
       "fr": [
@@ -3575,20 +3575,20 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 85
+        },
+        {
           "id": "cz-holasovice",
           "name": "Holašovice",
           "route": "/places/czechia/holasovice",
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 85
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 91
         }
       ],
       "it": [
@@ -3641,20 +3641,20 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 85
+        },
+        {
           "id": "cz-holasovice",
           "name": "Holašovice",
           "route": "/places/czechia/holasovice",
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 85
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 91
         }
       ],
       "nl": [
@@ -3707,20 +3707,20 @@ export default {
           "distance_km": 78
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 85
+        },
+        {
           "id": "cz-holasovice",
           "name": "Holašovice",
           "route": "/places/czechia/holasovice",
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 85
-        },
-        {
-          "id": "cz-hluboka-nad-vltavou",
-          "name": "Hluboká nad Vltavou",
-          "route": "/places/czechia/hluboka-nad-vltavou",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 91
         }
       ]
     },
@@ -4223,6 +4223,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 75
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -4245,14 +4253,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 118
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
         }
       ],
       "de": [
@@ -4289,6 +4289,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 75
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klattau",
           "route": "/places/czechia/klatovy",
@@ -4311,14 +4319,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 118
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
         }
       ],
       "en": [
@@ -4355,6 +4355,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 75
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -4377,14 +4385,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 118
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
         }
       ],
       "es": [
@@ -4421,6 +4421,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 75
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -4443,14 +4451,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 118
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
         }
       ],
       "fr": [
@@ -4487,6 +4487,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 75
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -4509,14 +4517,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 118
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
         }
       ],
       "it": [
@@ -4553,6 +4553,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 75
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -4575,14 +4583,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 118
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
         }
       ],
       "nl": [
@@ -4619,6 +4619,14 @@ export default {
           "distance_km": 62
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 75
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -4641,14 +4649,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 118
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
         }
       ]
     },
@@ -5135,6 +5135,14 @@ export default {
           "distance_km": 47
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -5173,14 +5181,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 81
         }
       ],
       "de": [
@@ -5201,6 +5201,14 @@ export default {
           "distance_km": 47
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -5239,14 +5247,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 81
         }
       ],
       "en": [
@@ -5267,6 +5267,14 @@ export default {
           "distance_km": 47
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -5305,14 +5313,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 81
         }
       ],
       "es": [
@@ -5333,6 +5333,14 @@ export default {
           "distance_km": 47
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -5371,14 +5379,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 81
         }
       ],
       "fr": [
@@ -5399,6 +5399,14 @@ export default {
           "distance_km": 47
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -5437,14 +5445,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 81
         }
       ],
       "it": [
@@ -5465,67 +5465,9 @@ export default {
           "distance_km": 47
         },
         {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 68
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
-        },
-        {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 81
-        }
-      ],
-      "nl": [
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 40
-        },
-        {
-          "id": "cz-domazlice",
-          "name": "Domažlice",
-          "route": "/places/czechia/domazlice",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 47
@@ -5569,14 +5511,72 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
+        }
+      ],
+      "nl": [
         {
-          "id": "cz-cheb",
-          "name": "Cheb",
-          "route": "/places/czechia/cheb",
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 81
+          "distance_km": 40
+        },
+        {
+          "id": "cz-domazlice",
+          "name": "Domažlice",
+          "route": "/places/czechia/domazlice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 55
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-strakonice",
+          "name": "Strakonice",
+          "route": "/places/czechia/strakonice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        },
+        {
+          "id": "cz-pisek",
+          "name": "Písek",
+          "route": "/places/czechia/pisek",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
         }
       ]
     },
@@ -5639,12 +5639,12 @@ export default {
           "distance_km": 47
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 48
         }
       ],
       "de": [
@@ -5705,12 +5705,12 @@ export default {
           "distance_km": 47
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Jungbunzlau",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 48
         }
       ],
       "en": [
@@ -5771,12 +5771,12 @@ export default {
           "distance_km": 47
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 48
         }
       ],
       "es": [
@@ -5837,12 +5837,12 @@ export default {
           "distance_km": 47
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 48
         }
       ],
       "fr": [
@@ -5903,12 +5903,12 @@ export default {
           "distance_km": 47
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 48
         }
       ],
       "it": [
@@ -5969,12 +5969,12 @@ export default {
           "distance_km": 47
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 48
         }
       ],
       "nl": [
@@ -6035,12 +6035,12 @@ export default {
           "distance_km": 47
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 48
         }
       ]
     },
@@ -6103,12 +6103,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 49
         }
       ],
       "de": [
@@ -6169,12 +6169,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Jungbunzlau",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 49
         }
       ],
       "en": [
@@ -6235,12 +6235,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 49
         }
       ],
       "es": [
@@ -6301,12 +6301,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 49
         }
       ],
       "fr": [
@@ -6367,12 +6367,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 49
         }
       ],
       "it": [
@@ -6433,12 +6433,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 49
         }
       ],
       "nl": [
@@ -6499,12 +6499,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 49
         }
       ]
     },
@@ -6567,12 +6567,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 49
         }
       ],
       "de": [
@@ -6633,12 +6633,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Jungbunzlau",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 49
         }
       ],
       "en": [
@@ -6699,12 +6699,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 49
         }
       ],
       "es": [
@@ -6765,12 +6765,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 49
         }
       ],
       "fr": [
@@ -6831,12 +6831,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 49
         }
       ],
       "it": [
@@ -6897,12 +6897,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 49
         }
       ],
       "nl": [
@@ -6963,12 +6963,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 49
         }
       ]
     },
@@ -7919,6 +7919,14 @@ export default {
           "distance_km": 57
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -7957,14 +7965,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 70
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Václavské náměstí",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 70
         }
       ],
       "de": [
@@ -7983,6 +7983,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
         },
         {
           "id": "cz-mlada-boleslav",
@@ -8023,14 +8031,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 70
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Wenzelsplatz",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 70
         }
       ],
       "en": [
@@ -8049,6 +8049,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
         },
         {
           "id": "cz-mlada-boleslav",
@@ -8089,14 +8097,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 70
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Wenceslas Square",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 70
         }
       ],
       "es": [
@@ -8115,6 +8115,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
         },
         {
           "id": "cz-mlada-boleslav",
@@ -8155,14 +8163,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 70
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Plaza de Wenceslao",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 70
         }
       ],
       "fr": [
@@ -8181,6 +8181,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
         },
         {
           "id": "cz-mlada-boleslav",
@@ -8221,14 +8229,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 70
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Place Venceslas",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 70
         }
       ],
       "it": [
@@ -8247,6 +8247,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
         },
         {
           "id": "cz-mlada-boleslav",
@@ -8287,14 +8295,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 70
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Piazza San Venceslao",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 70
         }
       ],
       "nl": [
@@ -8313,6 +8313,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
         },
         {
           "id": "cz-mlada-boleslav",
@@ -8350,14 +8358,6 @@ export default {
           "id": "cz-prague-national-theatre",
           "name": "Nationaal Theater",
           "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 70
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Wenceslausplein",
-          "route": "/places/czechia/prague/wenceslas-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 70
@@ -18631,12 +18631,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 48
         }
       ],
       "de": [
@@ -18697,12 +18697,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Jungbunzlau",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 48
         }
       ],
       "en": [
@@ -18763,12 +18763,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 48
         }
       ],
       "es": [
@@ -18829,12 +18829,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 48
         }
       ],
       "fr": [
@@ -18895,12 +18895,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 48
         }
       ],
       "it": [
@@ -18961,12 +18961,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 48
         }
       ],
       "nl": [
@@ -19027,12 +19027,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 48
         }
       ]
     },
@@ -21399,6 +21399,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -21413,14 +21421,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "de": [
@@ -21465,6 +21465,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Melnik",
           "route": "/places/czechia/melnik",
@@ -21479,14 +21487,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Jungbunzlau",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "en": [
@@ -21531,6 +21531,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -21545,14 +21553,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "es": [
@@ -21597,6 +21597,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -21611,14 +21619,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "fr": [
@@ -21663,6 +21663,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -21677,14 +21685,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "it": [
@@ -21729,6 +21729,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -21743,14 +21751,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "nl": [
@@ -21795,6 +21795,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-melnik",
           "name": "Mělník",
           "route": "/places/czechia/melnik",
@@ -21809,14 +21817,470 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
+        }
+      ]
+    },
+    "cz-rakovnik": {
+      "cs": [
         {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 64
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karlův most",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Národní divadlo",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staroměstské náměstí",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Václavské náměstí",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 59
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Prager Burg",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karlsbrücke",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaltheater Prag",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Altstädter Ring",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenzelsplatz",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Melnik",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 59
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Prague Castle",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Charles Bridge",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "National Theatre",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Old Town Square",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslas Square",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 59
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Castillo de Praga",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Puente de Carlos",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nacional",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Plaza de la Ciudad Vieja",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Plaza de Wenceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 59
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Château de Prague",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Pont Charles",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Théâtre national",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Place de la Vieille-Ville",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Place Venceslas",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 59
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Castello di Praga",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Ponte Carlo",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nazionale",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Piazza della Città Vecchia",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Piazza San Venceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 59
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Praagse Burcht",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karelsbrug",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaal Theater",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Oudestadsplein",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslausplein",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 59
         }
       ]
     }
