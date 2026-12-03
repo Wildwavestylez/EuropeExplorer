@@ -8,7 +8,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "geography:generate": "node scripts/geography/generate-relations.mjs",
-    "test:geography": "node --test tests/geography/*.test.mjs"
+    "test:geography": "node --test tests/geography/*.test.mjs",
+    "test:city": "node scripts/geography/test-city.mjs",
+    "test:changed-cities": "node scripts/geography/test-city.mjs --changed"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
