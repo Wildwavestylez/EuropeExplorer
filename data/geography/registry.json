@@ -1,5 +1,5 @@
 {
-  "registry_version": 7,
+  "registry_version": 8,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -2022,6 +2022,47 @@
       ],
       "editorial_notes": "Město a areál bývalého cisterciáckého kláštera v okrese Plzeň-sever. Reprezentativní bod je u monumentálního konventu Jana Blažeje Santiniho-Aichela; základy tvoří přibližně 5 100 dubových pilotů udržovaných pod vodou.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-rokycany",
+      "name": "Rokycany",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/rokycany",
+      "source_file": "functions/[lang]/places/czechia/rokycany.js",
+      "coordinates": {
+        "lat": 49.742278,
+        "lon": 13.596
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rokycany",
+        "de": "Rokycany",
+        "en": "Rokycany",
+        "es": "Rokycany",
+        "fr": "Rokycany",
+        "it": "Rokycany",
+        "nl": "Rokycany"
+      },
+      "aliases": [
+        "Rokitzan"
+      ],
+      "editorial_notes": "Historické královské město v okrese Rokycany. Reprezentativní bod je na náměstí Josefa Urbana u kostela Panny Marie Sněžné a Mariánského sloupu; městskou památkovou zónu doplňuje radnice s monumentálním obrazem Jana Rokycany od Alfonse Muchy.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
