@@ -83,7 +83,7 @@ const LANGS = {
   }
 }
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Tachov_Castle_2024.jpg/960px-Tachov_Castle_2024.jpg',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Tachov_Castle_2024.jpg/960px-Tachov_Castle_2024.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Tachov_Castle_2024.jpg',
   author: 'YjM',
   license: 'CC BY-SA 4.0',
