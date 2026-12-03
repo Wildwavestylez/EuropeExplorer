@@ -6,6 +6,7 @@ import 'leaflet.markercluster/dist/MarkerCluster.css'
 import 'leaflet.markercluster/dist/MarkerCluster.Default.css'
 import castleIcon from '../assets/map-icons/gold-symbols/castle.svg'
 import religiousSiteIcon from '../assets/map-icons/gold-symbols/religious-site.svg'
+import historicalMonumentIcon from '../assets/map-icons/gold-symbols/historical-monument.svg'
 
 // Add a country here only when its published source is ready.
 // Broad envelopes decide which country sources may intersect the viewport;
@@ -121,6 +122,7 @@ async function queryCountry(source, bounds, zoom, signal) {
 const MAP_CATEGORY_IMAGES = {
   castle: { src: castleIcon, alt: 'Castle' },
   religious_site: { src: religiousSiteIcon, alt: 'Religious site' },
+  historical_monument: { src: historicalMonumentIcon, alt: 'Historical monument' },
 }
 
 const MAP_CATEGORY_ICONS = {
