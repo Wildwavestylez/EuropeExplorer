@@ -13,7 +13,7 @@ test("Central Bohemia is registered as a separate active administrative region",
   assert.equal(region.type, "administrative");
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
-  assert.deepEqual(region.destination_ids, ["cz-kolin", "cz-kutna-hora", "cz-podebrady", "cz-nymburk"]);
+  assert.deepEqual(region.destination_ids, ["cz-kolin", "cz-kutna-hora", "cz-podebrady", "cz-nymburk", "cz-mlada-boleslav"]);
   assert.ok(!region.destination_ids.some(id => id.startsWith("cz-prague-")));
 });
 
@@ -53,5 +53,18 @@ test("all seven localized Nymburk routes are present in the sitemap", () => {
   const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
   for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
     assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/czechia/nymburk"));
+  }
+});
+
+test("Central Bohemia includes Mladá Boleslav as a localized destination card", () => {
+  const route = "/places/czechia/mlada-boleslav";
+  assert.ok(page.includes(route));
+  assert.ok(destinations.destinations.some(item => item.id === "cz-mlada-boleslav" && item.route === route));
+  assert.equal(page.split(route).length - 1, 7);
+});
+test("all seven localized Mladá Boleslav routes are present in the sitemap", () => {
+  const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
+  for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
+    assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/czechia/mlada-boleslav"));
   }
 });

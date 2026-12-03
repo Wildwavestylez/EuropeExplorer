@@ -17,10 +17,10 @@ const LANGS = {
     support: 'Středočeský kraj je samostatný správní kraj. Praha, kterou ze všech stran obklopuje, do jeho území nepatří a má vlastní regionální průvodce.',
     cta: 'Prozkoumat Střední Čechy na mapě',
     discoveryHeading: 'Místa, která stojí za objevování',
-    discoveryIntro: 'Kutná Hora, Kolín, Poděbrady a Nymburk už mají své průvodce. Další města, hrady, zámky a přírodní cíle budeme postupně doplňovat.',
+    discoveryIntro: 'Kutná Hora, Kolín, Poděbrady, Nymburk a Mladá Boleslav už mají své průvodce. Další města, hrady, zámky a přírodní cíle budeme postupně doplňovat.',
     back: 'Zpět na Českou republiku',
     tag: 'REGIONÁLNÍ PRŮVODCE',
-    cards: [['Kutná Hora', 'Stříbrné město, chrám sv. Barbory a památky UNESCO.', '/places/czechia/kutna-hora'], ['Kolín', 'Královské město na Labi a gotický chrám sv. Bartoloměje.', '/places/czechia/kolin'], ['Poděbrady', 'Město krále Jiřího, minerálních pramenů a lázeňské kolonády.', '/places/czechia/podebrady'], ['Nymburk', 'Královské město s cihlovými hradbami a příběhy Bohumila Hrabala.', '/places/czechia/nymburk']]
+    cards: [['Kutná Hora', 'Stříbrné město, chrám sv. Barbory a památky UNESCO.', '/places/czechia/kutna-hora'], ['Kolín', 'Královské město na Labi a gotický chrám sv. Bartoloměje.', '/places/czechia/kolin'], ['Poděbrady', 'Město krále Jiřího, minerálních pramenů a lázeňské kolonády.', '/places/czechia/podebrady'], ['Nymburk', 'Královské město s cihlovými hradbami a příběhy Bohumila Hrabala.', '/places/czechia/nymburk'], ['Mladá Boleslav', 'Hrad na skalním ostrohu a kolébka značky Laurin & Klement.', '/places/czechia/mlada-boleslav']]
   },
   de: {
     locale: 'de_DE',
@@ -32,10 +32,10 @@ const LANGS = {
     support: 'Mittelböhmen ist eine eigenständige Verwaltungsregion. Prag, das vollständig von der Region umschlossen wird, gehört nicht zu ihrem Gebiet und besitzt einen eigenen Regionalführer.',
     cta: 'Mittelböhmen auf der Karte entdecken',
     discoveryHeading: 'Sehenswerte Orte',
-    discoveryIntro: 'Für Kutná Hora, Kolín, Poděbrady und Nymburk gibt es bereits eigene Reiseführer. Weitere Städte, Burgen, Schlösser und Naturziele werden nach und nach ergänzt.',
+    discoveryIntro: 'Für Kutná Hora, Kolín, Poděbrady, Nymburk und Mladá Boleslav gibt es bereits eigene Reiseführer. Weitere Städte, Burgen, Schlösser und Naturziele werden nach und nach ergänzt.',
     back: 'Zurück zu Tschechien',
     tag: 'REGIONALFÜHRER',
-    cards: [['Kutná Hora', 'Silberstadt, St.-Barbara-Kirche und UNESCO-Welterbe.', '/places/czechia/kutna-hora'], ['Kolín', 'Königsstadt an der Elbe mit gotischer St.-Bartholomäus-Kirche.', '/places/czechia/kolin'], ['Poděbrady', 'Stadt von König Georg mit Mineralquellen und Kurkolonnade.', '/places/czechia/podebrady'], ['Nymburk', 'Königsstadt mit Backsteinmauern und der Welt Bohumil Hrabals.', '/places/czechia/nymburk']]
+    cards: [['Kutná Hora', 'Silberstadt, St.-Barbara-Kirche und UNESCO-Welterbe.', '/places/czechia/kutna-hora'], ['Kolín', 'Königsstadt an der Elbe mit gotischer St.-Bartholomäus-Kirche.', '/places/czechia/kolin'], ['Poděbrady', 'Stadt von König Georg mit Mineralquellen und Kurkolonnade.', '/places/czechia/podebrady'], ['Nymburk', 'Königsstadt mit Backsteinmauern und der Welt Bohumil Hrabals.', '/places/czechia/nymburk'], ['Mladá Boleslav', 'Mittelalterliche Burg auf einem Felsvorsprung und Wiege von Laurin & Klement.', '/places/czechia/mlada-boleslav']]
   },
   en: {
     locale: 'en_US',
@@ -47,10 +47,10 @@ const LANGS = {
     support: 'The Central Bohemian Region is a separate administrative region. Prague, which it completely surrounds, is not part of its territory and has its own regional guide.',
     cta: 'Explore Central Bohemia on the map',
     discoveryHeading: 'Places worth discovering',
-    discoveryIntro: 'Guides are now available for Kutná Hora, Kolín, Poděbrady and Nymburk. More towns, castles, chateaux and natural places will be added gradually.',
+    discoveryIntro: 'Guides are now available for Kutná Hora, Kolín, Poděbrady, Nymburk and Mladá Boleslav. More towns, castles, chateaux and natural places will be added gradually.',
     back: 'Back to Czechia',
     tag: 'REGIONAL GUIDE',
-    cards: [['Kutná Hora', 'A silver-mining town, St Barbara’s Church and UNESCO heritage.', '/places/czechia/kutna-hora'], ['Kolín', 'A royal town on the Elbe with a Gothic landmark.', '/places/czechia/kolin'], ['Poděbrady', 'King George’s town with mineral springs and a spa colonnade.', '/places/czechia/podebrady'], ['Nymburk', 'A royal town of Gothic brick walls and Bohumil Hrabal.', '/places/czechia/nymburk']]
+    cards: [['Kutná Hora', 'A silver-mining town, St Barbara’s Church and UNESCO heritage.', '/places/czechia/kutna-hora'], ['Kolín', 'A royal town on the Elbe with a Gothic landmark.', '/places/czechia/kolin'], ['Poděbrady', 'King George’s town with mineral springs and a spa colonnade.', '/places/czechia/podebrady'], ['Nymburk', 'A royal town of Gothic brick walls and Bohumil Hrabal.', '/places/czechia/nymburk'], ['Mladá Boleslav', 'A medieval castle on a rocky spur and the birthplace of Laurin & Klement.', '/places/czechia/mlada-boleslav']]
   },
   es: {
     locale: 'es_ES',
@@ -62,10 +62,10 @@ const LANGS = {
     support: 'Bohemia Central es una región administrativa propia. Praga, rodeada completamente por ella, no forma parte de su territorio y dispone de su propia guía regional.',
     cta: 'Explorar Bohemia Central en el mapa',
     discoveryHeading: 'Lugares por descubrir',
-    discoveryIntro: 'Ya hay guías de Kutná Hora, Kolín, Poděbrady y Nymburk. Añadiremos progresivamente más ciudades, castillos, palacios y espacios naturales.',
+    discoveryIntro: 'Ya hay guías de Kutná Hora, Kolín, Poděbrady, Nymburk y Mladá Boleslav. Añadiremos progresivamente más ciudades, castillos, palacios y espacios naturales.',
     back: 'Volver a Chequia',
     tag: 'GUÍA REGIONAL',
-    cards: [['Kutná Hora', 'Ciudad de la plata, iglesia de Santa Bárbara y patrimonio UNESCO.', '/places/czechia/kutna-hora'], ['Kolín', 'Ciudad real junto al Elba y templo gótico de San Bartolomé.', '/places/czechia/kolin'], ['Poděbrady', 'Ciudad del rey Jorge, manantiales minerales y columnata termal.', '/places/czechia/podebrady'], ['Nymburk', 'Ciudad real de murallas góticas y Bohumil Hrabal.', '/places/czechia/nymburk']]
+    cards: [['Kutná Hora', 'Ciudad de la plata, iglesia de Santa Bárbara y patrimonio UNESCO.', '/places/czechia/kutna-hora'], ['Kolín', 'Ciudad real junto al Elba y templo gótico de San Bartolomé.', '/places/czechia/kolin'], ['Poděbrady', 'Ciudad del rey Jorge, manantiales minerales y columnata termal.', '/places/czechia/podebrady'], ['Nymburk', 'Ciudad real de murallas góticas y Bohumil Hrabal.', '/places/czechia/nymburk'], ['Mladá Boleslav', 'Castillo medieval sobre un promontorio y cuna de Laurin & Klement.', '/places/czechia/mlada-boleslav']]
   },
   fr: {
     locale: 'fr_FR',
@@ -77,10 +77,10 @@ const LANGS = {
     support: 'La Bohême centrale est une région administrative distincte. Prague, entièrement entourée par celle-ci, n’en fait pas partie et possède son propre guide régional.',
     cta: 'Explorer la Bohême centrale sur la carte',
     discoveryHeading: 'Des lieux à découvrir',
-    discoveryIntro: 'Des guides sont déjà disponibles pour Kutná Hora, Kolín, Poděbrady et Nymburk. D’autres villes, châteaux, demeures et sites naturels seront ajoutés progressivement.',
+    discoveryIntro: 'Des guides sont déjà disponibles pour Kutná Hora, Kolín, Poděbrady, Nymburk et Mladá Boleslav. D’autres villes, châteaux, demeures et sites naturels seront ajoutés progressivement.',
     back: 'Retour en Tchéquie',
     tag: 'GUIDE RÉGIONAL',
-    cards: [['Kutná Hora', 'Ville de l’argent, église Sainte-Barbe et patrimoine UNESCO.', '/places/czechia/kutna-hora'], ['Kolín', 'Ville royale sur l’Elbe et église gothique Saint-Barthélemy.', '/places/czechia/kolin'], ['Poděbrady', 'Ville du roi Georges, sources minérales et colonnade thermale.', '/places/czechia/podebrady'], ['Nymburk', 'Ville royale aux remparts gothiques et à Bohumil Hrabal.', '/places/czechia/nymburk']]
+    cards: [['Kutná Hora', 'Ville de l’argent, église Sainte-Barbe et patrimoine UNESCO.', '/places/czechia/kutna-hora'], ['Kolín', 'Ville royale sur l’Elbe et église gothique Saint-Barthélemy.', '/places/czechia/kolin'], ['Poděbrady', 'Ville du roi Georges, sources minérales et colonnade thermale.', '/places/czechia/podebrady'], ['Nymburk', 'Ville royale aux remparts gothiques et à Bohumil Hrabal.', '/places/czechia/nymburk'], ['Mladá Boleslav', 'Château médiéval sur un éperon rocheux et berceau de Laurin & Klement.', '/places/czechia/mlada-boleslav']]
   },
   it: {
     locale: 'it_IT',
@@ -92,10 +92,10 @@ const LANGS = {
     support: 'La Boemia centrale è una regione amministrativa autonoma. Praga, completamente circondata dal suo territorio, non ne fa parte e dispone di una propria guida regionale.',
     cta: 'Esplora la Boemia centrale sulla mappa',
     discoveryHeading: 'Luoghi da scoprire',
-    discoveryIntro: 'Sono già disponibili guide per Kutná Hora, Kolín, Poděbrady e Nymburk. Altre città, castelli, residenze e luoghi naturali saranno aggiunti gradualmente.',
+    discoveryIntro: 'Sono già disponibili guide per Kutná Hora, Kolín, Poděbrady, Nymburk e Mladá Boleslav. Altre città, castelli, residenze e luoghi naturali saranno aggiunti gradualmente.',
     back: 'Torna alla Cechia',
     tag: 'GUIDA REGIONALE',
-    cards: [['Kutná Hora', 'Città dell’argento, chiesa di Santa Barbara e patrimonio UNESCO.', '/places/czechia/kutna-hora'], ['Kolín', 'Città reale sull’Elba e chiesa gotica di San Bartolomeo.', '/places/czechia/kolin'], ['Poděbrady', 'Città di re Giorgio, sorgenti minerali e colonnato termale.', '/places/czechia/podebrady'], ['Nymburk', 'Città reale tra mura gotiche e Bohumil Hrabal.', '/places/czechia/nymburk']]
+    cards: [['Kutná Hora', 'Città dell’argento, chiesa di Santa Barbara e patrimonio UNESCO.', '/places/czechia/kutna-hora'], ['Kolín', 'Città reale sull’Elba e chiesa gotica di San Bartolomeo.', '/places/czechia/kolin'], ['Poděbrady', 'Città di re Giorgio, sorgenti minerali e colonnato termale.', '/places/czechia/podebrady'], ['Nymburk', 'Città reale tra mura gotiche e Bohumil Hrabal.', '/places/czechia/nymburk'], ['Mladá Boleslav', 'Castello medievale su uno sperone roccioso e culla di Laurin & Klement.', '/places/czechia/mlada-boleslav']]
   },
   nl: {
     locale: 'nl_NL',
@@ -107,10 +107,10 @@ const LANGS = {
     support: 'Midden-Bohemen is een afzonderlijke bestuurlijke regio. Praag, dat volledig door de regio wordt omsloten, maakt geen deel uit van het grondgebied en heeft een eigen regionale gids.',
     cta: 'Ontdek Midden-Bohemen op de kaart',
     discoveryHeading: 'Plekken om te ontdekken',
-    discoveryIntro: 'Er zijn nu gidsen voor Kutná Hora, Kolín, Poděbrady en Nymburk. Meer steden, kastelen, landhuizen en natuurgebieden worden geleidelijk toegevoegd.',
+    discoveryIntro: 'Er zijn nu gidsen voor Kutná Hora, Kolín, Poděbrady, Nymburk en Mladá Boleslav. Meer steden, kastelen, landhuizen en natuurgebieden worden geleidelijk toegevoegd.',
     back: 'Terug naar Tsjechië',
     tag: 'REGIONALE GIDS',
-    cards: [['Kutná Hora', 'Zilverstad, Sint-Barbarakerk en UNESCO-erfgoed.', '/places/czechia/kutna-hora'], ['Kolín', 'Koningsstad aan de Elbe met een gotische kerk.', '/places/czechia/kolin'], ['Poděbrady', 'Stad van koning George met mineraalbronnen en kuurcolonnade.', '/places/czechia/podebrady'], ['Nymburk', 'Koningsstad met gotische muren en Bohumil Hrabal.', '/places/czechia/nymburk']]
+    cards: [['Kutná Hora', 'Zilverstad, Sint-Barbarakerk en UNESCO-erfgoed.', '/places/czechia/kutna-hora'], ['Kolín', 'Koningsstad aan de Elbe met een gotische kerk.', '/places/czechia/kolin'], ['Poděbrady', 'Stad van koning George met mineraalbronnen en kuurcolonnade.', '/places/czechia/podebrady'], ['Nymburk', 'Koningsstad met gotische muren en Bohumil Hrabal.', '/places/czechia/nymburk'], ['Mladá Boleslav', 'Middeleeuws kasteel op een rotsrichel en bakermat van Laurin & Klement.', '/places/czechia/mlada-boleslav']]
   }
 }
 

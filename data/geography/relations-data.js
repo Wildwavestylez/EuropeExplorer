@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 44,
+  "destination_count": 45,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -3751,6 +3751,14 @@ export default {
           "distance_km": 31
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Václavské náměstí",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -3781,14 +3789,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 63
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 64
         }
       ],
       "de": [
@@ -3815,6 +3815,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 31
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -3847,14 +3855,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 63
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prager Burg",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 64
         }
       ],
       "en": [
@@ -3881,6 +3881,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 31
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -3913,14 +3921,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 63
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prague Castle",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 64
         }
       ],
       "es": [
@@ -3947,6 +3947,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 31
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -3979,14 +3987,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 63
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castillo de Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 64
         }
       ],
       "fr": [
@@ -4013,6 +4013,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 31
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -4045,14 +4053,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 63
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Château de Prague",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 64
         }
       ],
       "it": [
@@ -4079,6 +4079,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 31
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -4111,14 +4119,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 63
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castello di Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 64
         }
       ],
       "nl": [
@@ -4145,6 +4145,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 31
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 58
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -4177,14 +4185,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 63
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Praagse Burcht",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 64
         }
       ]
     },
@@ -5623,6 +5623,14 @@ export default {
           "distance_km": 47
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -5637,14 +5645,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "de": [
@@ -5689,6 +5689,14 @@ export default {
           "distance_km": 47
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Podiebrad",
           "route": "/places/czechia/podebrady",
@@ -5703,14 +5711,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kuttenberg",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "en": [
@@ -5755,6 +5755,14 @@ export default {
           "distance_km": 47
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -5769,14 +5777,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "es": [
@@ -5821,6 +5821,14 @@ export default {
           "distance_km": 47
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -5835,14 +5843,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "fr": [
@@ -5887,6 +5887,14 @@ export default {
           "distance_km": 47
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -5901,14 +5909,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "it": [
@@ -5953,6 +5953,14 @@ export default {
           "distance_km": 47
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -5967,14 +5975,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ],
       "nl": [
@@ -6019,6 +6019,14 @@ export default {
           "distance_km": 47
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -6033,14 +6041,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 64
         }
       ]
     },
@@ -6087,6 +6087,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -6101,14 +6109,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "de": [
@@ -6153,6 +6153,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Podiebrad",
           "route": "/places/czechia/podebrady",
@@ -6167,14 +6175,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kuttenberg",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "en": [
@@ -6219,6 +6219,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -6233,14 +6241,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "es": [
@@ -6285,6 +6285,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -6299,14 +6307,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "fr": [
@@ -6351,6 +6351,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -6365,14 +6373,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "it": [
@@ -6417,6 +6417,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -6431,14 +6439,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "nl": [
@@ -6483,6 +6483,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -6497,14 +6505,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ]
     },
@@ -6551,6 +6551,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -6565,14 +6573,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "de": [
@@ -6617,6 +6617,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Podiebrad",
           "route": "/places/czechia/podebrady",
@@ -6631,14 +6639,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kuttenberg",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "en": [
@@ -6683,6 +6683,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -6697,14 +6705,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "es": [
@@ -6749,6 +6749,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -6763,14 +6771,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "fr": [
@@ -6815,6 +6815,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -6829,14 +6837,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "it": [
@@ -6881,6 +6881,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -6895,14 +6903,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "nl": [
@@ -6947,6 +6947,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -6961,14 +6969,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ]
     },
@@ -7903,6 +7903,14 @@ export default {
     "cz-usti-nad-labem": {
       "cs": [
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 67
+        },
+        {
           "id": "cz-prague-castle",
           "name": "Pražský hrad",
           "route": "/places/czechia/prague/castle",
@@ -7957,17 +7965,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 95
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 96
         }
       ],
       "de": [
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 67
+        },
         {
           "id": "cz-prague-castle",
           "name": "Prager Burg",
@@ -8023,17 +8031,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 95
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Podiebrad",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 96
         }
       ],
       "en": [
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 67
+        },
         {
           "id": "cz-prague-castle",
           "name": "Prague Castle",
@@ -8089,17 +8097,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 95
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 96
         }
       ],
       "es": [
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 67
+        },
         {
           "id": "cz-prague-castle",
           "name": "Castillo de Praga",
@@ -8155,17 +8163,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 95
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 96
         }
       ],
       "fr": [
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 67
+        },
         {
           "id": "cz-prague-castle",
           "name": "Château de Prague",
@@ -8221,17 +8229,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 95
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 96
         }
       ],
       "it": [
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 67
+        },
         {
           "id": "cz-prague-castle",
           "name": "Castello di Praga",
@@ -8287,17 +8295,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 95
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 96
         }
       ],
       "nl": [
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 67
+        },
         {
           "id": "cz-prague-castle",
           "name": "Praagse Burcht",
@@ -8353,14 +8361,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 95
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 96
         }
       ]
     },
@@ -18159,20 +18159,20 @@ export default {
           "distance_km": 50
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-kolin",
           "name": "Kolín",
           "route": "/places/czechia/kolin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "de": [
@@ -18225,20 +18225,20 @@ export default {
           "distance_km": 50
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-kolin",
           "name": "Kolín",
           "route": "/places/czechia/kolin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kuttenberg",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "en": [
@@ -18291,20 +18291,20 @@ export default {
           "distance_km": 50
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-kolin",
           "name": "Kolín",
           "route": "/places/czechia/kolin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "es": [
@@ -18357,20 +18357,20 @@ export default {
           "distance_km": 50
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-kolin",
           "name": "Kolín",
           "route": "/places/czechia/kolin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "fr": [
@@ -18423,20 +18423,20 @@ export default {
           "distance_km": 50
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-kolin",
           "name": "Kolín",
           "route": "/places/czechia/kolin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "it": [
@@ -18489,20 +18489,20 @@ export default {
           "distance_km": 50
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-kolin",
           "name": "Kolín",
           "route": "/places/czechia/kolin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "nl": [
@@ -18555,20 +18555,20 @@ export default {
           "distance_km": 50
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-kolin",
           "name": "Kolín",
           "route": "/places/czechia/kolin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ]
     },
@@ -18615,6 +18615,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -18629,14 +18637,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "de": [
@@ -18681,6 +18681,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Podiebrad",
           "route": "/places/czechia/podebrady",
@@ -18695,14 +18703,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kuttenberg",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "en": [
@@ -18747,6 +18747,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -18761,14 +18769,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "es": [
@@ -18813,6 +18813,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -18827,14 +18835,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "fr": [
@@ -18879,6 +18879,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -18893,14 +18901,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "it": [
@@ -18945,6 +18945,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -18959,14 +18967,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ],
       "nl": [
@@ -19011,6 +19011,14 @@ export default {
           "distance_km": 46
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
@@ -19025,14 +19033,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 57
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 63
         }
       ]
     },
@@ -19063,6 +19063,14 @@ export default {
           "distance_km": 21
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Václavské náměstí",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -19093,14 +19101,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 57
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 58
         }
       ],
       "de": [
@@ -19127,6 +19127,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -19159,14 +19167,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 57
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prager Burg",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 58
         }
       ],
       "en": [
@@ -19193,6 +19193,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -19225,14 +19233,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 57
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prague Castle",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 58
         }
       ],
       "es": [
@@ -19259,6 +19259,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -19291,14 +19299,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 57
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castillo de Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 58
         }
       ],
       "fr": [
@@ -19325,6 +19325,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -19357,14 +19365,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 57
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Château de Prague",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 58
         }
       ],
       "it": [
@@ -19391,6 +19391,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -19423,14 +19431,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 57
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castello di Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 58
         }
       ],
       "nl": [
@@ -19457,6 +19457,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -19489,14 +19497,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 57
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Praagse Burcht",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 58
         }
       ]
     },
@@ -19527,6 +19527,14 @@ export default {
           "distance_km": 24
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Václavské náměstí",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -19557,14 +19565,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 51
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 52
         }
       ],
       "de": [
@@ -19591,6 +19591,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 24
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -19623,14 +19631,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 51
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prager Burg",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 52
         }
       ],
       "en": [
@@ -19657,6 +19657,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 24
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -19689,14 +19697,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 51
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prague Castle",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 52
         }
       ],
       "es": [
@@ -19723,6 +19723,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 24
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -19755,14 +19763,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 51
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castillo de Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 52
         }
       ],
       "fr": [
@@ -19789,6 +19789,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 24
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -19821,14 +19829,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 51
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Château de Prague",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 52
         }
       ],
       "it": [
@@ -19855,6 +19855,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 24
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -19887,14 +19895,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 51
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castello di Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 52
         }
       ],
       "nl": [
@@ -19921,6 +19921,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 24
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
         },
         {
           "id": "cz-prague-wenceslas-square",
@@ -19953,14 +19961,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 51
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Praagse Burcht",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 52
         }
       ]
     },
@@ -19983,6 +19983,14 @@ export default {
           "distance_km": 21
         },
         {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -20021,14 +20029,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 46
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 47
         }
       ],
       "de": [
@@ -20047,6 +20047,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
         },
         {
           "id": "cz-kutna-hora",
@@ -20087,14 +20095,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 46
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prager Burg",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 47
         }
       ],
       "en": [
@@ -20113,6 +20113,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
         },
         {
           "id": "cz-kutna-hora",
@@ -20153,14 +20161,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 46
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prague Castle",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 47
         }
       ],
       "es": [
@@ -20179,6 +20179,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
         },
         {
           "id": "cz-kutna-hora",
@@ -20219,14 +20227,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 46
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castillo de Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 47
         }
       ],
       "fr": [
@@ -20245,6 +20245,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
         },
         {
           "id": "cz-kutna-hora",
@@ -20285,14 +20293,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 46
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Château de Prague",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 47
         }
       ],
       "it": [
@@ -20311,6 +20311,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
         },
         {
           "id": "cz-kutna-hora",
@@ -20351,14 +20359,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 46
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castello di Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 47
         }
       ],
       "nl": [
@@ -20377,6 +20377,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
         },
         {
           "id": "cz-kutna-hora",
@@ -20417,6 +20425,454 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 46
+        }
+      ]
+    },
+    "cz-mlada-boleslav": {
+      "cs": [
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staroměstské náměstí",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Václavské náměstí",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karlův most",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Národní divadlo",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Podiebrad",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Altstädter Ring",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenzelsplatz",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karlsbrücke",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Prager Burg",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaltheater Prag",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Old Town Square",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslas Square",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Charles Bridge",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Prague Castle",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "National Theatre",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Plaza de la Ciudad Vieja",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Plaza de Wenceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Puente de Carlos",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Castillo de Praga",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nacional",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Place de la Vieille-Ville",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Place Venceslas",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Pont Charles",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Château de Prague",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Théâtre national",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Piazza della Città Vecchia",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Piazza San Venceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Ponte Carlo",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Castello di Praga",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nazionale",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 34
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Oudestadsplein",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslausplein",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karelsbrug",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
         },
         {
           "id": "cz-prague-castle",
@@ -20424,7 +20880,15 @@ export default {
           "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 47
+          "distance_km": 50
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaal Theater",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
         }
       ]
     }

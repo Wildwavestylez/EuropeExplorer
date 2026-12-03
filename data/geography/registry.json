@@ -1602,6 +1602,49 @@
       ],
       "editorial_notes": "Královské město na Labi založené Přemyslem Otakarem II., charakteristické dochovanými cihlovými gotickými hradbami, kostelem sv. Jiljí a spojením s Bohumilem Hrabalem.",
       "created_from": "new_central_bohemia_destination"
+    },
+    {
+      "id": "cz-mlada-boleslav",
+      "name": "Mladá Boleslav",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/mlada-boleslav",
+      "source_file": "functions/[lang]/places/czechia/mlada-boleslav.js",
+      "coordinates": {
+        "lat": 50.4102,
+        "lon": 14.9026
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mladá Boleslav",
+        "de": "Jungbunzlau",
+        "en": "Mladá Boleslav",
+        "es": "Mladá Boleslav",
+        "fr": "Mladá Boleslav",
+        "it": "Mladá Boleslav",
+        "nl": "Mladá Boleslav"
+      },
+      "aliases": [
+        "Jungbunzlau",
+        "Jung-Bunzlau",
+        "Mlada Boleslav"
+      ],
+      "editorial_notes": "Historické město nad Jizerou s hradem založeným ve druhé polovině 10. století, palácem Templ a Staroměstským náměstím; zároveň rodiště automobilové tradice Laurin & Klement, jejíž dílna zde začala v prosinci 1895.",
+      "created_from": "new_central_bohemia_destination"
     }
   ]
 }
