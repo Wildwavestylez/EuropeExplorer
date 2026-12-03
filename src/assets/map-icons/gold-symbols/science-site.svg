@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+<title id="title">Europe Explorer — Gold Symbols — Science site</title>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5a8"/><stop offset=".25" stop-color="#ffd83d"/><stop offset=".65" stop-color="#f2a900"/><stop offset="1" stop-color="#a95c00"/></linearGradient>
+ <linearGradient id="lightGold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff4b0"/><stop offset=".5" stop-color="#ffcf32"/><stop offset="1" stop-color="#d88700"/></linearGradient>
+ <linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#244b68"/><stop offset="1" stop-color="#10243a"/></linearGradient>
+ <filter id="glow" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<circle cx="128" cy="128" r="117" fill="url(#navy)" stroke="#10243a" stroke-width="8"/>
+<circle cx="128" cy="128" r="108" fill="none" stroke="#0874b5" stroke-width="3" opacity=".55"/>
+<!-- observatory dome and telescope -->
+<path d="M56 126a72 72 0 0 1 144 0z" fill="url(#gold)" stroke="#10243a" stroke-width="8" stroke-linejoin="round"/>
+<path d="M75 115a53 53 0 0 1 106 0" fill="none" stroke="#fff1a0" stroke-width="5"/>
+<path d="M47 126h162v17H47z" fill="url(#lightGold)" stroke="#10243a" stroke-width="7" stroke-linejoin="round"/>
+<path d="M65 143h126v52H65z" fill="url(#gold)" stroke="#10243a" stroke-width="7"/>
+<path d="M86 151v29M128 151v29M170 151v29" stroke="#10243a" stroke-width="9" stroke-linecap="round"/>
+<path d="M132 83l63-39 17 26-64 39z" fill="url(#lightGold)" stroke="#10243a" stroke-width="7" stroke-linejoin="round"/>
+<path d="M190 48l19-12 17 27-19 12z" fill="url(#gold)" stroke="#10243a" stroke-width="7"/>
+<path d="M133 82l-9-13 18-11 9 14" fill="url(#gold)" stroke="#10243a" stroke-width="6"/>
+<!-- atom symbol -->
+<g fill="none" stroke="url(#lightGold)" stroke-width="7" stroke-linecap="round">
+ <ellipse cx="76" cy="151" rx="43" ry="17" transform="rotate(-32 76 151)"/>
+ <ellipse cx="76" cy="151" rx="43" ry="17" transform="rotate(32 76 151)"/>
+ <ellipse cx="76" cy="151" rx="43" ry="17" transform="rotate(90 76 151)"/>
+</g>
+<circle cx="76" cy="151" r="9" fill="url(#gold)" stroke="#10243a" stroke-width="4"/>
+<circle cx="39" cy="130" r="6" fill="url(#gold)" stroke="#10243a" stroke-width="3"/>
+<circle cx="110" cy="172" r="6" fill="url(#gold)" stroke="#10243a" stroke-width="3"/>
+<!-- flask -->
+<path d="M183 115h27v34l31 54q8 15-10 15h-69q-18 0-10-15l31-54z" fill="url(#lightGold)" stroke="#10243a" stroke-width="7" stroke-linejoin="round"/>
+<path d="M179 175q25 9 51 0l15 27q6 10-8 10h-65q-14 0-8-10z" fill="#b96b00" stroke="#10243a" stroke-width="4"/>
+<path d="M184 126h25M184 185q22 7 42 0" fill="none" stroke="#fff3ad" stroke-width="4" stroke-linecap="round"/>
+<circle cx="194" cy="190" r="5" fill="#fff3ad"/><circle cx="216" cy="198" r="4" fill="#fff3ad"/>
+<!-- books -->
+<path d="M54 211l88-14 8 20-88 15z" fill="url(#gold)" stroke="#10243a" stroke-width="6" stroke-linejoin="round"/>
+<path d="M60 231l88-14 8 19-88 14z" fill="url(#lightGold)" stroke="#10243a" stroke-width="6" stroke-linejoin="round"/>
+<path d="M68 217l69-11M75 237l68-11" stroke="#fff0a0" stroke-width="3"/>
+<!-- stars -->
+<path d="M49 37l6 15 15 6-15 6-6 15-6-15-15-6 15-6zM206 104l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="url(#gold)" stroke="#10243a" stroke-width="3"/>
+</svg>
