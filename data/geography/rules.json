@@ -46,6 +46,11 @@
       150
     ],
     "expansion_factor": 1.5,
-    "maximum_radius_km": 20020
+    "maximum_radius_km": 20020,
+    "discovery_method": "spatial_grid_annuli",
+    "visit_each_grid_cell_once_per_source": true,
+    "calculate_haversine_once_per_source_destination": true,
+    "stop_each_locale_at_eight": true,
+    "full_registry_fallback_if_needed": true
   }
 }
