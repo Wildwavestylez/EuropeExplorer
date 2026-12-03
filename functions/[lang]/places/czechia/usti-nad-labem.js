@@ -5,7 +5,7 @@ const SLUG = '/places/czechia/usti-nad-labem'
 const CENTER = { lat: '50.66016', lon: '14.04105', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/0/0b/%C3%9Ast%C3%AD_nad_Labem%2C_d%C4%9Bkansk%C3%BD_kostel_Panny_Marie_a_sv._Vojt%C4%9Bcha.JPG',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/c/c3/%C3%9Ast%C3%AD_nad_Labem%2C_d%C4%9Bkansk%C3%BD_kostel_Panny_Marie_a_sv._Vojt%C4%9Bcha.JPG',
   filePage: 'https://commons.wikimedia.org/wiki/File:%C3%9Ast%C3%AD_nad_Labem,_d%C4%9Bkansk%C3%BD_kostel_Panny_Marie_a_sv._Vojt%C4%9Bcha.JPG',
   author: 'Dobroš',
   license: 'CC BY-SA 4.0',
