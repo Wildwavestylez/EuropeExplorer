@@ -88,7 +88,7 @@ const PHOTO = {
   filePage: 'https://commons.wikimedia.org/wiki/File:Rokycany_CZ_Our_Lady_of_the_Snow_church_and_Marian_column_0589.jpg',
   author: 'Miaow Miaow',
   license: 'Public domain',
-  licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/'
+  licenseUrl: 'https://creativecommons.org/publicdomain/mark/1.0/'
 }
 const SUPPORTED = Object.keys(LANGS)
 
