@@ -10,7 +10,8 @@ const routes = [
   '/places/czechia/marianske-lazne',
   '/places/czechia/cheb',
   '/places/czechia/domazlice',
-  '/places/czechia/klatovy'
+  '/places/czechia/klatovy',
+  '/places/czechia/prestice'
 ]
 
 test('West Bohemia regional page keeps all seven localized variants and existing destination links', () => {
