@@ -6,7 +6,7 @@ const CENTER = { lat: '50.6864319', lon: '14.5378875', zoom: '16' }
 const REPRESENTATIVE = { lat: 50.6864319, lon: 14.5378875 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vodn%C3%AD_hrad_Lip%C3%BD_(14).jpg?width=1280',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Vodn%C3%AD_hrad_Lip%C3%BD_%2814%29.jpg/1280px-Vodn%C3%AD_hrad_Lip%C3%BD_%2814%29.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Vodn%C3%AD_hrad_Lip%C3%BD_(14).jpg',
   author: 'Marie Čcheidzeová',
   license: 'CC BY-SA 4.0',
