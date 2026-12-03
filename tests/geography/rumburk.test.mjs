@@ -1,0 +1,24 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { onRequestGet } from '../../functions/[lang]/places/czechia/rumburk.js'
+import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
+
+test('Rumburk satisfies the destination-page contract in all seven locales', async () => {
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const response = await onRequestGet({ params: { lang: locale } })
+    assert.equal(response.status, 200, locale)
+    const html = await response.text()
+    const failures = inspectDestinationHtml(html, {
+      locale,
+      slug: '/places/czechia/rumburk',
+      name: 'Rumburk',
+      lat: '50.9515918',
+      lon: '14.5593316'
+    })
+    assert.deepEqual(failures, [], locale)
+    const storyMatch = html.match(/<section class="story"[\s\S]*?<p>([\s\S]*?)<\/p>/)
+    assert.ok(storyMatch, locale + ': editorial story exists')
+    const storyText = storyMatch[1].replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    assert.ok(storyText.length >= 700 && storyText.length <= 800, locale + ': story length ' + storyText.length)
+  }
+})
