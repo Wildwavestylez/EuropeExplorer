@@ -48,7 +48,7 @@ test('Northern Bohemia links only to registered implemented destination pages', 
 
 test('Czechia country hub links to the Northern Bohemia guide', () => {
   const countryHub = fs.readFileSync(new URL('../../functions/[lang]/places/czechia.js', import.meta.url), 'utf8')
-  assert.match(countryHub, /regionCard\(t\.north, '\\/' \+ lang \+ '\\/places\\/czechia\\/north-bohemia'\)/)
+  assert.ok(countryHub.includes("regionCard(t.north, '/' + lang + '/places/czechia/north-bohemia')"))
 })
 
 test('Northern Bohemia guide keeps the responsive regional card layout', () => {
