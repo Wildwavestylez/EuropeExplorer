@@ -6,7 +6,7 @@ const NAME = 'Kutná Hora'
 const CENTER = { lat: '49.9489', lon: '15.2683', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Exterior_of_the_Church_of_Saint_Barbara_%28Kutn%C3%A1_Hora%29.JPG/1280px-Exterior_of_the_Church_of_Saint_Barbara_%28Kutn%C3%A1_Hora%29.JPG',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Exterior_of_the_Church_of_Saint_Barbara_%28Kutn%C3%A1_Hora%29.JPG/1280px-Exterior_of_the_Church_of_Saint_Barbara_%28Kutn%C3%A1_Hora%29.JPG',
   filePage: 'https://commons.wikimedia.org/wiki/File:Exterior_of_the_Church_of_Saint_Barbara_(Kutná_Hora).JPG',
   author: 'Interfase',
   license: 'CC BY-SA 4.0',
