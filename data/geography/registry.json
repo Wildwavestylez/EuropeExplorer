@@ -1,5 +1,5 @@
 {
-  "registry_version": 6,
+  "registry_version": 7,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -1981,6 +1981,47 @@
       ],
       "editorial_notes": "Město v okrese Plzeň-jih reprezentované dominantním barokním chrámem Nanebevzetí Panny Marie. Reprezentativní bod je u chrámu; nejde o mapový výřez.",
       "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-plasy",
+      "name": "Plasy",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/plasy",
+      "source_file": "functions/[lang]/places/czechia/plasy.js",
+      "coordinates": {
+        "lat": 49.934548,
+        "lon": 13.390104
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Plasy",
+        "de": "Plasy",
+        "en": "Plasy",
+        "es": "Plasy",
+        "fr": "Plasy",
+        "it": "Plasy",
+        "nl": "Plasy"
+      },
+      "aliases": [
+        "Plass"
+      ],
+      "editorial_notes": "Město a areál bývalého cisterciáckého kláštera v okrese Plzeň-sever. Reprezentativní bod je u monumentálního konventu Jana Blažeje Santiniho-Aichela; základy tvoří přibližně 5 100 dubových pilotů udržovaných pod vodou.",
+      "created_from": "new_destination_landing_page"
     }
   ]
 }
