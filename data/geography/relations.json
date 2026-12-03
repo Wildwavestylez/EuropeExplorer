@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 3,
+  "source_registry_version": 4,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 49,
+  "destination_count": 50,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -5159,6 +5159,14 @@
           "distance_km": 55
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Hrad Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 62
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -5173,14 +5181,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 68
         }
       ],
       "de": [
@@ -5225,6 +5225,14 @@
           "distance_km": 55
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Burg Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 62
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -5239,14 +5247,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 68
         }
       ],
       "en": [
@@ -5291,6 +5291,14 @@
           "distance_km": 55
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Karlštejn Castle",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 62
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -5305,14 +5313,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 68
         }
       ],
       "es": [
@@ -5357,6 +5357,14 @@
           "distance_km": 55
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Castillo de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 62
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -5371,14 +5379,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 68
         }
       ],
       "fr": [
@@ -5423,6 +5423,14 @@
           "distance_km": 55
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Château de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 62
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -5437,14 +5445,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 68
         }
       ],
       "it": [
@@ -5489,6 +5489,14 @@
           "distance_km": 55
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Castello di Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 62
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -5503,14 +5511,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 68
         }
       ],
       "nl": [
@@ -5555,6 +5555,14 @@
           "distance_km": 55
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Burcht Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 62
+        },
+        {
           "id": "cz-karlovy-vary",
           "name": "Karlovy Vary",
           "route": "/places/czechia/karlovy-vary",
@@ -5569,14 +5577,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 68
         }
       ]
     },
@@ -5623,6 +5623,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Hrad Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-beroun",
           "name": "Beroun",
           "route": "/places/czechia/beroun",
@@ -5637,14 +5645,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "de": [
@@ -5689,6 +5689,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Burg Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-beroun",
           "name": "Beraun",
           "route": "/places/czechia/beroun",
@@ -5703,14 +5711,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "en": [
@@ -5755,6 +5755,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Karlštejn Castle",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-beroun",
           "name": "Beroun",
           "route": "/places/czechia/beroun",
@@ -5769,14 +5777,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "es": [
@@ -5821,6 +5821,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Castillo de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-beroun",
           "name": "Beroun",
           "route": "/places/czechia/beroun",
@@ -5835,14 +5843,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "fr": [
@@ -5887,6 +5887,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Château de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-beroun",
           "name": "Beroun",
           "route": "/places/czechia/beroun",
@@ -5901,14 +5909,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "it": [
@@ -5953,6 +5953,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Castello di Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-beroun",
           "name": "Beroun",
           "route": "/places/czechia/beroun",
@@ -5967,14 +5975,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "nl": [
@@ -6019,6 +6019,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Burcht Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-beroun",
           "name": "Beroun",
           "route": "/places/czechia/beroun",
@@ -6033,14 +6041,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ]
     },
@@ -6079,6 +6079,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Hrad Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -6101,14 +6109,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "de": [
@@ -6145,6 +6145,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Burg Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -6167,14 +6175,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "en": [
@@ -6211,6 +6211,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Karlštejn Castle",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -6233,14 +6241,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "es": [
@@ -6277,6 +6277,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Castillo de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -6299,14 +6307,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "fr": [
@@ -6343,6 +6343,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Château de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -6365,14 +6373,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "it": [
@@ -6409,6 +6409,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Castello di Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -6431,14 +6439,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "nl": [
@@ -6475,6 +6475,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Burcht Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -6497,14 +6505,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ]
     },
@@ -6543,6 +6543,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Hrad Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -6565,14 +6573,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "de": [
@@ -6609,6 +6609,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Burg Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -6631,14 +6639,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "en": [
@@ -6675,6 +6675,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Karlštejn Castle",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -6697,14 +6705,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "es": [
@@ -6741,6 +6741,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Castillo de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -6763,14 +6771,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "fr": [
@@ -6807,6 +6807,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Château de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -6829,14 +6837,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "it": [
@@ -6873,6 +6873,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Castello di Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -6895,14 +6903,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "nl": [
@@ -6939,6 +6939,14 @@
           "distance_km": 1
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Burcht Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -6961,14 +6969,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ]
     },
@@ -18143,6 +18143,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Hrad Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -18165,14 +18173,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "de": [
@@ -18209,6 +18209,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Burg Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -18231,14 +18239,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "en": [
@@ -18275,6 +18275,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Karlštejn Castle",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -18297,14 +18305,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "es": [
@@ -18341,6 +18341,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Castillo de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -18363,14 +18371,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "fr": [
@@ -18407,6 +18407,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Château de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -18429,14 +18437,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "it": [
@@ -18473,6 +18473,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Castello di Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -18495,14 +18503,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "nl": [
@@ -18539,6 +18539,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Burcht Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -18561,14 +18569,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ]
     },
@@ -18607,6 +18607,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Hrad Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -18629,14 +18637,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "de": [
@@ -18673,6 +18673,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Burg Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -18695,14 +18703,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "en": [
@@ -18739,6 +18739,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Karlštejn Castle",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -18761,14 +18769,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "es": [
@@ -18805,6 +18805,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Castillo de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -18827,14 +18835,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "fr": [
@@ -18871,6 +18871,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Château de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -18893,14 +18901,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "it": [
@@ -18937,6 +18937,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Castello di Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -18959,14 +18967,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "nl": [
@@ -19003,6 +19003,14 @@
           "distance_km": 2
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Burcht Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
           "id": "cz-kladno",
           "name": "Kladno",
           "route": "/places/czechia/kladno",
@@ -19025,14 +19033,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ]
     },
@@ -21399,6 +21399,14 @@
           "distance_km": 24
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Hrad Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Václavské náměstí",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -21413,14 +21421,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 27
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 35
         }
       ],
       "de": [
@@ -21465,6 +21465,14 @@
           "distance_km": 24
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Burg Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Wenzelsplatz",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -21479,14 +21487,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 27
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Melnik",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 35
         }
       ],
       "en": [
@@ -21531,6 +21531,14 @@
           "distance_km": 24
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Karlštejn Castle",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Wenceslas Square",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -21545,14 +21553,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 27
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 35
         }
       ],
       "es": [
@@ -21597,6 +21597,14 @@
           "distance_km": 24
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Castillo de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Plaza de Wenceslao",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -21611,14 +21619,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 27
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 35
         }
       ],
       "fr": [
@@ -21663,6 +21663,14 @@
           "distance_km": 24
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Château de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Place Venceslas",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -21677,14 +21685,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 27
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 35
         }
       ],
       "it": [
@@ -21729,6 +21729,14 @@
           "distance_km": 24
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Castello di Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Piazza San Venceslao",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -21743,14 +21751,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 27
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 35
         }
       ],
       "nl": [
@@ -21795,6 +21795,14 @@
           "distance_km": 24
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Burcht Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 24
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Wenceslausplein",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -21809,14 +21817,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 27
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 35
         }
       ]
     },
@@ -21839,6 +21839,14 @@
           "distance_km": 29
         },
         {
+          "id": "cz-karlstejn",
+          "name": "Hrad Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 37
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -21877,14 +21885,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Václavské náměstí",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "de": [
@@ -21903,6 +21903,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Burg Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 37
         },
         {
           "id": "cz-plzen",
@@ -21943,14 +21951,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Wenzelsplatz",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "en": [
@@ -21969,6 +21969,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Karlštejn Castle",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 37
         },
         {
           "id": "cz-plzen",
@@ -22009,14 +22017,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Wenceslas Square",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "es": [
@@ -22035,6 +22035,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Castillo de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 37
         },
         {
           "id": "cz-plzen",
@@ -22075,14 +22083,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Plaza de Wenceslao",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "fr": [
@@ -22101,6 +22101,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Château de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 37
         },
         {
           "id": "cz-plzen",
@@ -22141,14 +22149,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Place Venceslas",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "it": [
@@ -22167,6 +22167,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Castello di Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 37
         },
         {
           "id": "cz-plzen",
@@ -22207,14 +22215,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Piazza San Venceslao",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "nl": [
@@ -22233,6 +22233,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Burcht Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 37
         },
         {
           "id": "cz-plzen",
@@ -22273,19 +22281,19 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Wenceslausplein",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ]
     },
     "cz-beroun": {
       "cs": [
+        {
+          "id": "cz-karlstejn",
+          "name": "Hrad Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 9
+        },
         {
           "id": "cz-kladno",
           "name": "Kladno",
@@ -22341,17 +22349,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "de": [
+        {
+          "id": "cz-karlstejn",
+          "name": "Burg Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 9
+        },
         {
           "id": "cz-kladno",
           "name": "Kladno",
@@ -22407,17 +22415,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Melnik",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "en": [
+        {
+          "id": "cz-karlstejn",
+          "name": "Karlštejn Castle",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 9
+        },
         {
           "id": "cz-kladno",
           "name": "Kladno",
@@ -22473,17 +22481,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "es": [
+        {
+          "id": "cz-karlstejn",
+          "name": "Castillo de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 9
+        },
         {
           "id": "cz-kladno",
           "name": "Kladno",
@@ -22539,17 +22547,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "fr": [
+        {
+          "id": "cz-karlstejn",
+          "name": "Château de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 9
+        },
         {
           "id": "cz-kladno",
           "name": "Kladno",
@@ -22605,17 +22613,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "it": [
+        {
+          "id": "cz-karlstejn",
+          "name": "Castello di Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 9
+        },
         {
           "id": "cz-kladno",
           "name": "Kladno",
@@ -22671,17 +22679,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 52
         }
       ],
       "nl": [
+        {
+          "id": "cz-karlstejn",
+          "name": "Burcht Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 9
+        },
         {
           "id": "cz-kladno",
           "name": "Kladno",
@@ -22737,14 +22745,470 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
-        },
+        }
+      ]
+    },
+    "cz-karlstejn": {
+      "cs": [
         {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 52
+          "distance_km": 9
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Národní divadlo",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karlův most",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Václavské náměstí",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staroměstské náměstí",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-beroun",
+          "name": "Beraun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaltheater Prag",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Prager Burg",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karlsbrücke",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenzelsplatz",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Altstädter Ring",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "National Theatre",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Prague Castle",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Charles Bridge",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslas Square",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Old Town Square",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nacional",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Castillo de Praga",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Puente de Carlos",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Plaza de Wenceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Plaza de la Ciudad Vieja",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Théâtre national",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Château de Prague",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Pont Charles",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Place Venceslas",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Place de la Vieille-Ville",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nazionale",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Castello di Praga",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Ponte Carlo",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Piazza San Venceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Piazza della Città Vecchia",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaal Theater",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Praagse Burcht",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karelsbrug",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslausplein",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Oudestadsplein",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
         }
       ]
     }
