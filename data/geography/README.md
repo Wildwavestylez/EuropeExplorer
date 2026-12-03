@@ -51,10 +51,10 @@ The approved target behavior for the Europe Explorer destination network is:
 
 - Every individual landing page is one destination with its own representative coordinates. A major city may therefore have several pages for its major landmarks and districts.
 - Each eligible destination receives the **eight nearest other eligible destinations in the entire registry**.
-- There is no maximum distance and no 250 km radius.
+- There is no fixed final distance cutoff: candidate discovery expands progressively (30, 50, 70, 100, 150 km, then by the configured growth factor) until eight locale-eligible destinations are found or the full geographic range is exhausted.
 - Country and regional borders do not restrict candidate selection.
 - Ranking uses only exact Haversine distance. Self-links and duplicate targets are excluded; equal distances use stable destination ID as a deterministic tie-break.
-- If fewer than eight eligible destinations exist, include all available ones. If at least eight exist, include exactly eight.
+- If at least eight eligible destinations exist anywhere in the registry for that locale, include exactly the eight nearest. If fewer than eight exist, include all available ones. Search radius is only an optimization and must never become a reason to return fewer than eight when more eligible destinations exist farther away.
 - Parent-child relationships, destination type, significance tiers, manual includes/excludes, pinned order, and editorial relevance must not influence the eight-place selection.
 - A relevant registry or coordinate change triggers a complete regeneration for all eligible source destinations. A new closer destination can enter existing lists and displace the previous eighth-place destination.
 - As local coverage grows, nearby destinations naturally replace distant cities. This is expected behavior, not a manual editorial change.
@@ -74,7 +74,7 @@ The global nearest-eight implementation is now present in the repository:
 - `data/geography/relations.json` and `relations-data.js` are generated from the complete registry. The current network includes all registered active destination pages, including the Prague National Theatre.
 - `functions/[lang]/places/_middleware.js` injects the localized generated discovery section into destination pages that do not already render the shared West Bohemia discovery section. The National Theatre's former manually maintained cards have been replaced by this generated section.
 - `npm run geography:generate` recalculates the entire network. GitHub Actions runs it before tests and build, then checks that the generated output was committed and is reproducible.
-- The eight-link selection is strict and global: no distance radius, no country restriction, no editorial or hierarchy weighting. Only active records with implemented/published source files are eligible; locale matching is applied per source page.
+- The eight-link selection remains strict and global: no country restriction and no editorial or hierarchy weighting. Candidate discovery uses progressive radius expansion with a spatial grid index; exact Haversine distance still determines ranking. Only active records with implemented/published source files are eligible; locale matching is applied per source page.
 - A successful build validates source implementation, not production deployment or Google indexing. Keep `deployment_verified` and `indexing_status` truthful; do not infer them from generated relationships.
 
 The legacy `overrides.json` file is retained for historical reference only and is not an input to the generator. Do not use it to change the nearest-eight list.
