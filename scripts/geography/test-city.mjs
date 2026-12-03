@@ -48,8 +48,12 @@ if (args.length === 1 && args[0] !== '--changed') {
   for (const file of changed) {
     const match = file.match(/^functions\/\[lang\]\/places\/czechia\/([^/]+)\.js$/)
     if (!match) continue
-    const testFile = path.join(testsDir, match[1] + '.test.mjs')
-    if (fs.existsSync(testFile)) selected.add(testFile)
+    const slug = match[1]
+    const candidates = [slug + '.test.mjs', slug + '-page.test.mjs', slug + '-release-contract.test.mjs']
+    for (const candidate of candidates) {
+      const testFile = path.join(testsDir, candidate)
+      if (fs.existsSync(testFile)) selected.add(testFile)
+    }
   }
 
   // Also support workflows where the city test is committed after its route.
@@ -58,7 +62,7 @@ if (args.length === 1 && args[0] !== '--changed') {
     if (!match) continue
     const name = match[1]
     if (['countries', 'destination-discovery', 'destination-page-contract', 'generator'].includes(name)) continue
-    if (name.endsWith('-region-page') || name.endsWith('-release-contract')) continue
+    if (name.endsWith('-region-page')) continue
     selected.add(path.join(root, file))
   }
 
