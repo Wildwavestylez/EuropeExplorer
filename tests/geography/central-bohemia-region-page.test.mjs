@@ -13,7 +13,7 @@ test("Central Bohemia is registered as a separate active administrative region",
   assert.equal(region.type, "administrative");
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
-  assert.deepEqual(region.destination_ids, ["cz-kolin", "cz-kutna-hora"]);
+  assert.deepEqual(region.destination_ids, ["cz-kolin", "cz-kutna-hora", "cz-podebrady"]);
   assert.ok(!region.destination_ids.some(id => id.startsWith("cz-prague-")));
 });
 
@@ -29,11 +29,12 @@ test("Central Bohemia page has all seven localized variants and correct route", 
 });
 
 test("Central Bohemia links only to existing destination guides", () => {
-  for (const route of ["/places/czechia/kutna-hora", "/places/czechia/kolin"]) {
+  for (const route of ["/places/czechia/kutna-hora", "/places/czechia/kolin", "/places/czechia/podebrady"]) {
     assert.ok(page.includes(route), "missing regional destination card " + route);
     assert.ok(destinations.destinations.some(item => item.route === route), "route is not registered: " + route);
   }
   assert.equal((page.match(/\/places\/czechia\/kolin/g) || []).length, 7, "Kolín card must be localized in all seven languages");
+  assert.equal((page.match(/\/places\/czechia\/podebrady/g) || []).length, 7, "Poděbrady card must be localized in all seven languages");
 });
 test("Czechia country hub links to the Central Bohemia guide", () => {
   const countryHub = readFileSync(new URL("../../functions/[lang]/places/czechia.js", import.meta.url), "utf8");
