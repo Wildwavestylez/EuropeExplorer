@@ -334,12 +334,14 @@ A major city may have separate pages for its central area and for distinct, sign
 
 Use the coordinates of the actual subject represented by each page. Do not substitute the city-centre coordinates for a landmark, or the map viewport centre for the destination's representative point. Parent/administrative relationships may be stored for breadcrumbs and editorial context, but they do not influence geographic ranking.
 
-### 5.2 Exactly eight nearest destinations — no radius and no country boundary
+### 5.2 Exactly eight nearest destinations — no final distance cutoff or country boundary
 
-For every eligible destination, select the **eight geographically nearest other eligible destinations in the entire Europe Explorer registry**.
+For every eligible destination, select the **eight geographically nearest other eligible destinations in the entire Europe Explorer registry**. Candidate discovery is optimized with progressively expanding spatial-grid annuli; these radii are an implementation detail, not a product distance limit.
+
+The generator starts with the configured radii (30, 50, 70, 100, 150 km by default), then expands by the configured growth factor. Each expansion visits only grid cells not previously visited for that source page. Candidates discovered earlier remain cached, including candidates whose exact distance is still outside the current radius. Their Haversine distance is calculated only once per source-to-destination pair and they become eligible when the exact distance falls within a later radius.
 
 The rule is strict:
-- no maximum distance or radius is applied;
+- no final product distance cutoff is applied; configured search radii only control progressive candidate discovery and must not truncate the global result;
 - national, regional, administrative, and other borders do not restrict candidates;
 - candidates are ranked only by straight-line Haversine distance between their verified representative coordinates;
 - the current destination is excluded;
@@ -371,7 +373,10 @@ For each source page and locale:
 - include only targets whose route source is implemented and whose supported-language list includes the same locale;
 - exclude the source page itself;
 - exclude duplicate target IDs;
-- return the nearest eligible targets in the same global distance order.
+- return the nearest eligible targets in the same global distance order;
+- stop expanding that locale as soon as its eight nearest targets are known; stop the source-page search when all of its locales are complete.
+
+If a configured technical maximum is reached while a locale still has fewer than eight results, scan the remaining registry for that locale as a correctness fallback. A technical radius must never cause the generator to omit a farther eligible destination.
 
 A large city may have four or five major destination pages; a city with a richer set of essential landmarks may have more. Do not impose a universal cap on the number of pages belonging to one city. For example, the existing six Rome destinations may remain if each has a distinct editorial purpose. The network's eight-link limit applies to each page's outgoing discovery list, not to the number of pages a city may have.
 
@@ -385,12 +390,16 @@ The generator must:
 - process every eligible destination in the registry;
 - use the same eight-nearest global rule for every destination;
 - recalculate all source lists after a relevant registry change;
+- expand through configured spatial-grid annuli while visiting each cell at most once per source page;
+- retain candidates discovered in earlier cells and calculate each source-to-destination Haversine distance at most once;
+- stop each locale independently after eight results and stop a source page when all its locales are complete;
+- use a full-registry fallback for any locale still short of eight after the configured maximum radius;
 - preserve locale availability and valid published routes;
 - sort by exact Haversine distance, with a deterministic tie-break;
 - produce stable output for unchanged inputs;
 - fail clearly on invalid coordinates, duplicate IDs/routes, or invalid registry references.
 
-Manual includes, exclusions, pinned order, parent-child priority, destination-type weighting, editorial relevance scoring, and distance-radius cutoffs must not alter the nearest-eight selection. If a separate editorial relationship is ever needed, it must be presented separately from this strictly geographic eight-place list and must not be mixed into it.
+Manual includes, exclusions, pinned order, parent-child priority, destination-type weighting, editorial relevance scoring, and any final distance cutoff must not alter the nearest-eight selection. If a separate editorial relationship is ever needed, it must be presented separately from this strictly geographic eight-place list and must not be mixed into it.
 
 ## 6. Localization requirements
 
@@ -717,7 +726,7 @@ The approved product rule is defined in section 5 and `data/geography/README.md`
 
 - every landing page is an independent destination with its own representative coordinates;
 - every eligible destination links to exactly eight nearest other eligible destinations globally, or all available destinations if fewer than eight exist;
-- there is no radius or maximum distance;
+- there is no final product distance cutoff; configured progressive radii are only a search optimization and are backed by a full-registry fallback;
 - borders do not restrict candidates;
 - exact Haversine distance alone determines ranking, with stable destination ID as deterministic tie-break;
 - no manual include/exclude/pin, parent-child priority, destination type, significance tier, or relevance score may change the nearest-eight list;
@@ -746,19 +755,16 @@ The current generator includes active `source_implemented` and `published` desti
 
 The implementation must expose one normal full-network generation path. A registry or coordinate change must recalculate relationships for every eligible destination and update the generated output. Pilot-only output must not be used as the production network.
 
-Tests must cover at least:
-- Haversine calculations and ranking by unrounded distance;
-- global nearest-eight selection with no radius;
-- cross-border candidates;
-- fewer than eight eligible candidates;
-- locale filtering;
-- self-link and duplicate exclusion;
-- deterministic tie-breaking;
-- same-city pages treated as separate destinations at their own coordinates;
-- parent-child and editorial metadata having no effect on ranking;
-- full-network regeneration;
-- a newly added closer destination displacing the former eighth-nearest destination;
-- generated output consumed by public page rendering.
+Keep the geographic test suite compact: each test must protect a distinct, important invariant, not duplicate an existing assertion. The focused generator tests should collectively cover:
+- Haversine calculations, exact-distance ranking, and deterministic ID tie-breaking;
+- global nearest-eight selection across borders, including fewer than eight available targets;
+- locale filtering and self-link exclusion;
+- eligibility and registry validation;
+- full-network regeneration and displacement of a former eighth-place target by a new closer destination;
+- progressive expansion, including retention of a candidate first discovered by a bounding-box cell before its exact distance enters the radius;
+- antimeridian handling.
+
+Do not create city-specific copies of these shared generator tests or add a new test merely to restate a behavior already covered. Keep page-rendering contract tests separate from generator tests.
 
 Do not weaken tests to obtain a green workflow. Inspect the actual current workflow and verify the exact commit's test and build results.
 
