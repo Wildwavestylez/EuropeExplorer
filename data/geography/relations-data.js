@@ -1,7 +1,7 @@
 export default {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 27,
+  "source_registry_version": 28,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 74,
+  "destination_count": 75,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -983,6 +983,14 @@ export default {
           "distance_km": 123
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 126
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -997,14 +1005,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 137
         }
       ],
       "de": [
@@ -1049,6 +1049,14 @@ export default {
           "distance_km": 123
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Königgrätz",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 126
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kuttenberg",
           "route": "/places/czechia/kutna-hora",
@@ -1063,14 +1071,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 137
         }
       ],
       "en": [
@@ -1115,6 +1115,14 @@ export default {
           "distance_km": 123
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 126
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -1129,14 +1137,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 137
         }
       ],
       "es": [
@@ -1181,6 +1181,14 @@ export default {
           "distance_km": 123
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 126
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -1195,14 +1203,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 137
         }
       ],
       "fr": [
@@ -1247,6 +1247,14 @@ export default {
           "distance_km": 123
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 126
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -1261,14 +1269,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 137
         }
       ],
       "it": [
@@ -1313,6 +1313,14 @@ export default {
           "distance_km": 123
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 126
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -1327,14 +1335,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 137
         }
       ],
       "nl": [
@@ -1379,6 +1379,14 @@ export default {
           "distance_km": 123
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 126
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -1393,14 +1401,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 137
         }
       ]
     },
@@ -7943,6 +7943,14 @@ export default {
           "distance_km": 48
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Václavské náměstí",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -7957,14 +7965,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 56
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 57
         }
       ],
       "de": [
@@ -8009,6 +8009,14 @@ export default {
           "distance_km": 48
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Königgrätz",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Wenzelsplatz",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -8023,14 +8031,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 56
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 57
         }
       ],
       "en": [
@@ -8075,6 +8075,14 @@ export default {
           "distance_km": 48
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Wenceslas Square",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -8089,14 +8097,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 56
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 57
         }
       ],
       "es": [
@@ -8141,6 +8141,14 @@ export default {
           "distance_km": 48
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Plaza de Wenceslao",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -8155,14 +8163,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 56
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 57
         }
       ],
       "fr": [
@@ -8207,6 +8207,14 @@ export default {
           "distance_km": 48
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Place Venceslas",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -8221,14 +8229,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 56
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 57
         }
       ],
       "it": [
@@ -8273,6 +8273,14 @@ export default {
           "distance_km": 48
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Piazza San Venceslao",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -8287,14 +8295,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 56
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 57
         }
       ],
       "nl": [
@@ -8339,6 +8339,14 @@ export default {
           "distance_km": 48
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Wenceslausplein",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -8353,14 +8361,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 56
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 57
         }
       ]
     },
@@ -8399,6 +8399,14 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8421,14 +8429,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 62
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 63
         }
       ],
       "de": [
@@ -8465,6 +8465,14 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Königgrätz",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Jungbunzlau",
           "route": "/places/czechia/mlada-boleslav",
@@ -8487,14 +8495,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 62
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 63
         }
       ],
       "en": [
@@ -8531,6 +8531,14 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8553,14 +8561,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 62
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 63
         }
       ],
       "es": [
@@ -8597,6 +8597,14 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8619,14 +8627,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 62
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 63
         }
       ],
       "fr": [
@@ -8663,6 +8663,14 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8685,14 +8693,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 62
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 63
         }
       ],
       "it": [
@@ -8729,6 +8729,14 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8751,14 +8759,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 62
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 63
         }
       ],
       "nl": [
@@ -8795,6 +8795,14 @@ export default {
           "distance_km": 45
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -8817,14 +8825,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 62
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 63
         }
       ]
     },
@@ -11655,6 +11655,14 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 181
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -11669,14 +11677,6 @@ export default {
           "country_code": "SK",
           "type": "city",
           "distance_km": 207
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 217
         }
       ],
       "de": [
@@ -11721,6 +11721,14 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Königgrätz",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 181
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -11735,14 +11743,6 @@ export default {
           "country_code": "SK",
           "type": "city",
           "distance_km": 207
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kuttenberg",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 217
         }
       ],
       "en": [
@@ -11787,6 +11787,14 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 181
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -11801,14 +11809,6 @@ export default {
           "country_code": "SK",
           "type": "city",
           "distance_km": 207
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 217
         }
       ],
       "es": [
@@ -11853,6 +11853,14 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 181
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -11867,14 +11875,6 @@ export default {
           "country_code": "SK",
           "type": "city",
           "distance_km": 207
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 217
         }
       ],
       "fr": [
@@ -11919,6 +11919,14 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 181
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -11933,14 +11941,6 @@ export default {
           "country_code": "SK",
           "type": "city",
           "distance_km": 207
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 217
         }
       ],
       "it": [
@@ -11985,6 +11985,14 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 181
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -11999,14 +12007,6 @@ export default {
           "country_code": "SK",
           "type": "city",
           "distance_km": 207
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 217
         }
       ],
       "nl": [
@@ -12051,6 +12051,14 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 181
+        },
+        {
           "id": "cz-trebic",
           "name": "Třebíč",
           "route": "/places/czechia/trebic",
@@ -12065,14 +12073,6 @@ export default {
           "country_code": "SK",
           "type": "city",
           "distance_km": 207
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 217
         }
       ]
     },
@@ -19543,6 +19543,14 @@ export default {
           "distance_km": 123
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 126
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -19557,14 +19565,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 137
         }
       ],
       "de": [
@@ -19609,6 +19609,14 @@ export default {
           "distance_km": 123
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Königgrätz",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 126
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kuttenberg",
           "route": "/places/czechia/kutna-hora",
@@ -19623,14 +19631,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 137
         }
       ],
       "en": [
@@ -19675,6 +19675,14 @@ export default {
           "distance_km": 123
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 126
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -19689,14 +19697,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 137
         }
       ],
       "es": [
@@ -19741,6 +19741,14 @@ export default {
           "distance_km": 123
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 126
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -19755,14 +19763,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 137
         }
       ],
       "fr": [
@@ -19807,6 +19807,14 @@ export default {
           "distance_km": 123
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 126
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -19821,14 +19829,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 137
         }
       ],
       "it": [
@@ -19873,6 +19873,14 @@ export default {
           "distance_km": 123
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 126
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -19887,14 +19895,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 137
         }
       ],
       "nl": [
@@ -19939,6 +19939,14 @@ export default {
           "distance_km": 123
         },
         {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 126
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
@@ -19953,14 +19961,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 135
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 137
         }
       ]
     },
@@ -33015,12 +33015,12 @@ export default {
           "distance_km": 53
         },
         {
-          "id": "cz-ceska-lipa",
-          "name": "Česká Lípa",
-          "route": "/places/czechia/ceska-lipa",
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 57
+          "distance_km": 56
         }
       ],
       "de": [
@@ -33081,12 +33081,12 @@ export default {
           "distance_km": 53
         },
         {
-          "id": "cz-ceska-lipa",
-          "name": "Böhmisch Leipa",
-          "route": "/places/czechia/ceska-lipa",
+          "id": "cz-hradec-kralove",
+          "name": "Königgrätz",
+          "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 57
+          "distance_km": 56
         }
       ],
       "en": [
@@ -33147,12 +33147,12 @@ export default {
           "distance_km": 53
         },
         {
-          "id": "cz-ceska-lipa",
-          "name": "Česká Lípa",
-          "route": "/places/czechia/ceska-lipa",
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 57
+          "distance_km": 56
         }
       ],
       "es": [
@@ -33213,12 +33213,12 @@ export default {
           "distance_km": 53
         },
         {
-          "id": "cz-ceska-lipa",
-          "name": "Česká Lípa",
-          "route": "/places/czechia/ceska-lipa",
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 57
+          "distance_km": 56
         }
       ],
       "fr": [
@@ -33279,12 +33279,12 @@ export default {
           "distance_km": 53
         },
         {
-          "id": "cz-ceska-lipa",
-          "name": "Česká Lípa",
-          "route": "/places/czechia/ceska-lipa",
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 57
+          "distance_km": 56
         }
       ],
       "it": [
@@ -33345,12 +33345,12 @@ export default {
           "distance_km": 53
         },
         {
-          "id": "cz-ceska-lipa",
-          "name": "Česká Lípa",
-          "route": "/places/czechia/ceska-lipa",
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 57
+          "distance_km": 56
         }
       ],
       "nl": [
@@ -33411,12 +33411,12 @@ export default {
           "distance_km": 53
         },
         {
-          "id": "cz-ceska-lipa",
-          "name": "Česká Lípa",
-          "route": "/places/czechia/ceska-lipa",
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 57
+          "distance_km": 56
         }
       ]
     },
@@ -34345,6 +34345,470 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
+        }
+      ]
+    },
+    "cz-hradec-kralove": {
+      "cs": [
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kuttenberg",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Podiebrad",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnau",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Gablonz an der Neiße",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
         }
       ]
     }
