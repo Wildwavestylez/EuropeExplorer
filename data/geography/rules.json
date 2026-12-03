@@ -34,6 +34,18 @@
     "Search candidates across all countries and regions.",
     "Only exact Haversine distance determines rank; parent-child, significance, destination type, and manual overrides do not influence selection.",
     "Distances are ranked using unrounded values and displayed rounded to whole kilometres.",
-    "A relevant registry or coordinate change regenerates the entire network."
-  ]
+    "A relevant registry or coordinate change regenerates the entire network.",
+    "Candidate discovery expands through configured radii until eight locale-eligible destinations are found; if fewer than eight exist in the registry, all available destinations are returned."
+  ],
+  "search": {
+    "initial_radii_km": [
+      30,
+      50,
+      70,
+      100,
+      150
+    ],
+    "expansion_factor": 1.5,
+    "maximum_radius_km": 20020
+  }
 }
