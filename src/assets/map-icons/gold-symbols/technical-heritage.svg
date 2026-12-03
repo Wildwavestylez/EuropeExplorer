@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+<title id="title">Europe Explorer Gold Symbols — Technical heritage</title>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5a8"/><stop offset=".23" stop-color="#ffd83d"/><stop offset=".62" stop-color="#ed9d08"/><stop offset="1" stop-color="#a95c00"/></linearGradient>
+ <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#71889a"/><stop offset=".35" stop-color="#263f55"/><stop offset="1" stop-color="#10243a"/></linearGradient>
+ <linearGradient id="brick" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f8c15a"/><stop offset="1" stop-color="#b96b20"/></linearGradient>
+</defs>
+<!-- industrial skyline -->
+<g stroke="#10243a" stroke-width="5" stroke-linejoin="round">
+ <path d="M17 111V71l19-14 19 14v40z" fill="url(#brick)"/>
+ <path d="M28 58V19h18v39z" fill="url(#gold)"/>
+ <path d="M24 19h26l-4-9H28z" fill="url(#gold)"/>
+ <path d="M15 111h47v10H15z" fill="url(#gold)"/>
+ <path d="M186 111V57h17V37h17v20h17v54z" fill="url(#brick)"/>
+ <path d="M194 37V18h13v19z" fill="url(#gold)"/>
+ <path d="M190 18h21l-3-7h-15z" fill="url(#gold)"/>
+ <path d="M181 111h62v10h-62z" fill="url(#gold)"/>
+</g>
+<g fill="none" stroke="#10243a" stroke-width="3">
+ <path d="M22 83h27M22 95h27M22 107h27M191 72h47M191 85h47M191 98h47"/>
+ <path d="M31 75v36M43 75v36M199 58v53M218 58v53"/>
+</g>
+<!-- mine headframe -->
+<g stroke="#10243a" stroke-width="5" stroke-linejoin="round" fill="url(#gold)">
+ <path d="M148 110l10-69h29l10 69z"/>
+ <path d="M154 52h37M151 70h43M149 91h48"/>
+ <path d="M158 42h30l-5-9h-20z"/>
+ <path d="M157 47l34 61M187 47l-31 61"/>
+ <circle cx="173" cy="43" r="13" fill="url(#steel)"/>
+ <circle cx="173" cy="43" r="5" fill="url(#gold)"/>
+</g>
+<!-- steam cloud -->
+<path d="M87 49q-13-17 4-24 2-17 20-12 15-17 27-1 20-2 21 18 15 13-1 25H91z" fill="#fff0bd" stroke="#10243a" stroke-width="4"/>
+<path d="M100 37q10-10 21-1M127 28q11-10 20 1" fill="none" stroke="#d99a25" stroke-width="3" stroke-linecap="round"/>
+<!-- locomotive boiler -->
+<g stroke="#10243a" stroke-width="5" stroke-linejoin="round">
+ <path d="M48 143q0-24 25-24h91q20 0 27 19l11 31H45z" fill="url(#steel)"/>
+ <path d="M68 118l8-24h20l10 25z" fill="url(#gold)"/>
+ <path d="M115 119l7-29h17l10 30z" fill="url(#gold)"/>
+ <path d="M169 124l10-29h17l5 34z" fill="url(#gold)"/>
+ <path d="M42 145h155v19H42z" fill="url(#gold)"/>
+ <path d="M38 164h165l-10 18H48z" fill="url(#steel)"/>
+ <circle cx="177" cy="143" r="28" fill="url(#gold)"/>
+ <circle cx="177" cy="143" r="19" fill="url(#steel)"/>
+ <circle cx="177" cy="143" r="7" fill="url(#gold)"/>
+ <path d="M48 181h155l-13 13H58z" fill="url(#gold)"/>
+ <path d="M188 174l28 22h-37z" fill="url(#gold)"/>
+</g>
+<!-- locomotive details -->
+<g fill="none" stroke="#ffd95a" stroke-width="3" stroke-linecap="round">
+ <path d="M76 128h76M67 140h85M60 155h87M93 122v36M111 122v35M133 122v35"/>
+ <path d="M166 129l11 14 12-14M177 143l-9 12M177 143l11 12"/>
+</g>
+<g fill="url(#gold)" stroke="#10243a" stroke-width="3">
+ <circle cx="83" cy="185" r="17"/><circle cx="83" cy="185" r="7" fill="url(#steel)"/>
+ <circle cx="132" cy="185" r="21"/><circle cx="132" cy="185" r="9" fill="url(#steel)"/>
+ <circle cx="83" cy="185" r="3"/><circle cx="132" cy="185" r="3"/>
+ <path d="M83 185l49 0M132 185l-12-17" fill="none" stroke="#10243a" stroke-width="4"/>
+</g>
+<!-- rails -->
+<path d="M23 213h210M28 222h200" stroke="#10243a" stroke-width="7" stroke-linecap="round"/>
+<path d="M35 210v15M61 210v15M87 210v15M113 210v15M139 210v15M165 210v15M191 210v15M217 210v15" stroke="#ffd95a" stroke-width="5"/>
+<!-- industrial gear plaque -->
+<g transform="translate(49 224)" stroke="#10243a" stroke-width="3" stroke-linejoin="round">
+ <path d="M0-18h8l4-7 8 4 7-5 6 6 9-1 2 9 7 5-4 8 2 8-8 4-4 8-9-2-7 5-7-6-9 1-2-9-7-5 4-8-2-8z" fill="url(#gold)"/>
+ <circle r="14" fill="url(#steel)"/><circle r="5" fill="url(#gold)"/>
+</g>
+<!-- crossed tools -->
+<g stroke="#10243a" stroke-width="4" stroke-linejoin="round" fill="url(#gold)">
+ <path d="M93 245l33-30 5 5-33 30z"/>
+ <path d="M123 215l-3-10 8-7 9 9-9 8z"/>
+ <path d="M132 245l-33-30-5 5 33 30z"/>
+ <path d="M99 215l-8-7 8-9 9 7-2 9z"/>
+</g>
+</svg>
