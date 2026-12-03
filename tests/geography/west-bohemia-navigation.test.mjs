@@ -5,7 +5,7 @@ import { westBohemiaBreadcrumb, westBohemiaRelated, westBohemiaBreadcrumbSchema 
 import relationsData from '../../data/geography/relations.json' with { type: 'json' }
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
-const destinations = ['cz-cheb', 'cz-karlovy-vary', 'cz-marianske-lazne', 'cz-plzen', 'cz-prestice', 'cz-plasy']
+const destinations = ['cz-cheb', 'cz-karlovy-vary', 'cz-marianske-lazne', 'cz-plzen', 'cz-prestice', 'cz-plasy', 'cz-rokycany']
 
 test('destination navigation renders generated geographic relationships, not a fixed city list', () => {
   for (const locale of locales) {
@@ -32,7 +32,7 @@ test('destination navigation renders generated geographic relationships, not a f
 })
 
 test('current West Bohemia destination routes use shared regional navigation helpers', () => {
-  const pages = ['cheb.js', 'karlovy-vary.js', 'marianske-lazne.js', 'plzen.js', 'prestice.js', 'plasy.js']
+  const pages = ['cheb.js', 'karlovy-vary.js', 'marianske-lazne.js', 'plzen.js', 'prestice.js', 'plasy.js', 'rokycany.js']
   for (const file of pages) {
     const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/' + file, import.meta.url), 'utf8')
     assert.match(source, /westBohemiaBreadcrumb/)
