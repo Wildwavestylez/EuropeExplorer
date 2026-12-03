@@ -1,5 +1,3 @@
-import regionRegistry from '../../../../data/geography/regions.json' assert { type: 'json' }
-
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/trebic'
 const CENTER = { lat: '49.2172', lon: '15.8789', zoom: '16' }
