@@ -5,7 +5,7 @@ const SLUG = '/places/czechia/chomutov'
 const CENTER = { lat: '50.46083', lon: '13.41722', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/7/75/Chomutov_M%C4%9Bstsk%C3%A1_V%C4%9B%C5%BE_-_panoramio.jpg',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/2/25/Chomutov_M%C4%9Bstsk%C3%A1_V%C4%9B%C5%BE_-_panoramio.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Chomutov_M%C4%9Bstsk%C3%A1_V%C4%9B%C5%BE_-_panoramio.jpg',
   author: 'samsonet dodo',
   license: 'CC BY 3.0',
