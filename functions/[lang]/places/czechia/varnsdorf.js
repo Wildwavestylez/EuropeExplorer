@@ -5,9 +5,9 @@ const SLUG = '/places/czechia/varnsdorf'
 const CENTER = { lat: '50.9121494', lon: '14.6205708', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hr%C3%A1dek%2C_Varnsdorf%2C_2025_%2801%29.jpg/960px-Hr%C3%A1dek%2C_Varnsdorf%2C_2025_%2801%29.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Hrádek,_Varnsdorf,_2025_(01).jpg',
-  author: 'Draceane',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Varnsdorf_kostel_sv._Petra_a_Pavla_a_d%C4%9Bkanstv%C3%AD_1.jpg/960px-Varnsdorf_kostel_sv._Petra_a_Pavla_a_d%C4%9Bkanstv%C3%AD_1.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Varnsdorf_kostel_sv._Petra_a_Pavla_a_d%C4%9Bkanstv%C3%AD_1.jpg',
+  author: 'VitVit',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
@@ -25,7 +25,7 @@ const LANGS = {
     "storyTitle": "Varnsdorf – průmyslové město s hudebním dědictvím",
     "factLabel": "Věděli jste?",
     "fact": "Rozhledna Hrádek měří 29 metrů a na vyhlídkovou plošinu vede 92 schodů. Stojí na vrchu vysokém 467 metrů.",
-    "imageAlt": "Obnovená výletní restaurace a rozhledna Hrádek nad Varnsdorfem",
+    "imageAlt": "Kostel sv. Petra a Pavla s děkanstvím ve Varnsdorfu",
     "back": "Zpět na Česko",
     "story": "Varnsdorf vyrostl z několika osad v údolí Mandavy, těsně u hranic se Saskem. První písemná zmínka pochází z roku 1352. Roku 1849 se Starý Varnsdorf spojil s pěti okolními obcemi a vznikla největší vesnice tehdejší Rakouské říše s deseti tisíci obyvateli. Městská práva získal roku 1868 a jeho podobu pak utvářel textilní průmysl. Varnsdorf má ale i překvapivé hudební dědictví: v kostele sv. Petra a Pavla se roku 1830 uskutečnila liturgická premiéra Beethovenovy Missy solemnis. Roku 1872 zde vzniklo starokatolické biskupství. Nad městem se zvedá Hrádek, výletní restaurace s 29 metrů vysokou věží podle návrhu Antona Möllera. Veřejnosti se otevřela v květnu 1904 a její stavbu podpořili místní obyvatelé i kníže Lichtenštejn."
   },
@@ -40,7 +40,7 @@ const LANGS = {
     "storyTitle": "Varnsdorf – Industriestadt mit musikalischem Erbe",
     "factLabel": "Schon gewusst?",
     "fact": "Der Aussichtsturm Hrádek ist 29 Meter hoch. 92 Stufen führen zur Aussichtsplattform auf dem 467 Meter hohen Hügel.",
-    "imageAlt": "Restauriertes Ausflugslokal Hrádek mit Aussichtsturm oberhalb von Varnsdorf",
+    "imageAlt": "Die Kirche St. Peter und Paul mit dem Dekanat in Varnsdorf",
     "back": "Zurück zu Tschechien",
     "story": "Varnsdorf entstand aus mehreren Siedlungen im Tal der Mandau, nahe der Grenze zu Sachsen. 1849 vereinigte sich Alt-Warnsdorf mit fünf Nachbarorten und wurde mit zehntausend Einwohnern zum größten Dorf des damaligen Kaisertums Österreich. 1868 erhielt Varnsdorf Stadtrecht; danach prägte die Textilindustrie sein Gesicht. Doch die Stadt hat auch ein überraschendes musikalisches Erbe: In der Kirche St. Peter und Paul fand 1830 die liturgische Uraufführung von Beethovens Missa solemnis statt. 1872 wurde hier ein altkatholisches Bistum gegründet. Über der Stadt erhebt sich der Hrádek, ein Ausflugslokal mit 29 Meter hohem Aussichtsturm nach Plänen von Anton Möller. Es öffnete im Mai 1904, unterstützt von Bürgern und Fürst Liechtenstein."
   },
@@ -55,7 +55,7 @@ const LANGS = {
     "storyTitle": "Varnsdorf – an industrial town with a musical legacy",
     "factLabel": "Did you know?",
     "fact": "Hrádek’s lookout tower is 29 metres high, with 92 steps to its viewing platform on a hill rising 467 metres above sea level.",
-    "imageAlt": "Restored Hrádek excursion restaurant and lookout tower above Varnsdorf",
+    "imageAlt": "The Church of St Peter and Paul and the deanery in Varnsdorf",
     "back": "Back to Czechia",
     "story": "Varnsdorf grew from several settlements in the Mandava valley, close to the Saxon border. In 1849, Old Varnsdorf merged with five neighbouring communities, becoming the Austrian Empire’s largest village, with around ten thousand inhabitants. It received town status in 1868, and the textile industry shaped its identity. Yet Varnsdorf has an unexpected musical heritage: in 1830, the Church of St Peter and Paul hosted the liturgical premiere of Beethoven’s Missa solemnis. An Old Catholic bishopric was established here in 1872. Above the town stands Hrádek, an excursion restaurant with a 29-metre lookout tower designed by Anton Möller. It opened in May 1904 with support from residents and Prince Liechtenstein."
   },
@@ -70,7 +70,7 @@ const LANGS = {
     "storyTitle": "Varnsdorf – industria y patrimonio musical",
     "factLabel": "¿Sabías que…?",
     "fact": "La torre mirador de Hrádek mide 29 metros y tiene 92 escalones. Se alza en una colina de 467 metros de altitud.",
-    "imageAlt": "Restaurante panorámico Hrádek, restaurado, sobre Varnsdorf",
+    "imageAlt": "La iglesia de San Pedro y San Pablo y el decanato de Varnsdorf",
     "back": "Volver a Chequia",
     "story": "Varnsdorf nació de varios asentamientos en el valle del Mandava, junto a la frontera con Sajonia. En 1849, el antiguo Varnsdorf se unió a otras cinco localidades y se convirtió en el pueblo más grande del entonces Imperio austríaco, con unos diez mil habitantes. En 1868 obtuvo el título de ciudad y la industria textil definió su carácter. Pero Varnsdorf también guarda un legado musical singular: en 1830, la iglesia de San Pedro y San Pablo acogió el estreno litúrgico de la Missa solemnis de Beethoven. En 1872 se estableció aquí un obispado de la Iglesia católica antigua. Sobre la ciudad se alza Hrádek, un restaurante panorámico con una torre de 29 metros diseñada por Anton Möller. Abrió en mayo de 1904 con el apoyo de vecinos y del príncipe de Liechtenstein."
   },
@@ -85,7 +85,7 @@ const LANGS = {
     "storyTitle": "Varnsdorf – industrie et héritage musical",
     "factLabel": "Le saviez-vous ?",
     "fact": "La tour panoramique du Hrádek mesure 29 mètres et compte 92 marches. Elle domine une colline culminant à 467 mètres.",
-    "imageAlt": "Restaurant d’excursion Hrádek restauré et sa tour panoramique au-dessus de Varnsdorf",
+    "imageAlt": "L’église Saints-Pierre-et-Paul et le doyenné de Varnsdorf",
     "back": "Retour en Tchéquie",
     "story": "Varnsdorf s’est développé à partir de plusieurs hameaux dans la vallée de la Mandava, près de la frontière saxonne. En 1849, le Vieux Varnsdorf fusionne avec cinq localités voisines et devient le plus grand village de l’Empire d’Autriche, avec dix mille habitants. La ville obtient ses droits municipaux en 1868, puis l’industrie textile façonne son identité. Mais Varnsdorf possède aussi un héritage musical inattendu : en 1830, l’église Saints-Pierre-et-Paul accueille la première liturgique de la Missa solemnis de Beethoven. Un évêché vieux-catholique est établi ici en 1872. Au-dessus de la ville se dresse le Hrádek, restaurant d’excursion doté d’une tour panoramique de 29 mètres, conçue par Anton Möller. Ouvert en mai 1904, il a été soutenu par les habitants et le prince de Liechtenstein."
   },
@@ -100,7 +100,7 @@ const LANGS = {
     "storyTitle": "Varnsdorf – industria e patrimonio musicale",
     "factLabel": "Lo sapevi?",
     "fact": "La torre panoramica Hrádek è alta 29 metri e conta 92 gradini. Sorge su una collina che raggiunge i 467 metri.",
-    "imageAlt": "Ristorante panoramico Hrádek restaurato con torre sopra Varnsdorf",
+    "imageAlt": "La chiesa dei Santi Pietro e Paolo e il decanato di Varnsdorf",
     "back": "Torna in Cechia",
     "story": "Varnsdorf nacque da diversi insediamenti nella valle della Mandava, vicino al confine con la Sassonia. Nel 1849 Starý Varnsdorf si fuse con cinque località vicine, diventando il villaggio più grande dell’Impero austriaco di allora, con diecimila abitanti. Nel 1868 ottenne lo status di città e l’industria tessile ne plasmò il carattere. Ma Varnsdorf custodisce anche un legame speciale con la musica: nel 1830 la chiesa dei Santi Pietro e Paolo ospitò la prima esecuzione liturgica della Missa solemnis di Beethoven. Nel 1872 fu istituito qui un vescovado veterocattolico. Sopra la città sorge Hrádek, un ristorante panoramico con torre di 29 metri progettata da Anton Möller. Aprì nel maggio 1904 grazie al sostegno degli abitanti e del principe del Liechtenstein."
   },
@@ -115,7 +115,7 @@ const LANGS = {
     "storyTitle": "Varnsdorf – industrie en muzikaal erfgoed",
     "factLabel": "Wist je dat?",
     "fact": "De uitkijktoren Hrádek is 29 meter hoog en telt 92 treden. Hij staat op een heuvel van 467 meter boven zeeniveau.",
-    "imageAlt": "Gerestaureerd uitstaprestaurant Hrádek met uitkijktoren boven Varnsdorf",
+    "imageAlt": "De Sint-Petrus-en-Pauluskerk en de dekenij in Varnsdorf",
     "back": "Terug naar Tsjechië",
     "story": "Varnsdorf groeide uit verschillende nederzettingen in het dal van de Mandava, vlak bij de grens met Saksen. In 1849 fuseerde Oud-Varnsdorf met vijf omliggende plaatsen en werd het met tienduizend inwoners het grootste dorp van het toenmalige Oostenrijkse keizerrijk. In 1868 kreeg Varnsdorf stadsrechten; daarna bepaalde de textielindustrie zijn karakter. Toch heeft de stad ook een bijzondere muzikale erfenis: in 1830 vond in de Sint-Petrus-en-Pauluskerk de liturgische première van Beethovens Missa solemnis plaats. In 1872 werd hier een oud-katholiek bisdom gevestigd. Boven de stad ligt Hrádek, een uitspanningsrestaurant met een 29 meter hoge uitkijktoren, ontworpen door Anton Möller. Het opende in mei 1904 met steun van inwoners en vorst Liechtenstein."
   }
@@ -159,7 +159,7 @@ export async function onRequestGet({ params }) {
     '<header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">' + languageLinks + '</nav></header>\n' +
     '<main><section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/' + lang + '/places/czechia">' + escapeHtml(COUNTRY[lang]) + '</a><span aria-hidden="true">›</span><a href="/' + lang + region.route + '">' + escapeHtml(REGION[lang]) + '</a><span aria-hidden="true">›</span><span aria-current="page">Varnsdorf</span></nav>\n' +
     '<div class="hero-grid"><div class="copy"><div class="kicker">' + escapeHtml(t.kicker) + '</div><h1>Varnsdorf</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div>\n' +
-    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="960" height="640" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>\n' +
+    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="960" height="590" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>\n' +
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section></main>\n' +
     '<footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/' + lang + '/places/czechia">' + escapeHtml(t.back) + ' ↗</a></footer>\n' +
     '</div></body></html>'
