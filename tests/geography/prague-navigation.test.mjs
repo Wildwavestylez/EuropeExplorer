@@ -61,9 +61,9 @@ test('Wenceslas Square page uses shared Prague navigation and generated nearest 
 
 test('Charles Bridge page uses shared Prague navigation and generated nearest destinations', () => {
   const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/prague/charles-bridge.js', import.meta.url), 'utf8')
-  assert.match(source, /pragueBreadcrumb\\(lang,ID\\)/)
-  assert.match(source, /pragueBreadcrumbSchema\\(lang,ID\\)/)
-  assert.match(source, /pragueRelated\\(lang,ID\\)/)
+  assert.match(source, /pragueBreadcrumb\(lang,ID\)/)
+  assert.match(source, /pragueBreadcrumbSchema\(lang,ID\)/)
+  assert.match(source, /pragueRelated\(lang,ID\)/)
   for (const locale of locales) {
     const breadcrumb = pragueBreadcrumb(locale, 'cz-prague-charles-bridge')
     const schema = pragueBreadcrumbSchema(locale, 'cz-prague-charles-bridge')
