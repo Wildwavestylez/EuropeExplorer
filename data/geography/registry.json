@@ -1,7 +1,7 @@
 {
-  "registry_version": 29,
+  "registry_version": 30,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "supported_languages": [
     "cs",
     "de",
@@ -2957,6 +2957,48 @@
         "Jicin"
       ],
       "editorial_notes": "Historické město v Českém ráji, jehož podobu výrazně utvářel Albrecht z Valdštejna jako centrum frýdlantského vévodství; Valdštejnovo náměstí s podloubím, zámkem a renesanční Valdickou bránou, dále Valdštejnská lodžie a komponovaná krajina pod Zebínem. Reprezentativní bod je na Valdštejnově náměstí.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-trutnov",
+      "name": "Trutnov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/trutnov",
+      "source_file": "functions/[lang]/places/czechia/trutnov.js",
+      "coordinates": {
+        "lat": 50.5611078,
+        "lon": 15.9132431
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trutnov",
+        "de": "Trautenau",
+        "en": "Trutnov",
+        "es": "Trutnov",
+        "fr": "Trutnov",
+        "it": "Trutnov",
+        "nl": "Trutnov"
+      },
+      "aliases": [
+        "Trautenau",
+        "Trutnov"
+      ],
+      "editorial_notes": "Historické věnné město českých královen v údolí Úpy pod Krkonošemi. Krakonošovo náměstí ze 13. století se zachovaným půdorysem a podloubím, Stará radnice s věží spojenou s dračí pověstí, kostel Narození Panny Marie a městská památková zóna vyhlášená roku 1990. Reprezentativní bod je na Krakonošově náměstí.",
       "created_from": "new_city_landing_page"
     }
   ]
