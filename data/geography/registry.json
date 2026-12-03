@@ -1,5 +1,5 @@
 {
-  "registry_version": 21,
+  "registry_version": 22,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -2608,6 +2608,49 @@
       ],
       "editorial_notes": "Historické severočeské město pod Ještědem. Reprezentativní bod je na náměstí Dr. E. Beneše u novorenesanční radnice; stránka propojuje textilní průmyslové dědictví, Valdštejnské domky a moderní architekturu Ještědu.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-frydlant",
+      "name": "Frýdlant",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/frydlant",
+      "source_file": "functions/[lang]/places/czechia/frydlant.js",
+      "coordinates": {
+        "lat": 50.92148,
+        "lon": 15.07869
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frýdlant",
+        "de": "Friedland",
+        "en": "Frýdlant",
+        "es": "Frýdlant",
+        "fr": "Frýdlant",
+        "it": "Frýdlant",
+        "nl": "Frýdlant"
+      },
+      "aliases": [
+        "Friedland",
+        "Friedland im Isergebirge",
+        "Frýdlant u Liberce"
+      ],
+      "editorial_notes": "Historické město pod hradem a renesančním zámkem na čedičové skále nad Smědou; panství Bibrštejnů, Redernů a Albrechta z Valdštejna (Terra Felix), nejstarší hradní muzeum ve střední Evropě zpřístupněné roku 1801. Reprezentativní bod je na náměstí T. G. Masaryka.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
