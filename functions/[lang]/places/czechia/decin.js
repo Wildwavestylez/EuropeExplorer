@@ -2,7 +2,7 @@ import regionRegistry from '../../../../data/geography/regions.json' assert { ty
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/decin'
-const CENTER = { lat: '50.77815', lon: '14.206498', zoom: '15' }
+const CENTER = { lat: '50.78066', lon: '14.21346', zoom: '15' }
 const REPRESENTATIVE = { lat: 50.78066, lon: 14.21346 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
