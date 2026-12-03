@@ -5,7 +5,7 @@ const SLUG = '/places/czechia/mlada-boleslav'
 const NAME = 'Mladá Boleslav'
 const CENTER = { lat: '50.4102', lon: '14.9026', zoom: '16' }
 const SUPPORTED = ['cs','de','en','es','fr','it','nl']
-const PHOTO = { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Mlad%C3%A1_Boleslav%2C_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD%2C_pohled_ke_hradu.jpg/1280px-Mlad%C3%A1_Boleslav%2C_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD%2C_pohled_ke_hradu.jpg', filePage: 'https://commons.wikimedia.org/wiki/File:Mlad%C3%A1_Boleslav,_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_pohled_ke_hradu.jpg', author: 'ŠJů', license: 'CC BY 4.0', licenseUrl: 'https://creativecommons.org/licenses/by/4.0/' }
+const PHOTO = { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mlad%C3%A1_Boleslav_star%C3%A1_radnice_a_kostel_1.jpg/1280px-Mlad%C3%A1_Boleslav_star%C3%A1_radnice_a_kostel_1.jpg', filePage: 'https://commons.wikimedia.org/wiki/File:Mlad%C3%A1_Boleslav_star%C3%A1_radnice_a_kostel_1.jpg', author: 'VitVit', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' }
 const REGION = { cs:'Středočeský kraj', de:'Mittelböhmische Region', en:'Central Bohemian Region', es:'Región de Bohemia Central', fr:'Région de Bohême centrale', it:'Regione della Boemia centrale', nl:'Midden-Boheemse Regio' }
 const COUNTRY = { cs:'Česká republika', de:'Tschechien', en:'Czechia', es:'Chequia', fr:'Tchéquie', it:'Cechia', nl:'Tsjechië' }
 const LANGS = {
@@ -21,7 +21,7 @@ const LANGS = {
     "story": "Příběh Mladé Boleslavi se začal psát na ostrohu nad Jizerou. Zdejší hrad vznikl už ve druhé polovině 10. století a po staletí střežil strategické místo nad řekou. Jeho dnešní podoba připomíná dlouhý stavební vývoj i pozdější přestavby; charakteristické dvojvěží patří k nejvýraznějším symbolům města. V těsném sousedství stojí palác Templ, jedna z nejzajímavějších středověkých památek historického jádra. Staroměstské náměstí s podloubími zase ukazuje městskou tvář, která se neztratila ani vedle průmyslového rozmachu. Ten přišel na konci 19. století: mechanik Václav Laurin a knihkupec Václav Klement zde v prosinci 1895 otevřeli dílnu na opravy jízdních kol a brzy začali vyrábět vlastní bicykly Slavia. Následovaly motocykly a roku 1905 první automobil Laurin & Klement Voiturette A. Mladá Boleslav se tak stala místem, kde se vedle sebe dodnes potkává středověká historie a příběh jedné z nejstarších automobilových značek.",
     "factLabel": "Věděli jste?",
     "fact": "Laurin & Klement začali v Mladé Boleslavi v prosinci 1895 opravami jízdních kol. První automobil Voiturette A představili v roce 1905.",
-    "imageAlt": "Historická ulička na Staroměstském náměstí v Mladé Boleslavi s průchodem směrem k městskému hradu.",
+    "imageAlt": "Stará radnice s věží a kostel Nanebevzetí Panny Marie na Staroměstském náměstí v Mladé Boleslavi v noci.",
     "back": "Zpět na Středočeský kraj"
   },
   "de": {
@@ -36,7 +36,7 @@ const LANGS = {
     "story": "Die Geschichte von Mladá Boleslav begann auf einem Felsvorsprung über der Iser. Die Burg entstand bereits in der zweiten Hälfte des 10. Jahrhunderts und bewachte über viele Jahrhunderte einen strategisch wichtigen Ort oberhalb des Flusses. Ihr heutiges Erscheinungsbild erzählt von zahlreichen Bauphasen und späteren Umbauten; die charakteristischen Doppeltürme gehören zu den bekanntesten Wahrzeichen der Stadt. Gleich nebenan steht der Templ-Palast, eines der bemerkenswertesten mittelalterlichen Bauwerke der Altstadt. Die Arkaden am Altstädter Ring zeigen das städtische Leben, das auch neben dem späteren industriellen Aufschwung erhalten blieb. Dieser begann Ende des 19. Jahrhunderts: Der Mechaniker Václav Laurin und der Buchhändler Václav Klement eröffneten hier im Dezember 1895 eine Fahrradwerkstatt und begannen bald, eigene Slavia-Fahrräder herzustellen. Es folgten Motorräder und 1905 das erste Automobil, der Laurin & Klement Voiturette A. So begegnen sich in Mladá Boleslav bis heute mittelalterliche Geschichte und die Entwicklung einer der ältesten Automobilmarken.",
     "factLabel": "Schon gewusst?",
     "fact": "Laurin & Klement begannen im Dezember 1895 in Mladá Boleslav mit einer Fahrradwerkstatt. Ihr erstes Auto, die Voiturette A, stellten sie 1905 vor.",
-    "imageAlt": "Historische Gasse am Altstädter Ring in Mladá Boleslav mit einem Durchgang zur Stadtburg.",
+    "imageAlt": "Das Alte Rathaus mit Turm und die Mariä-Himmelfahrt-Kirche am Altstädter Ring in Mladá Boleslav bei Nacht.",
     "back": "Zurück zur Mittelböhmischen Region"
   },
   "en": {
@@ -51,7 +51,7 @@ const LANGS = {
     "story": "The story of Mladá Boleslav is rooted on a rocky spur above the Jizera River. Its castle was established in the second half of the 10th century and guarded this strategic position for centuries. The building seen today reflects many stages of construction and later alterations; its distinctive pair of towers remains one of the town’s defining symbols. Close by stands Templ Palace, one of the most remarkable medieval buildings in the old centre. The arcades of Old Town Square preserve the atmosphere of a historic market town, even alongside the industrial growth that transformed Mladá Boleslav. That second story began at the end of the 19th century. In December 1895, mechanic Václav Laurin and bookseller Václav Klement opened a bicycle repair workshop here and soon began producing their own Slavia bicycles. Motorcycles followed, and in 1905 they introduced their first car, the Laurin & Klement Voiturette A. Mladá Boleslav is therefore more than a modern automotive centre: it is a place where a medieval past and one of the oldest Czech motoring stories still meet.",
     "factLabel": "Did you know?",
     "fact": "Laurin & Klement began in Mladá Boleslav with a bicycle repair workshop in December 1895. Their first car, the Voiturette A, appeared in 1905.",
-    "imageAlt": "A historic lane on Old Town Square in Mladá Boleslav, leading towards the town castle.",
+    "imageAlt": "The old town hall and its tower beside the Church of the Assumption on Old Town Square in Mladá Boleslav at night.",
     "back": "Back to the Central Bohemian Region"
   },
   "es": {
@@ -66,7 +66,7 @@ const LANGS = {
     "story": "La historia de Mladá Boleslav está ligada a un promontorio rocoso sobre el río Jizera. Su castillo se levantó en la segunda mitad del siglo X y durante siglos protegió este emplazamiento estratégico sobre el río. El edificio actual conserva las huellas de distintas etapas constructivas y reformas posteriores; sus dos torres características siguen siendo uno de los símbolos de la ciudad. Muy cerca se encuentra el palacio Templ, uno de los monumentos medievales más interesantes del casco antiguo. Los soportales de la plaza vieja mantienen el ambiente de una ciudad histórica, incluso junto al crecimiento industrial que transformó Mladá Boleslav. Esa segunda historia comenzó a finales del siglo XIX. En diciembre de 1895, el mecánico Václav Laurin y el librero Václav Klement abrieron aquí un taller de reparación de bicicletas y pronto empezaron a fabricar sus propios modelos Slavia. Después llegaron las motocicletas y, en 1905, su primer automóvil: el Laurin & Klement Voiturette A. Mladá Boleslav es así mucho más que una ciudad automovilística moderna: es un lugar donde conviven el pasado medieval y una de las historias pioneras del motor checo.",
     "factLabel": "¿Sabías que…?",
     "fact": "Laurin & Klement comenzaron en Mladá Boleslav con un taller de reparación de bicicletas en diciembre de 1895. Su primer automóvil, el Voiturette A, apareció en 1905.",
-    "imageAlt": "Una calle histórica de la plaza vieja de Mladá Boleslav que conduce hacia el castillo.",
+    "imageAlt": "El antiguo ayuntamiento con su torre y la iglesia de la Asunción en la plaza vieja de Mladá Boleslav por la noche.",
     "back": "Volver a la Región de Bohemia Central"
   },
   "fr": {
@@ -81,7 +81,7 @@ const LANGS = {
     "story": "L’histoire de Mladá Boleslav est liée à un éperon rocheux dominant la rivière Iser. Son château fut édifié dans la seconde moitié du Xe siècle et protégea pendant des siècles cette position stratégique au-dessus du fleuve. Le bâtiment actuel témoigne de nombreuses phases de construction et de transformations ultérieures ; ses deux tours caractéristiques restent l’un des symboles de la ville. Tout près se trouve le palais Templ, l’un des monuments médiévaux les plus remarquables du centre ancien. Les arcades de la vieille place conservent l’atmosphère d’une ville historique, malgré l’essor industriel qui a ensuite transformé Mladá Boleslav. Cette seconde histoire commence à la fin du XIXe siècle. En décembre 1895, le mécanicien Václav Laurin et le libraire Václav Klement y ouvrent un atelier de réparation de bicyclettes, avant de produire leurs propres modèles Slavia. Les motocyclettes suivent, puis en 1905 leur première automobile, la Laurin & Klement Voiturette A. Mladá Boleslav est donc bien plus qu’un centre automobile moderne : c’est un lieu où le passé médiéval rencontre encore l’une des grandes histoires pionnières de l’industrie automobile tchèque.",
     "factLabel": "Le saviez-vous ?",
     "fact": "Laurin & Klement ont commencé à Mladá Boleslav avec un atelier de réparation de vélos en décembre 1895. Leur première automobile, la Voiturette A, est apparue en 1905.",
-    "imageAlt": "Une ruelle historique de la vieille place de Mladá Boleslav menant vers le château.",
+    "imageAlt": "L’ancien hôtel de ville et sa tour, près de l’église de l’Assomption, sur la vieille place de Mladá Boleslav, de nuit.",
     "back": "Retour à la région de Bohême centrale"
   },
   "it": {
@@ -96,7 +96,7 @@ const LANGS = {
     "story": "La storia di Mladá Boleslav è legata a uno sperone roccioso sopra il fiume Jizera. Il castello fu costruito nella seconda metà del X secolo e per secoli sorvegliò questa posizione strategica sul fiume. L’edificio attuale conserva le tracce di numerose fasi costruttive e trasformazioni successive; le sue caratteristiche torri gemelle restano uno dei simboli della città. Poco distante si trova il palazzo Templ, uno dei monumenti medievali più interessanti del centro antico. I portici della piazza vecchia mantengono l’atmosfera di una città storica, anche accanto allo sviluppo industriale che ha trasformato Mladá Boleslav. Questa seconda storia iniziò alla fine del XIX secolo. Nel dicembre 1895 il meccanico Václav Laurin e il libraio Václav Klement aprirono qui un’officina per la riparazione delle biciclette e presto iniziarono a produrre i propri modelli Slavia. Seguirono le motociclette e, nel 1905, la prima automobile: la Laurin & Klement Voiturette A. Mladá Boleslav è quindi molto più di un moderno centro automobilistico: è un luogo in cui convivono il passato medievale e una delle prime grandi storie dell’industria automobilistica ceca.",
     "factLabel": "Lo sapevi?",
     "fact": "Laurin & Klement iniziarono a Mladá Boleslav con un’officina per riparare biciclette nel dicembre 1895. La loro prima automobile, la Voiturette A, arrivò nel 1905.",
-    "imageAlt": "Una strada storica della piazza vecchia di Mladá Boleslav che conduce verso il castello.",
+    "imageAlt": "Il vecchio municipio con la sua torre e la chiesa dell’Assunzione nella piazza storica di Mladá Boleslav, di notte.",
     "back": "Torna alla Regione della Boemia centrale"
   },
   "nl": {
@@ -111,7 +111,7 @@ const LANGS = {
     "story": "De geschiedenis van Mladá Boleslav is verbonden met een rotsachtige uitloper boven de rivier de Jizera. Het kasteel werd gebouwd in de tweede helft van de tiende eeuw en bewaakte eeuwenlang deze strategische plek boven de rivier. Het huidige gebouw laat verschillende bouwfasen en latere verbouwingen zien; de kenmerkende twee torens zijn nog altijd een van de symbolen van de stad. Vlakbij staat het Templ-paleis, een van de bijzonderste middeleeuwse monumenten in de oude binnenstad. De arcades van het Oude Stadsplein bewaren de sfeer van een historische marktstad, ook naast de industriële groei die Mladá Boleslav later veranderde. Dat tweede verhaal begon aan het einde van de negentiende eeuw. In december 1895 openden monteur Václav Laurin en boekhandelaar Václav Klement hier een werkplaats voor fietsreparaties; al snel gingen ze hun eigen Slavia-fietsen produceren. Daarna volgden motorfietsen en in 1905 hun eerste auto, de Laurin & Klement Voiturette A. Mladá Boleslav is daardoor veel meer dan een modern autoproductiecentrum: het is een plek waar een middeleeuws verleden en een van de oudste verhalen uit de Tsjechische auto-industrie samenkomen.",
     "factLabel": "Wist je dat?",
     "fact": "Laurin & Klement begonnen in Mladá Boleslav in december 1895 met een werkplaats voor fietsreparaties. Hun eerste auto, de Voiturette A, verscheen in 1905.",
-    "imageAlt": "Een historische straat aan het Oude Stadsplein in Mladá Boleslav die naar het stadskasteel leidt.",
+    "imageAlt": "Het oude stadhuis met toren en de Maria-Tenhemelopnemingkerk aan het Oude Stadsplein in Mladá Boleslav bij nacht.",
     "back": "Terug naar de regio Midden-Bohemen"
   }
 }
