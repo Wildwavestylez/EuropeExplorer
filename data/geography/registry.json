@@ -1518,6 +1518,48 @@
       ],
       "editorial_notes": "Královské město na Labi s gotickým chrámem sv. Bartoloměje, historickou židovskou čtvrtí a vazbou na bitvu u Kolína roku 1757; reprezentativní bod v historickém centru.",
       "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-podebrady",
+      "name": "Poděbrady",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/podebrady",
+      "source_file": "functions/[lang]/places/czechia/podebrady.js",
+      "coordinates": {
+        "lat": 50.142,
+        "lon": 15.1184
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poděbrady",
+        "de": "Podiebrad",
+        "en": "Poděbrady",
+        "es": "Poděbrady",
+        "fr": "Poděbrady",
+        "it": "Poděbrady",
+        "nl": "Poděbrady"
+      },
+      "aliases": [
+        "Podiebrad",
+        "Podebrady"
+      ],
+      "editorial_notes": "Historické město na Labi spojené s českým králem Jiřím z Poděbrad a s lázeňskou tradicí zahájenou po objevu uhličité minerální vody v roce 1905.",
+      "created_from": "new_central_bohemia_destination"
     }
   ]
 }
