@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 270" role="img" aria-labelledby="title">
+<title id="title">Europe Explorer Gold Symbols — Archaeological site</title>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5a8"/><stop offset=".22" stop-color="#ffd83d"/><stop offset=".58" stop-color="#f2a900"/><stop offset="1" stop-color="#a95c00"/></linearGradient>
+ <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe98a"/><stop offset="1" stop-color="#bd760d"/></linearGradient>
+ <linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#294d69"/><stop offset="1" stop-color="#10243a"/></linearGradient>
+ <linearGradient id="earth" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b97820"/><stop offset="1" stop-color="#643b16"/></linearGradient>
+</defs>
+<!-- broken amphora silhouette -->
+<g stroke="#10243a" stroke-width="6" stroke-linejoin="round">
+ <path d="M104 37h48l-4 19q-4 13-1 27l16 27q13 22 8 65-5 41-43 45-38-4-43-45-5-43 8-65l16-27q3-14-1-27z" fill="url(#gold)"/>
+ <path d="M104 37q-15-5-15-15h78q0 10-15 15" fill="url(#stone)"/>
+ <path d="M102 57q-38-18-43 16-4 25 15 33M154 57q38-18 43 16 4 25-15 33" fill="none" stroke="url(#gold)" stroke-width="11"/>
+ <path d="M103 112q25-12 50 0M87 176q41 15 82 0" fill="none" stroke="#a65c00" stroke-width="5"/>
+ <path d="M104 37l14 23-7 18 15 18-13 23 14 16-8 26 15 21-4 20" fill="none" stroke="#10243a" stroke-width="4"/>
+ <path d="M150 80l-14 16 11 18-9 19 14 14-7 22 13 13" fill="none" stroke="#10243a" stroke-width="3"/>
+</g>
+<!-- amphora relief and meander -->
+<g fill="none" stroke="#fff0a0" stroke-width="4" stroke-linecap="round">
+ <path d="M91 125q18-17 36 0t36 0M96 137q16-10 32 0t32 0"/>
+ <path d="M94 165h68M94 169h68"/>
+</g>
+<g fill="url(#stone)" stroke="#10243a" stroke-width="2">
+ <path d="M110 149q-7-10 1-15l7 7 6-7 7 7 7-7 7 9-7 10z"/>
+ <path d="M106 154q8 6 16 0t16 0 16 0" fill="none" stroke-width="3"/>
+</g>
+<!-- column fragment left -->
+<g stroke="#10243a" stroke-width="5" stroke-linejoin="round">
+ <path d="M15 90h68v16H15zM20 108h58v91H20zM12 196h74v14H12z" fill="url(#stone)"/>
+ <path d="M27 114h9v78h-9zM43 114h9v78h-9zM59 114h9v78h-9z" fill="url(#gold)" stroke-width="3"/>
+ <path d="M14 89q13-19 27 0 13-19 27 0" fill="none" stroke="#ffd95a" stroke-width="5"/>
+</g>
+<!-- broken arch ruins right -->
+<g stroke="#10243a" stroke-width="5" stroke-linejoin="round" fill="url(#stone)">
+ <path d="M183 115l18-20 18 8 22 28-4 17-17-20-15-8-13 15z"/>
+ <path d="M190 140h16v56h-16zM225 149h17v47h-17z"/>
+ <path d="M182 194h67v13h-67z"/>
+ <path d="M198 115q10-20 25-2" fill="none" stroke="#fff0a0" stroke-width="4"/>
+</g>
+<!-- sculpted ancient head fragment -->
+<g stroke="#10243a" stroke-width="4" stroke-linejoin="round">
+ <path d="M43 194q-4-35 22-44 25-3 32 23l-5 26-18 23-22-7z" fill="url(#gold)"/>
+ <path d="M51 177q14-18 29-3l-2 14-11 5-12-5z" fill="url(#stone)"/>
+ <path d="M52 189q9-7 17 0M69 199l11 3M61 211q12 8 22-1" fill="none" stroke="#10243a" stroke-width="3"/>
+ <path d="M44 195l-9 22 25 14 20-8" fill="url(#stone)"/>
+</g>
+<!-- excavation earth -->
+<path d="M7 231q31-13 60 0t62 0 61 0 59 0v28H7z" fill="url(#earth)" stroke="#10243a" stroke-width="5"/>
+<g fill="url(#stone)" stroke="#10243a" stroke-width="3">
+ <path d="M15 229l15-19 18 8 8 15-24 8zM83 235l17-17 19 9 2 14-24 7zM167 234l18-20 18 8 8 17-29 5zM218 231l12-18 17 11-2 18-19 3z"/>
+</g>
+<!-- trowel -->
+<g stroke="#10243a" stroke-width="4" stroke-linejoin="round">
+ <path d="M115 223l18-29 14 8-17 28z" fill="url(#gold)"/>
+ <path d="M132 198l18-27q7-7 15 1l-17 32z" fill="url(#stone)"/>
+</g>
+<!-- excavation brush -->
+<g transform="rotate(-22 204 225)" stroke="#10243a" stroke-width="3" stroke-linejoin="round">
+ <rect x="178" y="214" width="62" height="13" rx="6" fill="url(#gold)"/>
+ <path d="M178 215l-18 13 2 20 25-18z" fill="url(#stone)"/>
+ <path d="M160 228l-15 21M166 229l-12 24M172 229l-8 24" stroke="#fff0a0" stroke-width="3" stroke-linecap="round"/>
+</g>
+</svg>
