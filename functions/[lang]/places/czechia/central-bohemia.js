@@ -20,7 +20,7 @@ const LANGS = {
     discoveryIntro: 'Začínáme Kutnou Horou. Další města, hrady, zámky a přírodní cíle budeme do průvodce postupně doplňovat.',
     back: 'Zpět na Českou republiku',
     tag: 'REGIONÁLNÍ PRŮVODCE',
-    cards: [['Kutná Hora', 'Stříbrné město, chrám sv. Barbory a památky UNESCO.', '/places/czechia/kutna-hora']]
+    cards: [['Kutná Hora', 'Stříbrné město, chrám sv. Barbory a památky UNESCO.', '/places/czechia/kutna-hora'], ['Kolín', 'Královské město na Labi a gotický chrám sv. Bartoloměje.', '/places/czechia/kolin']]
   },
   de: {
     locale: 'de_DE',
@@ -35,7 +35,7 @@ const LANGS = {
     discoveryIntro: 'Wir beginnen mit Kutná Hora. Weitere Städte, Burgen, Schlösser und Naturziele werden nach und nach ergänzt.',
     back: 'Zurück zu Tschechien',
     tag: 'REGIONALFÜHRER',
-    cards: [['Kutná Hora', 'Silberstadt, St.-Barbara-Kirche und UNESCO-Welterbe.', '/places/czechia/kutna-hora']]
+    cards: [['Kutná Hora', 'Silberstadt, St.-Barbara-Kirche und UNESCO-Welterbe.', '/places/czechia/kutna-hora'], ['Kolín', 'Königsstadt an der Elbe mit gotischer St.-Bartholomäus-Kirche.', '/places/czechia/kolin']]
   },
   en: {
     locale: 'en_US',
@@ -50,7 +50,7 @@ const LANGS = {
     discoveryIntro: 'We begin with Kutná Hora. More towns, castles, chateaux and natural places will be added gradually.',
     back: 'Back to Czechia',
     tag: 'REGIONAL GUIDE',
-    cards: [['Kutná Hora', 'A silver-mining town, St Barbara’s Church and UNESCO heritage.', '/places/czechia/kutna-hora']]
+    cards: [['Kutná Hora', 'A silver-mining town, St Barbara’s Church and UNESCO heritage.', '/places/czechia/kutna-hora'], ['Kolín', 'A royal town on the Elbe with a Gothic landmark.', '/places/czechia/kolin']]
   },
   es: {
     locale: 'es_ES',
@@ -65,7 +65,7 @@ const LANGS = {
     discoveryIntro: 'Comenzamos con Kutná Hora. Añadiremos progresivamente más ciudades, castillos, palacios y espacios naturales.',
     back: 'Volver a Chequia',
     tag: 'GUÍA REGIONAL',
-    cards: [['Kutná Hora', 'Ciudad de la plata, iglesia de Santa Bárbara y patrimonio UNESCO.', '/places/czechia/kutna-hora']]
+    cards: [['Kutná Hora', 'Ciudad de la plata, iglesia de Santa Bárbara y patrimonio UNESCO.', '/places/czechia/kutna-hora'], ['Kolín', 'Ciudad real junto al Elba y templo gótico de San Bartolomé.', '/places/czechia/kolin']]
   },
   fr: {
     locale: 'fr_FR',
@@ -80,7 +80,7 @@ const LANGS = {
     discoveryIntro: 'Nous commençons par Kutná Hora. D’autres villes, châteaux, demeures et sites naturels seront ajoutés progressivement.',
     back: 'Retour en Tchéquie',
     tag: 'GUIDE RÉGIONAL',
-    cards: [['Kutná Hora', 'Ville de l’argent, église Sainte-Barbe et patrimoine UNESCO.', '/places/czechia/kutna-hora']]
+    cards: [['Kutná Hora', 'Ville de l’argent, église Sainte-Barbe et patrimoine UNESCO.', '/places/czechia/kutna-hora'], ['Kolín', 'Ville royale sur l’Elbe et église gothique Saint-Barthélemy.', '/places/czechia/kolin']]
   },
   it: {
     locale: 'it_IT',
@@ -95,7 +95,7 @@ const LANGS = {
     discoveryIntro: 'Iniziamo da Kutná Hora. Altre città, castelli, residenze e luoghi naturali saranno aggiunti gradualmente.',
     back: 'Torna alla Cechia',
     tag: 'GUIDA REGIONALE',
-    cards: [['Kutná Hora', 'Città dell’argento, chiesa di Santa Barbara e patrimonio UNESCO.', '/places/czechia/kutna-hora']]
+    cards: [['Kutná Hora', 'Città dell’argento, chiesa di Santa Barbara e patrimonio UNESCO.', '/places/czechia/kutna-hora'], ['Kolín', 'Città reale sull’Elba e chiesa gotica di San Bartolomeo.', '/places/czechia/kolin']]
   },
   nl: {
     locale: 'nl_NL',
@@ -110,7 +110,7 @@ const LANGS = {
     discoveryIntro: 'We beginnen met Kutná Hora. Meer steden, kastelen, landhuizen en natuurgebieden worden geleidelijk toegevoegd.',
     back: 'Terug naar Tsjechië',
     tag: 'REGIONALE GIDS',
-    cards: [['Kutná Hora', 'Zilverstad, Sint-Barbarakerk en UNESCO-erfgoed.', '/places/czechia/kutna-hora']]
+    cards: [['Kutná Hora', 'Zilverstad, Sint-Barbarakerk en UNESCO-erfgoed.', '/places/czechia/kutna-hora'], ['Kolín', 'Koningsstad aan de Elbe met een gotische kerk.', '/places/czechia/kolin']]
   }
 }
 
