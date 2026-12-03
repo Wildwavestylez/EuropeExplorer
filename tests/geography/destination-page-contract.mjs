@@ -28,7 +28,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'marianske-lazne.js', slug: '/places/czechia/marianske-lazne', name: 'Mariánské Lázně', lat: '49.9773', lon: '12.7065' },
   { file: 'domazlice.js', slug: '/places/czechia/domazlice', name: 'Domažlice', lat: '49.4405', lon: '12.9298' },
   { file: 'ceske-budejovice.js', slug: '/places/czechia/ceske-budejovice', name: 'České Budějovice', lat: '48.97456', lon: '14.47428' },
-  { file: 'trebic.js', slug: '/places/czechia/trebic', name: 'Třebíč', lat: '49.2149', lon: '15.8817' },
+  { file: 'trebic.js', slug: '/places/czechia/trebic', name: 'Třebíč', lat: '49.2149', lon: '15.8817', mapLat: '49.2172', mapLon: '15.8789' },
   { file: 'cesky-krumlov.js', slug: '/places/czechia/cesky-krumlov', name: 'Český Krumlov', lat: '48.8106', lon: '14.3150' },
   { file: 'hluboka-nad-vltavou.js', slug: '/places/czechia/hluboka-nad-vltavou', name: 'Zámek Hluboká nad Vltavou', lat: '49.050848', lon: '14.4390453' },
   { file: 'tabor.js', slug: '/places/czechia/tabor', name: 'Tábor', lat: '49.4141', lon: '14.6587' },
@@ -59,7 +59,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'frantiskovy-lazne.js', slug: '/places/czechia/frantiskovy-lazne', name: 'Františkovy Lázně', lat: '50.1200', lon: '12.3515' },
 ])
 
-export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, entityType = 'City' }) {
+export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
   const failures = []
   const requireMatch = (pattern, label) => {
     if (!pattern.test(html)) failures.push(label)
@@ -83,8 +83,8 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, ent
   requireMatch(/<section class=["']story["']/, 'editorial story section')
   requireMatch(/"@type":"BreadcrumbList"/, 'breadcrumb structured data')
   requireMatch(new RegExp('"@type":"' + entityType + '"'), 'destination structured data')
-  if (!html.includes('lat=' + lat + '&')) failures.push('destination-specific map latitude')
-  if (!html.includes('lon=' + lon + '&')) failures.push('destination-specific map longitude')
+  if (!html.includes('lat=' + mapLat + '&')) failures.push('destination-specific map latitude')
+  if (!html.includes('lon=' + mapLon + '&')) failures.push('destination-specific map longitude')
 
   const supportIndex = html.indexOf('map-support')
   const ctaIndex = html.indexOf('class="cta"')
