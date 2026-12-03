@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 6,
+  "source_registry_version": 7,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 53,
+  "destination_count": 54,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -1423,6 +1423,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 74
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -1461,14 +1469,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 101
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
         }
       ],
       "de": [
@@ -1487,6 +1487,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 74
         },
         {
           "id": "cz-plzen",
@@ -1527,14 +1535,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 101
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beraun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
         }
       ],
       "en": [
@@ -1555,6 +1555,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 74
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -1593,14 +1601,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 101
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
         }
       ],
       "es": [
@@ -1621,6 +1621,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 74
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -1659,14 +1667,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 101
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
         }
       ],
       "fr": [
@@ -1687,6 +1687,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 74
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -1725,14 +1733,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 101
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
         }
       ],
       "it": [
@@ -1753,6 +1753,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 74
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -1791,14 +1799,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 101
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
         }
       ],
       "nl": [
@@ -1819,6 +1819,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 74
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -1857,14 +1865,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 101
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 122
         }
       ]
     },
@@ -1903,6 +1903,14 @@
           "distance_km": 62
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 64
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -1925,14 +1933,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
         }
       ],
       "de": [
@@ -1969,6 +1969,14 @@
           "distance_km": 62
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 64
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -1991,14 +1999,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
         }
       ],
       "en": [
@@ -2035,6 +2035,14 @@
           "distance_km": 62
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 64
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -2057,14 +2065,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
         }
       ],
       "es": [
@@ -2101,6 +2101,14 @@
           "distance_km": 62
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 64
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -2123,14 +2131,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
         }
       ],
       "fr": [
@@ -2167,6 +2167,14 @@
           "distance_km": 62
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 64
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -2189,14 +2197,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
         }
       ],
       "it": [
@@ -2233,6 +2233,14 @@
           "distance_km": 62
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 64
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -2255,14 +2263,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
         }
       ],
       "nl": [
@@ -2299,6 +2299,14 @@
           "distance_km": 62
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 64
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -2321,14 +2329,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 83
-        },
-        {
-          "id": "cz-karlovy-vary",
-          "name": "Karlovy Vary",
-          "route": "/places/czechia/karlovy-vary",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
         }
       ]
     },
@@ -2815,6 +2815,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -2853,14 +2861,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 90
         }
       ],
       "de": [
@@ -2879,6 +2879,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 40
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
         },
         {
           "id": "cz-rakovnik",
@@ -2919,14 +2927,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beraun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 90
         }
       ],
       "en": [
@@ -2947,6 +2947,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -2985,14 +2993,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 90
         }
       ],
       "es": [
@@ -3013,6 +3013,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -3051,14 +3059,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 90
         }
       ],
       "fr": [
@@ -3079,6 +3079,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -3117,14 +3125,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 90
         }
       ],
       "it": [
@@ -3145,6 +3145,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -3183,14 +3191,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 90
         }
       ],
       "nl": [
@@ -3211,6 +3211,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -3249,14 +3257,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 90
         }
       ]
     },
@@ -3295,6 +3295,14 @@
           "distance_km": 46
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 60
+        },
+        {
           "id": "cz-pribram",
           "name": "Příbram",
           "route": "/places/czechia/pribram",
@@ -3317,14 +3325,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "de": [
@@ -3361,6 +3361,14 @@
           "distance_km": 46
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 60
+        },
+        {
           "id": "cz-pribram",
           "name": "Příbram",
           "route": "/places/czechia/pribram",
@@ -3383,14 +3391,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "en": [
@@ -3427,6 +3427,14 @@
           "distance_km": 46
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 60
+        },
+        {
           "id": "cz-pribram",
           "name": "Příbram",
           "route": "/places/czechia/pribram",
@@ -3449,14 +3457,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "es": [
@@ -3493,6 +3493,14 @@
           "distance_km": 46
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 60
+        },
+        {
           "id": "cz-pribram",
           "name": "Příbram",
           "route": "/places/czechia/pribram",
@@ -3515,14 +3523,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "fr": [
@@ -3559,6 +3559,14 @@
           "distance_km": 46
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 60
+        },
+        {
           "id": "cz-pribram",
           "name": "Příbram",
           "route": "/places/czechia/pribram",
@@ -3581,14 +3589,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "it": [
@@ -3625,6 +3625,14 @@
           "distance_km": 46
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 60
+        },
+        {
           "id": "cz-pribram",
           "name": "Příbram",
           "route": "/places/czechia/pribram",
@@ -3647,14 +3655,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "nl": [
@@ -3691,6 +3691,14 @@
           "distance_km": 46
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 60
+        },
+        {
           "id": "cz-pribram",
           "name": "Příbram",
           "route": "/places/czechia/pribram",
@@ -3713,14 +3721,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-marianske-lazne",
-          "name": "Mariánské Lázně",
-          "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ]
     },
@@ -4207,6 +4207,14 @@
           "distance_km": 30
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -4245,14 +4253,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 78
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "de": [
@@ -4271,6 +4271,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 30
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
         },
         {
           "id": "cz-plzen",
@@ -4311,14 +4319,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 78
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beraun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "en": [
@@ -4339,6 +4339,14 @@
           "distance_km": 30
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -4377,14 +4385,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 78
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "es": [
@@ -4405,6 +4405,14 @@
           "distance_km": 30
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -4443,14 +4451,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 78
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "fr": [
@@ -4471,6 +4471,14 @@
           "distance_km": 30
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -4509,14 +4517,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 78
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "it": [
@@ -4537,6 +4537,14 @@
           "distance_km": 30
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -4575,14 +4583,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 78
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ],
       "nl": [
@@ -4603,6 +4603,14 @@
           "distance_km": 30
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 50
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -4641,14 +4649,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 78
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 98
         }
       ]
     },
@@ -5127,6 +5127,14 @@
           "distance_km": 20
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 21
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -5173,14 +5181,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-karlstejn",
-          "name": "Hrad Karlštejn",
-          "route": "/places/czechia/karlstejn",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
         }
       ],
       "de": [
@@ -5191,6 +5191,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 20
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 21
         },
         {
           "id": "cz-klatovy",
@@ -5239,14 +5247,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-karlstejn",
-          "name": "Burg Karlštejn",
-          "route": "/places/czechia/karlstejn",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
         }
       ],
       "en": [
@@ -5259,6 +5259,14 @@
           "distance_km": 20
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 21
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -5305,14 +5313,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-karlstejn",
-          "name": "Karlštejn Castle",
-          "route": "/places/czechia/karlstejn",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
         }
       ],
       "es": [
@@ -5325,6 +5325,14 @@
           "distance_km": 20
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 21
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -5371,14 +5379,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-karlstejn",
-          "name": "Castillo de Karlštejn",
-          "route": "/places/czechia/karlstejn",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
         }
       ],
       "fr": [
@@ -5391,6 +5391,14 @@
           "distance_km": 20
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 21
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -5437,14 +5445,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-karlstejn",
-          "name": "Château de Karlštejn",
-          "route": "/places/czechia/karlstejn",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
         }
       ],
       "it": [
@@ -5457,6 +5457,14 @@
           "distance_km": 20
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 21
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -5503,14 +5511,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-karlstejn",
-          "name": "Castello di Karlštejn",
-          "route": "/places/czechia/karlstejn",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
         }
       ],
       "nl": [
@@ -5523,6 +5523,14 @@
           "distance_km": 20
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 21
+        },
+        {
           "id": "cz-klatovy",
           "name": "Klatovy",
           "route": "/places/czechia/klatovy",
@@ -5569,14 +5577,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-karlstejn",
-          "name": "Burcht Karlštejn",
-          "route": "/places/czechia/karlstejn",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
         }
       ]
     },
@@ -21839,6 +21839,14 @@
           "distance_km": 29
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 31
+        },
+        {
           "id": "cz-karlstejn",
           "name": "Hrad Karlštejn",
           "route": "/places/czechia/karlstejn",
@@ -21877,14 +21885,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staroměstské náměstí",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 49
         }
       ],
       "de": [
@@ -21903,6 +21903,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 31
         },
         {
           "id": "cz-karlstejn",
@@ -21943,14 +21951,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Altstädter Ring",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 49
         }
       ],
       "en": [
@@ -21969,6 +21969,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 31
         },
         {
           "id": "cz-karlstejn",
@@ -22009,14 +22017,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Old Town Square",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 49
         }
       ],
       "es": [
@@ -22035,6 +22035,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 31
         },
         {
           "id": "cz-karlstejn",
@@ -22075,14 +22083,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Plaza de la Ciudad Vieja",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 49
         }
       ],
       "fr": [
@@ -22101,6 +22101,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 31
         },
         {
           "id": "cz-karlstejn",
@@ -22141,14 +22149,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Place de la Vieille-Ville",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 49
         }
       ],
       "it": [
@@ -22167,6 +22167,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 31
         },
         {
           "id": "cz-karlstejn",
@@ -22207,14 +22215,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Piazza della Città Vecchia",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 49
         }
       ],
       "nl": [
@@ -22233,6 +22233,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 31
         },
         {
           "id": "cz-karlstejn",
@@ -22270,14 +22278,6 @@
           "id": "cz-prague-national-theatre",
           "name": "Nationaal Theater",
           "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 49
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Oudestadsplein",
-          "route": "/places/czechia/prague/old-town-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 49
@@ -24167,6 +24167,14 @@
           "distance_km": 32
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 41
+        },
+        {
           "id": "cz-pribram",
           "name": "Příbram",
           "route": "/places/czechia/pribram",
@@ -24194,14 +24202,6 @@
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
@@ -24233,6 +24233,14 @@
           "distance_km": 32
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 41
+        },
+        {
           "id": "cz-pribram",
           "name": "Příbram",
           "route": "/places/czechia/pribram",
@@ -24260,14 +24268,6 @@
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakonitz",
-          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
@@ -24299,6 +24299,14 @@
           "distance_km": 32
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 41
+        },
+        {
           "id": "cz-pribram",
           "name": "Příbram",
           "route": "/places/czechia/pribram",
@@ -24326,14 +24334,6 @@
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
@@ -24365,6 +24365,14 @@
           "distance_km": 32
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 41
+        },
+        {
           "id": "cz-pribram",
           "name": "Příbram",
           "route": "/places/czechia/pribram",
@@ -24392,14 +24400,6 @@
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
@@ -24431,6 +24431,14 @@
           "distance_km": 32
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 41
+        },
+        {
           "id": "cz-pribram",
           "name": "Příbram",
           "route": "/places/czechia/pribram",
@@ -24458,14 +24466,6 @@
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
@@ -24497,6 +24497,14 @@
           "distance_km": 32
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 41
+        },
+        {
           "id": "cz-pribram",
           "name": "Příbram",
           "route": "/places/czechia/pribram",
@@ -24524,14 +24532,6 @@
           "id": "cz-pisek",
           "name": "Písek",
           "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-rakovnik",
-          "name": "Rakovník",
-          "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
@@ -24563,6 +24563,14 @@
           "distance_km": 32
         },
         {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 41
+        },
+        {
           "id": "cz-pribram",
           "name": "Příbram",
           "route": "/places/czechia/pribram",
@@ -24593,6 +24601,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
+        }
+      ]
+    },
+    "cz-plasy": {
+      "cs": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 21
         },
         {
           "id": "cz-rakovnik",
@@ -24600,7 +24620,451 @@
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 66
+          "distance_km": 31
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-pribram",
+          "name": "Příbram",
+          "route": "/places/czechia/pribram",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 21
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beraun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-pribram",
+          "name": "Příbram",
+          "route": "/places/czechia/pribram",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 21
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-pribram",
+          "name": "Příbram",
+          "route": "/places/czechia/pribram",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 21
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-pribram",
+          "name": "Příbram",
+          "route": "/places/czechia/pribram",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 21
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-pribram",
+          "name": "Příbram",
+          "route": "/places/czechia/pribram",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 21
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-pribram",
+          "name": "Příbram",
+          "route": "/places/czechia/pribram",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 21
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 31
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-pribram",
+          "name": "Příbram",
+          "route": "/places/czechia/pribram",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-kladno",
+          "name": "Kladno",
+          "route": "/places/czechia/kladno",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
         }
       ]
     }
