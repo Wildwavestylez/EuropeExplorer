@@ -1,5 +1,5 @@
 {
-  "registry_version": 19,
+  "registry_version": 20,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -2522,6 +2522,49 @@
         "Decin"
       ],
       "editorial_notes": "Statutární město na Labi u soutoku s Ploučnicí; přemyslovské hradiště a první písemná zmínka roku 993, královské město založené Přemyslem Otakarem II., zámek spojený s rodem Thun-Hohensteinů do roku 1932, Tyršův most z roku 1933, spojení Děčína a Podmokel roku 1942 a via ferrata na Pastýřské stěně otevřená roku 2014.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-ceska-lipa",
+      "name": "Česká Lípa",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/ceska-lipa",
+      "source_file": "functions/[lang]/places/czechia/ceska-lipa.js",
+      "coordinates": {
+        "lat": 50.6864319,
+        "lon": 14.5378875
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Česká Lípa",
+        "de": "Böhmisch Leipa",
+        "en": "Česká Lípa",
+        "es": "Česká Lípa",
+        "fr": "Česká Lípa",
+        "it": "Česká Lípa",
+        "nl": "Česká Lípa"
+      },
+      "aliases": [
+        "Ceska Lipa",
+        "Böhmisch-Leipa",
+        "Böhmisch Leipa"
+      ],
+      "editorial_notes": "Historické město na Ploučnici s vodním hradem Lipý, renesančním Červeným domem z roku 1583 a augustiniánským klášterem založeným z podnětu Albrechta z Valdštejna roku 1624. Reprezentativní bod je u Regionálního turistického informačního centra v historickém centru.",
       "created_from": "new_city_landing_page"
     }
   ]
