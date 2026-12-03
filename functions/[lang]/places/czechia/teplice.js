@@ -7,11 +7,11 @@ const CENTER = { lat: '50.637778', lon: '13.825306', zoom: '16' }
 const REPRESENTATIVE = { lat: 50.637778, lon: 13.825306 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/2/20/Teplice%2C_Z%C3%A1meck%C3%A9_n%C3%A1m%C4%9Bst%C3%AD%2C_z%C3%A1mek.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Teplice,_Z%C3%A1meck%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_z%C3%A1mek.jpg',
-  author: 'ŠJů',
-  license: 'CC BY-SA 3.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
+  src: 'https://upload.wikimedia.org/wikipedia/commons/9/9e/Teplice_-_Z%C3%A1meck%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_-_View_ESE_on_Morov%C3%BD_sloup_Nejsv%C4%9Bt%C4%9Bj%C5%A1%C3%AD_Trojice_-_Plague_Column_1719_by_Maty%C3%A1%C5%A1_Bernard_Braun.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Teplice_-_Z%C3%A1meck%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_-_View_ESE_on_Morov%C3%BD_sloup_Nejsv%C4%9Bt%C5%A1%C3%AD_Trojice_-_Plague_Column_1719_by_Maty%C3%A1%C5%A1_Bernard_Braun.jpg',
+  author: 'Txllxt TxllxT',
+  license: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
 const REGION = { cs: 'Severní Čechy', de: 'Nordböhmen', en: 'Northern Bohemia', es: 'Bohemia del Norte', fr: 'Bohême du Nord', it: 'Boemia settentrionale', nl: 'Noord-Bohemen' }
 const COUNTRY = { cs: 'Česko', de: 'Tschechien', en: 'Czechia', es: 'Chequia', fr: 'Tchéquie', it: 'Cechia', nl: 'Tsjechië' }
@@ -28,7 +28,7 @@ const LANGS = {
     "story": "Příběh Teplic je spojený s vodou, která zde vyvěrá z hlubin země. Minerální prameny daly místu jméno i důvod, proč se sem lidé vraceli po mnoho staletí. Už nálezy keltských a římských mincí v jednom z pramenů připomínají dávné osídlení zdejší krajiny. Významný zlom přišel ve druhé polovině 12. století, kdy česká královna Judita založila „u vod teplých“ benediktinský klášter zasvěcený svatému Janu Křtiteli. Jeho románské pozůstatky jsou dodnes součástí zámeckého areálu, v němž dnes sídlí Regionální muzeum. Z klášterního zázemí se postupně vyvinulo šlechtické sídlo a Teplice se proměnily v proslulé lázeňské město. V 18. a 19. století sem přijížděli evropští panovníci, diplomaté, hudebníci a další osobnosti. Pobývali zde například Ludwig van Beethoven, Johann Wolfgang Goethe, Frédéric Chopin či Franz Liszt. Díky společenskému životu, promenádám, parkům a reprezentativním lázeňským domům získaly Teplice přezdívku Malá Paříž. Město má ale i výraznou stopu v dějinách objevování: narodil se zde Julius Payer, polárník a malíř, který se účastnil arktických výprav a proslul realistickými obrazy ledové krajiny. Nad městem se navíc zvedá Doubravská hora s pozůstatky pozdně gotického hradu, takže lázeňský výlet může pokračovat i za hranice historického centra.",
     "factLabel": "Věděli jste?",
     "fact": "Teplický rodák Julius Payer (1841–1915) byl polární badatel i malíř. Jeho jméno dnes připomíná mimo jiné Payerův ostrov a Payerův ledovec v Zemi Františka Josefa.",
-    "imageAlt": "Teplický zámek na Zámeckém náměstí, historické sídlo s románskými kořeny",
+    "imageAlt": "Morový sloup Nejsvětější Trojice z roku 1719 na Zámeckém náměstí v Teplicích",
     "back": "Zpět na Česko"
   },
   "de": {
@@ -43,7 +43,7 @@ const LANGS = {
     "story": "Die Geschichte von Teplitz ist eng mit dem warmen Wasser verbunden, das hier aus der Tiefe der Erde aufsteigt. Die Mineralquellen gaben dem Ort seinen Namen und machten ihn über viele Jahrhunderte zu einem Ziel für Erholungssuchende. Keltische und römische Münzfunde in einer der Quellen erinnern an die lange Besiedlungsgeschichte der Umgebung. Ein wichtiger Wendepunkt kam in der zweiten Hälfte des 12. Jahrhunderts: Die böhmische Königin Judith gründete „bei den warmen Wassern“ ein Benediktinerinnenkloster zu Ehren Johannes des Täufers. Romanische Reste dieser Anlage gehören noch heute zum Schlosskomplex, in dem sich das Regionalmuseum befindet. Aus dem Kloster entwickelte sich später ein Adelssitz, während Teplitz zu einem berühmten Kurort wurde. Im 18. und 19. Jahrhundert kamen europäische Herrscher, Diplomaten, Musiker und andere prominente Gäste hierher. Unter ihnen waren Ludwig van Beethoven, Johann Wolfgang Goethe, Frédéric Chopin und Franz Liszt. Mit gesellschaftlichem Leben, Promenaden, Parks und repräsentativen Kurhäusern erhielt die Stadt den Beinamen Klein-Paris. Teplitz besitzt auch eine Verbindung zur Geschichte der Polarforschung: Hier wurde Julius Payer geboren, ein Polarforscher und Maler, der an Arktisexpeditionen teilnahm und für seine realistischen Darstellungen der Eislandschaften bekannt wurde. Über der Stadt erhebt sich außerdem der Doubravská hora mit den Resten einer spätgotischen Burg – ein Ausflug in die Kurstadt lässt sich so leicht um einen Blick in die umliegende Landschaft erweitern.",
     "factLabel": "Schon gewusst?",
     "fact": "Der in Teplitz geborene Julius Payer (1841–1915) war Polarforscher und Maler. In Franz-Josef-Land erinnern unter anderem die Payer-Insel und der Payer-Eisberg an seinen Namen.",
-    "imageAlt": "Das Schloss von Teplitz am Schlossplatz, ein historischer Bau mit romanischen Wurzeln",
+    "imageAlt": "Die Dreifaltigkeitssäule von 1719 auf dem Schlossplatz in Teplitz",
     "back": "Zurück nach Tschechien"
   },
   "en": {
@@ -58,7 +58,7 @@ const LANGS = {
     "story": "The story of Teplice begins with the warm water rising from deep underground. Its mineral springs gave the town its name and drew visitors over many centuries. Celtic and Roman coins found in one of the springs point to the long human history of this landscape. A defining chapter began in the second half of the 12th century, when Queen Judith of Bohemia founded a Benedictine convent „by the warm waters“, dedicated to St John the Baptist. Romanesque remains of the monastery survive within the castle complex, which now houses the Regional Museum. The religious foundation later developed into an aristocratic residence, while Teplice became a celebrated spa town. During the 18th and 19th centuries, European rulers, diplomats, musicians and other notable guests travelled here. Among them were Ludwig van Beethoven, Johann Wolfgang Goethe, Frédéric Chopin and Franz Liszt. With its social life, promenades, parks and grand spa buildings, Teplice earned the nickname Little Paris. The town also has a remarkable connection to polar exploration: Julius Payer, the explorer and painter who took part in Arctic expeditions and became known for his realistic depictions of polar landscapes, was born here. Above the town, the hill of Doubravská hora preserves the remains of a late-Gothic castle, offering another perspective on the landscape beyond the historic spa centre.",
     "factLabel": "Did you know?",
     "fact": "Julius Payer (1841–1915), born in Teplice, was both a polar explorer and a painter. Payer Island and Payer Iceberg in Franz Josef Land are among the places that bear his name.",
-    "imageAlt": "Teplice Chateau on Castle Square, a historic residence with Romanesque roots",
+    "imageAlt": "The 1719 Holy Trinity Plague Column on Castle Square in Teplice",
     "back": "Back to Czechia"
   },
   "es": {
@@ -73,7 +73,7 @@ const LANGS = {
     "story": "La historia de Teplice está ligada al agua caliente que brota de las profundidades. Sus manantiales minerales dieron nombre al lugar y atrajeron visitantes durante muchos siglos. Las monedas celtas y romanas halladas en uno de los manantiales recuerdan la larga presencia humana en este paisaje. Un capítulo decisivo comenzó en la segunda mitad del siglo XII, cuando la reina Judith de Bohemia fundó un convento benedictino „junto a las aguas cálidas“, dedicado a san Juan Bautista. Los restos románicos del monasterio siguen formando parte del conjunto del castillo, donde hoy se encuentra el Museo Regional. La fundación religiosa se transformó más tarde en residencia nobiliaria y Teplice se convirtió en una célebre ciudad balnearia. Durante los siglos XVIII y XIX llegaron gobernantes europeos, diplomáticos, músicos y otras personalidades. Entre sus visitantes estuvieron Ludwig van Beethoven, Johann Wolfgang Goethe, Frédéric Chopin y Franz Liszt. La vida social, los paseos, los parques y los elegantes edificios termales dieron a la ciudad el apodo de Pequeña París. Teplice también está vinculada a la historia de la exploración polar: aquí nació Julius Payer, explorador y pintor que participó en expediciones árticas y destacó por sus representaciones realistas de los paisajes helados. Sobre la ciudad se alza además la colina de Doubravská hora, donde se conservan restos de un castillo gótico tardío; así, la visita al centro balneario puede continuar hacia el paisaje que lo rodea.",
     "factLabel": "¿Sabías que…?",
     "fact": "Julius Payer (1841–1915), nacido en Teplice, fue explorador polar y pintor. La isla Payer y el iceberg Payer, en la Tierra de Francisco José, llevan su nombre.",
-    "imageAlt": "El castillo de Teplice en la plaza del Castillo, residencia histórica con raíces románicas",
+    "imageAlt": "La columna de la Santísima Trinidad de 1719 en la plaza del Castillo de Teplice",
     "back": "Volver a Chequia"
   },
   "fr": {
@@ -88,7 +88,7 @@ const LANGS = {
     "story": "L’histoire de Teplice est indissociable de l’eau chaude qui jaillit des profondeurs. Ses sources minérales ont donné son nom à la ville et attiré des visiteurs pendant de nombreux siècles. Des monnaies celtes et romaines découvertes dans l’une des sources témoignent de l’ancienneté de la présence humaine dans ce paysage. Un tournant important survint dans la seconde moitié du XIIe siècle, lorsque la reine Judith de Bohême fonda un couvent bénédictin „près des eaux chaudes“, dédié à saint Jean-Baptiste. Les vestiges romans du monastère font toujours partie du château, qui abrite aujourd’hui le musée régional. La fondation religieuse devint ensuite une résidence aristocratique, tandis que Teplice s’affirma comme une célèbre ville thermale. Aux XVIIIe et XIXe siècles, souverains européens, diplomates, musiciens et autres personnalités vinrent séjourner ici. Parmi eux figuraient Ludwig van Beethoven, Johann Wolfgang Goethe, Frédéric Chopin et Franz Liszt. La vie mondaine, les promenades, les parcs et les grands établissements thermaux valurent à la ville le surnom de Petite Paris. Teplice possède également un lien remarquable avec l’exploration polaire : Julius Payer, explorateur et peintre ayant participé à des expéditions arctiques et connu pour ses représentations réalistes des paysages glacés, y est né. Au-dessus de la ville, la colline de Doubravská hora conserve les vestiges d’un château gothique tardif et offre une autre manière de découvrir les environs du centre thermal.",
     "factLabel": "Le saviez-vous ?",
     "fact": "Né à Teplice, Julius Payer (1841–1915) fut explorateur polaire et peintre. L’île Payer et l’iceberg Payer, dans la Terre François-Joseph, portent notamment son nom.",
-    "imageAlt": "Le château de Teplice sur la place du Château, édifice historique aux origines romanes",
+    "imageAlt": "La colonne de la Sainte-Trinité de 1719 sur la place du Château à Teplice",
     "back": "Retour en Tchéquie"
   },
   "it": {
@@ -103,7 +103,7 @@ const LANGS = {
     "story": "La storia di Teplice è legata all’acqua calda che sgorga dalle profondità della terra. Le sorgenti minerali diedero il nome al luogo e attirarono visitatori per molti secoli. Monete celtiche e romane ritrovate in una delle sorgenti testimoniano l’antica presenza umana in questo paesaggio. Una svolta importante arrivò nella seconda metà del XII secolo, quando la regina Giuditta di Boemia fondò un convento benedettino „presso le acque calde“, dedicato a san Giovanni Battista. I resti romanici del monastero fanno ancora parte del complesso del castello, che oggi ospita il Museo Regionale. La fondazione religiosa si trasformò in seguito in residenza aristocratica, mentre Teplice divenne una rinomata città termale. Nei secoli XVIII e XIX vi giunsero sovrani europei, diplomatici, musicisti e altre personalità. Tra gli ospiti figuravano Ludwig van Beethoven, Johann Wolfgang Goethe, Frédéric Chopin e Franz Liszt. La vita mondana, le passeggiate, i parchi e i grandi edifici termali valsero alla città il soprannome di Piccola Parigi. Teplice ha anche un legame speciale con la storia dell’esplorazione polare: qui nacque Julius Payer, esploratore e pittore che partecipò a spedizioni artiche e divenne noto per le sue rappresentazioni realistiche dei paesaggi ghiacciati. Sopra la città si trova inoltre la collina di Doubravská hora, con i resti di un castello tardogotico, che offre un’altra prospettiva sul territorio oltre il centro termale.",
     "factLabel": "Lo sapevi?",
     "fact": "Julius Payer (1841–1915), nato a Teplice, fu esploratore polare e pittore. L’isola Payer e l’iceberg Payer nella Terra di Francesco Giuseppe portano il suo nome.",
-    "imageAlt": "Il castello di Teplice in piazza del Castello, residenza storica con origini romaniche",
+    "imageAlt": "La colonna della Santissima Trinità del 1719 in piazza del Castello a Teplice",
     "back": "Torna in Cechia"
   },
   "nl": {
@@ -118,7 +118,7 @@ const LANGS = {
     "story": "De geschiedenis van Teplice is verbonden met het warme water dat diep uit de aarde omhoogkomt. De mineraalbronnen gaven de plaats haar naam en trokken eeuwenlang bezoekers aan. Keltische en Romeinse munten die in een van de bronnen zijn gevonden, herinneren aan de lange menselijke geschiedenis van dit landschap. Een belangrijk keerpunt kwam in de tweede helft van de twaalfde eeuw, toen de Boheemse koningin Judith „bij de warme wateren“ een benedictinessenklooster stichtte ter ere van Johannes de Doper. Romaanse resten van het klooster maken nog altijd deel uit van het kasteelcomplex, waar tegenwoordig het Regionaal Museum is gevestigd. De religieuze stichting werd later een adellijke residentie, terwijl Teplice uitgroeide tot een beroemde kuurstad. In de achttiende en negentiende eeuw kwamen Europese vorsten, diplomaten, musici en andere bekende gasten naar de stad. Onder hen waren Ludwig van Beethoven, Johann Wolfgang Goethe, Frédéric Chopin en Franz Liszt. Het sociale leven, de promenades, parken en statige kuurgebouwen bezorgden Teplice de bijnaam Klein Parijs. De stad heeft ook een bijzondere band met de poolgeschiedenis: Julius Payer, ontdekkingsreiziger en schilder die deelnam aan Arctische expedities en bekend werd om zijn realistische ijslandschappen, werd hier geboren. Boven de stad ligt bovendien de heuvel Doubravská hora met de resten van een laatgotisch kasteel, een mooie aanleiding om het kuurcentrum te combineren met een uitstap in de omgeving.",
     "factLabel": "Wist je dat?",
     "fact": "Julius Payer (1841–1915), geboren in Teplice, was poolreiziger en schilder. Onder meer Payer Island en Payer Iceberg in Franz Jozefland zijn naar hem genoemd.",
-    "imageAlt": "Het kasteel van Teplice aan het Kasteelplein, een historische residentie met romaanse wortels",
+    "imageAlt": "De Drievuldigheidszuil uit 1719 op het Kasteelplein in Teplice",
     "back": "Terug naar Tsjechië"
   }
 }
@@ -204,7 +204,7 @@ export async function onRequestGet({ params }) {
 <main>
 <section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span>${regionIsLinkable ? '<a href="/' + lang + region.route + '">' + escapeHtml(REGION[lang]) + '</a><span aria-hidden="true">›</span>' : ''}<span aria-current="page">Teplice</span></nav>
 <div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Teplice</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="3264" height="2448" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="3934" height="5902" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 ${relatedHtml(lang)}
