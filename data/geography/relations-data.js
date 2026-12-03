@@ -1,7 +1,7 @@
 export default {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 19,
+  "source_registry_version": 20,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 66,
+  "destination_count": 67,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -10711,6 +10711,14 @@ export default {
           "distance_km": 34
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-kolin",
           "name": "Kolín",
           "route": "/places/czechia/kolin",
@@ -10741,14 +10749,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Pražský hrad",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "de": [
@@ -10775,6 +10775,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 34
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Böhmisch Leipa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
         },
         {
           "id": "cz-kolin",
@@ -10807,14 +10815,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prager Burg",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "en": [
@@ -10841,6 +10841,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 34
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
         },
         {
           "id": "cz-kolin",
@@ -10873,14 +10881,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Prague Castle",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "es": [
@@ -10907,6 +10907,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 34
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
         },
         {
           "id": "cz-kolin",
@@ -10939,14 +10947,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castillo de Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "fr": [
@@ -10973,6 +10973,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 34
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
         },
         {
           "id": "cz-kolin",
@@ -11005,14 +11013,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Château de Prague",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "it": [
@@ -11039,6 +11039,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 34
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
         },
         {
           "id": "cz-kolin",
@@ -11071,14 +11079,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Castello di Praga",
-          "route": "/places/czechia/prague/castle",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "nl": [
@@ -11105,6 +11105,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 34
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
         },
         {
           "id": "cz-kolin",
@@ -11134,14 +11142,6 @@ export default {
           "id": "cz-prague-charles-bridge",
           "name": "Karelsbrug",
           "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-prague-castle",
-          "name": "Praagse Burcht",
-          "route": "/places/czechia/prague/castle",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
@@ -22319,6 +22319,14 @@ export default {
           "distance_km": 33
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-louny",
           "name": "Louny",
           "route": "/places/czechia/louny",
@@ -22341,14 +22349,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-zatec",
-          "name": "Žatec",
-          "route": "/places/czechia/zatec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "de": [
@@ -22385,6 +22385,14 @@ export default {
           "distance_km": 33
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Böhmisch Leipa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-louny",
           "name": "Laun",
           "route": "/places/czechia/louny",
@@ -22407,14 +22415,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-zatec",
-          "name": "Saaz",
-          "route": "/places/czechia/zatec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "en": [
@@ -22451,6 +22451,14 @@ export default {
           "distance_km": 33
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-louny",
           "name": "Louny",
           "route": "/places/czechia/louny",
@@ -22473,14 +22481,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-zatec",
-          "name": "Žatec",
-          "route": "/places/czechia/zatec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "es": [
@@ -22517,6 +22517,14 @@ export default {
           "distance_km": 33
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-louny",
           "name": "Louny",
           "route": "/places/czechia/louny",
@@ -22539,14 +22547,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-zatec",
-          "name": "Žatec",
-          "route": "/places/czechia/zatec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "fr": [
@@ -22583,6 +22583,14 @@ export default {
           "distance_km": 33
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-louny",
           "name": "Louny",
           "route": "/places/czechia/louny",
@@ -22605,14 +22613,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-zatec",
-          "name": "Žatec",
-          "route": "/places/czechia/zatec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "it": [
@@ -22649,6 +22649,14 @@ export default {
           "distance_km": 33
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-louny",
           "name": "Louny",
           "route": "/places/czechia/louny",
@@ -22671,14 +22679,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-zatec",
-          "name": "Žatec",
-          "route": "/places/czechia/zatec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "nl": [
@@ -22715,6 +22715,14 @@ export default {
           "distance_km": 33
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
           "id": "cz-louny",
           "name": "Louny",
           "route": "/places/czechia/louny",
@@ -22737,14 +22745,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-zatec",
-          "name": "Žatec",
-          "route": "/places/czechia/zatec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ]
     },
@@ -29751,6 +29751,14 @@ export default {
           "distance_km": 32
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -29765,14 +29773,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 43
-        },
-        {
-          "id": "cz-zatec",
-          "name": "Žatec",
-          "route": "/places/czechia/zatec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "de": [
@@ -29817,6 +29817,14 @@ export default {
           "distance_km": 32
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Böhmisch Leipa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-most",
           "name": "Brüx",
           "route": "/places/czechia/most",
@@ -29831,14 +29839,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 43
-        },
-        {
-          "id": "cz-zatec",
-          "name": "Saaz",
-          "route": "/places/czechia/zatec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "en": [
@@ -29883,6 +29883,14 @@ export default {
           "distance_km": 32
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -29897,14 +29905,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 43
-        },
-        {
-          "id": "cz-zatec",
-          "name": "Žatec",
-          "route": "/places/czechia/zatec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "es": [
@@ -29949,6 +29949,14 @@ export default {
           "distance_km": 32
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -29963,14 +29971,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 43
-        },
-        {
-          "id": "cz-zatec",
-          "name": "Žatec",
-          "route": "/places/czechia/zatec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "fr": [
@@ -30015,6 +30015,14 @@ export default {
           "distance_km": 32
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -30029,14 +30037,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 43
-        },
-        {
-          "id": "cz-zatec",
-          "name": "Žatec",
-          "route": "/places/czechia/zatec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "it": [
@@ -30081,6 +30081,14 @@ export default {
           "distance_km": 32
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -30095,14 +30103,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 43
-        },
-        {
-          "id": "cz-zatec",
-          "name": "Žatec",
-          "route": "/places/czechia/zatec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "nl": [
@@ -30147,6 +30147,14 @@ export default {
           "distance_km": 32
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-most",
           "name": "Most",
           "route": "/places/czechia/most",
@@ -30161,14 +30169,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 43
-        },
-        {
-          "id": "cz-zatec",
-          "name": "Žatec",
-          "route": "/places/czechia/zatec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ]
     },
@@ -30181,6 +30181,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 18
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
         },
         {
           "id": "cz-litomerice",
@@ -30229,14 +30237,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "de": [
@@ -30247,6 +30247,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 18
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Böhmisch Leipa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
         },
         {
           "id": "cz-litomerice",
@@ -30295,14 +30303,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Komotau",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "en": [
@@ -30315,6 +30315,14 @@ export default {
           "distance_km": 18
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
           "id": "cz-litomerice",
           "name": "Litoměřice",
           "route": "/places/czechia/litomerice",
@@ -30361,14 +30369,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "es": [
@@ -30381,6 +30381,14 @@ export default {
           "distance_km": 18
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
           "id": "cz-litomerice",
           "name": "Litoměřice",
           "route": "/places/czechia/litomerice",
@@ -30427,14 +30435,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "fr": [
@@ -30447,6 +30447,14 @@ export default {
           "distance_km": 18
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
           "id": "cz-litomerice",
           "name": "Litoměřice",
           "route": "/places/czechia/litomerice",
@@ -30493,14 +30501,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "it": [
@@ -30513,6 +30513,14 @@ export default {
           "distance_km": 18
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
           "id": "cz-litomerice",
           "name": "Litoměřice",
           "route": "/places/czechia/litomerice",
@@ -30559,14 +30567,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "nl": [
@@ -30579,6 +30579,14 @@ export default {
           "distance_km": 18
         },
         {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
           "id": "cz-litomerice",
           "name": "Litoměřice",
           "route": "/places/czechia/litomerice",
@@ -30625,11 +30633,467 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
+        }
+      ]
+    },
+    "cz-ceska-lipa": {
+      "cs": [
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
         },
         {
-          "id": "cz-chomutov",
-          "name": "Chomutov",
-          "route": "/places/czechia/chomutov",
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-decin",
+          "name": "Tetschen",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Leitmeritz",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Melnik",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplitz",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-louny",
+          "name": "Laun",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 25
+        },
+        {
+          "id": "cz-litomerice",
+          "name": "Litoměřice",
+          "route": "/places/czechia/litomerice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-usti-nad-labem",
+          "name": "Ústí nad Labem",
+          "route": "/places/czechia/usti-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 35
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-teplice",
+          "name": "Teplice",
+          "route": "/places/czechia/teplice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-louny",
+          "name": "Louny",
+          "route": "/places/czechia/louny",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
