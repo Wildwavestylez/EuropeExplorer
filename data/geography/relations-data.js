@@ -16,7 +16,10 @@ export default {
       150
     ],
     "country_boundaries_restrict_candidates": false,
-    "parent_child_or_editorial_boost": false
+    "parent_child_or_editorial_boost": false,
+    "candidate_discovery": "new_spatial_grid_cells_only",
+    "distance_calculation": "once_per_source_destination",
+    "locale_stop_condition": "eight_matches_per_locale"
   },
   "destination_count": 76,
   "relations": {
