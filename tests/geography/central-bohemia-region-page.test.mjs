@@ -119,3 +119,12 @@ test("Příbram and Benešov are separate localized Central Bohemia destination 
     assert.match(page, new RegExp(locale + ": \\{[\\s\\S]*?Benešov"));
   }
 });
+
+
+test("Central Bohemia destination cards use the compact responsive regional layout", () => {
+  assert.match(page, /\.place-grid\{display:grid;grid-template-columns:repeat\(3,minmax\(0,1fr\)\);gap:9px\}/);
+  assert.match(page, /@media\(max-width:520px\)[\s\S]*?\.place-grid\{grid-template-columns:repeat\(2,minmax\(0,1fr\)\);gap:8px\}/);
+  assert.match(page, /\.place-card\{position:relative;display:flex;align-items:center;min-height:50px/);
+  assert.match(page, /const cards = t\.cards\.map\(\(\[name, description, route\]\) =>/);
+  assert.doesNotMatch(page, /<span class="place-description">/);
+});
