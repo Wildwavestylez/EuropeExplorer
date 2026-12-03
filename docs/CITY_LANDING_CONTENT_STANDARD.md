@@ -193,7 +193,7 @@ Write a concise, engaging lead for the hero, then place the fuller destination s
 The Bruchsal text is a benchmark, not reusable boilerplate. Every destination needs its own original text. The hero lead and the longer story serve different purposes: the lead quickly establishes the destination's identity; the story below the photograph develops its history and character without repeating the lead.
 
 Editorial requirements:
-- Aim for approximately the length and depth of the Bruchsal example. A little shorter or longer is acceptable when the subject warrants it.
+- **Target length: 700–800 characters including spaces for the longer editorial story in each language.** Keep it to one compact, coherent paragraph. The Bruchsal example remains the quality and storytelling benchmark, not permission to write a long article. A modest deviation is acceptable only when the subject genuinely requires it; do not routinely exceed 800 characters.
 - Create a coherent introduction, not a sequence of disconnected facts.
 - Give the reader a sense of place and a reason to care.
 - Prefer a strong, verified story, historical connection, cultural identity, landscape, architectural character, or defining event over generic tourism language.
