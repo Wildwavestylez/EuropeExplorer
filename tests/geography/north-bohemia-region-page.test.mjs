@@ -15,7 +15,7 @@ test('Northern Bohemia is registered as a geographic travel region, not an admin
   assert.equal(region.publication_status, 'source_implemented')
   assert.equal(region.deployment_verified, false)
   assert.deepEqual(region.country_codes, ['CZ'])
-  assert.deepEqual(region.destination_ids, ['cz-chomutov', 'cz-decin', 'cz-kadan', 'cz-litomerice', 'cz-louny', 'cz-most', 'cz-usti-nad-labem', 'cz-zatec'])
+  assert.deepEqual(region.destination_ids, ['cz-ceska-lipa', 'cz-chomutov', 'cz-decin', 'cz-kadan', 'cz-litomerice', 'cz-louny', 'cz-most', 'cz-usti-nad-labem', 'cz-zatec'])
   assert.deepEqual(region.supported_languages, ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl'])
   assert.equal(region.route, '/places/czechia/north-bohemia')
   assert.deepEqual(region.map_scope.bbox, [12, 50.4, 15.4, 51.1])
@@ -43,13 +43,13 @@ test('Northern Bohemia page has seven localized variants, metadata and the regio
 })
 
 test('Northern Bohemia links only to registered implemented destination pages', () => {
-  const routes = ['/places/czechia/usti-nad-labem', '/places/czechia/chomutov', '/places/czechia/kadan', '/places/czechia/zatec', '/places/czechia/louny', '/places/czechia/decin']
+  const routes = ['/places/czechia/usti-nad-labem', '/places/czechia/chomutov', '/places/czechia/kadan', '/places/czechia/zatec', '/places/czechia/louny', '/places/czechia/decin', '/places/czechia/ceska-lipa']
   for (const route of routes) {
     assert.ok(destinations.destinations.some(item => item.route === route && item.publication_status === 'source_implemented'))
     assert.equal(page.split(route).length - 1, 7, route + ' must be linked in all seven locales')
   }
   assert.ok(region.destination_ids.every(id => destinations.destinations.some(item => item.id === id)))
-  assert.doesNotMatch(page, /href="[^"]*(liberec|litomerice|jablonec|ceska-lipa|turnov)[^"]*"/i)
+  assert.doesNotMatch(page, /href="[^"]*(liberec|jablonec|turnov)[^"]*"/i)
 })
 
 test('Czechia country hub links to the Northern Bohemia guide', () => {
