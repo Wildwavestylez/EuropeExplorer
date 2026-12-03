@@ -1,7 +1,7 @@
 export default {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 24,
+  "source_registry_version": 25,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 71,
+  "destination_count": 72,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -10719,6 +10719,14 @@ export default {
           "distance_km": 34
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
@@ -10741,14 +10749,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "de": [
@@ -10785,6 +10785,14 @@ export default {
           "distance_km": 34
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-jablonec-nad-nisou",
           "name": "Gablonz an der Neiße",
           "route": "/places/czechia/jablonec-nad-nisou",
@@ -10807,14 +10815,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "en": [
@@ -10851,6 +10851,14 @@ export default {
           "distance_km": 34
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
@@ -10873,14 +10881,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "es": [
@@ -10917,6 +10917,14 @@ export default {
           "distance_km": 34
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
@@ -10939,14 +10947,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "fr": [
@@ -10983,6 +10983,14 @@ export default {
           "distance_km": 34
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
@@ -11005,14 +11013,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "it": [
@@ -11049,6 +11049,14 @@ export default {
           "distance_km": 34
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
@@ -11071,14 +11079,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ],
       "nl": [
@@ -11115,6 +11115,14 @@ export default {
           "distance_km": 34
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
@@ -11137,14 +11145,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 48
         }
       ]
     },
@@ -31127,6 +31127,14 @@ export default {
           "distance_km": 21
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31157,14 +31165,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "de": [
@@ -31191,6 +31191,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
         },
         {
           "id": "cz-ceska-lipa",
@@ -31223,14 +31231,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "en": [
@@ -31259,6 +31259,14 @@ export default {
           "distance_km": 21
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31289,14 +31297,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "es": [
@@ -31325,6 +31325,14 @@ export default {
           "distance_km": 21
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31355,14 +31363,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "fr": [
@@ -31391,6 +31391,14 @@ export default {
           "distance_km": 21
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31421,14 +31429,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "it": [
@@ -31457,6 +31457,14 @@ export default {
           "distance_km": 21
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31487,14 +31495,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "nl": [
@@ -31523,6 +31523,14 @@ export default {
           "distance_km": 21
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31553,14 +31561,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ]
     },
@@ -31591,6 +31591,14 @@ export default {
           "distance_km": 38
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31621,14 +31629,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 76
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "de": [
@@ -31655,6 +31655,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 38
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
         },
         {
           "id": "cz-ceska-lipa",
@@ -31687,14 +31695,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 76
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "en": [
@@ -31723,6 +31723,14 @@ export default {
           "distance_km": 38
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31753,14 +31761,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 76
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "es": [
@@ -31789,6 +31789,14 @@ export default {
           "distance_km": 38
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31819,14 +31827,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 76
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "fr": [
@@ -31855,6 +31855,14 @@ export default {
           "distance_km": 38
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31885,14 +31893,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 76
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "it": [
@@ -31921,6 +31921,14 @@ export default {
           "distance_km": 38
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31951,14 +31959,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 76
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "nl": [
@@ -31987,6 +31987,14 @@ export default {
           "distance_km": 38
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -32017,14 +32025,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 76
-        },
-        {
-          "id": "cz-usti-nad-labem",
-          "name": "Ústí nad Labem",
-          "route": "/places/czechia/usti-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ]
     },
@@ -32045,6 +32045,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 15
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
         },
         {
           "id": "cz-frydlant",
@@ -32085,14 +32093,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "de": [
@@ -32111,6 +32111,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 15
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
         },
         {
           "id": "cz-frydlant",
@@ -32151,14 +32159,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Podiebrad",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "en": [
@@ -32179,6 +32179,14 @@ export default {
           "distance_km": 15
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
@@ -32217,14 +32225,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "es": [
@@ -32245,6 +32245,14 @@ export default {
           "distance_km": 15
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
@@ -32283,14 +32291,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "fr": [
@@ -32311,6 +32311,14 @@ export default {
           "distance_km": 15
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
@@ -32349,14 +32357,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "it": [
@@ -32377,6 +32377,14 @@ export default {
           "distance_km": 15
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
@@ -32415,14 +32423,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "nl": [
@@ -32443,6 +32443,14 @@ export default {
           "distance_km": 15
         },
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
@@ -32481,19 +32489,19 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ]
     },
     "cz-turnov": {
       "cs": [
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 13
+        },
         {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
@@ -32549,17 +32557,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
         }
       ],
       "de": [
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 13
+        },
         {
           "id": "cz-jablonec-nad-nisou",
           "name": "Gablonz an der Neiße",
@@ -32615,18 +32623,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Melnik",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
         }
       ],
       "en": [
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 13
+        },
+        {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
@@ -32681,18 +32689,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
         }
       ],
       "es": [
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 13
+        },
+        {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
@@ -32747,18 +32755,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
         }
       ],
       "fr": [
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 13
+        },
+        {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
@@ -32813,18 +32821,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
         }
       ],
       "it": [
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 13
+        },
+        {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
@@ -32879,18 +32887,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
         }
       ],
       "nl": [
         {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 13
+        },
+        {
           "id": "cz-jablonec-nad-nisou",
           "name": "Jablonec nad Nisou",
           "route": "/places/czechia/jablonec-nad-nisou",
@@ -32945,14 +32953,470 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
+        }
+      ]
+    },
+    "cz-semily": {
+      "cs": [
         {
-          "id": "cz-melnik",
-          "name": "Mělník",
-          "route": "/places/czechia/melnik",
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 55
+          "distance_km": 13
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-turnov",
+          "name": "Turnau",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 13
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Gablonz an der Neiße",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Reichenberg",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Friedland",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Podiebrad",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Böhmisch Leipa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 13
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 13
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 13
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 13
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 13
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 57
         }
       ]
     }
