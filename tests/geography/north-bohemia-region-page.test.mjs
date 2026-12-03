@@ -15,7 +15,7 @@ test('Northern Bohemia is registered as a geographic travel region, not an admin
   assert.equal(region.publication_status, 'source_implemented')
   assert.equal(region.deployment_verified, false)
   assert.deepEqual(region.country_codes, ['CZ'])
-  assert.deepEqual(region.destination_ids, ['cz-ceska-lipa', 'cz-chomutov', 'cz-decin', 'cz-frydlant', 'cz-jablonec-nad-nisou', 'cz-kadan', 'cz-liberec', 'cz-litomerice', 'cz-louny', 'cz-most', 'cz-rumburk', 'cz-semily', 'cz-turnov', 'cz-usti-nad-labem', 'cz-zatec'])
+  assert.deepEqual(region.destination_ids, ['cz-ceska-lipa', 'cz-chomutov', 'cz-decin', 'cz-frydlant', 'cz-jablonec-nad-nisou', 'cz-kadan', 'cz-liberec', 'cz-litomerice', 'cz-louny', 'cz-most', 'cz-semily', 'cz-turnov', 'cz-usti-nad-labem', 'cz-zatec', 'cz-rumburk'])
   assert.deepEqual(region.supported_languages, ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl'])
   assert.equal(region.route, '/places/czechia/north-bohemia')
   assert.deepEqual(region.map_scope.bbox, [12, 50.4, 15.4, 51.1])
