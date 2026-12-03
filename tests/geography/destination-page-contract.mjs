@@ -28,6 +28,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'marianske-lazne.js', slug: '/places/czechia/marianske-lazne', name: 'Mariánské Lázně', lat: '49.9773', lon: '12.7065' },
   { file: 'domazlice.js', slug: '/places/czechia/domazlice', name: 'Domažlice', lat: '49.4405', lon: '12.9298' },
   { file: 'ceske-budejovice.js', slug: '/places/czechia/ceske-budejovice', name: 'České Budějovice', lat: '48.97456', lon: '14.47428' },
+  { file: 'trebic.js', slug: '/places/czechia/trebic', name: 'Třebíč', lat: '49.2149', lon: '15.8817' },
   { file: 'cesky-krumlov.js', slug: '/places/czechia/cesky-krumlov', name: 'Český Krumlov', lat: '48.8106', lon: '14.3150' },
   { file: 'hluboka-nad-vltavou.js', slug: '/places/czechia/hluboka-nad-vltavou', name: 'Zámek Hluboká nad Vltavou', lat: '49.050848', lon: '14.4390453' },
   { file: 'tabor.js', slug: '/places/czechia/tabor', name: 'Tábor', lat: '49.4141', lon: '14.6587' },
