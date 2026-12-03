@@ -6,7 +6,7 @@ const CENTER = { lat: '50.53348', lon: '14.13181', zoom: '16' }
 const REPRESENTATIVE = { lat: 50.53348, lon: 14.13181 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/4/48/Litom%C4%9B%C5%99ice_Sv_%C5%A0t%C4%9Bp%C3%A1n.jpg',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/f/fb/Litom%C4%9B%C5%99ice_Sv_%C5%A0t%C4%9Bp%C3%A1n.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Litom%C4%9B%C5%99ice_Sv_%C5%A0t%C4%9Bp%C3%A1n.jpg',
   author: 'Karelj',
   license: 'Public domain',
