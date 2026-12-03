@@ -1,5 +1,5 @@
 {
-  "registry_version": 22,
+  "registry_version": 23,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -2650,6 +2650,49 @@
         "Frýdlant u Liberce"
       ],
       "editorial_notes": "Historické město pod hradem a renesančním zámkem na čedičové skále nad Smědou; panství Bibrštejnů, Redernů a Albrechta z Valdštejna (Terra Felix), nejstarší hradní muzeum ve střední Evropě zpřístupněné roku 1801. Reprezentativní bod je na náměstí T. G. Masaryka.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-jablonec-nad-nisou",
+      "name": "Jablonec nad Nisou",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/jablonec-nad-nisou",
+      "source_file": "functions/[lang]/places/czechia/jablonec-nad-nisou.js",
+      "coordinates": {
+        "lat": 50.72405,
+        "lon": 15.17045
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jablonec nad Nisou",
+        "de": "Gablonz an der Neiße",
+        "en": "Jablonec nad Nisou",
+        "es": "Jablonec nad Nisou",
+        "fr": "Jablonec nad Nisou",
+        "it": "Jablonec nad Nisou",
+        "nl": "Jablonec nad Nisou"
+      },
+      "aliases": [
+        "Gablonz",
+        "Gablonz an der Neiße",
+        "Jablonec"
+      ],
+      "editorial_notes": "Historické severočeské centrum sklářství a bižuterie s mezinárodním exportem; Nová radnice na Mírovém náměstí, Státní muzeum skla a bižuterie a přehrada Mšeno (Jablonecké moře). Reprezentativní bod je u Nové radnice na Mírovém náměstí.",
       "created_from": "new_city_landing_page"
     }
   ]
