@@ -24,7 +24,8 @@ const TYPE = {
 }
 const CURRENT = {
   'cz-prague-castle': { names: { cs: 'Pražský hrad', de: 'Prager Burg', en: 'Prague Castle', es: 'Castillo de Praga', fr: 'Château de Prague', it: 'Castello di Praga', nl: 'Praagse Burcht' }, slug: '/castle' },
-  'cz-prague-wenceslas-square': { names: { cs: 'Václavské náměstí', de: 'Wenzelsplatz', en: 'Wenceslas Square', es: 'Plaza de Wenceslao', fr: 'Place Venceslas', it: 'Piazza San Venceslao', nl: 'Wenceslausplein' }, slug: '/wenceslas-square' }
+  'cz-prague-wenceslas-square': { names: { cs: 'Václavské náměstí', de: 'Wenzelsplatz', en: 'Wenceslas Square', es: 'Plaza de Wenceslao', fr: 'Place Venceslas', it: 'Piazza San Venceslao', nl: 'Wenceslausplein' }, slug: '/wenceslas-square' },
+  'cz-prague-charles-bridge': { names: { cs: 'Karlův most', de: 'Karlsbrücke', en: 'Charles Bridge', es: 'Puente de Carlos', fr: 'Pont Charles', it: 'Ponte Carlo', nl: 'Karelsbrug' }, slug: '/charles-bridge' }
 }
 function esc(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
