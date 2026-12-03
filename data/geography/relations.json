@@ -7,6 +7,14 @@
     "max_links_per_page": 8,
     "distance_method": "haversine",
     "maximum_radius_km": null,
+    "progressive_search": true,
+    "initial_search_radii_km": [
+      30,
+      50,
+      70,
+      100,
+      150
+    ],
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
