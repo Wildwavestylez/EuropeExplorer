@@ -18,8 +18,8 @@ const LANGS = {
     cta: 'Prozkoumat Východní Čechy na mapě',
     areasHeading: 'Oblasti, které stojí za objevování',
     intro: 'Východní Čechy se mění od horských hřebenů na severu přes skalní města a říční údolí až po historická města a klidnou krajinu na jihu.',
-    regionsHeading: 'Dva kraje, jeden východočeský region',
-    regionsIntro: 'Vyberte si správní kraj a pokračujte k jeho městům, památkám i přírodním zajímavostem. Samostatné krajské průvodce připravujeme jako další krok.',
+    regionsHeading: 'Okresní města Východních Čech',
+    regionsIntro: 'Východní Čechy budeme postupně představovat prostřednictvím jejich okresních měst. Další městské průvodce budou přibývat postupně.',
     back: 'Zpět na Českou republiku', soon: 'Krajský průvodce připravujeme'
   },
   de: {
@@ -32,8 +32,8 @@ const LANGS = {
     cta: 'Ostböhmen auf der Karte entdecken',
     areasHeading: 'Landschaften und Gebiete zum Entdecken',
     intro: 'Ostböhmen reicht von den nördlichen Gebirgskämmen über Felsenstädte und Flusstäler bis zu historischen Städten und ruhigen Landschaften im Süden.',
-    regionsHeading: 'Zwei Verwaltungsregionen, eine ostböhmische Region',
-    regionsIntro: 'Wählen Sie eine Verwaltungsregion und entdecken Sie ihre Städte, Sehenswürdigkeiten und Naturlandschaften. Die eigenen Regionalführer werden als nächster Schritt vorbereitet.',
+    regionsHeading: 'Die Kreisstädte Ostböhmens',
+    regionsIntro: 'Ostböhmen wird nach und nach anhand seiner Kreisstädte vorgestellt. Weitere Stadtführer kommen schrittweise hinzu.',
     back: 'Zurück zu Tschechien', soon: 'Regionalführer in Vorbereitung'
   },
   en: {
@@ -46,8 +46,8 @@ const LANGS = {
     cta: 'Explore East Bohemia on the map',
     areasHeading: 'Landscapes and areas to discover',
     intro: 'East Bohemia shifts from northern mountain ridges to sandstone rock formations and river valleys, then to historic towns and quieter southern landscapes.',
-    regionsHeading: 'Two administrative regions, one East Bohemian area',
-    regionsIntro: 'Choose an administrative region to continue to its towns, heritage sites and natural highlights. Dedicated regional guides are the next step in the project.',
+    regionsHeading: 'The district towns of East Bohemia',
+    regionsIntro: 'East Bohemia will be introduced gradually through its district towns. More city guides will be added over time.',
     back: 'Back to Czechia', soon: 'Regional guide in preparation'
   },
   es: {
@@ -60,8 +60,8 @@ const LANGS = {
     cta: 'Explorar Bohemia Oriental en el mapa',
     areasHeading: 'Paisajes y zonas por descubrir',
     intro: 'Bohemia Oriental pasa de las montañas del norte a los paisajes rocosos y valles fluviales, y después a ciudades históricas y zonas rurales más tranquilas.',
-    regionsHeading: 'Dos regiones administrativas, una Bohemia Oriental',
-    regionsIntro: 'Elige una región administrativa para descubrir sus ciudades, monumentos y espacios naturales. Las guías regionales propias serán el siguiente paso.',
+    regionsHeading: 'Las ciudades distritales de Bohemia Oriental',
+    regionsIntro: 'Bohemia Oriental se presentará gradualmente a través de sus ciudades distritales. Se añadirán más guías urbanas poco a poco.',
     back: 'Volver a Chequia', soon: 'Guía regional en preparación'
   },
   fr: {
@@ -74,8 +74,8 @@ const LANGS = {
     cta: 'Explorer la Bohême orientale sur la carte',
     areasHeading: 'Paysages et territoires à découvrir',
     intro: 'La Bohême orientale s’étend des crêtes montagneuses du nord aux formations de grès et aux vallées fluviales, puis aux villes historiques et aux campagnes du sud.',
-    regionsHeading: 'Deux régions administratives, une Bohême orientale',
-    regionsIntro: 'Choisissez une région administrative pour découvrir ses villes, son patrimoine et ses sites naturels. Les guides consacrés à chaque région seront la prochaine étape.',
+    regionsHeading: 'Les villes chefs-lieux de district de Bohême orientale',
+    regionsIntro: 'La Bohême orientale sera présentée progressivement à travers ses villes chefs-lieux de district. D’autres guides urbains suivront.',
     back: 'Retour en Tchéquie', soon: 'Guide régional en préparation'
   },
   it: {
@@ -88,8 +88,8 @@ const LANGS = {
     cta: 'Esplora la Boemia orientale sulla mappa',
     areasHeading: 'Paesaggi e territori da scoprire',
     intro: 'La Boemia orientale passa dalle creste montuose del nord ai paesaggi di arenaria e alle valli fluviali, fino alle città storiche e alle campagne più tranquille del sud.',
-    regionsHeading: 'Due regioni amministrative, una Boemia orientale',
-    regionsIntro: 'Scegli una regione amministrativa per proseguire verso le sue città, i monumenti e gli ambienti naturali. Le guide dedicate a ciascuna regione saranno il prossimo passo.',
+    regionsHeading: 'Le città capoluogo dei distretti della Boemia orientale',
+    regionsIntro: 'La Boemia orientale sarà presentata gradualmente attraverso le città capoluogo dei suoi distretti. Altre guide cittadine seguiranno.',
     back: 'Torna alla Cechia', soon: 'Guida regionale in preparazione'
   },
   nl: {
@@ -102,8 +102,8 @@ const LANGS = {
     cta: 'Ontdek Oost-Bohemen op de kaart',
     areasHeading: 'Landschappen en gebieden om te ontdekken',
     intro: 'Oost-Bohemen loopt van noordelijke bergruggen via rotslandschappen en rivierdalen naar historische steden en rustigere landschappen in het zuiden.',
-    regionsHeading: 'Twee bestuurlijke regio’s, één Oost-Bohemen',
-    regionsIntro: 'Kies een bestuurlijke regio en ontdek de steden, monumenten en natuurgebieden. De afzonderlijke regiogidsen vormen de volgende stap.',
+    regionsHeading: 'De districtssteden van Oost-Bohemen',
+    regionsIntro: 'Oost-Bohemen wordt stap voor stap voorgesteld aan de hand van de districtssteden. Meer stadsgidsen volgen geleidelijk.',
     back: 'Terug naar Tsjechië', soon: 'Regiogids in voorbereiding'
   }
 }
@@ -181,14 +181,14 @@ const AREAS = {
   ]
 }
 
-const ADMIN_REGIONS = {
-  cs: [['Královéhradecký kraj', 'cz-kralovehradecky-kraj'], ['Pardubický kraj', 'cz-pardubicky-kraj']],
-  de: [['Region Königgrätz', 'cz-kralovehradecky-kraj'], ['Region Pardubitz', 'cz-pardubicky-kraj']],
-  en: [['Hradec Králové Region', 'cz-kralovehradecky-kraj'], ['Pardubice Region', 'cz-pardubicky-kraj']],
-  es: [['Región de Hradec Králové', 'cz-kralovehradecky-kraj'], ['Región de Pardubice', 'cz-pardubicky-kraj']],
-  fr: [['Région de Hradec Králové', 'cz-kralovehradecky-kraj'], ['Région de Pardubice', 'cz-pardubicky-kraj']],
-  it: [['Regione di Hradec Králové', 'cz-kralovehradecky-kraj'], ['Regione di Pardubice', 'cz-pardubicky-kraj']],
-  nl: [['Regio Hradec Králové', 'cz-kralovehradecky-kraj'], ['Regio Pardubice', 'cz-pardubicky-kraj']]
+const DISTRICT_TOWNS = {
+  cs: [['Hradec Králové', 'hradec-kralove'], ['Jičín', null], ['Náchod', null], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]],
+  de: [['Königgrätz', 'hradec-kralove'], ['Jitschin', null], ['Nachod', null], ['Reichenau an der Knieschna', null], ['Trautenau', null], ['Chrudim', null], ['Pardubitz', null], ['Zwittau', null], ['Wildenschwert', null]],
+  en: [['Hradec Králové', 'hradec-kralove'], ['Jičín', null], ['Náchod', null], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]],
+  es: [['Hradec Králové', 'hradec-kralove'], ['Jičín', null], ['Náchod', null], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]],
+  fr: [['Hradec Králové', 'hradec-kralove'], ['Jičín', null], ['Náchod', null], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]],
+  it: [['Hradec Králové', 'hradec-kralove'], ['Jičín', null], ['Náchod', null], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]],
+  nl: [['Hradec Králové', 'hradec-kralove'], ['Jičín', null], ['Náchod', null], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]]
 }
 
 function escapeHtml(value = '') {
@@ -221,7 +221,7 @@ export async function onRequestGet({ params }) {
     ]}
   ]
   const areas = AREAS[lang].map(([name, description]) => '<article class="area-card"><h3>' + escapeHtml(name) + '</h3><p>' + escapeHtml(description) + '</p></article>').join('')
-  const adminRegions = ADMIN_REGIONS[lang].map(([name]) => '<article class="region-card is-planned"><h3>' + escapeHtml(name) + '</h3><span>' + escapeHtml(t.soon) + '</span></article>').join('')
+  const districtTowns = DISTRICT_TOWNS[lang].map(([name, slug]) => '<article class="town-card">' + (slug ? '<a href="/' + lang + '/places/czechia/' + slug + '">' + escapeHtml(name) + '</a>' : '<span>' + escapeHtml(name) + '</span>') + '</article>').join('')
 
   const css = [
     "@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap')",
@@ -229,9 +229,9 @@ export async function onRequestGet({ params }) {
     ".topbar{min-height:76px;padding:12px clamp(22px,5.5vw,90px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263647;gap:18px}.brand{display:flex;align-items:center;gap:11px;color:#f4f1e9;text-decoration:none;font:800 13px Manrope,sans-serif;letter-spacing:2px;white-space:nowrap}.mark{width:34px;height:34px;border:1px solid #496071;border-radius:50%;display:grid;place-items:center;color:#f2a65a;font-size:19px}.brand-light{font-weight:500;color:#9aabb7;margin-left:4px}.languages{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}.languages a{padding:7px 8px;color:#81919d;text-decoration:none;font:10px 'DM Mono',monospace;border-radius:4px}.languages a:hover,.languages a.active{color:#f2a65a;background:#263647}",
     ".hero{position:relative;overflow:hidden;min-height:500px;padding:clamp(54px,8vw,100px) clamp(24px,10vw,160px);display:flex;align-items:center;background:radial-gradient(ellipse at 78% 45%,#1e3548 0,transparent 42%),linear-gradient(115deg,#142334,#172b3e 65%,#101c2b)}.copy{max-width:850px;position:relative;z-index:2}.eyebrow,.kicker,.visual-label{font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}.eyebrow{display:flex;align-items:center;gap:10px;color:#f2a65a}.eyebrow:before{content:'';width:25px;height:1px;background:#f2a65a}.kicker{margin-top:27px;color:#9aabb7}.hero h1{font:600 clamp(42px,6vw,76px)/1.05 Manrope,sans-serif;letter-spacing:-3px;color:#f4f1e9;margin:17px 0 20px}.hook{max-width:790px;color:#c3cdd3;font-size:clamp(16px,1.7vw,19px);line-height:1.8;margin:0}.map-support{max-width:790px;color:#9eafb9;font-size:14px;line-height:1.7;margin:18px 0 0}.hero-action{margin-top:28px}.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 22px;background:#f2a65a;color:#172536;text-decoration:none;font:700 13px Manrope,sans-serif;border-radius:3px;min-width:250px;min-height:52px;transition:background .15s,transform .15s}.cta:hover{background:#ffc17d;transform:translateY(-2px)}.cta:focus-visible{outline:2px solid #f2a65a;outline-offset:4px}.cta span{font-size:19px}",
     ".art{position:absolute;right:7%;top:50%;transform:translateY(-50%);width:min(31vw,390px);height:300px;opacity:.92}.orb{position:absolute;inset:32px 50px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#42647a,#203b50 58%,#172a3b);box-shadow:inset -20px -12px 35px #0b1724,0 0 65px #294b6144}.grid-lines{position:absolute;inset:0;border-radius:50%;background:repeating-linear-gradient(0deg,transparent 0 27px,#b1c1c51c 28px 29px),repeating-linear-gradient(90deg,transparent 0 27px,#b1c1c51c 28px 29px);transform:rotate(-18deg)}.orbit{position:absolute;left:14px;top:93px;width:360px;height:130px;border:1px solid #e3a35c66;border-radius:50%;transform:rotate(-28deg)}.orbit.two{transform:rotate(34deg);border-color:#8fa9b744}.pin{position:absolute;width:9px;height:9px;border-radius:50%;background:#f2a65a;box-shadow:0 0 0 7px #f2a65a25}.pin.one{top:83px;left:166px}.pin.two{top:153px;left:243px}.pin.three{top:194px;left:112px}.visual-label{position:absolute;color:#d2a36f;font:9px 'DM Mono',monospace;letter-spacing:1px}.visual-label.a{right:0;top:15px}.visual-label.b{left:0;bottom:13px}",
-    ".content{padding:48px clamp(24px,10vw,160px) 74px}.section-heading{font:600 clamp(22px,3vw,31px) Manrope,sans-serif;letter-spacing:-.7px;color:#f0eee8;margin:0 0 13px}.section-intro{font-size:15px;line-height:1.8;color:#aab7c0;margin:0 0 26px;max-width:850px}.area-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.area-card{padding:18px 17px;border:1px solid #2b4052;border-radius:4px;background:linear-gradient(145deg,#172b3e,#142437);min-height:140px}.area-card h3{font:600 14px/1.4 Manrope,sans-serif;color:#f0eee8;margin:0 0 9px}.area-card p{font-size:13px;line-height:1.65;color:#aab7c0;margin:0}.regions{padding-top:48px}.region-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:900px}.region-card{padding:22px;border:1px solid #795c3e;border-radius:4px;background:linear-gradient(110deg,#1a2c3d,#172638);min-height:116px}.region-card h3{font:600 17px/1.4 Manrope,sans-serif;color:#f0eee8;margin:0 0 12px}.region-card span{font:10px 'DM Mono',monospace;letter-spacing:.7px;text-transform:uppercase;color:#d2a36f}.foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d;font:10px 'DM Mono',monospace;letter-spacing:.7px;text-transform:uppercase}.foot a{color:#c4d0d7;text-decoration:none}.foot a:hover{color:#f2a65a}",
+    ".content{padding:48px clamp(24px,10vw,160px) 74px}.section-heading{font:600 clamp(22px,3vw,31px) Manrope,sans-serif;letter-spacing:-.7px;color:#f0eee8;margin:0 0 13px}.section-intro{font-size:15px;line-height:1.8;color:#aab7c0;margin:0 0 26px;max-width:850px}.area-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.area-card{padding:18px 17px;border:1px solid #2b4052;border-radius:4px;background:linear-gradient(145deg,#172b3e,#142437);min-height:140px}.area-card h3{font:600 14px/1.4 Manrope,sans-serif;color:#f0eee8;margin:0 0 9px}.area-card p{font-size:13px;line-height:1.65;color:#aab7c0;margin:0}.regions{padding-top:48px}.town-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:1050px}.town-card{padding:18px 20px;border:1px solid #2b4052;border-radius:4px;background:linear-gradient(110deg,#1a2c3d,#172638);min-height:66px;display:flex;align-items:center}.town-card a,.town-card span{font:600 15px Manrope,sans-serif;color:#f0eee8;text-decoration:none}.town-card a:hover{color:#f2a65a}.town-card a:focus-visible{outline:2px solid #f2a65a;outline-offset:4px}.foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d;font:10px 'DM Mono',monospace;letter-spacing:.7px;text-transform:uppercase}.foot a{color:#c4d0d7;text-decoration:none}.foot a:hover{color:#f2a65a}",
     "@media(max-width:1050px){.area-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.art{right:-55px;opacity:.26}}",
-    "@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.languages{justify-content:flex-start}.hero{padding:62px 23px 54px;min-height:0}.hero h1{letter-spacing:-1.8px}.hook{font-size:16px;line-height:1.68}.art{right:-155px;top:52%;opacity:.18}.cta{width:100%;min-width:0}.content{padding:38px 23px 52px}.area-grid{grid-template-columns:1fr;gap:8px}.area-card{min-height:0;padding:15px}.regions{padding-top:36px}.region-grid{grid-template-columns:1fr}.foot{align-items:flex-start;flex-direction:column}}"
+    "@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.languages{justify-content:flex-start}.hero{padding:62px 23px 54px;min-height:0}.hero h1{letter-spacing:-1.8px}.hook{font-size:16px;line-height:1.68}.art{right:-155px;top:52%;opacity:.18}.cta{width:100%;min-width:0}.content{padding:38px 23px 52px}.area-grid{grid-template-columns:1fr;gap:8px}.area-card{min-height:0;padding:15px}.regions{padding-top:36px}.town-grid{grid-template-columns:1fr}.foot{align-items:flex-start;flex-direction:column}}"
   ].join('')
 
   const html = `<!doctype html>
@@ -250,7 +250,7 @@ export async function onRequestGet({ params }) {
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
 <main><section class="hero"><div class="copy"><nav class="eyebrow" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(t.country)}</a><span aria-hidden="true">›</span><span aria-current="page">${escapeHtml(NAME)}</span></nav><div class="kicker">${escapeHtml(t.kicker)}</div><h1>${escapeHtml(NAME)}</h1><p class="hook">${escapeHtml(t.hook)}</p><p class="map-support">${escapeHtml(t.support)}</p><div class="hero-action"><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div></div><div class="art" aria-hidden="true"><div class="orb"><div class="grid-lines"></div><i class="pin one"></i><i class="pin two"></i><i class="pin three"></i></div><div class="orbit"></div><div class="orbit two"></div><span class="visual-label a">${escapeHtml(t.tag)}</span><span class="visual-label b">50.32° N · 15.75° E</span></div></section>
 <section class="content" aria-labelledby="areas-heading"><h2 class="section-heading" id="areas-heading">${escapeHtml(t.areasHeading)}</h2><p class="section-intro">${escapeHtml(t.intro)}</p><div class="area-grid">${areas}</div>
-<div class="regions" aria-labelledby="regions-heading"><h2 class="section-heading" id="regions-heading">${escapeHtml(t.regionsHeading)}</h2><p class="section-intro">${escapeHtml(t.regionsIntro)}</p><div class="region-grid">${adminRegions}</div></div></section></main>
+<div class="regions" aria-labelledby="regions-heading"><h2 class="section-heading" id="regions-heading">${escapeHtml(t.regionsHeading)}</h2><p class="section-intro">${escapeHtml(t.regionsIntro)}</p><div class="town-grid">${districtTowns}</div></div></section></main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`
   return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300, s-maxage=1800', 'x-content-type-options': 'nosniff' } })
