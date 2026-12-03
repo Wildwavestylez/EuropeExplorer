@@ -1,7 +1,7 @@
 export default {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 9,
+  "source_registry_version": 10,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 56,
+  "destination_count": 57,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -1407,6 +1407,14 @@ export default {
     "cz-cheb": {
       "cs": [
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -1461,17 +1469,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-rokycany",
-          "name": "Rokycany",
-          "route": "/places/czechia/rokycany",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 95
         }
       ],
       "de": [
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
         {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
@@ -1527,18 +1535,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-rokycany",
-          "name": "Rokycany",
-          "route": "/places/czechia/rokycany",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 95
         }
       ],
       "en": [
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -1593,18 +1601,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-rokycany",
-          "name": "Rokycany",
-          "route": "/places/czechia/rokycany",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 95
         }
       ],
       "es": [
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -1659,18 +1667,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-rokycany",
-          "name": "Rokycany",
-          "route": "/places/czechia/rokycany",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 95
         }
       ],
       "fr": [
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -1725,18 +1733,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-rokycany",
-          "name": "Rokycany",
-          "route": "/places/czechia/rokycany",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 95
         }
       ],
       "it": [
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -1791,18 +1799,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-rokycany",
-          "name": "Rokycany",
-          "route": "/places/czechia/rokycany",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 95
         }
       ],
       "nl": [
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -1857,14 +1865,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 89
-        },
-        {
-          "id": "cz-rokycany",
-          "name": "Rokycany",
-          "route": "/places/czechia/rokycany",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 95
         }
       ]
     },
@@ -2799,6 +2799,14 @@ export default {
     "cz-karlovy-vary": {
       "cs": [
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -2853,17 +2861,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-prestice",
-          "name": "Přeštice",
-          "route": "/places/czechia/prestice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "de": [
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
         {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
@@ -2919,18 +2927,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-prestice",
-          "name": "Přeštice",
-          "route": "/places/czechia/prestice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "en": [
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -2985,18 +2993,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-prestice",
-          "name": "Přeštice",
-          "route": "/places/czechia/prestice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "es": [
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -3051,18 +3059,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-prestice",
-          "name": "Přeštice",
-          "route": "/places/czechia/prestice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "fr": [
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -3117,18 +3125,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-prestice",
-          "name": "Přeštice",
-          "route": "/places/czechia/prestice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "it": [
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -3183,18 +3191,18 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-prestice",
-          "name": "Přeštice",
-          "route": "/places/czechia/prestice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ],
       "nl": [
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -3249,14 +3257,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-prestice",
-          "name": "Přeštice",
-          "route": "/places/czechia/prestice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 79
         }
       ]
     },
@@ -4199,6 +4199,14 @@ export default {
           "distance_km": 21
         },
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -4245,14 +4253,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-rokycany",
-          "name": "Rokycany",
-          "route": "/places/czechia/rokycany",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "de": [
@@ -4263,6 +4263,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
         },
         {
           "id": "cz-cheb",
@@ -4311,14 +4319,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-rokycany",
-          "name": "Rokycany",
-          "route": "/places/czechia/rokycany",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "en": [
@@ -4331,6 +4331,14 @@ export default {
           "distance_km": 21
         },
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -4377,14 +4385,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-rokycany",
-          "name": "Rokycany",
-          "route": "/places/czechia/rokycany",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "es": [
@@ -4397,6 +4397,14 @@ export default {
           "distance_km": 21
         },
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -4443,14 +4451,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-rokycany",
-          "name": "Rokycany",
-          "route": "/places/czechia/rokycany",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "fr": [
@@ -4463,6 +4463,14 @@ export default {
           "distance_km": 21
         },
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -4509,14 +4517,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-rokycany",
-          "name": "Rokycany",
-          "route": "/places/czechia/rokycany",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "it": [
@@ -4529,6 +4529,14 @@ export default {
           "distance_km": 21
         },
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -4575,14 +4583,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-rokycany",
-          "name": "Rokycany",
-          "route": "/places/czechia/rokycany",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ],
       "nl": [
@@ -4595,6 +4595,14 @@ export default {
           "distance_km": 21
         },
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-cheb",
           "name": "Cheb",
           "route": "/places/czechia/cheb",
@@ -4641,14 +4649,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-rokycany",
-          "name": "Rokycany",
-          "route": "/places/czechia/rokycany",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 69
         }
       ]
     },
@@ -25551,6 +25551,14 @@ export default {
           "distance_km": 37
         },
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
@@ -25589,14 +25597,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 56
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "de": [
@@ -25615,6 +25615,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 37
+        },
+        {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
         },
         {
           "id": "cz-domazlice",
@@ -25655,14 +25663,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 56
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klattau",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "en": [
@@ -25683,6 +25683,14 @@ export default {
           "distance_km": 37
         },
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
@@ -25721,14 +25729,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 56
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "es": [
@@ -25749,6 +25749,14 @@ export default {
           "distance_km": 37
         },
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
@@ -25787,14 +25795,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 56
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "fr": [
@@ -25815,6 +25815,14 @@ export default {
           "distance_km": 37
         },
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
@@ -25853,14 +25861,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 56
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "it": [
@@ -25881,6 +25881,14 @@ export default {
           "distance_km": 37
         },
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
@@ -25919,14 +25927,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 56
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 65
         }
       ],
       "nl": [
@@ -25947,6 +25947,14 @@ export default {
           "distance_km": 37
         },
         {
+          "id": "cz-sokolov",
+          "name": "Sokolov",
+          "route": "/places/czechia/sokolov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
@@ -25985,14 +25993,470 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 56
-        },
+        }
+      ]
+    },
+    "cz-sokolov": {
+      "cs": [
         {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 65
+          "distance_km": 18
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-tachov",
+          "name": "Tachov",
+          "route": "/places/czechia/tachov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-tachov",
+          "name": "Tachau",
+          "route": "/places/czechia/tachov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-tachov",
+          "name": "Tachov",
+          "route": "/places/czechia/tachov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-tachov",
+          "name": "Tachov",
+          "route": "/places/czechia/tachov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-tachov",
+          "name": "Tachov",
+          "route": "/places/czechia/tachov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-tachov",
+          "name": "Tachov",
+          "route": "/places/czechia/tachov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-karlovy-vary",
+          "name": "Karlovy Vary",
+          "route": "/places/czechia/karlovy-vary",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-cheb",
+          "name": "Cheb",
+          "route": "/places/czechia/cheb",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 22
+        },
+        {
+          "id": "cz-marianske-lazne",
+          "name": "Mariánské Lázně",
+          "route": "/places/czechia/marianske-lazne",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-tachov",
+          "name": "Tachov",
+          "route": "/places/czechia/tachov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 60
+        },
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 71
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 84
         }
       ]
     }
