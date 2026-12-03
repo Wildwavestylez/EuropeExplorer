@@ -17,6 +17,7 @@ import parkGardenIcon from '../assets/map-icons/gold-symbols/park-garden.svg'
 import technicalHeritageIcon from '../assets/map-icons/gold-symbols/technical-heritage.svg'
 import culturalSiteIcon from '../assets/map-icons/gold-symbols/cultural-site.svg'
 import visitorAttractionIcon from '../assets/map-icons/gold-symbols/visitor-attraction.svg'
+import localCultureIcon from '../assets/map-icons/gold-symbols/local-culture.svg'
 
 // Add a country here only when its published source is ready.
 // Broad envelopes decide which country sources may intersect the viewport;
@@ -143,6 +144,7 @@ const MAP_CATEGORY_IMAGES = {
   technical_heritage: { src: technicalHeritageIcon, alt: 'Technical heritage' },
   cultural_site: { src: culturalSiteIcon, alt: 'Cultural site' },
   visitor_attraction: { src: visitorAttractionIcon, alt: 'Visitor attraction' },
+  local_culture: { src: localCultureIcon, alt: 'Local culture' },
 }
 
 const MAP_CATEGORY_ICONS = {
