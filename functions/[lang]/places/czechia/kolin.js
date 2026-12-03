@@ -3,7 +3,7 @@ import regionRegistry from '../../../../data/geography/regions.json' assert { ty
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/kolin'
 const NAME = 'Kolín'
-const CENTER = { lat: '50.0269', lon: '15.2020', zoom: '16' }
+const CENTER = { lat: '50.02663', lon: '15.20177', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = { src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Kolin_Bartolomeus.JPG/1280px-Kolin_Bartolomeus.JPG', filePage: 'https://commons.wikimedia.org/wiki/File:Kolin_Bartolomeus.JPG', author: 'Pajast', license: 'CC0 1.0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/' }
 const REGION = { cs:'Středočeský kraj', de:'Mittelböhmische Region', en:'Central Bohemian Region', es:'Región de Bohemia Central', fr:'Région de Bohême centrale', it:'Regione della Boemia centrale', nl:'Midden-Boheemse Regio' }
