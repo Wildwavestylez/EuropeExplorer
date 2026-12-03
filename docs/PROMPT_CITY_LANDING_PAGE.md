@@ -216,7 +216,7 @@ Povinný postup:
 - Každá stránka zobrazuje **přesně osm nejbližších jiných způsobilých destinací**, pokud jich v registru existuje alespoň osm. Pokud jich existuje méně, zobrazí všechny dostupné.
 - Kandidáti se hledají v celé evropské databázi bez ohledu na stát, region nebo hranice, ale **nikoliv jedním plošným prohledáním**. Použij progresivní geografické prstence 30 → 50 → 70 → 100 → 150 km, následně podle konfigurovaného růstového faktoru 1,5.
 - Každé další kolo prohledává pouze nový prstenec mezi předchozím a aktuálním poloměrem. Již prohledané oblasti a nalezené kandidáty neopakuj.
-- Jakmile je nalezeno osm způsobilých destinací, hledání okamžitě ukonči. Pokud jich ani v okruhu 1 000 km není osm, teprve potom prohledej celý zbývající evropský registr. Pevný maximální dosah neexistuje.
+- Jakmile je nalezeno osm způsobilých destinací, hledání okamžitě ukonči. Pokud jich ani při maximálním poloměru nastaveném v `data/geography/rules.json` není osm, teprve potom prohledej celý zbývající evropský registr. Pevný produktový limit vzdálenosti neexistuje; technický limit poloměru je konfigurační.
 - Rozhoduje výhradně přímá vzdálenost vypočítaná Haversinovou formulí z ověřených reprezentativních souřadnic.
 - Vlastní stránka a duplicitní cíle se vždy vyloučí.
 - Při shodné vzdálenosti rozhoduje stabilní ID, aby byl výsledek deterministický.
@@ -227,7 +227,7 @@ Povinný postup:
 
 Velká města mohou mít více samostatných landing pages pro své hlavní památky, historické oblasti, čtvrti nebo jiné významné části. Každá stránka je samostatný bod s vlastními ověřenými souřadnicemi. Obvykle počítej se čtyřmi až pěti zásadními stránkami pro velké město, ale nevynucuj pevný limit. Již existujících šest římských destinací může zůstat, pokud každá představuje samostatné významné místo.
 
-V počáteční fázi může stránka zobrazovat i vzdálenější evropské destinace, protože v databázi zatím chybí bližší místa. Při přidání nových destinací se dotčené seznamy aktualizují inkrementálně: nová bližší místa se zařadí před vzdálenější kandidáty a dosavadní osmá nejvzdálenější destinace vypadne, pokud už nepatří mezi osm nejbližších. Neopakuj kvůli tomu plošné prohledávání celé Evropy pro všechny stránky.
+V počáteční fázi může stránka zobrazovat i vzdálenější evropské destinace, protože v databázi zatím chybí bližší místa. Při přidání nových destinací se dotčené seznamy aktualizují inkrementálně pouze tehdy, pokud generátor umí prokazatelně určit všechny ovlivněné stránky; jinak proveď bezpečné úplné přegenerování. Nová bližší místa se zařadí před vzdálenější kandidáty a dosavadní osmá nejvzdálenější destinace vypadne, pokud už nepatří mezi osm nejbližších.
 
 Výsledkem má být postupně hustší a lokálnější síť. Vzdálená města se z okolních seznamů přirozeně vytratí, jakmile je nahradí nově zpracované bližší destinace. Neudržuj ručně seznamy sousedů a nevytvářej zvláštní výjimky pro jednotlivá města.
 
