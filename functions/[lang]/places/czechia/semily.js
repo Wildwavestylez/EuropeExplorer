@@ -6,7 +6,7 @@ const CENTER = { lat: '50.602897', lon: '15.334678', zoom: '16' }
 const REPRESENTATIVE = { lat: 50.602897, lon: 15.334678 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Semily%2C_kostel_sv._Petra_a_Pavla.jpg/960px-Semily%2C_kostel_sv._Petra_a_Pavla.jpg',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Semily%2C_kostel_sv._Petra_a_Pavla.jpg/960px-Semily%2C_kostel_sv._Petra_a_Pavla.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Semily%2C_kostel_sv._Petra_a_Pavla.jpg',
   author: 'Stanislav Dusík',
   license: 'CC BY-SA 4.0',
