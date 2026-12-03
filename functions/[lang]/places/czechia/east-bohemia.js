@@ -1,4 +1,4 @@
-import regionRegistry from '../../../../data/geography/regions.json'
+import regionRegistry from '../../../../data/geography/regions.json' assert { type: 'json' }
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/east-bohemia'
