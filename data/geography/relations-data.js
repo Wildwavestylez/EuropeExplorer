@@ -1,7 +1,7 @@
 export default {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 22,
+  "source_registry_version": 23,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 69,
+  "destination_count": 70,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -10711,6 +10711,14 @@ export default {
           "distance_km": 34
         },
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -10741,14 +10749,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Václavské náměstí",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "de": [
@@ -10775,6 +10775,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 34
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Gablonz an der Neiße",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
         },
         {
           "id": "cz-ceska-lipa",
@@ -10807,14 +10815,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Wenzelsplatz",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "en": [
@@ -10841,6 +10841,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 34
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
         },
         {
           "id": "cz-ceska-lipa",
@@ -10873,14 +10881,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Wenceslas Square",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "es": [
@@ -10907,6 +10907,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 34
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
         },
         {
           "id": "cz-ceska-lipa",
@@ -10939,14 +10947,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Plaza de Wenceslao",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "fr": [
@@ -10973,6 +10973,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 34
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
         },
         {
           "id": "cz-ceska-lipa",
@@ -11005,14 +11013,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Place Venceslas",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "it": [
@@ -11039,6 +11039,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 34
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
         },
         {
           "id": "cz-ceska-lipa",
@@ -11071,14 +11079,6 @@ export default {
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Piazza San Venceslao",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
         }
       ],
       "nl": [
@@ -11105,6 +11105,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 34
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
         },
         {
           "id": "cz-ceska-lipa",
@@ -11134,14 +11142,6 @@ export default {
           "id": "cz-prague-old-town",
           "name": "Oudestadsplein",
           "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Wenceslausplein",
-          "route": "/places/czechia/prague/wenceslas-square",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 50
@@ -30687,20 +30687,20 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-teplice",
-          "name": "Teplice",
-          "route": "/places/czechia/teplice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "de": [
@@ -30753,20 +30753,20 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Gablonz an der Neiße",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-frydlant",
           "name": "Friedland",
           "route": "/places/czechia/frydlant",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-teplice",
-          "name": "Teplitz",
-          "route": "/places/czechia/teplice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "en": [
@@ -30819,20 +30819,20 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-teplice",
-          "name": "Teplice",
-          "route": "/places/czechia/teplice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "es": [
@@ -30885,20 +30885,20 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-teplice",
-          "name": "Teplice",
-          "route": "/places/czechia/teplice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "fr": [
@@ -30951,20 +30951,20 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-teplice",
-          "name": "Teplice",
-          "route": "/places/czechia/teplice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "it": [
@@ -31017,20 +31017,20 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-teplice",
-          "name": "Teplice",
-          "route": "/places/czechia/teplice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "nl": [
@@ -31083,25 +31083,33 @@ export default {
           "distance_km": 40
         },
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-teplice",
-          "name": "Teplice",
-          "route": "/places/czechia/teplice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ]
     },
     "cz-liberec": {
       "cs": [
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
         {
           "id": "cz-frydlant",
           "name": "Frýdlant",
@@ -31157,17 +31165,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
-        },
-        {
-          "id": "cz-litomerice",
-          "name": "Litoměřice",
-          "route": "/places/czechia/litomerice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
         }
       ],
       "de": [
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Gablonz an der Neiße",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
         {
           "id": "cz-frydlant",
           "name": "Friedland",
@@ -31223,17 +31231,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
-        },
-        {
-          "id": "cz-litomerice",
-          "name": "Leitmeritz",
-          "route": "/places/czechia/litomerice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
         }
       ],
       "en": [
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
         {
           "id": "cz-frydlant",
           "name": "Frýdlant",
@@ -31286,14 +31294,6 @@ export default {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
-        },
-        {
-          "id": "cz-litomerice",
-          "name": "Litoměřice",
-          "route": "/places/czechia/litomerice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
@@ -31301,6 +31301,14 @@ export default {
       ],
       "es": [
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
@@ -31352,14 +31360,6 @@ export default {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
-        },
-        {
-          "id": "cz-litomerice",
-          "name": "Litoměřice",
-          "route": "/places/czechia/litomerice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
@@ -31367,6 +31367,14 @@ export default {
       ],
       "fr": [
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
@@ -31418,14 +31426,6 @@ export default {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
-        },
-        {
-          "id": "cz-litomerice",
-          "name": "Litoměřice",
-          "route": "/places/czechia/litomerice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
@@ -31433,6 +31433,14 @@ export default {
       ],
       "it": [
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
@@ -31484,14 +31492,6 @@ export default {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
-        },
-        {
-          "id": "cz-litomerice",
-          "name": "Litoměřice",
-          "route": "/places/czechia/litomerice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
@@ -31499,6 +31499,14 @@ export default {
       ],
       "nl": [
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
@@ -31550,14 +31558,6 @@ export default {
           "id": "cz-podebrady",
           "name": "Poděbrady",
           "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 70
-        },
-        {
-          "id": "cz-litomerice",
-          "name": "Litoměřice",
-          "route": "/places/czechia/litomerice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
@@ -31573,6 +31573,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 17
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
         },
         {
           "id": "cz-ceska-lipa",
@@ -31621,14 +31629,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 79
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
         }
       ],
       "de": [
@@ -31639,6 +31639,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 17
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Gablonz an der Neiße",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
         },
         {
           "id": "cz-ceska-lipa",
@@ -31687,14 +31695,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 79
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
         }
       ],
       "en": [
@@ -31707,6 +31707,14 @@ export default {
           "distance_km": 17
         },
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31753,14 +31761,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 79
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
         }
       ],
       "es": [
@@ -31773,6 +31773,14 @@ export default {
           "distance_km": 17
         },
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31819,14 +31827,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 79
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
         }
       ],
       "fr": [
@@ -31839,6 +31839,14 @@ export default {
           "distance_km": 17
         },
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31885,14 +31893,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 79
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
         }
       ],
       "it": [
@@ -31905,6 +31905,14 @@ export default {
           "distance_km": 17
         },
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -31951,14 +31959,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 79
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 82
         }
       ],
       "nl": [
@@ -31971,6 +31971,14 @@ export default {
           "distance_km": 17
         },
         {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
@@ -32017,6 +32025,42 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 79
+        }
+      ]
+    },
+    "cz-jablonec-nad-nisou": {
+      "cs": [
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
         },
         {
           "id": "cz-nymburk",
@@ -32024,7 +32068,427 @@ export default {
           "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 82
+          "distance_km": 61
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 65
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-liberec",
+          "name": "Reichenberg",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Friedland",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Jungbunzlau",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Böhmisch Leipa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Melnik",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Podiebrad",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 65
+        },
+        {
+          "id": "cz-decin",
+          "name": "Tetschen",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 65
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 65
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 65
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 65
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-frydlant",
+          "name": "Frýdlant",
+          "route": "/places/czechia/frydlant",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-mlada-boleslav",
+          "name": "Mladá Boleslav",
+          "route": "/places/czechia/mlada-boleslav",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-ceska-lipa",
+          "name": "Česká Lípa",
+          "route": "/places/czechia/ceska-lipa",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-nymburk",
+          "name": "Nymburk",
+          "route": "/places/czechia/nymburk",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        },
+        {
+          "id": "cz-melnik",
+          "name": "Mělník",
+          "route": "/places/czechia/melnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 64
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 65
+        },
+        {
+          "id": "cz-decin",
+          "name": "Děčín",
+          "route": "/places/czechia/decin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 68
         }
       ]
     }
