@@ -1,5 +1,5 @@
 {
-  "registry_version": 20,
+  "registry_version": 21,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -164,6 +164,49 @@
       "created_from": "existing_page_inventory"
     },
     {
+      "id": "cz-ceska-lipa",
+      "name": "Česká Lípa",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/ceska-lipa",
+      "source_file": "functions/[lang]/places/czechia/ceska-lipa.js",
+      "coordinates": {
+        "lat": 50.6864319,
+        "lon": 14.5378875
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Česká Lípa",
+        "de": "Böhmisch Leipa",
+        "en": "Česká Lípa",
+        "es": "Česká Lípa",
+        "fr": "Česká Lípa",
+        "it": "Česká Lípa",
+        "nl": "Česká Lípa"
+      },
+      "aliases": [
+        "Ceska Lipa",
+        "Böhmisch-Leipa",
+        "Böhmisch Leipa"
+      ],
+      "editorial_notes": "Historické město na Ploučnici s vodním hradem Lipý, renesančním Červeným domem z roku 1583 a augustiniánským klášterem založeným z podnětu Albrechta z Valdštejna roku 1624. Reprezentativní bod je u Regionálního turistického informačního centra v historickém centru.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-ceske-budejovice",
       "name": "České Budějovice",
       "country_code": "CZ",
@@ -297,6 +340,48 @@
       ],
       "editorial_notes": "Historické město na úpatí Krušných hor; bývalá komenda řádu německých rytířů s kostelem sv. Kateřiny, jezuitský areál a Kamencové jezero vzniklé zatopením kamencového dolu kolem roku 1809.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-decin",
+      "name": "Děčín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/decin",
+      "source_file": "functions/[lang]/places/czechia/decin.js",
+      "coordinates": {
+        "lat": 50.78066,
+        "lon": 14.21346
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Děčín",
+        "de": "Tetschen",
+        "en": "Děčín",
+        "es": "Děčín",
+        "fr": "Děčín",
+        "it": "Děčín",
+        "nl": "Děčín"
+      },
+      "aliases": [
+        "Tetschen",
+        "Decin"
+      ],
+      "editorial_notes": "Statutární město na Labi u soutoku s Ploučnicí; přemyslovské hradiště a první písemná zmínka roku 993, královské město založené Přemyslem Otakarem II., zámek spojený s rodem Thun-Hohensteinů do roku 1932, Tyršův most z roku 1933, spojení Děčína a Podmokel roku 1942 a via ferrata na Pastýřské stěně otevřená roku 2014.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-domazlice",
@@ -768,6 +853,48 @@
       "created_from": "destination_page_rework"
     },
     {
+      "id": "cz-liberec",
+      "name": "Liberec",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/liberec",
+      "source_file": "functions/[lang]/places/czechia/liberec.js",
+      "coordinates": {
+        "lat": 50.7698611,
+        "lon": 15.0583056
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Liberec",
+        "de": "Reichenberg",
+        "en": "Liberec",
+        "es": "Liberec",
+        "fr": "Liberec",
+        "it": "Liberec",
+        "nl": "Liberec"
+      },
+      "aliases": [
+        "Reichenberg",
+        "Reichenberk"
+      ],
+      "editorial_notes": "Historické severočeské město pod Ještědem. Reprezentativní bod je na náměstí Dr. E. Beneše u novorenesanční radnice; stránka propojuje textilní průmyslové dědictví, Valdštejnské domky a moderní architekturu Ještědu.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "cz-lipensko",
       "name": "Lipensko",
       "country_code": "CZ",
@@ -809,6 +936,47 @@
       ],
       "editorial_notes": "Turistická oblast kolem vodní nádrže Lipno a horní Vltavy; reprezentativní bod je oficiální GPS poloha obce Černá v Pošumaví.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-litomerice",
+      "name": "Litoměřice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/litomerice",
+      "source_file": "functions/[lang]/places/czechia/litomerice.js",
+      "coordinates": {
+        "lat": 50.53348,
+        "lon": 14.13181
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Litoměřice",
+        "de": "Leitmeritz",
+        "en": "Litoměřice",
+        "es": "Litoměřice",
+        "fr": "Litoměřice",
+        "it": "Litoměřice",
+        "nl": "Litoměřice"
+      },
+      "aliases": [
+        "Leitmeritz",
+        "Litomerice"
+      ],
+      "editorial_notes": "Královské město na soutoku Labe a Ohře; přemyslovské hradiště a kapitula sv. Štěpána založená roku 1057, městská práva roku 1219, historické centrum s Domem U Kalicha, katedrála sv. Štěpána, biskupství od roku 1655, gotické podzemí a Karel Hynek Mácha."
     },
     {
       "id": "cz-louny",
@@ -967,6 +1135,48 @@
       ],
       "editorial_notes": "Historické město nad Jizerou s hradem založeným ve druhé polovině 10. století, palácem Templ a Staroměstským náměstím; zároveň rodiště automobilové tradice Laurin & Klement, jejíž dílna zde začala v prosinci 1895.",
       "created_from": "new_central_bohemia_destination"
+    },
+    {
+      "id": "cz-most",
+      "name": "Most",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/most",
+      "source_file": "functions/[lang]/places/czechia/most.js",
+      "coordinates": {
+        "lat": 50.503066,
+        "lon": 13.64035
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Most",
+        "de": "Brüx",
+        "en": "Most",
+        "es": "Most",
+        "fr": "Most",
+        "it": "Most",
+        "nl": "Most"
+      },
+      "aliases": [
+        "Brüx",
+        "Brux"
+      ],
+      "editorial_notes": "Severočeské město s mimořádným příběhem zániku historického centra kvůli těžbě hnědého uhlí a záchrany pozdně gotického kostela Nanebevzetí Panny Marie jeho přesunem v roce 1975. Reprezentativní bod je u budovy magistrátu a turistického informačního centra na 1. náměstí.",
+      "created_from": "new_destination_landing_page"
     },
     {
       "id": "cz-nymburk",
@@ -1847,6 +2057,49 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "cz-teplice",
+      "name": "Teplice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/teplice",
+      "source_file": "functions/[lang]/places/czechia/teplice.js",
+      "coordinates": {
+        "lat": 50.637778,
+        "lon": 13.825306
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Teplice",
+        "de": "Teplitz",
+        "en": "Teplice",
+        "es": "Teplice",
+        "fr": "Teplice",
+        "it": "Teplice",
+        "nl": "Teplice"
+      },
+      "aliases": [
+        "Teplitz",
+        "Teplitz-Schönau",
+        "Teplitz-Schonau"
+      ],
+      "editorial_notes": "Historické lázeňské město s minerálními prameny; románské pozůstatky kláštera založeného královnou Juditou ve 2. polovině 12. století, teplický zámek a Regionální muzeum, lázeňské domy a přezdívka Malá Paříž; rodiště polárníka a malíře Julia Payera.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-trebic",
       "name": "Třebíč",
       "country_code": "CZ",
@@ -2355,217 +2608,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-most",
-      "name": "Most",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/most",
-      "source_file": "functions/[lang]/places/czechia/most.js",
-      "coordinates": {
-        "lat": 50.503066,
-        "lon": 13.64035
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Most",
-        "de": "Brüx",
-        "en": "Most",
-        "es": "Most",
-        "fr": "Most",
-        "it": "Most",
-        "nl": "Most"
-      },
-      "aliases": [
-        "Brüx",
-        "Brux"
-      ],
-      "editorial_notes": "Severočeské město s mimořádným příběhem zániku historického centra kvůli těžbě hnědého uhlí a záchrany pozdně gotického kostela Nanebevzetí Panny Marie jeho přesunem v roce 1975. Reprezentativní bod je u budovy magistrátu a turistického informačního centra na 1. náměstí.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-teplice",
-      "name": "Teplice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/teplice",
-      "source_file": "functions/[lang]/places/czechia/teplice.js",
-      "coordinates": {
-        "lat": 50.637778,
-        "lon": 13.825306
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Teplice",
-        "de": "Teplitz",
-        "en": "Teplice",
-        "es": "Teplice",
-        "fr": "Teplice",
-        "it": "Teplice",
-        "nl": "Teplice"
-      },
-      "aliases": [
-        "Teplitz",
-        "Teplitz-Schönau",
-        "Teplitz-Schonau"
-      ],
-      "editorial_notes": "Historické lázeňské město s minerálními prameny; románské pozůstatky kláštera založeného královnou Juditou ve 2. polovině 12. století, teplický zámek a Regionální muzeum, lázeňské domy a přezdívka Malá Paříž; rodiště polárníka a malíře Julia Payera.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-litomerice",
-      "name": "Litoměřice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/litomerice",
-      "source_file": "functions/[lang]/places/czechia/litomerice.js",
-      "coordinates": {
-        "lat": 50.53348,
-        "lon": 14.13181
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Litoměřice",
-        "de": "Leitmeritz",
-        "en": "Litoměřice",
-        "es": "Litoměřice",
-        "fr": "Litoměřice",
-        "it": "Litoměřice",
-        "nl": "Litoměřice"
-      },
-      "aliases": [
-        "Leitmeritz",
-        "Litomerice"
-      ],
-      "editorial_notes": "Královské město na soutoku Labe a Ohře; přemyslovské hradiště a kapitula sv. Štěpána založená roku 1057, městská práva roku 1219, historické centrum s Domem U Kalicha, katedrála sv. Štěpána, biskupství od roku 1655, gotické podzemí a Karel Hynek Mácha."
-    },
-    {
-      "id": "cz-decin",
-      "name": "Děčín",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/decin",
-      "source_file": "functions/[lang]/places/czechia/decin.js",
-      "coordinates": {
-        "lat": 50.78066,
-        "lon": 14.21346
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Děčín",
-        "de": "Tetschen",
-        "en": "Děčín",
-        "es": "Děčín",
-        "fr": "Děčín",
-        "it": "Děčín",
-        "nl": "Děčín"
-      },
-      "aliases": [
-        "Tetschen",
-        "Decin"
-      ],
-      "editorial_notes": "Statutární město na Labi u soutoku s Ploučnicí; přemyslovské hradiště a první písemná zmínka roku 993, královské město založené Přemyslem Otakarem II., zámek spojený s rodem Thun-Hohensteinů do roku 1932, Tyršův most z roku 1933, spojení Děčína a Podmokel roku 1942 a via ferrata na Pastýřské stěně otevřená roku 2014.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-ceska-lipa",
-      "name": "Česká Lípa",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/ceska-lipa",
-      "source_file": "functions/[lang]/places/czechia/ceska-lipa.js",
-      "coordinates": {
-        "lat": 50.6864319,
-        "lon": 14.5378875
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Česká Lípa",
-        "de": "Böhmisch Leipa",
-        "en": "Česká Lípa",
-        "es": "Česká Lípa",
-        "fr": "Česká Lípa",
-        "it": "Česká Lípa",
-        "nl": "Česká Lípa"
-      },
-      "aliases": [
-        "Ceska Lipa",
-        "Böhmisch-Leipa",
-        "Böhmisch Leipa"
-      ],
-      "editorial_notes": "Historické město na Ploučnici s vodním hradem Lipý, renesančním Červeným domem z roku 1583 a augustiniánským klášterem založeným z podnětu Albrechta z Valdštejna roku 1624. Reprezentativní bod je u Regionálního turistického informačního centra v historickém centru.",
-      "created_from": "new_city_landing_page"
     }
   ]
 }
