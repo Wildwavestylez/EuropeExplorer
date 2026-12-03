@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 7,
+  "source_registry_version": 8,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 54,
+  "destination_count": 55,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -1455,20 +1455,20 @@
           "distance_km": 89
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 95
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 101
         }
       ],
       "de": [
@@ -1521,20 +1521,20 @@
           "distance_km": 89
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 95
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakonitz",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klattau",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 101
         }
       ],
       "en": [
@@ -1587,20 +1587,20 @@
           "distance_km": 89
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 95
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 101
         }
       ],
       "es": [
@@ -1653,20 +1653,20 @@
           "distance_km": 89
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 95
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 101
         }
       ],
       "fr": [
@@ -1719,20 +1719,20 @@
           "distance_km": 89
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 95
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 101
         }
       ],
       "it": [
@@ -1785,20 +1785,20 @@
           "distance_km": 89
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 95
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 101
         }
       ],
       "nl": [
@@ -1851,20 +1851,20 @@
           "distance_km": 89
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 95
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 97
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 101
         }
       ]
     },
@@ -1895,6 +1895,14 @@
           "distance_km": 47
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 59
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -1925,14 +1933,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 82
-        },
-        {
-          "id": "cz-pribram",
-          "name": "Příbram",
-          "route": "/places/czechia/pribram",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
         }
       ],
       "de": [
@@ -1961,6 +1961,14 @@
           "distance_km": 47
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 59
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -1991,14 +1999,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 82
-        },
-        {
-          "id": "cz-pribram",
-          "name": "Příbram",
-          "route": "/places/czechia/pribram",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
         }
       ],
       "en": [
@@ -2027,6 +2027,14 @@
           "distance_km": 47
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 59
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -2057,14 +2065,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 82
-        },
-        {
-          "id": "cz-pribram",
-          "name": "Příbram",
-          "route": "/places/czechia/pribram",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
         }
       ],
       "es": [
@@ -2093,6 +2093,14 @@
           "distance_km": 47
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 59
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -2123,14 +2131,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 82
-        },
-        {
-          "id": "cz-pribram",
-          "name": "Příbram",
-          "route": "/places/czechia/pribram",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
         }
       ],
       "fr": [
@@ -2159,6 +2159,14 @@
           "distance_km": 47
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 59
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -2189,14 +2197,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 82
-        },
-        {
-          "id": "cz-pribram",
-          "name": "Příbram",
-          "route": "/places/czechia/pribram",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
         }
       ],
       "it": [
@@ -2225,6 +2225,14 @@
           "distance_km": 47
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 59
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -2255,14 +2263,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 82
-        },
-        {
-          "id": "cz-pribram",
-          "name": "Příbram",
-          "route": "/places/czechia/pribram",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
         }
       ],
       "nl": [
@@ -2291,6 +2291,14 @@
           "distance_km": 47
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 59
+        },
+        {
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
@@ -2321,14 +2329,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 82
-        },
-        {
-          "id": "cz-pribram",
-          "name": "Příbram",
-          "route": "/places/czechia/pribram",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 83
         }
       ]
     },
@@ -2839,6 +2839,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
           "id": "cz-prestice",
           "name": "Přeštice",
           "route": "/places/czechia/prestice",
@@ -2850,14 +2858,6 @@
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
@@ -2905,6 +2905,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
           "id": "cz-prestice",
           "name": "Přeštice",
           "route": "/places/czechia/prestice",
@@ -2916,14 +2924,6 @@
           "id": "cz-domazlice",
           "name": "Taus",
           "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
@@ -2971,6 +2971,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
           "id": "cz-prestice",
           "name": "Přeštice",
           "route": "/places/czechia/prestice",
@@ -2982,14 +2990,6 @@
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
@@ -3037,6 +3037,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
           "id": "cz-prestice",
           "name": "Přeštice",
           "route": "/places/czechia/prestice",
@@ -3048,14 +3056,6 @@
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
@@ -3103,6 +3103,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
           "id": "cz-prestice",
           "name": "Přeštice",
           "route": "/places/czechia/prestice",
@@ -3114,14 +3122,6 @@
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
@@ -3169,6 +3169,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
           "id": "cz-prestice",
           "name": "Přeštice",
           "route": "/places/czechia/prestice",
@@ -3180,14 +3188,6 @@
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
@@ -3235,6 +3235,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        },
+        {
           "id": "cz-prestice",
           "name": "Přeštice",
           "route": "/places/czechia/prestice",
@@ -3246,14 +3254,6 @@
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 87
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
@@ -3287,6 +3287,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -3317,14 +3325,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-prachatice",
-          "name": "Prachatice",
-          "route": "/places/czechia/prachatice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "de": [
@@ -3353,6 +3353,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -3383,14 +3391,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-prachatice",
-          "name": "Prachatitz",
-          "route": "/places/czechia/prachatice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "en": [
@@ -3419,6 +3419,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -3449,14 +3457,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-prachatice",
-          "name": "Prachatice",
-          "route": "/places/czechia/prachatice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "es": [
@@ -3485,6 +3485,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -3515,14 +3523,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-prachatice",
-          "name": "Prachatice",
-          "route": "/places/czechia/prachatice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "fr": [
@@ -3551,6 +3551,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -3581,14 +3589,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-prachatice",
-          "name": "Prachatice",
-          "route": "/places/czechia/prachatice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "it": [
@@ -3617,6 +3617,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -3647,14 +3655,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-prachatice",
-          "name": "Prachatice",
-          "route": "/places/czechia/prachatice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "nl": [
@@ -3683,6 +3683,14 @@
           "distance_km": 40
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
           "id": "cz-strakonice",
           "name": "Strakonice",
           "route": "/places/czechia/strakonice",
@@ -3713,14 +3721,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-prachatice",
-          "name": "Prachatice",
-          "route": "/places/czechia/prachatice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ]
     },
@@ -4239,20 +4239,20 @@
           "distance_km": 64
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 75
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "de": [
@@ -4305,20 +4305,20 @@
           "distance_km": 64
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakonitz",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 75
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klattau",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "en": [
@@ -4371,20 +4371,20 @@
           "distance_km": 64
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 75
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "es": [
@@ -4437,20 +4437,20 @@
           "distance_km": 64
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 75
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "fr": [
@@ -4503,20 +4503,20 @@
           "distance_km": 64
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 75
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "it": [
@@ -4569,20 +4569,20 @@
           "distance_km": 64
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 75
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "nl": [
@@ -4635,20 +4635,20 @@
           "distance_km": 64
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 69
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 75
-        },
-        {
-          "id": "cz-klatovy",
-          "name": "Klatovy",
-          "route": "/places/czechia/klatovy",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ]
     },
@@ -5119,6 +5119,14 @@
     "cz-plzen": {
       "cs": [
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 16
+        },
+        {
           "id": "cz-prestice",
           "name": "Přeštice",
           "route": "/places/czechia/prestice",
@@ -5173,17 +5181,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
         }
       ],
       "de": [
+        {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 16
+        },
         {
           "id": "cz-prestice",
           "name": "Přeštice",
@@ -5239,17 +5247,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beraun",
-          "route": "/places/czechia/beroun",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
         }
       ],
       "en": [
+        {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 16
+        },
         {
           "id": "cz-prestice",
           "name": "Přeštice",
@@ -5302,14 +5310,6 @@
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
@@ -5317,6 +5317,14 @@
       ],
       "es": [
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 16
+        },
+        {
           "id": "cz-prestice",
           "name": "Přeštice",
           "route": "/places/czechia/prestice",
@@ -5368,14 +5376,6 @@
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
@@ -5383,6 +5383,14 @@
       ],
       "fr": [
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 16
+        },
+        {
           "id": "cz-prestice",
           "name": "Přeštice",
           "route": "/places/czechia/prestice",
@@ -5434,14 +5442,6 @@
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
@@ -5449,6 +5449,14 @@
       ],
       "it": [
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 16
+        },
+        {
           "id": "cz-prestice",
           "name": "Přeštice",
           "route": "/places/czechia/prestice",
@@ -5500,14 +5508,6 @@
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
@@ -5515,6 +5515,14 @@
       ],
       "nl": [
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 16
+        },
+        {
           "id": "cz-prestice",
           "name": "Přeštice",
           "route": "/places/czechia/prestice",
@@ -5566,14 +5574,6 @@
           "id": "cz-marianske-lazne",
           "name": "Mariánské Lázně",
           "route": "/places/czechia/marianske-lazne",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
-        },
-        {
-          "id": "cz-beroun",
-          "name": "Beroun",
-          "route": "/places/czechia/beroun",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
@@ -21855,6 +21855,14 @@
           "distance_km": 37
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -21877,14 +21885,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 48
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 49
         }
       ],
       "de": [
@@ -21921,6 +21921,14 @@
           "distance_km": 37
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -21943,14 +21951,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 48
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 49
         }
       ],
       "en": [
@@ -21987,6 +21987,14 @@
           "distance_km": 37
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -22009,14 +22017,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 48
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 49
         }
       ],
       "es": [
@@ -22053,6 +22053,14 @@
           "distance_km": 37
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -22075,14 +22083,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 48
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 49
         }
       ],
       "fr": [
@@ -22119,6 +22119,14 @@
           "distance_km": 37
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -22141,14 +22149,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 48
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 49
         }
       ],
       "it": [
@@ -22185,6 +22185,14 @@
           "distance_km": 37
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -22207,14 +22215,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 48
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 49
         }
       ],
       "nl": [
@@ -22251,6 +22251,14 @@
           "distance_km": 37
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-plzen",
           "name": "Plzeň",
           "route": "/places/czechia/plzen",
@@ -22273,14 +22281,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 48
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaal Theater",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 49
         }
       ]
     },
@@ -23215,6 +23215,14 @@
     "cz-pribram": {
       "cs": [
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
           "id": "cz-karlstejn",
           "name": "Hrad Karlštejn",
           "route": "/places/czechia/karlstejn",
@@ -23269,17 +23277,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prestice",
-          "name": "Přeštice",
-          "route": "/places/czechia/prestice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "de": [
+        {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
         {
           "id": "cz-karlstejn",
           "name": "Burg Karlštejn",
@@ -23335,17 +23343,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prestice",
-          "name": "Přeštice",
-          "route": "/places/czechia/prestice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "en": [
+        {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
         {
           "id": "cz-karlstejn",
           "name": "Karlštejn Castle",
@@ -23401,17 +23409,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prestice",
-          "name": "Přeštice",
-          "route": "/places/czechia/prestice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "es": [
+        {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
         {
           "id": "cz-karlstejn",
           "name": "Castillo de Karlštejn",
@@ -23467,17 +23475,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prestice",
-          "name": "Přeštice",
-          "route": "/places/czechia/prestice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "fr": [
+        {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
         {
           "id": "cz-karlstejn",
           "name": "Château de Karlštejn",
@@ -23533,17 +23541,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prestice",
-          "name": "Přeštice",
-          "route": "/places/czechia/prestice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "it": [
+        {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
         {
           "id": "cz-karlstejn",
           "name": "Castello di Karlštejn",
@@ -23599,17 +23607,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prestice",
-          "name": "Přeštice",
-          "route": "/places/czechia/prestice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "nl": [
+        {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
         {
           "id": "cz-karlstejn",
           "name": "Burcht Karlštejn",
@@ -23665,14 +23673,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-prestice",
-          "name": "Přeštice",
-          "route": "/places/czechia/prestice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ]
     },
@@ -24159,6 +24159,14 @@
           "distance_km": 20
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
@@ -24197,14 +24205,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "de": [
@@ -24223,6 +24223,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 20
+        },
+        {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
         },
         {
           "id": "cz-domazlice",
@@ -24263,14 +24271,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "en": [
@@ -24291,6 +24291,14 @@
           "distance_km": 20
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
@@ -24329,14 +24337,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "es": [
@@ -24357,6 +24357,14 @@
           "distance_km": 20
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
@@ -24395,14 +24403,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "fr": [
@@ -24423,6 +24423,14 @@
           "distance_km": 20
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
@@ -24461,14 +24469,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "it": [
@@ -24489,6 +24489,14 @@
           "distance_km": 20
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
@@ -24527,14 +24535,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "nl": [
@@ -24555,6 +24555,14 @@
           "distance_km": 20
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
           "id": "cz-domazlice",
           "name": "Domažlice",
           "route": "/places/czechia/domazlice",
@@ -24593,14 +24601,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 64
-        },
-        {
-          "id": "cz-pisek",
-          "name": "Písek",
-          "route": "/places/czechia/pisek",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ]
     },
@@ -24613,6 +24613,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 26
         },
         {
           "id": "cz-rakovnik",
@@ -24661,14 +24669,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "de": [
@@ -24679,6 +24679,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 26
         },
         {
           "id": "cz-rakovnik",
@@ -24727,14 +24735,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "en": [
@@ -24747,6 +24747,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 26
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -24793,14 +24801,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "es": [
@@ -24813,6 +24813,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 26
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -24859,14 +24867,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "fr": [
@@ -24879,6 +24879,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 26
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -24925,14 +24933,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "it": [
@@ -24945,6 +24945,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 26
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -24991,14 +24999,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
-        },
-        {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "nl": [
@@ -25011,6 +25011,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-rokycany",
+          "name": "Rokycany",
+          "route": "/places/czechia/rokycany",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 26
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -25057,14 +25065,470 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
-        },
+        }
+      ]
+    },
+    "cz-rokycany": {
+      "cs": [
         {
-          "id": "cz-kladno",
-          "name": "Kladno",
-          "route": "/places/czechia/kladno",
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 56
+          "distance_km": 16
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 26
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-pribram",
+          "name": "Příbram",
+          "route": "/places/czechia/pribram",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Hrad Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 16
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 26
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-pribram",
+          "name": "Příbram",
+          "route": "/places/czechia/pribram",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakonitz",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beraun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klattau",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Burg Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 16
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 26
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-pribram",
+          "name": "Příbram",
+          "route": "/places/czechia/pribram",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Karlštejn Castle",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 16
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 26
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-pribram",
+          "name": "Příbram",
+          "route": "/places/czechia/pribram",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Castillo de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 16
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 26
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-pribram",
+          "name": "Příbram",
+          "route": "/places/czechia/pribram",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Château de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 16
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 26
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-pribram",
+          "name": "Příbram",
+          "route": "/places/czechia/pribram",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Castello di Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-plzen",
+          "name": "Plzeň",
+          "route": "/places/czechia/plzen",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 16
+        },
+        {
+          "id": "cz-plasy",
+          "name": "Plasy",
+          "route": "/places/czechia/plasy",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 26
+        },
+        {
+          "id": "cz-prestice",
+          "name": "Přeštice",
+          "route": "/places/czechia/prestice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 27
+        },
+        {
+          "id": "cz-pribram",
+          "name": "Příbram",
+          "route": "/places/czechia/pribram",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 30
+        },
+        {
+          "id": "cz-rakovnik",
+          "name": "Rakovník",
+          "route": "/places/czechia/rakovnik",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-beroun",
+          "name": "Beroun",
+          "route": "/places/czechia/beroun",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-klatovy",
+          "name": "Klatovy",
+          "route": "/places/czechia/klatovy",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Burcht Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 48
         }
       ]
     }
