@@ -28,6 +28,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'kutna-hora.js', slug: '/places/czechia/kutna-hora', name: 'Kutná Hora', lat: '49.9489', lon: '15.2683', entityType: 'TouristDestination' },
   { file: 'kolin.js', slug: '/places/czechia/kolin', name: 'Kolín', lat: '50.02663', lon: '15.20177', entityType: 'TouristDestination' },
   { file: 'podebrady.js', slug: '/places/czechia/podebrady', name: 'Poděbrady', lat: '50.1420', lon: '15.1184', entityType: 'TouristDestination' },
+  { file: 'nymburk.js', slug: '/places/czechia/nymburk', name: 'Nymburk', lat: '50.1862', lon: '15.0411', entityType: 'TouristDestination' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, entityType = 'City' }) {
