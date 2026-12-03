@@ -1730,6 +1730,47 @@
       ],
       "editorial_notes": "Středočeské město s barokním zámkem přestavěným podle K. I. Dientzenhofera, radnicí na náměstí Starosty Pavla a průmyslovým dědictvím spojeným s nálezem uhlí roku 1846, hutí Poldi a hornickým skanzenem Mayrau.",
       "created_from": "new_central_bohemia_destination"
+    },
+    {
+      "id": "cz-rakovnik",
+      "name": "Rakovník",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/rakovnik",
+      "source_file": "functions/[lang]/places/czechia/rakovnik.js",
+      "coordinates": {
+        "lat": 50.1036,
+        "lon": 13.7336
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rakovník",
+        "de": "Rakonitz",
+        "en": "Rakovník",
+        "es": "Rakovník",
+        "fr": "Rakovník",
+        "it": "Rakovník",
+        "nl": "Rakovník"
+      },
+      "aliases": [
+        "Rakonitz"
+      ],
+      "editorial_notes": "Historické královské město s pozdně gotickými městskými branami, kostelem sv. Bartoloměje a tradicí chmelařství a pivovarnictví.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
