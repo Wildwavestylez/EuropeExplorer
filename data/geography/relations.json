@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 5,
+  "source_registry_version": 6,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -10,7 +10,7 @@
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 51,
+  "destination_count": 52,
   "relations": {
     "cz-brno": {
       "cs": [
@@ -3751,6 +3751,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -3781,14 +3789,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 63
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Karlův most",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 63
         }
       ],
       "de": [
@@ -3815,6 +3815,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 31
+        },
+        {
+          "id": "cz-benesov",
+          "name": "Beneschau",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
         },
         {
           "id": "cz-mlada-boleslav",
@@ -3847,14 +3855,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 63
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Karlsbrücke",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 63
         }
       ],
       "en": [
@@ -3881,6 +3881,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 31
+        },
+        {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
         },
         {
           "id": "cz-mlada-boleslav",
@@ -3913,14 +3921,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 63
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Charles Bridge",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 63
         }
       ],
       "es": [
@@ -3947,6 +3947,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 31
+        },
+        {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
         },
         {
           "id": "cz-mlada-boleslav",
@@ -3979,14 +3987,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 63
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Puente de Carlos",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 63
         }
       ],
       "fr": [
@@ -4013,6 +4013,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 31
+        },
+        {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
         },
         {
           "id": "cz-mlada-boleslav",
@@ -4045,14 +4053,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 63
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Pont Charles",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 63
         }
       ],
       "it": [
@@ -4079,6 +4079,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 31
+        },
+        {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
         },
         {
           "id": "cz-mlada-boleslav",
@@ -4111,14 +4119,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 63
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Ponte Carlo",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 63
         }
       ],
       "nl": [
@@ -4145,6 +4145,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 31
+        },
+        {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
         },
         {
           "id": "cz-mlada-boleslav",
@@ -4174,14 +4182,6 @@
           "id": "cz-prague-national-theatre",
           "name": "Nationaal Theater",
           "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 63
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Karelsbrug",
-          "route": "/places/czechia/prague/charles-bridge",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 63
@@ -14415,6 +14415,14 @@
           "distance_km": 39
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -14453,14 +14461,6 @@
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 57
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "de": [
@@ -14481,6 +14481,14 @@
           "distance_km": 39
         },
         {
+          "id": "cz-benesov",
+          "name": "Beneschau",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -14519,14 +14527,6 @@
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 57
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "en": [
@@ -14547,6 +14547,14 @@
           "distance_km": 39
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -14585,14 +14593,6 @@
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 57
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "es": [
@@ -14613,6 +14613,14 @@
           "distance_km": 39
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -14651,14 +14659,6 @@
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 57
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "fr": [
@@ -14679,6 +14679,14 @@
           "distance_km": 39
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -14717,14 +14725,6 @@
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 57
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "it": [
@@ -14745,6 +14745,14 @@
           "distance_km": 39
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -14783,14 +14791,6 @@
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 57
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "nl": [
@@ -14811,6 +14811,14 @@
           "distance_km": 39
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-hluboka-nad-vltavou",
           "name": "Hluboká nad Vltavou",
           "route": "/places/czechia/hluboka-nad-vltavou",
@@ -14849,14 +14857,6 @@
           "country_code": "CZ",
           "type": "historic_area",
           "distance_km": 57
-        },
-        {
-          "id": "cz-strakonice",
-          "name": "Strakonice",
-          "route": "/places/czechia/strakonice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ]
     },
@@ -19063,6 +19063,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -19093,14 +19101,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 57
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Karlův most",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 57
         }
       ],
       "de": [
@@ -19127,6 +19127,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-benesov",
+          "name": "Beneschau",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
         },
         {
           "id": "cz-mlada-boleslav",
@@ -19159,14 +19167,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 57
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Karlsbrücke",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 57
         }
       ],
       "en": [
@@ -19193,6 +19193,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
         },
         {
           "id": "cz-mlada-boleslav",
@@ -19225,14 +19233,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 57
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Charles Bridge",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 57
         }
       ],
       "es": [
@@ -19259,6 +19259,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
         },
         {
           "id": "cz-mlada-boleslav",
@@ -19291,14 +19299,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 57
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Puente de Carlos",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 57
         }
       ],
       "fr": [
@@ -19325,6 +19325,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
         },
         {
           "id": "cz-mlada-boleslav",
@@ -19357,14 +19365,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 57
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Pont Charles",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 57
         }
       ],
       "it": [
@@ -19391,6 +19391,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
         },
         {
           "id": "cz-mlada-boleslav",
@@ -19423,14 +19431,6 @@
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 57
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Ponte Carlo",
-          "route": "/places/czechia/prague/charles-bridge",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 57
         }
       ],
       "nl": [
@@ -19457,6 +19457,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
         },
         {
           "id": "cz-mlada-boleslav",
@@ -19486,14 +19494,6 @@
           "id": "cz-prague-national-theatre",
           "name": "Nationaal Theater",
           "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 57
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Karelsbrug",
-          "route": "/places/czechia/prague/charles-bridge",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 57
@@ -19551,17 +19551,17 @@
           "distance_km": 50
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-prague-national-theatre",
           "name": "Národní divadlo",
           "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 51
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Karlův most",
-          "route": "/places/czechia/prague/charles-bridge",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 51
@@ -19617,17 +19617,17 @@
           "distance_km": 50
         },
         {
+          "id": "cz-benesov",
+          "name": "Beneschau",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-prague-national-theatre",
           "name": "Nationaltheater Prag",
           "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 51
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Karlsbrücke",
-          "route": "/places/czechia/prague/charles-bridge",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 51
@@ -19683,17 +19683,17 @@
           "distance_km": 50
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-prague-national-theatre",
           "name": "National Theatre",
           "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 51
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Charles Bridge",
-          "route": "/places/czechia/prague/charles-bridge",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 51
@@ -19749,17 +19749,17 @@
           "distance_km": 50
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-prague-national-theatre",
           "name": "Teatro Nacional",
           "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 51
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Puente de Carlos",
-          "route": "/places/czechia/prague/charles-bridge",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 51
@@ -19815,17 +19815,17 @@
           "distance_km": 50
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-prague-national-theatre",
           "name": "Théâtre national",
           "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 51
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Pont Charles",
-          "route": "/places/czechia/prague/charles-bridge",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 51
@@ -19881,17 +19881,17 @@
           "distance_km": 50
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-prague-national-theatre",
           "name": "Teatro Nazionale",
           "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 51
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Ponte Carlo",
-          "route": "/places/czechia/prague/charles-bridge",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 51
@@ -19947,17 +19947,17 @@
           "distance_km": 50
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-prague-national-theatre",
           "name": "Nationaal Theater",
           "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 51
-        },
-        {
-          "id": "cz-prague-charles-bridge",
-          "name": "Karelsbrug",
-          "route": "/places/czechia/prague/charles-bridge",
           "country_code": "CZ",
           "type": "landmark",
           "distance_km": 51
@@ -23255,6 +23255,14 @@
           "distance_km": 48
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -23269,14 +23277,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Národní divadlo",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 52
         }
       ],
       "de": [
@@ -23321,6 +23321,14 @@
           "distance_km": 48
         },
         {
+          "id": "cz-benesov",
+          "name": "Beneschau",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakonitz",
           "route": "/places/czechia/rakovnik",
@@ -23335,14 +23343,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Nationaltheater Prag",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 52
         }
       ],
       "en": [
@@ -23387,6 +23387,14 @@
           "distance_km": 48
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -23401,14 +23409,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "National Theatre",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 52
         }
       ],
       "es": [
@@ -23453,6 +23453,14 @@
           "distance_km": 48
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -23467,14 +23475,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nacional",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 52
         }
       ],
       "fr": [
@@ -23519,6 +23519,14 @@
           "distance_km": 48
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -23533,14 +23541,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Théâtre national",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 52
         }
       ],
       "it": [
@@ -23585,6 +23585,14 @@
           "distance_km": 48
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -23599,14 +23607,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
-        },
-        {
-          "id": "cz-prague-national-theatre",
-          "name": "Teatro Nazionale",
-          "route": "/places/czechia/prague/national-theatre",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 52
         }
       ],
       "nl": [
@@ -23651,6 +23651,14 @@
           "distance_km": 48
         },
         {
+          "id": "cz-benesov",
+          "name": "Benešov",
+          "route": "/places/czechia/benesov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-rakovnik",
           "name": "Rakovník",
           "route": "/places/czechia/rakovnik",
@@ -23665,6 +23673,414 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 51
+        }
+      ]
+    },
+    "cz-benesov": {
+      "cs": [
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Václavské náměstí",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Národní divadlo",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Staroměstské náměstí",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karlův most",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Hrad Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Pražský hrad",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenzelsplatz",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Nationaltheater Prag",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Altstädter Ring",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karlsbrücke",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Burg Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Prager Burg",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kuttenberg",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslas Square",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "National Theatre",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Old Town Square",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Charles Bridge",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Karlštejn Castle",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Prague Castle",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Plaza de Wenceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nacional",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Plaza de la Ciudad Vieja",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Puente de Carlos",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Castillo de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Castillo de Praga",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Place Venceslas",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Théâtre national",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Place de la Vieille-Ville",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Pont Charles",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Château de Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Château de Prague",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Piazza San Venceslao",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-prague-national-theatre",
+          "name": "Teatro Nazionale",
+          "route": "/places/czechia/prague/national-theatre",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Piazza della Città Vecchia",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Ponte Carlo",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Castello di Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Castello di Praga",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-prague-wenceslas-square",
+          "name": "Wenceslausplein",
+          "route": "/places/czechia/prague/wenceslas-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 38
         },
         {
           "id": "cz-prague-national-theatre",
@@ -23672,7 +24088,55 @@
           "route": "/places/czechia/prague/national-theatre",
           "country_code": "CZ",
           "type": "landmark",
-          "distance_km": 52
+          "distance_km": 39
+        },
+        {
+          "id": "cz-prague-old-town",
+          "name": "Oudestadsplein",
+          "route": "/places/czechia/prague/old-town-square",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-prague-charles-bridge",
+          "name": "Karelsbrug",
+          "route": "/places/czechia/prague/charles-bridge",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 39
+        },
+        {
+          "id": "cz-karlstejn",
+          "name": "Burcht Karlštejn",
+          "route": "/places/czechia/karlstejn",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-prague-castle",
+          "name": "Praagse Burcht",
+          "route": "/places/czechia/prague/castle",
+          "country_code": "CZ",
+          "type": "landmark",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-tabor",
+          "name": "Tábor",
+          "route": "/places/czechia/tabor",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
         }
       ]
     }
