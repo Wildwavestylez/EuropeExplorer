@@ -40,3 +40,10 @@ test("Czechia country hub links to the Central Bohemia guide", () => {
   const countryHub = readFileSync(new URL("../../functions/[lang]/places/czechia.js", import.meta.url), "utf8");
   assert.match(countryHub, /regionCard\(t\.central, '\/' \+ lang \+ '\/places\/czechia\/central-bohemia'\)/);
 });
+
+test("all seven localized Poděbrady routes are present in the sitemap", () => {
+  const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
+  for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
+    assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/czechia/podebrady"));
+  }
+});
