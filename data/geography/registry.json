@@ -1,5 +1,5 @@
 {
-  "registry_version": 23,
+  "registry_version": 24,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-03",
   "supported_languages": [
@@ -2694,6 +2694,47 @@
       ],
       "editorial_notes": "Historické severočeské centrum sklářství a bižuterie s mezinárodním exportem; Nová radnice na Mírovém náměstí, Státní muzeum skla a bižuterie a přehrada Mšeno (Jablonecké moře). Reprezentativní bod je u Nové radnice na Mírovém náměstí.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-turnov",
+      "name": "Turnov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/turnov",
+      "source_file": "functions/[lang]/places/czechia/turnov.js",
+      "coordinates": {
+        "lat": 50.5874406,
+        "lon": 15.1581
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Turnov",
+        "de": "Turnau",
+        "en": "Turnov",
+        "es": "Turnov",
+        "fr": "Turnov",
+        "it": "Turnov",
+        "nl": "Turnov"
+      },
+      "aliases": [
+        "Turnau",
+        "Turnov"
+      ],
+      "editorial_notes": "Historické město na Jizeře a přirozená brána do Českého ráje; světové centrum broušení drahokamů a výroby šperků s českými granáty, kamenářské bratrstvo (1715), odborná šperkařská škola (1884), Muzeum Českého ráje (1886), synagoga a Dlaskův statek v Dolánkách."
     }
   ]
 }
