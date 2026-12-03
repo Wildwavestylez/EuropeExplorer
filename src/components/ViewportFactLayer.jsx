@@ -13,6 +13,7 @@ import museumIcon from '../assets/map-icons/gold-symbols/museum.svg'
 import archaeologicalSiteIcon from '../assets/map-icons/gold-symbols/archaeological-site.svg'
 import natureIcon from '../assets/map-icons/gold-symbols/nature.svg'
 import viewpointLandscapeIcon from '../assets/map-icons/gold-symbols/viewpoint-landscape.svg'
+import parkGardenIcon from '../assets/map-icons/gold-symbols/park-garden.svg'
 
 // Add a country here only when its published source is ready.
 // Broad envelopes decide which country sources may intersect the viewport;
@@ -135,6 +136,7 @@ const MAP_CATEGORY_IMAGES = {
   archaeological_site: { src: archaeologicalSiteIcon, alt: 'Archaeological site' },
   nature: { src: natureIcon, alt: 'Nature' },
   viewpoint_landscape: { src: viewpointLandscapeIcon, alt: 'Viewpoint / landscape' },
+  park_garden: { src: parkGardenIcon, alt: 'Park / garden' },
 }
 
 const MAP_CATEGORY_ICONS = {
