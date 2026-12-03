@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 270" role="img" aria-labelledby="title">
+<title id="title">Europe Explorer Gold Symbols — Museum</title>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5a8"/><stop offset=".22" stop-color="#ffd83d"/><stop offset=".58" stop-color="#f2a900"/><stop offset="1" stop-color="#b96b00"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe98a"/><stop offset="1" stop-color="#c97900"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#294d69"/><stop offset="1" stop-color="#10243a"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c94732"/><stop offset="1" stop-color="#7c1d1b"/></linearGradient>
+</defs>
+<!-- dome -->
+<g stroke="#10243a" stroke-width="7" stroke-linejoin="round">
+ <path d="M116 46a12 12 0 0 1 24 0v12h-24z" fill="url(#gold)"/>
+ <circle cx="128" cy="12" r="8" fill="url(#gold)"/>
+ <path d="M93 78a35 35 0 0 1 70 0v26H93z" fill="url(#blue)"/>
+ <path d="M128 46v57M106 59l-5 39M150 59l5 39" fill="none" stroke="#ffd95a" stroke-width="5"/>
+ <path d="M84 91h88v14H84z" fill="url(#edge)"/>
+ <!-- main body -->
+ <path d="M20 115h216v130H20z" fill="url(#gold)"/>
+ <path d="M10 115L128 48l118 67v13H10z" fill="url(#gold)"/>
+ <path d="M31 111l97-54 97 54" fill="none" stroke="#fff0a0" stroke-width="5"/>
+ <path d="M15 124h226v14H15zM20 139h216v9H20z" fill="url(#edge)"/>
+ <!-- pilasters and columns -->
+ <path d="M31 146h17v86H31zM208 146h17v86h-17z" fill="url(#edge)"/>
+ <path d="M25 141h29v12H25zM202 141h29v12h-29zM24 229h31v12H24zM201 229h31v12h-31z" fill="url(#edge)"/>
+ <path d="M71 151h17v81H71zM168 151h17v81h-17z" fill="url(#edge)"/>
+ <path d="M64 145h31v14H64zM161 145h31v14h-31zM63 228h33v13H63zM160 228h33v13h-33z" fill="url(#edge)"/>
+ <!-- capitals -->
+ <path d="M64 145q15-20 30 0M161 145q15-20 30 0" fill="none" stroke="#ffd95a" stroke-width="7"/>
+ <!-- base -->
+ <path d="M12 241h232v13H12zM6 254h244v9H6z" fill="url(#edge)"/>
+</g>
+<!-- pediment field and museum title -->
+<path d="M55 111l73-42 73 42z" fill="url(#blue)" stroke="#10243a" stroke-width="5" stroke-linejoin="round"/>
+<g fill="url(#gold)" stroke="#10243a" stroke-width="2">
+ <path d="M93 93q-13-15-20-4 8 13 20 4M99 88q-5-20-16-14 1 15 16 14M163 93q13-15 20-4-8 13-20 4M157 88q5-20 16-14-1 15-16 14"/>
+</g>
+<text x="128" y="108" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="bold" letter-spacing="1.5" fill="#ffd83d" stroke="#10243a" stroke-width=".8">MUSEUM</text>
+<!-- arched windows -->
+<g fill="url(#blue)" stroke="#10243a" stroke-width="4">
+ <path d="M17 183a17 17 0 0 1 34 0v39H17zM205 183a17 17 0 0 1 34 0v39h-34z"/>
+ <path d="M95 165a16 16 0 0 1 32 0v34H95zM129 165a16 16 0 0 1 32 0v34h-32z"/>
+</g>
+<g stroke="#ffd95a" stroke-width="3">
+ <path d="M34 167v55M222 167v55M112 154v45M145 154v45M18 199h33M205 199h33"/>
+</g>
+<!-- central entrance -->
+<path d="M99 245v-46a29 29 0 0 1 58 0v46z" fill="url(#blue)" stroke="#10243a" stroke-width="5"/>
+<path d="M128 179v66M105 216h46" stroke="#ffd95a" stroke-width="3"/>
+<path d="M108 246v-42h18v42M130 204h18v42" fill="none" stroke="#ffd95a" stroke-width="2"/>
+<!-- museum exhibit banners -->
+<g stroke="#10243a" stroke-width="3" stroke-linejoin="round">
+ <path d="M55 151h-8v63l24-12 24 12v-63h-8" fill="url(#red)"/>
+ <path d="M169 151h-8v63l24-12 24 12v-63h-8" fill="url(#red)"/>
+ <path d="M55 151h31M169 151h31" stroke="#ffd95a" stroke-width="5"/>
+</g>
+<!-- vase and fossil emblems -->
+<g fill="url(#gold)" stroke="#10243a" stroke-width="2.5" stroke-linejoin="round">
+ <path d="M66 168h12l-2 7 7 8-4 19H65l-4-19 7-8z"/>
+ <path d="M180 174q-8 0-8 8l5 5-2 8 9 3 6-7 9 2 4-9-8-4-3-7z"/>
+ <circle cx="181" cy="181" r="2" fill="#10243a"/><circle cx="194" cy="183" r="2" fill="#10243a"/>
+</g>
+</svg>
