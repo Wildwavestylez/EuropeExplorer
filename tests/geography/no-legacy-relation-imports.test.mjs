@@ -40,3 +40,20 @@ test("generated relation loader resolves representative destination shards", asy
     assert.equal(locales.cs?.length, 8, id + " must expose eight Czech neighbours");
   }
 });
+
+test("production relation generator has no legacy writer, CLI or oracle imports", () => {
+  const generator = fs.readFileSync(
+    path.join(ROOT, "scripts/geography/generate-relations.mjs"),
+    "utf8"
+  );
+  assert.doesNotMatch(generator, /\\bbuildRelations\\b|--legacy|relations-data\\.js|relations\\.json/);
+
+  const oracleImports = sourceFiles(path.join(ROOT, "tests/geography")).flatMap(file => {
+    const source = fs.readFileSync(file, "utf8");
+    const pattern = /import\\s*\\{[^}]*\\b(?:buildRelations|haversineKm)\\b[^}]*\\}\\s*from\\s*(['"])[^'"]*scripts\\/geography\\/generate-relations\\.mjs\\1/g;
+    return [...source.matchAll(pattern)].map(() =>
+      path.relative(ROOT, file).split(path.sep).join("/")
+    );
+  });
+  assert.deepEqual(oracleImports, []);
+});
