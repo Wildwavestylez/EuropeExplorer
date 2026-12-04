@@ -41,6 +41,24 @@ export async function planIncrementalGeographyUpdate({
   if (!added) {
     throw new Error("The new destination must be active and eligible: " + destinationId);
   }
+  if (sourceIndexManifest.source_count !== active.length - 1) {
+    throw new Error("Source-index count does not match a single newly added destination.");
+  }
+  if (sourceIndexManifest.source_registry_version >= registry.registry_version) {
+    throw new Error("Source-index manifest is not older than the updated registry.");
+  }
+
+  const addedSourceCellId = getSpatialCellId(added.coordinates);
+  const previousAddedCell = sourceIndexManifest.cells.find(cell => cell.id === addedSourceCellId);
+  if (previousAddedCell) {
+    const previousAddedShard = await loadSourceIndexCell(previousAddedCell);
+    if (!previousAddedShard || previousAddedShard.cell_id !== addedSourceCellId || !Array.isArray(previousAddedShard.sources)) {
+      throw new Error("Invalid source-index cell shard: " + addedSourceCellId);
+    }
+    if (previousAddedShard.sources.some(source => source.id === destinationId)) {
+      throw new Error("Destination is already present in the source index: " + destinationId);
+    }
+  }
 
   const spatial = buildSpatialShards(registry);
   const spatialCellsByFile = new Map(Object.entries(spatial.shards));
