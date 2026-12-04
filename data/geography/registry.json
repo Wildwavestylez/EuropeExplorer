@@ -1,5 +1,5 @@
 {
-  "registry_version": 40,
+  "registry_version": 41,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3416,6 +3416,47 @@
         "Leitomischl"
       ],
       "editorial_notes": "Renesanční arkádový zámek se sgrafitovou výzdobou, stavěný 1568–1581, zapsaný na seznam UNESCO roku 1999; dochované zámecké divadlo z let 1796–1797; v zámeckém pivovaru se narodil Bedřich Smetana; Portmoneum uchovává Váchalovu výmalbu; Smetanovo náměstí je téměř 500 metrů dlouhé. Reprezentativní bod je v areálu zámku dle UNESCO.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-svitavy",
+      "name": "Svitavy",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/svitavy",
+      "source_file": "functions/[lang]/places/czechia/svitavy.js",
+      "coordinates": {
+        "lat": 49.7546583,
+        "lon": 16.4725583
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Svitavy",
+        "de": "Zwittau",
+        "en": "Svitavy",
+        "es": "Svitavy",
+        "fr": "Svitavy",
+        "it": "Svitavy",
+        "nl": "Svitavy"
+      },
+      "aliases": [
+        "Zwittau"
+      ],
+      "editorial_notes": "Historické město na středověké cestě mezi Čechami a Moravou; protáhlé náměstí Míru s podloubím, někdejší centrum soukenictví a textilní výroby. Ottendorferova veřejná knihovna a čítárna, otevřená roku 1892 díky mecenáši Valentinu Oswaldu Ottendorferovi, dnes hostí také Muzeum esperanta. Reprezentativní bod je Ottendorferova knihovna.",
       "created_from": "new_city_landing_page"
     }
   ]
