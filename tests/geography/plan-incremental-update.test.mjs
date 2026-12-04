@@ -64,7 +64,8 @@ test("incremental plan matches full nearest-eight oracle and emits only targeted
     spatialManifest: previousSpatial.manifest,
     loadSpatialCell: async cell => oldSpatialShards.get(cell.file),
     sourceIndexManifest: previousIndex.manifest,
-    loadSourceIndexCell: async cell => oldIndexShards.get(cell.file)
+    loadSourceIndexCell: async cell => oldIndexShards.get(cell.file),
+    existingRelationIds: oldDestinations.map(destination => destination.id)
   });
 
   const oracle = buildRelations(nextRegistry, RULES);
