@@ -110,11 +110,14 @@ export async function planIncrementalGeographyUpdate({
   if (spatialManifest.destination_count !== active.length - 1) {
     throw new Error("Spatial-manifest count does not match a single newly added destination.");
   }
+  const expectedPreviousRegistryVersion = registry.registry_version - 1;
   if (
-    sourceIndexManifest.source_registry_version >= registry.registry_version
-    || spatialManifest.source_registry_version >= registry.registry_version
+    !Number.isSafeInteger(registry.registry_version)
+    || expectedPreviousRegistryVersion < 0
+    || sourceIndexManifest.source_registry_version !== expectedPreviousRegistryVersion
+    || spatialManifest.source_registry_version !== expectedPreviousRegistryVersion
   ) {
-    throw new Error("Spatial/source-index manifests are not older than the updated registry.");
+    throw new Error("Spatial/source-index manifests must match the immediately preceding registry version.");
   }
 
   const addedCellId = getSpatialCellId(added.coordinates);
