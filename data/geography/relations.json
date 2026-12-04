@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generation_mode": "global_nearest_eight",
-  "source_registry_version": 31,
+  "generation_mode": "global_nearest_eight_incremental_add",
+  "source_registry_version": 32,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -21,7 +21,7 @@
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 78,
+  "destination_count": 79,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -5186,12 +5186,12 @@
           "distance_km": 46
         },
         {
-          "id": "cz-jicin",
-          "name": "Jičín",
-          "route": "/places/czechia/jicin",
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 57
+          "distance_km": 50
         }
       ],
       "de": [
@@ -5252,12 +5252,12 @@
           "distance_km": 46
         },
         {
-          "id": "cz-jicin",
-          "name": "Gitschin",
-          "route": "/places/czechia/jicin",
+          "id": "cz-vrchlabi",
+          "name": "Hohenelbe",
+          "route": "/places/czechia/vrchlabi",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 57
+          "distance_km": 50
         }
       ],
       "en": [
@@ -5318,12 +5318,12 @@
           "distance_km": 46
         },
         {
-          "id": "cz-jicin",
-          "name": "Jičín",
-          "route": "/places/czechia/jicin",
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 57
+          "distance_km": 50
         }
       ],
       "es": [
@@ -5384,12 +5384,12 @@
           "distance_km": 46
         },
         {
-          "id": "cz-jicin",
-          "name": "Jičín",
-          "route": "/places/czechia/jicin",
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 57
+          "distance_km": 50
         }
       ],
       "fr": [
@@ -5450,12 +5450,12 @@
           "distance_km": 46
         },
         {
-          "id": "cz-jicin",
-          "name": "Jičín",
-          "route": "/places/czechia/jicin",
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 57
+          "distance_km": 50
         }
       ],
       "it": [
@@ -5516,12 +5516,12 @@
           "distance_km": 46
         },
         {
-          "id": "cz-jicin",
-          "name": "Jičín",
-          "route": "/places/czechia/jicin",
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 57
+          "distance_km": 50
         }
       ],
       "nl": [
@@ -5582,12 +5582,12 @@
           "distance_km": 46
         },
         {
-          "id": "cz-jicin",
-          "name": "Jičín",
-          "route": "/places/czechia/jicin",
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 57
+          "distance_km": 50
         }
       ]
     },
@@ -6546,6 +6546,14 @@
           "distance_km": 42
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-kolin",
           "name": "Kolín",
           "route": "/places/czechia/kolin",
@@ -6576,14 +6584,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "de": [
@@ -6610,6 +6610,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Hohenelbe",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
         },
         {
           "id": "cz-kolin",
@@ -6642,14 +6650,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "en": [
@@ -6676,6 +6676,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
         },
         {
           "id": "cz-kolin",
@@ -6705,14 +6713,6 @@
           "id": "cz-semily",
           "name": "Semily",
           "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
@@ -6744,6 +6744,14 @@
           "distance_km": 42
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-kolin",
           "name": "Kolín",
           "route": "/places/czechia/kolin",
@@ -6771,14 +6779,6 @@
           "id": "cz-semily",
           "name": "Semily",
           "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
@@ -6810,6 +6810,14 @@
           "distance_km": 42
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-kolin",
           "name": "Kolín",
           "route": "/places/czechia/kolin",
@@ -6837,14 +6845,6 @@
           "id": "cz-semily",
           "name": "Semily",
           "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
@@ -6876,6 +6876,14 @@
           "distance_km": 42
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-kolin",
           "name": "Kolín",
           "route": "/places/czechia/kolin",
@@ -6903,14 +6911,6 @@
           "id": "cz-semily",
           "name": "Semily",
           "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
@@ -6942,6 +6942,14 @@
           "distance_km": 42
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-kolin",
           "name": "Kolín",
           "route": "/places/czechia/kolin",
@@ -6969,14 +6977,6 @@
           "id": "cz-semily",
           "name": "Semily",
           "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 56
@@ -7018,6 +7018,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -7040,14 +7048,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-ceska-lipa",
-          "name": "Česká Lípa",
-          "route": "/places/czechia/ceska-lipa",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "de": [
@@ -7084,6 +7084,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Hohenelbe",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-jicin",
           "name": "Gitschin",
           "route": "/places/czechia/jicin",
@@ -7106,14 +7114,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-ceska-lipa",
-          "name": "Böhmisch Leipa",
-          "route": "/places/czechia/ceska-lipa",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "en": [
@@ -7150,6 +7150,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -7172,14 +7180,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-ceska-lipa",
-          "name": "Česká Lípa",
-          "route": "/places/czechia/ceska-lipa",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "es": [
@@ -7216,6 +7216,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -7238,14 +7246,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-ceska-lipa",
-          "name": "Česká Lípa",
-          "route": "/places/czechia/ceska-lipa",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "fr": [
@@ -7282,6 +7282,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -7304,14 +7312,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-ceska-lipa",
-          "name": "Česká Lípa",
-          "route": "/places/czechia/ceska-lipa",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "it": [
@@ -7348,6 +7348,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -7370,14 +7378,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-ceska-lipa",
-          "name": "Česká Lípa",
-          "route": "/places/czechia/ceska-lipa",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "nl": [
@@ -7414,6 +7414,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -7436,14 +7444,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-ceska-lipa",
-          "name": "Česká Lípa",
-          "route": "/places/czechia/ceska-lipa",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ]
     },
@@ -7464,6 +7464,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 22
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
         },
         {
           "id": "cz-mlada-boleslav",
@@ -7504,14 +7512,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 42
         }
       ],
       "de": [
@@ -7530,6 +7530,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 22
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Hohenelbe",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
         },
         {
           "id": "cz-mlada-boleslav",
@@ -7570,14 +7578,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Reichenberg",
-          "route": "/places/czechia/liberec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 42
         }
       ],
       "en": [
@@ -7596,6 +7596,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 22
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
         },
         {
           "id": "cz-mlada-boleslav",
@@ -7633,14 +7641,6 @@
           "id": "cz-trutnov",
           "name": "Trutnov",
           "route": "/places/czechia/trutnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 42
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
@@ -7664,6 +7664,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -7699,14 +7707,6 @@
           "id": "cz-trutnov",
           "name": "Trutnov",
           "route": "/places/czechia/trutnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 42
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
@@ -7730,6 +7730,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -7765,14 +7773,6 @@
           "id": "cz-trutnov",
           "name": "Trutnov",
           "route": "/places/czechia/trutnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 42
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
@@ -7796,6 +7796,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -7831,14 +7839,6 @@
           "id": "cz-trutnov",
           "name": "Trutnov",
           "route": "/places/czechia/trutnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 42
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
@@ -7862,6 +7862,14 @@
           "distance_km": 22
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
           "id": "cz-mlada-boleslav",
           "name": "Mladá Boleslav",
           "route": "/places/czechia/mlada-boleslav",
@@ -7897,14 +7905,6 @@
           "id": "cz-trutnov",
           "name": "Trutnov",
           "route": "/places/czechia/trutnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 42
-        },
-        {
-          "id": "cz-liberec",
-          "name": "Liberec",
-          "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
@@ -15354,6 +15354,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -15392,14 +15400,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 80
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 81
         }
       ],
       "de": [
@@ -15418,6 +15418,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 33
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Hohenelbe",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
         },
         {
           "id": "cz-jicin",
@@ -15458,14 +15466,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 80
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 81
         }
       ],
       "en": [
@@ -15486,6 +15486,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -15524,14 +15532,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 80
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 81
         }
       ],
       "es": [
@@ -15552,6 +15552,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -15590,14 +15598,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 80
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 81
         }
       ],
       "fr": [
@@ -15618,6 +15618,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -15656,14 +15664,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 80
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 81
         }
       ],
       "it": [
@@ -15684,6 +15684,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -15722,14 +15730,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 80
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 81
         }
       ],
       "nl": [
@@ -15750,6 +15750,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
@@ -15788,14 +15796,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 80
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 81
         }
       ]
     },
@@ -23714,6 +23714,14 @@
           "distance_km": 18
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
           "id": "cz-liberec",
           "name": "Liberec",
           "route": "/places/czechia/liberec",
@@ -23744,14 +23752,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "de": [
@@ -23778,6 +23778,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 18
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Hohenelbe",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
         },
         {
           "id": "cz-liberec",
@@ -23810,14 +23818,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "en": [
@@ -23846,6 +23846,14 @@
           "distance_km": 18
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
           "id": "cz-liberec",
           "name": "Liberec",
           "route": "/places/czechia/liberec",
@@ -23876,14 +23884,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "es": [
@@ -23912,6 +23912,14 @@
           "distance_km": 18
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
           "id": "cz-liberec",
           "name": "Liberec",
           "route": "/places/czechia/liberec",
@@ -23942,14 +23950,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "fr": [
@@ -23978,6 +23978,14 @@
           "distance_km": 18
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
           "id": "cz-liberec",
           "name": "Liberec",
           "route": "/places/czechia/liberec",
@@ -24008,14 +24016,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "it": [
@@ -24044,6 +24044,14 @@
           "distance_km": 18
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
           "id": "cz-liberec",
           "name": "Liberec",
           "route": "/places/czechia/liberec",
@@ -24074,14 +24082,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "nl": [
@@ -24110,6 +24110,14 @@
           "distance_km": 18
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
           "id": "cz-liberec",
           "name": "Liberec",
           "route": "/places/czechia/liberec",
@@ -24140,14 +24148,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ]
     },
@@ -28330,6 +28330,14 @@
     "cz-trutnov": {
       "cs": [
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -28384,17 +28392,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 65
-        },
-        {
-          "id": "cz-frydlant",
-          "name": "Frýdlant",
-          "route": "/places/czechia/frydlant",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 71
         }
       ],
       "de": [
+        {
+          "id": "cz-vrchlabi",
+          "name": "Hohenelbe",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
         {
           "id": "cz-nachod",
           "name": "Nachod",
@@ -28450,18 +28458,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 65
-        },
-        {
-          "id": "cz-frydlant",
-          "name": "Friedland",
-          "route": "/places/czechia/frydlant",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 71
         }
       ],
       "en": [
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -28516,18 +28524,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 65
-        },
-        {
-          "id": "cz-frydlant",
-          "name": "Frýdlant",
-          "route": "/places/czechia/frydlant",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 71
         }
       ],
       "es": [
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -28582,18 +28590,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 65
-        },
-        {
-          "id": "cz-frydlant",
-          "name": "Frýdlant",
-          "route": "/places/czechia/frydlant",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 71
         }
       ],
       "fr": [
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -28648,18 +28656,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 65
-        },
-        {
-          "id": "cz-frydlant",
-          "name": "Frýdlant",
-          "route": "/places/czechia/frydlant",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 71
         }
       ],
       "it": [
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -28714,18 +28722,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 65
-        },
-        {
-          "id": "cz-frydlant",
-          "name": "Frýdlant",
-          "route": "/places/czechia/frydlant",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 71
         }
       ],
       "nl": [
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -28780,14 +28788,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 65
-        },
-        {
-          "id": "cz-frydlant",
-          "name": "Frýdlant",
-          "route": "/places/czechia/frydlant",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 71
         }
       ]
     },
@@ -28834,6 +28834,14 @@
           "distance_km": 27
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
@@ -28845,14 +28853,6 @@
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
@@ -28900,6 +28900,14 @@
           "distance_km": 27
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Hohenelbe",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-frydlant",
           "name": "Friedland",
           "route": "/places/czechia/frydlant",
@@ -28911,14 +28919,6 @@
           "id": "cz-ceska-lipa",
           "name": "Böhmisch Leipa",
           "route": "/places/czechia/ceska-lipa",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
@@ -28966,6 +28966,14 @@
           "distance_km": 27
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
@@ -28977,14 +28985,6 @@
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
@@ -29032,6 +29032,14 @@
           "distance_km": 27
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
@@ -29043,14 +29051,6 @@
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
@@ -29098,6 +29098,14 @@
           "distance_km": 27
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
@@ -29109,14 +29117,6 @@
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
@@ -29164,6 +29164,14 @@
           "distance_km": 27
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
@@ -29175,14 +29183,6 @@
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
@@ -29230,6 +29230,14 @@
           "distance_km": 27
         },
         {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-frydlant",
           "name": "Frýdlant",
           "route": "/places/czechia/frydlant",
@@ -29241,14 +29249,6 @@
           "id": "cz-ceska-lipa",
           "name": "Česká Lípa",
           "route": "/places/czechia/ceska-lipa",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
-        },
-        {
-          "id": "cz-nymburk",
-          "name": "Nymburk",
-          "route": "/places/czechia/nymburk",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 45
@@ -36212,6 +36212,470 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 208
+        }
+      ]
+    },
+    "cz-vrchlabi": {
+      "cs": [
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trautenau",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Gitschin",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnau",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Gablonz an der Neiße",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Reichenberg",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Nachod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Königgrätz",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 20
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 28
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-jablonec-nad-nisou",
+          "name": "Jablonec nad Nisou",
+          "route": "/places/czechia/jablonec-nad-nisou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-liberec",
+          "name": "Liberec",
+          "route": "/places/czechia/liberec",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
         }
       ]
     }
