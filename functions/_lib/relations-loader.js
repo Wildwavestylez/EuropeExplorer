@@ -10,6 +10,7 @@ const loaders = {
   "cz-ceska-trebova": () => import("../../data/geography/relations/cz-ceska-trebova.json", { assert: { type: "json" } }),
   "cz-ceske-budejovice": () => import("../../data/geography/relations/cz-ceske-budejovice.json", { assert: { type: "json" } }),
   "cz-cesky-krumlov": () => import("../../data/geography/relations/cz-cesky-krumlov.json", { assert: { type: "json" } }),
+  "cz-cesky-tesin": () => import("../../data/geography/relations/cz-cesky-tesin.json", { assert: { type: "json" } }),
   "cz-cheb": () => import("../../data/geography/relations/cz-cheb.json", { assert: { type: "json" } }),
   "cz-chomutov": () => import("../../data/geography/relations/cz-chomutov.json", { assert: { type: "json" } }),
   "cz-chrudim": () => import("../../data/geography/relations/cz-chrudim.json", { assert: { type: "json" } }),

@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-cesky-tesin",
+      "name": "Český Těšín",
+      "route": "/places/czechia/cesky-tesin",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.746317,
+        "lon": 18.625572
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Český Těšín",
+        "de": "Český Těšín",
+        "en": "Český Těšín",
+        "es": "Český Těšín",
+        "fr": "Český Těšín",
+        "it": "Český Těšín",
+        "nl": "Český Těšín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-havirov",
       "name": "Havířov",
       "route": "/places/czechia/havirov",
