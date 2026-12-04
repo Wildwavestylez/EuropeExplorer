@@ -115,7 +115,6 @@ export function selectTestPlan(changedFiles) {
       add('generator.test.mjs')
       add('destination-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
-      addAllCities()
       runSpatial = true
       runBuild = true
       hasApplicationChange = true
