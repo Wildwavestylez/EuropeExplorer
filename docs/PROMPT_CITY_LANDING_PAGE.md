@@ -253,6 +253,39 @@ Pokud nemůžeš některou věc skutečně otestovat, výslovně to uveď. Nikdy
 
 ## 10. PRACOVNÍ REŽIM
 
+### Ochrana konverzace a práce s velkými generovanými soubory — POVINNÉ
+
+Cílem je udržet pracovní konverzaci lehkou. Velké datové soubory patří do repozitáře, nikoli do historie chatu.
+
+1. **Nikdy nevkládej ani nepřikládej do konverzace celý obsah** těchto souborů:
+   - `data/geography/relations-data.js` (runtime data geografických vztahů);
+   - `data/geography/relations.json` (úplný generovaný přehled vztahů);
+   - `data/geography/registry.json` (centrální registr);
+   - `public/sitemap.xml` (úplná sitemap);
+   - ani jiné velké generované JSON, JS, XML nebo datové soubory.
+   Zákaz platí i tehdy, když byl soubor právě změněn nebo znovu vygenerován.
+
+2. Tyto soubory upravuj přímo v repozitáři pomocí příslušného nástroje/API. Po úspěšném zápisu **nevyžaduj jejich opětovné načtení do konverzace jen kvůli potvrzení**. Použij potvrzení zápisu od GitHubu, commit SHA a případně stručná metadata vrácená nástrojem.
+
+3. Po aktualizaci geografické sítě nikdy nevypisuj obsah `relations-data.js` ani `relations.json`. Pro kontrolu nové stránky zobraz pouze jejích nejvýše osm výsledných sousedů v potřebném jazyce, pokud je tato kontrola skutečně nutná. Nezobrazuj kompletní vztahy ostatních destinací.
+
+4. Po změně registru, sitemap nebo testů uveď pouze:
+   - cestu změněného souboru;
+   - stručný popis změny;
+   - potvrzení úspěšného zápisu;
+   - commit SHA.
+   Nezakládej v konverzaci souborové přílohy ani karty s kompletními výstupy. Pokud nástroj automaticky nabízí pouze odkaz na soubor, nepřidávej jeho celý obsah do odpovědi.
+
+5. Při běžném CITY MODE načti pouze nezbytné části vstupních souborů. Pokud potřebuješ ověřit konkrétní záznam registru nebo vztahů, použij cílené vyhledání či omezený výřez. Nečti znovu celý soubor jen proto, že se změnilo jedno město.
+
+6. Zachovej plnou funkčnost webu. Toto pravidlo **neznamená** vynechat aktualizaci registru, geografických vztahů, sitemap, překladů ani testů. Mění se pouze způsob práce a předávání výsledků: úplné soubory se ukládají do GitHubu, do konverzace se vrací jen stručné potvrzení.
+
+7. Při závěrečném souhrnu vždy odděl:
+   - soubory skutečně změněné v repozitáři;
+   - soubory pouze ověřené;
+   - kontroly, které nebylo možné provést.
+   Nikdy netvrď, že byl soubor úspěšně zapsán nebo testován, pokud to nepotvrdil příslušný nástroj.
+
 ### Oddělení pracovních režimů
 
 - **CITY MODE (výchozí):** dokonči pouze zadané město. Standard a reference načti jednou za pracovní sérii, pokud se nezměnily. Neotvírej stránky ostatních měst. Pro sousedy použij pouze metadata registru a osm nejbližších způsobilých výsledků. Otestuj právě vytvořené město ve všech sedmi jazycích.
