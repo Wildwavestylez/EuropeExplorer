@@ -9,10 +9,45 @@ const writeModule = (p, value) => fs.writeFileSync(path.join(ROOT, p), "export d
 const writeRelationShards = (output, previousOutput = null) => {
   const directory = path.join(ROOT, "data/geography/relations");
   fs.mkdirSync(directory, {recursive: true});
-  for (const [id, locales] of Object.entries(output.relations)) {
+  const ids = Object.keys(output.relations).sort();
+
+  for (const id of ids) {
+    if (!/^[a-z0-9-]+$/.test(id)) throw Error("Unsafe destination ID for relation shard: " + id);
+    const locales = output.relations[id];
     if (previousOutput && JSON.stringify(previousOutput.relations?.[id]) === JSON.stringify(locales)) continue;
     writeJson("data/geography/relations/" + id + ".json", {destination_id: id, locales});
   }
+
+  // Remove only generated shard files that are no longer present in canonical output.
+  const activeFiles = new Set(ids.map(id => id + ".json"));
+  for (const filename of fs.readdirSync(directory)) {
+    if (/^[a-z0-9-]+\\.json$/.test(filename) && !activeFiles.has(filename)) {
+      fs.unlinkSync(path.join(directory, filename));
+    }
+  }
+};
+
+const writeRelationLoader = output => {
+  const ids = Object.keys(output.relations).sort();
+  const lines = [
+    "// Generated relation-shard loader. Do not edit by hand.",
+    "// Each JSON import is literal so Vite/Cloudflare can include it in the Functions bundle.",
+    "const loaders = {",
+    ...ids.map(id => {
+      if (!/^[a-z0-9-]+$/.test(id)) throw Error("Unsafe destination ID for relation loader: " + id);
+      return `  ${JSON.stringify(id)}: () => import("../../data/geography/relations/${id}.json", { assert: { type: "json" } }),`;
+    }),
+    "};",
+    "",
+    "export async function getDestinationRelations(id) {",
+    "  const load = loaders[id];",
+    "  if (!load) return null;",
+    "  const module = await load();",
+    "  return module.default?.locales ?? null;",
+    "}",
+    ""
+  ];
+  fs.writeFileSync(path.join(ROOT, "functions/_lib/relations-loader.js"), lines.join("\\n"));
 };
 
 export function haversineKm(a, b) {
@@ -438,6 +473,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     writeJson("data/geography/relations.json", output);
     writeModule("data/geography/relations-data.js", output);
     writeRelationShards(output, existing);
+    writeRelationLoader(output);
     console.log("Incrementally updated " + destinationId + "; relation records: " + output.destination_count);
   } else {
     if (process.argv.length > 2) throw Error("Unknown arguments. Use --add <destination-id> or run without arguments for full generation.");
@@ -446,6 +482,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     writeJson("data/geography/relations.json", output);
     writeModule("data/geography/relations-data.js", output);
     writeRelationShards(output);
+    writeRelationLoader(output);
     console.log("Generated global nearest-eight network: " + output.destination_count + " destinations, no radius.");
   }
 }
