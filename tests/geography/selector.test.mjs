@@ -32,12 +32,13 @@ test('spatial implementation changes select spatial work without unrelated city 
   assert.equal(plan.tests.some(name => name === 'litomysl.test.mjs' || name === 'plzen.test.mjs'), false)
 })
 
-test('shared destination discovery changes select all dependent city checks', () => {
+test('shared destination discovery changes select comprehensive registry-wide integration checks', () => {
   const plan = selectTestPlan(['functions/_lib/destination-discovery.js'])
   assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
   assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
-  assert.ok(plan.tests.includes('litomysl.test.mjs'))
-  assert.ok(plan.tests.includes('chrudim.test.mjs'))
+  assert.equal(plan.tests.includes('litomysl.test.mjs'), false)
+  assert.equal(plan.tests.includes('chrudim.test.mjs'), false)
+  assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
 })
 
@@ -111,4 +112,13 @@ test('a regional landing-page change selects only that region page test', () => 
   assert.deepEqual(plan.tests, ['central-bohemia-region-page.test.mjs'])
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
+})
+
+test('shared navigation changes select only their dependent navigation checks', () => {
+  const prague = selectTestPlan(['functions/_lib/prague-navigation.js'])
+  assert.deepEqual(prague.tests, ['prague-navigation.test.mjs'])
+  const west = selectTestPlan(['functions/_lib/west-bohemia-navigation.js'])
+  assert.ok(west.tests.includes('west-bohemia-navigation.test.mjs'))
+  assert.ok(west.tests.includes('west-bohemia-region-page.test.mjs'))
+  assert.equal(west.runFullGeography, false)
 })
