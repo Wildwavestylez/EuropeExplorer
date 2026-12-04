@@ -122,3 +122,19 @@ test('shared navigation changes select only their dependent navigation checks', 
   assert.ok(west.tests.includes('west-bohemia-region-page.test.mjs'))
   assert.equal(west.runFullGeography, false)
 })
+
+test('combined destination and shared discovery changes merge only their required checks', () => {
+  const plan = selectTestPlan([
+    'functions/[lang]/places/czechia/chrudim.js',
+    'functions/_lib/destination-discovery.js',
+    'data/geography/relations/czechia/chrudim.json',
+  ])
+  assert.ok(plan.tests.includes('chrudim.test.mjs'))
+  assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
+  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
+  assert.equal(plan.tests.includes('litomysl.test.mjs'), false)
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runSpatial, false)
+  assert.equal(plan.runBuild, true)
+})
