@@ -1,5 +1,5 @@
-import {haversineKm} from "../../scripts/geography/distance.mjs";
-import {validateRegistry} from "../../scripts/geography/validate-registry.mjs";
+import {haversineKm} from "../../../scripts/geography/distance.mjs";
+import {validateRegistry} from "../../../scripts/geography/validate-registry.mjs";
 export {haversineKm, validateRegistry};
 
 const eligible = destination =>
