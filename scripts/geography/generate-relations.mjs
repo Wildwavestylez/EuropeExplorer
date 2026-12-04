@@ -6,10 +6,11 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..")
 const readJson = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8"));
 const writeJson = (p, value) => fs.writeFileSync(path.join(ROOT, p), JSON.stringify(value, null, 2) + "\n");
 const writeModule = (p, value) => fs.writeFileSync(path.join(ROOT, p), "export default " + JSON.stringify(value, null, 2) + ";\n");
-const writeRelationShards = output => {
+const writeRelationShards = (output, previousOutput = null) => {
   const directory = path.join(ROOT, "data/geography/relations");
   fs.mkdirSync(directory, {recursive: true});
   for (const [id, locales] of Object.entries(output.relations)) {
+    if (previousOutput && JSON.stringify(previousOutput.relations?.[id]) === JSON.stringify(locales)) continue;
     writeJson("data/geography/relations/" + id + ".json", {destination_id: id, locales});
   }
 };
@@ -436,7 +437,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     const output = addDestinationRelations(registry, rules, existing, destinationId);
     writeJson("data/geography/relations.json", output);
     writeModule("data/geography/relations-data.js", output);
-    writeRelationShards(output);
+    writeRelationShards(output, existing);
     console.log("Incrementally updated " + destinationId + "; relation records: " + output.destination_count);
   } else {
     if (process.argv.length > 2) throw Error("Unknown arguments. Use --add <destination-id> or run without arguments for full generation.");
