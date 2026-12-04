@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {buildSpatialShards} from "../../scripts/geography/build-spatial-shards.mjs";
 import {findNearestFromSpatialShards} from "../../scripts/geography/find-nearest-spatial.mjs";
-import {buildRelations} from "../../scripts/geography/generate-relations.mjs";
+import {buildRelations} from "./helpers/build-relations-oracle.mjs";
 
 const ORACLE_RULES = {selection: {max_links_per_page: 8}, search: {initial_radii_km: [30, 50, 70, 100, 150], expansion_factor: 1.5, maximum_radius_km: 20020}};
 
