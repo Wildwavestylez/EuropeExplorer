@@ -1,4 +1,4 @@
-import { destinationDiscoveryHtml } from '../../../../_lib/destination-discovery.js'
+import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/czechia/litomysl',CENTER={lat:'49.87361',lon:'16.31444',zoom:'16'},SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={src:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Litomy%C5%A1l%2C_z%C3%A1mek_Litomy%C5%A1l%2C_unik%C3%A1tn%C3%AD_sgrafita_na_fas%C3%A1d%C4%9B.jpg/1024px-Litomy%C5%A1l%2C_z%C3%A1mek_Litomy%C5%A1l%2C_unik%C3%A1tn%C3%AD_sgrafita_na_fas%C3%A1d%C4%9B.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Litomy%C5%A1l,_z%C3%A1mek_Litomy%C5%A1l,_unik%C3%A1tn%C3%AD_sgrafita_na_fas%C3%A1d%C4%9B.jpg',author:'Kristýna Kysilková / Wikimedia Commons',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
 const COUNTRY={cs:'Česká republika',de:'Tschechien',en:'Czechia',es:'Chequia',fr:'Tchéquie',it:'Cechia',nl:'Tsjechië'},LANGS={
