@@ -72,13 +72,21 @@ export function writeIncrementalPlan(plan, {root = ROOT, fsModule = fs} = {}) {
       installed.push(item.target);
     }
 
+    const cleanupWarnings = [];
     for (const item of backups) {
-      if (item.backup && exists(fsModule, item.backup)) fsModule.unlinkSync(item.backup);
+      if (item.backup && exists(fsModule, item.backup)) {
+        try {
+          fsModule.unlinkSync(item.backup);
+        } catch {
+          cleanupWarnings.push(path.relative(rootPath, item.backup).split(path.sep).join("/"));
+        }
+      }
     }
 
     return {
       written_count: installed.length,
-      written_paths: installed.map(file => path.relative(rootPath, file).split(path.sep).join("/"))
+      written_paths: installed.map(file => path.relative(rootPath, file).split(path.sep).join("/")),
+      cleanup_warnings: cleanupWarnings
     };
   } catch (error) {
     for (const target of installed.reverse()) {
