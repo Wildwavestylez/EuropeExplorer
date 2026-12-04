@@ -1,5 +1,5 @@
 {
-  "registry_version": 61,
+  "registry_version": 62,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -4115,7 +4115,48 @@
         "Friedek-Mistek"
       ],
       "editorial_notes": "Dvojměstí na obou březích Ostravice: moravský Místek s první písemnou zmínkou o předchůdci Friedeberg z roku 1267 a slezský Frýdek, který vyrostl kolem hradu ze 14. století. Frýdecký zámek hostí Muzeum Beskyd, Místek má historické náměstí Svobody s podloubím a mariánským sloupem. Obě města byla spojena 1. ledna 1943, úřední název Frýdek-Místek platí od 1. ledna 1955."
+    },
+    {
+      "id": "cz-novy-jicin",
+      "name": "Nový Jičín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/novy-jicin",
+      "source_file": "functions/[lang]/places/czechia/novy-jicin.js",
+      "coordinates": {
+        "lat": 49.595,
+        "lon": 18.0105
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nový Jičín",
+        "de": "Neu Titschein",
+        "en": "Nový Jičín",
+        "es": "Nový Jičín",
+        "fr": "Nový Jičín",
+        "it": "Nový Jičín",
+        "nl": "Nový Jičín"
+      },
+      "aliases": [
+        "Novy Jicin",
+        "Neutitschein",
+        "Neu Titschein"
+      ],
+      "editorial_notes": "Historické město na křižovatce obchodních cest s pravidelným čtvercovým Masarykovým náměstím a podloubím po celém obvodu. První písemná zmínka 1313; po požáru 1503 se rozšířila kamenná zástavba a arkády. Žerotínský zámek hostí Muzeum Novojičínska s významnou sbírkou klobouků; město je spojeno s více než čtyřsetletou tradicí kloboučnictví. V Laudonově domě zemřel 14. července 1790 rakouský polní maršál Ernst Gideon von Laudon."
     }
   ]
 }
-
