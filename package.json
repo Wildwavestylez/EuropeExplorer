@@ -8,7 +8,6 @@
     "build": "vite build",
     "preview": "vite preview",
     "geography:generate": "node scripts/geography/generate-relations.mjs",
-    "geography:generate:legacy": "node scripts/geography/generate-relations.mjs --legacy",
     "geography:generate:spatial": "node scripts/geography/generate-relations.mjs --spatial",
     "test:geography": "node --test tests/geography/*.test.mjs",
     "test:city": "node scripts/geography/test-city.mjs",
