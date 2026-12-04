@@ -1,5 +1,5 @@
 {
-  "registry_version": 53,
+  "registry_version": 54,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3787,6 +3787,41 @@
         "Grüneberg"
       ],
       "editorial_notes": "Samostatná kulturní a poutní památka UNESCO, nikoli součást stránky města Žďár nad Sázavou. Reprezentativní bod je u poutního kostela sv. Jana Nepomuckého na kopci Zelená hora (49.5802, 15.942058). Kostel postavil Jan Blažej Santini-Aichel v letech 1719–1727 z iniciativy opata Václava Vejmluvy. Pěticípý půdorys, kruhový ambit s pěti branami a pěti kaplemi odkazují k symbolice pěti hvězd sv. Jana Nepomuckého. Zapsán na Seznam světového dědictví UNESCO roku 1994; areál si zachovává duchovní funkci a je přístupný s průvodcem. Fotografie Karel od Žďáru, CC BY-SA 4.0."
+    },
+    {
+      "id": "cz-bruntal",
+      "name": "Bruntál",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/bruntal",
+      "source_file": "functions/[lang]/places/czechia/bruntal.js",
+      "coordinates": {
+        "lat": 49.9903794,
+        "lon": 17.4647331
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Freudenthal"
+      },
+      "aliases": [
+        "Freudenthal"
+      ],
+      "editorial_notes": "Historické hornické město s renesančním zámkem a přírodní památkou Uhlířský vrch.",
+      "created_from": "city_landing_page_2026"
     }
   ]
 }
