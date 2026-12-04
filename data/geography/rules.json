@@ -2,10 +2,11 @@
   "version": 2,
   "description": "Locked Europe Explorer global destination discovery rules.",
   "generation": {
-    "mode": "full_build_time",
-    "output_file": "data/geography/relations.json",
+    "mode": "spatial_shard_full_build",
     "input_files": [
-      "data/geography/registry.json"
+      "data/geography/registry.json",
+      "data/geography/spatial/manifest.json",
+      "data/geography/spatial/cells/<cell-id>.json"
     ],
     "signals": [
       "global_haversine_distance"
@@ -22,8 +23,16 @@
       "coordinate_changes",
       "destination_removal",
       "destination_pause_or_archive",
-      "stale_or_missing_generated_baseline",
+      "stale_or_missing_spatial_or_source_index",
       "non_additive_registry_changes"
+    ],
+    "output_files": [
+      "data/geography/relations/<destination-id>.json",
+      "functions/_lib/relations-loader.js"
+    ],
+    "legacy_reference_files": [
+      "data/geography/relations.json",
+      "data/geography/relations-data.js"
     ]
   },
   "distance": {
@@ -43,10 +52,11 @@
     "Search candidates across all countries and regions.",
     "Only exact Haversine distance determines rank; parent-child, significance, destination type, and manual overrides do not influence selection.",
     "Distances are ranked using unrounded values and displayed rounded to whole kilometres.",
-    "A relevant registry or coordinate change regenerates the entire network.",
-    "Candidate discovery expands through configured radii until eight locale-eligible destinations are found; if fewer than eight exist in the registry, all available destinations are returned.",
     "A single newly added destination should use incremental add mode; only its own relation list and existing source lists it can displace are recalculated.",
-    "Full generation remains the correctness fallback for removals, pauses, coordinate changes, or an untrusted baseline."
+    "Full generation remains the correctness fallback for removals, pauses, coordinate changes, or an untrusted baseline.",
+    "Full nearest-eight generation progressively loads spatial-cell shards by conservative lower-bound distance and does not read the legacy global relation artifacts.",
+    "The legacy relations.json and relations-data.js files are frozen comparison artifacts during migration; production runtime consumes per-destination relation shards.",
+    "For a full rebuild after bulk registry changes, rebuild the spatial and source-index manifests and cell shards before running the default geography:generate command."
   ],
   "search": {
     "initial_radii_km": [
@@ -58,10 +68,12 @@
     ],
     "expansion_factor": 1.5,
     "maximum_radius_km": 20020,
-    "discovery_method": "spatial_grid_annuli",
+    "discovery_method": "progressive_spatial_cell_lower_bound",
     "visit_each_grid_cell_once_per_source": true,
     "calculate_haversine_once_per_source_destination": true,
     "stop_each_locale_at_eight": true,
-    "full_registry_fallback_if_needed": true
+    "full_registry_fallback_if_needed": false,
+    "visit_each_spatial_cell_once_per_source": true,
+    "stop_condition": "all_unvisited_cell_lower_bounds_strictly_exceed_locale_eighth_distance"
   }
 }
