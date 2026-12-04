@@ -442,12 +442,7 @@
       "type": "geographic",
       "record_status": "active",
       "publication_status": "source_implemented",
-      "destination_ids": [
-        "cz-hradec-kralove",
-        "cz-jaromer",
-        "cz-nachod",
-        "cz-trutnov"
-      ],
+      "destination_ids": ["cz-ceska-trebova","cz-chrudim","cz-dvur-kralove-nad-labem","cz-hradec-kralove","cz-jaromer","cz-jicin","cz-litomysl","cz-nachod","cz-pardubice","cz-rychnov-nad-kneznou","cz-svitavy","cz-trutnov","cz-usti-nad-orlici"],
       "child_region_ids": [],
       "supported_languages": [
         "cs",
@@ -483,7 +478,7 @@
           51.2
         ]
       },
-      "editorial_notes": "Východní Čechy jsou zde vedeny jako společná turisticko-geografická oblast bez rozdělení na samostatné krajské rozcestníky. Pod tímto regionálním průvodcem budou postupně přibývat samostatné stránky okresních měst a dalších významných destinací. Nově je zařazen také Trutnov, historické věnné město českých královen v údolí Úpy pod Krkonošemi s Krakonošovým náměstím, podloubím, Starou radnicí a dračí legendou. Nově je zařazen také Náchod, okresní město na česko-polské hranici s hradem a zámkem založeným ve 13. století, historickým Masarykovým náměstím a literární stopou Josefa Škvoreckého. Nově je zařazena také Jaroměř, historické věnné město na soutoku tří řek s gotickým chrámem sv. Mikuláše, Braunovým Mariánským sloupem, Wenkeovým domem a pevnostním Josefovem.",
+      "editorial_notes": "Společná turisticko-geografická oblast zahrnující části Královéhradeckého a Pardubického kraje; nejde o samostatnou správní jednotku. Rozcestník propojuje všechny aktuálně implementované průvodce okresních center i dalších historických a kulturně významných měst v oblasti.",
       "created_from": "regional_hub_pilot",
       "route": "/places/czechia/east-bohemia",
       "source_file": "functions/[lang]/places/czechia/east-bohemia.js",

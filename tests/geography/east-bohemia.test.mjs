@@ -12,7 +12,7 @@ test('East Bohemia remains one geographic hub with city destinations, not admini
   assert.equal(east.type, 'geographic')
   assert.equal(east.record_status, 'active')
   assert.equal(east.publication_status, 'source_implemented')
-  assert.deepEqual(east.destination_ids, ['cz-hradec-kralove', 'cz-jaromer', 'cz-nachod', 'cz-trutnov'])
+  assert.deepEqual(east.destination_ids, ["cz-ceska-trebova","cz-chrudim","cz-dvur-kralove-nad-labem","cz-hradec-kralove","cz-jaromer","cz-jicin","cz-litomysl","cz-nachod","cz-pardubice","cz-rychnov-nad-kneznou","cz-svitavy","cz-trutnov","cz-usti-nad-orlici"])
   assert.deepEqual(east.child_region_ids, [])
   assert.equal(regions.regions.some(region => ['cz-kralovehradecky-kraj', 'cz-pardubicky-kraj'].includes(region.id)), false)
 })
@@ -28,9 +28,9 @@ test('East Bohemia hub lists implemented destination pages in all locales', asyn
     assert.match(html, /Pardubice|Pardubitz/)
     assert.match(html, /Chrudim/)
     assert.match(html, /rel="canonical"/)
-    assert.match(html, new RegExp(`href="/${lang}/places/czechia/hradec-kralove"`))
-    assert.match(html, new RegExp(`href="/${lang}/places/czechia/nachod"`))
-    assert.match(html, new RegExp(`href="/${lang}/places/czechia/jaromer"`))
+    for (const slug of ["hradec-kralove","jicin","nachod","rychnov-nad-kneznou","trutnov","dvur-kralove-nad-labem","jaromer","pardubice","chrudim","svitavy","usti-nad-orlici","ceska-trebova","litomysl"]) {
+      assert.ok(html.includes('href="/' + lang + '/places/czechia/' + slug + '"'), 'missing ' + slug + ' in ' + lang)
+    }
     assert.doesNotMatch(html, /kralovehradecky-kraj|pardubicky-kraj/)
   }
 })
