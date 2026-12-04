@@ -12,7 +12,7 @@ const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const slug = '/places/czechia/opava'
 const lat = '49.93886'
 const lon = '17.90264'
-const imageUrl = 'https://upload.wikimedia.org/wikipedia/commons/8/8d/Slezsk%C3%A9_divadlo_a_radnice_Hl%C3%A1ska%2C_Opava_-_panoramio.jpg'
+const imageUrl = 'https://commons.wikimedia.org/wiki/Special:Redirect/file/Slezsk%C3%A9_divadlo_a_radnice_Hl%C3%A1ska%2C_Opava_-_panoramio.jpg'
 
 test('Opava is registered as a city and belongs to North Moravia and Silesia', () => {
   const item = registry.destinations.find(entry => entry.id === 'cz-opava')
