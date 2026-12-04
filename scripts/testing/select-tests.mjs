@@ -1,0 +1,267 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
+const TESTS = path.join(ROOT, 'tests/geography')
+
+const SPATIAL_TESTS = [
+  'spatial-shards.test.mjs',
+  'build-spatial-shards.test.mjs',
+  'find-nearest-spatial.test.mjs',
+  'build-source-index.test.mjs',
+  'source-index-data-parity.test.mjs',
+  'litomysl-spatial-parity.test.mjs',
+  'plan-incremental-update.test.mjs',
+  'real-data-incremental-plan.test.mjs',
+  'write-incremental-plan.test.mjs',
+  'spatial-full-generation.test.mjs',
+]
+
+const GLOBAL_TESTS = new Set([
+  'countries.test.mjs',
+  'destination-discovery.test.mjs',
+  'destination-page-contract.test.mjs',
+  'generator.test.mjs',
+  'regions.test.mjs',
+  'pages-functions-relations.test.mjs',
+  'no-legacy-relation-imports.test.mjs',
+  'prague-navigation.test.mjs',
+  'west-bohemia-navigation.test.mjs',
+])
+
+function existsTest(name) {
+  return fs.existsSync(path.join(TESTS, name))
+}
+
+function cityTests() {
+  return fs.readdirSync(TESTS)
+    .filter(name => name.endsWith('.test.mjs') && !GLOBAL_TESTS.has(name) && !name.endsWith('-region-page.test.mjs') && !SPATIAL_TESTS.includes(name))
+    .sort()
+}
+
+function regionTests() {
+  return fs.readdirSync(TESTS)
+    .filter(name => name.endsWith('-region-page.test.mjs'))
+    .sort()
+}
+
+export function selectTestPlan(changedFiles) {
+  const tests = new Set()
+  const contractSlugs = new Set()
+  let runSpatial = false
+  let runFullGeography = false
+  let runBuild = false
+  let hasApplicationChange = false
+  let hasNonDocumentationChange = false
+  const reasons = []
+
+  const add = name => { if (existsTest(name)) tests.add(name) }
+  const addAllCities = () => cityTests().forEach(add)
+
+  for (const raw of changedFiles) {
+    const file = raw.replace(/^\.\//, '')
+    if (!file || file.startsWith('docs/') || file.endsWith('.md') || file.startsWith('.github/')) {
+      if (file.startsWith('.github/')) {
+        runFullGeography = true
+        runBuild = true
+        reasons.push('CI/workflow configuration changed')
+      }
+      continue
+    }
+
+    hasNonDocumentationChange = true
+
+    if (file.startsWith('tests/testing/')) {
+      add('selector.test.mjs')
+      continue
+    }
+
+    if (file.startsWith('tests/geography/')) {
+      const name = path.basename(file)
+      if (name === 'destination-page-contract.test.mjs' || name === 'destination-page-contract.mjs') {
+        add('destination-page-contract.test.mjs')
+        contractSlugs.add('*')
+      } else if (name === 'relation-shard-fixture.mjs') {
+        runFullGeography = true
+        reasons.push('shared relation test fixture changed')
+      } else if (name.endsWith('.test.mjs')) {
+        add(name)
+      } else {
+        runFullGeography = true
+        reasons.push('shared or unclassified geography test support changed')
+      }
+      continue
+    }
+
+    if (file.startsWith('scripts/geography/') || file.startsWith('data/geography/spatial/')) {
+      runSpatial = true
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('spatial generation or source-index dependency changed')
+      continue
+    }
+
+    if (file === 'data/geography/registry.json' || file === 'data/geography/registry.schema.json' || file === 'data/geography/rules.json') {
+      add('countries.test.mjs')
+      add('generator.test.mjs')
+      add('destination-discovery.test.mjs')
+      add('pages-functions-relations.test.mjs')
+      addAllCities()
+      runSpatial = true
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('destination registry or generation rules changed')
+      continue
+    }
+
+    if (file.startsWith('data/geography/relations/')) {
+      add('pages-functions-relations.test.mjs')
+      add('destination-discovery.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
+      continue
+    }
+
+    if (file === 'functions/_lib/relations-loader.js') {
+      add('pages-functions-relations.test.mjs')
+      add('destination-discovery.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
+      continue
+    }
+
+    if (file === 'functions/_lib/destination-discovery.js' || file === 'functions/[lang]/places/_middleware.js') {
+      add('destination-discovery.test.mjs')
+      add('pages-functions-relations.test.mjs')
+      addAllCities()
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('shared destination discovery pipeline changed')
+      continue
+    }
+
+    if (file === 'functions/_lib/country-guide-renderer.js' || file.startsWith('functions/_data/')) {
+      add('countries.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
+      continue
+    }
+
+    const route = file.match(/^functions\/\[lang\]\/places\/([^/]+)\/(.+)\.js$/)
+    if (route) {
+      const [, country, routeSlug] = route
+      const candidates = [
+        routeSlug.replaceAll('/', '-') + '.test.mjs',
+        routeSlug.split('/').at(-1) + '.test.mjs',
+        routeSlug.replaceAll('/', '-') + '-page.test.mjs',
+        routeSlug.replaceAll('/', '-') + '-release-contract.test.mjs',
+      ]
+      candidates.forEach(add)
+      if (country === 'czechia') {
+        const contractFile = path.join(TESTS, 'destination-page-contract.mjs')
+        if (fs.existsSync(contractFile)) {
+          // The shared contract runner filters to these slugs in CI.
+          contractSlugs.add('/places/' + country + '/' + routeSlug)
+          add('destination-page-contract.test.mjs')
+        }
+      }
+      runBuild = true
+      hasApplicationChange = true
+      continue
+    }
+
+    if (file.startsWith('data/geography/regions') || file.startsWith('functions/[lang]/places/czechia/') && /-(?:bohemia|region|lipensko)\.js$/.test(file)) {
+      add('regions.test.mjs')
+      regionTests().forEach(add)
+      runBuild = true
+      hasApplicationChange = true
+      continue
+    }
+
+    if (file === 'public/sitemap.xml') {
+      runFullGeography = true
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('sitemap is validated across destination and region tests')
+      continue
+    }
+
+    if (file.startsWith('functions/') || file.startsWith('src/') || file.startsWith('public/') || file === 'vite.config.js' || file === 'index.html' || file === 'package.json') {
+      // Unknown application dependencies fail closed to the full suite.
+      runFullGeography = true
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('unclassified application dependency: ' + file)
+      continue
+    }
+
+    // Unknown non-documentation paths are treated conservatively.
+    runFullGeography = true
+    runBuild = true
+    reasons.push('unclassified changed path: ' + file)
+  }
+
+  if (runFullGeography) {
+    for (const name of fs.readdirSync(TESTS).filter(name => name.endsWith('.test.mjs'))) tests.add(name)
+    contractSlugs.clear()
+  }
+
+  return {
+    tests: [...tests].sort(),
+    contractSlugs: [...contractSlugs].sort(),
+    runSpatial,
+    runFullGeography,
+    runBuild: runBuild || hasApplicationChange,
+    skipApplicationChecks: !hasNonDocumentationChange,
+    reasons: [...new Set(reasons)],
+  }
+}
+
+function readGitDiff(base, head) {
+  const { execFileSync } = awaitImportChildProcess()
+  return execFileSync('git', ['diff', '--name-only', '--diff-filter=ACMR', base, head], {
+    cwd: ROOT,
+    encoding: 'utf8',
+  }).split('\n').filter(Boolean)
+}
+
+// Kept synchronous and dependency-free for Node 20.
+function awaitImportChildProcess() {
+  return requireChildProcess
+}
+
+import { execFileSync as requireChildProcessExec } from 'node:child_process'
+const requireChildProcess = { execFileSync: requireChildProcessExec }
+
+function writeGithubOutput(file, plan) {
+  const lines = [
+    'test_files=' + plan.tests.join(' '),
+    'contract_slugs=' + plan.contractSlugs.join(','),
+    'run_spatial=' + String(plan.runSpatial),
+    'run_full_geography=' + String(plan.runFullGeography),
+    'run_build=' + String(plan.runBuild),
+    'skip_application_checks=' + String(plan.skipApplicationChecks),
+    'reasons=' + plan.reasons.join('; '),
+  ]
+  fs.appendFileSync(file, lines.join('\n') + '\n')
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const [base, head = 'HEAD', outputFlag, outputPath] = process.argv.slice(2)
+  if (!base) {
+    console.error('Usage: node scripts/testing/select-tests.mjs <base-sha> [head-sha] [--github-output <path>]')
+    process.exit(2)
+  }
+  let changed
+  try {
+    changed = readGitDiff(base, head)
+  } catch (error) {
+    console.error('Unable to calculate changed files. Refusing to skip tests.')
+    console.error(error.message)
+    process.exit(2)
+  }
+  const plan = selectTestPlan(changed)
+  if (outputFlag === '--github-output' && outputPath) writeGithubOutput(outputPath, plan)
+  console.log(JSON.stringify({ changed, ...plan }, null, 2))
+}
