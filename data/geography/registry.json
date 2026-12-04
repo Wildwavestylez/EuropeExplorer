@@ -1,5 +1,5 @@
 {
-  "registry_version": 57,
+  "registry_version": 58,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3949,7 +3949,47 @@
         "Freistadt"
       ],
       "editorial_notes": "Historické centrum Fryštát se zámkem Larischů a kostelem Povýšení svatého Kříže, hornická minulost a šikmý kostel sv. Petra z Alkantary v části Doly; lázeňská tradice Darkova založená na jodobromové vodě."
+    },
+    {
+      "id": "cz-havirov",
+      "name": "Havířov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/havirov",
+      "source_file": "functions/[lang]/places/czechia/havirov.js",
+      "coordinates": {
+        "lat": 49.78,
+        "lon": 18.430064
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Havířov",
+        "de": "Havířov",
+        "en": "Havířov",
+        "es": "Havířov",
+        "fr": "Havířov",
+        "it": "Havířov",
+        "nl": "Havířov"
+      },
+      "aliases": [
+        "Hawierzów",
+        "Hawirzow"
+      ],
+      "editorial_notes": "Poválečné hornické město založené roku 1955, jehož centrum představuje výrazný soubor socialistického realismu (Sorela) s Hlavní třídou; kontrastem je Kotulova dřevěnka z roku 1781."
     }
   ]
 }
-
