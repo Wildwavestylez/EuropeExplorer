@@ -1,0 +1,150 @@
+{
+  "cell_id": "139-196",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 16,
+    "maxLon": 17
+  },
+  "destinations": [
+    {
+      "id": "cz-brno",
+      "name": "Brno",
+      "route": "/places/czechia/brno",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1947,
+        "lon": 16.6059
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-ceska-trebova",
+      "name": "Česká Třebová",
+      "route": "/places/czechia/ceska-trebova",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.90182,
+        "lon": 16.44765
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Česká Třebová",
+        "de": "Böhmisch Trübau",
+        "en": "Česká Třebová",
+        "es": "Česká Třebová",
+        "fr": "Česká Třebová",
+        "it": "Česká Třebová",
+        "nl": "Česká Třebová"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-litomysl",
+      "name": "Litomyšl",
+      "route": "/places/czechia/litomysl",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.87361,
+        "lon": 16.31444
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Litomyšl",
+        "de": "Leitomischl",
+        "en": "Litomyšl",
+        "es": "Litomyšl",
+        "fr": "Litomyšl",
+        "it": "Litomyšl",
+        "nl": "Litomyšl"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-spilberk",
+      "name": "Špilberk",
+      "route": "/places/czechia/brno/spilberk",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.1945,
+        "lon": 16.5997
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-usti-nad-orlici",
+      "name": "Ústí nad Orlicí",
+      "route": "/places/czechia/usti-nad-orlici",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.97363,
+        "lon": 16.39391
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ústí nad Orlicí",
+        "de": "Wildenschwert",
+        "en": "Ústí nad Orlicí",
+        "es": "Ústí nad Orlicí",
+        "fr": "Ústí nad Orlicí",
+        "it": "Ústí nad Orlicí",
+        "nl": "Ústí nad Orlicí"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
