@@ -1,5 +1,5 @@
 {
-  "registry_version": 45,
+  "registry_version": 46,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3543,6 +3543,48 @@
         "Nové Město"
       ],
       "editorial_notes": "Město v okrese Žďár nad Sázavou v Kraji Vysočina, založené ve 13. století. Reprezentativní bod je na Vratislavově náměstí. Historické jádro je městskou památkovou zónou; hlavními cíli jsou kostel sv. Kunhuty se sgrafitovou výzdobou Karla Němce, bývalá radnice s Horáckým muzeem, renesanční zámek s Horáckou galerií a Vysočina Arena. Město má dlouhou tradici lyžování: první závod se konal roku 1910 a Zlatá lyže se pořádá od roku 1934. Město je zařazeno do širší turisticko-geografické oblasti Vysočina.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-pelhrimov",
+      "name": "Pelhřimov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/pelhrimov",
+      "source_file": "functions/[lang]/places/czechia/pelhrimov.js",
+      "coordinates": {
+        "lat": 49.430778,
+        "lon": 15.223456
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pelhřimov",
+        "de": "Pilgrams",
+        "en": "Pelhřimov",
+        "es": "Pelhřimov",
+        "fr": "Pelhřimov",
+        "it": "Pelhřimov",
+        "nl": "Pelhřimov"
+      },
+      "aliases": [
+        "Pilgrams",
+        "Pelhřimow"
+      ],
+      "editorial_notes": "Historické město v Kraji Vysočina a přirozená brána do Českomoravské vrchoviny. Reprezentativní bod je na Masarykově náměstí. Městská památková rezervace byla vyhlášena roku 1969. Významné cíle: městské opevnění se třemi dochovanými branami, kostel sv. Bartoloměje, Šrejnarovský dům, Fárův dům, zámek pánů z Říčan a Muzeum rekordů a kuriozit v Dolní (Jihlavské) bráně.",
       "created_from": "new_city_landing_page"
     }
   ]
