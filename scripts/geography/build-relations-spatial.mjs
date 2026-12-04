@@ -26,8 +26,30 @@ export async function buildRelationsFromSpatialShards({
   if (manifest?.source_registry_version !== registry.registry_version) {
     throw new Error("Spatial manifest does not match the current registry version.");
   }
-  if (!Array.isArray(manifest.cells) || manifest.destination_count !== registry.destinations.filter(eligible).length) {
-    throw new Error("Spatial manifest destination count does not match the eligible registry.");
+  if (
+    !Array.isArray(manifest.cells)
+    || manifest.cell_count !== manifest.cells.length
+    || manifest.destination_count !== registry.destinations.filter(eligible).length
+  ) {
+    throw new Error("Spatial manifest counts do not match the eligible registry.");
+  }
+  const cellIds = new Set();
+  let manifestDestinationCount = 0;
+  for (const cell of manifest.cells) {
+    if (
+      !/^\\d{1,3}-\\d{1,3}$/.test(cell?.id || "")
+      || cellIds.has(cell.id)
+      || cell.file !== "data/geography/spatial/cells/" + cell.id + ".json"
+      || !Number.isSafeInteger(cell.destination_count)
+      || cell.destination_count < 1
+    ) {
+      throw new Error("Spatial manifest contains an invalid or duplicate cell entry.");
+    }
+    cellIds.add(cell.id);
+    manifestDestinationCount += cell.destination_count;
+  }
+  if (manifestDestinationCount !== manifest.destination_count) {
+    throw new Error("Spatial manifest cell counts do not sum to destination_count.");
   }
   if (typeof loadCell !== "function") {
     throw new Error("loadCell must be a function.");
@@ -35,9 +57,17 @@ export async function buildRelationsFromSpatialShards({
 
   const active = registry.destinations.filter(eligible);
   const relations = {};
+  const cellCache = new Map();
+  const cachedLoadCell = async cell => {
+    if (!cellCache.has(cell.id)) {
+      cellCache.set(cell.id, Promise.resolve().then(() => loadCell(cell)));
+    }
+    return cellCache.get(cell.id);
+  };
   const diagnostics = {
     source_count: active.length,
     loaded_cell_count: 0,
+    unique_cell_file_count: 0,
     loaded_destination_count: 0
   };
 
@@ -46,7 +76,7 @@ export async function buildRelationsFromSpatialShards({
       source,
       manifest,
       locales: source.supported_languages,
-      loadCell,
+      loadCell: cachedLoadCell,
       limit: 8
     });
 
@@ -59,6 +89,8 @@ export async function buildRelationsFromSpatialShards({
     diagnostics.loaded_cell_count += result.diagnostics.loaded_cell_count;
     diagnostics.loaded_destination_count += result.diagnostics.loaded_destination_count;
   }
+
+  diagnostics.unique_cell_file_count = cellCache.size;
 
   return {
     output: {
