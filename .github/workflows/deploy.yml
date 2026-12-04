@@ -33,6 +33,8 @@ jobs:
           tests/geography/plan-incremental-update.test.mjs
           tests/geography/real-data-incremental-plan.test.mjs
           tests/geography/write-incremental-plan.test.mjs
+      - name: Test complete geography suite
+        run: npm run test:geography
       - name: Regenerate complete global nearest-eight network
         run: npm run geography:generate
       - name: Test global nearest-eight generator
