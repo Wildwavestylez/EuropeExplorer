@@ -181,6 +181,8 @@ export function selectTestPlan(changedFiles) {
       if (contractPage) {
         contractSlugs.add(contractPage.slug)
         add('destination-page-contract.test.mjs')
+      } else if (country === 'czechia') {
+        reasons.push('no shared contract registry match for route: ' + routeSlug + ' (country: ' + country + ')')
       }
       const hasSharedContract = Boolean(contractPage)
       if (candidates.every(name => !existsTest(name)) && !hasSharedContract) {
