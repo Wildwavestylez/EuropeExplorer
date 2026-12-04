@@ -76,7 +76,8 @@ export async function planIncrementalGeographyUpdate({
   spatialManifest,
   loadSpatialCell,
   sourceIndexManifest,
-  loadSourceIndexCell
+  loadSourceIndexCell,
+  existingRelationIds
 }) {
   validateRegistry(registry);
   if (rules?.selection?.max_links_per_page !== 8) {
@@ -93,6 +94,9 @@ export async function planIncrementalGeographyUpdate({
   }
   if (typeof loadSourceIndexCell !== "function") {
     throw new Error("loadSourceIndexCell must be a function.");
+  }
+  if (!Array.isArray(existingRelationIds)) {
+    throw new Error("Existing relation shard IDs are required to rebuild the static loader.");
   }
 
   const active = registry.destinations.filter(eligible);
@@ -222,12 +226,15 @@ export async function planIncrementalGeographyUpdate({
       loadCell: loadSpatial
     });
 
-    relationShards["data/geography/relations/" + source.id + ".json"] = {
-      destination_id: source.id,
-      locales: Object.fromEntries(
-        Object.entries(result.locales).filter(([, neighbours]) => neighbours.length > 0)
-      )
-    };
+    const locales = Object.fromEntries(
+      Object.entries(result.locales).filter(([, neighbours]) => neighbours.length > 0)
+    );
+    if (Object.keys(locales).length) {
+      relationShards["data/geography/relations/" + source.id + ".json"] = {
+        destination_id: source.id,
+        locales
+      };
+    }
 
     refreshedSourceEntries.set(source.id, {
       id: source.id,
@@ -290,8 +297,36 @@ export async function planIncrementalGeographyUpdate({
     cells: [...nextSourceCells.values()].sort(stableSort)
   };
 
+  const activeIds = new Set(active.map(destination => destination.id));
+  const relationIds = new Set(
+    existingRelationIds.filter(id => activeIds.has(id))
+  );
+  if (relationShards["data/geography/relations/" + destinationId + ".json"]) {
+    relationIds.add(destinationId);
+  }
+  const loaderIds = [...relationIds].sort();
+  const loaderLines = [
+    "// Generated relation-shard loader. Do not edit by hand.",
+    "// Literal imports allow Vite/Cloudflare to include each shard in the Functions bundle.",
+    "const loaders = {",
+    ...loaderIds.map(id => {
+      if (!/^[a-z0-9-]+$/.test(id)) throw new Error("Unsafe destination ID for relation loader: " + id);
+      return `  ${JSON.stringify(id)}: () => import("../../data/geography/relations/${id}.json", { assert: { type: "json" } }),`;
+    }),
+    "};",
+    "",
+    "export async function getDestinationRelations(id) {",
+    "  const load = loaders[id];",
+    "  if (!load) return null;",
+    "  const module = await load();",
+    "  return module.default?.locales ?? null;",
+    "}",
+    ""
+  ];
+
   const files = {
     ...relationShards,
+    "functions/_lib/relations-loader.js": loaderLines.join("\\n"),
     [updatedSpatial.manifestCell.file]: updatedSpatial.shard,
     "data/geography/spatial/manifest.json": nextSpatialManifest,
     "data/geography/spatial/source-index/manifest.json": sourceManifest
