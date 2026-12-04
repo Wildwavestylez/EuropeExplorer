@@ -176,7 +176,7 @@ export async function onRequestGet({ params }) {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: COUNTRY[lang], item: SITE + '/' + lang + '/places/czechia' },
         { '@type': 'ListItem', position: 2, name: REGION[lang], item: SITE + '/' + lang + '/places/czechia/north-moravia-silesia' },
-        { '@type': 'ListItem', position: 3, name: 'Třinec', item: canonical }
+        { '@type': 'ListItem', position: 3, name: 'Frýdek-Místek', item: canonical }
       ]
     }
   ]
