@@ -25,7 +25,7 @@ test('all seven localized SSR pages satisfy the shared destination contract', as
     const html = await response.text()
     assert.deepEqual(inspectDestinationHtml(html, { ...page, locale }), [], locale)
     for (const alternate of SUPPORTED_DESTINATION_LOCALES) assert.ok(html.includes('hreflang="' + alternate + '"'), locale + ' missing ' + alternate)
-    const story = html.match(/id="story-title"[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/)
+    const story = html.match(/id="story-title"[^>]*>.*?<\/h2><p>(.*?)<\/p>/)
     assert.ok(story, 'editorial story missing for ' + locale)
     assert.ok(story[1].length >= 700 && story[1].length <= 800, 'story length ' + story[1].length + ' for ' + locale)
     assert.ok(html.includes('Gabriela Hojná'))
