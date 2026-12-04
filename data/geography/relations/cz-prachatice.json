@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-prachatice",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipensko",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-Gebiet",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno Region",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Región de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Région de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Regione di Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-regio",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ]
+  }
+}
