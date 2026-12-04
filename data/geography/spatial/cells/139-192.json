@@ -1,0 +1,96 @@
+{
+  "cell_id": "139-192",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "cz-domazlice",
+      "name": "Domažlice",
+      "route": "/places/czechia/domazlice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4405,
+        "lon": 12.9298
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Domažlice",
+        "de": "Taus",
+        "en": "Domažlice",
+        "es": "Domažlice",
+        "fr": "Domažlice",
+        "it": "Domažlice",
+        "nl": "Domažlice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-marianske-lazne",
+      "name": "Mariánské Lázně",
+      "route": "/places/czechia/marianske-lazne",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9775,
+        "lon": 12.7
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-tachov",
+      "name": "Tachov",
+      "route": "/places/czechia/tachov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.795,
+        "lon": 12.6335
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tachov",
+        "de": "Tachau",
+        "en": "Tachov",
+        "es": "Tachov",
+        "fr": "Tachov",
+        "it": "Tachov",
+        "nl": "Tachov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
