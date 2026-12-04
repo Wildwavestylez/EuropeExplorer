@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generation_mode": "global_nearest_eight",
-  "source_registry_version": 39,
+  "generation_mode": "incremental_add",
+  "source_registry_version": 40,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -21,7 +21,7 @@
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 86,
+  "destination_count": 87,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -970,6 +970,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-ceska-trebova",
           "name": "Česká Třebová",
           "route": "/places/czechia/ceska-trebova",
@@ -1008,14 +1016,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
         }
       ],
       "de": [
@@ -1034,6 +1034,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 53
+        },
+        {
+          "id": "cz-litomysl",
+          "name": "Leitomischl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
         },
         {
           "id": "cz-ceska-trebova",
@@ -1074,14 +1082,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubitz",
-          "route": "/places/czechia/pardubice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
         }
       ],
       "en": [
@@ -1100,6 +1100,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 53
+        },
+        {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
         },
         {
           "id": "cz-ceska-trebova",
@@ -1137,14 +1145,6 @@
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
@@ -1168,6 +1168,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-ceska-trebova",
           "name": "Česká Třebová",
           "route": "/places/czechia/ceska-trebova",
@@ -1203,14 +1211,6 @@
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
@@ -1234,6 +1234,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-ceska-trebova",
           "name": "Česká Třebová",
           "route": "/places/czechia/ceska-trebova",
@@ -1269,14 +1277,6 @@
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
@@ -1300,6 +1300,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-ceska-trebova",
           "name": "Česká Třebová",
           "route": "/places/czechia/ceska-trebova",
@@ -1335,14 +1343,6 @@
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
@@ -1366,6 +1366,14 @@
           "distance_km": 53
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-ceska-trebova",
           "name": "Česká Třebová",
           "route": "/places/czechia/ceska-trebova",
@@ -1401,14 +1409,6 @@
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
@@ -16322,12 +16322,12 @@
           "distance_km": 141
         },
         {
-          "id": "cz-rychnov-nad-kneznou",
-          "name": "Rychnov nad Kněžnou",
-          "route": "/places/czechia/rychnov-nad-kneznou",
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 149
+          "distance_km": 142
         }
       ],
       "de": [
@@ -16388,12 +16388,12 @@
           "distance_km": 141
         },
         {
-          "id": "cz-rychnov-nad-kneznou",
-          "name": "Reichenau an der Knieschna",
-          "route": "/places/czechia/rychnov-nad-kneznou",
+          "id": "cz-litomysl",
+          "name": "Leitomischl",
+          "route": "/places/czechia/litomysl",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 149
+          "distance_km": 142
         }
       ],
       "en": [
@@ -16454,12 +16454,12 @@
           "distance_km": 141
         },
         {
-          "id": "cz-rychnov-nad-kneznou",
-          "name": "Rychnov nad Kněžnou",
-          "route": "/places/czechia/rychnov-nad-kneznou",
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 149
+          "distance_km": 142
         }
       ],
       "es": [
@@ -16520,12 +16520,12 @@
           "distance_km": 141
         },
         {
-          "id": "cz-rychnov-nad-kneznou",
-          "name": "Rychnov nad Kněžnou",
-          "route": "/places/czechia/rychnov-nad-kneznou",
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 149
+          "distance_km": 142
         }
       ],
       "fr": [
@@ -16586,12 +16586,12 @@
           "distance_km": 141
         },
         {
-          "id": "cz-rychnov-nad-kneznou",
-          "name": "Rychnov nad Kněžnou",
-          "route": "/places/czechia/rychnov-nad-kneznou",
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 149
+          "distance_km": 142
         }
       ],
       "it": [
@@ -16652,12 +16652,12 @@
           "distance_km": 141
         },
         {
-          "id": "cz-rychnov-nad-kneznou",
-          "name": "Rychnov nad Kněžnou",
-          "route": "/places/czechia/rychnov-nad-kneznou",
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 149
+          "distance_km": 142
         }
       ],
       "nl": [
@@ -16718,12 +16718,12 @@
           "distance_km": 141
         },
         {
-          "id": "cz-rychnov-nad-kneznou",
-          "name": "Rychnov nad Kněžnou",
-          "route": "/places/czechia/rychnov-nad-kneznou",
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 149
+          "distance_km": 142
         }
       ]
     },
@@ -25098,6 +25098,14 @@
           "distance_km": 52
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-ceska-trebova",
           "name": "Česká Třebová",
           "route": "/places/czechia/ceska-trebova",
@@ -25136,14 +25144,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
         }
       ],
       "de": [
@@ -25162,6 +25162,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
+        },
+        {
+          "id": "cz-litomysl",
+          "name": "Leitomischl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
         },
         {
           "id": "cz-ceska-trebova",
@@ -25202,14 +25210,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubitz",
-          "route": "/places/czechia/pardubice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
         }
       ],
       "en": [
@@ -25228,6 +25228,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
+        },
+        {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
         },
         {
           "id": "cz-ceska-trebova",
@@ -25265,14 +25273,6 @@
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
@@ -25296,6 +25296,14 @@
           "distance_km": 52
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-ceska-trebova",
           "name": "Česká Třebová",
           "route": "/places/czechia/ceska-trebova",
@@ -25331,14 +25339,6 @@
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
@@ -25362,6 +25362,14 @@
           "distance_km": 52
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-ceska-trebova",
           "name": "Česká Třebová",
           "route": "/places/czechia/ceska-trebova",
@@ -25397,14 +25405,6 @@
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
@@ -25428,6 +25428,14 @@
           "distance_km": 52
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-ceska-trebova",
           "name": "Česká Třebová",
           "route": "/places/czechia/ceska-trebova",
@@ -25463,14 +25471,6 @@
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
@@ -25494,6 +25494,14 @@
           "distance_km": 52
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 78
+        },
+        {
           "id": "cz-ceska-trebova",
           "name": "Česká Třebová",
           "route": "/places/czechia/ceska-trebova",
@@ -25529,14 +25537,6 @@
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 111
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
@@ -27434,6 +27434,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 80
+        },
+        {
           "id": "cz-chrudim",
           "name": "Chrudim",
           "route": "/places/czechia/chrudim",
@@ -27456,14 +27464,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 91
         }
       ],
       "de": [
@@ -27500,6 +27500,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-litomysl",
+          "name": "Leitomischl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 80
+        },
+        {
           "id": "cz-chrudim",
           "name": "Chrudim",
           "route": "/places/czechia/chrudim",
@@ -27522,14 +27530,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 91
         }
       ],
       "en": [
@@ -27566,6 +27566,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 80
+        },
+        {
           "id": "cz-chrudim",
           "name": "Chrudim",
           "route": "/places/czechia/chrudim",
@@ -27588,14 +27596,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 91
         }
       ],
       "es": [
@@ -27632,6 +27632,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 80
+        },
+        {
           "id": "cz-chrudim",
           "name": "Chrudim",
           "route": "/places/czechia/chrudim",
@@ -27654,14 +27662,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 91
         }
       ],
       "fr": [
@@ -27698,6 +27698,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 80
+        },
+        {
           "id": "cz-chrudim",
           "name": "Chrudim",
           "route": "/places/czechia/chrudim",
@@ -27720,14 +27728,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 91
         }
       ],
       "it": [
@@ -27764,6 +27764,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 80
+        },
+        {
           "id": "cz-chrudim",
           "name": "Chrudim",
           "route": "/places/czechia/chrudim",
@@ -27786,14 +27794,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 91
         }
       ],
       "nl": [
@@ -27830,6 +27830,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 80
+        },
+        {
           "id": "cz-chrudim",
           "name": "Chrudim",
           "route": "/places/czechia/chrudim",
@@ -27852,14 +27860,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 87
-        },
-        {
-          "id": "cz-tabor",
-          "name": "Tábor",
-          "route": "/places/czechia/tabor",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 91
         }
       ]
     },
@@ -37642,6 +37642,14 @@
           "distance_km": 32
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-jaromer",
           "name": "Jaroměř",
           "route": "/places/czechia/jaromer",
@@ -37664,14 +37672,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 44
         }
       ],
       "de": [
@@ -37708,6 +37708,14 @@
           "distance_km": 32
         },
         {
+          "id": "cz-litomysl",
+          "name": "Leitomischl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-jaromer",
           "name": "Jaroměř",
           "route": "/places/czechia/jaromer",
@@ -37730,14 +37738,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Königinhof an der Elbe",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 44
         }
       ],
       "en": [
@@ -37774,6 +37774,14 @@
           "distance_km": 32
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-jaromer",
           "name": "Jaroměř",
           "route": "/places/czechia/jaromer",
@@ -37796,14 +37804,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 44
         }
       ],
       "es": [
@@ -37840,6 +37840,14 @@
           "distance_km": 32
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-jaromer",
           "name": "Jaroměř",
           "route": "/places/czechia/jaromer",
@@ -37862,14 +37870,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 44
         }
       ],
       "fr": [
@@ -37906,6 +37906,14 @@
           "distance_km": 32
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-jaromer",
           "name": "Jaroměř",
           "route": "/places/czechia/jaromer",
@@ -37928,14 +37936,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 44
         }
       ],
       "it": [
@@ -37972,6 +37972,14 @@
           "distance_km": 32
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-jaromer",
           "name": "Jaroměř",
           "route": "/places/czechia/jaromer",
@@ -37994,14 +38002,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 44
         }
       ],
       "nl": [
@@ -38038,6 +38038,14 @@
           "distance_km": 32
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-jaromer",
           "name": "Jaroměř",
           "route": "/places/czechia/jaromer",
@@ -38060,14 +38068,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 44
         }
       ]
     },
@@ -38122,20 +38122,20 @@
           "distance_km": 41
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "de": [
@@ -38188,20 +38188,20 @@
           "distance_km": 41
         },
         {
+          "id": "cz-litomysl",
+          "name": "Leitomischl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Königinhof an der Elbe",
           "route": "/places/czechia/dvur-kralove-nad-labem",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-usti-nad-orlici",
-          "name": "Wildenschwert",
-          "route": "/places/czechia/usti-nad-orlici",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "en": [
@@ -38254,20 +38254,20 @@
           "distance_km": 41
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "es": [
@@ -38320,20 +38320,20 @@
           "distance_km": 41
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "fr": [
@@ -38386,20 +38386,20 @@
           "distance_km": 41
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "it": [
@@ -38452,20 +38452,20 @@
           "distance_km": 41
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ],
       "nl": [
@@ -38518,20 +38518,20 @@
           "distance_km": 41
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 45
         }
       ]
     },
@@ -38562,6 +38562,14 @@
           "distance_km": 38
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -38592,14 +38600,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-ceska-trebova",
-          "name": "Česká Třebová",
-          "route": "/places/czechia/ceska-trebova",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "de": [
@@ -38628,6 +38628,14 @@
           "distance_km": 38
         },
         {
+          "id": "cz-litomysl",
+          "name": "Leitomischl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Reichenau an der Knieschna",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -38658,14 +38666,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-ceska-trebova",
-          "name": "Böhmisch Trübau",
-          "route": "/places/czechia/ceska-trebova",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "en": [
@@ -38694,6 +38694,14 @@
           "distance_km": 38
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -38724,14 +38732,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-ceska-trebova",
-          "name": "Česká Třebová",
-          "route": "/places/czechia/ceska-trebova",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "es": [
@@ -38760,6 +38760,14 @@
           "distance_km": 38
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -38790,14 +38798,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-ceska-trebova",
-          "name": "Česká Třebová",
-          "route": "/places/czechia/ceska-trebova",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "fr": [
@@ -38826,6 +38826,14 @@
           "distance_km": 38
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -38856,14 +38864,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
-        {
-          "id": "cz-ceska-trebova",
-          "name": "Česká Třebová",
-          "route": "/places/czechia/ceska-trebova",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
         }
       ],
       "it": [
@@ -38892,67 +38892,9 @@
           "distance_km": 38
         },
         {
-          "id": "cz-rychnov-nad-kneznou",
-          "name": "Rychnov nad Kněžnou",
-          "route": "/places/czechia/rychnov-nad-kneznou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 42
-        },
-        {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 43
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 43
-        },
-        {
-          "id": "cz-jaromer",
-          "name": "Jaroměř",
-          "route": "/places/czechia/jaromer",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
-        },
-        {
-          "id": "cz-ceska-trebova",
-          "name": "Česká Třebová",
-          "route": "/places/czechia/ceska-trebova",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 47
-        }
-      ],
-      "nl": [
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 10
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 29
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 38
@@ -38988,14 +38930,72 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 46
-        },
+        }
+      ],
+      "nl": [
         {
-          "id": "cz-ceska-trebova",
-          "name": "Česká Třebová",
-          "route": "/places/czechia/ceska-trebova",
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 47
+          "distance_km": 10
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-usti-nad-orlici",
+          "name": "Ústí nad Orlicí",
+          "route": "/places/czechia/usti-nad-orlici",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
         }
       ]
     },
@@ -39010,6 +39010,14 @@
           "distance_km": 9
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -39056,14 +39064,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 54
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "de": [
@@ -39074,6 +39074,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 9
+        },
+        {
+          "id": "cz-litomysl",
+          "name": "Leitomischl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
         },
         {
           "id": "cz-rychnov-nad-kneznou",
@@ -39122,14 +39130,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 54
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Königinhof an der Elbe",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "en": [
@@ -39142,6 +39142,14 @@
           "distance_km": 9
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -39188,14 +39196,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 54
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "es": [
@@ -39208,6 +39208,14 @@
           "distance_km": 9
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -39254,14 +39262,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 54
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "fr": [
@@ -39274,6 +39274,14 @@
           "distance_km": 9
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -39320,14 +39328,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 54
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "it": [
@@ -39340,6 +39340,14 @@
           "distance_km": 9
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -39386,14 +39394,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 54
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ],
       "nl": [
@@ -39406,6 +39406,14 @@
           "distance_km": 9
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -39452,14 +39460,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 54
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
         }
       ]
     },
@@ -39474,6 +39474,14 @@
           "distance_km": 9
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -39520,14 +39528,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "de": [
@@ -39538,6 +39538,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 9
+        },
+        {
+          "id": "cz-litomysl",
+          "name": "Leitomischl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
         },
         {
           "id": "cz-rychnov-nad-kneznou",
@@ -39586,14 +39594,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Königinhof an der Elbe",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "en": [
@@ -39606,6 +39606,14 @@
           "distance_km": 9
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -39652,14 +39660,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "es": [
@@ -39672,6 +39672,14 @@
           "distance_km": 9
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -39718,14 +39726,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "fr": [
@@ -39738,6 +39738,14 @@
           "distance_km": 9
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -39784,14 +39792,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "it": [
@@ -39804,6 +39804,14 @@
           "distance_km": 9
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -39850,14 +39858,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "nl": [
@@ -39870,6 +39870,14 @@
           "distance_km": 9
         },
         {
+          "id": "cz-litomysl",
+          "name": "Litomyšl",
+          "route": "/places/czechia/litomysl",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -39916,14 +39924,470 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 63
-        },
+        }
+      ]
+    },
+    "cz-litomysl": {
+      "cs": [
         {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 74
+          "distance_km": 10
+        },
+        {
+          "id": "cz-usti-nad-orlici",
+          "name": "Ústí nad Orlicí",
+          "route": "/places/czechia/usti-nad-orlici",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Böhmisch Trübau",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
+          "id": "cz-usti-nad-orlici",
+          "name": "Wildenschwert",
+          "route": "/places/czechia/usti-nad-orlici",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Reichenau an der Knieschna",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubitz",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Königgrätz",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Nachod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
+          "id": "cz-usti-nad-orlici",
+          "name": "Ústí nad Orlicí",
+          "route": "/places/czechia/usti-nad-orlici",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
+          "id": "cz-usti-nad-orlici",
+          "name": "Ústí nad Orlicí",
+          "route": "/places/czechia/usti-nad-orlici",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
+          "id": "cz-usti-nad-orlici",
+          "name": "Ústí nad Orlicí",
+          "route": "/places/czechia/usti-nad-orlici",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
+          "id": "cz-usti-nad-orlici",
+          "name": "Ústí nad Orlicí",
+          "route": "/places/czechia/usti-nad-orlici",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
+          "id": "cz-usti-nad-orlici",
+          "name": "Ústí nad Orlicí",
+          "route": "/places/czechia/usti-nad-orlici",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
         }
       ]
     }
