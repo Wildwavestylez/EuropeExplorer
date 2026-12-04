@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import registry from '../../data/geography/registry.json' assert { type: 'json' }
 import regions from '../../data/geography/regions.json' assert { type: 'json' }
-import relations from '../../data/geography/relations-data.js'
+import relations from './relation-shard-fixture.mjs'
 import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
 import { onRequestGet } from '../../functions/[lang]/places/czechia/nachod.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
