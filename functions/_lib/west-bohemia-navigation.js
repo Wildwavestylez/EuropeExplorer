@@ -42,7 +42,7 @@ export function westBohemiaBreadcrumb(lang, currentId) {
   return '<nav aria-label="Breadcrumb" class="eyebrow"><a href="/' + lang + SITE_PATH + '">' + esc(t.country) + '</a><span aria-hidden="true">›</span><a href="/' + lang + REGION_PATH + '">' + esc(t.region) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + esc(t.places[current.labelIndex]) + '</span></nav>'
 }
 
-export function westBohemiaRelated(lang, currentId, customIntro = '') {
+export async function westBohemiaRelated(lang, currentId, customIntro = '') {
   const t = COPY[lang]
   if (!t) return ''
   const relations = await getDestinationRelations(currentId)
