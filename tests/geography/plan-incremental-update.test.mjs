@@ -1,0 +1,101 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {buildSourceIndex} from "../../scripts/geography/build-source-index.mjs";
+import {buildSpatialShards} from "../../scripts/geography/build-spatial-shards.mjs";
+import {buildRelations} from "../../scripts/geography/generate-relations.mjs";
+import {planIncrementalGeographyUpdate} from "../../scripts/geography/plan-incremental-update.mjs";
+
+const RULES = {
+  selection: {max_links_per_page: 8},
+  search: {initial_radii_km: [30, 50, 70, 100, 150], expansion_factor: 1.5, maximum_radius_km: 20020}
+};
+
+const makeDestination = (id, lat, lon, locales = ["cs", "de", "en"]) => ({
+  id,
+  name: id,
+  route: "/places/" + id,
+  country_code: "CZ",
+  type: "city",
+  coordinates: {lat, lon},
+  supported_languages: locales,
+  localized_names: Object.fromEntries(locales.map(locale => [locale, id + "-" + locale])),
+  record_status: "active",
+  publication_status: "source_implemented"
+});
+
+test("incremental plan matches full nearest-eight oracle and emits only targeted files", async () => {
+  const locales = ["cs", "de", "en"];
+  const oldDestinations = [
+    makeDestination("source-central", 50.0, 16.0, locales),
+    ...Array.from({length: 17}, (_, index) => {
+      const angle = index * Math.PI * 2 / 17;
+      const radius = 0.06 + (index % 6) * 0.09;
+      return makeDestination(
+        "old-" + String(index).padStart(2, "0"),
+        50.0 + Math.sin(angle) * radius,
+        16.0 + Math.cos(angle) * radius,
+        index % 4 === 0 ? ["cs", "en"] : locales
+      );
+    }),
+    ...Array.from({length: 10}, (_, index) =>
+      makeDestination(
+        "distant-" + String(index).padStart(2, "0"),
+        54.0 + index * 0.04,
+        21.0 + index * 0.04,
+        locales
+      ))
+  ];
+  const oldRegistry = {registry_version: 40, destinations: oldDestinations};
+  const added = makeDestination("new-cross-border", 50.08, 16.07, locales);
+  added.country_code = "PL";
+  const nextRegistry = {
+    registry_version: 41,
+    destinations: [...oldDestinations, added]
+  };
+
+  const previousIndex = buildSourceIndex(oldRegistry);
+  const oldIndexShards = new Map(Object.entries(previousIndex.shards));
+  const plan = await planIncrementalGeographyUpdate({
+    registry: nextRegistry,
+    rules: RULES,
+    destinationId: added.id,
+    sourceIndexManifest: previousIndex.manifest,
+    loadSourceIndexCell: async cell => oldIndexShards.get(cell.file)
+  });
+
+  const oracle = buildRelations(nextRegistry, RULES);
+  const expectedChangedIds = [added.id, ...plan.affected_source_ids].sort();
+  const actualRelationIds = Object.values(plan.files)
+    .filter(file => file && typeof file === "object" && "destination_id" in file)
+    .map(file => file.destination_id)
+    .sort();
+  assert.deepEqual(actualRelationIds, expectedChangedIds);
+
+  for (const id of expectedChangedIds) {
+    const file = plan.files["data/geography/relations/" + id + ".json"];
+    assert.deepEqual(file.locales, oracle.relations[id], id);
+  }
+
+  const expectedSpatial = buildSpatialShards(nextRegistry);
+  const addedCell = expectedSpatial.manifest.cells.find(cell =>
+    cell.id === expectedSpatial.shards[cell.file].cell_id
+    && expectedSpatial.shards[cell.file].destinations.some(destination => destination.id === added.id)
+  );
+  assert.ok(addedCell);
+  assert.deepEqual(plan.files["data/geography/spatial/manifest.json"], expectedSpatial.manifest);
+  assert.deepEqual(plan.files[addedCell.file], expectedSpatial.shards[addedCell.file]);
+
+  const expectedIndex = buildSourceIndex(nextRegistry);
+  assert.deepEqual(
+    plan.files["data/geography/spatial/source-index/manifest.json"],
+    expectedIndex.manifest
+  );
+  for (const cellId of plan.changed_source_cell_ids) {
+    const file = "data/geography/spatial/source-index/" + cellId + ".json";
+    assert.deepEqual(plan.files[file], expectedIndex.shards[file]);
+  }
+
+  assert.equal("data/geography/relations.json" in plan.files, false);
+  assert.equal("data/geography/relations-data.js" in plan.files, false);
+  assert.equal(plan.diagnostics.relation_shard_count, expectedChangedIds.length);
+});
