@@ -308,6 +308,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-zelena-hora",
+      "name": "Zelená hora",
+      "route": "/places/czechia/zelena-hora",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.5802,
+        "lon": 15.942058
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zelená hora",
+        "de": "Grünberg",
+        "en": "Zelená hora",
+        "es": "Zelená hora",
+        "fr": "Zelená hora",
+        "it": "Zelená hora",
+        "nl": "Zelená hora"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

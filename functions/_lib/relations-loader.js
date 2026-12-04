@@ -83,6 +83,7 @@ const loaders = {
   "cz-vrchlabi": () => import("../../data/geography/relations/cz-vrchlabi.json", { assert: { type: "json" } }),
   "cz-zatec": () => import("../../data/geography/relations/cz-zatec.json", { assert: { type: "json" } }),
   "cz-zdar-nad-sazavou": () => import("../../data/geography/relations/cz-zdar-nad-sazavou.json", { assert: { type: "json" } }),
+  "cz-zelena-hora": () => import("../../data/geography/relations/cz-zelena-hora.json", { assert: { type: "json" } }),
   "it-prato": () => import("../../data/geography/relations/it-prato.json", { assert: { type: "json" } }),
   "it-rome": () => import("../../data/geography/relations/it-rome.json", { assert: { type: "json" } }),
   "it-rome-ancient": () => import("../../data/geography/relations/it-rome-ancient.json", { assert: { type: "json" } }),
