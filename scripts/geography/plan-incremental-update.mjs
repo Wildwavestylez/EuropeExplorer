@@ -120,31 +120,30 @@ export async function planIncrementalGeographyUpdate({
   const addedCellId = getSpatialCellId(added.coordinates);
   const previousSpatialCell = spatialManifest.cells.find(cell => cell.id === addedCellId);
   const spatialCellCache = new Map();
+  let previousSpatialShard = null;
 
   if (previousSpatialCell) {
-    const existingShard = await loadSpatialCell(previousSpatialCell);
-    if (!existingShard || existingShard.cell_id !== addedCellId || !Array.isArray(existingShard.destinations)) {
+    previousSpatialShard = await loadSpatialCell(previousSpatialCell);
+    if (!previousSpatialShard || previousSpatialShard.cell_id !== addedCellId || !Array.isArray(previousSpatialShard.destinations)) {
       throw new Error("Invalid spatial cell shard: " + addedCellId);
     }
-    if (existingShard.destinations.some(destination => destination.id === destinationId)) {
+    if (previousSpatialShard.destinations.some(destination => destination.id === destinationId)) {
       throw new Error("Destination is already present in the spatial index: " + destinationId);
     }
+    spatialCellCache.set(addedCellId, previousSpatialShard);
   }
 
   const previousAddedSourceCell = sourceIndexManifest.cells.find(cell => cell.id === addedCellId);
+  let previousAddedSourceShard = null;
   if (previousAddedSourceCell) {
-    const previousAddedShard = await loadSourceIndexCell(previousAddedSourceCell);
-    if (!previousAddedShard || previousAddedShard.cell_id !== addedCellId || !Array.isArray(previousAddedShard.sources)) {
+    previousAddedSourceShard = await loadSourceIndexCell(previousAddedSourceCell);
+    if (!previousAddedSourceShard || previousAddedSourceShard.cell_id !== addedCellId || !Array.isArray(previousAddedSourceShard.sources)) {
       throw new Error("Invalid source-index cell shard: " + addedCellId);
     }
-    if (previousAddedShard.sources.some(source => source.id === destinationId)) {
+    if (previousAddedSourceShard.sources.some(source => source.id === destinationId)) {
       throw new Error("Destination is already present in the source index: " + destinationId);
     }
   }
-
-  const previousSpatialShard = previousSpatialCell
-    ? await loadSpatialCell(previousSpatialCell)
-    : null;
   const updatedSpatial = buildUpdatedSpatialCell(addedCellId, previousSpatialShard, added);
   spatialCellCache.set(addedCellId, updatedSpatial.shard);
 
@@ -162,6 +161,9 @@ export async function planIncrementalGeographyUpdate({
 
   const sourceCellsById = new Map(sourceIndexManifest.cells.map(cell => [cell.id, cell]));
   const sourceShardCache = new Map();
+  if (previousAddedSourceShard) {
+    sourceShardCache.set(addedCellId, structuredClone(previousAddedSourceShard));
+  }
 
   const loadSourceCell = async cell => {
     if (!sourceShardCache.has(cell.id)) {
