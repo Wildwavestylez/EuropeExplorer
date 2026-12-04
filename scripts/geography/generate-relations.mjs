@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import {fileURLToPath} from "node:url";
 import {haversineKm} from "./distance.mjs";
-export {haversineKm} from "./distance.mjs";
+export {haversineKm};
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const readJson = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8"));
