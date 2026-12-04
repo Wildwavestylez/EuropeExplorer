@@ -1,4 +1,4 @@
-// Seven-language destination guide for Zelená hora and its historic centre.
+// Seven-language standalone guide to the UNESCO pilgrimage landmark at Zelená hora.
 import regionRegistry from '../../../../data/geography/regions.json' assert { type: 'json' }
 import { destinationDiscoveryHtml } from '../../../../functions/_lib/destination-discovery.js'
 
@@ -7,7 +7,7 @@ const SLUG = '/places/czechia/zelena-hora'
 const CENTER = { lat: '49.5802', lon: '15.942058', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Zelen%C3%A1_Hora_ve_%C5%BD%C4%8F%C3%A1%C5%99e_nad_S%C3%A1zavou.jpg?width=1280',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Zelen%C3%A1_Hora_ve_%C5%BD%C4%8F%C3%A1%C5%99e_nad_S%C3%A1zavou.jpg/1280px-Zelen%C3%A1_Hora_ve_%C5%BD%C4%8F%C3%A1%C5%99e_nad_S%C3%A1zavou.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Zelen%C3%A1_Hora_ve_%C5%BD%C4%8F%C3%A1%C5%99e_nad_S%C3%A1zavou.jpg',
   author: 'Karel od Žďáru',
   license: 'CC BY-SA 4.0',
