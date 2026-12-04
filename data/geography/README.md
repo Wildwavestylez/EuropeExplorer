@@ -159,7 +159,7 @@ The regional registry now contains active, source-implemented Czech hub pages fo
 - Východní Čechy — `/places/czechia/east-bohemia`
 - Vysočina — `/places/czechia/vysocina`
 
-Vysočina is deliberately a wider tourism-geographic area on the historic Bohemian–Moravian boundary, not a synonym for the present-day administrative region. Its current explicit destination membership includes Jihlava and Třebíč; membership is maintained in `regions.json` and rendered by the regional page.
+Vysočina is deliberately a wider tourism-geographic area on the historic Bohemian–Moravian boundary, not a synonym for the present-day administrative region. Its current explicit destination membership includes Jihlava, Telč and Třebíč; membership is maintained in `regions.json` and rendered by the regional page. Telč's historic centre is inscribed on the UNESCO World Heritage List (1992), and its destination guide focuses on the Renaissance square, arcades, chateau and surrounding pond landscape.
 
 Bavaria and Provence remain candidate planning records without public page routes. All regional pages marked `source_implemented` still require independent deployment verification before they can be described as publicly deployed or indexed.
 ### West Bohemia regional page pilot
