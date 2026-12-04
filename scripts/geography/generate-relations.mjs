@@ -375,8 +375,19 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       + "; source cells: " + plan.changed_source_cell_ids.length
       + "; written files: " + written.written_count
     );
-  } else if (process.argv.includes("--spatial")) {
-    if (process.argv.length !== 3) throw Error("Usage: node scripts/geography/generate-relations.mjs --spatial");
+  } else if (process.argv.includes("--legacy")) {
+    if (process.argv.length !== 3) throw Error("Usage: node scripts/geography/generate-relations.mjs --legacy");
+    validateSourceFiles(registry);
+    const output = buildRelations(registry, rules);
+    writeJson("data/geography/relations.json", output);
+    writeModule("data/geography/relations-data.js", output);
+    writeRelationShards(output);
+    writeRelationLoader(output);
+    console.log("Generated legacy global nearest-eight artifacts: " + output.destination_count + " destinations.");
+  } else {
+    if (process.argv.length > 2 && !process.argv.includes("--spatial")) {
+      throw Error("Unknown arguments. Use --add <destination-id>, --spatial, or --legacy.");
+    }
     validateSourceFiles(registry);
     const manifest = readJson("data/geography/spatial/manifest.json");
     const {buildRelationsFromSpatialShards} = await import("./build-relations-spatial.mjs");
@@ -395,14 +406,5 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
       + diagnostics.loaded_destination_count + " destination records inspected. "
       + "Legacy global artifacts were left untouched."
     );
-  } else {
-    if (process.argv.length > 2) throw Error("Unknown arguments. Use --add <destination-id>, --spatial, or run without arguments for legacy full generation.");
-    validateSourceFiles(registry);
-    const output = buildRelations(registry, rules);
-    writeJson("data/geography/relations.json", output);
-    writeModule("data/geography/relations-data.js", output);
-    writeRelationShards(output);
-    writeRelationLoader(output);
-    console.log("Generated global nearest-eight network: " + output.destination_count + " destinations, no radius.");
   }
 }
