@@ -1,5 +1,5 @@
 {
-  "registry_version": 34,
+  "registry_version": 35,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3167,6 +3167,48 @@
         "Jermer"
       ],
       "editorial_notes": "Historické věnné město na soutoku Labe, Úpy a Metuje. První písemná zmínka 1126, městský status 1298 a věnné město českých královen od roku 1307; gotický chrám sv. Mikuláše, Braunův Mariánský sloup (1723–1727) a Wenkeův dům Josefa Gočára (1911). Součástí Jaroměře je od roku 1948 pevnostní město Josefov, budované v letech 1780–1787 s rozsáhlým podzemním systémem.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-rychnov-nad-kneznou",
+      "name": "Rychnov nad Kněžnou",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/rychnov-nad-kneznou",
+      "source_file": "functions/[lang]/places/czechia/rychnov-nad-kneznou.js",
+      "coordinates": {
+        "lat": 50.166172,
+        "lon": 16.275369
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rychnov nad Kněžnou",
+        "de": "Reichenau an der Knieschna",
+        "en": "Rychnov nad Kněžnou",
+        "es": "Rychnov nad Kněžnou",
+        "fr": "Rychnov nad Kněžnou",
+        "it": "Rychnov nad Kněžnou",
+        "nl": "Rychnov nad Kněžnou"
+      },
+      "aliases": [
+        "Reichenau an der Knieschna",
+        "Rychnov nad Kneznou"
+      ],
+      "editorial_notes": "Barokní zámek Kolowratů budovaný od roku 1676; Santiniho úpravy a kostel Nejsvětější Trojice, renesanční zvonice se zvonem Kryštof odlitým roku 1602; rodiště Karla Poláčka a synagoga s jeho památníkem. Reprezentativní bod je u zámeckého areálu.",
       "created_from": "new_city_landing_page"
     }
   ]
