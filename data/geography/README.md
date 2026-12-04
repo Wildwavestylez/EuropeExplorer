@@ -14,7 +14,7 @@ Generated relationships used by production are stored in `relations/<destination
 
 ## Current seed
 
-The initial registry was populated from the existing `functions/[lang]/places/**` landing-page source files present on the main branch on 2026-12-01. Since then it has expanded; the spatial-shard build currently indexes 92 eligible destination records across the countries represented in the registry, including the separately registered Prague National Theatre page. There are currently no Polish destination records.
+The initial registry was populated from the existing `functions/[lang]/places/**` landing-page source files present on the main branch on 2026-12-01. Since then it has expanded; the spatial-shard build currently indexes 93 eligible destination records across the countries represented in the registry, including the separately registered Prague National Theatre page. There are currently no Polish destination records.
 
 The source inventory proves that the page implementation exists in the repository. It does **not** prove that every route is deployed, returns a successful production response, or is indexed by Google. Those states are tracked separately in each record.
 
