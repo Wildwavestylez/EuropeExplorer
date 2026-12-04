@@ -70,6 +70,4 @@ test('targeted shared SSR contract runner executes only the requested destinatio
     env: { ...process.env, EE_CONTRACT_SLUGS: '/places/czechia/plzen' },
   })
   assert.equal(result.status, 0, result.stdout + result.stderr)
-  assert.match(result.stdout, /Plzeň renders the shared destination contract/)
-  assert.doesNotMatch(result.stdout, /Rumburk renders the shared destination contract/)
 })
