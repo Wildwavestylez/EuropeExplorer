@@ -124,6 +124,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-telc",
+      "name": "Telč",
+      "route": "/places/czechia/telc",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.183808,
+        "lon": 15.454158
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Telč",
+        "de": "Teltsch",
+        "en": "Telč",
+        "es": "Telč",
+        "fr": "Telč",
+        "it": "Telč",
+        "nl": "Telč"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-trebic",
       "name": "Třebíč",
       "route": "/places/czechia/trebic",

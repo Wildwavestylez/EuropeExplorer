@@ -67,6 +67,7 @@ const loaders = {
   "cz-strakonice": () => import("../../data/geography/relations/cz-strakonice.json", { assert: { type: "json" } }),
   "cz-tabor": () => import("../../data/geography/relations/cz-tabor.json", { assert: { type: "json" } }),
   "cz-tachov": () => import("../../data/geography/relations/cz-tachov.json", { assert: { type: "json" } }),
+  "cz-telc": () => import("../../data/geography/relations/cz-telc.json", { assert: { type: "json" } }),
   "cz-teplice": () => import("../../data/geography/relations/cz-teplice.json", { assert: { type: "json" } }),
   "cz-trebic": () => import("../../data/geography/relations/cz-trebic.json", { assert: { type: "json" } }),
   "cz-trebon": () => import("../../data/geography/relations/cz-trebon.json", { assert: { type: "json" } }),
