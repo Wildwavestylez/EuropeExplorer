@@ -1,5 +1,5 @@
 {
-  "registry_version": 20,
+  "registry_version": 21,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -571,8 +571,9 @@
       "record_status": "active",
       "publication_status": "source_implemented",
       "destination_ids": [
-        "cz-ostrava",
-        "cz-opava"
+        "cz-bruntal",
+        "cz-opava",
+        "cz-ostrava"
       ],
       "child_region_ids": [],
       "supported_languages": [
@@ -603,7 +604,7 @@
           "CZ"
         ]
       },
-      "editorial_notes": "Zavedený turisticko-geografický region zaměřený především na severovýchod Česka a území Moravskoslezského kraje. Není totožný s přesnou správní hranicí kraje; oficiální turistické členění zahrnuje šest oblastí: Beskydy, Jeseníky, Poodří, Ostravsko, Opavské Slezsko a Těšínské Slezsko. Členství destinací je redakční a může se překrývat s jinými regiony. Zatím je v registru Europe Exploreru implementována městská stránka Ostravy; další odkazy přidávat až po vytvoření odpovídajících destination pages. Městská stránka Opavy je nyní implementována vedle Ostravy; další odkazy přidávat až po vytvoření odpovídajících destination pages.",
+      "editorial_notes": "Zavedený turisticko-geografický region zaměřený především na severovýchod Česka a území Moravskoslezského kraje. Není totožný s přesnou správní hranicí kraje; oficiální turistické členění zahrnuje šest oblastí: Beskydy, Jeseníky, Poodří, Ostravsko, Opavské Slezsko a Těšínské Slezsko. Členství destinací je redakční a může se překrývat s jinými regiony. Zatím je v registru Europe Exploreru implementována městská stránka Ostravy; další odkazy přidávat až po vytvoření odpovídajících destination pages. Městské stránky Ostravy, Opavy a Bruntálu jsou nyní implementovány; další odkazy přidávat až po vytvoření odpovídajících destination pages.",
       "created_from": "regional_hub_2026",
       "deployment_verified": false,
       "indexing_status": "unknown",
