@@ -49,7 +49,10 @@ test("real registry supports a targeted incremental plan without legacy relation
     spatialManifest,
     loadSpatialCell: async cell => readJson(cell.file),
     sourceIndexManifest,
-    loadSourceIndexCell: async cell => readJson(cell.file)
+    loadSourceIndexCell: async cell => readJson(cell.file),
+    existingRelationIds: fs.readdirSync(path.join(ROOT, "data/geography/relations"))
+      .filter(filename => filename.endsWith(".json"))
+      .map(filename => filename.slice(0, -5))
   });
 
   const oracle = buildRelations(nextRegistry, RULES);
@@ -87,6 +90,7 @@ test("real registry supports a targeted incremental plan without legacy relation
 
   assert.ok(plan.diagnostics.loaded_source_count < plan.diagnostics.total_source_count);
   assert.ok(plan.diagnostics.loaded_source_cell_count < plan.diagnostics.total_source_cell_count);
+  assert.ok(plan.files["functions/_lib/relations-loader.js"].includes('"test-incremental-candidate"'));
   assert.equal("data/geography/relations.json" in plan.files, false);
   assert.equal("data/geography/relations-data.js" in plan.files, false);
 });
