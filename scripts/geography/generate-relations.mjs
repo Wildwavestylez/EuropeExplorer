@@ -444,6 +444,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     const output = buildRelations(registry, rules);
     writeJson("data/geography/relations.json", output);
     writeModule("data/geography/relations-data.js", output);
+    writeRelationShards(output);
     console.log("Generated global nearest-eight network: " + output.destination_count + " destinations, no radius.");
   }
 }
