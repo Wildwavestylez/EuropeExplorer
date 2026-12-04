@@ -18,6 +18,7 @@ const loaders = {
   "cz-domazlice": () => import("../../data/geography/relations/cz-domazlice.json", { assert: { type: "json" } }),
   "cz-dvur-kralove-nad-labem": () => import("../../data/geography/relations/cz-dvur-kralove-nad-labem.json", { assert: { type: "json" } }),
   "cz-frantiskovy-lazne": () => import("../../data/geography/relations/cz-frantiskovy-lazne.json", { assert: { type: "json" } }),
+  "cz-frydek-mistek": () => import("../../data/geography/relations/cz-frydek-mistek.json", { assert: { type: "json" } }),
   "cz-frydlant": () => import("../../data/geography/relations/cz-frydlant.json", { assert: { type: "json" } }),
   "cz-havirov": () => import("../../data/geography/relations/cz-havirov.json", { assert: { type: "json" } }),
   "cz-havlickuv-brod": () => import("../../data/geography/relations/cz-havlickuv-brod.json", { assert: { type: "json" } }),

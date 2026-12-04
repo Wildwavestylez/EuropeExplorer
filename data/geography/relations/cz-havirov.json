@@ -19,6 +19,14 @@
         "distance_km": 12
       },
       {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
         "id": "cz-cesky-tesin",
         "name": "Český Těšín",
         "route": "/places/czechia/cesky-tesin",
@@ -57,14 +65,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 62
-      },
-      {
-        "id": "sk-zilina",
-        "name": "Žilina",
-        "route": "/places/slovakia/zilina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 66
       }
     ],
     "de": [
@@ -80,6 +80,14 @@
         "id": "cz-ostrava",
         "name": "Ostrava",
         "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Friedeck-Mistek",
+        "route": "/places/czechia/frydek-mistek",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 12
@@ -123,14 +131,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 62
-      },
-      {
-        "id": "sk-zilina",
-        "name": "Žilina",
-        "route": "/places/slovakia/zilina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 66
       }
     ],
     "en": [
@@ -151,6 +151,14 @@
         "distance_km": 12
       },
       {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
         "id": "cz-cesky-tesin",
         "name": "Český Těšín",
         "route": "/places/czechia/cesky-tesin",
@@ -189,14 +197,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 62
-      },
-      {
-        "id": "sk-zilina",
-        "name": "Žilina",
-        "route": "/places/slovakia/zilina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 66
       }
     ],
     "es": [
@@ -217,6 +217,14 @@
         "distance_km": 12
       },
       {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
         "id": "cz-cesky-tesin",
         "name": "Český Těšín",
         "route": "/places/czechia/cesky-tesin",
@@ -255,14 +263,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 62
-      },
-      {
-        "id": "sk-zilina",
-        "name": "Žilina",
-        "route": "/places/slovakia/zilina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 66
       }
     ],
     "fr": [
@@ -283,6 +283,14 @@
         "distance_km": 12
       },
       {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
         "id": "cz-cesky-tesin",
         "name": "Český Těšín",
         "route": "/places/czechia/cesky-tesin",
@@ -321,14 +329,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 62
-      },
-      {
-        "id": "sk-zilina",
-        "name": "Žilina",
-        "route": "/places/slovakia/zilina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 66
       }
     ],
     "it": [
@@ -349,67 +349,9 @@
         "distance_km": 12
       },
       {
-        "id": "cz-cesky-tesin",
-        "name": "Český Těšín",
-        "route": "/places/czechia/cesky-tesin",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
-        "id": "cz-bohumin",
-        "name": "Bohumín",
-        "route": "/places/czechia/bohumin",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
-        "id": "cz-trinec",
-        "name": "Třinec",
-        "route": "/places/czechia/trinec",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 21
-      },
-      {
-        "id": "cz-opava",
-        "name": "Opava",
-        "route": "/places/czechia/opava",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 42
-      },
-      {
-        "id": "cz-krnov",
-        "name": "Krnov",
-        "route": "/places/czechia/krnov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 62
-      },
-      {
-        "id": "sk-zilina",
-        "name": "Žilina",
-        "route": "/places/slovakia/zilina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 66
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-karvina",
-        "name": "Karviná",
-        "route": "/places/czechia/karvina",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 11
-      },
-      {
-        "id": "cz-ostrava",
-        "name": "Ostrava",
-        "route": "/places/czechia/ostrava",
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 12
@@ -453,14 +395,72 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 62
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-karvina",
+        "name": "Karviná",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
       },
       {
-        "id": "sk-zilina",
-        "name": "Žilina",
-        "route": "/places/slovakia/zilina",
-        "country_code": "SK",
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
         "type": "city",
-        "distance_km": 66
+        "distance_km": 12
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-cesky-tesin",
+        "name": "Český Těšín",
+        "route": "/places/czechia/cesky-tesin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bohumin",
+        "name": "Bohumín",
+        "route": "/places/czechia/bohumin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-krnov",
+        "name": "Krnov",
+        "route": "/places/czechia/krnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 62
       }
     ]
   }

@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-frydek-mistek",
+      "name": "Frýdek-Místek",
+      "route": "/places/czechia/frydek-mistek",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.685816,
+        "lon": 18.345829
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frýdek-Místek",
+        "de": "Friedeck-Mistek",
+        "en": "Frýdek-Místek",
+        "es": "Frýdek-Místek",
+        "fr": "Frýdek-Místek",
+        "it": "Frýdek-Místek",
+        "nl": "Frýdek-Místek"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-havirov",
       "name": "Havířov",
       "route": "/places/czechia/havirov",
