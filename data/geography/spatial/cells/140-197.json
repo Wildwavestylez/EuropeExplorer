@@ -1,0 +1,42 @@
+{
+  "cell_id": "140-197",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 17,
+    "maxLon": 18
+  },
+  "destinations": [
+    {
+      "id": "cz-krnov",
+      "name": "Krnov",
+      "route": "/places/czechia/krnov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.08976,
+        "lon": 17.7035
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krnov",
+        "de": "Jägerndorf",
+        "en": "Krnov",
+        "es": "Krnov",
+        "fr": "Krnov",
+        "it": "Krnov",
+        "nl": "Krnov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

@@ -33,6 +33,7 @@ const loaders = {
   "cz-kladno": () => import("../../data/geography/relations/cz-kladno.json", { assert: { type: "json" } }),
   "cz-klatovy": () => import("../../data/geography/relations/cz-klatovy.json", { assert: { type: "json" } }),
   "cz-kolin": () => import("../../data/geography/relations/cz-kolin.json", { assert: { type: "json" } }),
+  "cz-krnov": () => import("../../data/geography/relations/cz-krnov.json", { assert: { type: "json" } }),
   "cz-kutna-hora": () => import("../../data/geography/relations/cz-kutna-hora.json", { assert: { type: "json" } }),
   "cz-liberec": () => import("../../data/geography/relations/cz-liberec.json", { assert: { type: "json" } }),
   "cz-lipensko": () => import("../../data/geography/relations/cz-lipensko.json", { assert: { type: "json" } }),
