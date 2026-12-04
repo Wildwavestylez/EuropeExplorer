@@ -1,6 +1,6 @@
 # Geography data architecture: spatial shards
 
-Status: proposed implementation contract  
+Status: implemented full and incremental spatial-shard generation  
 Date: 2026-12-04  
 Target branch: `main`
 
@@ -38,10 +38,18 @@ data/geography/
 2. Visit occupied cells in increasing order of a **conservative lower bound** on the distance from the source point to any point in that cell.
 3. A safe lower bound can be computed as `max(0, haversine(source, cellCenter) - cellRadius)`, where `cellRadius` is the maximum Haversine distance from the cell centre to its corners. This follows the triangle inequality and cannot overstate the nearest possible distance in the cell.
 4. Load cell shards progressively. Filter self-links and destinations that do not support the requested locale. Calculate exact Haversine distances and keep deterministic ordering by distance, then destination ID.
-5. A locale is complete only when it has eight candidates **and** the smallest lower bound of every unvisited cell is greater than or equal to that locale's current eighth exact distance. If fewer than eight eligible destinations exist, all occupied cells must be exhausted.
+5. A locale is complete only when it has eight candidates **and** the smallest lower bound of every unvisited cell is strictly greater than that locale's current eighth exact distance. If fewer than eight eligible destinations exist, all occupied cells must be exhausted.
 6. No country, administrative region, editorial category, parent/child relation, or fixed kilometre cutoff may remove a candidate.
 
-This stopping condition is stronger than stopping after eight matches in a fixed radius: it proves that no unvisited cell can contain a closer destination. The existing full-registry algorithm remains the correctness oracle during the pilot.
+This stopping condition is stronger than stopping after eight matches in a fixed radius: it proves that no unvisited cell can contain a closer destination. Strict inequality is required because an equal-distance candidate may win the stable destination-ID tie-break.
+
+## Full rebuild
+
+The default `npm run geography:generate` command now uses `build-relations-spatial.mjs` and the committed spatial-cell shards. It progressively loads only the cells needed for each source and writes the per-destination relation shards plus the static runtime loader. It never reads or rewrites `relations.json` or `relations-data.js`.
+
+The complete real-registry parity test compares every generated relation and locale with the independent legacy `buildRelations` oracle. The legacy implementation is retained temporarily as a test oracle and can be invoked explicitly with `npm run geography:generate:legacy`; it is not the routine generation path.
+
+Before a full rebuild after bulk registry changes, regenerate both spatial indexes with `npm run geography:spatial:build` and `npm run geography:source-index:build`. A single new destination should continue to use `--add`, which requires the manifests to represent exactly the immediately preceding registry version.
 
 ## Incremental add
 
