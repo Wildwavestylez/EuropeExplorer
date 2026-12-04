@@ -7,7 +7,7 @@ import {
   getSpatialCellRadiusKm,
   getSpatialCellLowerBoundKm
 } from "../../scripts/geography/spatial-shards.mjs";
-import {haversineKm} from "../../scripts/geography/generate-relations.mjs";
+import {haversineKm} from "./helpers/build-relations-oracle.mjs";
 
 test("spatial cell IDs cover valid coordinates including the outer edges", () => {
   assert.equal(getSpatialCellId({lat: 50.0, lon: 16.0}), "140-196");
