@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-rychnov-nad-kneznou",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Wildenschwert",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Nachod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Böhmisch Trübau",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Königgrätz",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Leitomischl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubitz",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      }
+    ]
+  }
+}
