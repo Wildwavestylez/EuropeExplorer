@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-rumburk",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-frydlant",
+        "name": "Frýdlant",
+        "route": "/places/czechia/frydlant",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-varnsdorf",
+        "name": "Warnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Böhmisch Leipa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-decin",
+        "name": "Tetschen",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-frydlant",
+        "name": "Friedland",
+        "route": "/places/czechia/frydlant",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Reichenberg",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Gablonz an der Neiße",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Leitmeritz",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-frydlant",
+        "name": "Frýdlant",
+        "route": "/places/czechia/frydlant",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-frydlant",
+        "name": "Frýdlant",
+        "route": "/places/czechia/frydlant",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-frydlant",
+        "name": "Frýdlant",
+        "route": "/places/czechia/frydlant",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-frydlant",
+        "name": "Frýdlant",
+        "route": "/places/czechia/frydlant",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-frydlant",
+        "name": "Frýdlant",
+        "route": "/places/czechia/frydlant",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      }
+    ]
+  }
+}
