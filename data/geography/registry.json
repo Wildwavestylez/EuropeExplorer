@@ -1,5 +1,5 @@
 {
-  "registry_version": 49,
+  "registry_version": 50,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3627,6 +3627,48 @@
         "Humpolec"
       ],
       "editorial_notes": "Historické město na staré zemské cestě mezi Čechami a Moravou. Reprezentativní bod je na Horním náměstí. První písemné zmínky pocházejí z 12. století; stříbrné doly ve 13. století vystřídalo soukenictví, které městu vyneslo přezdívku Český Manchester. Pivovar založený roku 1597 navazuje dnes Rodinný pivovar Bernard. Významné cíle: gotický kostel sv. Mikuláše s vyhlídkovou věží, čtvrť Zichpil s židovským dědictvím a tolerančním kostelem z roku 1785, Medova vila od Josefa Gočára, galerie 8smička a zřícenina hradu Orlík s rozhlednou. Město je známé také filmovou hláškou o Hliníkovi."
+    },
+    {
+      "id": "cz-havlickuv-brod",
+      "name": "Havlíčkův Brod",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/havlickuv-brod",
+      "source_file": "functions/[lang]/places/czechia/havlickuv-brod.js",
+      "coordinates": {
+        "lat": 49.607056,
+        "lon": 15.579
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Havlíčkův Brod",
+        "de": "Deutschbrod",
+        "en": "Havlíčkův Brod",
+        "es": "Havlíčkův Brod",
+        "fr": "Havlíčkův Brod",
+        "it": "Havlíčkův Brod",
+        "nl": "Havlíčkův Brod"
+      },
+      "aliases": [
+        "Německý Brod",
+        "Deutschbrod",
+        "Brod"
+      ],
+      "editorial_notes": "Historické město na řece Sázavě při staré Haberské stezce spojující Čechy a Moravu. Reprezentativní bod je na Havlíčkově náměstí. První písemné zmínky pocházejí z počátku 13. století; město vyrostlo díky stříbrným rudám a ve 14. století získalo kamenné opevnění. Hlavní cíle: Havlíčkův dům a památník Karla Havlíčka Borovského, Stará radnice s legendou o hlásném Hnátovi, kostel Nanebevzetí Panny Marie s 24hodinovým ciferníkem, Štáflova chalupa a park Budoucnost. Historické jádro je městskou památkovou zónou od roku 1990."
     }
   ]
 }
