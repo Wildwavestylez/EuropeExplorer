@@ -18,6 +18,7 @@ const SPATIAL_TESTS = [
   'real-data-incremental-plan.test.mjs',
   'write-incremental-plan.test.mjs',
   'spatial-full-generation.test.mjs',
+  'generator.test.mjs',
 ]
 
 const GLOBAL_TESTS = new Set([
@@ -101,6 +102,7 @@ export function selectTestPlan(changedFiles) {
       runSpatial = true
       runBuild = true
       hasApplicationChange = true
+      add('generator.test.mjs')
       reasons.push('spatial generation or source-index dependency changed')
       continue
     }
@@ -151,6 +153,15 @@ export function selectTestPlan(changedFiles) {
       continue
     }
 
+    const regionRoute = file.match(/^functions\/\[lang\]\/places\/czechia\/(central-bohemia|east-bohemia|north-bohemia|south-bohemia|west-bohemia|lipensko)\.js$/)
+    if (regionRoute) {
+      add('regions.test.mjs')
+      regionTests().forEach(add)
+      runBuild = true
+      hasApplicationChange = true
+      continue
+    }
+
     const route = file.match(/^functions\/\[lang\]\/places\/([^/]+)\/(.+)\.js$/)
     if (route) {
       const [, country, routeSlug] = route
@@ -168,7 +179,8 @@ export function selectTestPlan(changedFiles) {
           add('destination-page-contract.test.mjs')
         }
       }
-      if (candidates.every(name => !existsTest(name)) && !contractSlugs.has('/places/' + country + '/' + routeSlug)) {
+      const hasSharedContract = country === 'czechia' && CURRENT_DESTINATION_PAGES.some(page => page.slug === '/places/' + country + '/' + routeSlug)
+      if (candidates.every(name => !existsTest(name)) && !hasSharedContract) {
         runFullGeography = true
         reasons.push('destination route has no focused test mapping: ' + file)
       }
