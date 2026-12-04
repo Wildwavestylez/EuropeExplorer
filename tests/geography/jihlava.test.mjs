@@ -33,6 +33,11 @@ test('Jihlava renders localized map links and the Vysočina breadcrumb in all se
     const html = await response.text()
     assert.ok(html.includes('view=map&country=CZ&lat=' + lat + '&lon=' + lon + '&zoom=16&lang=' + locale))
     assert.ok(html.includes('href="/' + locale + '/places/czechia/vysocina"'))
+    const storyStart = html.indexOf('<section class="story"')
+    const storyTextStart = html.indexOf('<p>', storyStart) + 3
+    const storyTextEnd = html.indexOf('</p>', storyTextStart)
+    assert.ok(storyTextEnd - storyTextStart >= 700 && storyTextEnd - storyTextStart <= 800, locale + ': story length')
+    assert.ok(html.includes('"latitude":49.395736,"longitude":15.590197'), locale + ': structured coordinates')
     assert.ok(html.includes('Vysočina'))
     for (const alternate of locales) assert.ok(html.includes('hreflang="' + alternate + '"'))
   }
