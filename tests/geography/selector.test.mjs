@@ -105,3 +105,10 @@ test('destination registry changes select shared data, generator and spatial dep
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, false)
 })
+
+test('a regional landing-page change selects only that region page test', () => {
+  const plan = selectTestPlan(['functions/[lang]/places/czechia/central-bohemia.js'])
+  assert.deepEqual(plan.tests, ['central-bohemia-region-page.test.mjs'])
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runBuild, true)
+})
