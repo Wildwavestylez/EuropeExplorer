@@ -1,5 +1,5 @@
 {
-  "registry_version": 40,
+  "registry_version": 41,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3416,6 +3416,47 @@
         "Leitomischl"
       ],
       "editorial_notes": "Renesanční arkádový zámek se sgrafitovou výzdobou, stavěný 1568–1581, zapsaný na seznam UNESCO roku 1999; dochované zámecké divadlo z let 1796–1797; v zámeckém pivovaru se narodil Bedřich Smetana; Portmoneum uchovává Váchalovu výmalbu; Smetanovo náměstí je téměř 500 metrů dlouhé. Reprezentativní bod je v areálu zámku dle UNESCO.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-jihlava",
+      "name": "Jihlava",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/jihlava",
+      "source_file": "functions/[lang]/places/czechia/jihlava.js",
+      "coordinates": {
+        "lat": 49.395736,
+        "lon": 15.590197
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jihlava",
+        "de": "Iglau",
+        "en": "Jihlava",
+        "es": "Jihlava",
+        "fr": "Jihlava",
+        "it": "Jihlava",
+        "nl": "Jihlava"
+      },
+      "aliases": [
+        "Iglau"
+      ],
+      "editorial_notes": "Historické hornické město na pomezí Čech a Moravy, které zbohatlo díky stříbru ve 13. století. Masarykovo náměstí s gotickými základy měšťanských domů, kostel sv. Jakuba, jezuitský kostel sv. Ignáce, Brána Matky Boží a rozsáhlé středověké podzemí. Reprezentativní bod i mapový výřez se zaměřují na Masarykovo náměstí.",
       "created_from": "new_city_landing_page"
     }
   ]
