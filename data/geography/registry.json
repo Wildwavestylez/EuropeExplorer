@@ -1,5 +1,5 @@
 {
-  "registry_version": 50,
+  "registry_version": 51,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3669,6 +3669,47 @@
         "Brod"
       ],
       "editorial_notes": "Historické město na řece Sázavě při staré Haberské stezce spojující Čechy a Moravu. Reprezentativní bod je na Havlíčkově náměstí. První písemné zmínky pocházejí z počátku 13. století; město vyrostlo díky stříbrným rudám a ve 14. století získalo kamenné opevnění. Hlavní cíle: Havlíčkův dům a památník Karla Havlíčka Borovského, Stará radnice s legendou o hlásném Hnátovi, kostel Nanebevzetí Panny Marie s 24hodinovým ciferníkem, Štáflova chalupa a park Budoucnost. Historické jádro je městskou památkovou zónou od roku 1990."
+    },
+    {
+      "id": "cz-zdar-nad-sazavou",
+      "name": "Žďár nad Sázavou",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zdar-nad-sazavou",
+      "source_file": "functions/[lang]/places/czechia/zdar-nad-sazavou.js",
+      "coordinates": {
+        "lat": 49.56218,
+        "lon": 15.940138
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Žďár nad Sázavou",
+        "de": "Saar",
+        "en": "Žďár nad Sázavou",
+        "es": "Žďár nad Sázavou",
+        "fr": "Žďár nad Sázavou",
+        "it": "Žďár nad Sázavou",
+        "nl": "Žďár nad Sázavou"
+      },
+      "aliases": [
+        "Saar",
+        "Zdar nad Sazavou"
+      ],
+      "editorial_notes": "Historické okresní město na řece Sázavě v Českomoravské vrchovině. Reprezentativní bod je na náměstí Republiky. Osada vznikla ve 13. století v souvislosti s cisterciáckou komunitou založenou roku 1252; první písemná zmínka o městečku pochází z roku 1293 a městská práva získalo roku 1607. Hlavní městské cíle: Stará radnice s devítizvonkovou zvonkohrou a kašnou, kostel sv. Prokopa, středověká tvrz s Regionálním muzeem, Moučkův dům, Havlíčkovo náměstí a park Farská humna. Záznam je zaměřen na samotné město a jeho historické centrum."
     }
   ]
 }
