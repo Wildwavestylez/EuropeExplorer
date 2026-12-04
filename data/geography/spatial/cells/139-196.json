@@ -116,6 +116,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-svitavy",
+      "name": "Svitavy",
+      "route": "/places/czechia/svitavy",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7546583,
+        "lon": 16.4725583
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Svitavy",
+        "de": "Zwittau",
+        "en": "Svitavy",
+        "es": "Svitavy",
+        "fr": "Svitavy",
+        "it": "Svitavy",
+        "nl": "Svitavy"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-usti-nad-orlici",
       "name": "Ústí nad Orlicí",
       "route": "/places/czechia/usti-nad-orlici",
