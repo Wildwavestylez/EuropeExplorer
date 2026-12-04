@@ -146,13 +146,22 @@ Keep this registry separate from `registry.json`: a region is a navigational/edi
 6. Administrative and tourism/geographic regions are different concepts. For example, Provence must not be described as identical to the administrative region Provence-Alpes-Côte d'Azur.
 7. Do not derive region membership solely from distance. Use researched boundaries for administrative regions and deliberate editorial membership for tourism/geographic regions.
 
-### Current regional pilot
+### Current regional hub implementation
 
-The initial registry seeds four unpublished candidate records: Západní Čechy, Jižní Čechy, Bavorsko, and Provence. The two Czech examples reuse existing destination IDs where they are available. The Bavaria and Provence records are planning seeds without destination membership or page implementation.
+The regional registry now contains active, source-implemented Czech hub pages for:
 
-This is a data-model foundation only. It does not create public routes, alter destination relationships, change the interactive map, or add regions to the sitemap. Those steps require separate implementation and validation.
+- Západní Čechy — `/places/czechia/west-bohemia`
+- Severní Čechy — `/places/czechia/north-bohemia`
+- Jižní Čechy — `/places/czechia/south-bohemia`
+- Lipensko — `/places/czechia/lipensko`
+- Praha — `/places/czechia/prague`
+- Středočeský kraj — `/places/czechia/central-bohemia`
+- Východní Čechy — `/places/czechia/east-bohemia`
+- Vysočina — `/places/czechia/vysocina`
 
+Vysočina is deliberately a wider tourism-geographic area on the historic Bohemian–Moravian boundary, not a synonym for the present-day administrative region. Its current explicit destination membership includes Jihlava and Třebíč; membership is maintained in `regions.json` and rendered by the regional page.
 
+Bavaria and Provence remain candidate planning records without public page routes. All regional pages marked `source_implemented` still require independent deployment verification before they can be described as publicly deployed or indexed.
 ### West Bohemia regional page pilot
 
 The first regional page source is implemented at `functions/[lang]/places/czechia/west-bohemia.js` for all seven supported locales, using the route `/{lang}/places/czechia/west-bohemia`. The registry record is marked `source_implemented`, not published: deployment and indexability must be verified before changing those states or adding the page to the sitemap.
