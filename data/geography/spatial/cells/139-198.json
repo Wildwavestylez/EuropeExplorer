@@ -1,0 +1,57 @@
+{
+  "cell_id": "139-198",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 18,
+    "maxLon": 19
+  },
+  "destinations": [
+    {
+      "id": "cz-ostrava",
+      "name": "Ostrava",
+      "route": "/places/czechia/ostrava",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.835894,
+        "lon": 18.292448
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-zilina",
+      "name": "Žilina",
+      "route": "/places/slovakia/zilina",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2231,
+        "lon": 18.7394
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
