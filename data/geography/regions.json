@@ -1,5 +1,5 @@
 {
-  "registry_version": 19,
+  "registry_version": 20,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -560,6 +560,54 @@
       "indexing_status": "unknown",
       "route": "/places/czechia/vysocina",
       "source_file": "functions/[lang]/places/czechia/vysocina.js"
+    },
+    {
+      "id": "cz-north-moravia-silesia",
+      "name": "Severní Morava a Slezsko",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "geographic",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-ostrava"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Severní Morava a Slezsko",
+        "de": "Nordmähren und Schlesien",
+        "en": "North Moravia and Silesia",
+        "es": "Moravia del Norte y Silesia",
+        "fr": "Moravie du Nord et Silésie",
+        "it": "Moravia settentrionale e Slesia",
+        "nl": "Noord-Moravië en Silezië"
+      },
+      "aliases": [
+        "Severní Morava a Slezsko",
+        "North Moravia and Silesia",
+        "Nordmähren und Schlesien"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ]
+      },
+      "editorial_notes": "Zavedený turisticko-geografický region zaměřený především na severovýchod Česka a území Moravskoslezského kraje. Není totožný s přesnou správní hranicí kraje; oficiální turistické členění zahrnuje šest oblastí: Beskydy, Jeseníky, Poodří, Ostravsko, Opavské Slezsko a Těšínské Slezsko. Členství destinací je redakční a může se překrývat s jinými regiony. Zatím je v registru Europe Exploreru implementována městská stránka Ostravy; další odkazy přidávat až po vytvoření odpovídajících destination pages.",
+      "created_from": "regional_hub_2026",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/north-moravia-silesia",
+      "source_file": "functions/[lang]/places/czechia/north-moravia-silesia.js"
     }
   ]
 }
