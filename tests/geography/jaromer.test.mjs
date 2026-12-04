@@ -34,7 +34,7 @@ test('all seven localized SSR pages satisfy the shared destination contract', as
     assert.ok(story[1].length >= 700 && story[1].length <= 800, 'story length ' + story[1].length + ' for ' + locale)
     assert.ok(html.includes('Karelj'))
     assert.ok(html.includes('Public domain'))
-    assert.ok(html.includes('Kostel_svat%C3%A9ho_Mikul%C3%A1%C5%A1e'))
+    assert.ok(html.includes('Jarom%C4%9B%C5%99-n%C3%A1m%C4%9Bst%C3%AD.jpg'))
     assert.ok(html.includes('/east-bohemia'))
   }
 })
