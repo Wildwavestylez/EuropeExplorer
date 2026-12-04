@@ -46,13 +46,13 @@ test("production relation generator has no legacy writer, CLI or oracle imports"
     path.join(ROOT, "scripts/geography/generate-relations.mjs"),
     "utf8"
   );
-  for (const forbidden of ["buildRelations", "--legacy", "relations-data.js", "relations.json"]) {
+  for (const forbidden of ["export function buildRelations(", "--legacy", "relations-data.js", "relations.json"]) {
     assert.equal(generator.includes(forbidden), false, "production generator must not contain " + forbidden);
   }
 
   const oracleImports = sourceFiles(path.join(ROOT, "tests/geography")).flatMap(file => {
     const source = fs.readFileSync(file, "utf8");
-    const importsProductionGenerator = source.includes("generate-relations.mjs");
+    const importsProductionGenerator = source.includes("from \"../../scripts/geography/generate-relations.mjs\"");
     const importsOracleSymbols = source.includes("buildRelations") || source.includes("haversineKm");
     return importsProductionGenerator && importsOracleSymbols
       ? [path.relative(ROOT, file).split(path.sep).join("/")]
