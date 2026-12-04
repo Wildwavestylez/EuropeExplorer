@@ -33,6 +33,9 @@ jobs:
           tests/geography/plan-incremental-update.test.mjs
           tests/geography/real-data-incremental-plan.test.mjs
           tests/geography/write-incremental-plan.test.mjs
+          tests/geography/spatial-full-generation.test.mjs
+      - name: Regenerate full nearest-eight network from spatial shards
+        run: npm run geography:generate:spatial
       - name: Test complete geography suite
         run: npm run test:geography
       - name: Regenerate complete global nearest-eight network
