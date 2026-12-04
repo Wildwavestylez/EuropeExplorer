@@ -442,7 +442,21 @@
       "type": "geographic",
       "record_status": "active",
       "publication_status": "source_implemented",
-      "destination_ids": ["cz-ceska-trebova","cz-chrudim","cz-dvur-kralove-nad-labem","cz-hradec-kralove","cz-jaromer","cz-jicin","cz-litomysl","cz-nachod","cz-pardubice","cz-rychnov-nad-kneznou","cz-svitavy","cz-trutnov","cz-usti-nad-orlici"],
+      "destination_ids": [
+        "cz-ceska-trebova",
+        "cz-chrudim",
+        "cz-dvur-kralove-nad-labem",
+        "cz-hradec-kralove",
+        "cz-jaromer",
+        "cz-jicin",
+        "cz-litomysl",
+        "cz-nachod",
+        "cz-pardubice",
+        "cz-rychnov-nad-kneznou",
+        "cz-svitavy",
+        "cz-trutnov",
+        "cz-usti-nad-orlici"
+      ],
       "child_region_ids": [],
       "supported_languages": [
         "cs",
@@ -484,6 +498,61 @@
       "source_file": "functions/[lang]/places/czechia/east-bohemia.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
+    },
+    {
+      "id": "cz-vysocina",
+      "name": "Vysočina",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "geographic",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-trebic"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vysočina",
+        "de": "Vysočina",
+        "en": "Vysočina",
+        "es": "Vysočina",
+        "fr": "Vysočina",
+        "it": "Vysočina",
+        "nl": "Vysočina"
+      },
+      "aliases": [
+        "Vysočina",
+        "Českomoravská vrchovina",
+        "Bohemian-Moravian Highlands",
+        "Böhmisch-Mährische Höhe"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ],
+        "bbox": [
+          14.8,
+          48.8,
+          16.4,
+          49.9
+        ]
+      },
+      "editorial_notes": "Širší turisticko-geografická oblast na pomezí historických Čech a Moravy, nikoli pouze administrativní Kraj Vysočina. Zahrnuje vrchovinnou krajinu, lesy, rybníky, Žďárské vrchy a významná kulturní centra včetně Jihlavy, Telče, Třebíče a poutní krajiny Zelené hory. destination_ids obsahují pouze aktuálně implementované průvodce; při vytvoření dalších městských stránek se seznam průběžně rozšíří.",
+      "created_from": "new_tourism_region_page",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/vysocina",
+      "source_file": "functions/[lang]/places/czechia/vysocina.js"
     }
   ]
 }

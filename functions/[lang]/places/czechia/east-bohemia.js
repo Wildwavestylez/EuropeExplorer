@@ -18,8 +18,8 @@ const LANGS = {
     cta: 'Prozkoumat Východní Čechy na mapě',
     areasHeading: 'Oblasti, které stojí za objevování',
     intro: 'Východní Čechy se mění od horských hřebenů na severu přes skalní města a říční údolí až po historická města a klidnou krajinu na jihu.',
-    regionsHeading: 'Města Východních Čech',
-    regionsIntro: 'Vedle krajských a okresních center zde najdete také další historická a kulturně významná města. Odkazy vedou pouze na hotové městské průvodce.',
+    regionsHeading: 'Okresní města Východních Čech',
+    regionsIntro: 'Východní Čechy budeme postupně představovat prostřednictvím jejich okresních měst. Další městské průvodce budou přibývat postupně.',
     back: 'Zpět na Českou republiku'
   },
   de: {
@@ -32,8 +32,8 @@ const LANGS = {
     cta: 'Ostböhmen auf der Karte entdecken',
     areasHeading: 'Landschaften und Gebiete zum Entdecken',
     intro: 'Ostböhmen reicht von den nördlichen Gebirgskämmen über Felsenstädte und Flusstäler bis zu historischen Städten und ruhigen Landschaften im Süden.',
-    regionsHeading: 'Städte Ostböhmens',
-    regionsIntro: 'Neben den regionalen und Kreiszentren finden Sie hier weitere historisch und kulturell bedeutende Städte. Verlinkt sind ausschließlich fertiggestellte Stadtführer.',
+    regionsHeading: 'Die Kreisstädte Ostböhmens',
+    regionsIntro: 'Ostböhmen wird nach und nach anhand seiner Kreisstädte vorgestellt. Weitere Stadtführer kommen schrittweise hinzu.',
     back: 'Zurück zu Tschechien'
   },
   en: {
@@ -46,8 +46,8 @@ const LANGS = {
     cta: 'Explore East Bohemia on the map',
     areasHeading: 'Landscapes and areas to discover',
     intro: 'East Bohemia shifts from northern mountain ridges to sandstone rock formations and river valleys, then to historic towns and quieter southern landscapes.',
-    regionsHeading: 'East Bohemian towns',
-    regionsIntro: 'Alongside the main regional and district centres, discover other towns with a distinctive history and culture. Links lead only to completed city guides.',
+    regionsHeading: 'The district towns of East Bohemia',
+    regionsIntro: 'East Bohemia will be introduced gradually through its district towns. More city guides will be added over time.',
     back: 'Back to Czechia'
   },
   es: {
@@ -60,8 +60,8 @@ const LANGS = {
     cta: 'Explorar Bohemia Oriental en el mapa',
     areasHeading: 'Paisajes y zonas por descubrir',
     intro: 'Bohemia Oriental pasa de las montañas del norte a los paisajes rocosos y valles fluviales, y después a ciudades históricas y zonas rurales más tranquilas.',
-    regionsHeading: 'Ciudades de Bohemia Oriental',
-    regionsIntro: 'Junto a los principales centros regionales y distritales, descubre otras ciudades de gran interés histórico y cultural. Solo enlazamos guías urbanas ya disponibles.',
+    regionsHeading: 'Las ciudades distritales de Bohemia Oriental',
+    regionsIntro: 'Bohemia Oriental se presentará gradualmente a través de sus ciudades distritales. Se añadirán más guías urbanas poco a poco.',
     back: 'Volver a Chequia'
   },
   fr: {
@@ -74,8 +74,8 @@ const LANGS = {
     cta: 'Explorer la Bohême orientale sur la carte',
     areasHeading: 'Paysages et territoires à découvrir',
     intro: 'La Bohême orientale s’étend des crêtes montagneuses du nord aux formations de grès et aux vallées fluviales, puis aux villes historiques et aux campagnes du sud.',
-    regionsHeading: 'Les villes de Bohême orientale',
-    regionsIntro: 'Aux côtés des principaux centres régionaux et de district, découvrez d’autres villes au riche patrimoine historique et culturel. Seuls les guides déjà disponibles sont liés.',
+    regionsHeading: 'Les villes chefs-lieux de district de Bohême orientale',
+    regionsIntro: 'La Bohême orientale sera présentée progressivement à travers ses villes chefs-lieux de district. D’autres guides urbains suivront.',
     back: 'Retour en Tchéquie'
   },
   it: {
@@ -88,8 +88,8 @@ const LANGS = {
     cta: 'Esplora la Boemia orientale sulla mappa',
     areasHeading: 'Paesaggi e territori da scoprire',
     intro: 'La Boemia orientale passa dalle creste montuose del nord ai paesaggi di arenaria e alle valli fluviali, fino alle città storiche e alle campagne più tranquille del sud.',
-    regionsHeading: 'Città della Boemia orientale',
-    regionsIntro: 'Accanto ai principali centri regionali e distrettuali, scopri altre città di grande interesse storico e culturale. I collegamenti portano solo a guide cittadine già disponibili.',
+    regionsHeading: 'Le città capoluogo dei distretti della Boemia orientale',
+    regionsIntro: 'La Boemia orientale sarà presentata gradualmente attraverso le città capoluogo dei suoi distretti. Altre guide cittadine seguiranno.',
     back: 'Torna alla Cechia'
   },
   nl: {
@@ -102,8 +102,8 @@ const LANGS = {
     cta: 'Ontdek Oost-Bohemen op de kaart',
     areasHeading: 'Landschappen en gebieden om te ontdekken',
     intro: 'Oost-Bohemen loopt van noordelijke bergruggen via rotslandschappen en rivierdalen naar historische steden en rustigere landschappen in het zuiden.',
-    regionsHeading: 'Steden in Oost-Bohemen',
-    regionsIntro: 'Naast de belangrijkste regionale en districtcentra ontdek je ook andere steden met een bijzonder historisch en cultureel karakter. Alleen bestaande stadsgidsen zijn gelinkt.',
+    regionsHeading: 'De districtssteden van Oost-Bohemen',
+    regionsIntro: 'Oost-Bohemen wordt stap voor stap voorgesteld aan de hand van de districtssteden. Meer stadsgidsen volgen geleidelijk.',
     back: 'Terug naar Tsjechië'
   }
 }
@@ -181,14 +181,14 @@ const AREAS = {
   ]
 }
 
-const EAST_BOHEMIA_CITIES = {
-  cs: [["Hradec Králové","hradec-kralove"],["Jičín","jicin"],["Náchod","nachod"],["Rychnov nad Kněžnou","rychnov-nad-kneznou"],["Trutnov","trutnov"],["Dvůr Králové nad Labem","dvur-kralove-nad-labem"],["Jaroměř","jaromer"],["Pardubice","pardubice"],["Chrudim","chrudim"],["Svitavy","svitavy"],["Ústí nad Orlicí","usti-nad-orlici"],["Česká Třebová","ceska-trebova"],["Litomyšl","litomysl"]],
-  de: [["Königgrätz","hradec-kralove"],["Jitschin","jicin"],["Nachod","nachod"],["Reichenau an der Knieschna","rychnov-nad-kneznou"],["Trautenau","trutnov"],["Königinhof an der Elbe","dvur-kralove-nad-labem"],["Jermer","jaromer"],["Pardubitz","pardubice"],["Chrudim","chrudim"],["Zwittau","svitavy"],["Wildenschwert","usti-nad-orlici"],["Böhmisch Trübau","ceska-trebova"],["Leitomischl","litomysl"]],
-  en: [["Hradec Králové","hradec-kralove"],["Jičín","jicin"],["Náchod","nachod"],["Rychnov nad Kněžnou","rychnov-nad-kneznou"],["Trutnov","trutnov"],["Dvůr Králové nad Labem","dvur-kralove-nad-labem"],["Jaroměř","jaromer"],["Pardubice","pardubice"],["Chrudim","chrudim"],["Svitavy","svitavy"],["Ústí nad Orlicí","usti-nad-orlici"],["Česká Třebová","ceska-trebova"],["Litomyšl","litomysl"]],
-  es: [["Hradec Králové","hradec-kralove"],["Jičín","jicin"],["Náchod","nachod"],["Rychnov nad Kněžnou","rychnov-nad-kneznou"],["Trutnov","trutnov"],["Dvůr Králové nad Labem","dvur-kralove-nad-labem"],["Jaroměř","jaromer"],["Pardubice","pardubice"],["Chrudim","chrudim"],["Svitavy","svitavy"],["Ústí nad Orlicí","usti-nad-orlici"],["Česká Třebová","ceska-trebova"],["Litomyšl","litomysl"]],
-  fr: [["Hradec Králové","hradec-kralove"],["Jičín","jicin"],["Náchod","nachod"],["Rychnov nad Kněžnou","rychnov-nad-kneznou"],["Trutnov","trutnov"],["Dvůr Králové nad Labem","dvur-kralove-nad-labem"],["Jaroměř","jaromer"],["Pardubice","pardubice"],["Chrudim","chrudim"],["Svitavy","svitavy"],["Ústí nad Orlicí","usti-nad-orlici"],["Česká Třebová","ceska-trebova"],["Litomyšl","litomysl"]],
-  it: [["Hradec Králové","hradec-kralove"],["Jičín","jicin"],["Náchod","nachod"],["Rychnov nad Kněžnou","rychnov-nad-kneznou"],["Trutnov","trutnov"],["Dvůr Králové nad Labem","dvur-kralove-nad-labem"],["Jaroměř","jaromer"],["Pardubice","pardubice"],["Chrudim","chrudim"],["Svitavy","svitavy"],["Ústí nad Orlicí","usti-nad-orlici"],["Česká Třebová","ceska-trebova"],["Litomyšl","litomysl"]],
-  nl: [["Hradec Králové","hradec-kralove"],["Jičín","jicin"],["Náchod","nachod"],["Rychnov nad Kněžnou","rychnov-nad-kneznou"],["Trutnov","trutnov"],["Dvůr Králové nad Labem","dvur-kralove-nad-labem"],["Jaroměř","jaromer"],["Pardubice","pardubice"],["Chrudim","chrudim"],["Svitavy","svitavy"],["Ústí nad Orlicí","usti-nad-orlici"],["Česká Třebová","ceska-trebova"],["Litomyšl","litomysl"]]
+const DISTRICT_TOWNS = {
+  cs: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]],
+  de: [['Königgrätz', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jitschin', null], ['Nachod', 'nachod'], ['Reichenau an der Knieschna', null], ['Trautenau', null], ['Chrudim', null], ['Pardubitz', null], ['Zwittau', null], ['Wildenschwert', null]],
+  en: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]],
+  es: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]],
+  fr: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]],
+  it: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]],
+  nl: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]]
 }
 
 function escapeHtml(value = '') {
@@ -221,7 +221,7 @@ export async function onRequestGet({ params }) {
     ]}
   ]
   const areas = AREAS[lang].map(([name, description]) => '<article class="area-card"><h3>' + escapeHtml(name) + '</h3><p>' + escapeHtml(description) + '</p></article>').join('')
-  const districtTowns = EAST_BOHEMIA_CITIES[lang].map(([name, slug]) => '<article class="town-card"><a href="/' + lang + '/places/czechia/' + slug + '">' + escapeHtml(name) + '</a></article>').join('')
+  const districtTowns = DISTRICT_TOWNS[lang].map(([name, slug]) => '<article class="town-card">' + (slug ? '<a href="/' + lang + '/places/czechia/' + slug + '">' + escapeHtml(name) + '</a>' : '<span>' + escapeHtml(name) + '</span>') + '</article>').join('')
 
   const css = [
     "@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap')",

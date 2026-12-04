@@ -23,6 +23,7 @@ const LANGS = {
     central: 'Střední Čechy',
     north: 'Severní Čechy',
     east: 'Východní Čechy',
+    vysocina: 'Vysočina',
     soon: 'Průvodce připravujeme',
     back: 'Zpět na Europe Explorer', tag: 'PRŮVODCE ČESKEM'
   },
@@ -45,6 +46,7 @@ const LANGS = {
     central: 'Mittelböhmen',
     north: 'Nordböhmen',
     east: 'Ostböhmen',
+    vysocina: 'Vysočina',
     soon: 'Reiseführer in Vorbereitung',
     back: 'Zurück zu Europe Explorer', tag: 'TSCHECHIEN ENTDECKEN'
   },
@@ -67,6 +69,7 @@ const LANGS = {
     central: 'Central Bohemia',
     north: 'North Bohemia',
     east: 'East Bohemia',
+    vysocina: 'Vysočina',
     soon: 'Guide coming soon',
     back: 'Back to Europe Explorer', tag: 'CZECHIA COUNTRY GUIDE'
   },
@@ -89,6 +92,7 @@ const LANGS = {
     central: 'Bohemia Central',
     north: 'Bohemia del Norte',
     east: 'Bohemia Oriental',
+    vysocina: 'Vysočina',
     soon: 'Guía en preparación',
     back: 'Volver a Europe Explorer', tag: 'GUÍA DE CHEQUIA'
   },
@@ -111,6 +115,7 @@ const LANGS = {
     central: 'Bohême centrale',
     north: 'Bohême du Nord',
     east: 'Bohême orientale',
+    vysocina: 'Vysočina',
     soon: 'Guide en préparation',
     back: 'Retour à Europe Explorer', tag: 'GUIDE DE LA TCHÉQUIE'
   },
@@ -133,6 +138,7 @@ const LANGS = {
     central: 'Boemia centrale',
     north: 'Boemia settentrionale',
     east: 'Boemia orientale',
+    vysocina: 'Vysočina',
     soon: 'Guida in preparazione',
     back: 'Torna a Europe Explorer', tag: 'GUIDA DELLA CECHIA'
   },
@@ -155,6 +161,7 @@ const LANGS = {
     central: 'Midden-Bohemen',
     north: 'Noord-Bohemen',
     east: 'Oost-Bohemen',
+    vysocina: 'Vysočina',
     soon: 'Gids in voorbereiding',
     back: 'Terug naar Europe Explorer', tag: 'LANDENGIDS TSJECHIË'
   }
@@ -189,6 +196,7 @@ export async function onRequestGet({ params }) {
     '<div class="region-grid">' + regionCard(t.prague, '/' + lang + '/places/czechia/prague') + regionCard(t.central, '/' + lang + '/places/czechia/central-bohemia') + '</div>' +
     '<div class="region-grid">' + regionCard(t.southRegionName, '/' + lang + '/places/czechia/south-bohemia') + regionCard(t.regionName, '/' + lang + '/places/czechia/west-bohemia') + '</div>' +
     '<div class="region-grid">' + regionCard(t.north, '/' + lang + '/places/czechia/north-bohemia') + regionCard(t.east, '/' + lang + '/places/czechia/east-bohemia') + '</div>' +
+    '<div class="region-grid">' + regionCard(t.vysocina, '/' + lang + '/places/czechia/vysocina') + '</div>' +
     '</div>'
   const html = `<!doctype html>
 <html lang="${lang}">

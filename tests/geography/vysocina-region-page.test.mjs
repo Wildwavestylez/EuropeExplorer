@@ -1,0 +1,24 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { onRequestGet } from '../../functions/[lang]/places/czechia/vysocina.js'
+const registry = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
+const region = registry.regions.find(item => item.id === 'cz-vysocina')
+test('Vysočina is registered as a geographic region, not an administrative region', () => {
+ assert.ok(region); assert.equal(region.type, 'geographic'); assert.equal(region.name, 'Vysočina')
+ assert.deepEqual(region.destination_ids, ['cz-trebic']); assert.equal(region.route, '/places/czechia/vysocina')
+})
+test('Vysočina page renders all seven localized variants, map links and existing city guide', async () => {
+ for (const lang of ['cs','de','en','es','fr','it','nl']) {
+  const response = await onRequestGet({params:{lang}}); assert.equal(response.status,200)
+  const html = await response.text()
+  assert.ok(html.includes('<html lang="'+lang+'">'))
+  assert.ok(html.includes('https://europe-explorer.org/'+lang+'/places/czechia/vysocina'))
+  assert.ok(html.includes('href="/'+lang+'/places/czechia/trebic"'))
+  assert.ok(html.includes('href="/'+lang+'/places/czechia"'))
+ }
+})
+test('Vysočina is linked from the Czechia country hub', () => {
+ const source = readFileSync(new URL('../../functions/[lang]/places/czechia.js', import.meta.url), 'utf8')
+ assert.ok(source.includes("regionCard(t.vysocina, '/' + lang + '/places/czechia/vysocina')"))
+})

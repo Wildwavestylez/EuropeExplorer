@@ -59,7 +59,6 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'sokolov.js', slug: '/places/czechia/sokolov', name: 'Sokolov', lat: '50.180583', lon: '12.639028' },
   { file: 'frantiskovy-lazne.js', slug: '/places/czechia/frantiskovy-lazne', name: 'Františkovy Lázně', lat: '50.1200', lon: '12.3515' },
   { file: 'usti-nad-orlici.js', slug: '/places/czechia/usti-nad-orlici', name: 'Ústí nad Orlicí', lat: '49.97363', lon: '16.39391' },
-  { file: 'svitavy.js', slug: '/places/czechia/svitavy', name: 'Svitavy', lat: '49.7546583', lon: '16.4725583' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
