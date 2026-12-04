@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight",
-  "source_registry_version": 36,
+  "source_registry_version": 37,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -21,7 +21,7 @@
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 83,
+  "destination_count": 84,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -978,6 +978,14 @@
           "distance_km": 94
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -1008,14 +1016,6 @@
           "country_code": "SK",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 126
         }
       ],
       "de": [
@@ -1042,6 +1042,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 94
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
         },
         {
           "id": "cz-rychnov-nad-kneznou",
@@ -1074,14 +1082,6 @@
           "country_code": "SK",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Königgrätz",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 126
         }
       ],
       "en": [
@@ -1110,6 +1110,14 @@
           "distance_km": 94
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -1140,14 +1148,6 @@
           "country_code": "SK",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 126
         }
       ],
       "es": [
@@ -1176,6 +1176,14 @@
           "distance_km": 94
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -1206,14 +1214,6 @@
           "country_code": "SK",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 126
         }
       ],
       "fr": [
@@ -1242,6 +1242,14 @@
           "distance_km": 94
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -1272,14 +1280,6 @@
           "country_code": "SK",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 126
         }
       ],
       "it": [
@@ -1308,6 +1308,14 @@
           "distance_km": 94
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -1338,14 +1346,6 @@
           "country_code": "SK",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 126
         }
       ],
       "nl": [
@@ -1374,6 +1374,14 @@
           "distance_km": 94
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -1404,14 +1412,6 @@
           "country_code": "SK",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 126
         }
       ]
     },
@@ -6546,6 +6546,14 @@
           "distance_km": 25
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -6576,14 +6584,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-vrchlabi",
-          "name": "Vrchlabí",
-          "route": "/places/czechia/vrchlabi",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "de": [
@@ -6610,6 +6610,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 25
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
         },
         {
           "id": "cz-rychnov-nad-kneznou",
@@ -6642,14 +6650,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-vrchlabi",
-          "name": "Hohenelbe",
-          "route": "/places/czechia/vrchlabi",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "en": [
@@ -6678,6 +6678,14 @@
           "distance_km": 25
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -6708,14 +6716,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-vrchlabi",
-          "name": "Vrchlabí",
-          "route": "/places/czechia/vrchlabi",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "es": [
@@ -6744,6 +6744,14 @@
           "distance_km": 25
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -6774,14 +6782,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-vrchlabi",
-          "name": "Vrchlabí",
-          "route": "/places/czechia/vrchlabi",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "fr": [
@@ -6810,6 +6810,14 @@
           "distance_km": 25
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -6840,14 +6848,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-vrchlabi",
-          "name": "Vrchlabí",
-          "route": "/places/czechia/vrchlabi",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "it": [
@@ -6876,6 +6876,14 @@
           "distance_km": 25
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -6906,14 +6914,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-vrchlabi",
-          "name": "Vrchlabí",
-          "route": "/places/czechia/vrchlabi",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "nl": [
@@ -6942,6 +6942,14 @@
           "distance_km": 25
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -6972,14 +6980,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-vrchlabi",
-          "name": "Vrchlabí",
-          "route": "/places/czechia/vrchlabi",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ]
     },
@@ -10730,6 +10730,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -10752,14 +10760,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 48
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "de": [
@@ -10796,6 +10796,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-benesov",
           "name": "Beneschau",
           "route": "/places/czechia/benesov",
@@ -10818,14 +10826,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 48
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Königgrätz",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "en": [
@@ -10862,6 +10862,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -10884,14 +10892,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 48
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "es": [
@@ -10928,6 +10928,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -10950,14 +10958,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 48
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "fr": [
@@ -10994,6 +10994,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -11016,14 +11024,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 48
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "it": [
@@ -11060,6 +11060,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -11082,14 +11090,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 48
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "nl": [
@@ -11126,6 +11126,14 @@
           "distance_km": 41
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -11148,14 +11156,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 48
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ]
     },
@@ -11184,6 +11184,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 31
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
         },
         {
           "id": "cz-pardubice",
@@ -11216,14 +11224,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "de": [
@@ -11250,6 +11250,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 31
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
         },
         {
           "id": "cz-pardubice",
@@ -11282,14 +11290,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Jungbunzlau",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "en": [
@@ -11318,6 +11318,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-pardubice",
           "name": "Pardubice",
           "route": "/places/czechia/pardubice",
@@ -11348,14 +11356,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "es": [
@@ -11384,6 +11384,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-pardubice",
           "name": "Pardubice",
           "route": "/places/czechia/pardubice",
@@ -11414,14 +11422,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "fr": [
@@ -11450,6 +11450,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-pardubice",
           "name": "Pardubice",
           "route": "/places/czechia/pardubice",
@@ -11480,14 +11488,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "it": [
@@ -11516,6 +11516,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-pardubice",
           "name": "Pardubice",
           "route": "/places/czechia/pardubice",
@@ -11546,14 +11554,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ],
       "nl": [
@@ -11582,6 +11582,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-pardubice",
           "name": "Pardubice",
           "route": "/places/czechia/pardubice",
@@ -11612,14 +11620,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 55
-        },
-        {
-          "id": "cz-mlada-boleslav",
-          "name": "Mladá Boleslav",
-          "route": "/places/czechia/mlada-boleslav",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 58
         }
       ]
     },
@@ -25106,6 +25106,14 @@
           "distance_km": 93
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -25136,14 +25144,6 @@
           "country_code": "SK",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 126
         }
       ],
       "de": [
@@ -25170,6 +25170,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 93
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
         },
         {
           "id": "cz-rychnov-nad-kneznou",
@@ -25202,14 +25210,6 @@
           "country_code": "SK",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Königgrätz",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 126
         }
       ],
       "en": [
@@ -25238,6 +25238,14 @@
           "distance_km": 93
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -25268,14 +25276,6 @@
           "country_code": "SK",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 126
         }
       ],
       "es": [
@@ -25304,6 +25304,14 @@
           "distance_km": 93
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -25334,14 +25342,6 @@
           "country_code": "SK",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 126
         }
       ],
       "fr": [
@@ -25370,6 +25370,14 @@
           "distance_km": 93
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -25400,14 +25408,6 @@
           "country_code": "SK",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 126
         }
       ],
       "it": [
@@ -25436,6 +25436,14 @@
           "distance_km": 93
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -25466,14 +25474,6 @@
           "country_code": "SK",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 126
         }
       ],
       "nl": [
@@ -25502,6 +25502,14 @@
           "distance_km": 93
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 102
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
@@ -25532,14 +25540,6 @@
           "country_code": "SK",
           "type": "city",
           "distance_km": 123
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 126
         }
       ]
     },
@@ -27434,6 +27434,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -27456,14 +27464,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 92
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 93
         }
       ],
       "de": [
@@ -27500,6 +27500,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -27522,14 +27530,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 92
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kuttenberg",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 93
         }
       ],
       "en": [
@@ -27566,6 +27566,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -27588,14 +27596,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 92
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 93
         }
       ],
       "es": [
@@ -27632,6 +27632,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -27654,14 +27662,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 92
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 93
         }
       ],
       "fr": [
@@ -27698,6 +27698,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -27720,14 +27728,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 92
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 93
         }
       ],
       "it": [
@@ -27764,6 +27764,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -27786,14 +27794,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 92
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 93
         }
       ],
       "nl": [
@@ -27830,6 +27830,14 @@
           "distance_km": 64
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 82
+        },
+        {
           "id": "cz-trebon",
           "name": "Třeboň",
           "route": "/places/czechia/trebon",
@@ -27852,14 +27860,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 92
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 93
         }
       ]
     },
@@ -37642,6 +37642,14 @@
           "distance_km": 38
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -37664,14 +37672,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
-        },
-        {
-          "id": "cz-jicin",
-          "name": "Jičín",
-          "route": "/places/czechia/jicin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "de": [
@@ -37708,6 +37708,14 @@
           "distance_km": 38
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Königinhof an der Elbe",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -37730,14 +37738,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
-        },
-        {
-          "id": "cz-jicin",
-          "name": "Gitschin",
-          "route": "/places/czechia/jicin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "en": [
@@ -37774,6 +37774,14 @@
           "distance_km": 38
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -37796,14 +37804,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
-        },
-        {
-          "id": "cz-jicin",
-          "name": "Jičín",
-          "route": "/places/czechia/jicin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "es": [
@@ -37840,6 +37840,14 @@
           "distance_km": 38
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -37862,14 +37870,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
-        },
-        {
-          "id": "cz-jicin",
-          "name": "Jičín",
-          "route": "/places/czechia/jicin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "fr": [
@@ -37906,6 +37906,14 @@
           "distance_km": 38
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -37928,14 +37936,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
-        },
-        {
-          "id": "cz-jicin",
-          "name": "Jičín",
-          "route": "/places/czechia/jicin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "it": [
@@ -37972,6 +37972,14 @@
           "distance_km": 38
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -37994,14 +38002,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
-        },
-        {
-          "id": "cz-jicin",
-          "name": "Jičín",
-          "route": "/places/czechia/jicin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ],
       "nl": [
@@ -38038,6 +38038,14 @@
           "distance_km": 38
         },
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -38060,19 +38068,19 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 70
-        },
-        {
-          "id": "cz-jicin",
-          "name": "Jičín",
-          "route": "/places/czechia/jicin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 72
         }
       ]
     },
     "cz-pardubice": {
       "cs": [
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
         {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
@@ -38128,17 +38136,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "de": [
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
         {
           "id": "cz-hradec-kralove",
           "name": "Königgrätz",
@@ -38194,18 +38202,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Nachod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "en": [
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -38260,18 +38268,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "es": [
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -38326,18 +38334,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "fr": [
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -38392,18 +38400,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "it": [
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -38458,18 +38466,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "nl": [
         {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -38524,14 +38532,470 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
+        }
+      ]
+    },
+    "cz-chrudim": {
+      "cs": [
         {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
+          "distance_km": 10
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 54
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubitz",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Königgrätz",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kuttenberg",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Reichenau an der Knieschna",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Podiebrad",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Königinhof an der Elbe",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 54
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 54
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 54
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 54
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 54
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 10
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 46
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 54
         }
       ]
     }
