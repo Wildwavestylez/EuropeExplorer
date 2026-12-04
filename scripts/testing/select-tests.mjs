@@ -2,10 +2,11 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { execFileSync } from 'node:child_process'
-import { CURRENT_DESTINATION_PAGES } from '../../tests/geography/destination-page-contract.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const TESTS = path.join(ROOT, 'tests/geography')
+const CONTRACT_SOURCE = fs.readFileSync(path.join(TESTS, 'destination-page-contract.mjs'), 'utf8')
+const CONTRACT_PAGE_FILES = new Set([...CONTRACT_SOURCE.matchAll(/\\bfile:\\s*'([^']+)'/g)].map(match => match[1]))
 
 const SPATIAL_TESTS = [
   'spatial-shards.test.mjs',
@@ -175,16 +176,11 @@ export function selectTestPlan(changedFiles) {
       ]
       candidates.forEach(add)
       const pageSlug = '/places/' + country + '/' + routeSlug
-      const contractPage = country === 'czechia'
-        ? CURRENT_DESTINATION_PAGES.find(page => page.file === routeSlug + '.js' || page.slug === pageSlug)
-        : null
-      if (contractPage) {
-        contractSlugs.add(contractPage.slug)
+      const hasSharedContract = country === 'czechia' && CONTRACT_PAGE_FILES.has(routeSlug + '.js')
+      if (hasSharedContract) {
+        contractSlugs.add(pageSlug)
         add('destination-page-contract.test.mjs')
-      } else if (country === 'czechia') {
-        reasons.push('no shared contract registry match for route: ' + routeSlug + ' (country: ' + country + ')')
       }
-      const hasSharedContract = Boolean(contractPage)
       if (candidates.every(name => !existsTest(name)) && !hasSharedContract) {
         runFullGeography = true
         reasons.push('destination route has no focused test mapping: ' + file)
