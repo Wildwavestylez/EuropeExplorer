@@ -12,7 +12,7 @@ test('East Bohemia remains one geographic hub with city destinations, not admini
   assert.equal(east.type, 'geographic')
   assert.equal(east.record_status, 'active')
   assert.equal(east.publication_status, 'source_implemented')
-  assert.deepEqual(east.destination_ids, ['cz-hradec-kralove', 'cz-jaromer', 'cz-nachod', 'cz-trutnov'])
+  assert.deepEqual(east.destination_ids, ["cz-ceska-trebova","cz-chrudim","cz-dvur-kralove-nad-labem","cz-hradec-kralove","cz-jaromer","cz-jicin","cz-litomysl","cz-nachod","cz-pardubice","cz-rychnov-nad-kneznou","cz-trutnov","cz-usti-nad-orlici"])
   assert.deepEqual(east.child_region_ids, [])
   assert.equal(regions.regions.some(region => ['cz-kralovehradecky-kraj', 'cz-pardubicky-kraj'].includes(region.id)), false)
 })

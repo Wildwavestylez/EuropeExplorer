@@ -188,7 +188,7 @@ export function selectTestPlan(changedFiles) {
       continue
     }
 
-    const regionRoute = file.match(/^functions\/\[lang\]\/places\/czechia\/(central-bohemia|east-bohemia|north-bohemia|south-bohemia|west-bohemia|lipensko)\.js$/)
+    const regionRoute = file.match(/^functions\/\[lang\]\/places\/czechia\/(central-bohemia|east-bohemia|north-bohemia|south-bohemia|west-bohemia|lipensko|vysocina)\.js$/)
     if (regionRoute) {
       add(regionRoute[1] + '-region-page.test.mjs')
       runBuild = true

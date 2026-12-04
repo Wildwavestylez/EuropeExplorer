@@ -179,7 +179,7 @@ export async function onRequestGet({ params }) {
   const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('')
   const languageLinks = SUPPORTED.map(code => '<a href="/' + code + SLUG + '" hreflang="' + code + '" lang="' + code + '"' + (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>').join('')
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'TouristDestination', name: NAME, alternateName: ['East Bohemia', 'Ostböhmen', 'Bohemia Oriental', 'Bohême orientale', 'Boemia orientale', 'Oost-Bohemen'], containedInPlace: { '@type': 'Country', name: 'Czechia' }, description: t.description, url: canonical },
+    { '@context': 'https://schema.org', '@type': 'TouristDestination', name: NAME, alternateName: ['Českomoravská vrchovina', 'Bohemian-Moravian Highlands', 'Böhmisch-Mährische Höhe'], containedInPlace: { '@type': 'Country', name: 'Czechia' }, description: t.description, url: canonical },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: t.country, item: SITE + '/' + lang + '/places/czechia' },
       { '@type': 'ListItem', position: 2, name: NAME, item: canonical }
