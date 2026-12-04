@@ -7,6 +7,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'plzen.js', slug: '/places/czechia/plzen', name: 'Plzeň', lat: '49.7475', lon: '13.3776' },
+  { file: 'ostrava.js', slug: '/places/czechia/ostrava', name: 'Ostrava', lat: '49.835894', lon: '18.292448' },
   { file: 'most.js', slug: '/places/czechia/most', name: 'Most', lat: '50.5075', lon: '13.6440' },
   { file: 'teplice.js', slug: '/places/czechia/teplice', name: 'Teplice', lat: '50.637778', lon: '13.825306' },
   { file: 'litomerice.js', slug: '/places/czechia/litomerice', name: 'Litoměřice', lat: '50.53348', lon: '14.13181' },
