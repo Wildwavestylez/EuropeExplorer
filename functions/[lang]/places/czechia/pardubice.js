@@ -3,7 +3,7 @@ const SLUG = '/places/czechia/pardubice'
 const CENTER = { lat: '50.0383643', lon: '15.7790772', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Pardubice%2C_z%C3%A1mek%2C_hlavn%C3%AD_fas%C3%A1da_a_hodinov%C3%A1_v%C4%9B%C5%BE.jpg/1280px-Pardubice%2C_z%C3%A1mek%2C_hlavn%C3%AD_fas%C3%A1da_a_hodinov%C3%A1_v%C4%9B%C5%BE.jpg',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Pardubice%2C_z%C3%A1mek%2C_hlavn%C3%AD_fas%C3%A1da_a_hodinov%C3%A1_v%C4%9B%C5%BE.jpg/960px-Pardubice%2C_z%C3%A1mek%2C_hlavn%C3%AD_fas%C3%A1da_a_hodinov%C3%A1_v%C4%9B%C5%BE.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Pardubice,_z%C3%A1mek,_hlavn%C3%AD_fas%C3%A1da_a_hodinov%C3%A1_v%C4%9B%C5%BE.jpg',
   author: 'Palickap',
   license: 'CC BY-SA 4.0',
@@ -83,7 +83,7 @@ const LANGS = {
     "support": "La carte Europe Explorer vous permet de découvrir le centre historique de Pardubice et d’autres lieux des environs ; les points d’intérêt sont ajoutés progressivement.",
     "cta": "Explorer Pardubice sur la carte",
     "storyTitle": "La transformation des Pernštejn",
-    "story": "Pardubice se transforme lorsque Guillaume de Pernštejn acquit le domaine en 1491 et choisit la ville comme centre de ses possessions. Il fit du château entouré d’eau une résidence prestigieuse, protégée par des bastions circulaires et des remparts de terre de style gothique tardif. Ses fils poursuivirent les travaux. À l’intérieur subsistent des peintures murales et des plafonds à caissons du début de la Renaissance ; les façades reçurent leur décor en sgraffite. En 1560, les Pernštejn vendirent le domaine à la Couronne, mais leur héritage marque toujours le centre. Au-dessus de la place Pernštejn s’élève la Porte Verte, une tour de près de soixante mètres ornée d’un relief inspiré de Mikoláš Aleš. Pardubice associe un château remarquablement préservé à un paysage urbain Renaissance.",
+    "story": "Pardubice connut une profonde transformation lorsque Guillaume de Pernštejn acquit le domaine en 1491 et choisit la ville comme centre de ses possessions. Il fit du château entouré d’eau une résidence prestigieuse, protégée par des bastions circulaires et des remparts de terre de style gothique tardif. Ses fils poursuivirent les travaux. À l’intérieur subsistent des peintures murales et des plafonds à caissons du début de la Renaissance ; les façades reçurent leur décor en sgraffite. En 1560, les Pernštejn vendirent le domaine à la Couronne, mais leur héritage marque toujours le centre. Au-dessus de la place Pernštejn s’élève la Porte Verte, une tour de près de soixante mètres ornée d’un relief inspiré de Mikoláš Aleš. Pardubice associe un château remarquablement préservé à un paysage urbain Renaissance.",
     "factLabel": "Le saviez-vous ?",
     "fact": "La Porte Verte mesure près de 60 mètres. Ses 154 marches mènent à une galerie offrant, par temps clair, une vue sur Kunětická hora.",
     "imageAlt": "Le château Renaissance de Pardubice et sa tour horloge caractéristique",
@@ -168,7 +168,7 @@ export async function onRequestGet({ params }) {
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
 <main><section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">Pardubice</span></nav>
 <div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Pardubice</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="960" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></section>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="960" height="720" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section></main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`
