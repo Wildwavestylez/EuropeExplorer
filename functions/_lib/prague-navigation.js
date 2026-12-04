@@ -1,4 +1,4 @@
-import relationsData from '../../data/geography/relations-data.js'
+import {getDestinationRelations} from './relations-loader.js'
 
 const SITE = 'https://europe-explorer.org'
 const COUNTRY_PATH = '/places/czechia'
@@ -49,10 +49,11 @@ export function pragueBreadcrumbSchema(lang, currentId = 'cz-prague-castle') {
   }
   return '<script type="application/ld+json">' + JSON.stringify(data).replace(/</g, '\\u003c') + '</script>'
 }
-export function pragueRelated(lang, currentId = 'cz-prague-castle') {
+export async function pragueRelated(lang, currentId = 'cz-prague-castle') {
   const t = COPY[lang]
   if (!t) return ''
-  const links = relationsData.relations?.[currentId]?.[lang] ?? []
+  const relations = await getDestinationRelations(currentId)
+  const links = relations?.[lang] ?? []
   if (!links.length) return ''
   const cards = links.map(item => {
     const type = TYPE[lang][item.type] || TYPE[lang].other
