@@ -4,9 +4,9 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/bruntal'
 const CENTER = { lat: '49.9903794', lon: '17.4647331', zoom: '17' }
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:Redirect/file/Brunt%C3%A1l%2C_z%C3%A1mek_%281%29.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Bruntál,_zámek_(1).jpg',
-  author: 'Vlach Pavel',
+  src: 'https://commons.wikimedia.org/wiki/Special:Redirect/file/Brunt%C3%A1l%2C_n%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru%2C_font%C3%A1na.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Brunt%C3%A1l,_n%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru,_font%C3%A1na.jpg',
+  author: 'Palickap',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
@@ -37,7 +37,7 @@ const LANGS = {
     "story": "Bruntál patří k nejstarším městům českých zemí. Jeho počátky se kladou přibližně do roku 1213; Uničovská listina z roku 1223 už dokládá jeho městská práva a magdeburské právo. Město vyrostlo jako hornické středisko v podhůří Jeseníků, kde okolní ložiska přinášela zlato a stříbro. Nejvýraznější památkou je zámek, který páni z Vrbna na konci 16. století proměnili z pozdně gotického hradu v renesanční sídlo s půdorysem kruhové výseče, arkádovým nádvořím a hodinovou věží. Řád německých rytířů mu později vtiskl barokní podobu. Zámecký park uchovává zbytky městského opevnění. Nad městem se zvedá Uhlířský vrch, vyhaslá sopka s poutním kostelem Panny Marie Pomocné. Bruntál tak spojuje hornickou minulost, šlechtickou architekturu i sopečnou krajinu Jeseníků.",
     "factLabel": "Věděli jste?",
     "fact": "Uničovská listina z roku 1223 dokládá bruntálská městská práva a jeho ranou vazbu na magdeburské právo.",
-    "imageAlt": "Renesanční zámek Bruntál s arkádovým nádvořím",
+    "imageAlt": "Fontána na náměstí Míru v Bruntále",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -209,7 +209,7 @@ export async function onRequestGet({ params }) {
     '<main>',
     '<section class="hero"><div class="crumb">' + breadcrumbHtml(lang) + '</div><div class="hero-grid">',
     '<div class="copy"><p class="kicker">' + escapeHtml(t.kicker) + '</p><h1>Bruntál</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><div class="hero-action"><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div></div>',
-    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="3648" height="2432" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure>',
+    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="4896" height="3672" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure>',
     '</div></section>',
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section>',
     discovery,
