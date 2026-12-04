@@ -1,5 +1,5 @@
 {
-  "registry_version": 42,
+  "registry_version": 43,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3499,6 +3499,50 @@
         "Teltsch"
       ],
       "editorial_notes": "Historické město na jihozápadní Moravě. Historické centrum s trojúhelníkovým náměstím Zachariáše z Hradce, renesančními a barokními měšťanskými domy, souvislými podloubími a renesančním zámkem bylo roku 1992 zapsáno na Seznam světového dědictví UNESCO podle kritérií (i) a (iv). Reprezentativní bod je na náměstí Zachariáše z Hradce.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-nove-mesto-na-morave",
+      "name": "Nové Město na Moravě",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/nove-mesto-na-morave",
+      "source_file": "functions/[lang]/places/czechia/nove-mesto-na-morave.js",
+      "coordinates": {
+        "lat": 49.5610313,
+        "lon": 16.073988
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nové Město na Moravě",
+        "de": "Neustadt in Mähren",
+        "en": "Nové Město na Moravě",
+        "es": "Nové Město na Moravě",
+        "fr": "Nové Město na Moravě",
+        "it": "Nové Město na Moravě",
+        "nl": "Nové Město na Moravě"
+      },
+      "aliases": [
+        "Neustadt in Mähren",
+        "Nova Civitas",
+        "New Town in Moravia",
+        "Nové Město"
+      ],
+      "editorial_notes": "Město v okrese Žďár nad Sázavou v Kraji Vysočina, založené ve 13. století. Reprezentativní bod je na Vratislavově náměstí. Historické jádro je městskou památkovou zónou; hlavními cíli jsou kostel sv. Kunhuty se sgrafitovou výzdobou Karla Němce, bývalá radnice s Horáckým muzeem, renesanční zámek s Horáckou galerií a Vysočina Arena. Město má dlouhou tradici lyžování: první závod se konal roku 1910 a Zlatá lyže se pořádá od roku 1934.",
       "created_from": "new_city_landing_page"
     }
   ]
