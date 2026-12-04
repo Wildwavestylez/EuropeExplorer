@@ -217,9 +217,8 @@ export async function onRequestGet({ params }) {
     '<div class="region-grid">' + regionCard(t.prague, '/' + lang + '/places/czechia/prague') + regionCard(t.central, '/' + lang + '/places/czechia/central-bohemia') + '</div>' +
     '<div class="region-grid">' + regionCard(t.southRegionName, '/' + lang + '/places/czechia/south-bohemia') + regionCard(t.regionName, '/' + lang + '/places/czechia/west-bohemia') + '</div>' +
     '<div class="region-grid">' + regionCard(t.north, '/' + lang + '/places/czechia/north-bohemia') + regionCard(t.east, '/' + lang + '/places/czechia/east-bohemia') + '</div>' +
-    '<div class="region-grid">' + regionCard(t.vysocina, '/' + lang + '/places/czechia/vysocina') + '</div>' +
-    '<div class="region-grid">' + regionCard(t.southMoravia, null) + regionCard(t.centralMoravia, null) + '</div>' +
-    '<div class="region-grid">' + regionCard(t.northMoraviaSilesia, null) + '</div>' +
+    '<div class="region-grid">' + regionCard(t.vysocina, '/' + lang + '/places/czechia/vysocina') + regionCard(t.southMoravia, null) + '</div>' +
+    '<div class="region-grid">' + regionCard(t.centralMoravia, null) + regionCard(t.northMoraviaSilesia, null) + '</div>' +
     '</div>'
   const html = `<!doctype html>
 <html lang="${lang}">
