@@ -93,6 +93,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-nove-mesto-na-morave",
+      "name": "Nové Město na Moravě",
+      "route": "/places/czechia/nove-mesto-na-morave",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5610313,
+        "lon": 16.073988
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nové Město na Moravě",
+        "de": "Neustadt in Mähren",
+        "en": "Nové Město na Moravě",
+        "es": "Nové Město na Moravě",
+        "fr": "Nové Město na Moravě",
+        "it": "Nové Město na Moravě",
+        "nl": "Nové Město na Moravě"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-spilberk",
       "name": "Špilberk",
       "route": "/places/czechia/brno/spilberk",
