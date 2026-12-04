@@ -58,16 +58,26 @@ test("incremental plan matches full nearest-eight oracle and emits only targeted
   const oldIndexShards = new Map(Object.entries(previousIndex.shards));
   const previousSpatial = buildSpatialShards(oldRegistry);
   const oldSpatialShards = new Map(Object.entries(previousSpatial.shards));
+  const spatialReads = [];
+  const sourceReads = [];
   const plan = await planIncrementalGeographyUpdate({
     registry: nextRegistry,
     rules: RULES,
     destinationId: added.id,
     spatialManifest: previousSpatial.manifest,
-    loadSpatialCell: async cell => oldSpatialShards.get(cell.file),
+    loadSpatialCell: async cell => {
+      spatialReads.push(cell.id);
+      return oldSpatialShards.get(cell.file);
+    },
     sourceIndexManifest: previousIndex.manifest,
-    loadSourceIndexCell: async cell => oldIndexShards.get(cell.file),
+    loadSourceIndexCell: async cell => {
+      sourceReads.push(cell.id);
+      return oldIndexShards.get(cell.file);
+    },
     existingRelationIds: oldDestinations.map(destination => destination.id)
   });
+  assert.equal(new Set(spatialReads).size, spatialReads.length, "each spatial cell should be read at most once");
+  assert.equal(new Set(sourceReads).size, sourceReads.length, "each source-index cell should be read at most once");
 
   const oracle = buildRelations(nextRegistry, RULES);
   const expectedChangedIds = [added.id, ...plan.affected_source_ids].sort();
