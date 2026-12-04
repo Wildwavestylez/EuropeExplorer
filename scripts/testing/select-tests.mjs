@@ -174,14 +174,15 @@ export function selectTestPlan(changedFiles) {
         routeSlug.replaceAll('/', '-') + '-release-contract.test.mjs',
       ]
       candidates.forEach(add)
-      if (country === 'czechia') {
-        const pageSlug = '/places/' + country + '/' + routeSlug
-        if (CURRENT_DESTINATION_PAGES.some(page => page.slug === pageSlug)) {
-          contractSlugs.add(pageSlug)
-          add('destination-page-contract.test.mjs')
-        }
+      const pageSlug = '/places/' + country + '/' + routeSlug
+      const contractPage = country === 'czechia'
+        ? CURRENT_DESTINATION_PAGES.find(page => page.file === routeSlug + '.js' || page.slug === pageSlug)
+        : null
+      if (contractPage) {
+        contractSlugs.add(contractPage.slug)
+        add('destination-page-contract.test.mjs')
       }
-      const hasSharedContract = country === 'czechia' && CURRENT_DESTINATION_PAGES.some(page => page.slug === '/places/' + country + '/' + routeSlug)
+      const hasSharedContract = Boolean(contractPage)
       if (candidates.every(name => !existsTest(name)) && !hasSharedContract) {
         runFullGeography = true
         reasons.push('destination route has no focused test mapping: ' + file)
