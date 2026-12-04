@@ -19,8 +19,20 @@ jobs:
           node-version: 20
       - name: Install dependencies
         run: npm install
-      - name: Export deterministic source-index bootstrap from the project Node runtime
-        run: node scripts/geography/dump-source-index.mjs
+      - name: Verify spatial and source-index shard data
+        run: npm run geography:spatial:check && npm run geography:source-index:check
+      - name: Test spatial-shard migration and incremental updates
+        run: >
+          node --test
+          tests/geography/spatial-shards.test.mjs
+          tests/geography/build-spatial-shards.test.mjs
+          tests/geography/find-nearest-spatial.test.mjs
+          tests/geography/build-source-index.test.mjs
+          tests/geography/source-index-data-parity.test.mjs
+          tests/geography/litomysl-spatial-parity.test.mjs
+          tests/geography/plan-incremental-update.test.mjs
+          tests/geography/real-data-incremental-plan.test.mjs
+          tests/geography/write-incremental-plan.test.mjs
       - name: Regenerate complete global nearest-eight network
         run: npm run geography:generate
       - name: Test global nearest-eight generator
