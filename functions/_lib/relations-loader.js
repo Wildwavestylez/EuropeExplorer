@@ -22,6 +22,7 @@ const loaders = {
   "cz-jablonec-nad-nisou": () => import("../../data/geography/relations/cz-jablonec-nad-nisou.json", { assert: { type: "json" } }),
   "cz-jaromer": () => import("../../data/geography/relations/cz-jaromer.json", { assert: { type: "json" } }),
   "cz-jicin": () => import("../../data/geography/relations/cz-jicin.json", { assert: { type: "json" } }),
+  "cz-jihlava": () => import("../../data/geography/relations/cz-jihlava.json", { assert: { type: "json" } }),
   "cz-jindrichuv-hradec": () => import("../../data/geography/relations/cz-jindrichuv-hradec.json", { assert: { type: "json" } }),
   "cz-kadan": () => import("../../data/geography/relations/cz-kadan.json", { assert: { type: "json" } }),
   "cz-karlovy-vary": () => import("../../data/geography/relations/cz-karlovy-vary.json", { assert: { type: "json" } }),

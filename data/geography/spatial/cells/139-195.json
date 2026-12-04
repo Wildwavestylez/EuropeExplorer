@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-jihlava",
+      "name": "Jihlava",
+      "route": "/places/czechia/jihlava",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.395736,
+        "lon": 15.590197
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jihlava",
+        "de": "Iglau",
+        "en": "Jihlava",
+        "es": "Jihlava",
+        "fr": "Jihlava",
+        "it": "Jihlava",
+        "nl": "Jihlava"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-jindrichuv-hradec",
       "name": "Jindřichův Hradec",
       "route": "/places/czechia/jindrichuv-hradec",
