@@ -16,6 +16,7 @@ test('Vysočina page renders all seven localized variants, map links and existin
   assert.ok(html.includes('https://europe-explorer.org/'+lang+'/places/czechia/vysocina'))
   assert.ok(html.includes('href="/'+lang+'/places/czechia/trebic"'))
   assert.ok(html.includes('href="/'+lang+'/places/czechia/telc"'))
+  assert.ok(html.includes(lang === 'de' ? '>Teltsch</a>' : '>Telč</a>'))
   assert.ok(html.includes('href="/'+lang+'/places/czechia/jihlava"'))
   assert.ok(html.includes('href="/'+lang+'/places/czechia"'))
  }
