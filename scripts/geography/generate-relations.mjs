@@ -472,7 +472,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     const spatialManifest = readJson("data/geography/spatial/manifest.json");
     const sourceIndexManifest = readJson("data/geography/spatial/source-index/manifest.json");
     const existingRelationIds = fs.readdirSync(path.join(ROOT, "data/geography/relations"))
-      .filter(filename => /^[a-z0-9-]+\\.json$/.test(filename))
+      .filter(filename => /^[a-z0-9-]+\.json$/.test(filename))
       .map(filename => filename.slice(0, -5));
 
     const {planIncrementalGeographyUpdate} = await import("./plan-incremental-update.mjs");
