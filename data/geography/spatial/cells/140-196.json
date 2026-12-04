@@ -1,0 +1,73 @@
+{
+  "cell_id": "140-196",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 16,
+    "maxLon": 17
+  },
+  "destinations": [
+    {
+      "id": "cz-nachod",
+      "name": "Náchod",
+      "route": "/places/czechia/nachod",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.417313,
+        "lon": 16.162809
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Náchod",
+        "de": "Nachod",
+        "en": "Náchod",
+        "es": "Náchod",
+        "fr": "Náchod",
+        "it": "Náchod",
+        "nl": "Náchod"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-rychnov-nad-kneznou",
+      "name": "Rychnov nad Kněžnou",
+      "route": "/places/czechia/rychnov-nad-kneznou",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.166172,
+        "lon": 16.275369
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rychnov nad Kněžnou",
+        "de": "Reichenau an der Knieschna",
+        "en": "Rychnov nad Kněžnou",
+        "es": "Rychnov nad Kněžnou",
+        "fr": "Rychnov nad Kněžnou",
+        "it": "Rychnov nad Kněžnou",
+        "nl": "Rychnov nad Kněžnou"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
