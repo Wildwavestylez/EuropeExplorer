@@ -82,9 +82,10 @@ export function selectTestPlan(changedFiles) {
     if (file.startsWith('scripts/testing/')) {
       add('selector.test.mjs')
       add('pages-functions-relations.test.mjs')
+      add('destination-discovery.test.mjs')
       runBuild = true
       hasApplicationChange = true
-      reasons.push('test-selection logic changed; validating runtime integration and production build')
+      reasons.push('test-selection logic changed; validating discovery, runtime integration and production build')
       continue
     }
 
