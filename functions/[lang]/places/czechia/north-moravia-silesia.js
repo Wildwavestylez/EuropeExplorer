@@ -21,6 +21,8 @@ const LANGS = {
     scope: 'Průvodce vychází ze zavedeného turistického názvu Severní Morava a Slezsko. Jeho pojetí je geografické a turistické, nikoli přesnou kopií hranic Moravskoslezského kraje; hlavní pozornost věnuje severovýchodu Česka a jeho přirozeným kulturním a krajinným vazbám.',
     areasHeading: 'Šest podob jednoho regionu',
     areasIntro: 'Turistická oblast se skládá z několika výrazně odlišných krajin. Každá nabízí jiný důvod vyrazit na cestu.',
+    placesHeading: "Místa, která stojí za objevování",
+    placesIntro: "Vybraná města a výletní místa severní Moravy a Slezska. Ostrava už má vlastní průvodce; další destinace budeme postupně doplňovat.",
     featuredHeading: 'Začněte v Ostravě',
     featuredText: 'Ostrava je přirozeným vstupním bodem do regionu. Její industriální dědictví, hornická minulost a současná kulturní místa představují jednu z nejvýraznějších tváří severovýchodu Česka.',
     featuredLink: 'Otevřít průvodce Ostravou',
@@ -48,6 +50,8 @@ const LANGS = {
     scope: 'Der Reiseführer verwendet den etablierten touristischen Namen Nordmähren und Schlesien. Er bezeichnet eine geografisch-touristische Region und ist keine exakte Kopie der Verwaltungsgrenzen der Region Mährisch-Schlesien.',
     areasHeading: 'Sechs Gesichter einer Region',
     areasIntro: 'Die touristische Region vereint sehr unterschiedliche Landschaften. Jede davon bietet einen eigenen Grund für einen Ausflug.',
+    placesHeading: "Orte, die es zu entdecken lohnt",
+    placesIntro: "Eine Auswahl sehenswerter Städte und Ausflugsziele in Nordmähren und Schlesien. Für Ostrava gibt es bereits einen eigenen Reiseführer; weitere Ziele folgen nach und nach.",
     featuredHeading: 'Beginnen Sie in Ostrava',
     featuredText: 'Ostrava ist ein natürlicher Ausgangspunkt für die Region. Das industrielle Erbe, die Bergbaugeschichte und die heutigen Kulturorte zeigen eine besonders prägnante Seite des tschechischen Nordostens.',
     featuredLink: 'Ostrava-Reiseführer öffnen',
@@ -75,6 +79,8 @@ const LANGS = {
     scope: 'This guide uses the established tourism name North Moravia and Silesia. It describes a geographic and tourism region, not an exact match for the administrative boundary of the Moravian-Silesian Region.',
     areasHeading: 'Six sides of one region',
     areasIntro: 'The tourism region brings together very different landscapes. Each offers its own reason to explore.',
+    placesHeading: "Places worth discovering",
+    placesIntro: "A selection of towns and places to explore across North Moravia and Silesia. Ostrava already has its own guide; more destination guides will be added over time.",
     featuredHeading: 'Start in Ostrava',
     featuredText: 'Ostrava is a natural gateway to the region. Its industrial heritage, mining history and contemporary cultural spaces reveal one of the most distinctive faces of Czechia’s northeast.',
     featuredLink: 'Open the Ostrava guide',
@@ -102,6 +108,8 @@ const LANGS = {
     scope: 'Esta guía utiliza el nombre turístico consolidado Moravia del Norte y Silesia. Describe una región geográfica y turística, no una reproducción exacta de los límites administrativos de la Región de Moravia-Silesia.',
     areasHeading: 'Seis paisajes de una misma región',
     areasIntro: 'La región turística reúne paisajes muy distintos. Cada uno ofrece una razón diferente para descubrirla.',
+    placesHeading: "Lugares que merece la pena descubrir",
+    placesIntro: "Una selección de ciudades y lugares para visitar en Moravia del Norte y Silesia. Ostrava ya cuenta con su propia guía; iremos incorporando más destinos.",
     featuredHeading: 'Empieza por Ostrava',
     featuredText: 'Ostrava es una puerta de entrada natural a la región. Su patrimonio industrial, la historia minera y sus espacios culturales actuales muestran una de las caras más singulares del noreste checo.',
     featuredLink: 'Abrir la guía de Ostrava',
@@ -129,6 +137,8 @@ const LANGS = {
     scope: 'Ce guide reprend le nom touristique établi de Moravie du Nord et Silésie. Il décrit une région géographique et touristique, et non une reproduction exacte des limites administratives de la région de Moravie-Silésie.',
     areasHeading: 'Six visages d’une même région',
     areasIntro: 'La région touristique rassemble des paysages très différents. Chacun offre une raison particulière de partir à sa découverte.',
+    placesHeading: "Des lieux à découvrir",
+    placesIntro: "Une sélection de villes et de lieux à explorer en Moravie du Nord et en Silésie. Ostrava possède déjà son propre guide ; d’autres destinations seront ajoutées progressivement.",
     featuredHeading: 'Commencez par Ostrava',
     featuredText: 'Ostrava est une porte d’entrée naturelle vers la région. Son patrimoine industriel, son histoire minière et ses lieux culturels actuels révèlent l’un des visages les plus singuliers du nord-est tchèque.',
     featuredLink: 'Ouvrir le guide d’Ostrava',
@@ -156,6 +166,8 @@ const LANGS = {
     scope: 'Questa guida utilizza il nome turistico consolidato Moravia settentrionale e Slesia. Descrive una regione geografica e turistica, non una riproduzione esatta dei confini amministrativi della Regione della Moravia-Slesia.',
     areasHeading: 'Sei volti di un’unica regione',
     areasIntro: 'La regione turistica riunisce paesaggi molto diversi. Ognuno offre un motivo speciale per partire alla scoperta.',
+    placesHeading: "Luoghi da scoprire",
+    placesIntro: "Una selezione di città e luoghi da visitare nella Moravia settentrionale e in Slesia. Ostrava ha già una guida dedicata; altre destinazioni saranno aggiunte gradualmente.",
     featuredHeading: 'Inizia da Ostrava',
     featuredText: 'Ostrava è un punto di partenza naturale per la regione. Il patrimonio industriale, la storia mineraria e gli spazi culturali contemporanei mostrano uno dei volti più caratteristici del nord-est ceco.',
     featuredLink: 'Apri la guida di Ostrava',
@@ -183,6 +195,8 @@ const LANGS = {
     scope: 'Deze gids gebruikt de gevestigde toeristische naam Noord-Moravië en Silezië. Het gaat om een geografische en toeristische regio, niet om een exacte weergave van de bestuurlijke grens van de regio Moravië-Silezië.',
     areasHeading: 'Zes gezichten van één regio',
     areasIntro: 'De toeristische regio omvat uiteenlopende landschappen. Elk gebied heeft een eigen reden om eropuit te trekken.',
+    placesHeading: "Plekken om te ontdekken",
+    placesIntro: "Een selectie van steden en uitstapjes in Noord-Moravië en Silezië. Ostrava heeft al een eigen gids; andere bestemmingen worden geleidelijk toegevoegd.",
     featuredHeading: 'Begin in Ostrava',
     featuredText: 'Ostrava is een natuurlijk vertrekpunt voor de regio. Het industriële erfgoed, de mijnbouwgeschiedenis en hedendaagse culturele plekken tonen een van de meest herkenbare kanten van het Tsjechische noordoosten.',
     featuredLink: 'Open de gids over Ostrava',
@@ -198,6 +212,30 @@ const LANGS = {
     ]
   }
 }
+
+const PLACES = [
+  ['Ostrava', '/places/czechia/ostrava'],
+  ['Frýdek-Místek', null],
+  ['Havířov', null],
+  ['Karviná', null],
+  ['Bohumín', null],
+  ['Třinec', null],
+  ['Český Těšín', null],
+  ['Nový Jičín', null],
+  ['Kopřivnice', null],
+  ['Frenštát pod Radhoštěm', null],
+  ['Frýdlant nad Ostravicí', null],
+  ['Bílovec', null],
+  ['Orlová', null],
+  ['Příbor', null],
+  ['Jablunkov', null],
+  ['Štramberk', null],
+  ['Fulnek', null],
+  ['Odry', null],
+  ['Hukvaldy', null],
+  ['Ostravice', null],
+  ['Čeladná', null]
+]
 
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
@@ -232,6 +270,10 @@ export async function onRequestGet({ params }) {
     breadcrumb
   ]
   const areaCards = t.areas.map(area => '<article class="area-card"><h3>' + escapeHtml(area[0]) + '</h3><p>' + escapeHtml(area[1]) + '</p></article>').join('')
+  const placeCards = PLACES.map(([name, route]) => route
+    ? '<a class="place-card" href="/' + lang + route + '"><span class="place-name">' + escapeHtml(name) + '</span><span class="place-arrow" aria-hidden="true">↗</span></a>'
+    : '<div class="place-card" aria-disabled="true"><span class="place-name">' + escapeHtml(name) + '</span></div>'
+  ).join('')
   const html = `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -244,14 +286,14 @@ export async function onRequestGet({ params }) {
 <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\\\u003c')}</script>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-:root{font-family:'DM Sans',sans-serif;color:#e9edf0;background:#101c2b;font-synthesis:none;text-rendering:optimizeLegibility}*{box-sizing:border-box}body{margin:0;min-width:320px;background:#101c2b}.shell{max-width:1800px;margin:auto;min-height:100vh;background:#101c2b}.topbar{min-height:76px;padding:12px clamp(22px,5.5vw,90px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263647;gap:18px}.brand{display:flex;align-items:center;gap:11px;color:#f4f1e9;text-decoration:none;font:800 13px Manrope,sans-serif;letter-spacing:2px;white-space:nowrap}.mark{width:34px;height:34px;border:1px solid #496071;border-radius:50%;display:grid;place-items:center;color:#f2a65a;font-size:19px}.brand-light{font-weight:500;color:#9aabb7;margin-left:4px}.languages{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}.languages a{padding:7px 8px;color:#81919d;text-decoration:none;font:10px 'DM Mono',monospace;border-radius:4px}.languages a:hover,.languages a.active{color:#f2a65a;background:#263647}.hero{position:relative;overflow:hidden;min-height:490px;padding:clamp(54px,8vw,100px) clamp(24px,10vw,160px);display:flex;align-items:center;background:radial-gradient(ellipse at 78% 45%,#1e3548 0,transparent 42%),linear-gradient(115deg,#142334,#172b3e 65%,#101c2b)}.copy{max-width:850px;position:relative;z-index:2}.eyebrow{display:flex;align-items:center;gap:10px;color:#f2a65a;font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}.eyebrow:before{content:'';width:25px;height:1px;background:#f2a65a}.kicker{margin-top:27px;color:#9aabb7;font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}.hero h1{font:600 clamp(42px,6vw,76px)/1.05 Manrope,sans-serif;letter-spacing:-3px;color:#f4f1e9;margin:17px 0 20px}.hook{max-width:790px;color:#c3cdd3;font-size:clamp(16px,1.7vw,19px);line-height:1.8;margin:0}.support{max-width:760px;color:#9eafb9;font-size:14px;line-height:1.8;margin:18px 0 0}.hero-action{margin-top:28px}.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 22px;background:#f2a65a;color:#172536;text-decoration:none;font:700 13px Manrope,sans-serif;border-radius:3px;min-width:250px;min-height:52px;transition:background .15s,transform .15s}.cta:hover{background:#ffc17d;transform:translateY(-2px)}.cta:focus-visible,.text-link:focus-visible{outline:2px solid #f2a65a;outline-offset:4px}.cta span{font-size:19px}.art{position:absolute;right:7%;top:50%;transform:translateY(-50%);width:min(31vw,390px);height:300px;opacity:.92}.orb{position:absolute;inset:32px 50px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#42647a,#203b50 58%,#172a3b);box-shadow:inset -20px -12px 35px #0b1724,0 0 65px #294b6144}.grid-lines{position:absolute;inset:0;border-radius:50%;background:repeating-linear-gradient(0deg,transparent 0 27px,#b1c1c51c 28px 29px),repeating-linear-gradient(90deg,transparent 0 27px,#b1c1c51c 28px 29px);transform:rotate(-18deg)}.orbit{position:absolute;left:14px;top:93px;width:360px;height:130px;border:1px solid #e3a35c66;border-radius:50%;transform:rotate(-28deg)}.orbit.two{transform:rotate(34deg);border-color:#8fa9b744}.pin{position:absolute;width:9px;height:9px;border-radius:50%;background:#f2a65a;box-shadow:0 0 0 7px #f2a65a25}.pin.one{top:83px;left:166px}.pin.two{top:153px;left:243px}.pin.three{top:194px;left:112px}.visual-label{position:absolute;color:#d2a36f;font:9px 'DM Mono',monospace;letter-spacing:1px}.visual-label.a{right:0;top:15px}.visual-label.b{left:0;bottom:13px}.content{padding:48px clamp(24px,10vw,160px) 74px}.section-heading{font:600 clamp(22px,3vw,31px) Manrope,sans-serif;letter-spacing:-.7px;color:#f0eee8;margin:0 0 13px}.section-intro{font-size:15px;line-height:1.8;color:#aab7c0;margin:0 0 26px;max-width:900px}.area-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.area-card{padding:20px;border:1px solid #34485a;border-radius:4px;background:linear-gradient(110deg,#1a2c3d,#172638);min-height:132px}.area-card h3{margin:0 0 9px;color:#f2a65a;font:600 16px Manrope,sans-serif}.area-card p{margin:0;color:#c3cdd3;font-size:14px;line-height:1.7}.scope{margin-top:24px;padding:18px 20px;border-left:2px solid #f2a65a;background:#142437;color:#9eafb9;font-size:13px;line-height:1.8;max-width:950px}.featured{margin-top:52px;padding:30px clamp(20px,4vw,38px);border:1px solid #795c3e;border-radius:4px;background:linear-gradient(110deg,#1a2c3d,#172638);max-width:950px}.featured h2{margin:0 0 10px;color:#f0eee8;font:600 23px Manrope,sans-serif}.featured p{margin:0 0 18px;color:#c3cdd3;font-size:15px;line-height:1.8;max-width:760px}.text-link{color:#f2a65a;text-decoration:none;font:700 13px Manrope,sans-serif}.text-link:hover{color:#ffc17d}.foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d;font:10px 'DM Mono',monospace;letter-spacing:.7px;text-transform:uppercase}.foot a{color:#c4d0d7;text-decoration:none}.foot a:hover{color:#f2a65a}@media(max-width:950px){.art{right:-55px;opacity:.26}}@media(max-width:650px){.area-grid{grid-template-columns:1fr}}@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.languages{justify-content:flex-start}.hero{padding:62px 23px 54px;min-height:0}.hero h1{letter-spacing:-1.8px}.hook{font-size:16px;line-height:1.68}.art{right:-155px;top:52%;opacity:.18}.cta{width:100%;min-width:0}.content{padding:38px 23px 52px}.area-card{min-height:0}.featured{margin-top:38px;padding:23px 18px}.foot{align-items:flex-start;flex-direction:column}}
+:root{font-family:'DM Sans',sans-serif;color:#e9edf0;background:#101c2b;font-synthesis:none;text-rendering:optimizeLegibility}*{box-sizing:border-box}body{margin:0;min-width:320px;background:#101c2b}.shell{max-width:1800px;margin:auto;min-height:100vh;background:#101c2b}.topbar{min-height:76px;padding:12px clamp(22px,5.5vw,90px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263647;gap:18px}.brand{display:flex;align-items:center;gap:11px;color:#f4f1e9;text-decoration:none;font:800 13px Manrope,sans-serif;letter-spacing:2px;white-space:nowrap}.mark{width:34px;height:34px;border:1px solid #496071;border-radius:50%;display:grid;place-items:center;color:#f2a65a;font-size:19px}.brand-light{font-weight:500;color:#9aabb7;margin-left:4px}.languages{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}.languages a{padding:7px 8px;color:#81919d;text-decoration:none;font:10px 'DM Mono',monospace;border-radius:4px}.languages a:hover,.languages a.active{color:#f2a65a;background:#263647}.hero{position:relative;overflow:hidden;min-height:490px;padding:clamp(54px,8vw,100px) clamp(24px,10vw,160px);display:flex;align-items:center;background:radial-gradient(ellipse at 78% 45%,#1e3548 0,transparent 42%),linear-gradient(115deg,#142334,#172b3e 65%,#101c2b)}.copy{max-width:850px;position:relative;z-index:2}.eyebrow{display:flex;align-items:center;gap:10px;color:#f2a65a;font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}.eyebrow:before{content:'';width:25px;height:1px;background:#f2a65a}.kicker{margin-top:27px;color:#9aabb7;font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}.hero h1{font:600 clamp(42px,6vw,76px)/1.05 Manrope,sans-serif;letter-spacing:-3px;color:#f4f1e9;margin:17px 0 20px}.hook{max-width:790px;color:#c3cdd3;font-size:clamp(16px,1.7vw,19px);line-height:1.8;margin:0}.support{max-width:760px;color:#9eafb9;font-size:14px;line-height:1.8;margin:18px 0 0}.hero-action{margin-top:28px}.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 22px;background:#f2a65a;color:#172536;text-decoration:none;font:700 13px Manrope,sans-serif;border-radius:3px;min-width:250px;min-height:52px;transition:background .15s,transform .15s}.cta:hover{background:#ffc17d;transform:translateY(-2px)}.cta:focus-visible,.text-link:focus-visible{outline:2px solid #f2a65a;outline-offset:4px}.cta span{font-size:19px}.art{position:absolute;right:7%;top:50%;transform:translateY(-50%);width:min(31vw,390px);height:300px;opacity:.92}.orb{position:absolute;inset:32px 50px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#42647a,#203b50 58%,#172a3b);box-shadow:inset -20px -12px 35px #0b1724,0 0 65px #294b6144}.grid-lines{position:absolute;inset:0;border-radius:50%;background:repeating-linear-gradient(0deg,transparent 0 27px,#b1c1c51c 28px 29px),repeating-linear-gradient(90deg,transparent 0 27px,#b1c1c51c 28px 29px);transform:rotate(-18deg)}.orbit{position:absolute;left:14px;top:93px;width:360px;height:130px;border:1px solid #e3a35c66;border-radius:50%;transform:rotate(-28deg)}.orbit.two{transform:rotate(34deg);border-color:#8fa9b744}.pin{position:absolute;width:9px;height:9px;border-radius:50%;background:#f2a65a;box-shadow:0 0 0 7px #f2a65a25}.pin.one{top:83px;left:166px}.pin.two{top:153px;left:243px}.pin.three{top:194px;left:112px}.visual-label{position:absolute;color:#d2a36f;font:9px 'DM Mono',monospace;letter-spacing:1px}.visual-label.a{right:0;top:15px}.visual-label.b{left:0;bottom:13px}.content{padding:48px clamp(24px,10vw,160px) 74px}.section-heading{font:600 clamp(22px,3vw,31px) Manrope,sans-serif;letter-spacing:-.7px;color:#f0eee8;margin:0 0 13px}.section-intro{font-size:15px;line-height:1.8;color:#aab7c0;margin:0 0 26px;max-width:900px}.area-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.area-card{padding:20px;border:1px solid #34485a;border-radius:4px;background:linear-gradient(110deg,#1a2c3d,#172638);min-height:132px}.area-card h3{margin:0 0 9px;color:#f2a65a;font:600 16px Manrope,sans-serif}.area-card p{margin:0;color:#c3cdd3;font-size:14px;line-height:1.7}.places{padding-top:48px}.place-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;max-width:1080px}.place-card{position:relative;display:flex;align-items:center;min-height:50px;padding:11px 38px 11px 15px;border:1px solid #2b4052;border-radius:4px;background:linear-gradient(110deg,#1a2c3d,#172638);color:#f0eee8;text-decoration:none}.place-card[href]:hover{border-color:#f2a65a;transform:translateY(-2px)}.place-card[aria-disabled="true"]{opacity:.82}.place-name{font:600 14px Manrope,sans-serif}.place-arrow{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:#f2a65a;font-size:18px}.scope{margin-top:24px;padding:18px 20px;border-left:2px solid #f2a65a;background:#142437;color:#9eafb9;font-size:13px;line-height:1.8;max-width:950px}.featured{margin-top:52px;padding:30px clamp(20px,4vw,38px);border:1px solid #795c3e;border-radius:4px;background:linear-gradient(110deg,#1a2c3d,#172638);max-width:950px}.featured h2{margin:0 0 10px;color:#f0eee8;font:600 23px Manrope,sans-serif}.featured p{margin:0 0 18px;color:#c3cdd3;font-size:15px;line-height:1.8;max-width:760px}.text-link{color:#f2a65a;text-decoration:none;font:700 13px Manrope,sans-serif}.text-link:hover{color:#ffc17d}.foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d;font:10px 'DM Mono',monospace;letter-spacing:.7px;text-transform:uppercase}.foot a{color:#c4d0d7;text-decoration:none}.foot a:hover{color:#f2a65a}@media(max-width:950px){.art{right:-55px;opacity:.26}.place-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:650px){.area-grid{grid-template-columns:1fr}}@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.languages{justify-content:flex-start}.hero{padding:62px 23px 54px;min-height:0}.hero h1{letter-spacing:-1.8px}.hook{font-size:16px;line-height:1.68}.art{right:-155px;top:52%;opacity:.18}.cta{width:100%;min-width:0}.content{padding:38px 23px 52px}.area-card{min-height:0}.places{padding-top:36px}.place-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.place-card{min-height:50px;padding:10px 32px 10px 11px}.place-name{font-size:12px}.place-arrow{right:10px;font-size:14px}.foot{align-items:flex-start;flex-direction:column}}
 </style>
 </head>
 <body><div class="shell">
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
 <main><section class="hero"><div class="copy"><nav class="eyebrow" aria-label="Breadcrumb"><a href="/${lang}/places/czechia" style="color:inherit;text-decoration:none">${escapeHtml(lang === 'cs' ? 'ČESKO' : lang === 'de' ? 'TSCHECHIEN' : lang === 'es' ? 'CHEQUIA' : lang === 'fr' ? 'TCHÉQUIE' : lang === 'it' ? 'CECHIA' : lang === 'nl' ? 'TSJECHIË' : 'CZECHIA')}</a><span aria-hidden="true"> / </span><span aria-current="page">${escapeHtml(t.name)}</span></nav><div class="kicker">${escapeHtml(t.kicker)}</div><h1>${escapeHtml(t.name)}</h1><p class="hook">${escapeHtml(t.hook)}</p><p class="support">${escapeHtml(t.support)}</p><div class="hero-action"><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div></div><div class="art" aria-hidden="true"><div class="orb"><div class="grid-lines"></div><i class="pin one"></i><i class="pin two"></i><i class="pin three"></i></div><div class="orbit"></div><div class="orbit two"></div><span class="visual-label a">${escapeHtml(t.tag)}</span><span class="visual-label b">49.8° N · 18.1° E</span></div></section>
 <section class="content" aria-labelledby="areas-heading"><h2 class="section-heading" id="areas-heading">${escapeHtml(t.areasHeading)}</h2><p class="section-intro">${escapeHtml(t.areasIntro)}</p><div class="area-grid">${areaCards}</div><p class="scope">${escapeHtml(t.scope)}</p>
-<section class="featured" aria-labelledby="featured-heading"><h2 id="featured-heading">${escapeHtml(t.featuredHeading)}</h2><p>${escapeHtml(t.featuredText)}</p><a class="text-link" href="/${lang}/places/czechia/ostrava">${escapeHtml(t.featuredLink)} ↗</a></section>
+<section class="places" aria-labelledby="places-heading"><h2 class="section-heading" id="places-heading">${escapeHtml(t.placesHeading)}</h2><p class="section-intro">${escapeHtml(t.placesIntro)}</p><div class="place-grid">${placeCards}</div></section>
 </section></main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`
