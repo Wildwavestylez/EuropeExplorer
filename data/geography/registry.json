@@ -1,5 +1,5 @@
 {
-  "registry_version": 62,
+  "registry_version": 63,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -133,6 +133,48 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-bohumin",
+      "name": "Bohumín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/bohumin",
+      "source_file": "functions/[lang]/places/czechia/bohumin.js",
+      "coordinates": {
+        "lat": 49.903203,
+        "lon": 18.357958
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bohumín",
+        "de": "Oderberg",
+        "en": "Bohumín",
+        "es": "Bohumín",
+        "fr": "Bohumín",
+        "it": "Bohumín",
+        "nl": "Bohumín"
+      },
+      "aliases": [
+        "Oderberg",
+        "Bogun",
+        "Bogumin"
+      ],
+      "editorial_notes": "Pohraniční slezské město na soutoku Odry a Olše, jehož novodobý růst zásadně ovlivnil železniční uzel otevřený roku 1847. Charakteristickým technickým dědictvím je 170 metrů dlouhá ocelová pěší lávka nad kolejištěm; okolní říční krajinu chrání přírodní památka Hraniční meandry Odry."
+    },
+    {
       "id": "cz-brno",
       "name": "Brno",
       "country_code": "CZ",
@@ -162,6 +204,41 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-bruntal",
+      "name": "Bruntál",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/bruntal",
+      "source_file": "functions/[lang]/places/czechia/bruntal.js",
+      "coordinates": {
+        "lat": 49.9903794,
+        "lon": 17.4647331
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Freudenthal"
+      },
+      "aliases": [
+        "Freudenthal"
+      ],
+      "editorial_notes": "Historické hornické město s městskými právy doloženými roku 1223, renesančně-barokním zámkem s vějířovitým půdorysem a sopečným Uhlířským vrchem s poutním kostelem.",
+      "created_from": "city_landing_page_2026"
     },
     {
       "id": "cz-ceska-lipa",
@@ -204,6 +281,48 @@
         "Böhmisch Leipa"
       ],
       "editorial_notes": "Historické město na Ploučnici s vodním hradem Lipý, renesančním Červeným domem z roku 1583 a augustiniánským klášterem založeným z podnětu Albrechta z Valdštejna roku 1624. Reprezentativní bod je u Regionálního turistického informačního centra v historickém centru.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-ceska-trebova",
+      "name": "Česká Třebová",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/ceska-trebova",
+      "source_file": "functions/[lang]/places/czechia/ceska-trebova.js",
+      "coordinates": {
+        "lat": 49.90182,
+        "lon": 16.44765
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Česká Třebová",
+        "de": "Böhmisch Trübau",
+        "en": "Česká Třebová",
+        "es": "Česká Třebová",
+        "fr": "Česká Třebová",
+        "it": "Česká Třebová",
+        "nl": "Česká Třebová"
+      },
+      "aliases": [
+        "Ceska Trebova",
+        "Böhmisch Trübau"
+      ],
+      "editorial_notes": "Historické město na Třebovce s románskou rotundou sv. Kateřiny z první poloviny 13. století, renesanční radnicí na Starém náměstí a výrazným železničním příběhem od roku 1845; muzeum připomíná také vývoj Velorexu bratří Stránských. Reprezentativní bod je historické centrum u Starého náměstí.",
       "created_from": "new_city_landing_page"
     },
     {
@@ -267,6 +386,48 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-cesky-tesin",
+      "name": "Český Těšín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/cesky-tesin",
+      "source_file": "functions/[lang]/places/czechia/cesky-tesin.js",
+      "coordinates": {
+        "lat": 49.746317,
+        "lon": 18.625572
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Český Těšín",
+        "de": "Český Těšín",
+        "en": "Český Těšín",
+        "es": "Český Těšín",
+        "fr": "Český Těšín",
+        "it": "Český Těšín",
+        "nl": "Český Těšín"
+      },
+      "aliases": [
+        "Czeski Cieszyn",
+        "Teschen",
+        "Těšín"
+      ],
+      "editorial_notes": "Pohraniční město na levém břehu Olše, oddělené od historického Těšína rozhodnutím z 28. července 1920. Charakteristickými motivy jsou společný příběh s polským Cieszynem, kavárna Avion a Muzeum Těšínska."
     },
     {
       "id": "cz-cheb",
@@ -340,6 +501,47 @@
       ],
       "editorial_notes": "Historické město na úpatí Krušných hor; bývalá komenda řádu německých rytířů s kostelem sv. Kateřiny, jezuitský areál a Kamencové jezero vzniklé zatopením kamencového dolu kolem roku 1809.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-chrudim",
+      "name": "Chrudim",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/chrudim",
+      "source_file": "functions/[lang]/places/czechia/chrudim.js",
+      "coordinates": {
+        "lat": 49.95127,
+        "lon": 15.79532
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chrudim",
+        "de": "Chrudim",
+        "en": "Chrudim",
+        "es": "Chrudim",
+        "fr": "Chrudim",
+        "it": "Chrudim",
+        "nl": "Chrudim"
+      },
+      "aliases": [
+        "Chrudim"
+      ],
+      "editorial_notes": "Historické centrum východních Čech s dominantou kostela Nanebevzetí Panny Marie na Resslově náměstí; Mydlářovský dům přestavěný Matějem Mydlářem v letech 1573–1577 s renesančními arkádovými lodžiemi a minaretovým dvojvěžím; od roku 1972 sídlo Muzea loutkářských kultur, navazujícího na festival Loutkářská Chrudim pořádaný od roku 1951. Rodiště Josefa Ressela, konstruktéra lodního šroubu. Reprezentativní bod je Resslovo náměstí.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-decin",
@@ -425,6 +627,49 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "cz-dvur-kralove-nad-labem",
+      "name": "Dvůr Králové nad Labem",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/dvur-kralove-nad-labem",
+      "source_file": "functions/[lang]/places/czechia/dvur-kralove-nad-labem.js",
+      "coordinates": {
+        "lat": 50.4339,
+        "lon": 15.8136
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dvůr Králové nad Labem",
+        "de": "Königinhof an der Elbe",
+        "en": "Dvůr Králové nad Labem",
+        "es": "Dvůr Králové nad Labem",
+        "fr": "Dvůr Králové nad Labem",
+        "it": "Dvůr Králové nad Labem",
+        "nl": "Dvůr Králové nad Labem"
+      },
+      "aliases": [
+        "Dvůr Králové",
+        "Dvur Kralove nad Labem",
+        "Königinhof an der Elbe"
+      ],
+      "editorial_notes": "Historické město na horním Labi s dominantou kostela sv. Jana Křtitele. Středověké osídlení kolem roku 1200, první písemná zmínka 1270; příběh Rukopisu královédvorského, jehož pravost je vyvrácena; významná textilní výroba od cechů 16. století přes manufaktury od konce 18. století až po přezdívku Český Manchester. Městské muzeum sídlí v barokním Kohoutově dvoře.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-frantiskovy-lazne",
       "name": "Františkovy Lázně",
       "country_code": "CZ",
@@ -465,6 +710,48 @@
       ],
       "editorial_notes": "UNESCO World Heritage component of The Great Spa Towns of Europe. Representative coordinates follow the UNESCO component-point location; the map viewport is separately centred on the historic spa centre.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-frydek-mistek",
+      "name": "Frýdek-Místek",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/frydek-mistek",
+      "source_file": "functions/[lang]/places/czechia/frydek-mistek.js",
+      "coordinates": {
+        "lat": 49.685816,
+        "lon": 18.345829
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frýdek-Místek",
+        "de": "Friedeck-Mistek",
+        "en": "Frýdek-Místek",
+        "es": "Frýdek-Místek",
+        "fr": "Frýdek-Místek",
+        "it": "Frýdek-Místek",
+        "nl": "Frýdek-Místek"
+      },
+      "aliases": [
+        "Frydek-Mistek",
+        "Friedeck-Mistek",
+        "Friedek-Mistek"
+      ],
+      "editorial_notes": "Dvojměstí na obou březích Ostravice: moravský Místek s první písemnou zmínkou o předchůdci Friedeberg z roku 1267 a slezský Frýdek, který vyrostl kolem hradu ze 14. století. Frýdecký zámek hostí Muzeum Beskyd, Místek má historické náměstí Svobody s podloubím a mariánským sloupem. Obě města byla spojena 1. ledna 1943, úřední název Frýdek-Místek platí od 1. ledna 1955."
     },
     {
       "id": "cz-frydlant",
@@ -508,6 +795,89 @@
       ],
       "editorial_notes": "Historické město pod hradem a renesančním zámkem na čedičové skále nad Smědou; panství Bibrštejnů, Redernů a Albrechta z Valdštejna (Terra Felix), nejstarší hradní muzeum ve střední Evropě zpřístupněné roku 1801. Reprezentativní bod je na náměstí T. G. Masaryka.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-havirov",
+      "name": "Havířov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/havirov",
+      "source_file": "functions/[lang]/places/czechia/havirov.js",
+      "coordinates": {
+        "lat": 49.78,
+        "lon": 18.430064
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Havířov",
+        "de": "Havířov",
+        "en": "Havířov",
+        "es": "Havířov",
+        "fr": "Havířov",
+        "it": "Havířov",
+        "nl": "Havířov"
+      },
+      "aliases": [
+        "Hawierzów",
+        "Hawirzow"
+      ],
+      "editorial_notes": "Poválečné hornické město založené roku 1955, jehož centrum představuje výrazný soubor socialistického realismu (Sorela) s Hlavní třídou; kontrastem je Kotulova dřevěnka z roku 1781."
+    },
+    {
+      "id": "cz-havlickuv-brod",
+      "name": "Havlíčkův Brod",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/havlickuv-brod",
+      "source_file": "functions/[lang]/places/czechia/havlickuv-brod.js",
+      "coordinates": {
+        "lat": 49.607056,
+        "lon": 15.579
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Havlíčkův Brod",
+        "de": "Deutschbrod",
+        "en": "Havlíčkův Brod",
+        "es": "Havlíčkův Brod",
+        "fr": "Havlíčkův Brod",
+        "it": "Havlíčkův Brod",
+        "nl": "Havlíčkův Brod"
+      },
+      "aliases": [
+        "Německý Brod",
+        "Deutschbrod",
+        "Brod"
+      ],
+      "editorial_notes": "Historické město na řece Sázavě při staré Haberské stezce spojující Čechy a Moravu. Reprezentativní bod je na Havlíčkově náměstí. První písemné zmínky pocházejí z počátku 13. století; město vyrostlo díky stříbrným rudám a ve 14. století získalo kamenné opevnění. Hlavní cíle: Havlíčkův dům a památník Karla Havlíčka Borovského, Stará radnice s legendou o hlásném Hnátovi, kostel Nanebevzetí Panny Marie s 24hodinovým ciferníkem, Štáflova chalupa a park Budoucnost. Historické jádro je městskou památkovou zónou od roku 1990."
     },
     {
       "id": "cz-hluboka-nad-vltavou",
@@ -626,6 +996,47 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-humpolec",
+      "name": "Humpolec",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/humpolec",
+      "source_file": "functions/[lang]/places/czechia/humpolec.js",
+      "coordinates": {
+        "lat": 49.5415,
+        "lon": 15.3598
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Humpolec",
+        "de": "Humpoletz",
+        "en": "Humpolec",
+        "es": "Humpolec",
+        "fr": "Humpolec",
+        "it": "Humpolec",
+        "nl": "Humpolec"
+      },
+      "aliases": [
+        "Humpoletz",
+        "Humpolec"
+      ],
+      "editorial_notes": "Historické město na staré zemské cestě mezi Čechami a Moravou. Reprezentativní bod je na Horním náměstí. První písemné zmínky pocházejí z 12. století; stříbrné doly ve 13. století vystřídalo soukenictví, které městu vyneslo přezdívku Český Manchester. Pivovar založený roku 1597 navazuje dnes Rodinný pivovar Bernard. Významné cíle: gotický kostel sv. Mikuláše s vyhlídkovou věží, čtvrť Zichpil s židovským dědictvím a tolerančním kostelem z roku 1785, Medova vila od Josefa Gočára, galerie 8smička a zřícenina hradu Orlík s rozhlednou. Město je známé také filmovou hláškou o Hliníkovi."
+    },
+    {
       "id": "cz-jablonec-nad-nisou",
       "name": "Jablonec nad Nisou",
       "country_code": "CZ",
@@ -669,6 +1080,48 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-jaromer",
+      "name": "Jaroměř",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/jaromer",
+      "source_file": "functions/[lang]/places/czechia/jaromer.js",
+      "coordinates": {
+        "lat": 50.356,
+        "lon": 15.9213
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jaroměř",
+        "de": "Jaroměř",
+        "en": "Jaroměř",
+        "es": "Jaroměř",
+        "fr": "Jaroměř",
+        "it": "Jaroměř",
+        "nl": "Jaroměř"
+      },
+      "aliases": [
+        "Jaromer",
+        "Jermer"
+      ],
+      "editorial_notes": "Historické věnné město na soutoku Labe, Úpy a Metuje. První písemná zmínka 1126, městský status 1298 a věnné město českých královen od roku 1307; gotický chrám sv. Mikuláše, Braunův Mariánský sloup (1723–1727) a Wenkeův dům Josefa Gočára (1911). Součástí Jaroměře je od roku 1948 pevnostní město Josefov, budované v letech 1780–1787 s rozsáhlým podzemním systémem.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-jicin",
       "name": "Jičín",
       "country_code": "CZ",
@@ -709,6 +1162,47 @@
         "Jicin"
       ],
       "editorial_notes": "Historické město v Českém ráji, jehož podobu výrazně utvářel Albrecht z Valdštejna jako centrum frýdlantského vévodství; Valdštejnovo náměstí s podloubím, zámkem a renesanční Valdickou bránou, dále Valdštejnská lodžie a komponovaná krajina pod Zebínem. Reprezentativní bod je na Valdštejnově náměstí.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-jihlava",
+      "name": "Jihlava",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/jihlava",
+      "source_file": "functions/[lang]/places/czechia/jihlava.js",
+      "coordinates": {
+        "lat": 49.395736,
+        "lon": 15.590197
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jihlava",
+        "de": "Iglau",
+        "en": "Jihlava",
+        "es": "Jihlava",
+        "fr": "Jihlava",
+        "it": "Jihlava",
+        "nl": "Jihlava"
+      },
+      "aliases": [
+        "Iglau"
+      ],
+      "editorial_notes": "Historické hornické město na pomezí Čech a Moravy, které zbohatlo díky stříbru ve 13. století. Masarykovo náměstí s gotickými základy měšťanských domů, kostel sv. Jakuba, jezuitský kostel sv. Ignáce, Brána Matky Boží a rozsáhlé středověké podzemí. Reprezentativní bod i mapový výřez se zaměřují na Masarykovo náměstí.",
       "created_from": "new_city_landing_page"
     },
     {
@@ -861,6 +1355,48 @@
       "created_from": "new_landmark_landing_page"
     },
     {
+      "id": "cz-karvina",
+      "name": "Karviná",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/karvina",
+      "source_file": "functions/[lang]/places/czechia/karvina.js",
+      "coordinates": {
+        "lat": 49.853958,
+        "lon": 18.541442
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Karviná",
+        "de": "Karwin",
+        "en": "Karviná",
+        "es": "Karviná",
+        "fr": "Karviná",
+        "it": "Karviná",
+        "nl": "Karviná"
+      },
+      "aliases": [
+        "Karwin",
+        "Fryštát",
+        "Freistadt"
+      ],
+      "editorial_notes": "Historické centrum Fryštát se zámkem Larischů a kostelem Povýšení svatého Kříže, hornická minulost a šikmý kostel sv. Petra z Alkantary v části Doly; lázeňská tradice Darkova založená na jodobromové vodě."
+    },
+    {
       "id": "cz-kladno",
       "name": "Kladno",
       "country_code": "CZ",
@@ -982,6 +1518,49 @@
       "created_from": "new_destination_page"
     },
     {
+      "id": "cz-koprivnice",
+      "name": "Kopřivnice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/koprivnice",
+      "source_file": "functions/[lang]/places/czechia/koprivnice.js",
+      "coordinates": {
+        "lat": 49.59323,
+        "lon": 18.14439
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kopřivnice",
+        "de": "Nesselsdorf",
+        "en": "Kopřivnice",
+        "es": "Kopřivnice",
+        "fr": "Kopřivnice",
+        "it": "Kopřivnice",
+        "nl": "Kopřivnice"
+      },
+      "aliases": [
+        "Koprivnice",
+        "Nesselsdorf",
+        "Koprivnitz"
+      ],
+      "editorial_notes": "Město v Podbeskydí spojené s automobilkou Tatra. Roku 1850 zde Ignác Šustala zahájil výrobu kočárů; roku 1897 vznikl automobil Präsident. Významné motivy: Technické muzeum Tatra, Muzeum nákladních automobilů Tatra, Slovenská strela (motorový vůz z roku 1936), Muzeum Fojtství, hrad Šostýn, Bílá hora; rodáci Emil Zátopek a Zdeněk Burian. Reprezentativní bod je Masarykovo náměstí.",
+      "created_from": "new_destination_page"
+    },
+    {
       "id": "cz-krnov",
       "name": "Krnov",
       "country_code": "CZ",
@@ -1023,48 +1602,6 @@
       ],
       "editorial_notes": "Slezské město na soutoku Opavy a Opavice, poprvé písemně doložené roku 1240; městská privilegia potvrdila královna Kunhuta roku 1279. Výraznou krajinnou dominantou je Cvilín s barokním poutním kostelem Panny Marie Sedmibolestné z let 1722–1727 a kamenným schodištěm o 222 stupních. V centru stojí synagoga z let 1871–1872 a radnice postavená v letech 1901–1903. Reprezentativní bod je u radnice na Hlavním náměstí. Historický profil města je propojen s dominantou Cvilína a památkami v centru.",
       "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-bohumin",
-      "name": "Bohumín",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/bohumin",
-      "source_file": "functions/[lang]/places/czechia/bohumin.js",
-      "coordinates": {
-        "lat": 49.903203,
-        "lon": 18.357958
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bohumín",
-        "de": "Oderberg",
-        "en": "Bohumín",
-        "es": "Bohumín",
-        "fr": "Bohumín",
-        "it": "Bohumín",
-        "nl": "Bohumín"
-      },
-      "aliases": [
-        "Oderberg",
-        "Bogun",
-        "Bogumin"
-      ],
-      "editorial_notes": "Pohraniční slezské město na soutoku Odry a Olše, jehož novodobý růst zásadně ovlivnil železniční uzel otevřený roku 1847. Charakteristickým technickým dědictvím je 170 metrů dlouhá ocelová pěší lávka nad kolejištěm; okolní říční krajinu chrání přírodní památka Hraniční meandry Odry."
     },
     {
       "id": "cz-kutna-hora",
@@ -1233,6 +1770,47 @@
         "Litomerice"
       ],
       "editorial_notes": "Královské město na soutoku Labe a Ohře; přemyslovské hradiště a kapitula sv. Štěpána založená roku 1057, městská práva roku 1219, historické centrum s Domem U Kalicha, katedrála sv. Štěpána, biskupství od roku 1655, gotické podzemí a Karel Hynek Mácha."
+    },
+    {
+      "id": "cz-litomysl",
+      "name": "Litomyšl",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/litomysl",
+      "source_file": "functions/[lang]/places/czechia/litomysl.js",
+      "coordinates": {
+        "lat": 49.87361,
+        "lon": 16.31444
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Litomyšl",
+        "de": "Leitomischl",
+        "en": "Litomyšl",
+        "es": "Litomyšl",
+        "fr": "Litomyšl",
+        "it": "Litomyšl",
+        "nl": "Litomyšl"
+      },
+      "aliases": [
+        "Leitomischl"
+      ],
+      "editorial_notes": "Renesanční arkádový zámek se sgrafitovou výzdobou, stavěný 1568–1581, zapsaný na seznam UNESCO roku 1999; dochované zámecké divadlo z let 1796–1797; v zámeckém pivovaru se narodil Bedřich Smetana; Portmoneum uchovává Váchalovu výmalbu; Smetanovo náměstí je téměř 500 metrů dlouhé. Reprezentativní bod je v areálu zámku dle UNESCO.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-louny",
@@ -1476,6 +2054,92 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-nove-mesto-na-morave",
+      "name": "Nové Město na Moravě",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/nove-mesto-na-morave",
+      "source_file": "functions/[lang]/places/czechia/nove-mesto-na-morave.js",
+      "coordinates": {
+        "lat": 49.5610313,
+        "lon": 16.073988
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nové Město na Moravě",
+        "de": "Neustadt in Mähren",
+        "en": "Nové Město na Moravě",
+        "es": "Nové Město na Moravě",
+        "fr": "Nové Město na Moravě",
+        "it": "Nové Město na Moravě",
+        "nl": "Nové Město na Moravě"
+      },
+      "aliases": [
+        "Neustadt in Mähren",
+        "Nova Civitas",
+        "New Town in Moravia",
+        "Nové Město"
+      ],
+      "editorial_notes": "Město v okrese Žďár nad Sázavou v Kraji Vysočina, založené ve 13. století. Reprezentativní bod je na Vratislavově náměstí. Historické jádro je městskou památkovou zónou; hlavními cíli jsou kostel sv. Kunhuty se sgrafitovou výzdobou Karla Němce, bývalá radnice s Horáckým muzeem, renesanční zámek s Horáckou galerií a Vysočina Arena. Město má dlouhou tradici lyžování: první závod se konal roku 1910 a Zlatá lyže se pořádá od roku 1934. Město je zařazeno do širší turisticko-geografické oblasti Vysočina.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-novy-jicin",
+      "name": "Nový Jičín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/novy-jicin",
+      "source_file": "functions/[lang]/places/czechia/novy-jicin.js",
+      "coordinates": {
+        "lat": 49.595,
+        "lon": 18.0105
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nový Jičín",
+        "de": "Neu Titschein",
+        "en": "Nový Jičín",
+        "es": "Nový Jičín",
+        "fr": "Nový Jičín",
+        "it": "Nový Jičín",
+        "nl": "Nový Jičín"
+      },
+      "aliases": [
+        "Novy Jicin",
+        "Neutitschein",
+        "Neu Titschein"
+      ],
+      "editorial_notes": "Historické město na křižovatce obchodních cest s pravidelným čtvercovým Masarykovým náměstím a podloubím po celém obvodu. První písemná zmínka 1313; po požáru 1503 se rozšířila kamenná zástavba a arkády. Žerotínský zámek hostí Muzeum Novojičínska s významnou sbírkou klobouků; město je spojeno s více než čtyřsetletou tradicí kloboučnictví. V Laudonově domě zemřel 14. července 1790 rakouský polní maršál Ernst Gideon von Laudon."
+    },
+    {
       "id": "cz-nymburk",
       "name": "Nymburk",
       "country_code": "CZ",
@@ -1518,37 +2182,6 @@
       "created_from": "new_central_bohemia_destination"
     },
     {
-      "id": "cz-ostrava",
-      "name": "Ostrava",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/ostrava",
-      "source_file": "functions/[lang]/places/czechia/ostrava.js",
-      "coordinates": {
-        "lat": 49.835894,
-        "lon": 18.292448
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {},
-      "aliases": [],
-      "editorial_notes": "",
-      "created_from": "existing_page_inventory"
-    },
-    {
       "id": "cz-opava",
       "name": "Opava",
       "country_code": "CZ",
@@ -1582,6 +2215,120 @@
       ],
       "editorial_notes": "Historické centrum českého Slezska; reprezentativní souřadnice u radnice Hláska na Horním náměstí.",
       "created_from": "city_landing_page_2026"
+    },
+    {
+      "id": "cz-ostrava",
+      "name": "Ostrava",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/ostrava",
+      "source_file": "functions/[lang]/places/czechia/ostrava.js",
+      "coordinates": {
+        "lat": 49.835894,
+        "lon": 18.292448
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-pardubice",
+      "name": "Pardubice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/pardubice",
+      "source_file": "functions/[lang]/places/czechia/pardubice.js",
+      "coordinates": {
+        "lat": 50.0383643,
+        "lon": 15.7790772
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pardubice",
+        "de": "Pardubitz",
+        "en": "Pardubice",
+        "es": "Pardubice",
+        "fr": "Pardubice",
+        "it": "Pardubice",
+        "nl": "Pardubice"
+      },
+      "aliases": [
+        "Pardubitz"
+      ],
+      "editorial_notes": "Historické centrum utvářené Pernštejny od roku 1491; renesanční zámek přestavěný z vodního hradu s pozdně gotickým opevněním, raně renesančními interiéry a sgrafitovými fasádami. Dominantou města je Zelená brána s téměř šedesátimetrovou věží a reliéfem podle návrhu Mikoláše Alše. Reprezentativní bod je Pernštýnské náměstí.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-pelhrimov",
+      "name": "Pelhřimov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/pelhrimov",
+      "source_file": "functions/[lang]/places/czechia/pelhrimov.js",
+      "coordinates": {
+        "lat": 49.430778,
+        "lon": 15.223456
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pelhřimov",
+        "de": "Pilgrams",
+        "en": "Pelhřimov",
+        "es": "Pelhřimov",
+        "fr": "Pelhřimov",
+        "it": "Pelhřimov",
+        "nl": "Pelhřimov"
+      },
+      "aliases": [
+        "Pilgrams",
+        "Pelhřimow"
+      ],
+      "editorial_notes": "Historické město v Kraji Vysočina a přirozená brána do Českomoravské vrchoviny. Reprezentativní bod je na Masarykově náměstí. Městská památková rezervace byla vyhlášena roku 1969. Významné cíle: městské opevnění se třemi dochovanými branami, kostel sv. Bartoloměje, Šrejnarovský dům, Fárův dům, zámek pánů z Říčan a Muzeum rekordů a kuriozit v Dolní (Jihlavské) bráně.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-pisek",
@@ -2204,6 +2951,48 @@
       "created_from": "new_destination_page"
     },
     {
+      "id": "cz-rychnov-nad-kneznou",
+      "name": "Rychnov nad Kněžnou",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/rychnov-nad-kneznou",
+      "source_file": "functions/[lang]/places/czechia/rychnov-nad-kneznou.js",
+      "coordinates": {
+        "lat": 50.166172,
+        "lon": 16.275369
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rychnov nad Kněžnou",
+        "de": "Reichenau an der Knieschna",
+        "en": "Rychnov nad Kněžnou",
+        "es": "Rychnov nad Kněžnou",
+        "fr": "Rychnov nad Kněžnou",
+        "it": "Rychnov nad Kněžnou",
+        "nl": "Rychnov nad Kněžnou"
+      },
+      "aliases": [
+        "Reichenau an der Knieschna",
+        "Rychnov nad Kneznou"
+      ],
+      "editorial_notes": "Barokní zámek Kolowratů budovaný od roku 1676; Santiniho úpravy a kostel Nejsvětější Trojice, renesanční zvonice se zvonem Kryštof odlitým roku 1602; rodiště Karla Poláčka a synagoga s jeho památníkem. Reprezentativní bod je u zámeckého areálu.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-semily",
       "name": "Semily",
       "country_code": "CZ",
@@ -2474,6 +3263,48 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "cz-telc",
+      "name": "Telč",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/telc",
+      "source_file": "functions/[lang]/places/czechia/telc.js",
+      "coordinates": {
+        "lat": 49.183808,
+        "lon": 15.454158
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Telč",
+        "de": "Teltsch",
+        "en": "Telč",
+        "es": "Telč",
+        "fr": "Telč",
+        "it": "Telč",
+        "nl": "Telč"
+      },
+      "aliases": [
+        "Telc",
+        "Teltsch"
+      ],
+      "editorial_notes": "Historické město na jihozápadní Moravě. Historické centrum s trojúhelníkovým náměstím Zachariáše z Hradce, renesančními a barokními měšťanskými domy, souvislými podloubími a renesančním zámkem bylo roku 1992 zapsáno na Seznam světového dědictví UNESCO podle kritérií (i) a (iv). Reprezentativní bod je na náměstí Zachariáše z Hradce.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-teplice",
       "name": "Teplice",
       "country_code": "CZ",
@@ -2593,6 +3424,47 @@
       "created_from": "new_destination_page"
     },
     {
+      "id": "cz-trinec",
+      "name": "Třinec",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/trinec",
+      "source_file": "functions/[lang]/places/czechia/trinec.js",
+      "coordinates": {
+        "lat": 49.6775,
+        "lon": 18.6708
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Třinec",
+        "de": "Trzynietz",
+        "en": "Třinec",
+        "es": "Třinec",
+        "fr": "Třinec",
+        "it": "Třinec",
+        "nl": "Třinec"
+      },
+      "aliases": [
+        "Trzyniec",
+        "Trzynietz"
+      ],
+      "editorial_notes": "Průmyslové město s Třineckými železárnami založenými 1. dubna 1839; první písemná zmínka 1444, městská práva 1931. Historii hutnictví a regionu představuje Muzeum Třineckých železáren a města Třince; významnou stavbou je novogotický kostel sv. Alberta. Nad městem se zvedá Javorový (1032 m) v Moravskoslezských Beskydech. Reprezentativní bod je centrum města."
+    },
+    {
       "id": "cz-trutnov",
       "name": "Trutnov",
       "country_code": "CZ",
@@ -2707,6 +3579,48 @@
       "created_from": "existing_page_inventory"
     },
     {
+      "id": "cz-usti-nad-orlici",
+      "name": "Ústí nad Orlicí",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/usti-nad-orlici",
+      "source_file": "functions/[lang]/places/czechia/usti-nad-orlici.js",
+      "coordinates": {
+        "lat": 49.97363,
+        "lon": 16.39391
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ústí nad Orlicí",
+        "de": "Wildenschwert",
+        "en": "Ústí nad Orlicí",
+        "es": "Ústí nad Orlicí",
+        "fr": "Ústí nad Orlicí",
+        "it": "Ústí nad Orlicí",
+        "nl": "Ústí nad Orlicí"
+      },
+      "aliases": [
+        "Wildenschwert",
+        "Oustí"
+      ],
+      "editorial_notes": "Historické Mírové náměstí s téměř čtvercovým půdorysem, podloubími a mariánským sloupem vysvěceným roku 1739; železniční trať Olomouc–Praha z let 1843–1845 podpořila rozmach textilního průmyslu a přinesla městu přezdívku východočeský Manchester. Secesní Hernychova vila z roku 1906 dnes slouží jako městské muzeum; funkcionalistické Roškotovo divadlo dokončené roku 1936 je národní kulturní památkou. Reprezentativní bod je Mírové náměstí.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-varnsdorf",
       "name": "Varnsdorf",
       "country_code": "CZ",
@@ -2749,6 +3663,48 @@
       "created_from": "new_destination_page"
     },
     {
+      "id": "cz-vrchlabi",
+      "name": "Vrchlabí",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/vrchlabi",
+      "source_file": "functions/[lang]/places/czechia/vrchlabi.js",
+      "coordinates": {
+        "lat": 50.62707,
+        "lon": 15.60901
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vrchlabí",
+        "de": "Hohenelbe",
+        "en": "Vrchlabí",
+        "es": "Vrchlabí",
+        "fr": "Vrchlabí",
+        "it": "Vrchlabí",
+        "nl": "Vrchlabí"
+      },
+      "aliases": [
+        "Hohenelbe",
+        "Vrchlabi"
+      ],
+      "editorial_notes": "Historické město v údolí horního Labe a vstupní centrum do středních Krkonoš. Renesanční zámek Kryštofa Gendorfa dokončený roku 1546, původně s dvanáctimetrovým vodním příkopem a třemi mosty; panství Albrechta z Valdštejna od roku 1624, místní železárny a zbrojní výroba; augustiniánský klášter založený roku 1705. Reprezentativní bod je renesanční zámek.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-zatec",
       "name": "Žatec",
       "country_code": "CZ",
@@ -2789,6 +3745,89 @@
       ],
       "editorial_notes": "Královské město s první písemnou zmínkou z roku 1004; historické centrum a Pražské předměstí tvoří městskou část památky UNESCO Žatec a krajina žateckého chmele (zápis 2023). Klíčové téma je více než sedmisetletá tradice pěstování, zpracování a obchodu se žateckým chmelem.",
       "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-zdar-nad-sazavou",
+      "name": "Žďár nad Sázavou",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zdar-nad-sazavou",
+      "source_file": "functions/[lang]/places/czechia/zdar-nad-sazavou.js",
+      "coordinates": {
+        "lat": 49.56218,
+        "lon": 15.940138
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Žďár nad Sázavou",
+        "de": "Saar",
+        "en": "Žďár nad Sázavou",
+        "es": "Žďár nad Sázavou",
+        "fr": "Žďár nad Sázavou",
+        "it": "Žďár nad Sázavou",
+        "nl": "Žďár nad Sázavou"
+      },
+      "aliases": [
+        "Saar",
+        "Zdar nad Sazavou"
+      ],
+      "editorial_notes": "Historické okresní město na řece Sázavě v Českomoravské vrchovině. Reprezentativní bod je na náměstí Republiky. Osada vznikla ve 13. století v souvislosti s cisterciáckou komunitou založenou roku 1252; první písemná zmínka o městečku pochází z roku 1293 a městská práva získalo roku 1607. Hlavní městské cíle: Stará radnice s devítizvonkovou zvonkohrou a kašnou, kostel sv. Prokopa, středověká tvrz s Regionálním muzeem, Moučkův dům, Havlíčkovo náměstí a park Farská humna. Záznam je zaměřen na samotné město a jeho historické centrum."
+    },
+    {
+      "id": "cz-zelena-hora",
+      "name": "Zelená hora",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zelena-hora",
+      "source_file": "functions/[lang]/places/czechia/zelena-hora.js",
+      "coordinates": {
+        "lat": 49.5802,
+        "lon": 15.942058
+      },
+      "parent_id": "cz-zdar-nad-sazavou",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zelená hora",
+        "de": "Grünberg",
+        "en": "Zelená hora",
+        "es": "Zelená hora",
+        "fr": "Zelená hora",
+        "it": "Zelená hora",
+        "nl": "Zelená hora"
+      },
+      "aliases": [
+        "Poutní kostel sv. Jana Nepomuckého",
+        "Pilgrimage Church of St John of Nepomuk",
+        "Grüneberg"
+      ],
+      "editorial_notes": "Samostatná kulturní a poutní památka UNESCO, nikoli součást stránky města Žďár nad Sázavou. Reprezentativní bod je u poutního kostela sv. Jana Nepomuckého na kopci Zelená hora (49.5802, 15.942058). Kostel postavil Jan Blažej Santini-Aichel v letech 1719–1727 z iniciativy opata Václava Vejmluvy. Pěticípý půdorys, kruhový ambit s pěti branami a pěti kaplemi odkazují k symbolice pěti hvězd sv. Jana Nepomuckého. Zapsán na Seznam světového dědictví UNESCO roku 1994; areál si zachovává duchovní funkci a je přístupný s průvodcem. Fotografie Karel od Žďáru, CC BY-SA 4.0."
     },
     {
       "id": "it-prato",
@@ -3161,1003 +4200,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-vrchlabi",
-      "name": "Vrchlabí",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/vrchlabi",
-      "source_file": "functions/[lang]/places/czechia/vrchlabi.js",
-      "coordinates": {
-        "lat": 50.62707,
-        "lon": 15.60901
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Vrchlabí",
-        "de": "Hohenelbe",
-        "en": "Vrchlabí",
-        "es": "Vrchlabí",
-        "fr": "Vrchlabí",
-        "it": "Vrchlabí",
-        "nl": "Vrchlabí"
-      },
-      "aliases": [
-        "Hohenelbe",
-        "Vrchlabi"
-      ],
-      "editorial_notes": "Historické město v údolí horního Labe a vstupní centrum do středních Krkonoš. Renesanční zámek Kryštofa Gendorfa dokončený roku 1546, původně s dvanáctimetrovým vodním příkopem a třemi mosty; panství Albrechta z Valdštejna od roku 1624, místní železárny a zbrojní výroba; augustiniánský klášter založený roku 1705. Reprezentativní bod je renesanční zámek.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-dvur-kralove-nad-labem",
-      "name": "Dvůr Králové nad Labem",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/dvur-kralove-nad-labem",
-      "source_file": "functions/[lang]/places/czechia/dvur-kralove-nad-labem.js",
-      "coordinates": {
-        "lat": 50.4339,
-        "lon": 15.8136
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dvůr Králové nad Labem",
-        "de": "Königinhof an der Elbe",
-        "en": "Dvůr Králové nad Labem",
-        "es": "Dvůr Králové nad Labem",
-        "fr": "Dvůr Králové nad Labem",
-        "it": "Dvůr Králové nad Labem",
-        "nl": "Dvůr Králové nad Labem"
-      },
-      "aliases": [
-        "Dvůr Králové",
-        "Dvur Kralove nad Labem",
-        "Königinhof an der Elbe"
-      ],
-      "editorial_notes": "Historické město na horním Labi s dominantou kostela sv. Jana Křtitele. Středověké osídlení kolem roku 1200, první písemná zmínka 1270; příběh Rukopisu královédvorského, jehož pravost je vyvrácena; významná textilní výroba od cechů 16. století přes manufaktury od konce 18. století až po přezdívku Český Manchester. Městské muzeum sídlí v barokním Kohoutově dvoře.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-jaromer",
-      "name": "Jaroměř",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/jaromer",
-      "source_file": "functions/[lang]/places/czechia/jaromer.js",
-      "coordinates": {
-        "lat": 50.356,
-        "lon": 15.9213
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Jaroměř",
-        "de": "Jaroměř",
-        "en": "Jaroměř",
-        "es": "Jaroměř",
-        "fr": "Jaroměř",
-        "it": "Jaroměř",
-        "nl": "Jaroměř"
-      },
-      "aliases": [
-        "Jaromer",
-        "Jermer"
-      ],
-      "editorial_notes": "Historické věnné město na soutoku Labe, Úpy a Metuje. První písemná zmínka 1126, městský status 1298 a věnné město českých královen od roku 1307; gotický chrám sv. Mikuláše, Braunův Mariánský sloup (1723–1727) a Wenkeův dům Josefa Gočára (1911). Součástí Jaroměře je od roku 1948 pevnostní město Josefov, budované v letech 1780–1787 s rozsáhlým podzemním systémem.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-rychnov-nad-kneznou",
-      "name": "Rychnov nad Kněžnou",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/rychnov-nad-kneznou",
-      "source_file": "functions/[lang]/places/czechia/rychnov-nad-kneznou.js",
-      "coordinates": {
-        "lat": 50.166172,
-        "lon": 16.275369
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rychnov nad Kněžnou",
-        "de": "Reichenau an der Knieschna",
-        "en": "Rychnov nad Kněžnou",
-        "es": "Rychnov nad Kněžnou",
-        "fr": "Rychnov nad Kněžnou",
-        "it": "Rychnov nad Kněžnou",
-        "nl": "Rychnov nad Kněžnou"
-      },
-      "aliases": [
-        "Reichenau an der Knieschna",
-        "Rychnov nad Kneznou"
-      ],
-      "editorial_notes": "Barokní zámek Kolowratů budovaný od roku 1676; Santiniho úpravy a kostel Nejsvětější Trojice, renesanční zvonice se zvonem Kryštof odlitým roku 1602; rodiště Karla Poláčka a synagoga s jeho památníkem. Reprezentativní bod je u zámeckého areálu.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-pardubice",
-      "name": "Pardubice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/pardubice",
-      "source_file": "functions/[lang]/places/czechia/pardubice.js",
-      "coordinates": {
-        "lat": 50.0383643,
-        "lon": 15.7790772
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pardubice",
-        "de": "Pardubitz",
-        "en": "Pardubice",
-        "es": "Pardubice",
-        "fr": "Pardubice",
-        "it": "Pardubice",
-        "nl": "Pardubice"
-      },
-      "aliases": [
-        "Pardubitz"
-      ],
-      "editorial_notes": "Historické centrum utvářené Pernštejny od roku 1491; renesanční zámek přestavěný z vodního hradu s pozdně gotickým opevněním, raně renesančními interiéry a sgrafitovými fasádami. Dominantou města je Zelená brána s téměř šedesátimetrovou věží a reliéfem podle návrhu Mikoláše Alše. Reprezentativní bod je Pernštýnské náměstí.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-chrudim",
-      "name": "Chrudim",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/chrudim",
-      "source_file": "functions/[lang]/places/czechia/chrudim.js",
-      "coordinates": {
-        "lat": 49.95127,
-        "lon": 15.79532
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Chrudim",
-        "de": "Chrudim",
-        "en": "Chrudim",
-        "es": "Chrudim",
-        "fr": "Chrudim",
-        "it": "Chrudim",
-        "nl": "Chrudim"
-      },
-      "aliases": [
-        "Chrudim"
-      ],
-      "editorial_notes": "Historické centrum východních Čech s dominantou kostela Nanebevzetí Panny Marie na Resslově náměstí; Mydlářovský dům přestavěný Matějem Mydlářem v letech 1573–1577 s renesančními arkádovými lodžiemi a minaretovým dvojvěžím; od roku 1972 sídlo Muzea loutkářských kultur, navazujícího na festival Loutkářská Chrudim pořádaný od roku 1951. Rodiště Josefa Ressela, konstruktéra lodního šroubu. Reprezentativní bod je Resslovo náměstí.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-usti-nad-orlici",
-      "name": "Ústí nad Orlicí",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/usti-nad-orlici",
-      "source_file": "functions/[lang]/places/czechia/usti-nad-orlici.js",
-      "coordinates": {
-        "lat": 49.97363,
-        "lon": 16.39391
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ústí nad Orlicí",
-        "de": "Wildenschwert",
-        "en": "Ústí nad Orlicí",
-        "es": "Ústí nad Orlicí",
-        "fr": "Ústí nad Orlicí",
-        "it": "Ústí nad Orlicí",
-        "nl": "Ústí nad Orlicí"
-      },
-      "aliases": [
-        "Wildenschwert",
-        "Oustí"
-      ],
-      "editorial_notes": "Historické Mírové náměstí s téměř čtvercovým půdorysem, podloubími a mariánským sloupem vysvěceným roku 1739; železniční trať Olomouc–Praha z let 1843–1845 podpořila rozmach textilního průmyslu a přinesla městu přezdívku východočeský Manchester. Secesní Hernychova vila z roku 1906 dnes slouží jako městské muzeum; funkcionalistické Roškotovo divadlo dokončené roku 1936 je národní kulturní památkou. Reprezentativní bod je Mírové náměstí.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-ceska-trebova",
-      "name": "Česká Třebová",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/ceska-trebova",
-      "source_file": "functions/[lang]/places/czechia/ceska-trebova.js",
-      "coordinates": {
-        "lat": 49.90182,
-        "lon": 16.44765
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Česká Třebová",
-        "de": "Böhmisch Trübau",
-        "en": "Česká Třebová",
-        "es": "Česká Třebová",
-        "fr": "Česká Třebová",
-        "it": "Česká Třebová",
-        "nl": "Česká Třebová"
-      },
-      "aliases": [
-        "Ceska Trebova",
-        "Böhmisch Trübau"
-      ],
-      "editorial_notes": "Historické město na Třebovce s románskou rotundou sv. Kateřiny z první poloviny 13. století, renesanční radnicí na Starém náměstí a výrazným železničním příběhem od roku 1845; muzeum připomíná také vývoj Velorexu bratří Stránských. Reprezentativní bod je historické centrum u Starého náměstí.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-litomysl",
-      "name": "Litomyšl",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/litomysl",
-      "source_file": "functions/[lang]/places/czechia/litomysl.js",
-      "coordinates": {
-        "lat": 49.87361,
-        "lon": 16.31444
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Litomyšl",
-        "de": "Leitomischl",
-        "en": "Litomyšl",
-        "es": "Litomyšl",
-        "fr": "Litomyšl",
-        "it": "Litomyšl",
-        "nl": "Litomyšl"
-      },
-      "aliases": [
-        "Leitomischl"
-      ],
-      "editorial_notes": "Renesanční arkádový zámek se sgrafitovou výzdobou, stavěný 1568–1581, zapsaný na seznam UNESCO roku 1999; dochované zámecké divadlo z let 1796–1797; v zámeckém pivovaru se narodil Bedřich Smetana; Portmoneum uchovává Váchalovu výmalbu; Smetanovo náměstí je téměř 500 metrů dlouhé. Reprezentativní bod je v areálu zámku dle UNESCO.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-jihlava",
-      "name": "Jihlava",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/jihlava",
-      "source_file": "functions/[lang]/places/czechia/jihlava.js",
-      "coordinates": {
-        "lat": 49.395736,
-        "lon": 15.590197
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Jihlava",
-        "de": "Iglau",
-        "en": "Jihlava",
-        "es": "Jihlava",
-        "fr": "Jihlava",
-        "it": "Jihlava",
-        "nl": "Jihlava"
-      },
-      "aliases": [
-        "Iglau"
-      ],
-      "editorial_notes": "Historické hornické město na pomezí Čech a Moravy, které zbohatlo díky stříbru ve 13. století. Masarykovo náměstí s gotickými základy měšťanských domů, kostel sv. Jakuba, jezuitský kostel sv. Ignáce, Brána Matky Boží a rozsáhlé středověké podzemí. Reprezentativní bod i mapový výřez se zaměřují na Masarykovo náměstí.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-telc",
-      "name": "Telč",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/telc",
-      "source_file": "functions/[lang]/places/czechia/telc.js",
-      "coordinates": {
-        "lat": 49.183808,
-        "lon": 15.454158
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Telč",
-        "de": "Teltsch",
-        "en": "Telč",
-        "es": "Telč",
-        "fr": "Telč",
-        "it": "Telč",
-        "nl": "Telč"
-      },
-      "aliases": [
-        "Telc",
-        "Teltsch"
-      ],
-      "editorial_notes": "Historické město na jihozápadní Moravě. Historické centrum s trojúhelníkovým náměstím Zachariáše z Hradce, renesančními a barokními měšťanskými domy, souvislými podloubími a renesančním zámkem bylo roku 1992 zapsáno na Seznam světového dědictví UNESCO podle kritérií (i) a (iv). Reprezentativní bod je na náměstí Zachariáše z Hradce.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-nove-mesto-na-morave",
-      "name": "Nové Město na Moravě",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/nove-mesto-na-morave",
-      "source_file": "functions/[lang]/places/czechia/nove-mesto-na-morave.js",
-      "coordinates": {
-        "lat": 49.5610313,
-        "lon": 16.073988
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Nové Město na Moravě",
-        "de": "Neustadt in Mähren",
-        "en": "Nové Město na Moravě",
-        "es": "Nové Město na Moravě",
-        "fr": "Nové Město na Moravě",
-        "it": "Nové Město na Moravě",
-        "nl": "Nové Město na Moravě"
-      },
-      "aliases": [
-        "Neustadt in Mähren",
-        "Nova Civitas",
-        "New Town in Moravia",
-        "Nové Město"
-      ],
-      "editorial_notes": "Město v okrese Žďár nad Sázavou v Kraji Vysočina, založené ve 13. století. Reprezentativní bod je na Vratislavově náměstí. Historické jádro je městskou památkovou zónou; hlavními cíli jsou kostel sv. Kunhuty se sgrafitovou výzdobou Karla Němce, bývalá radnice s Horáckým muzeem, renesanční zámek s Horáckou galerií a Vysočina Arena. Město má dlouhou tradici lyžování: první závod se konal roku 1910 a Zlatá lyže se pořádá od roku 1934. Město je zařazeno do širší turisticko-geografické oblasti Vysočina.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-pelhrimov",
-      "name": "Pelhřimov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/pelhrimov",
-      "source_file": "functions/[lang]/places/czechia/pelhrimov.js",
-      "coordinates": {
-        "lat": 49.430778,
-        "lon": 15.223456
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pelhřimov",
-        "de": "Pilgrams",
-        "en": "Pelhřimov",
-        "es": "Pelhřimov",
-        "fr": "Pelhřimov",
-        "it": "Pelhřimov",
-        "nl": "Pelhřimov"
-      },
-      "aliases": [
-        "Pilgrams",
-        "Pelhřimow"
-      ],
-      "editorial_notes": "Historické město v Kraji Vysočina a přirozená brána do Českomoravské vrchoviny. Reprezentativní bod je na Masarykově náměstí. Městská památková rezervace byla vyhlášena roku 1969. Významné cíle: městské opevnění se třemi dochovanými branami, kostel sv. Bartoloměje, Šrejnarovský dům, Fárův dům, zámek pánů z Říčan a Muzeum rekordů a kuriozit v Dolní (Jihlavské) bráně.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-humpolec",
-      "name": "Humpolec",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/humpolec",
-      "source_file": "functions/[lang]/places/czechia/humpolec.js",
-      "coordinates": {
-        "lat": 49.5415,
-        "lon": 15.3598
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Humpolec",
-        "de": "Humpoletz",
-        "en": "Humpolec",
-        "es": "Humpolec",
-        "fr": "Humpolec",
-        "it": "Humpolec",
-        "nl": "Humpolec"
-      },
-      "aliases": [
-        "Humpoletz",
-        "Humpolec"
-      ],
-      "editorial_notes": "Historické město na staré zemské cestě mezi Čechami a Moravou. Reprezentativní bod je na Horním náměstí. První písemné zmínky pocházejí z 12. století; stříbrné doly ve 13. století vystřídalo soukenictví, které městu vyneslo přezdívku Český Manchester. Pivovar založený roku 1597 navazuje dnes Rodinný pivovar Bernard. Významné cíle: gotický kostel sv. Mikuláše s vyhlídkovou věží, čtvrť Zichpil s židovským dědictvím a tolerančním kostelem z roku 1785, Medova vila od Josefa Gočára, galerie 8smička a zřícenina hradu Orlík s rozhlednou. Město je známé také filmovou hláškou o Hliníkovi."
-    },
-    {
-      "id": "cz-havlickuv-brod",
-      "name": "Havlíčkův Brod",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/havlickuv-brod",
-      "source_file": "functions/[lang]/places/czechia/havlickuv-brod.js",
-      "coordinates": {
-        "lat": 49.607056,
-        "lon": 15.579
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Havlíčkův Brod",
-        "de": "Deutschbrod",
-        "en": "Havlíčkův Brod",
-        "es": "Havlíčkův Brod",
-        "fr": "Havlíčkův Brod",
-        "it": "Havlíčkův Brod",
-        "nl": "Havlíčkův Brod"
-      },
-      "aliases": [
-        "Německý Brod",
-        "Deutschbrod",
-        "Brod"
-      ],
-      "editorial_notes": "Historické město na řece Sázavě při staré Haberské stezce spojující Čechy a Moravu. Reprezentativní bod je na Havlíčkově náměstí. První písemné zmínky pocházejí z počátku 13. století; město vyrostlo díky stříbrným rudám a ve 14. století získalo kamenné opevnění. Hlavní cíle: Havlíčkův dům a památník Karla Havlíčka Borovského, Stará radnice s legendou o hlásném Hnátovi, kostel Nanebevzetí Panny Marie s 24hodinovým ciferníkem, Štáflova chalupa a park Budoucnost. Historické jádro je městskou památkovou zónou od roku 1990."
-    },
-    {
-      "id": "cz-zdar-nad-sazavou",
-      "name": "Žďár nad Sázavou",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/zdar-nad-sazavou",
-      "source_file": "functions/[lang]/places/czechia/zdar-nad-sazavou.js",
-      "coordinates": {
-        "lat": 49.56218,
-        "lon": 15.940138
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Žďár nad Sázavou",
-        "de": "Saar",
-        "en": "Žďár nad Sázavou",
-        "es": "Žďár nad Sázavou",
-        "fr": "Žďár nad Sázavou",
-        "it": "Žďár nad Sázavou",
-        "nl": "Žďár nad Sázavou"
-      },
-      "aliases": [
-        "Saar",
-        "Zdar nad Sazavou"
-      ],
-      "editorial_notes": "Historické okresní město na řece Sázavě v Českomoravské vrchovině. Reprezentativní bod je na náměstí Republiky. Osada vznikla ve 13. století v souvislosti s cisterciáckou komunitou založenou roku 1252; první písemná zmínka o městečku pochází z roku 1293 a městská práva získalo roku 1607. Hlavní městské cíle: Stará radnice s devítizvonkovou zvonkohrou a kašnou, kostel sv. Prokopa, středověká tvrz s Regionálním muzeem, Moučkův dům, Havlíčkovo náměstí a park Farská humna. Záznam je zaměřen na samotné město a jeho historické centrum."
-    },
-    {
-      "id": "cz-zelena-hora",
-      "name": "Zelená hora",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/zelena-hora",
-      "source_file": "functions/[lang]/places/czechia/zelena-hora.js",
-      "coordinates": {
-        "lat": 49.5802,
-        "lon": 15.942058
-      },
-      "parent_id": "cz-zdar-nad-sazavou",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Zelená hora",
-        "de": "Grünberg",
-        "en": "Zelená hora",
-        "es": "Zelená hora",
-        "fr": "Zelená hora",
-        "it": "Zelená hora",
-        "nl": "Zelená hora"
-      },
-      "aliases": [
-        "Poutní kostel sv. Jana Nepomuckého",
-        "Pilgrimage Church of St John of Nepomuk",
-        "Grüneberg"
-      ],
-      "editorial_notes": "Samostatná kulturní a poutní památka UNESCO, nikoli součást stránky města Žďár nad Sázavou. Reprezentativní bod je u poutního kostela sv. Jana Nepomuckého na kopci Zelená hora (49.5802, 15.942058). Kostel postavil Jan Blažej Santini-Aichel v letech 1719–1727 z iniciativy opata Václava Vejmluvy. Pěticípý půdorys, kruhový ambit s pěti branami a pěti kaplemi odkazují k symbolice pěti hvězd sv. Jana Nepomuckého. Zapsán na Seznam světového dědictví UNESCO roku 1994; areál si zachovává duchovní funkci a je přístupný s průvodcem. Fotografie Karel od Žďáru, CC BY-SA 4.0."
-    },
-    {
-      "id": "cz-bruntal",
-      "name": "Bruntál",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/bruntal",
-      "source_file": "functions/[lang]/places/czechia/bruntal.js",
-      "coordinates": {
-        "lat": 49.9903794,
-        "lon": 17.4647331
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "de": "Freudenthal"
-      },
-      "aliases": [
-        "Freudenthal"
-      ],
-      "editorial_notes": "Historické hornické město s městskými právy doloženými roku 1223, renesančně-barokním zámkem s vějířovitým půdorysem a sopečným Uhlířským vrchem s poutním kostelem.",
-      "created_from": "city_landing_page_2026"
-    },
-    {
-      "id": "cz-karvina",
-      "name": "Karviná",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/karvina",
-      "source_file": "functions/[lang]/places/czechia/karvina.js",
-      "coordinates": {
-        "lat": 49.853958,
-        "lon": 18.541442
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Karviná",
-        "de": "Karwin",
-        "en": "Karviná",
-        "es": "Karviná",
-        "fr": "Karviná",
-        "it": "Karviná",
-        "nl": "Karviná"
-      },
-      "aliases": [
-        "Karwin",
-        "Fryštát",
-        "Freistadt"
-      ],
-      "editorial_notes": "Historické centrum Fryštát se zámkem Larischů a kostelem Povýšení svatého Kříže, hornická minulost a šikmý kostel sv. Petra z Alkantary v části Doly; lázeňská tradice Darkova založená na jodobromové vodě."
-    },
-    {
-      "id": "cz-havirov",
-      "name": "Havířov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/havirov",
-      "source_file": "functions/[lang]/places/czechia/havirov.js",
-      "coordinates": {
-        "lat": 49.78,
-        "lon": 18.430064
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Havířov",
-        "de": "Havířov",
-        "en": "Havířov",
-        "es": "Havířov",
-        "fr": "Havířov",
-        "it": "Havířov",
-        "nl": "Havířov"
-      },
-      "aliases": [
-        "Hawierzów",
-        "Hawirzow"
-      ],
-      "editorial_notes": "Poválečné hornické město založené roku 1955, jehož centrum představuje výrazný soubor socialistického realismu (Sorela) s Hlavní třídou; kontrastem je Kotulova dřevěnka z roku 1781."
-    },
-    {
-      "id": "cz-cesky-tesin",
-      "name": "Český Těšín",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/cesky-tesin",
-      "source_file": "functions/[lang]/places/czechia/cesky-tesin.js",
-      "coordinates": {
-        "lat": 49.746317,
-        "lon": 18.625572
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Český Těšín",
-        "de": "Český Těšín",
-        "en": "Český Těšín",
-        "es": "Český Těšín",
-        "fr": "Český Těšín",
-        "it": "Český Těšín",
-        "nl": "Český Těšín"
-      },
-      "aliases": [
-        "Czeski Cieszyn",
-        "Teschen",
-        "Těšín"
-      ],
-      "editorial_notes": "Pohraniční město na levém břehu Olše, oddělené od historického Těšína rozhodnutím z 28. července 1920. Charakteristickými motivy jsou společný příběh s polským Cieszynem, kavárna Avion a Muzeum Těšínska."
-    },
-    {
-      "id": "cz-trinec",
-      "name": "Třinec",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/trinec",
-      "source_file": "functions/[lang]/places/czechia/trinec.js",
-      "coordinates": {
-        "lat": 49.6775,
-        "lon": 18.6708
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Třinec",
-        "de": "Trzynietz",
-        "en": "Třinec",
-        "es": "Třinec",
-        "fr": "Třinec",
-        "it": "Třinec",
-        "nl": "Třinec"
-      },
-      "aliases": [
-        "Trzyniec",
-        "Trzynietz"
-      ],
-      "editorial_notes": "Průmyslové město s Třineckými železárnami založenými 1. dubna 1839; první písemná zmínka 1444, městská práva 1931. Historii hutnictví a regionu představuje Muzeum Třineckých železáren a města Třince; významnou stavbou je novogotický kostel sv. Alberta. Nad městem se zvedá Javorový (1032 m) v Moravskoslezských Beskydech. Reprezentativní bod je centrum města."
-    },
-    {
-      "id": "cz-frydek-mistek",
-      "name": "Frýdek-Místek",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/frydek-mistek",
-      "source_file": "functions/[lang]/places/czechia/frydek-mistek.js",
-      "coordinates": {
-        "lat": 49.685816,
-        "lon": 18.345829
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Frýdek-Místek",
-        "de": "Friedeck-Mistek",
-        "en": "Frýdek-Místek",
-        "es": "Frýdek-Místek",
-        "fr": "Frýdek-Místek",
-        "it": "Frýdek-Místek",
-        "nl": "Frýdek-Místek"
-      },
-      "aliases": [
-        "Frydek-Mistek",
-        "Friedeck-Mistek",
-        "Friedek-Mistek"
-      ],
-      "editorial_notes": "Dvojměstí na obou březích Ostravice: moravský Místek s první písemnou zmínkou o předchůdci Friedeberg z roku 1267 a slezský Frýdek, který vyrostl kolem hradu ze 14. století. Frýdecký zámek hostí Muzeum Beskyd, Místek má historické náměstí Svobody s podloubím a mariánským sloupem. Obě města byla spojena 1. ledna 1943, úřední název Frýdek-Místek platí od 1. ledna 1955."
-    },
-    {
-      "id": "cz-novy-jicin",
-      "name": "Nový Jičín",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/novy-jicin",
-      "source_file": "functions/[lang]/places/czechia/novy-jicin.js",
-      "coordinates": {
-        "lat": 49.595,
-        "lon": 18.0105
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Nový Jičín",
-        "de": "Neu Titschein",
-        "en": "Nový Jičín",
-        "es": "Nový Jičín",
-        "fr": "Nový Jičín",
-        "it": "Nový Jičín",
-        "nl": "Nový Jičín"
-      },
-      "aliases": [
-        "Novy Jicin",
-        "Neutitschein",
-        "Neu Titschein"
-      ],
-      "editorial_notes": "Historické město na křižovatce obchodních cest s pravidelným čtvercovým Masarykovým náměstím a podloubím po celém obvodu. První písemná zmínka 1313; po požáru 1503 se rozšířila kamenná zástavba a arkády. Žerotínský zámek hostí Muzeum Novojičínska s významnou sbírkou klobouků; město je spojeno s více než čtyřsetletou tradicí kloboučnictví. V Laudonově domě zemřel 14. července 1790 rakouský polní maršál Ernst Gideon von Laudon."
     }
   ]
 }
-
