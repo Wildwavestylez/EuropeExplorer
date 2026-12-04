@@ -248,7 +248,7 @@ function readGitDiff(base, head) {
 
 function writeGithubOutput(file, plan) {
   const lines = [
-    'test_files=' + plan.tests.join(' '),
+    'test_files=' + plan.tests.map(name => 'tests/geography/' + name).join(' '),
     'contract_slugs=' + plan.contractSlugs.join(','),
     'run_spatial=' + String(plan.runSpatial),
     'run_full_geography=' + String(plan.runFullGeography),
