@@ -81,6 +81,10 @@ export function selectTestPlan(changedFiles) {
 
     if (file.startsWith('scripts/testing/')) {
       add('selector.test.mjs')
+      add('pages-functions-relations.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('test-selection logic changed; validating runtime integration and production build')
       continue
     }
 
@@ -89,6 +93,13 @@ export function selectTestPlan(changedFiles) {
       if (name === 'destination-page-contract.test.mjs' || name === 'destination-page-contract.mjs') {
         add('destination-page-contract.test.mjs')
         contractSlugs.add('*')
+      } else if (name === 'no-legacy-relation-imports.test.mjs') {
+        add(name)
+        add('pages-functions-relations.test.mjs')
+        add('destination-discovery.test.mjs')
+        runBuild = true
+        hasApplicationChange = true
+        reasons.push('production relation-loader guard changed; validating runtime integration and production build')
       } else if (name === 'relation-shard-fixture.mjs') {
         runFullGeography = true
         reasons.push('shared relation test fixture changed')
