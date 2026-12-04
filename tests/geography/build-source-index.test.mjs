@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {buildSourceIndex, findPotentiallyAffectedSources} from "../../scripts/geography/build-source-index.mjs";
-import {haversineKm} from "../../scripts/geography/generate-relations.mjs";
+import {haversineKm} from "./helpers/build-relations-oracle.mjs";
 
 const makeDestination = (id, lat, lon, locales = ["cs", "en"], overrides = {}) => ({
   id,
