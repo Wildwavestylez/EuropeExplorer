@@ -10,7 +10,7 @@ The production validation workflow on `main` selects checks from the files chang
 | Shared destination discovery or places middleware | Discovery/runtime integration tests, dependent destination tests, production build |
 | Relation loader or relation shards | Pages Functions relation smoke tests and discovery checks, production build |
 | Spatial generation scripts or spatial/source-index shards | Spatial/source-index data checks, spatial migration and incremental tests, full nearest-eight regeneration, generated-output diff check, production build |
-| Destination registry or generation rules | Registry/generator/discovery checks, destination-focused tests, spatial checks and production build |
+| Destination registry or generation rules | Registry/generator/discovery checks, spatial checks and production build; destination route changes separately select their own page tests |
 | Region registry or a regional landing page | Region validation and regional-page tests, production build |
 | Shared country-guide renderer/data | Country-guide tests and production build |
 | Documentation only | No application tests or build |
