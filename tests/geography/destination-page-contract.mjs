@@ -10,6 +10,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'ostrava.js', slug: '/places/czechia/ostrava', name: 'Ostrava', lat: '49.835894', lon: '18.292448' },
   { file: 'opava.js', slug: '/places/czechia/opava', name: 'Opava', lat: '49.93886', lon: '17.90264' },
   { file: 'bruntal.js', slug: '/places/czechia/bruntal', name: 'Bruntál', lat: '49.9903794', lon: '17.4647331' },
+  { file: 'bohumin.js', slug: '/places/czechia/bohumin', name: 'Bohumín', lat: '49.903203', lon: '18.357958' },
   { file: 'most.js', slug: '/places/czechia/most', name: 'Most', lat: '50.5075', lon: '13.6440' },
   { file: 'teplice.js', slug: '/places/czechia/teplice', name: 'Teplice', lat: '50.637778', lon: '13.825306' },
   { file: 'litomerice.js', slug: '/places/czechia/litomerice', name: 'Litoměřice', lat: '50.53348', lon: '14.13181' },
