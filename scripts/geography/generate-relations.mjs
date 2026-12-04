@@ -4,6 +4,7 @@ import {fileURLToPath} from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const readJson = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8"));
+const writeJson = (p, value) => fs.writeFileSync(path.join(ROOT, p), JSON.stringify(value, null, 2) + "\\n");
 
 function writeRelationShards(output, previousOutput = null) {
   const directory = path.join(ROOT, "data/geography/relations");
