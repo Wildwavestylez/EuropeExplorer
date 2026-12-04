@@ -30,7 +30,10 @@ test('Pardubice map deep link focuses the historic centre in all locales', async
     assert.equal(response.status, 200)
     const html = await response.text()
     assert.ok(html.includes('lat=' + lat + '&lon=' + lon + '&zoom=16&lang=' + lang))
-    const story = html.match(/<section class="story"[\\s\\S]*?<p>(.*?)<\\/p>/)?.[1]
+    const storyStart = html.indexOf('<section class="story"')
+    const paragraphStart = html.indexOf('<p>', storyStart) + 3
+    const paragraphEnd = html.indexOf('</p>', paragraphStart)
+    const story = storyStart >= 0 && paragraphStart >= 3 && paragraphEnd > paragraphStart ? html.slice(paragraphStart, paragraphEnd) : ""
     assert.ok(story, lang + ': missing editorial story')
     assert.ok(story.length >= 700 && story.length <= 800, lang + ': editorial story must be 700–800 characters')
   }
