@@ -1,0 +1,119 @@
+{
+  "cell_id": "140-192",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "cz-cheb",
+      "name": "Cheb",
+      "route": "/places/czechia/cheb",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.0796,
+        "lon": 12.3739
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-frantiskovy-lazne",
+      "name": "Františkovy Lázně",
+      "route": "/places/czechia/frantiskovy-lazne",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.117222,
+        "lon": 12.350556
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Františkovy Lázně",
+        "de": "Franzensbad",
+        "en": "Františkovy Lázně",
+        "es": "Františkovy Lázně",
+        "fr": "Františkovy Lázně",
+        "it": "Františkovy Lázně",
+        "nl": "Františkovy Lázně"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-karlovy-vary",
+      "name": "Karlovy Vary",
+      "route": "/places/czechia/karlovy-vary",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.22386,
+        "lon": 12.88249
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-sokolov",
+      "name": "Sokolov",
+      "route": "/places/czechia/sokolov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.180583,
+        "lon": 12.639028
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sokolov",
+        "de": "Sokolov",
+        "en": "Sokolov",
+        "es": "Sokolov",
+        "fr": "Sokolov",
+        "it": "Sokolov",
+        "nl": "Sokolov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
