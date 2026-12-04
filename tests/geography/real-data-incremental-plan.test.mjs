@@ -12,6 +12,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..")
 const readJson = file => JSON.parse(fs.readFileSync(path.join(ROOT, file), "utf8"));
 const RULES = readJson("data/geography/rules.json");
 
+// Integration check against the committed spatial and source-index shards.
 test("real registry supports a targeted incremental plan without legacy relation monoliths", async () => {
   const registry = readJson("data/geography/registry.json");
   const spatialManifest = readJson("data/geography/spatial/manifest.json");
