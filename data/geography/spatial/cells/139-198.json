@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-bohumin",
+      "name": "Bohumín",
+      "route": "/places/czechia/bohumin",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.903203,
+        "lon": 18.357958
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bohumín",
+        "de": "Oderberg",
+        "en": "Bohumín",
+        "es": "Bohumín",
+        "fr": "Bohumín",
+        "it": "Bohumín",
+        "nl": "Bohumín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-ostrava",
       "name": "Ostrava",
       "route": "/places/czechia/ostrava",

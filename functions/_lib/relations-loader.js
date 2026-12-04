@@ -3,6 +3,7 @@
 const loaders = {
   "cz-benesov": () => import("../../data/geography/relations/cz-benesov.json", { assert: { type: "json" } }),
   "cz-beroun": () => import("../../data/geography/relations/cz-beroun.json", { assert: { type: "json" } }),
+  "cz-bohumin": () => import("../../data/geography/relations/cz-bohumin.json", { assert: { type: "json" } }),
   "cz-brno": () => import("../../data/geography/relations/cz-brno.json", { assert: { type: "json" } }),
   "cz-bruntal": () => import("../../data/geography/relations/cz-bruntal.json", { assert: { type: "json" } }),
   "cz-ceska-lipa": () => import("../../data/geography/relations/cz-ceska-lipa.json", { assert: { type: "json" } }),
