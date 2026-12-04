@@ -12,7 +12,7 @@ Pracuj maximálně samostatně. Nezdržuj uživatele zbytečnými dotazy, pokud 
 Repozitář:
 `Wildwavestylez/EuropeExplorer`
 
-Před zahájením práce vždy načti a prostuduj:
+Před zahájením práce v aktuální pracovní sérii načti a prostuduj (pokud už byly načteny a od té doby se nezměnily, znovu je nenačítej):
 
 1. `docs/CITY_LANDING_CONTENT_STANDARD.md`
 2. Aktuální strukturální a vizuální referenční implementaci:
@@ -198,20 +198,22 @@ Neprováděj nesouvisející změny aplikace.
 
 Povinný postup:
 
-1. Načti `data/geography/README.md`, `registry.json`, `registry.schema.json`, pravidla sítě, generátor, jeho testy a příkazy v `package.json`.
+1. Při prvním městě v pracovní sérii načti geografické README, schéma, pravidla, generátor a relevantní testy. U dalších měst znovu načti pouze soubory, které se změnily nebo jejichž konkrétní pravidlo potřebuješ ověřit.
 2. V registru vyhledej název, alternativní názvy, route i možné existující ID. Pokud záznam existuje, aktualizuj jej; nikdy nezakládej duplicitu.
 3. Ověř kanonický název, stát, typ destinace, skutečnou route, zdrojový soubor a podporované jazykové verze.
 4. Zjisti a ověř reprezentativní souřadnice konkrétního místa, které stránka představuje. U stránky památky použij souřadnice památky, nikoliv automaticky centrum města. Nezaměňuj je za souřadnice mapového výřezu.
 5. Zapiš nebo aktualizuj stabilní záznam v `data/geography/registry.json`. Stav publikace a nasazení musí odpovídat skutečnosti. Samotný commit ani zelený CI build nejsou důkazem veřejného nasazení.
 6. Ověř schéma, jedinečnost ID a route, rozsah souřadnic a existenci zdrojové route.
 7. Pro novou stránku spusť progresivní vyhledávání 30 → 50 → 70 → 100 → 150 km, následně podle růstového faktoru a maximálního poloměru v `data/geography/rules.json`. V každém kole navštiv pouze dosud neprohledané buňky prostorového indexu. Nalezené kandidáty uchovej a jejich Haversinovu vzdálenost počítej pouze jednou pro danou zdrojovou stránku. Jednotlivé jazyky ukončuj samostatně po nalezení osmi výsledků; celé hledání stránky ukonči, jakmile jsou dokončeny všechny její jazyky. Pokud některý jazyk nemá osm výsledků ani po dosažení maximálního poloměru, prohledej pro něj zbývající evropský registr jako bezpečnostní fallback.
-8. Při změně registru zachovej úplnost vazeb. Inkrementální přepočet použij pouze s prokazatelně úplným seznamem dotčených stránek; jinak proveď bezpečné úplné přegenerování. Ověř, že nová destinace vstoupí do všech relevantních seznamů a případně vytlačí dosavadní osmou nejvzdálenější položku.
+8. Při přidání jediné nové destinace použij inkrementální režim `npm run geography:generate -- --add <destination-id>`. Ten vypočítá sousedy nové stránky a aktualizuje pouze existující zdrojové stránky, u nichž může nová destinace vstoupit do osmi nejbližších. Ostatní vztahy zachová. Režim `--add` používej pouze tehdy, když dosavadní `relations.json` odpovídá registru před přidáním nové destinace. Při změně souřadnic, odebrání/pozastavení destinace, více ne-additivních změnách nebo neověřeném výchozím stavu proveď samostatnou úplnou regeneraci.
 9. Ověř pořadí podle nezaokrouhlené Haversinovy vzdálenosti. Zobrazenou vzdálenost lze zaokrouhlit na celé kilometry; zaokrouhlené hodnoty se nesmějí používat pro řazení.
 10. Ověř všech sedm jazyků samostatně. Do každé jazykové verze smějí vstoupit pouze cíle, které mají skutečnou publikovanou route v témže jazyce.
 11. Zkontroluj, že veřejné stránky čtou aktuální vygenerovaný výstup. Žádná stránka nesmí používat zastaralý ruční seznam jako náhradu automatické sítě.
 12. Po nasazení ověř novou stránku a alespoň jednu existující stránku, jejíž seznam se měl změnit. Výslovně rozliš zdrojovou implementaci, úspěšný build, veřejné nasazení, přepočet sítě a skutečné zobrazení odkazu.
 
 ### Závazná pravidla výběru osmi destinací
+
+**Úsporný režim běžného zpracování:** Kvůli jedné nové stránce nikdy nenačítej ani neprocházej kompletní zdrojové soubory ostatních měst. Pro sousedskou sekci používej pouze metadata geografického registru a předpočítané vztahy. Obsah, rešerši, překlady, fotografie a SEO zpracovávej pouze pro právě zadané město. Úplný audit všech destinací ani úplná regenerace sítě nejsou součástí běžného CITY MODE.
 
 - Každá stránka zobrazuje **přesně osm nejbližších jiných způsobilých destinací**, pokud jich v registru existuje alespoň osm. Pokud jich existuje méně, zobrazí všechny dostupné.
 - Kandidáti se hledají v celé evropské databázi bez ohledu na stát, region nebo hranice, ale **nikoliv jedním plošným prohledáním**. Použij progresivní geografické prstence 30 → 50 → 70 → 100 → 150 km, následně podle konfigurovaného růstového faktoru 1,5.
@@ -250,6 +252,14 @@ Před dokončením ověř:
 Pokud nemůžeš některou věc skutečně otestovat, výslovně to uveď. Nikdy netvrď, že je něco ověřeno, pokud jsi to neověřil.
 
 ## 10. PRACOVNÍ REŽIM
+
+### Oddělení pracovních režimů
+
+- **CITY MODE (výchozí):** dokonči pouze zadané město. Standard a reference načti jednou za pracovní sérii, pokud se nezměnily. Neotvírej stránky ostatních měst. Pro sousedy použij pouze metadata registru a osm nejbližších způsobilých výsledků. Otestuj právě vytvořené město ve všech sedmi jazycích.
+- **NETWORK MODE:** po dokončení dávky nových destinací aktualizuj geografické vazby. Pro jednotlivé nově přidané stránky použij inkrementální `--add`; úplný přepočet je samostatná operace, nikoli automatická součást tvorby každého města.
+- **GLOBAL AUDIT MODE:** pouze na výslovný pokyn proveď úplný audit všech stránek, jazyků nebo úplnou regeneraci sítě.
+
+Nikdy nespouštěj úplný geografický přepočet jen proto, že byla přidána jedna nová stránka. Nikdy znovu nečti kompletní obsah všech měst kvůli ověření osmi sousedů.
 
 Pracuj samostatně a dokonči celé zadané město, ne pouze návrh textů.
 
