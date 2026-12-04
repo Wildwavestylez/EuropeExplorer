@@ -15,12 +15,12 @@ function sourceFiles(directory) {
   return fs.readdirSync(directory, {withFileTypes: true}).flatMap(entry => {
     const file = path.join(directory, entry.name);
     if (entry.isDirectory()) return sourceFiles(file);
-    return /\\.(?:js|mjs|cjs)$/.test(entry.name) ? [file] : [];
+    return /\.(?:js|mjs|cjs)$/.test(entry.name) ? [file] : [];
   });
 }
 
 test("runtime, geography scripts and geography tests do not import legacy relation monoliths", () => {
-  const legacyImport = /(?:from\\s*|import\\s*\\()\\s*(['"])([^'"]*data\\/geography\\/relations(?:-data\\.js|\\.json))\\1/g;
+  const legacyImport = /(?:from\s*|import\s*\()\s*(['"])([^'"]*data\/geography\/relations(?:-data\.js|\.json))\1/g;
   const offenders = SCAN_ROOTS.flatMap(sourceFiles).flatMap(file => {
     const source = fs.readFileSync(file, "utf8");
     return [...source.matchAll(legacyImport)].map(match =>
