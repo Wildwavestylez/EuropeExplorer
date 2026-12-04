@@ -320,6 +320,82 @@ export function buildRelations(registry, rules) {
   };
 }
 
+
+/**
+ * Incremental add-only update.
+ * Requires the existing output to match the registry before this destination
+ * was added. Scans registry metadata, not other destination page source files.
+ */
+export function addDestinationRelations(registry, rules, existingOutput, destinationId) {
+  validateRegistry(registry);
+  if (!existingOutput?.relations) throw Error("Existing relations output is required for incremental --add.");
+  if (rules.selection?.max_links_per_page !== 8) throw Error("rules.selection.max_links_per_page must be exactly 8.");
+
+  const active = registry.destinations.filter(eligible);
+  const added = active.find(d => d.id === destinationId);
+  if (!added) throw Error("Incremental --add target must be an active eligible destination: " + destinationId);
+
+  const relations = structuredClone(existingOutput.relations);
+  const affected = new Set([destinationId]);
+
+  // A new destination can only alter a source list if it is closer than (or
+  // conservatively near) that locale's current eighth result. Stored distances
+  // are rounded, so the 1 km safety margin prevents false negatives.
+  for (const source of active) {
+    if (source.id === destinationId) continue;
+    const commonLocales = source.supported_languages.filter(locale => added.supported_languages.includes(locale));
+    if (!commonLocales.length) continue;
+    const previous = relations[source.id] || {};
+    const distance = haversineKm(source.coordinates, added.coordinates);
+    for (const locale of commonLocales) {
+      const current = previous[locale] || [];
+      if (current.length < 8) {
+        affected.add(source.id);
+        break;
+      }
+      const farthestRounded = Math.max(...current.map(item => Number(item.distance_km) || 0));
+      if (distance <= farthestRounded + 1) {
+        affected.add(source.id);
+        break;
+      }
+    }
+  }
+
+  for (const sourceId of affected) {
+    const source = active.find(d => d.id === sourceId);
+    if (!source) continue;
+    const locales = {};
+    for (const locale of source.supported_languages) {
+      const selected = active
+        .filter(candidate => candidate.id !== source.id && candidate.supported_languages.includes(locale))
+        .map(destination => ({destination, distance: haversineKm(source.coordinates, destination.coordinates)}))
+        .sort((a, b) => a.distance - b.distance || a.destination.id.localeCompare(b.destination.id))
+        .slice(0, 8);
+      if (selected.length) {
+        locales[locale] = selected.map(({destination, distance}) => ({
+          id: destination.id,
+          name: destination.localized_names?.[locale] || destination.name,
+          route: destination.route,
+          country_code: destination.country_code,
+          type: destination.type,
+          distance_km: Math.round(distance)
+        }));
+      }
+    }
+    if (Object.keys(locales).length) relations[source.id] = locales;
+    else delete relations[source.id];
+  }
+
+  return {
+    ...existingOutput,
+    schema_version: 2,
+    generation_mode: "global_nearest_eight_incremental_add",
+    source_registry_version: registry.registry_version,
+    destination_count: Object.keys(relations).length,
+    relations
+  };
+}
+
 function validateSourceFiles(registry) {
   for (const destination of registry.destinations.filter(eligible)) {
     const file = path.resolve(ROOT, destination.source_file || "");
@@ -339,18 +415,27 @@ function validateSourceFiles(registry) {
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  if (process.argv.length > 2) {
-    throw Error("Only full global generation is supported; preview and pilot modes have been removed.");
-  }
   const registry = readJson("data/geography/registry.json");
   const rules = readJson("data/geography/rules.json");
-  validateSourceFiles(registry);
-  const output = buildRelations(registry, rules);
-  writeJson("data/geography/relations.json", output);
-  writeModule("data/geography/relations-data.js", output);
-  console.log(
-    "Generated global nearest-eight network: "
-    + output.destination_count
-    + " destinations, no radius."
-  );
+  const addIndex = process.argv.indexOf("--add");
+  if (addIndex !== -1) {
+    const destinationId = process.argv[addIndex + 1];
+    if (!destinationId || process.argv.length !== addIndex + 2) throw Error("Usage: node scripts/geography/generate-relations.mjs --add <destination-id>");
+    const existing = readJson("data/geography/relations.json");
+    const target = registry.destinations.find(d => d.id === destinationId);
+    if (!target?.source_file) throw Error("Missing source_file for " + destinationId);
+    const targetFile = path.resolve(ROOT, target.source_file);
+    if (!targetFile.startsWith(ROOT + path.sep) || !fs.existsSync(targetFile)) throw Error("Missing landing-page source file for " + destinationId);
+    const output = addDestinationRelations(registry, rules, existing, destinationId);
+    writeJson("data/geography/relations.json", output);
+    writeModule("data/geography/relations-data.js", output);
+    console.log("Incrementally updated " + destinationId + "; relation records: " + output.destination_count);
+  } else {
+    if (process.argv.length > 2) throw Error("Unknown arguments. Use --add <destination-id> or run without arguments for full generation.");
+    validateSourceFiles(registry);
+    const output = buildRelations(registry, rules);
+    writeJson("data/geography/relations.json", output);
+    writeModule("data/geography/relations-data.js", output);
+    console.log("Generated global nearest-eight network: " + output.destination_count + " destinations, no radius.");
+  }
 }
