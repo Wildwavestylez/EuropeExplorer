@@ -14,7 +14,7 @@ Generated relationships used by production are stored in `relations/<destination
 
 ## Current seed
 
-The initial registry was populated from the existing `functions/[lang]/places/**` landing-page source files present on the main branch on 2026-12-01. It contains 29 destination records across Czechia, Italy/Vatican City, and Slovakia, including the separately registered Prague National Theatre page.
+The initial registry was populated from the existing `functions/[lang]/places/**` landing-page source files present on the main branch on 2026-12-01. Since then it has expanded; the spatial-shard build currently indexes 87 eligible destination records across the countries represented in the registry, including the separately registered Prague National Theatre page. There are currently no Polish destination records.
 
 The source inventory proves that the page implementation exists in the repository. It does **not** prove that every route is deployed, returns a successful production response, or is indexed by Google. Those states are tracked separately in each record.
 
@@ -58,7 +58,7 @@ The approved target behavior for the Europe Explorer destination network is:
 - Parent-child relationships, destination type, significance tiers, manual includes/excludes, pinned order, and editorial relevance must not influence the eight-place selection.
 - A newly added destination can use the add-only incremental generator. It identifies every existing source whose top-eight list could be changed, then recalculates only those lists plus the new page. Removals, pauses, coordinate edits, or an untrusted generated baseline require full regeneration.
 - As local coverage grows, nearby destinations naturally replace distant cities. This is expected behavior, not a manual editorial change.
-- Locale-specific output may include only destinations with a real published route in the same locale.
+- Locale-specific output may include only destinations with a real source-implemented or published route in the same locale, according to the registry lifecycle and publication fields.
 - Public page requests read precomputed output; they never calculate distances or discover neighbours.
 
 Large cities may have multiple independent destination pages. Four or five major places is a useful editorial starting point, not a hard city-level cap. Existing groups such as Rome may retain six pages when each has a distinct editorial purpose. The eight-link rule applies to each page's outgoing list, not to the number of pages in a city.
