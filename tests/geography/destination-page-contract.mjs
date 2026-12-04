@@ -66,6 +66,7 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
     if (!pattern.test(html)) failures.push(label)
   }
   const count = (pattern) => (html.match(pattern) || [  { file: 'trutnov.js', slug: '/places/czechia/trutnov', name: 'Trutnov', lat: '50.5611078', lon: '15.9132431', mapLat: '50.5611078', mapLon: '15.9132431' },
+  { file: 'dvur-kralove-nad-labem.js', slug: '/places/czechia/dvur-kralove-nad-labem', name: 'Dvůr Králové nad Labem', lat: '50.4339', lon: '15.8136' },
 ]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
