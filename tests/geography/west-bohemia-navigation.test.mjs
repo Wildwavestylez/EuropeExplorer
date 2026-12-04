@@ -7,11 +7,11 @@ import relationsData from '../../data/geography/relations.json' with { type: 'js
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const destinations = ['cz-cheb', 'cz-karlovy-vary', 'cz-marianske-lazne', 'cz-plzen', 'cz-prestice', 'cz-plasy', 'cz-rokycany', 'cz-tachov']
 
-test('destination navigation renders generated geographic relationships, not a fixed city list', () => {
+test('destination navigation renders generated geographic relationships, not a fixed city list', async () => {
   for (const locale of locales) {
     for (const id of destinations) {
       const breadcrumb = westBohemiaBreadcrumb(locale, id)
-      const related = westBohemiaRelated(locale, id)
+      const related = await westBohemiaRelated(locale, id)
       const schema = westBohemiaBreadcrumbSchema(locale, id)
       assert.match(breadcrumb, new RegExp('/' + locale + '/places/czechia'))
       assert.match(breadcrumb, new RegExp('/' + locale + '/places/czechia/west-bohemia'))
@@ -31,7 +31,7 @@ test('destination navigation renders generated geographic relationships, not a f
   }
 })
 
-test('current West Bohemia destination routes use shared regional navigation helpers', () => {
+test('current West Bohemia destination routes use shared regional navigation helpers', async () => {
   const pages = ['cheb.js', 'karlovy-vary.js', 'marianske-lazne.js', 'plzen.js', 'prestice.js', 'plasy.js', 'rokycany.js', 'tachov.js']
   for (const file of pages) {
     const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/' + file, import.meta.url), 'utf8')
@@ -40,7 +40,7 @@ test('current West Bohemia destination routes use shared regional navigation hel
   }
 })
 
-test('destination map links use query parameters supported by the existing map deep-link parser', () => {
+test('destination map links use query parameters supported by the existing map deep-link parser', async () => {
   const app = fs.readFileSync(new URL('../../src/App.jsx', import.meta.url), 'utf8')
   for (const parameter of ['view', 'country', 'lat', 'lon', 'zoom', 'lang']) {
     assert.ok(app.includes("params.get('" + parameter + "')"), 'map parser must read ' + parameter)
