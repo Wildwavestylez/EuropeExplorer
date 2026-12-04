@@ -95,11 +95,12 @@ test('the isolated spatial validation group and source-index checks pass without
   assert.equal(tests.status, 0, tests.stdout + tests.stderr)
 })
 
-test('destination registry changes select destination, generator and spatial dependencies', () => {
+test('destination registry changes select shared data, generator and spatial dependencies only', () => {
   const plan = selectTestPlan(['data/geography/registry.json'])
+  assert.ok(plan.tests.includes('countries.test.mjs'))
   assert.ok(plan.tests.includes('generator.test.mjs'))
   assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
-  assert.ok(plan.tests.includes('chrudim.test.mjs'))
+  assert.equal(plan.tests.includes('chrudim.test.mjs'), false)
   assert.equal(plan.runSpatial, true)
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, false)
