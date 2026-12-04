@@ -24,9 +24,12 @@ export function buildSourceIndex(registry) {
     for (const locale of source.supported_languages) {
       const distances = active
         .filter(candidate => candidate.id !== source.id && candidate.supported_languages.includes(locale))
-        .map(candidate => haversineKm(source.coordinates, candidate.coordinates))
-        .sort((a, b) => a - b);
-      thresholds[locale] = distances.length >= 8 ? distances[7] : null;
+        .map(candidate => ({
+          id: candidate.id,
+          distance: haversineKm(source.coordinates, candidate.coordinates)
+        }))
+        .sort((a, b) => a.distance - b.distance || a.id.localeCompare(b.id));
+      thresholds[locale] = distances.length >= 8 ? distances[7].distance : null;
     }
 
     grouped.get(cellId).push({
