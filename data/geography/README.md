@@ -10,7 +10,7 @@ This directory contains the editable source data for the Europe Explorer geograp
 - `registry.schema.json` — JSON Schema for validating the registry structure.
 - `overrides.json` — retained legacy file; the global nearest-eight generator does not read or apply manual relationship overrides.
 
-Generated relationships are stored in `relations.json` for inspection and `relations-data.js` for runtime imports. Both are generated outputs; never edit them by hand.
+Generated relationships are stored canonically in `relations.json` for inspection and incremental generation. Runtime output is split into `relations/<destination-id>.json` shards; the Functions runtime loads only the shard needed by the requested page. `relations-data.js` remains a generated compatibility/test artifact and must not be imported by production renderers. All generated outputs must be produced by the generator; never edit them by hand.
 
 ## Current seed
 
@@ -73,8 +73,8 @@ The global nearest-eight implementation is now present in the repository:
 - The generator has one full-network mode. The former 250 km radius, pilot selector, preview mode, parent-child boosts, and manual include/exclude/pin ranking have been removed from execution.
 - `data/geography/relations.json` and `relations-data.js` are generated from the complete registry. The current network includes all registered active destination pages, including the Prague National Theatre.
 - `functions/[lang]/places/_middleware.js` injects the localized generated discovery section into destination pages that do not already render the shared West Bohemia discovery section. The National Theatre's former manually maintained cards have been replaced by this generated section.
-- `npm run geography:generate` recalculates the entire network and is reserved for explicit global rebuilds or non-additive registry changes.
-- `npm run geography:generate -- --add <destination-id>` incrementally adds one active destination. It reads registry and generated-relation metadata, does not open other destination source files, and updates the new page plus existing pages whose current top-eight may be displaced.
+- `npm run geography:generate` recalculates the entire network and writes the canonical JSON, legacy compatibility module, and one runtime shard per destination; it is reserved for explicit global rebuilds or non-additive registry changes.
+- `npm run geography:generate -- --add <destination-id>` incrementally adds one active destination. It reads registry and generated-relation metadata, does not open other destination source files, and updates the new page plus existing pages whose current top-eight may be displaced. It also refreshes only the corresponding changed runtime shards.
 - Incremental add is valid only when generated relations match the registry immediately before the new destination was added. If that baseline is missing or stale, use full generation.
 - The eight-link selection remains strict and global: no country restriction and no editorial or hierarchy weighting. Candidate discovery uses progressive spatial-grid annuli: each source page visits each grid cell at most once, retains discovered candidates, and calculates each source-to-destination Haversine distance once. Locale lists stop independently at eight; the source-page search stops when all of its locales are complete. A full-registry fallback preserves global correctness if a configured search radius is ever lower than the full geographic range. Only active records with implemented/published source files are eligible; locale matching is applied per source page.
 - A successful build validates source implementation, not production deployment or Google indexing. Keep `deployment_verified` and `indexing_status` truthful; do not infer them from generated relationships.
