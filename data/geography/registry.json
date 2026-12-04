@@ -1,5 +1,5 @@
 {
-  "registry_version": 35,
+  "registry_version": 36,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3209,6 +3209,47 @@
         "Rychnov nad Kneznou"
       ],
       "editorial_notes": "Barokní zámek Kolowratů budovaný od roku 1676; Santiniho úpravy a kostel Nejsvětější Trojice, renesanční zvonice se zvonem Kryštof odlitým roku 1602; rodiště Karla Poláčka a synagoga s jeho památníkem. Reprezentativní bod je u zámeckého areálu.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-pardubice",
+      "name": "Pardubice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/pardubice",
+      "source_file": "functions/[lang]/places/czechia/pardubice.js",
+      "coordinates": {
+        "lat": 50.0383643,
+        "lon": 15.7790772
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pardubice",
+        "de": "Pardubitz",
+        "en": "Pardubice",
+        "es": "Pardubice",
+        "fr": "Pardubice",
+        "it": "Pardubice",
+        "nl": "Pardubice"
+      },
+      "aliases": [
+        "Pardubitz"
+      ],
+      "editorial_notes": "Historické centrum utvářené Pernštejny od roku 1491; renesanční zámek přestavěný z vodního hradu s pozdně gotickým opevněním, raně renesančními interiéry a sgrafitovými fasádami. Dominantou města je Zelená brána s téměř šedesátimetrovou věží a reliéfem podle návrhu Mikoláše Alše. Reprezentativní bod je Pernštýnské náměstí.",
       "created_from": "new_city_landing_page"
     }
   ]
