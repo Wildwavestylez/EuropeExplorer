@@ -5,11 +5,11 @@ const SLUG = '/places/czechia/jaromer'
 const CENTER = { lat: '50.356', lon: '15.9213', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Kostel_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_%28Jarom%C4%9B%C5%99%29_-_pohled_z_l%C3%A1vky.jpg/1280px-Kostel_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_%28Jarom%C4%9B%C5%99%29_-_pohled_z_l%C3%A1vky.jpg",
-  "filePage": "https://commons.wikimedia.org/wiki/File:Kostel_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_%28Jarom%C4%9B%C5%99%29_-_pohled_z_l%C3%A1vky.jpg",
-  "author": "Petr1888",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  src: 'https://upload.wikimedia.org/wikipedia/commons/b/b2/Jarom%C4%9B%C5%99-n%C3%A1m%C4%9Bst%C3%AD.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Jarom%C4%9B%C5%99-n%C3%A1m%C4%9Bst%C3%AD.jpg',
+  author: 'Karelj',
+  license: 'Public domain',
+  licenseUrl: 'https://commons.wikimedia.org/wiki/Template:PD-self'
 }
 const COUNTRY = {
   cs: 'Česko', de: 'Tschechien', en: 'Czechia',
@@ -32,7 +32,7 @@ const COPY = {
     "storyTitle": "Od věnného města k pevnosti Josefov",
     "factLabel": "Věděli jste?",
     "fact": "Josefov a Terezín byly 18. listopadu 2026 společně předloženy na předběžný seznam UNESCO; nejde o zápis na Seznam světového dědictví.",
-    "imageAlt": "Gotický kostel sv. Mikuláše v Jaroměři viděný od řeky Labe",
+    "imageAlt": "Mariánský sloup Matyáše Bernarda Brauna na historickém náměstí v Jaroměři",
     "back": "Zpět na Europe Explorer",
     "story": "Jaroměř vyrostla na soutoku Labe, Úpy a Metuje. Nejstarší písemná zpráva pochází z roku 1126; roku 1298 je doložena jako město a od roku 1307 patřila mezi věnná města českých královen. Historické centrum připomíná gotický chrám sv. Mikuláše a náměstí s podloubím. Mariánský sloup z let 1723–1727 vytvořil Matyáš Bernard Braun. K mladším památkám patří Wenkeův dům, obchodní dům navržený Josefem Gočárem a otevřený roku 1911. Zcela jinou tvář má sousední Josefov. Císařská pevnost vznikala v letech 1780–1787 jako vojenské město s rozsáhlým podzemím. Od roku 1948 je součástí Jaroměře. Společně tu středověká městská tradice sousedí s barokním sochařstvím, moderní architekturou i monumentálním vojenským urbanismem."
   },
@@ -47,7 +47,7 @@ const COPY = {
     "storyTitle": "Von der Königinnenstadt zur Festung Josefov",
     "factLabel": "Schon gewusst?",
     "fact": "Josefov und Terezín wurden am 18. November 2026 gemeinsam für die UNESCO-Tentativliste vorgeschlagen – das ist noch keine Aufnahme in die Welterbeliste.",
-    "imageAlt": "Die gotische St.-Nikolaus-Kirche in Jaroměř, vom Ufer der Elbe aus gesehen",
+    "imageAlt": "Mariensäule von Matthias Bernard Braun auf dem historischen Marktplatz von Jaroměř",
     "back": "Zurück zu Europe Explorer",
     "story": "Jaroměř entstand am Zusammenfluss von Elbe, Úpa und Metuje. Die älteste schriftliche Erwähnung stammt aus dem Jahr 1126; 1298 ist der Ort als Stadt belegt, seit 1307 gehörte er zu den Leibgedingstädten der böhmischen Königinnen. Die Altstadt prägen die gotische St.-Nikolaus-Kirche und der Marktplatz mit Laubengängen. Die Mariensäule von 1723 bis 1727 schuf Matthias Bernard Braun. Ein jüngeres Wahrzeichen ist das Wenke-Haus, ein von Josef Gočár entworfenes Kaufhaus aus dem Jahr 1911. Das benachbarte Josefov entstand zwischen 1780 und 1787 als kaiserliche Festungsstadt mit weitläufigen unterirdischen Gängen. Seit 1948 gehört es zu Jaroměř. Gemeinsam erzählen beide Orte von mittelalterlicher Stadtgeschichte, barocker Bildhauerkunst, moderner Architektur und monumentaler Militärplanung."
   },
@@ -62,7 +62,7 @@ const COPY = {
     "storyTitle": "From a queen’s dowry town to the fortress of Josefov",
     "factLabel": "Did you know?",
     "fact": "Josefov and Terezín were jointly submitted to UNESCO’s Tentative List on 18 November 2026; this is not yet a World Heritage inscription.",
-    "imageAlt": "The Gothic Church of St Nicholas in Jaroměř, seen from the bank of the Elbe",
+    "imageAlt": "Marian Column by Matthias Bernard Braun in Jaroměř’s historic town square",
     "back": "Back to Europe Explorer",
     "story": "Jaroměř grew at the confluence of the Elbe, Úpa and Metuje rivers. Its earliest written record dates to 1126; it was documented as a town in 1298 and became a dowry town of the Queens of Bohemia in 1307. The historic centre is marked by the Gothic Church of St Nicholas and an arcaded square. The Marian Column, created by Matyáš Bernard Braun between 1723 and 1727, is a Baroque highlight. Another landmark is the Wenke House, a department store designed by Josef Gočár and opened in 1911. Nearby Josefov was built between 1780 and 1787 as an imperial fortress town with extensive underground passages. It became part of Jaroměř in 1948. Together, the two places bring medieval urban history, Baroque sculpture, modern architecture and monumental military planning into one destination."
   },
@@ -77,7 +77,7 @@ const COPY = {
     "storyTitle": "De ciudad de dote real a fortaleza de Josefov",
     "factLabel": "¿Sabías que…?",
     "fact": "Josefov y Terezín fueron presentadas conjuntamente a la Lista Indicativa de la UNESCO el 18 de noviembre de 2026; todavía no son Patrimonio Mundial inscrito.",
-    "imageAlt": "La iglesia gótica de San Nicolás en Jaroměř vista desde la orilla del Elba",
+    "imageAlt": "Columna mariana de Matyáš Bernard Braun en la plaza histórica de Jaroměř",
     "back": "Volver a Europe Explorer",
     "story": "Jaroměř nació en la confluencia de los ríos Elba, Úpa y Metuje. La primera referencia escrita data de 1126; en 1298 ya consta como ciudad y, desde 1307, formó parte de las ciudades de dote de las reinas de Bohemia. El centro histórico conserva la iglesia gótica de San Nicolás y una plaza porticada. La columna mariana, obra de Matyáš Bernard Braun realizada entre 1723 y 1727, es uno de sus hitos barrocos. Otro edificio singular es la Casa Wenke, unos grandes almacenes diseñados por Josef Gočár e inaugurados en 1911. La cercana Josefov se construyó entre 1780 y 1787 como fortaleza imperial con extensos pasadizos subterráneos. Desde 1948 forma parte de Jaroměř. Ambas localidades reúnen historia medieval, escultura barroca, arquitectura moderna y urbanismo militar monumental."
   },
@@ -92,7 +92,7 @@ const COPY = {
     "storyTitle": "De ville dotale des reines à la forteresse de Josefov",
     "factLabel": "Le saviez-vous ?",
     "fact": "Josefov et Terezín ont été proposées ensemble sur la liste indicative de l’UNESCO le 18 novembre 2026 ; elles ne sont pas encore inscrites au patrimoine mondial.",
-    "imageAlt": "L’église gothique Saint-Nicolas de Jaroměř vue depuis la rive de l’Elbe",
+    "imageAlt": "Colonne mariale de Matyáš Bernard Braun sur la place historique de Jaroměř",
     "back": "Retour à Europe Explorer",
     "story": "Jaroměř s’est développée au confluent de l’Elbe, de l’Úpa et de la Metuje. Sa première mention écrite date de 1126 ; elle est attestée comme ville en 1298 et devient, dès 1307, une ville dotale des reines de Bohême. Le centre conserve l’église gothique Saint-Nicolas et une place bordée d’arcades. La colonne mariale, réalisée par Matyáš Bernard Braun entre 1723 et 1727, témoigne du baroque. Autre édifice remarquable : la maison Wenke, grand magasin conçu par Josef Gočár et inauguré en 1911. La forteresse voisine de Josefov fut construite entre 1780 et 1787 comme place forte impériale dotée d’un vaste réseau souterrain. Depuis 1948, Josefov fait partie de Jaroměř. Les deux lieux réunissent héritage médiéval, sculpture baroque, architecture moderne et urbanisme militaire monumental."
   },
@@ -107,7 +107,7 @@ const COPY = {
     "storyTitle": "Da città dotale delle regine alla fortezza di Josefov",
     "factLabel": "Lo sapevi?",
     "fact": "Josefov e Terezín sono state presentate insieme alla Lista propositiva UNESCO il 18 novembre 2026; non sono ancora iscritte nella Lista del Patrimonio Mondiale.",
-    "imageAlt": "La chiesa gotica di San Nicola a Jaroměř vista dalla riva dell’Elba",
+    "imageAlt": "Colonna mariana di Matyáš Bernard Braun nella piazza storica di Jaroměř",
     "back": "Torna a Europe Explorer",
     "story": "Jaroměř si sviluppò alla confluenza dei fiumi Elba, Úpa e Metuje. La prima testimonianza scritta risale al 1126; nel 1298 è documentata come città e dal 1307 figura tra le città dotali delle regine di Boemia. Il centro storico conserva la chiesa gotica di San Nicola. La colonna mariana, realizzata da Matyáš Bernard Braun tra il 1723 e il 1727, è un importante monumento barocco. Un edificio di tutt’altro stile è la Casa Wenke, un grande magazzino progettato da Josef Gočár e inaugurato nel 1911. La vicina fortezza di Josefov fu costruita tra il 1780 e il 1787 come roccaforte imperiale con un vasto sistema di passaggi sotterranei. Dal 1948 Josefov fa parte di Jaroměř. Insieme, i due luoghi raccontano storia medievale, scultura barocca, architettura moderna e urbanistica militare."
   },
@@ -122,7 +122,7 @@ const COPY = {
     "storyTitle": "Van bruidsstad van koninginnen tot de vesting Josefov",
     "factLabel": "Wist je dat?",
     "fact": "Josefov en Terezín zijn op 18 november 2026 gezamenlijk voorgedragen voor de voorlopige UNESCO-lijst; ze zijn nog niet ingeschreven als Werelderfgoed.",
-    "imageAlt": "De gotische Sint-Nicolaaskerk in Jaroměř, gezien vanaf de oever van de Elbe",
+    "imageAlt": "Mariakolom van Matyáš Bernard Braun op het historische plein van Jaroměř",
     "back": "Terug naar Europe Explorer",
     "story": "Jaroměř ontstond bij de samenvloeiing van de Elbe, Úpa en Metuje. De oudste schriftelijke vermelding dateert uit 1126; in 1298 wordt de plaats als stad genoemd en vanaf 1307 behoorde zij tot de bruidssteden van de Boheemse koninginnen. Het historische centrum heeft de gotische Sint-Nicolaaskerk. De Mariakolom, gemaakt door Matyáš Bernard Braun tussen 1723 en 1727, is een belangrijk barok monument. Het Wenkehuis, ontworpen door Josef Gočár, opende in 1911. De naburige vesting Josefov werd tussen 1780 en 1787 gebouwd als keizerlijke vestingstad met een uitgebreid ondergronds gangenstelsel. Sinds 1948 maakt Josefov deel uit van Jaroměř. Samen brengen beide plaatsen middeleeuwse stadsgeschiedenis, barokke beeldhouwkunst, moderne architectuur en monumentale militaire stedenbouw bijeen."
   }
@@ -183,7 +183,7 @@ export async function onRequestGet({params}){
 </style></head>
 <body><div class="shell"><header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
 <main><section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${esc(COUNTRY[lang])}</a><span aria-hidden="true">›</span><a href="/${lang}/places/czechia/east-bohemia">${esc(REGION[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">Jaroměř</span></nav><div class="hero-grid"><div class="copy"><div class="kicker">${esc(t.kicker)}</div><h1>Jaroměř</h1><p class="lead">${esc(t.lead)}</p><p class="map-support">${esc(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${esc(t.cta)} <span aria-hidden="true">↗</span></a></div>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="853" alt="${esc(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/User:Petr1888" target="_blank" rel="noopener noreferrer">${PHOTO.author}</a> · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></section>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="800" height="600" alt="${esc(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/User:Karelj" target="_blank" rel="noopener noreferrer">${PHOTO.author}</a> · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${esc(t.storyTitle)}</h2><p>${esc(t.story)}</p><div class="fact"><strong>${esc(t.factLabel)}</strong> ${esc(t.fact)}</div></article></section>${relatedHtml(lang)}</main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia">${esc(t.back)} ↗</a></footer></div></body></html>`
   return new Response(html,{headers:{'content-type':'text/html; charset=utf-8','cache-control':'public, max-age=300, s-maxage=1800','x-content-type-options':'nosniff'}})
