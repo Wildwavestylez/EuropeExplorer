@@ -1,3 +1,4 @@
+// Test-only compatibility oracle. Keep the legacy global algorithm out of production generation.
 import {haversineKm} from "../../../scripts/geography/distance.mjs";
 import {validateRegistry} from "../../../scripts/geography/validate-registry.mjs";
 export {haversineKm, validateRegistry};
