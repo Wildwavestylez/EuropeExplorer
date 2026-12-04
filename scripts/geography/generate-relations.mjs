@@ -21,7 +21,7 @@ const writeRelationShards = (output, previousOutput = null) => {
   // Remove only generated shard files that are no longer present in canonical output.
   const activeFiles = new Set(ids.map(id => id + ".json"));
   for (const filename of fs.readdirSync(directory)) {
-    if (/^[a-z0-9-]+\\.json$/.test(filename) && !activeFiles.has(filename)) {
+    if (/^[a-z0-9-]+\.json$/.test(filename) && !activeFiles.has(filename)) {
       fs.unlinkSync(path.join(directory, filename));
     }
   }
@@ -47,7 +47,7 @@ const writeRelationLoader = output => {
     "}",
     ""
   ];
-  fs.writeFileSync(path.join(ROOT, "functions/_lib/relations-loader.js"), lines.join("\\n"));
+  fs.writeFileSync(path.join(ROOT, "functions/_lib/relations-loader.js"), lines.join("\n"));
 };
 
 export function haversineKm(a, b) {
