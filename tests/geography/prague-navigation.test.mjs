@@ -19,10 +19,10 @@ test('Prague destination breadcrumb is localized and matches its structured data
   }
 })
 
-test('Prague Castle renders exactly the generated eight nearest destinations in all locales', () => {
+test('Prague Castle renders exactly the generated eight nearest destinations in all locales', async () => {
   for (const locale of locales) {
     const generated = relationsData.relations?.[currentId]?.[locale] ?? []
-    const html = pragueRelated(locale, currentId)
+    const html = await pragueRelated(locale, currentId)
     assert.equal(generated.length, 8)
     assert.equal((html.match(/class="related-card"/g) || []).length, 8)
     for (const item of generated) {
@@ -42,7 +42,7 @@ test('Prague Castle page uses the shared Prague navigation helpers', () => {
 })
 
 
-test('Wenceslas Square page uses shared Prague navigation and generated nearest destinations', () => {
+test('Wenceslas Square page uses shared Prague navigation and generated nearest destinations', async () => {
   const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/prague/wenceslas-square.js', import.meta.url), 'utf8')
   assert.match(source, /pragueBreadcrumb\(lang, 'cz-prague-wenceslas-square'\)/)
   assert.match(source, /pragueBreadcrumbSchema\(lang, 'cz-prague-wenceslas-square'\)/)
@@ -51,7 +51,7 @@ test('Wenceslas Square page uses shared Prague navigation and generated nearest 
     assert.match(pragueBreadcrumb(locale, 'cz-prague-wenceslas-square'), /Václavské náměstí|Wenceslas Square|Wenzelsplatz|Plaza de Wenceslao|Place Venceslas|Piazza San Venceslao|Wenceslausplein/)
     assert.match(pragueBreadcrumbSchema(locale, 'cz-prague-wenceslas-square'), /wenceslas-square/)
     const generated = relationsData.relations?.['cz-prague-wenceslas-square']?.[locale] ?? []
-    const html = pragueRelated(locale, 'cz-prague-wenceslas-square')
+    const html = await pragueRelated(locale, 'cz-prague-wenceslas-square')
     assert.equal(generated.length, 8)
     assert.equal((html.match(/class="related-card"/g) || []).length, 8)
     assert.ok(html.includes('/places/czechia/prague/old-town-square'))
@@ -59,7 +59,7 @@ test('Wenceslas Square page uses shared Prague navigation and generated nearest 
 })
 
 
-test('Charles Bridge page uses shared Prague navigation and generated nearest destinations', () => {
+test('Charles Bridge page uses shared Prague navigation and generated nearest destinations', async () => {
   const source = fs.readFileSync(new URL('../../functions/[lang]/places/czechia/prague/charles-bridge.js', import.meta.url), 'utf8')
   assert.match(source, /pragueBreadcrumb\(lang,ID\)/)
   assert.match(source, /pragueBreadcrumbSchema\(lang,ID\)/)
@@ -70,7 +70,7 @@ test('Charles Bridge page uses shared Prague navigation and generated nearest de
     assert.ok(breadcrumb.includes('Karlův most') || breadcrumb.includes('Karlsbrücke') || breadcrumb.includes('Charles Bridge') || breadcrumb.includes('Puente de Carlos') || breadcrumb.includes('Pont Charles') || breadcrumb.includes('Ponte Carlo') || breadcrumb.includes('Karelsbrug'))
     assert.match(schema, /charles-bridge/)
     const generated = relationsData.relations?.['cz-prague-charles-bridge']?.[locale] ?? []
-    const html = pragueRelated(locale, 'cz-prague-charles-bridge')
+    const html = await pragueRelated(locale, 'cz-prague-charles-bridge')
     assert.equal(generated.length, 8)
     assert.equal((html.match(/class="related-card"/g) || []).length, 8)
   }
