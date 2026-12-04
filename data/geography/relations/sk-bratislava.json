@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-bratislava",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 123
+      },
+      {
+        "id": "sk-bojnice-prievidza",
+        "name": "Bojnice a Prievidza",
+        "route": "/places/slovakia/bojnice-prievidza",
+        "country_code": "SK",
+        "type": "destination_cluster",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 149
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 161
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 164
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 169
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 191
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 123
+      },
+      {
+        "id": "sk-bojnice-prievidza",
+        "name": "Bojnice a Prievidza",
+        "route": "/places/slovakia/bojnice-prievidza",
+        "country_code": "SK",
+        "type": "destination_cluster",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Trebitsch",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 149
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 161
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 164
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 169
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 191
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 123
+      },
+      {
+        "id": "sk-bojnice-prievidza",
+        "name": "Bojnice a Prievidza",
+        "route": "/places/slovakia/bojnice-prievidza",
+        "country_code": "SK",
+        "type": "destination_cluster",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 149
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 161
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 164
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 169
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 191
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 123
+      },
+      {
+        "id": "sk-bojnice-prievidza",
+        "name": "Bojnice a Prievidza",
+        "route": "/places/slovakia/bojnice-prievidza",
+        "country_code": "SK",
+        "type": "destination_cluster",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 149
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 161
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 164
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 169
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 191
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 123
+      },
+      {
+        "id": "sk-bojnice-prievidza",
+        "name": "Bojnice a Prievidza",
+        "route": "/places/slovakia/bojnice-prievidza",
+        "country_code": "SK",
+        "type": "destination_cluster",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 149
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 161
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 164
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 169
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 191
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 123
+      },
+      {
+        "id": "sk-bojnice-prievidza",
+        "name": "Bojnice a Prievidza",
+        "route": "/places/slovakia/bojnice-prievidza",
+        "country_code": "SK",
+        "type": "destination_cluster",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 149
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 161
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 164
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 169
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 191
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 123
+      },
+      {
+        "id": "sk-bojnice-prievidza",
+        "name": "Bojnice a Prievidza",
+        "route": "/places/slovakia/bojnice-prievidza",
+        "country_code": "SK",
+        "type": "destination_cluster",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 149
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 161
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 164
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 169
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 191
+      }
+    ]
+  }
+}
