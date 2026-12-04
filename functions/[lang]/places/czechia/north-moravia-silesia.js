@@ -22,7 +22,7 @@ const LANGS = {
     areasHeading: 'Šest podob jednoho regionu',
     areasIntro: 'Turistická oblast se skládá z několika výrazně odlišných krajin. Každá nabízí jiný důvod vyrazit na cestu.',
     placesHeading: "Místa, která stojí za objevování",
-    placesIntro: "Vybraná města a výletní místa severní Moravy a Slezska. Ostrava už má vlastní průvodce; další destinace budeme postupně doplňovat.",
+    placesIntro: "Prohlédněte si města severní Moravy a Slezska, která už mají vlastní průvodce Europe Exploreru.",
     featuredHeading: 'Začněte v Ostravě',
     featuredText: 'Ostrava je přirozeným vstupním bodem do regionu. Její industriální dědictví, hornická minulost a současná kulturní místa představují jednu z nejvýraznějších tváří severovýchodu Česka.',
     featuredLink: 'Otevřít průvodce Ostravou',
@@ -51,7 +51,7 @@ const LANGS = {
     areasHeading: 'Sechs Gesichter einer Region',
     areasIntro: 'Die touristische Region vereint sehr unterschiedliche Landschaften. Jede davon bietet einen eigenen Grund für einen Ausflug.',
     placesHeading: "Orte, die es zu entdecken lohnt",
-    placesIntro: "Eine Auswahl sehenswerter Städte und Ausflugsziele in Nordmähren und Schlesien. Für Ostrava gibt es bereits einen eigenen Reiseführer; weitere Ziele folgen nach und nach.",
+    placesIntro: "Entdecken Sie die Städte Nordmährens und Schlesiens, für die bereits eigene Europe-Explorer-Reiseführer verfügbar sind.",
     featuredHeading: 'Beginnen Sie in Ostrava',
     featuredText: 'Ostrava ist ein natürlicher Ausgangspunkt für die Region. Das industrielle Erbe, die Bergbaugeschichte und die heutigen Kulturorte zeigen eine besonders prägnante Seite des tschechischen Nordostens.',
     featuredLink: 'Ostrava-Reiseführer öffnen',
@@ -80,7 +80,7 @@ const LANGS = {
     areasHeading: 'Six sides of one region',
     areasIntro: 'The tourism region brings together very different landscapes. Each offers its own reason to explore.',
     placesHeading: "Places worth discovering",
-    placesIntro: "A selection of towns and places to explore across North Moravia and Silesia. Ostrava already has its own guide; more destination guides will be added over time.",
+    placesIntro: "Explore the towns of North Moravia and Silesia that already have their own Europe Explorer guides.",
     featuredHeading: 'Start in Ostrava',
     featuredText: 'Ostrava is a natural gateway to the region. Its industrial heritage, mining history and contemporary cultural spaces reveal one of the most distinctive faces of Czechia’s northeast.',
     featuredLink: 'Open the Ostrava guide',
@@ -109,7 +109,7 @@ const LANGS = {
     areasHeading: 'Seis paisajes de una misma región',
     areasIntro: 'La región turística reúne paisajes muy distintos. Cada uno ofrece una razón diferente para descubrirla.',
     placesHeading: "Lugares que merece la pena descubrir",
-    placesIntro: "Una selección de ciudades y lugares para visitar en Moravia del Norte y Silesia. Ostrava ya cuenta con su propia guía; iremos incorporando más destinos.",
+    placesIntro: "Descubre las ciudades de Moravia del Norte y Silesia que ya cuentan con su propia guía de Europe Explorer.",
     featuredHeading: 'Empieza por Ostrava',
     featuredText: 'Ostrava es una puerta de entrada natural a la región. Su patrimonio industrial, la historia minera y sus espacios culturales actuales muestran una de las caras más singulares del noreste checo.',
     featuredLink: 'Abrir la guía de Ostrava',
@@ -138,7 +138,7 @@ const LANGS = {
     areasHeading: 'Six visages d’une même région',
     areasIntro: 'La région touristique rassemble des paysages très différents. Chacun offre une raison particulière de partir à sa découverte.',
     placesHeading: "Des lieux à découvrir",
-    placesIntro: "Une sélection de villes et de lieux à explorer en Moravie du Nord et en Silésie. Ostrava possède déjà son propre guide ; d’autres destinations seront ajoutées progressivement.",
+    placesIntro: "Découvrez les villes de Moravie du Nord et de Silésie qui disposent déjà de leur propre guide Europe Explorer.",
     featuredHeading: 'Commencez par Ostrava',
     featuredText: 'Ostrava est une porte d’entrée naturelle vers la région. Son patrimoine industriel, son histoire minière et ses lieux culturels actuels révèlent l’un des visages les plus singuliers du nord-est tchèque.',
     featuredLink: 'Ouvrir le guide d’Ostrava',
@@ -167,7 +167,7 @@ const LANGS = {
     areasHeading: 'Sei volti di un’unica regione',
     areasIntro: 'La regione turistica riunisce paesaggi molto diversi. Ognuno offre un motivo speciale per partire alla scoperta.',
     placesHeading: "Luoghi da scoprire",
-    placesIntro: "Una selezione di città e luoghi da visitare nella Moravia settentrionale e in Slesia. Ostrava ha già una guida dedicata; altre destinazioni saranno aggiunte gradualmente.",
+    placesIntro: "Scopri le città della Moravia settentrionale e della Slesia che hanno già una guida Europe Explorer dedicata.",
     featuredHeading: 'Inizia da Ostrava',
     featuredText: 'Ostrava è un punto di partenza naturale per la regione. Il patrimonio industriale, la storia mineraria e gli spazi culturali contemporanei mostrano uno dei volti più caratteristici del nord-est ceco.',
     featuredLink: 'Apri la guida di Ostrava',
@@ -196,7 +196,7 @@ const LANGS = {
     areasHeading: 'Zes gezichten van één regio',
     areasIntro: 'De toeristische regio omvat uiteenlopende landschappen. Elk gebied heeft een eigen reden om eropuit te trekken.',
     placesHeading: "Plekken om te ontdekken",
-    placesIntro: "Een selectie van steden en uitstapjes in Noord-Moravië en Silezië. Ostrava heeft al een eigen gids; andere bestemmingen worden geleidelijk toegevoegd.",
+    placesIntro: "Ontdek de steden in Noord-Moravië en Silezië waarvoor al een eigen Europe Explorer-gids beschikbaar is.",
     featuredHeading: 'Begin in Ostrava',
     featuredText: 'Ostrava is een natuurlijk vertrekpunt voor de regio. Het industriële erfgoed, de mijnbouwgeschiedenis en hedendaagse culturele plekken tonen een van de meest herkenbare kanten van het Tsjechische noordoosten.',
     featuredLink: 'Open de gids over Ostrava',
@@ -214,28 +214,18 @@ const LANGS = {
 }
 
 const PLACES = [
-  ['Ostrava', '/places/czechia/ostrava'],
+  ['Bruntál', '/places/czechia/bruntal'],
+  ['Bohumín', '/places/czechia/bohumin'],
+  ['Český Těšín', '/places/czechia/cesky-tesin'],
+  ['Frýdek-Místek', '/places/czechia/frydek-mistek'],
+  ['Havířov', '/places/czechia/havirov'],
+  ['Karviná', '/places/czechia/karvina'],
+  ['Kopřivnice', '/places/czechia/koprivnice'],
+  ['Krnov', '/places/czechia/krnov'],
+  ['Nový Jičín', '/places/czechia/novy-jicin'],
   ['Opava', '/places/czechia/opava'],
-  ['Frýdek-Místek', null],
-  ['Havířov', null],
-  ['Karviná', null],
-  ['Bohumín', null],
-  ['Třinec', null],
-  ['Český Těšín', null],
-  ['Nový Jičín', null],
-  ['Kopřivnice', null],
-  ['Frenštát pod Radhoštěm', null],
-  ['Frýdlant nad Ostravicí', null],
-  ['Bílovec', null],
-  ['Orlová', null],
-  ['Příbor', null],
-  ['Jablunkov', null],
-  ['Štramberk', null],
-  ['Fulnek', null],
-  ['Odry', null],
-  ['Hukvaldy', null],
-  ['Ostravice', null],
-  ['Čeladná', null]
+  ['Ostrava', '/places/czechia/ostrava'],
+  ['Třinec', '/places/czechia/trinec']
 ]
 
 function escapeHtml(value = '') {
@@ -271,9 +261,8 @@ export async function onRequestGet({ params }) {
     breadcrumb
   ]
   const areaCards = t.areas.map(area => '<article class="area-card"><h3>' + escapeHtml(area[0]) + '</h3><p>' + escapeHtml(area[1]) + '</p></article>').join('')
-  const placeCards = PLACES.map(([name, route]) => route
-    ? '<a class="place-card" href="/' + lang + route + '"><span class="place-name">' + escapeHtml(name) + '</span><span class="place-arrow" aria-hidden="true">↗</span></a>'
-    : '<div class="place-card" aria-disabled="true"><span class="place-name">' + escapeHtml(name) + '</span></div>'
+  const placeCards = PLACES.map(([name, route]) =>
+    '<a class="place-card" href="/' + lang + route + '" aria-label="' + escapeHtml(name) + ' – ' + escapeHtml(t.name) + '"><span class="place-name">' + escapeHtml(name) + '</span><span class="place-arrow" aria-hidden="true">↗</span></a>'
   ).join('')
   const html = `<!doctype html>
 <html lang="${lang}">
