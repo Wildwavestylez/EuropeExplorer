@@ -80,16 +80,24 @@ Acceptance criteria:
 - The pilot reports the number of cell shards and destination records read; it must not load all destination records.
 - Existing runtime page output remains unchanged until the pilot is proven.
 
-## Migration gates
+## Migration gates and verified status
 
-Do not remove or stop generating `relations-data.js` or `relations.json` until:
+The following parts of the migration are implemented and verified on `main`:
 
-1. the spatial-shard pilot passes all oracle comparisons;
-2. incremental-add tests prove that only affected cell/index/relation shards change;
-3. all tests that currently import monolithic data have been migrated to shard fixtures or compact summary assertions;
-4. the production loader and Cloudflare Pages build pass;
-5. a repository-wide search confirms that normal city creation and runtime have no monolith dependency.
+1. The full spatial-shard generator matches the independent legacy global oracle across the current real registry and supported locales.
+2. Incremental-add tests verify that only the new destination and potentially displaced source shards/index cells are written; rollback behavior is covered.
+3. Runtime, geography scripts, and geography tests are checked for imports of the legacy relation monoliths. The production renderer reads per-destination shards through `functions/_lib/relations-loader.js`.
+4. A dedicated Node runtime smoke test exercises every eligible relation shard, every supported locale, the discovery HTML renderer, and the destination Pages middleware. The Vite production build is also run in CI.
+5. The normal full generator and incremental-add path leave `relations.json` and `relations-data.js` untouched. The explicitly named `geography:generate:legacy` command remains temporarily available as a comparison oracle only.
 
-## Current limitations
+The Node smoke test validates the Pages Functions modules and their shard imports under Node's runtime. It does **not** claim that a live Cloudflare Pages deployment or the Cloudflare production runtime has been verified. That remains a separate deployment-level check.
 
-This document records the target contract only. The current generator still reads the complete registry, the current `--add` still reads and rewrites `relations.json`, and the generator still writes `relations-data.js`. No runtime or generator behavior changes until the pilot code and its tests are implemented.
+### Cross-border data status
+
+The current registry contains no Polish destination records. Therefore there is not yet a real Czech–Polish neighbour pair to verify, and no Polish record should be fabricated for this migration. When the first Polish destination is created under the new destination-production rules, rebuild or incrementally update the indexes as appropriate and add a real-data parity check for its nearest-neighbour lists against Czech destinations. The synthetic cross-country tests verify that country borders do not constrain the algorithm; they are not a substitute for that future real-data check.
+
+The absence of Polish records is a data-coverage milestone, not a defect in the spatial search implementation. Do not mark the real Poland verification complete until Polish destinations actually exist.
+
+### Legacy artifact retirement
+
+Do not delete the frozen `relations.json` and `relations-data.js` artifacts yet. First move the legacy oracle implementation into an explicitly test-only location or otherwise remove the need for the legacy CLI, verify all tests and generated outputs, and confirm the repository has no remaining runtime or operational consumer. The five known editorial/SEO failures in the complete geography suite are tracked separately; they must remain visible and must not be hidden by the migration checks.
