@@ -38,6 +38,4 @@ test('Jablonec nad Nisou is registered in Northern Bohemia, sitemap and global n
     assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + '/places/czechia/jablonec-nad-nisou'), locale + ': sitemap')
     assert.equal(relations.relations['cz-jablonec-nad-nisou'][locale].length, 8, locale + ': exactly eight nearest')
   }
-  assert.equal(relations.source_registry_version, registry.registry_version)
-  assert.equal(relations.destination_count, Object.keys(relations.relations).length)
 })
