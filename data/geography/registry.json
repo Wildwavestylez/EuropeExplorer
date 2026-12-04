@@ -1,5 +1,5 @@
 {
-  "registry_version": 51,
+  "registry_version": 52,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3710,6 +3710,48 @@
         "Zdar nad Sazavou"
       ],
       "editorial_notes": "Historické okresní město na řece Sázavě v Českomoravské vrchovině. Reprezentativní bod je na náměstí Republiky. Osada vznikla ve 13. století v souvislosti s cisterciáckou komunitou založenou roku 1252; první písemná zmínka o městečku pochází z roku 1293 a městská práva získalo roku 1607. Hlavní městské cíle: Stará radnice s devítizvonkovou zvonkohrou a kašnou, kostel sv. Prokopa, středověká tvrz s Regionálním muzeem, Moučkův dům, Havlíčkovo náměstí a park Farská humna. Záznam je zaměřen na samotné město a jeho historické centrum."
+    },
+    {
+      "id": "cz-zelena-hora",
+      "name": "Zelená hora",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zelena-hora",
+      "source_file": "functions/[lang]/places/czechia/zelena-hora.js",
+      "coordinates": {
+        "lat": 49.5802,
+        "lon": 15.942058
+      },
+      "parent_id": "cz-zdar-nad-sazavou",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zelená hora",
+        "de": "Grünberg",
+        "en": "Zelená hora",
+        "es": "Zelená hora",
+        "fr": "Zelená hora",
+        "it": "Zelená hora",
+        "nl": "Zelená hora"
+      },
+      "aliases": [
+        "Poutní kostel sv. Jana Nepomuckého",
+        "Pilgrimage Church of St John of Nepomuk",
+        "Grüneberg"
+      ],
+      "editorial_notes": "Samostatná kulturní a poutní památka UNESCO, nikoli součást stránky města Žďár nad Sázavou. Reprezentativní bod je u poutního kostela sv. Jana Nepomuckého na kopci Zelená hora (49.5802, 15.942058). Kostel postavil Jan Blažej Santini-Aichel v letech 1719–1727 z iniciativy opata Václava Vejmluvy. Pěticípý půdorys, kruhový ambit s pěti branami a pěti kaplemi odkazují k symbolice pěti hvězd sv. Jana Nepomuckého. Zapsán na Seznam světového dědictví UNESCO roku 1994; areál si zachovává duchovní funkci a je přístupný s průvodcem. Fotografie Karel od Žďáru, CC BY-SA 4.0."
     }
   ]
 }
