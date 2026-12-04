@@ -1,0 +1,36 @@
+{
+  "cell_id": "139-197",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 17,
+    "maxLon": 18
+  },
+  "destinations": [
+    {
+      "id": "cz-opava",
+      "name": "Opava",
+      "route": "/places/czechia/opava",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.93886,
+        "lon": 17.90264
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Troppau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

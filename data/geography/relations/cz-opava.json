@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-opava",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 100
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 114
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 119
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 125
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 125
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 100
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Böhmisch Trübau",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Wildenschwert",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Leitomischl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 114
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Reichenau an der Knieschna",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 119
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 125
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 125
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 100
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 114
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 119
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 125
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 125
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 100
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 114
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 119
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 125
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 125
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 100
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 114
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 119
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 125
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 125
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 100
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 114
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 119
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 125
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 125
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 100
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 104
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 108
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 114
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 119
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 125
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 125
+      }
+    ]
+  }
+}

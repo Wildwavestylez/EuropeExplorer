@@ -1,5 +1,5 @@
 {
-  "registry_version": 52,
+  "registry_version": 53,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -1462,6 +1462,41 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-opava",
+      "name": "Opava",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/opava",
+      "source_file": "functions/[lang]/places/czechia/opava.js",
+      "coordinates": {
+        "lat": 49.93886,
+        "lon": 17.90264
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Troppau"
+      },
+      "aliases": [
+        "Troppau"
+      ],
+      "editorial_notes": "Historické centrum českého Slezska; reprezentativní souřadnice u radnice Hláska na Horním náměstí.",
+      "created_from": "city_landing_page_2026"
     },
     {
       "id": "cz-pisek",

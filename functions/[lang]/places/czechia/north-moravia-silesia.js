@@ -215,6 +215,7 @@ const LANGS = {
 
 const PLACES = [
   ['Ostrava', '/places/czechia/ostrava'],
+  ['Opava', '/places/czechia/opava'],
   ['Frýdek-Místek', null],
   ['Havířov', null],
   ['Karviná', null],

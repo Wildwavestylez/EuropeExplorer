@@ -45,6 +45,7 @@ const loaders = {
   "cz-nachod": () => import("../../data/geography/relations/cz-nachod.json", { assert: { type: "json" } }),
   "cz-nove-mesto-na-morave": () => import("../../data/geography/relations/cz-nove-mesto-na-morave.json", { assert: { type: "json" } }),
   "cz-nymburk": () => import("../../data/geography/relations/cz-nymburk.json", { assert: { type: "json" } }),
+  "cz-opava": () => import("../../data/geography/relations/cz-opava.json", { assert: { type: "json" } }),
   "cz-ostrava": () => import("../../data/geography/relations/cz-ostrava.json", { assert: { type: "json" } }),
   "cz-pardubice": () => import("../../data/geography/relations/cz-pardubice.json", { assert: { type: "json" } }),
   "cz-pelhrimov": () => import("../../data/geography/relations/cz-pelhrimov.json", { assert: { type: "json" } }),
