@@ -37,7 +37,7 @@ export async function buildRelationsFromSpatialShards({
   let manifestDestinationCount = 0;
   for (const cell of manifest.cells) {
     if (
-      !/^d{1,3}-d{1,3}$/.test(cell?.id || "")
+      !/^\d{1,3}-\d{1,3}$/.test(cell?.id || "")
       || cellIds.has(cell.id)
       || cell.file !== "data/geography/spatial/cells/" + cell.id + ".json"
       || !Number.isSafeInteger(cell.destination_count)
