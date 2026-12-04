@@ -1,5 +1,5 @@
 {
-  "registry_version": 55,
+  "registry_version": 56,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -1023,6 +1023,48 @@
       ],
       "editorial_notes": "Slezské město na soutoku Opavy a Opavice, poprvé písemně doložené roku 1240; městská privilegia potvrdila královna Kunhuta roku 1279. Výraznou krajinnou dominantou je Cvilín s barokním poutním kostelem Panny Marie Sedmibolestné z let 1722–1727 a kamenným schodištěm o 222 stupních. V centru stojí synagoga z let 1871–1872 a radnice postavená v letech 1901–1903. Reprezentativní bod je u radnice na Hlavním náměstí. Historický profil města je propojen s dominantou Cvilína a památkami v centru.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-bohumin",
+      "name": "Bohumín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/bohumin",
+      "source_file": "functions/[lang]/places/czechia/bohumin.js",
+      "coordinates": {
+        "lat": 49.903203,
+        "lon": 18.357958
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bohumín",
+        "de": "Oderberg",
+        "en": "Bohumín",
+        "es": "Bohumín",
+        "fr": "Bohumín",
+        "it": "Bohumín",
+        "nl": "Bohumín"
+      },
+      "aliases": [
+        "Oderberg",
+        "Bogun",
+        "Bogumin"
+      ],
+      "editorial_notes": "Pohraniční slezské město na soutoku Odry a Olše, jehož novodobý růst zásadně ovlivnil železniční uzel otevřený roku 1847. Charakteristickým technickým dědictvím je 170 metrů dlouhá ocelová pěší lávka nad kolejištěm; okolní říční krajinu chrání přírodní památka Hraniční meandry Odry."
     },
     {
       "id": "cz-kutna-hora",
