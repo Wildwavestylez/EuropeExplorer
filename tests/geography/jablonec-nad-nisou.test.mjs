@@ -6,8 +6,7 @@ import { SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
-const relations = JSON.parse(readFileSync(new URL('../../data/geography/relations.json', import.meta.url), 'utf8'))
-const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
+import relations from './relation-shard-fixture.mjs';const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 
 test('Jablonec nad Nisou renders the credited town hall photograph and localized story in all seven locales', async () => {
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
