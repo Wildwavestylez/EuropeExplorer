@@ -18,6 +18,7 @@ const loaders = {
   "cz-dvur-kralove-nad-labem": () => import("../../data/geography/relations/cz-dvur-kralove-nad-labem.json", { assert: { type: "json" } }),
   "cz-frantiskovy-lazne": () => import("../../data/geography/relations/cz-frantiskovy-lazne.json", { assert: { type: "json" } }),
   "cz-frydlant": () => import("../../data/geography/relations/cz-frydlant.json", { assert: { type: "json" } }),
+  "cz-havirov": () => import("../../data/geography/relations/cz-havirov.json", { assert: { type: "json" } }),
   "cz-havlickuv-brod": () => import("../../data/geography/relations/cz-havlickuv-brod.json", { assert: { type: "json" } }),
   "cz-hluboka-nad-vltavou": () => import("../../data/geography/relations/cz-hluboka-nad-vltavou.json", { assert: { type: "json" } }),
   "cz-holasovice": () => import("../../data/geography/relations/cz-holasovice.json", { assert: { type: "json" } }),

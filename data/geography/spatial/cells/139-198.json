@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-havirov",
+      "name": "Havířov",
+      "route": "/places/czechia/havirov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.78,
+        "lon": 18.430064
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Havířov",
+        "de": "Havířov",
+        "en": "Havířov",
+        "es": "Havířov",
+        "fr": "Havířov",
+        "it": "Havířov",
+        "nl": "Havířov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-karvina",
       "name": "Karviná",
       "route": "/places/czechia/karvina",
