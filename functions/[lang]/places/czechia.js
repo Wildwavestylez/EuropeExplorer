@@ -14,7 +14,7 @@ const LANGS = {
     support: 'Mapa Europe Exploreru vám pomůže pokračovat od známých měst k menším sídlům, památkám i přírodním zajímavostem napříč Českem.',
     cta: 'Prozkoumat Česko na mapě',
     regionHeading: 'Regionální průvodci',
-    regionIntro: 'Vyberte si oblast Čech a pokračujte k jejím městům, památkám i přírodním zajímavostem. Další regionální průvodce budeme doplňovat postupně.',
+    regionIntro: 'Vyberte si oblast Česka a pokračujte k jejím městům, památkám i přírodním zajímavostem. Další regionální průvodce budeme doplňovat postupně.',
     regionName: 'Západní Čechy',
     regionDescription: '',
     southRegionName: 'Jižní Čechy',
@@ -24,6 +24,9 @@ const LANGS = {
     north: 'Severní Čechy',
     east: 'Východní Čechy',
     vysocina: 'Vysočina',
+    southMoravia: 'Jižní Morava',
+    centralMoravia: 'Střední Morava',
+    northMoraviaSilesia: 'Severní Morava a Slezsko',
     soon: 'Průvodce připravujeme',
     back: 'Zpět na Europe Explorer', tag: 'PRŮVODCE ČESKEM'
   },
@@ -37,7 +40,7 @@ const LANGS = {
     support: 'Die Europe-Explorer-Karte führt Sie von bekannten Städten zu kleineren Orten, Kulturdenkmälern und Naturschauplätzen in ganz Tschechien.',
     cta: 'Tschechien auf der Karte entdecken',
     regionHeading: 'Regionale Reiseführer',
-    regionIntro: 'Wählen Sie eine Region Böhmens und entdecken Sie ihre Städte, Sehenswürdigkeiten und Naturlandschaften. Weitere Regionalführer werden nach und nach ergänzt.',
+    regionIntro: 'Wählen Sie eine Region Tschechiens und entdecken Sie ihre Städte, Sehenswürdigkeiten und Naturlandschaften. Weitere Regionalführer werden nach und nach ergänzt.',
     regionName: 'Westböhmen',
     regionDescription: '',
     southRegionName: 'Südböhmen',
@@ -47,6 +50,9 @@ const LANGS = {
     north: 'Nordböhmen',
     east: 'Ostböhmen',
     vysocina: 'Vysočina',
+    southMoravia: 'Südmähren',
+    centralMoravia: 'Mittelmähren',
+    northMoraviaSilesia: 'Nordmähren und Schlesien',
     soon: 'Reiseführer in Vorbereitung',
     back: 'Zurück zu Europe Explorer', tag: 'TSCHECHIEN ENTDECKEN'
   },
@@ -60,7 +66,7 @@ const LANGS = {
     support: 'Use the Europe Explorer map to move beyond the best-known cities and discover smaller towns, heritage sites and natural places across Czechia.',
     cta: 'Explore Czechia on the map',
     regionHeading: 'Regional guides',
-    regionIntro: 'Choose an area of Bohemia and explore its towns, heritage and natural highlights. More regional guides will be added over time.',
+    regionIntro: 'Choose a region of Czechia and explore its towns, heritage and natural highlights. More regional guides will be added over time.',
     regionName: 'West Bohemia',
     regionDescription: '',
     southRegionName: 'South Bohemia',
@@ -70,6 +76,9 @@ const LANGS = {
     north: 'North Bohemia',
     east: 'East Bohemia',
     vysocina: 'Vysočina',
+    southMoravia: 'South Moravia',
+    centralMoravia: 'Central Moravia',
+    northMoraviaSilesia: 'Northern Moravia and Silesia',
     soon: 'Guide coming soon',
     back: 'Back to Europe Explorer', tag: 'CZECHIA COUNTRY GUIDE'
   },
@@ -83,7 +92,7 @@ const LANGS = {
     support: 'El mapa de Europe Explorer permite pasar de las ciudades más conocidas a localidades pequeñas, monumentos y lugares naturales de toda Chequia.',
     cta: 'Explorar Chequia en el mapa',
     regionHeading: 'Guías regionales',
-    regionIntro: 'Elige una zona de Bohemia y descubre sus ciudades, monumentos y paisajes naturales. Añadiremos más guías regionales progresivamente.',
+    regionIntro: 'Elige una región de Chequia y descubre sus ciudades, monumentos y paisajes naturales. Añadiremos más guías regionales progresivamente.',
     regionName: 'Bohemia Occidental',
     regionDescription: '',
     southRegionName: 'Bohemia del Sur',
@@ -93,6 +102,9 @@ const LANGS = {
     north: 'Bohemia del Norte',
     east: 'Bohemia Oriental',
     vysocina: 'Vysočina',
+    southMoravia: 'Moravia Meridional',
+    centralMoravia: 'Moravia Central',
+    northMoraviaSilesia: 'Moravia Septentrional y Silesia',
     soon: 'Guía en preparación',
     back: 'Volver a Europe Explorer', tag: 'GUÍA DE CHEQUIA'
   },
@@ -106,7 +118,7 @@ const LANGS = {
     support: 'La carte Europe Explorer vous invite à dépasser les villes les plus connues pour découvrir aussi de petites localités, des monuments et des sites naturels dans toute la Tchéquie.',
     cta: 'Explorer la Tchéquie sur la carte',
     regionHeading: 'Guides régionaux',
-    regionIntro: 'Choisissez une région de Bohême et découvrez ses villes, son patrimoine et ses paysages naturels. D’autres guides régionaux seront ajoutés progressivement.',
+    regionIntro: 'Choisissez une région de Tchéquie et découvrez ses villes, son patrimoine et ses paysages naturels. D’autres guides régionaux seront ajoutés progressivement.',
     regionName: 'Bohême occidentale',
     regionDescription: '',
     southRegionName: 'Bohême du Sud',
@@ -116,6 +128,9 @@ const LANGS = {
     north: 'Bohême du Nord',
     east: 'Bohême orientale',
     vysocina: 'Vysočina',
+    southMoravia: 'Moravie du Sud',
+    centralMoravia: 'Moravie centrale',
+    northMoraviaSilesia: 'Moravie du Nord et Silésie',
     soon: 'Guide en préparation',
     back: 'Retour à Europe Explorer', tag: 'GUIDE DE LA TCHÉQUIE'
   },
@@ -129,7 +144,7 @@ const LANGS = {
     support: 'La mappa di Europe Explorer permette di andare oltre le città più note e scoprire piccoli centri, monumenti e luoghi naturali in tutta la Cechia.',
     cta: 'Esplora la Cechia sulla mappa',
     regionHeading: 'Guide regionali',
-    regionIntro: 'Scegli un’area della Boemia e scopri città, monumenti e paesaggi naturali. Altre guide regionali saranno aggiunte gradualmente.',
+    regionIntro: 'Scegli una regione della Cechia e scopri città, monumenti e paesaggi naturali. Altre guide regionali saranno aggiunte gradualmente.',
     regionName: 'Boemia occidentale',
     regionDescription: '',
     southRegionName: 'Boemia meridionale',
@@ -139,6 +154,9 @@ const LANGS = {
     north: 'Boemia settentrionale',
     east: 'Boemia orientale',
     vysocina: 'Vysočina',
+    southMoravia: 'Moravia meridionale',
+    centralMoravia: 'Moravia centrale',
+    northMoraviaSilesia: 'Moravia settentrionale e Slesia',
     soon: 'Guida in preparazione',
     back: 'Torna a Europe Explorer', tag: 'GUIDA DELLA CECHIA'
   },
@@ -152,7 +170,7 @@ const LANGS = {
     support: 'Met de kaart van Europe Explorer ontdek je naast de bekende steden ook kleinere plaatsen, monumenten en natuurgebieden in heel Tsjechië.',
     cta: 'Ontdek Tsjechië op de kaart',
     regionHeading: 'Regionale gidsen',
-    regionIntro: 'Kies een gebied in Bohemen en ontdek de steden, bezienswaardigheden en natuur. Meer regionale gidsen worden geleidelijk toegevoegd.',
+    regionIntro: 'Kies een regio in Tsjechië en ontdek de steden, bezienswaardigheden en natuur. Meer regionale gidsen worden geleidelijk toegevoegd.',
     regionName: 'West-Bohemen',
     regionDescription: '',
     southRegionName: 'Zuid-Bohemen',
@@ -162,6 +180,9 @@ const LANGS = {
     north: 'Noord-Bohemen',
     east: 'Oost-Bohemen',
     vysocina: 'Vysočina',
+    southMoravia: 'Zuid-Moravië',
+    centralMoravia: 'Centraal-Moravië',
+    northMoraviaSilesia: 'Noord-Moravië en Silezië',
     soon: 'Gids in voorbereiding',
     back: 'Terug naar Europe Explorer', tag: 'LANDENGIDS TSJECHIË'
   }
@@ -197,6 +218,8 @@ export async function onRequestGet({ params }) {
     '<div class="region-grid">' + regionCard(t.southRegionName, '/' + lang + '/places/czechia/south-bohemia') + regionCard(t.regionName, '/' + lang + '/places/czechia/west-bohemia') + '</div>' +
     '<div class="region-grid">' + regionCard(t.north, '/' + lang + '/places/czechia/north-bohemia') + regionCard(t.east, '/' + lang + '/places/czechia/east-bohemia') + '</div>' +
     '<div class="region-grid">' + regionCard(t.vysocina, '/' + lang + '/places/czechia/vysocina') + '</div>' +
+    '<div class="region-grid">' + regionCard(t.southMoravia, null) + regionCard(t.centralMoravia, null) + '</div>' +
+    '<div class="region-grid">' + regionCard(t.northMoraviaSilesia, null) + '</div>' +
     '</div>'
   const html = `<!doctype html>
 <html lang="${lang}">
