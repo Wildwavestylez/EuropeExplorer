@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/karvina'
-const CENTER = { lat: '49.85415', lon: '18.54205', zoom: '16' }
+const CENTER = { lat: '49.853958', lon: '18.541442', zoom: '16' }
 const PHOTO = {
   src: 'https://commons.wikimedia.org/wiki/Special:Redirect/file/Z%C3%A1mek_Fry%C5%A1t%C3%A1t_Karvin%C3%A1.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Z%C3%A1mek_Fry%C5%A1t%C3%A1t_Karvin%C3%A1.jpg',
@@ -165,7 +165,7 @@ export async function onRequestGet({ params }) {
       name: 'Karviná',
       alternateName: ['Oderberg'],
       containedInPlace: { '@type': 'AdministrativeArea', name: 'Moravian-Silesian Region' },
-      geo: { '@type': 'GeoCoordinates', latitude: 49.85415, longitude: 18.54205 },
+      geo: { '@type': 'GeoCoordinates', latitude: 49.853958, longitude: 18.541442 },
       description: t.description,
       url: canonical,
       image: PHOTO.src
