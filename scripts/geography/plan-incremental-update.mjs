@@ -117,7 +117,9 @@ export async function planIncrementalGeographyUpdate({
 
     relationShards["data/geography/relations/" + source.id + ".json"] = {
       destination_id: source.id,
-      locales: result.locales
+      locales: Object.fromEntries(
+        Object.entries(result.locales).filter(([, neighbours]) => neighbours.length > 0)
+      )
     };
 
     refreshedSourceEntries.set(source.id, {
