@@ -1,0 +1,476 @@
+{
+  "cell_id": "140-195",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 15,
+    "maxLon": 16
+  },
+  "destinations": [
+    {
+      "id": "cz-dvur-kralove-nad-labem",
+      "name": "Dvůr Králové nad Labem",
+      "route": "/places/czechia/dvur-kralove-nad-labem",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.4339,
+        "lon": 15.8136
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dvůr Králové nad Labem",
+        "de": "Königinhof an der Elbe",
+        "en": "Dvůr Králové nad Labem",
+        "es": "Dvůr Králové nad Labem",
+        "fr": "Dvůr Králové nad Labem",
+        "it": "Dvůr Králové nad Labem",
+        "nl": "Dvůr Králové nad Labem"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-frydlant",
+      "name": "Frýdlant",
+      "route": "/places/czechia/frydlant",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.92148,
+        "lon": 15.07869
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frýdlant",
+        "de": "Friedland",
+        "en": "Frýdlant",
+        "es": "Frýdlant",
+        "fr": "Frýdlant",
+        "it": "Frýdlant",
+        "nl": "Frýdlant"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-hradec-kralove",
+      "name": "Hradec Králové",
+      "route": "/places/czechia/hradec-kralove",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.2095,
+        "lon": 15.8323
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hradec Králové",
+        "de": "Königgrätz",
+        "en": "Hradec Králové",
+        "es": "Hradec Králové",
+        "fr": "Hradec Králové",
+        "it": "Hradec Králové",
+        "nl": "Hradec Králové"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-jablonec-nad-nisou",
+      "name": "Jablonec nad Nisou",
+      "route": "/places/czechia/jablonec-nad-nisou",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.72405,
+        "lon": 15.17045
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jablonec nad Nisou",
+        "de": "Gablonz an der Neiße",
+        "en": "Jablonec nad Nisou",
+        "es": "Jablonec nad Nisou",
+        "fr": "Jablonec nad Nisou",
+        "it": "Jablonec nad Nisou",
+        "nl": "Jablonec nad Nisou"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-jaromer",
+      "name": "Jaroměř",
+      "route": "/places/czechia/jaromer",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.356,
+        "lon": 15.9213
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jaroměř",
+        "de": "Jaroměř",
+        "en": "Jaroměř",
+        "es": "Jaroměř",
+        "fr": "Jaroměř",
+        "it": "Jaroměř",
+        "nl": "Jaroměř"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-jicin",
+      "name": "Jičín",
+      "route": "/places/czechia/jicin",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.4368836,
+        "lon": 15.3516667
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jičín",
+        "de": "Gitschin",
+        "en": "Jičín",
+        "es": "Jičín",
+        "fr": "Jičín",
+        "it": "Jičín",
+        "nl": "Jičín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-kolin",
+      "name": "Kolín",
+      "route": "/places/czechia/kolin",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.02663,
+        "lon": 15.20177
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kolín",
+        "de": "Kolín",
+        "en": "Kolín",
+        "es": "Kolín",
+        "fr": "Kolín",
+        "it": "Kolín",
+        "nl": "Kolín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-liberec",
+      "name": "Liberec",
+      "route": "/places/czechia/liberec",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.7698611,
+        "lon": 15.0583056
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Liberec",
+        "de": "Reichenberg",
+        "en": "Liberec",
+        "es": "Liberec",
+        "fr": "Liberec",
+        "it": "Liberec",
+        "nl": "Liberec"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-nymburk",
+      "name": "Nymburk",
+      "route": "/places/czechia/nymburk",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.1862,
+        "lon": 15.0411
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nymburk",
+        "de": "Nymburk",
+        "en": "Nymburk",
+        "es": "Nymburk",
+        "fr": "Nymburk",
+        "it": "Nymburk",
+        "nl": "Nymburk"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-pardubice",
+      "name": "Pardubice",
+      "route": "/places/czechia/pardubice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.0383643,
+        "lon": 15.7790772
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pardubice",
+        "de": "Pardubitz",
+        "en": "Pardubice",
+        "es": "Pardubice",
+        "fr": "Pardubice",
+        "it": "Pardubice",
+        "nl": "Pardubice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-podebrady",
+      "name": "Poděbrady",
+      "route": "/places/czechia/podebrady",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.142,
+        "lon": 15.1184
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poděbrady",
+        "de": "Podiebrad",
+        "en": "Poděbrady",
+        "es": "Poděbrady",
+        "fr": "Poděbrady",
+        "it": "Poděbrady",
+        "nl": "Poděbrady"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-semily",
+      "name": "Semily",
+      "route": "/places/czechia/semily",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.602897,
+        "lon": 15.334678
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Semily",
+        "de": "Semily",
+        "en": "Semily",
+        "es": "Semily",
+        "fr": "Semily",
+        "it": "Semily",
+        "nl": "Semily"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-trutnov",
+      "name": "Trutnov",
+      "route": "/places/czechia/trutnov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5611078,
+        "lon": 15.9132431
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trutnov",
+        "de": "Trautenau",
+        "en": "Trutnov",
+        "es": "Trutnov",
+        "fr": "Trutnov",
+        "it": "Trutnov",
+        "nl": "Trutnov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-turnov",
+      "name": "Turnov",
+      "route": "/places/czechia/turnov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5874406,
+        "lon": 15.1581
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Turnov",
+        "de": "Turnau",
+        "en": "Turnov",
+        "es": "Turnov",
+        "fr": "Turnov",
+        "it": "Turnov",
+        "nl": "Turnov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-vrchlabi",
+      "name": "Vrchlabí",
+      "route": "/places/czechia/vrchlabi",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.62707,
+        "lon": 15.60901
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vrchlabí",
+        "de": "Hohenelbe",
+        "en": "Vrchlabí",
+        "es": "Vrchlabí",
+        "fr": "Vrchlabí",
+        "it": "Vrchlabí",
+        "nl": "Vrchlabí"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
