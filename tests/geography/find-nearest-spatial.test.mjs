@@ -4,6 +4,8 @@ import {buildSpatialShards} from "../../scripts/geography/build-spatial-shards.m
 import {findNearestFromSpatialShards} from "../../scripts/geography/find-nearest-spatial.mjs";
 import {buildRelations} from "../../scripts/geography/generate-relations.mjs";
 
+const ORACLE_RULES = {selection: {max_links_per_page: 8}, search: {initial_radii_km: [30, 50, 70, 100, 150], expansion_factor: 1.5, maximum_radius_km: 20020}};
+
 const makeDestination = (id, lat, lon, locales = ["cs", "en"], overrides = {}) => ({
   id,
   name: id,
@@ -48,7 +50,7 @@ test("spatial nearest-eight equals global oracle for every locale", async () => 
     makeDestination("far-fr", 48.0, 10.0, locales, {country_code: "DE"})
   ];
   const spatial = await searchFixture(destinations, "cz-source", locales);
-  const oracle = buildRelations({registry_version: 1, destinations}, {selection: {max_links_per_page: 8}});
+  const oracle = buildRelations({registry_version: 1, destinations}, ORACLE_RULES);
   for (const locale of locales) {
     assert.deepEqual(spatial.locales[locale].map(item => item.id), oracle.relations["cz-source"][locale].map(item => item.id), locale);
   }
@@ -86,7 +88,7 @@ test("equal-distance candidates in later cells are not skipped before ID tie-bre
     makeDestination("z-tie", 50.1, 16.2, ["cs"])
   ];
   const result = await searchFixture(destinations, "source", ["cs"]);
-  const oracle = buildRelations({registry_version: 1, destinations}, {selection: {max_links_per_page: 8}});
+  const oracle = buildRelations({registry_version: 1, destinations}, ORACLE_RULES);
   assert.deepEqual(result.locales.cs.map(item => item.id), oracle.relations.source.cs.map(item => item.id));
 });
 
