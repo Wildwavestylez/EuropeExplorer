@@ -182,7 +182,7 @@ ${pragueBreadcrumbSchema(lang, 'cz-prague-wenceslas-square')}
 <figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="960" height="1576" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><h2>${escapeHtml(t.saintTitle)}</h2><p>${escapeHtml(t.saintStory)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
-${pragueRelated(lang, 'cz-prague-wenceslas-square')}
+${await pragueRelated(lang, 'cz-prague-wenceslas-square')}
 </main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia/prague">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`
