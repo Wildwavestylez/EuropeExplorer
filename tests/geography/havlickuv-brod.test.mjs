@@ -9,7 +9,7 @@ import { destinationDiscoveryHtml } from '../../functions/_lib/destination-disco
 
 const slug = '/places/czechia/havlickuv-brod'
 const lat = '49.607056'
-const lon = '15.579'
+const lon = '15.579000'
 
 test('Havlíčkův Brod is registered as a city in the Vysočina tourism region', () => {
   const item = registry.destinations.find(entry => entry.id === 'cz-havlickuv-brod')
@@ -35,7 +35,7 @@ test('Havlíčkův Brod renders its localized city guide, map and credited panor
     assert.ok(html.includes('Photo: Dguendel'), locale + ': image attribution')
     assert.ok(html.includes('CC BY 3.0'), locale + ': image license')
     assert.ok(html.includes('https://creativecommons.org/licenses/by/3.0/'), locale + ': license URL')
-    assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Havlíčkův Brod,_Horn%C3%AD_n%C3%A1m%C4%9Bst%C3%AD_%C4%8Dp._301,_304,_306.jpg'), locale + ': source file')
+    assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Havl%C3%AD%C4%8Dk%C5%AFv_Brod-town_square.jpg'), locale + ': source file')
     assert.match(html, /class="hero-photo"[^>]+width="1280" height="860" alt=/, locale + ': panorama dimensions')
     assert.ok(html.includes('"latitude":49.607056,"longitude":15.579'), locale + ': structured coordinates')
     assert.ok(html.includes('class="story"'), locale + ': editorial story')
