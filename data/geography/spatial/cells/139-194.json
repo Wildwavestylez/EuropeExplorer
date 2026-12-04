@@ -1,0 +1,235 @@
+{
+  "cell_id": "139-194",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 14,
+    "maxLon": 15
+  },
+  "destinations": [
+    {
+      "id": "cz-benesov",
+      "name": "Benešov",
+      "route": "/places/czechia/benesov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7831,
+        "lon": 14.68976
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Benešov",
+        "de": "Beneschau",
+        "en": "Benešov",
+        "es": "Benešov",
+        "fr": "Benešov",
+        "it": "Benešov",
+        "nl": "Benešov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-beroun",
+      "name": "Beroun",
+      "route": "/places/czechia/beroun",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.964079,
+        "lon": 14.074586
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Beroun",
+        "de": "Beraun",
+        "en": "Beroun",
+        "es": "Beroun",
+        "fr": "Beroun",
+        "it": "Beroun",
+        "nl": "Beroun"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-hluboka-nad-vltavou",
+      "name": "Hluboká nad Vltavou",
+      "route": "/places/czechia/hluboka-nad-vltavou",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.050848,
+        "lon": 14.4390453
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-karlstejn",
+      "name": "Hrad Karlštejn",
+      "route": "/places/czechia/karlstejn",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.939444,
+        "lon": 14.188333
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Karlštejn",
+        "de": "Burg Karlštejn",
+        "en": "Karlštejn Castle",
+        "es": "Castillo de Karlštejn",
+        "fr": "Château de Karlštejn",
+        "it": "Castello di Karlštejn",
+        "nl": "Burcht Karlštejn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-pisek",
+      "name": "Písek",
+      "route": "/places/czechia/pisek",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.3085,
+        "lon": 14.1469
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Písek",
+        "de": "Písek",
+        "en": "Písek",
+        "es": "Písek",
+        "fr": "Písek",
+        "it": "Písek",
+        "nl": "Písek"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-pribram",
+      "name": "Příbram",
+      "route": "/places/czechia/pribram",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.688514,
+        "lon": 14.009773
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Příbram",
+        "de": "Příbram",
+        "en": "Příbram",
+        "es": "Příbram",
+        "fr": "Příbram",
+        "it": "Příbram",
+        "nl": "Příbram"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-tabor",
+      "name": "Tábor",
+      "route": "/places/czechia/tabor",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4141,
+        "lon": 14.6587
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-trebon",
+      "name": "Třeboň",
+      "route": "/places/czechia/trebon",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.003951,
+        "lon": 14.770813
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
