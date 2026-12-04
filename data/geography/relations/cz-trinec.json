@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-trinec",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-cesky-tesin",
+        "name": "Český Těšín",
+        "route": "/places/czechia/cesky-tesin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-karvina",
+        "name": "Karviná",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-bohumin",
+        "name": "Bohumín",
+        "route": "/places/czechia/bohumin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "cz-krnov",
+        "name": "Krnov",
+        "route": "/places/czechia/krnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 83
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-cesky-tesin",
+        "name": "Český Těšín",
+        "route": "/places/czechia/cesky-tesin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-karvina",
+        "name": "Karwin",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-bohumin",
+        "name": "Oderberg",
+        "route": "/places/czechia/bohumin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "cz-opava",
+        "name": "Troppau",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "cz-krnov",
+        "name": "Jägerndorf",
+        "route": "/places/czechia/krnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 83
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-cesky-tesin",
+        "name": "Český Těšín",
+        "route": "/places/czechia/cesky-tesin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-karvina",
+        "name": "Karviná",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-bohumin",
+        "name": "Bohumín",
+        "route": "/places/czechia/bohumin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "cz-krnov",
+        "name": "Krnov",
+        "route": "/places/czechia/krnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 83
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-cesky-tesin",
+        "name": "Český Těšín",
+        "route": "/places/czechia/cesky-tesin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-karvina",
+        "name": "Karviná",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-bohumin",
+        "name": "Bohumín",
+        "route": "/places/czechia/bohumin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "cz-krnov",
+        "name": "Krnov",
+        "route": "/places/czechia/krnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 83
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-cesky-tesin",
+        "name": "Český Těšín",
+        "route": "/places/czechia/cesky-tesin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-karvina",
+        "name": "Karviná",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-bohumin",
+        "name": "Bohumín",
+        "route": "/places/czechia/bohumin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "cz-krnov",
+        "name": "Krnov",
+        "route": "/places/czechia/krnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 83
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-cesky-tesin",
+        "name": "Český Těšín",
+        "route": "/places/czechia/cesky-tesin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-karvina",
+        "name": "Karviná",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-bohumin",
+        "name": "Bohumín",
+        "route": "/places/czechia/bohumin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "cz-krnov",
+        "name": "Krnov",
+        "route": "/places/czechia/krnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 83
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-cesky-tesin",
+        "name": "Český Těšín",
+        "route": "/places/czechia/cesky-tesin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-karvina",
+        "name": "Karviná",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-bohumin",
+        "name": "Bohumín",
+        "route": "/places/czechia/bohumin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 62
+      },
+      {
+        "id": "cz-krnov",
+        "name": "Krnov",
+        "route": "/places/czechia/krnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 83
+      }
+    ]
+  }
+}

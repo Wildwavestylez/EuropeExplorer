@@ -155,6 +155,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-trinec",
+      "name": "Třinec",
+      "route": "/places/czechia/trinec",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.6775,
+        "lon": 18.6708
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Třinec",
+        "de": "Trzynietz",
+        "en": "Třinec",
+        "es": "Třinec",
+        "fr": "Třinec",
+        "it": "Třinec",
+        "nl": "Třinec"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-zilina",
       "name": "Žilina",
       "route": "/places/slovakia/zilina",
