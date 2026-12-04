@@ -67,9 +67,11 @@ export function selectTestPlan(changedFiles) {
     const file = raw.replace(/^\.\//, '')
     if (!file || file.startsWith('docs/') || file.endsWith('.md') || file.startsWith('.github/')) {
       if (file.startsWith('.github/')) {
-        runFullGeography = true
+        hasNonDocumentationChange = true
+        add('selector.test.mjs')
+        add('pages-functions-relations.test.mjs')
         runBuild = true
-        reasons.push('CI/workflow configuration changed')
+        reasons.push('CI/workflow configuration changed; validating selector, runtime smoke test and production build')
       }
       continue
     }
