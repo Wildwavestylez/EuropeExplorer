@@ -5,8 +5,7 @@ import { onRequestGet } from '../../functions/[lang]/places/czechia/ceska-trebov
 
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
-const relations = JSON.parse(readFileSync(new URL('../../data/geography/relations.json', import.meta.url), 'utf8'))
-const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
+import relations from './relation-shard-fixture.mjs';const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
 test('Česká Třebová renders localized, credited destination content in all seven locales', async () => {
   for (const locale of locales) {
