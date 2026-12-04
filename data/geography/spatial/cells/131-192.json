@@ -1,0 +1,149 @@
+{
+  "cell_id": "131-192",
+  "bounds": {
+    "minLat": 41,
+    "maxLat": 42,
+    "minLon": 12,
+    "maxLon": 13
+  },
+  "destinations": [
+    {
+      "id": "it-rome",
+      "name": "Řím",
+      "route": "/places/italy/rome",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.9009,
+        "lon": 12.4833
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-rome-ancient",
+      "name": "Antický Řím",
+      "route": "/places/italy/rome/ancient-rome",
+      "country_code": "IT",
+      "type": "historic_area",
+      "coordinates": {
+        "lat": 41.8902,
+        "lon": 12.4922
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-rome-historic-centre",
+      "name": "Historické centrum Říma",
+      "route": "/places/italy/rome/centro-storico",
+      "country_code": "IT",
+      "type": "historic_area",
+      "coordinates": {
+        "lat": 41.8986,
+        "lon": 12.4769
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-rome-north-villa-borghese",
+      "name": "Severní Řím a Villa Borghese",
+      "route": "/places/italy/rome/tridente-borghese",
+      "country_code": "IT",
+      "type": "historic_area",
+      "coordinates": {
+        "lat": 41.909,
+        "lon": 12.4795
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-rome-trastevere",
+      "name": "Trastevere",
+      "route": "/places/italy/rome/trastevere",
+      "country_code": "IT",
+      "type": "neighbourhood",
+      "coordinates": {
+        "lat": 41.8897,
+        "lon": 12.4692
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-vatican",
+      "name": "Vatikán",
+      "route": "/places/italy/rome/vatican",
+      "country_code": "VA",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 41.9022,
+        "lon": 12.4539
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
