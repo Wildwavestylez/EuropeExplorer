@@ -124,6 +124,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-pelhrimov",
+      "name": "Pelhřimov",
+      "route": "/places/czechia/pelhrimov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.430778,
+        "lon": 15.223456
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pelhřimov",
+        "de": "Pilgrams",
+        "en": "Pelhřimov",
+        "es": "Pelhřimov",
+        "fr": "Pelhřimov",
+        "it": "Pelhřimov",
+        "nl": "Pelhřimov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-telc",
       "name": "Telč",
       "route": "/places/czechia/telc",
