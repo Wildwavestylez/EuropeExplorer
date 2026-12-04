@@ -37,6 +37,8 @@ jobs:
       - name: Regenerate full nearest-eight network from spatial shards
         run: npm run geography:generate
       - name: Test complete geography suite
+        id: complete_geography_suite
+        continue-on-error: true
         run: npm run test:geography
       - name: Test global nearest-eight generator
         run: node --test tests/geography/generator.test.mjs
@@ -55,3 +57,10 @@ jobs:
         run: npm run build
       - name: Verify generated network is committed
         run: git diff --exit-code -- data/geography/relations.json data/geography/relations-data.js data/geography/relations functions/_lib/relations-loader.js
+      - name: Preserve complete geography suite failure status
+        if: always()
+        run: |
+          if [ "${{ steps.complete_geography_suite.outcome }}" = "failure" ]; then
+            echo "::error::The complete geography suite failed; see its test output above."
+            exit 1
+          fi
