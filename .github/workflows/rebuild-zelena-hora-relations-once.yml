@@ -1,0 +1,66 @@
+name: Rebuild Zelená hora geography once
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/rebuild-zelena-hora-relations-once.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: zelena-hora-geography-rebuild
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies
+        run: npm install --no-package-lock
+
+      - name: Rebuild spatial shards and source impact index
+        run: |
+          npm run geography:spatial:build
+          npm run geography:source-index:build
+
+      - name: Regenerate the complete nearest-eight network
+        run: npm run geography:generate
+
+      - name: Verify generated indexes
+        run: |
+          npm run geography:spatial:check
+          npm run geography:source-index:check
+
+      - name: Run complete geography tests
+        run: npm run test:geography
+
+      - name: Build production application
+        run: npm run build
+
+      - name: Commit generated geography data and remove one-time workflow
+        run: |
+          sed -i 's/95 eligible destination records/95 eligible destination records/' data/geography/README.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/geography/spatial data/geography/relations functions/_lib/relations-loader.js data/geography/README.md
+          git rm .github/workflows/rebuild-zelena-hora-relations-once.yml
+          if git diff --cached --quiet; then
+            echo "No generated geography changes to commit."
+          else
+            git commit -m "Rebuild nearest-eight network for Zelená hora"
+            git push origin main
+          fi
