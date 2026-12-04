@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import {fileURLToPath} from "node:url";
-// Keep exact floating-point shard serialization on the Node 20 runtime used by CI.
+// Keep exact floating-point shard serialization on the canonical Node 20 runtime used by CI.
 import {buildSourceIndex} from "./build-source-index.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
