@@ -8,7 +8,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'cesky-tesin.js', slug: '/places/czechia/cesky-tesin', name: 'Český Těšín', lat: '49.746317', lon: '18.625572' },
   { file: 'trinec.js', slug: '/places/czechia/trinec', name: 'Třinec', lat: '49.6775', lon: '18.6708' },
-  { file: 'novy-jicin.js', slug: '/places/czechia/novy-jicin', name: 'Nový Jičín', lat: '49.595', lon: '18.0105' },
+  { file: 'novy-jicin.js', slug: '/places/czechia/novy-jicin', name: 'Nový Jičín', lat: '49.595', lon: '18.0105', mapLat: '49.5950' },
   { file: 'koprivnice.js', slug: '/places/czechia/koprivnice', name: 'Kopřivnice', lat: '49.59323', lon: '18.14439' },
   { file: 'frydek-mistek.js', slug: '/places/czechia/frydek-mistek', name: 'Frýdek-Místek', lat: '49.685816', lon: '18.345829' },
   { file: 'havirov.js', slug: '/places/czechia/havirov', name: 'Havířov', lat: '49.78', lon: '18.430064', mapLat: '49.780000', mapLon: '18.430064' },
