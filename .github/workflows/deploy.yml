@@ -53,6 +53,8 @@ jobs:
             export EE_BASE_SHA="HEAD^"
           fi
           npm run test:changed-cities
+      - name: Verify Pages Functions relation runtime
+        run: node --test tests/geography/pages-functions-relations.test.mjs
       - name: Build
         run: npm run build
       - name: Verify generated network is committed
