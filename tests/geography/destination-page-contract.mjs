@@ -103,4 +103,5 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   if (heroEnd < 0 || storyStart < 0 || heroEnd > storyStart) failures.push('editorial story follows the hero')
 
   return failures
-}
+}  { file: 'svitavy.js', slug: '/places/czechia/svitavy', name: 'Svitavy', lat: '49.7546583', lon: '16.4725583' },
+
