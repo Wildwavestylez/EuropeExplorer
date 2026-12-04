@@ -90,6 +90,14 @@ export async function findNearestFromSpatialShards({
   return {
     destination_id: source.id,
     locales: result,
+    // Keep unrounded thresholds for incremental source-index maintenance.
+    // Persisted relation distances remain rounded for the public data contract.
+    eighth_distance_km_by_locale: Object.fromEntries(
+      requestedLocales.map(locale => {
+        const selected = candidates.get(locale);
+        return [locale, selected.length >= limit ? selected[limit - 1].distance : null];
+      })
+    ),
     diagnostics: {
       loaded_cell_count: loadedCellIds.length,
       total_cell_count: orderedCells.length,
