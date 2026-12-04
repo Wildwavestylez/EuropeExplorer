@@ -55,7 +55,11 @@ test('Telč uses a verified Zachariáš Square photograph and complete attributi
 
 test('Telč has eight localized Europe-wide discovery destinations and seven sitemap routes', async () => {
   for (const locale of locales) {
-    assert.equal(relations.relations['cz-telc'][locale].length, 8, locale)
+    const nearest = relations.relations['cz-telc'][locale]
+    assert.equal(nearest.length, 8, locale)
+    assert.deepEqual(nearest.slice(0, 4).map(item => item.id), ['cz-slavonice', 'cz-jihlava', 'cz-trebic', 'cz-jindrichuv-hradec'], locale)
+    assert.ok(relations.relations['cz-jihlava'][locale].some(item => item.id === 'cz-telc'), locale + ': Telč must update Jihlava')
+    assert.ok(relations.relations['cz-trebic'][locale].some(item => item.id === 'cz-telc'), locale + ': Telč must update Třebíč')
     assert.equal(((await destinationDiscoveryHtml(locale, 'cz-telc')).match(/class="destination-discovery-card"/g) || []).length, 8, locale)
   }
   const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
