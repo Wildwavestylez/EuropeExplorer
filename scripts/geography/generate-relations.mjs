@@ -53,7 +53,17 @@ const eligible = destination =>
   destination.record_status === "active"
   && ["source_implemented", "published"].includes(destination.publication_status);
 
-ation.id
+function validateSourceFiles(registry) {
+  for (const destination of registry.destinations.filter(eligible)) {
+    const file = path.resolve(ROOT, destination.source_file || "");
+    if (
+      !destination.source_file
+      || !file.startsWith(ROOT + path.sep)
+      || !fs.existsSync(file)
+    ) {
+      throw Error(
+        "Missing landing-page source file for "
+        + destination.id
         + ": "
         + (destination.source_file || "(none)")
       );
