@@ -159,7 +159,6 @@ export async function planIncrementalGeographyUpdate({
 
   const sourceManifest = {
     ...sourceIndexManifest,
-    generation_mode: "incremental_add",
     source_registry_version: registry.registry_version,
     source_count: sourceIndexManifest.source_count + 1,
     cell_count: nextSourceCells.size,
