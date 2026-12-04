@@ -326,7 +326,7 @@ export async function planIncrementalGeographyUpdate({
 
   const files = {
     ...relationShards,
-    "functions/_lib/relations-loader.js": loaderLines.join("\\n"),
+    "functions/_lib/relations-loader.js": loaderLines.join("\n"),
     [updatedSpatial.manifestCell.file]: updatedSpatial.shard,
     "data/geography/spatial/manifest.json": nextSpatialManifest,
     "data/geography/spatial/source-index/manifest.json": sourceManifest
