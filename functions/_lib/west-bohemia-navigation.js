@@ -1,4 +1,4 @@
-import relationsData from '../../data/geography/relations-data.js'
+import {getDestinationRelations} from './relations-loader.js'
 
 
 const SITE_PATH = '/places/czechia'
@@ -45,7 +45,8 @@ export function westBohemiaBreadcrumb(lang, currentId) {
 export function westBohemiaRelated(lang, currentId, customIntro = '') {
   const t = COPY[lang]
   if (!t) return ''
-  const links = relationsData.relations?.[currentId]?.[lang] ?? []
+  const relations = await getDestinationRelations(currentId)
+  const links = relations?.[lang] ?? []
   if (!links.length) return ''
 
   const cards = links.map(item => '<a href="/' + lang + esc(item.route) + '" style="display:block;padding:18px;border:1px solid #34495b;border-radius:12px;background:#142437;color:#eef2f4;text-decoration:none"><strong style="display:block;margin-bottom:7px">' + esc(item.name) + '</strong><span style="display:block;color:#aab8c2;font-size:13px;line-height:1.55">' + esc(item.type.replace(/_/g, ' ')) + '</span><span style="display:block;margin-top:12px;color:#e5a45f;font:11px monospace">' + esc(DISTANCE_LABEL[lang]) + ' ' + item.distance_km + ' km</span></a>').join('')
