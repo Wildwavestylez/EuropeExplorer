@@ -464,17 +464,37 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   if (addIndex !== -1) {
     const destinationId = process.argv[addIndex + 1];
     if (!destinationId || process.argv.length !== addIndex + 2) throw Error("Usage: node scripts/geography/generate-relations.mjs --add <destination-id>");
-    const existing = readJson("data/geography/relations.json");
     const target = registry.destinations.find(d => d.id === destinationId);
     if (!target?.source_file) throw Error("Missing source_file for " + destinationId);
     const targetFile = path.resolve(ROOT, target.source_file);
     if (!targetFile.startsWith(ROOT + path.sep) || !fs.existsSync(targetFile)) throw Error("Missing landing-page source file for " + destinationId);
-    const output = addDestinationRelations(registry, rules, existing, destinationId);
-    writeJson("data/geography/relations.json", output);
-    writeModule("data/geography/relations-data.js", output);
-    writeRelationShards(output, existing);
-    writeRelationLoader(output);
-    console.log("Incrementally updated " + destinationId + "; relation records: " + output.destination_count);
+
+    const spatialManifest = readJson("data/geography/spatial/manifest.json");
+    const sourceIndexManifest = readJson("data/geography/spatial/source-index/manifest.json");
+    const existingRelationIds = fs.readdirSync(path.join(ROOT, "data/geography/relations"))
+      .filter(filename => /^[a-z0-9-]+\\.json$/.test(filename))
+      .map(filename => filename.slice(0, -5));
+
+    const {planIncrementalGeographyUpdate} = await import("./plan-incremental-update.mjs");
+    const {writeIncrementalPlan} = await import("./write-incremental-plan.mjs");
+    const plan = await planIncrementalGeographyUpdate({
+      registry,
+      rules,
+      destinationId,
+      spatialManifest,
+      loadSpatialCell: cell => readJson(cell.file),
+      sourceIndexManifest,
+      loadSourceIndexCell: cell => readJson(cell.file),
+      existingRelationIds
+    });
+    const written = writeIncrementalPlan(plan);
+    console.log(
+      "Incrementally updated " + destinationId
+      + "; affected sources: " + plan.diagnostics.affected_source_count
+      + "; relation shards: " + plan.diagnostics.relation_shard_count
+      + "; source cells: " + plan.changed_source_cell_ids.length
+      + "; written files: " + written.written_count
+    );
   } else {
     if (process.argv.length > 2) throw Error("Unknown arguments. Use --add <destination-id> or run without arguments for full generation.");
     validateSourceFiles(registry);
