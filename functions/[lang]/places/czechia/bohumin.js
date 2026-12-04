@@ -4,11 +4,11 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/bohumin'
 const CENTER = { lat: '49.903203', lon: '18.357958', zoom: '16' }
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:Redirect/file/N%C3%A1dra%C5%BE%C3%AD_Bohum%C3%ADn%2C_l%C3%A1vka.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:N%C3%A1dra%C5%BE%C3%AD_Bohum%C3%ADn,_l%C3%A1vka.jpg',
-  author: 'ŠJů',
-  license: 'CC BY-SA 3.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
+  src: 'https://commons.wikimedia.org/wiki/Special:Redirect/file/N%C3%A1m%C4%9Bst%C3%AD_Svobody%2C_Star%C3%BD_Bohum%C3%ADn.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:N%C3%A1m%C4%9Bst%C3%AD_Svobody,_Star%C3%BD_Bohum%C3%ADn.jpg',
+  author: 'Fry72 (Karel FRYDRÝŠEK)',
+  license: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY = {
@@ -37,7 +37,7 @@ const LANGS = {
     "story": "Bohumín vyrostl na místě, kde se křížily obchodní cesty a kde bylo možné překročit Odru. První písemná zmínka o osadě Bogun se obvykle klade do roku 1256, text ve sbírce královny Kunhuty však není datován. Ze Starého Bohumína se později rozvinul Nový Bohumín kolem železnice. První vlak sem přijel 1. května 1847 a nádraží proměnilo město v důležitý dopravní uzel. Jeho příběh připomíná 170 metrů dlouhá ocelová lávka nad kolejištěm: nejstarší část vznikla roku 1870, prodloužení následovalo v letech 1901–1902. Jinou tvář města odhalují Hraniční meandry Odry, chráněná krajina na česko-polské hranici s lužními lesy a přirozenými zákruty řeky. Bohumín tak spojuje železniční ruch, slezské dědictví a překvapivě divokou říční přírodu.",
     "factLabel": "Věděli jste?",
     "fact": "První vlak přijel do Bohumína 1. května 1847. Ocelová pěší lávka nad kolejištěm má 170 metrů a její nejstarší část pochází z roku 1870.",
-    "imageAlt": "Ocelová pěší lávka nad kolejištěm železniční stanice v Bohumíně",
+    "imageAlt": "Národní dům na náměstí Svobody ve Starém Bohumíně",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -52,7 +52,7 @@ const LANGS = {
     "story": "Bohumín entstand dort, wo Handelswege zusammentrafen und die Oder überquert werden konnte. Die erste schriftliche Erwähnung der Siedlung Bogun wird meist auf 1256 datiert; der Text in Königin Kunigundes Sammlung ist jedoch undatiert. Aus Starý Bohumín entwickelte sich später Nový Bohumín rund um die Eisenbahn. Der erste Zug traf am 1. Mai 1847 ein und machte den Bahnhof zu einem wichtigen Verkehrsknoten. Daran erinnert eine 170 Meter lange Stahlbrücke über den Gleisen: Ihr ältester Teil entstand 1870, 1901–1902 wurde sie verlängert. Einen anderen Charakter zeigen die Oder-Grenzmäander an der tschechisch-polnischen Grenze, wo Auwälder und natürliche Flussschleifen geschützt werden. Bohumín verbindet Eisenbahngeschichte, schlesisches Erbe und wilde Flussnatur.",
     "factLabel": "Schon gewusst?",
     "fact": "Der erste Zug erreichte Bohumín am 1. Mai 1847. Die 170 Meter lange Stahlbrücke über den Gleisen besitzt einen ältesten Bauteil aus dem Jahr 1870.",
-    "imageAlt": "Stählerne Fußgängerbrücke über den Gleisen des Bahnhofs Bohumín",
+    "imageAlt": "Nationalhaus am Freiheitsplatz in Starý Bohumín",
     "back": "Zurück zu Europe Explorer"
   },
   "en": {
@@ -67,7 +67,7 @@ const LANGS = {
     "story": "Bohumín grew where trading routes met and travellers could cross the River Oder. The settlement called Bogun is usually linked to a first written reference from 1256, although Queen Kunigunde’s collection is undated. Starý Bohumín was later joined by Nový Bohumín, built around the railway. The first train arrived on 1 May 1847, making the station a major regional junction. Its story remains visible in a 170-metre steel footbridge above the tracks: the oldest section dates from 1870 and it was extended in 1901–1902. A different side of the town appears along the Border Meanders of the Oder, where floodplain woodland and natural river bends are protected on the Czech–Polish frontier. Bohumín brings together railway heritage, Silesian history and wild riverside nature.",
     "factLabel": "Did you know?",
     "fact": "The first train reached Bohumín on 1 May 1847. The steel footbridge above the railway tracks is 170 metres long and its oldest section dates from 1870.",
-    "imageAlt": "Steel pedestrian footbridge crossing the railway tracks at Bohumín station",
+    "imageAlt": "National House on Svobody Square in Starý Bohumín, Bohumín",
     "back": "Back to Europe Explorer"
   },
   "es": {
@@ -82,7 +82,7 @@ const LANGS = {
     "story": "Bohumín creció donde se cruzaban rutas comerciales y era posible atravesar el Óder. La primera referencia escrita a Bogun suele situarse en 1256, aunque la colección de la reina Kunigunda no está fechada. Al antiguo Starý Bohumín se sumó Nový Bohumín, desarrollado alrededor del ferrocarril. El primer tren llegó el 1 de mayo de 1847 y la estación convirtió la localidad en un nudo regional. Su historia sigue visible en una pasarela de acero de 170 metros sobre las vías: el tramo más antiguo data de 1870 y se amplió en 1901–1902. Otro rostro aparece en los Meandros Fronterizos del Óder, donde se protegen bosques aluviales y curvas naturales del río junto a la frontera checo-polaca. Bohumín reúne patrimonio ferroviario, historia silesiana y naturaleza fluvial sorprendentemente salvaje.",
     "factLabel": "¿Sabías que…?",
     "fact": "El primer tren llegó a Bohumín el 1 de mayo de 1847. La pasarela metálica sobre las vías mide 170 metros y su tramo más antiguo data de 1870.",
-    "imageAlt": "Pasarela peatonal de acero sobre las vías de la estación de Bohumín",
+    "imageAlt": "Casa Nacional en la plaza Svobody de Starý Bohumín",
     "back": "Volver a Europe Explorer"
   },
   "fr": {
@@ -97,7 +97,7 @@ const LANGS = {
     "story": "Bohumín s’est développé là où se croisaient des routes commerciales et où l’on pouvait franchir l’Oder. La première mention de Bogun est souvent datée de 1256, mais le texte de la reine Cunégonde est sans date. À l’ancien Starý Bohumín s’est ensuite ajouté Nový Bohumín, développé autour du chemin de fer. Le premier train arriva le 1er mai 1847 et la gare fit de la ville un nœud régional. Son histoire se lit dans une passerelle en acier de 170 mètres au-dessus des voies : la partie la plus ancienne date de 1870 et fut prolongée en 1901–1902. Un autre visage apparaît dans les méandres frontaliers de l’Oder, où des forêts alluviales et les courbes naturelles du fleuve sont protégées. Bohumín associe héritage ferroviaire, histoire silésienne et nature fluviale sauvage.",
     "factLabel": "Le saviez-vous ?",
     "fact": "Le premier train arriva à Bohumín le 1er mai 1847. La passerelle métallique au-dessus des voies mesure 170 mètres et sa partie la plus ancienne date de 1870.",
-    "imageAlt": "Passerelle piétonne en acier au-dessus des voies de la gare de Bohumín",
+    "imageAlt": "Maison nationale sur la place Svobody à Starý Bohumín",
     "back": "Retour à Europe Explorer"
   },
   "it": {
@@ -112,7 +112,7 @@ const LANGS = {
     "story": "Bohumín è cresciuta dove si incrociavano le rotte commerciali e si poteva attraversare l’Oder. La prima menzione scritta di Bogun viene generalmente collocata nel 1256, anche se la raccolta della regina Cunegonda non è datata. All’antico Starý Bohumín si aggiunse Nový Bohumín, sviluppata attorno alla ferrovia. Il primo treno arrivò il 1º maggio 1847 e la stazione trasformò la città in un nodo regionale. La storia è visibile in una passerella d’acciaio di 170 metri sopra i binari: la parte più antica risale al 1870 e fu prolungata nel 1901–1902. Un volto diverso si scopre nei Meandri di confine dell’Oder, dove sono protetti boschi alluvionali e anse naturali lungo il confine ceco-polacco. Bohumín unisce eredità ferroviaria, storia slesiana e natura fluviale selvaggia.",
     "factLabel": "Lo sapevi?",
     "fact": "Il primo treno arrivò a Bohumín il 1º maggio 1847. La passerella d’acciaio sopra i binari è lunga 170 metri e la sua parte più antica risale al 1870.",
-    "imageAlt": "Passerella pedonale in acciaio sopra i binari della stazione di Bohumín",
+    "imageAlt": "Casa Nazionale in piazza Svobody a Starý Bohumín",
     "back": "Torna a Europe Explorer"
   },
   "nl": {
@@ -127,7 +127,7 @@ const LANGS = {
     "story": "Bohumín groeide waar handelsroutes elkaar kruisten en reizigers de Oder konden oversteken. De eerste schriftelijke verwijzing naar Bogun wordt meestal in 1256 geplaatst, al is de verzameling van koningin Kunigunde ongedateerd. Naast Starý Bohumín ontstond Nový Bohumín rond de spoorweg. De eerste trein arriveerde op 1 mei 1847 en het station maakte de plaats tot een regionaal knooppunt. De geschiedenis is nog zichtbaar in een 170 meter lange stalen voetgangersbrug boven de sporen: het oudste deel dateert uit 1870 en werd in 1901–1902 verlengd. Een ander gezicht toont Bohumín bij de Grensmeanders van de Oder, waar ooibossen en natuurlijke rivierbochten langs de Tsjechisch-Poolse grens worden beschermd. De stad verbindt spoorwegerfgoed, Silezische geschiedenis en wilde riviernatuur.",
     "factLabel": "Wist je dat?",
     "fact": "De eerste trein kwam op 1 mei 1847 in Bohumín aan. De stalen voetgangersbrug boven de sporen is 170 meter lang; het oudste deel dateert uit 1870.",
-    "imageAlt": "Stalen voetgangersbrug over de sporen van station Bohumín",
+    "imageAlt": "Nationaal Huis aan het Svobodyplein in Starý Bohumín",
     "back": "Terug naar Europe Explorer"
   }
 }
@@ -209,7 +209,7 @@ export async function onRequestGet({ params }) {
     '<main>',
     '<section class="hero"><div class="crumb">' + breadcrumbHtml(lang) + '</div><div class="hero-grid">',
     '<div class="copy"><p class="kicker">' + escapeHtml(t.kicker) + '</p><h1>Bohumín</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><div class="hero-action"><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div></div>',
-    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="2954" height="2352" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure>',
+    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="9248" height="6944" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure>',
     '</div></section>',
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section>',
     discovery,
