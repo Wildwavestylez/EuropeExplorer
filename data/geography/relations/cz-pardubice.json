@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-pardubice",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Königgrätz",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kuttenberg",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Reichenau an der Knieschna",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Leitomischl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Königinhof an der Elbe",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      }
+    ]
+  }
+}

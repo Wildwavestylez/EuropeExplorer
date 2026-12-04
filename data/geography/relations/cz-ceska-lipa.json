@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-ceska-lipa",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-decin",
+        "name": "Tetschen",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Warnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburg",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Leitmeritz",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Melnik",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Reichenberg",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Jungbunzlau",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ]
+  }
+}

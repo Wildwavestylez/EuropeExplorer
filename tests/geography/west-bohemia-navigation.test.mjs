@@ -7,11 +7,11 @@ import relationsData from '../../data/geography/relations.json' with { type: 'js
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const destinations = ['cz-cheb', 'cz-karlovy-vary', 'cz-marianske-lazne', 'cz-plzen', 'cz-prestice', 'cz-plasy', 'cz-rokycany', 'cz-tachov']
 
-test('destination navigation renders generated geographic relationships, not a fixed city list', () => {
+test('destination navigation renders generated geographic relationships, not a fixed city list', async () => {
   for (const locale of locales) {
     for (const id of destinations) {
       const breadcrumb = westBohemiaBreadcrumb(locale, id)
-      const related = westBohemiaRelated(locale, id)
+      const related = await westBohemiaRelated(locale, id)
       const schema = westBohemiaBreadcrumbSchema(locale, id)
       assert.match(breadcrumb, new RegExp('/' + locale + '/places/czechia'))
       assert.match(breadcrumb, new RegExp('/' + locale + '/places/czechia/west-bohemia'))

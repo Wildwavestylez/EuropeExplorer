@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-bojnice-prievidza",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 120
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 153
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 195
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 200
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 120
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 153
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 195
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Böhmisch Trübau",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 200
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 120
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 153
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 195
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 200
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 120
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 153
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 195
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 200
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 120
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 153
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 195
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 200
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 120
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 153
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 195
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 200
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 51
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 120
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 153
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 153
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 195
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 200
+      }
+    ]
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-mlada-boleslav",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-turnov",
+        "name": "Turnau",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Melnik",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Gitschin",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-podebrady",
+        "name": "Podiebrad",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Gablonz an der Neiße",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Böhmisch Leipa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      }
+    ]
+  }
+}

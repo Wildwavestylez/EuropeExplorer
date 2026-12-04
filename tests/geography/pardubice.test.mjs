@@ -12,7 +12,7 @@ const slug = '/places/czechia/pardubice'
 const lat = '50.0383643'
 const lon = '15.7790772'
 
-test('Pardubice keeps its verified identity and Pernštejn Square coordinates', () => {
+test('Pardubice keeps its verified identity and Pernštejn Square coordinates', async () => {
   const item = registry.destinations.find(entry => entry.id === 'cz-pardubice')
   assert.ok(item)
   assert.deepEqual(item.coordinates, { lat: Number(lat), lon: Number(lon) })
@@ -49,10 +49,10 @@ test('Pardubice uses the verified Renaissance castle photograph with complete at
   assert.match(html, /\.hero-photo\{display:block;width:100%;height:auto;object-fit:contain/)
 })
 
-test('Pardubice has eight localized Europe-wide discovery destinations and sitemap entries', () => {
+test('Pardubice has eight localized Europe-wide discovery destinations and sitemap entries', async () => {
   for (const lang of locales) {
     assert.equal(relations.relations['cz-pardubice'][lang].length, 8, lang + ' must have exactly eight destinations')
-    const html = destinationDiscoveryHtml(lang, 'cz-pardubice')
+    const html = await destinationDiscoveryHtml(lang, 'cz-pardubice')
     assert.ok(html.includes('Pokračujte v objevování Evropy') || lang !== 'cs')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, lang)
   }

@@ -9,6 +9,16 @@ Pracuj maximálně samostatně. Nezdržuj uživatele zbytečnými dotazy, pokud 
 
 ## 1. POVINNÁ PŘÍPRAVA
 
+### VÝKONOVÁ OCHRANA — POVINNÉ PRAVIDLO
+
+- **Nikdy nenačítej celý soubor `data/geography/relations-data.js` ani celý `data/geography/relations.json` při běžné tvorbě nebo kontrole jedné landing page.** Jde o velký globální dataset a jeho načítání do pracovní konverzace je zbytečně náročné.
+- Pro aktuální destinaci načti pouze její malý shard: `data/geography/relations/<destination-id>.json`.
+- Pro ověření route a jazyků používej jen potřebné záznamy z `data/geography/registry.json`; pokud je potřeba globální kontrola, použij skript/test, nikoli ruční načtení celého výstupu do konverzace.
+- `relations-data.js` je pouze kompatibilní/testovací artefakt. Nesmí být součástí běžné přípravy landing page ani produkčního importního řetězce.
+- Při přidání destinace aktualizuj geografická data generátorem `npm run geography:generate -- --add <destination-id>` a ověř, že generátor aktualizoval také `functions/_lib/relations-loader.js`. Loader se neupravuje ručně.
+- Pokud je nutné auditovat celou síť, pracuj skriptem a vypiš pouze souhrny, rozdíly nebo konkrétní dotčené destinace. Nevypisuj celý monolit do konverzace.
+
+
 Repozitář:
 `Wildwavestylez/EuropeExplorer`
 
@@ -144,7 +154,7 @@ Fotografie musí návštěvníkovi pomoci poznat, čím je právě toto město j
 
 - Po hero sekci a fotografii zařaď samostatný editorialní příběh o cílové délce **700–800 znaků včetně mezer v každém jazyce**. Jde o stručný příběh, nikoli dlouhý článek. Vyber jen několik nejsilnějších ověřených detailů a propojuj je do čtivého odstavce; neopakuj hero lead, nevypisuj katalog památek a text uměle nenatahuj. Pokud by přesný rozsah vedl k vatě nebo opakování, upřednostni přirozený kvalitní text, ale bezdůvodně nepřekračuj 800 znaků.
 - Pod příběhem se automaticky zobrazí společná sekce **„Pokračujte v objevování Evropy“**, lokalizovaná do všech sedmi jazyků. Nepřipravuj pro jednotlivé stránky vlastní ruční seznam sousedů.
-- Obsah sekce pochází výhradně z vygenerovaných dat `data/geography/relations-data.js` a z centrálního registru `data/geography/registry.json`. Stránka musí být v registru a její route musí odpovídat skutečné implementaci.
+- Obsah sekce pochází výhradně z vygenerovaných dat `data/geography/relations/<destination-id>.json` a z centrálního registru `data/geography/registry.json`. Stránka musí být v registru a její route musí odpovídat skutečné implementaci.
 - Každá stránka zobrazuje **přesně osm nejbližších jiných způsobilých destinací**, pokud jich existuje alespoň osm; jinak zobrazí všechny dostupné. Osm je pevný cílový počet, nikoliv počet pro každé jednotlivé kolo.
 - Kandidáty vyhledávej progresivně v geografických prstencích se vzrůstajícím poloměrem: **30 km → 50 km → 70 km → 100 km → 150 km, následně vždy podle konfigurovaného růstového faktoru 1,5 (např. 225 km, 337,5 km, 506,25 km atd.)**. Pokud ani poté není osm způsobilých kandidátů, pokračuj rozšířením na celý zbývající evropský registr.
 - Každé další kolo navštíví pouze dosud nenavštívené buňky prostorového indexu, které nově pokrývá aktuální poloměr. Již navštívené buňky se znovu neprocházejí. Kandidáty nalezené v dřívějších buňkách vždy zachovej: buňka může být zahrnuta do konzervativního ohraničujícího obdélníku dříve, než se její bod dostane do přesného kruhového poloměru. V takovém případě kandidáta při dalších kolech znovu nepřidávej ani znovu nepočítej jeho Haversinovu vzdálenost; pouze ověř, zda už jeho přesná vzdálenost spadá do aktuálního poloměru.

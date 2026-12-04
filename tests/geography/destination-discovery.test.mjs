@@ -20,10 +20,10 @@ test("every registered destination has eight generated neighbours in each implem
  }
 });
 
-test("shared discovery renderer localizes all seven languages and uses generated hrefs",()=>{
+test("shared discovery renderer localizes all seven languages and uses generated hrefs",async()=>{
  for(const lang of locales){
   for(const d of registry.destinations.filter(x=>x.record_status==="active")){
-   const html=destinationDiscoveryHtml(lang,d.id);
+   const html=await destinationDiscoveryHtml(lang,d.id);
    assert.equal((html.match(/id="destination-discovery"/g)||[]).length,1,d.id+" "+lang+" must render exactly one shared discovery section");
    for(const item of relations.relations[d.id][lang]) assert.ok(html.includes('href="/'+lang+item.route+'"'));
   }

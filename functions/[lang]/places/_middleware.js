@@ -21,7 +21,7 @@ export async function onRequest(context) {
  if(!destination||!destination.supported_languages.includes(lang)) return response;
  const html=await response.text();
  if(!html.includes("</main>")||html.includes('id="destination-discovery"')||html.includes('id="west-bohemia-related"')) return htmlResponse(html,response);
- const section=destinationDiscoveryHtml(lang,destination.id);
+ const section=await destinationDiscoveryHtml(lang,destination.id);
  if(!section) return htmlResponse(html,response);
  return htmlResponse(html.replace("</main>",section+"</main>"),response);
 }

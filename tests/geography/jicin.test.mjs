@@ -9,7 +9,7 @@ import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
-test('Jičín keeps its verified identity and representative square coordinates', () => {
+test('Jičín keeps its verified identity and representative square coordinates', async () => {
   const item = registry.destinations.find(entry => entry.id === 'cz-jicin')
   assert.ok(item)
   assert.deepEqual(item.coordinates, { lat: 50.4368836, lon: 15.3516667 })
@@ -40,10 +40,10 @@ test('Jičín uses the verified Valdice Gate and Wallenstein Square photograph w
   assert.match(html, /\.hero-photo\{display:block;width:100%;height:auto;object-fit:contain/)
 })
 
-test('Jičín has eight localized Europe-wide discovery destinations and sitemap entries', () => {
+test('Jičín has eight localized Europe-wide discovery destinations and sitemap entries', async () => {
   for (const lang of locales) {
     assert.equal(relations.relations['cz-jicin'][lang].length, 8, lang + ' must have exactly eight destinations')
-    const html = destinationDiscoveryHtml(lang, 'cz-jicin')
+    const html = await destinationDiscoveryHtml(lang, 'cz-jicin')
     assert.ok(html.includes('Pokračujte v objevování Evropy') || lang !== 'cs')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, lang)
   }

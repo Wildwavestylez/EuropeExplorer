@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-cheb",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tachov",
+        "name": "Tachov",
+        "route": "/places/czechia/tachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "cz-plasy",
+        "name": "Plasy",
+        "route": "/places/czechia/plasy",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 74
+      },
+      {
+        "id": "cz-plzen",
+        "name": "Plzeň",
+        "route": "/places/czechia/plzen",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Franzensbad",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tachov",
+        "name": "Tachau",
+        "route": "/places/czechia/tachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kaaden",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "cz-plasy",
+        "name": "Plasy",
+        "route": "/places/czechia/plasy",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 74
+      },
+      {
+        "id": "cz-plzen",
+        "name": "Plzeň",
+        "route": "/places/czechia/plzen",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tachov",
+        "name": "Tachov",
+        "route": "/places/czechia/tachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "cz-plasy",
+        "name": "Plasy",
+        "route": "/places/czechia/plasy",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 74
+      },
+      {
+        "id": "cz-plzen",
+        "name": "Plzeň",
+        "route": "/places/czechia/plzen",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tachov",
+        "name": "Tachov",
+        "route": "/places/czechia/tachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "cz-plasy",
+        "name": "Plasy",
+        "route": "/places/czechia/plasy",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 74
+      },
+      {
+        "id": "cz-plzen",
+        "name": "Plzeň",
+        "route": "/places/czechia/plzen",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tachov",
+        "name": "Tachov",
+        "route": "/places/czechia/tachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "cz-plasy",
+        "name": "Plasy",
+        "route": "/places/czechia/plasy",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 74
+      },
+      {
+        "id": "cz-plzen",
+        "name": "Plzeň",
+        "route": "/places/czechia/plzen",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tachov",
+        "name": "Tachov",
+        "route": "/places/czechia/tachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "cz-plasy",
+        "name": "Plasy",
+        "route": "/places/czechia/plasy",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 74
+      },
+      {
+        "id": "cz-plzen",
+        "name": "Plzeň",
+        "route": "/places/czechia/plzen",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tachov",
+        "name": "Tachov",
+        "route": "/places/czechia/tachov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "cz-plasy",
+        "name": "Plasy",
+        "route": "/places/czechia/plasy",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 74
+      },
+      {
+        "id": "cz-plzen",
+        "name": "Plzeň",
+        "route": "/places/czechia/plzen",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 81
+      }
+    ]
+  }
+}

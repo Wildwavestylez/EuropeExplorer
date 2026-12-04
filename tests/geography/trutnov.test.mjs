@@ -10,7 +10,7 @@ import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
-test('Trutnov keeps its verified destination identity and coordinates', () => {
+test('Trutnov keeps its verified destination identity and coordinates', async () => {
   const item = registry.destinations.find(entry => entry.id === 'cz-trutnov')
   assert.ok(item)
   assert.deepEqual(item.coordinates, { lat: 50.5611078, lon: 15.9132431 })
@@ -42,10 +42,10 @@ test('Trutnov uses the attributed Commons photograph without cropping', async ()
   assert.match(html, /\.hero-photo\{display:block;width:100%;height:auto;object-fit:contain/)
 })
 
-test('Trutnov has eight localized Europe-wide discovery destinations and sitemap entries', () => {
+test('Trutnov has eight localized Europe-wide discovery destinations and sitemap entries', async () => {
   for (const lang of locales) {
     assert.equal(relations.relations['cz-trutnov'][lang].length, 8, lang + ' must have exactly eight destinations')
-    const html = destinationDiscoveryHtml(lang, 'cz-trutnov')
+    const html = await destinationDiscoveryHtml(lang, 'cz-trutnov')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, lang)
   }
   const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')

@@ -9,7 +9,7 @@ import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
-test('Třebíč keeps its verified destination identity and coordinates', () => {
+test('Třebíč keeps its verified destination identity and coordinates', async () => {
   const item = registry.destinations.find(entry => entry.id === 'cz-trebic')
   assert.ok(item)
   assert.deepEqual(item.coordinates, { lat: 49.2149, lon: 15.8817 })
@@ -39,10 +39,10 @@ test('Třebíč uses the attributed Commons photograph without cropping', async 
   assert.match(html, /\.hero-photo\{display:block;width:100%;height:auto;object-fit:contain/)
 })
 
-test('Třebíč has eight localized Europe-wide discovery destinations and sitemap entries', () => {
+test('Třebíč has eight localized Europe-wide discovery destinations and sitemap entries', async () => {
   for (const lang of locales) {
     assert.equal(relations.relations['cz-trebic'][lang].length, 8, lang + ' must have exactly eight destinations')
-    const html = destinationDiscoveryHtml(lang, 'cz-trebic')
+    const html = await destinationDiscoveryHtml(lang, 'cz-trebic')
     assert.ok(html.includes('Pokračujte v objevování Evropy') || lang !== 'cs')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, lang)
   }

@@ -158,7 +158,7 @@ export async function onRequestGet({params}) {
 <div class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="960" alt="${escapeHtml(t.imageAlt)}" fetchpriority="high"><p class="photo-credit">Photo: ${escapeHtml(PHOTO.author)} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="noopener noreferrer">${escapeHtml(PHOTO.license)}</a></p></div>
 </div></section>
 <section class="story" aria-label="Karlovy Vary story"><article><h2>${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
-<div class="explore">${westBohemiaRelated(lang,'cz-karlovy-vary')}</div>
+<div class="explore">${await westBohemiaRelated(lang,'cz-karlovy-vary')}</div>
 </main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`

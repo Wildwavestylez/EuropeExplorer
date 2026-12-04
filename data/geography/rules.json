@@ -24,7 +24,10 @@
       "destination_pause_or_archive",
       "stale_or_missing_generated_baseline",
       "non_additive_registry_changes"
-    ]
+    ],
+    "runtime_output_directory": "data/geography/relations/",
+    "runtime_output_format": "one_json_file_per_destination",
+    "runtime_loading": "lazy_single_destination_shard"
   },
   "distance": {
     "method": "haversine",
