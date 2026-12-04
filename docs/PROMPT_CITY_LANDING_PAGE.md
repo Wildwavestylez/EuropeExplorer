@@ -271,7 +271,7 @@ Cílem je udržet pracovní konverzaci lehkou. Velké datové soubory patří do
 
 1. **Nikdy nevkládej ani nepřikládej do konverzace celý obsah** těchto souborů:
    - `data/geography/relations/<destination-id>.json` (produkční shard vztahů aktuální destinace);
-   - `data/geography/relations.json` (úplný generovaný přehled vztahů);
+   - `data/geography/relations.json` (zmrazený historický srovnávací artefakt, nikoli produkční vstup);
    - `data/geography/registry.json` (centrální registr);
    - `public/sitemap.xml` (úplná sitemap);
    - ani jiné velké generované JSON, JS, XML nebo datové soubory.
