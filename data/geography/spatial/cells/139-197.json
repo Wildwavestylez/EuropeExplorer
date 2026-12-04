@@ -8,6 +8,31 @@
   },
   "destinations": [
     {
+      "id": "cz-bruntal",
+      "name": "Bruntál",
+      "route": "/places/czechia/bruntal",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9903794,
+        "lon": 17.4647331
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Freudenthal"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-opava",
       "name": "Opava",
       "route": "/places/czechia/opava",
