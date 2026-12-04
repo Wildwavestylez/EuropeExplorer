@@ -40,12 +40,14 @@ test('Vrchlabí renders localized SEO, map CTA, licensed castle image and editor
   }
 })
 
-test('Vrchlabí uses exactly eight generated nearest destinations in all locales', () => {
+test('Vrchlabí uses exactly eight generated nearest destinations in all locales', async () => {
   for (const lang of locales) {
     const links = relationsData.relations?.[id]?.[lang] ?? []
     assert.equal(links.length, 8, lang)
-    const htmlPromise = onRequestGet({ params: { lang } })
-    assert.ok(htmlPromise)
+    const response = await onRequestGet({ params: { lang } })
+    const html = await response.text()
+    assert.equal((html.match(/class="related-card"/g) || []).length, 8, lang)
+    for (const item of links) assert.ok(html.includes('href="/' + lang + item.route + '"'), item.id + ' missing for ' + lang)
   }
 })
 
