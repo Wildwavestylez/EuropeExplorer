@@ -9,6 +9,16 @@ Pracuj maximálně samostatně. Nezdržuj uživatele zbytečnými dotazy, pokud 
 
 ## 1. POVINNÁ PŘÍPRAVA
 
+### VÝKONOVÁ OCHRANA — POVINNÉ PRAVIDLO
+
+- **Nikdy nenačítej celý soubor `data/geography/relations-data.js` ani celý `data/geography/relations.json` při běžné tvorbě nebo kontrole jedné landing page.** Jde o velký globální dataset a jeho načítání do pracovní konverzace je zbytečně náročné.
+- Pro aktuální destinaci načti pouze její malý shard: `data/geography/relations/<destination-id>.json`.
+- Pro ověření route a jazyků používej jen potřebné záznamy z `data/geography/registry.json`; pokud je potřeba globální kontrola, použij skript/test, nikoli ruční načtení celého výstupu do konverzace.
+- `relations-data.js` je pouze kompatibilní/testovací artefakt. Nesmí být součástí běžné přípravy landing page ani produkčního importního řetězce.
+- Při přidání destinace aktualizuj geografická data generátorem `npm run geography:generate -- --add <destination-id>` a ověř, že generátor aktualizoval také `functions/_lib/relations-loader.js`. Loader se neupravuje ručně.
+- Pokud je nutné auditovat celou síť, pracuj skriptem a vypiš pouze souhrny, rozdíly nebo konkrétní dotčené destinace. Nevypisuj celý monolit do konverzace.
+
+
 Repozitář:
 `Wildwavestylez/EuropeExplorer`
 
