@@ -309,3 +309,47 @@ test("incremental plan rejects missing spatial and source-index cell shards", as
     /Invalid source-index cell shard/
   );
 });
+
+
+test("incremental plan rejects spatial and source-index manifests older than the immediately preceding registry version", async () => {
+  const oldDestinations = [
+    makeDestination("stale-version-a", 50, 16, ["cs"]),
+    makeDestination("stale-version-b", 50.01, 16.01, ["cs"])
+  ];
+  const oldRegistry = {registry_version: 90, destinations: oldDestinations};
+  const added = makeDestination("stale-version-new", 50.005, 16.005, ["cs"]);
+  const nextRegistry = {
+    registry_version: 91,
+    destinations: [...oldDestinations, added]
+  };
+  const previousIndex = buildSourceIndex(oldRegistry);
+  const previousSpatial = buildSpatialShards(oldRegistry);
+  let shardReads = 0;
+
+  await assert.rejects(
+    planIncrementalGeographyUpdate({
+      registry: nextRegistry,
+      rules: RULES,
+      destinationId: added.id,
+      spatialManifest: {
+        ...previousSpatial.manifest,
+        source_registry_version: 88
+      },
+      loadSpatialCell: async cell => {
+        shardReads += 1;
+        return previousSpatial.shards[cell.file];
+      },
+      sourceIndexManifest: {
+        ...previousIndex.manifest,
+        source_registry_version: 89
+      },
+      loadSourceIndexCell: async cell => {
+        shardReads += 1;
+        return previousIndex.shards[cell.file];
+      },
+      existingRelationIds: oldDestinations.map(destination => destination.id)
+    }),
+    /immediately preceding registry version/
+  );
+  assert.equal(shardReads, 0, "stale manifests must be rejected before loading shards");
+});
