@@ -242,6 +242,38 @@ function readGitDiff(base, head) {
   return execFileSync('git', ['diff', '--name-only', '--diff-filter=ACMR', base, head], {
     cwd: ROOT,
     encoding: 'utf8',
-  }).split('\\n').filter(Boolean)
+  }).split('\n').filter(Boolean)
 }
 
+
+function writeGithubOutput(file, plan) {
+  const lines = [
+    'test_files=' + plan.tests.join(' '),
+    'contract_slugs=' + plan.contractSlugs.join(','),
+    'run_spatial=' + String(plan.runSpatial),
+    'run_full_geography=' + String(plan.runFullGeography),
+    'run_build=' + String(plan.runBuild),
+    'skip_application_checks=' + String(plan.skipApplicationChecks),
+    'reasons=' + plan.reasons.join('; '),
+  ]
+  fs.appendFileSync(file, lines.join('\n') + '\n')
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const [base, head = 'HEAD', outputFlag, outputPath] = process.argv.slice(2)
+  if (!base) {
+    console.error('Usage: node scripts/testing/select-tests.mjs <base-sha> [head-sha] [--github-output <path>]')
+    process.exit(2)
+  }
+  let changed
+  try {
+    changed = readGitDiff(base, head)
+  } catch (error) {
+    console.error('Unable to calculate changed files. Refusing to skip tests.')
+    console.error(error.message)
+    process.exit(2)
+  }
+  const plan = selectTestPlan(changed)
+  if (outputFlag === '--github-output' && outputPath) writeGithubOutput(outputPath, plan)
+  console.log(JSON.stringify({ changed, ...plan }, null, 2))
+}
