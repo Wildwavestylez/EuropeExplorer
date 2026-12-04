@@ -2,9 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import { westBohemiaBreadcrumb, westBohemiaRelated, westBohemiaBreadcrumbSchema } from '../../functions/_lib/west-bohemia-navigation.js'
-import relationsData from '../../data/geography/relations.json' with { type: 'json' }
-
-const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
+import relationsData from './relation-shard-fixture.mjs';const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const destinations = ['cz-cheb', 'cz-karlovy-vary', 'cz-marianske-lazne', 'cz-plzen', 'cz-prestice', 'cz-plasy', 'cz-rokycany', 'cz-tachov']
 
 test('destination navigation renders generated geographic relationships, not a fixed city list', async () => {
