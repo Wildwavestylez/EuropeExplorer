@@ -1,7 +1,7 @@
 {
-  "registry_version": 60,
+  "registry_version": 61,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "supported_languages": [
     "cs",
     "de",
@@ -4073,7 +4073,48 @@
         "Trzynietz"
       ],
       "editorial_notes": "Průmyslové město s Třineckými železárnami založenými 1. dubna 1839; první písemná zmínka 1444, městská práva 1931. Historii hutnictví a regionu představuje Muzeum Třineckých železáren a města Třince; významnou stavbou je novogotický kostel sv. Alberta. Nad městem se zvedá Javorový (1032 m) v Moravskoslezských Beskydech. Reprezentativní bod je centrum města."
+    },
+    {
+      "id": "cz-frydek-mistek",
+      "name": "Frýdek-Místek",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/frydek-mistek",
+      "source_file": "functions/[lang]/places/czechia/frydek-mistek.js",
+      "coordinates": {
+        "lat": 49.685816,
+        "lon": 18.345829
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frýdek-Místek",
+        "de": "Friedeck-Mistek",
+        "en": "Frýdek-Místek",
+        "es": "Frýdek-Místek",
+        "fr": "Frýdek-Místek",
+        "it": "Frýdek-Místek",
+        "nl": "Frýdek-Místek"
+      },
+      "aliases": [
+        "Frydek-Mistek",
+        "Friedeck-Mistek",
+        "Friedek-Mistek"
+      ],
+      "editorial_notes": "Dvojměstí na obou březích Ostravice: moravský Místek s první písemnou zmínkou o předchůdci Friedeberg z roku 1267 a slezský Frýdek, který vyrostl kolem hradu ze 14. století. Frýdecký zámek hostí Muzeum Beskyd, Místek má historické náměstí Svobody s podloubím a mariánským sloupem. Obě města byla spojena 1. ledna 1943, úřední název Frýdek-Místek platí od 1. ledna 1955."
     }
   ]
 }
-
