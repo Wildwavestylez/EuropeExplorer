@@ -6,7 +6,7 @@ import { execFileSync } from 'node:child_process'
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const TESTS = path.join(ROOT, 'tests/geography')
 const CONTRACT_SOURCE = fs.readFileSync(path.join(TESTS, 'destination-page-contract.mjs'), 'utf8')
-const CONTRACT_PAGE_FILES = new Set([...CONTRACT_SOURCE.matchAll(/\\bfile:\\s*'([^']+)'/g)].map(match => match[1]))
+const CONTRACT_PAGE_FILES = new Set([...CONTRACT_SOURCE.matchAll(/\bfile:\s*'([^']+)'/g)].map(match => match[1]))
 
 const SPATIAL_TESTS = [
   'spatial-shards.test.mjs',
