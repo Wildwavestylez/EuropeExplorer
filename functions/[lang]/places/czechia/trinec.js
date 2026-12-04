@@ -49,7 +49,7 @@ const LANGS = {
     "support": "Entdecken Sie auf der Europe-Explorer-Karte die Sehenswürdigkeiten von Třinec und die Beskiden rund um die Stadt.",
     "cta": "Třinec auf der Karte entdecken",
     "storyTitle": "Vom Dorf zur Stadt des Stahls",
-    "story": "Bis ins frühe 19. Jahrhundert war Třinec ein Bauerndorf im Teschener Gebiet. Die erste schriftliche Erwähnung stammt aus dem Jahr 1444. Der Wandel begann am 1. April 1839, als die Teschener Kammer einen Holzkohle-Hochofen in Betrieb nahm und damit den Grundstein für die Eisenwerke legte. Die Umgebung bot Eisenerz, Kalkstein, Holz und Wasser. Eine weitere Wende brachte die Kaschau-Oderberger Bahn: Der Abschnitt zwischen Teschen und Žilina wurde 1871 eröffnet und erleichterte den Transport. Aus dem Dorf wurde allmählich eine Industriestadt, die 1931 das Stadtrecht erhielt. Das Museum der Třinecer Eisenwerke erzählt diese Entwicklung. Die neugotische St.-Alberts-Kirche erinnert an den Aufschwung, während sich über der Stadt der Javorový erhebt und die Werklandschaft mit den Beskiden verbindet.",
+    "story": "Bis ins frühe 19. Jahrhundert war Třinec ein Bauerndorf im Teschener Gebiet. Die erste schriftliche Erwähnung stammt aus dem Jahr 1444. Der Wandel begann am 1. April 1839, als die Teschener Kammer einen Holzkohle-Hochofen in Betrieb nahm und damit den Grundstein für die Eisenwerke legte. Die Umgebung bot Eisenerz, Kalkstein, Holz und Wasser. Eine weitere Wende brachte die Kaschau-Oderberger Bahn: Der Abschnitt zwischen Teschen und Žilina wurde 1871 eröffnet und erleichterte den Transport. Aus dem Dorf wurde allmählich eine Industriestadt, die 1931 das Stadtrecht erhielt. Das Museum der Třinecer Eisenwerke erzählt diese Entwicklung. Die neugotische St.-Alberts-Kirche erinnert an den Aufschwung, über der Stadt erhebt sich der Javorový und die Werklandschaft mit den Beskiden verbindet.",
     "factLabel": "Schon gewusst?",
     "fact": "Die Třinecer Eisenwerke wurden am 1. April 1839 gegründet und zählen heute zu den bedeutenden Stahlproduzenten Tschechiens.",
     "imageAlt": "Die Třinecer Eisenwerke vor dem Panorama der Mährisch-Schlesischen Beskiden",
@@ -147,7 +147,7 @@ function breadcrumbHtml(lang) {
     '<span aria-hidden="true">›</span>' +
     '<a href="/' + lang + '/places/czechia/north-moravia-silesia">' + escapeHtml(REGION[lang]) + '</a>' +
     '<span aria-hidden="true">›</span>' +
-    '<span aria-current="page">Český Těšín</span></nav>'
+    '<span aria-current="page">Třinec</span></nav>'
 }
 
 export async function onRequestGet({ params }) {
@@ -162,10 +162,10 @@ export async function onRequestGet({ params }) {
     {
       '@context': 'https://schema.org',
       '@type': 'City',
-      name: 'Český Těšín',
-      alternateName: ['Hawierzów'],
+      name: 'Třinec',
+      alternateName: ['Trzyniec', 'Trzynietz'],
       containedInPlace: { '@type': 'AdministrativeArea', name: 'Moravian-Silesian Region' },
-      geo: { '@type': 'GeoCoordinates', latitude: 49.746317, longitude: 18.625572 },
+      geo: { '@type': 'GeoCoordinates', latitude: 49.6775, longitude: 18.6708 },
       description: t.description,
       url: canonical,
       image: PHOTO.src
@@ -176,12 +176,12 @@ export async function onRequestGet({ params }) {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: COUNTRY[lang], item: SITE + '/' + lang + '/places/czechia' },
         { '@type': 'ListItem', position: 2, name: REGION[lang], item: SITE + '/' + lang + '/places/czechia/north-moravia-silesia' },
-        { '@type': 'ListItem', position: 3, name: 'Český Těšín', item: canonical }
+        { '@type': 'ListItem', position: 3, name: 'Třinec', item: canonical }
       ]
     }
   ]
 
-  const discovery = await destinationDiscoveryHtml(lang, 'cz-cesky-tesin')
+  const discovery = await destinationDiscoveryHtml(lang, 'cz-trinec')
   const html = [
     '<!doctype html>',
     '<html lang="' + lang + '">',
