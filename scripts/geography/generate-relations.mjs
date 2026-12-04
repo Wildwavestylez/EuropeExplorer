@@ -402,8 +402,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     console.log(
       "Generated nearest-eight relation shards from spatial cells: "
       + output.destination_count + " destinations; "
-      + diagnostics.loaded_cell_count + " cell loads; "
-      + diagnostics.loaded_destination_count + " destination records inspected. "
+      + diagnostics.unique_cell_file_count + " unique cell files read; "
+      + diagnostics.loaded_cell_count + " source-cell visits; "
+      + diagnostics.loaded_destination_count + " destination-record visits. "
       + "Legacy global artifacts were left untouched."
     );
   }
