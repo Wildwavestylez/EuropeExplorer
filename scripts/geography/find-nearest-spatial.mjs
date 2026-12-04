@@ -1,4 +1,4 @@
-import {haversineKm} from "./generate-relations.mjs";
+import {haversineKm} from "./distance.mjs";
 import {getSpatialCellLowerBoundKm} from "./spatial-shards.mjs";
 
 const eligible = destination =>
