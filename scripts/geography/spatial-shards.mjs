@@ -1,4 +1,4 @@
-import {haversineKm} from "./generate-relations.mjs";
+import {haversineKm} from "./distance.mjs";
 
 const clamp = (value, minimum, maximum) => Math.max(minimum, Math.min(maximum, value));
 
