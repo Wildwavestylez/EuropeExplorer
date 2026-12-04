@@ -154,7 +154,7 @@ export async function onRequestGet({ params }) {
     { '@type': 'ListItem', position: 3, name: 'Jihlava', item: canonical }
   ]
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'City', name: 'Jihlava', alternateName: ['Budweis', 'Budějce'], description: t.description, url: canonical, geo: { '@type': 'GeoCoordinates', latitude: 48.97456, longitude: 14.47428 } },
+    { '@context': 'https://schema.org', '@type': 'City', name: 'Jihlava', alternateName: ['Iglau'], description: t.description, url: canonical, geo: { '@type': 'GeoCoordinates', latitude: 49.395736, longitude: 15.590197 } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: breadcrumbItems }
   ]
   const html = `<!doctype html>
