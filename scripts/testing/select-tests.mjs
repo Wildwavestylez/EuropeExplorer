@@ -141,10 +141,24 @@ export function selectTestPlan(changedFiles) {
     if (file === 'functions/_lib/destination-discovery.js' || file === 'functions/[lang]/places/_middleware.js') {
       add('destination-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
-      addAllCities()
       runBuild = true
       hasApplicationChange = true
-      reasons.push('shared destination discovery pipeline changed')
+      reasons.push('shared discovery integration tests cover all registered destinations and locales')
+      continue
+    }
+
+    if (file === 'functions/_lib/prague-navigation.js') {
+      add('prague-navigation.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
+      continue
+    }
+
+    if (file === 'functions/_lib/west-bohemia-navigation.js') {
+      add('west-bohemia-navigation.test.mjs')
+      add('west-bohemia-region-page.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
       continue
     }
 
