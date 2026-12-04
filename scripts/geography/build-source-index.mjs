@@ -1,4 +1,5 @@
-import {haversineKm, validateRegistry} from "./generate-relations.mjs";
+import {haversineKm} from "./distance.mjs";
+import {validateRegistry} from "./validate-registry.mjs";
 import {getSpatialCellId, getSpatialCellLowerBoundKm} from "./spatial-shards.mjs";
 
 const eligible = destination =>
