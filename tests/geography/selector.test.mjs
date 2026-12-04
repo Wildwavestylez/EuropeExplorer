@@ -63,11 +63,13 @@ test('workflow changes validate the selector, runtime smoke test and build witho
   assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
 })
 
-test('targeted shared SSR contract runner executes only the requested destination', () => {
-  const result = spawnSync(process.execPath, ['--test', 'tests/geography/destination-page-contract.test.mjs'], {
+test('a real destination change runs its focused test and only its shared SSR contract', () => {
+  const plan = selectTestPlan(['functions/[lang]/places/czechia/chrudim.js'])
+  const files = plan.tests.map(name => 'tests/geography/' + name)
+  const result = spawnSync(process.execPath, ['--test', ...files], {
     cwd: ROOT,
     encoding: 'utf8',
-    env: { ...process.env, EE_CONTRACT_SLUGS: '/places/czechia/plzen' },
+    env: { ...process.env, EE_CONTRACT_SLUGS: plan.contractSlugs.join(',') },
   })
   assert.equal(result.status, 0, result.stdout + result.stderr)
 })
