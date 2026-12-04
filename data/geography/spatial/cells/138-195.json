@@ -1,0 +1,42 @@
+{
+  "cell_id": "138-195",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 15,
+    "maxLon": 16
+  },
+  "destinations": [
+    {
+      "id": "cz-slavonice",
+      "name": "Slavonice",
+      "route": "/places/czechia/slavonice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.9979,
+        "lon": 15.3512
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Slavonice",
+        "de": "Slavonice",
+        "en": "Slavonice",
+        "es": "Slavonice",
+        "fr": "Slavonice",
+        "it": "Slavonice",
+        "nl": "Slavonice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
