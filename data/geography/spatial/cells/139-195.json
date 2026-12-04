@@ -1,0 +1,127 @@
+{
+  "cell_id": "139-195",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 15,
+    "maxLon": 16
+  },
+  "destinations": [
+    {
+      "id": "cz-chrudim",
+      "name": "Chrudim",
+      "route": "/places/czechia/chrudim",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.95127,
+        "lon": 15.79532
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chrudim",
+        "de": "Chrudim",
+        "en": "Chrudim",
+        "es": "Chrudim",
+        "fr": "Chrudim",
+        "it": "Chrudim",
+        "nl": "Chrudim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-jindrichuv-hradec",
+      "name": "Jindřichův Hradec",
+      "route": "/places/czechia/jindrichuv-hradec",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.144,
+        "lon": 15.003
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-kutna-hora",
+      "name": "Kutná Hora",
+      "route": "/places/czechia/kutna-hora",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9489,
+        "lon": 15.2683
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kutná Hora",
+        "de": "Kuttenberg",
+        "en": "Kutná Hora",
+        "es": "Kutná Hora",
+        "fr": "Kutná Hora",
+        "it": "Kutná Hora",
+        "nl": "Kutná Hora"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-trebic",
+      "name": "Třebíč",
+      "route": "/places/czechia/trebic",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2149,
+        "lon": 15.8817
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Třebíč",
+        "de": "Trebitsch",
+        "en": "Třebíč",
+        "es": "Třebíč",
+        "fr": "Třebíč",
+        "it": "Třebíč",
+        "nl": "Třebíč"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
