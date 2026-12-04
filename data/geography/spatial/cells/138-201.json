@@ -1,0 +1,34 @@
+{
+  "cell_id": "138-201",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 21,
+    "maxLon": 22
+  },
+  "destinations": [
+    {
+      "id": "sk-kosice",
+      "name": "Košice",
+      "route": "/places/slovakia/kosice",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7209,
+        "lon": 21.2577
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
