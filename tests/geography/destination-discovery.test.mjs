@@ -7,7 +7,7 @@ import { onRequest } from "../../functions/[lang]/places/_middleware.js";
 
 const locales=["cs","de","en","es","fr","it","nl"];
 
-test("every registered destination has eight generated neighbours in each implemented locale",()=>{
+test("every registered destination has eight generated neighbours in each implemented locale", async () => {
  assert.equal(relations.generation_mode,"global_nearest_eight");
  assert.equal(relations.destination_count,registry.destinations.filter(x=>x.record_status==="active"&&["source_implemented","published"].includes(x.publication_status)).length);
  for(const d of registry.destinations.filter(x=>x.record_status==="active"&&["source_implemented","published"].includes(x.publication_status))){
@@ -20,10 +20,10 @@ test("every registered destination has eight generated neighbours in each implem
  }
 });
 
-test("shared discovery renderer localizes all seven languages and uses generated hrefs",()=>{
+test("shared discovery renderer localizes all seven languages and uses generated hrefs", async () => {
  for(const lang of locales){
   for(const d of registry.destinations.filter(x=>x.record_status==="active")){
-   const html=destinationDiscoveryHtml(lang,d.id);
+   const html=await destinationDiscoveryHtml(lang,d.id);
    assert.equal((html.match(/id="destination-discovery"/g)||[]).length,1,d.id+" "+lang+" must render exactly one shared discovery section");
    for(const item of relations.relations[d.id][lang]) assert.ok(html.includes('href="/'+lang+item.route+'"'));
   }
