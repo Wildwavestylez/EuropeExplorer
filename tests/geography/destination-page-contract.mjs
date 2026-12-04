@@ -69,6 +69,7 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   { file: 'dvur-kralove-nad-labem.js', slug: '/places/czechia/dvur-kralove-nad-labem', name: 'Dvůr Králové nad Labem', lat: '50.4339', lon: '15.8136' },
   { file: 'jaromer.js', slug: '/places/czechia/jaromer', name: 'Jaroměř', lat: '50.356', lon: '15.9213' },
   { file: 'rychnov-nad-kneznou.js', slug: '/places/czechia/rychnov-nad-kneznou', name: 'Rychnov nad Kněžnou', lat: '50.16617', lon: '16.27537' },
+  { file: 'pardubice.js', slug: '/places/czechia/pardubice', name: 'Pardubice', lat: '50.0383643', lon: '15.7790772' },
 ]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
