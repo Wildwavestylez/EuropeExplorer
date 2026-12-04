@@ -1,5 +1,5 @@
 {
-  "registry_version": 48,
+  "registry_version": 49,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3586,6 +3586,47 @@
       ],
       "editorial_notes": "Historické město v Kraji Vysočina a přirozená brána do Českomoravské vrchoviny. Reprezentativní bod je na Masarykově náměstí. Městská památková rezervace byla vyhlášena roku 1969. Významné cíle: městské opevnění se třemi dochovanými branami, kostel sv. Bartoloměje, Šrejnarovský dům, Fárův dům, zámek pánů z Říčan a Muzeum rekordů a kuriozit v Dolní (Jihlavské) bráně.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-humpolec",
+      "name": "Humpolec",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/humpolec",
+      "source_file": "functions/[lang]/places/czechia/humpolec.js",
+      "coordinates": {
+        "lat": 49.5415,
+        "lon": 15.3598
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Humpolec",
+        "de": "Humpoletz",
+        "en": "Humpolec",
+        "es": "Humpolec",
+        "fr": "Humpolec",
+        "it": "Humpolec",
+        "nl": "Humpolec"
+      },
+      "aliases": [
+        "Humpoletz",
+        "Humpolec"
+      ],
+      "editorial_notes": "Historické město na staré zemské cestě mezi Čechami a Moravou. Reprezentativní bod je na Horním náměstí. První písemné zmínky pocházejí z 12. století; stříbrné doly ve 13. století vystřídalo soukenictví, které městu vyneslo přezdívku Český Manchester. Pivovar založený roku 1597 navazuje dnes Rodinný pivovar Bernard. Významné cíle: gotický kostel sv. Mikuláše s vyhlídkovou věží, čtvrť Zichpil s židovským dědictvím a tolerančním kostelem z roku 1785, Medova vila od Josefa Gočára, galerie 8smička a zřícenina hradu Orlík s rozhlednou. Město je známé také filmovou hláškou o Hliníkovi."
     }
   ]
 }
