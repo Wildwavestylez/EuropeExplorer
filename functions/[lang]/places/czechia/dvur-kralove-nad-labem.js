@@ -1,4 +1,4 @@
-import relationsData from '../../../../data/geography/relations-data.js'
+import {getDestinationRelations} from '../../../_lib/relations-loader.js'
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/dvur-kralove-nad-labem'
@@ -142,8 +142,8 @@ const DISCOVERY = {
 }
 function esc(value=''){return String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]))}
 function mapUrl(lang){const p=new URLSearchParams({view:'map',country:'CZ',lat:CENTER.lat,lon:CENTER.lon,zoom:CENTER.zoom,lang});return '/?'+p.toString()}
-function relatedHtml(lang){
-  const copy=DISCOVERY[lang], links=relationsData.relations?.['cz-dvur-kralove-nad-labem']?.[lang]??[]
+async function relatedHtml(lang){
+  const copy=DISCOVERY[lang], relations=await getDestinationRelations('cz-dvur-kralove-nad-labem'), links=relations?.[lang]??[]
   if(!links.length)return ''
   const cards=links.map(item=>'<a class="related-card" href="/'+lang+esc(item.route)+'"><strong>'+esc(item.name)+'</strong><span>'+esc(TYPE[lang][item.type]||TYPE[lang].other)+'</span><small>'+esc(copy.distance)+' '+item.distance_km+' km</small></a>').join('')
   return '<section class="related" aria-labelledby="related-title"><div class="related-inner"><h2 id="related-title">'+esc(copy.heading)+'</h2><p>'+esc(copy.intro)+'</p><div class="related-grid">'+cards+'</div></div></section>'
@@ -179,7 +179,7 @@ export async function onRequestGet({params}){
 <body><div class="shell"><header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
 <main><section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${esc(COUNTRY[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">Dvůr Králové nad Labem</span></nav><div class="hero-grid"><div class="copy"><div class="kicker">${esc(t.kicker)}</div><h1>Dvůr Králové nad Labem</h1><p class="lead">${esc(t.lead)}</p><p class="map-support">${esc(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${esc(t.cta)} <span aria-hidden="true">↗</span></a></div>
 <figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="961" alt="${esc(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/User:Gabriela_Hojn%C3%A1" target="_blank" rel="noopener noreferrer">${PHOTO.author}</a> · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></section>
-<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${esc(t.storyTitle)}</h2><p>${esc(t.story)}</p><div class="fact"><strong>${esc(t.factLabel)}</strong> ${esc(t.fact)}</div></article></section>${relatedHtml(lang)}</main>
+<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${esc(t.storyTitle)}</h2><p>${esc(t.story)}</p><div class="fact"><strong>${esc(t.factLabel)}</strong> ${esc(t.fact)}</div></article></section>${await relatedHtml(lang)}</main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia">${esc(t.back)} ↗</a></footer></div></body></html>`
   return new Response(html,{headers:{'content-type':'text/html; charset=utf-8','cache-control':'public, max-age=300, s-maxage=1800','x-content-type-options':'nosniff'}})
 }
