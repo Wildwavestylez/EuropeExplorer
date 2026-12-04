@@ -52,7 +52,7 @@ test('Nové Město na Moravě has eight localized nearby destinations in the Eur
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const html = await destinationDiscoveryHtml(locale, 'cz-nove-mesto-na-morave')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale)
-    assert.ok(html.includes('Nové Město na Moravě') || locale === 'de', locale + ': region context')
+    assert.ok(html.includes('destination-discovery-region'), locale + ': region context')
   }
 })
 
