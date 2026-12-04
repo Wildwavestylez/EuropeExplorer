@@ -15,7 +15,16 @@
     "active_implemented_routes_only": true,
     "require_matching_locale": true,
     "deterministic_order": true,
-    "recalculate_all_destinations": true
+    "recalculate_all_destinations": true,
+    "incremental_add_mode": "update_new_destination_and_only_potentially_affected_sources",
+    "incremental_add_requires_current_baseline": true,
+    "full_rebuild_for": [
+      "coordinate_changes",
+      "destination_removal",
+      "destination_pause_or_archive",
+      "stale_or_missing_generated_baseline",
+      "non_additive_registry_changes"
+    ]
   },
   "distance": {
     "method": "haversine",
@@ -35,7 +44,9 @@
     "Only exact Haversine distance determines rank; parent-child, significance, destination type, and manual overrides do not influence selection.",
     "Distances are ranked using unrounded values and displayed rounded to whole kilometres.",
     "A relevant registry or coordinate change regenerates the entire network.",
-    "Candidate discovery expands through configured radii until eight locale-eligible destinations are found; if fewer than eight exist in the registry, all available destinations are returned."
+    "Candidate discovery expands through configured radii until eight locale-eligible destinations are found; if fewer than eight exist in the registry, all available destinations are returned.",
+    "A single newly added destination should use incremental add mode; only its own relation list and existing source lists it can displace are recalculated.",
+    "Full generation remains the correctness fallback for removals, pauses, coordinate changes, or an untrusted baseline."
   ],
   "search": {
     "initial_radii_km": [
