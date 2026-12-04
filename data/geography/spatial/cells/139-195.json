@@ -277,6 +277,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-zdar-nad-sazavou",
+      "name": "Žďár nad Sázavou",
+      "route": "/places/czechia/zdar-nad-sazavou",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.56218,
+        "lon": 15.940138
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Žďár nad Sázavou",
+        "de": "Saar",
+        "en": "Žďár nad Sázavou",
+        "es": "Žďár nad Sázavou",
+        "fr": "Žďár nad Sázavou",
+        "it": "Žďár nad Sázavou",
+        "nl": "Žďár nad Sázavou"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
