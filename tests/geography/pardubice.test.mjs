@@ -39,7 +39,7 @@ test('Pardubice uses the verified Renaissance castle photograph with complete at
   assert.ok(html.includes('CC BY-SA 4.0'))
   assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'))
   assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Pardubice,_z%C3%A1mek,_hlavn%C3%AD_fas%C3%A1da_a_hodinov%C3%A1_v%C4%9B%C5%BE.jpg'))
-  assert.match(html, /class="hero-photo"[^>]+width="1280" height="960" alt=/)
+  assert.match(html, /class="hero-photo"[^>]+width="960" height="720" alt=/)
   assert.match(html, /\.hero-photo\{display:block;width:100%;height:auto;object-fit:contain/)
 })
 
