@@ -1,5 +1,5 @@
 {
-  "registry_version": 59,
+  "registry_version": 60,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -4032,7 +4032,47 @@
         "Těšín"
       ],
       "editorial_notes": "Pohraniční město na levém břehu Olše, oddělené od historického Těšína rozhodnutím z 28. července 1920. Charakteristickými motivy jsou společný příběh s polským Cieszynem, kavárna Avion a Muzeum Těšínska."
+    },
+    {
+      "id": "cz-trinec",
+      "name": "Třinec",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/trinec",
+      "source_file": "functions/[lang]/places/czechia/trinec.js",
+      "coordinates": {
+        "lat": 49.6775,
+        "lon": 18.6708
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Třinec",
+        "de": "Trzynietz",
+        "en": "Třinec",
+        "es": "Třinec",
+        "fr": "Třinec",
+        "it": "Třinec",
+        "nl": "Třinec"
+      },
+      "aliases": [
+        "Trzyniec",
+        "Trzynietz"
+      ],
+      "editorial_notes": "Průmyslové město s Třineckými železárnami založenými 1. dubna 1839; první písemná zmínka 1444, městská práva 1931. Historii hutnictví a regionu představuje Muzeum Třineckých železáren a města Třince; významnou stavbou je novogotický kostel sv. Alberta. Nad městem se zvedá Javorový (1032 m) v Moravskoslezských Beskydech. Reprezentativní bod je centrum města."
     }
   ]
 }
-
