@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-kolin",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-benesov",
+        "name": "Benešov",
+        "route": "/places/czechia/benesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kuttenberg",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-podebrady",
+        "name": "Podiebrad",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubitz",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-benesov",
+        "name": "Beneschau",
+        "route": "/places/czechia/benesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Gitschin",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Jungbunzlau",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-benesov",
+        "name": "Benešov",
+        "route": "/places/czechia/benesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-benesov",
+        "name": "Benešov",
+        "route": "/places/czechia/benesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-benesov",
+        "name": "Benešov",
+        "route": "/places/czechia/benesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-benesov",
+        "name": "Benešov",
+        "route": "/places/czechia/benesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-nymburk",
+        "name": "Nymburk",
+        "route": "/places/czechia/nymburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-benesov",
+        "name": "Benešov",
+        "route": "/places/czechia/benesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ]
+  }
+}
