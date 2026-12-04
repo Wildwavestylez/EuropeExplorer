@@ -1,0 +1,35 @@
+# Change-based CI validation
+
+The production validation workflow on `main` selects checks from the files changed in the push. The goal is to catch relevant regressions without making an unrelated legacy test block every small release.
+
+## Push validation matrix
+
+| Changed area | Required checks |
+| --- | --- |
+| One destination route | Its focused destination test; the shared SSR contract for that destination when it is in the current contract registry; production build |
+| Shared destination discovery or places middleware | Discovery/runtime integration tests, dependent destination tests, production build |
+| Relation loader or relation shards | Pages Functions relation smoke tests and discovery checks, production build |
+| Spatial generation scripts or spatial/source-index shards | Spatial/source-index data checks, spatial migration and incremental tests, full nearest-eight regeneration, generated-output diff check, production build |
+| Destination registry or generation rules | Registry/generator/discovery checks, destination-focused tests, spatial checks and production build |
+| Region registry or a regional landing page | Region validation and regional-page tests, production build |
+| Shared country-guide renderer/data | Country-guide tests and production build |
+| Documentation only | No application tests or build |
+| Unknown application paths | Full geography suite plus production build (fail-closed) |
+
+The selector is implemented in `scripts/testing/select-tests.mjs`. Its rules are tested in `tests/geography/selector.test.mjs`.
+
+## Shared SSR contract
+
+`tests/geography/destination-page-contract.mjs` remains the single source of truth for the common destination-page contract. A route change runs only the relevant entry using `EE_CONTRACT_SLUGS`; changing the shared contract definition or its test runs the complete current contract registry. Common SEO, localization, SSR, map and page-layout checks must not be copied into every city test.
+
+## Full audit
+
+The full geography suite remains available through `workflow_dispatch` and runs automatically every Monday at 04:17 UTC. It is intentionally separate from normal push validation. Failures in this audit are not hidden; they are reported without making unrelated destination checks part of every ordinary push.
+
+## Safety rules
+
+- Changes are committed directly to `main`; no branch or pull-request workflow is used.
+- An unknown application dependency change falls back to the full geography suite rather than silently skipping coverage.
+- Application code changes run the production build.
+- Spatial regeneration is followed by a generated-output diff check so generated files cannot be left uncommitted.
+- Documentation-only commits skip application checks.
