@@ -30,6 +30,10 @@ export function buildSpatialShards(registry) {
     }
     ids.add(destination.id);
 
+    if (!Array.isArray(destination.supported_languages) || !destination.supported_languages.length) {
+      throw new Error("Missing supported languages for " + destination.id);
+    }
+
     const coordinates = destination.coordinates;
     const cellId = getSpatialCellId({
       lat: coordinates?.lat,
@@ -48,9 +52,6 @@ export function buildSpatialShards(registry) {
       publication_status: destination.publication_status
     };
 
-    if (!Array.isArray(record.supported_languages) || !record.supported_languages.length) {
-      throw new Error("Missing supported languages for " + destination.id);
-    }
     if (!record.route || !record.country_code || !record.name) {
       throw new Error("Missing discovery metadata for " + destination.id);
     }
