@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight_incremental_add",
-  "source_registry_version": 35,
+  "source_registry_version": 36,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -21,7 +21,7 @@
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 82,
+  "destination_count": 83,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -986,6 +986,14 @@
           "distance_km": 111
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1008,14 +1016,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 126
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 128
         }
       ],
       "de": [
@@ -1052,6 +1052,14 @@
           "distance_km": 111
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubitz",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1074,14 +1082,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 126
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kuttenberg",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 128
         }
       ],
       "en": [
@@ -1118,6 +1118,14 @@
           "distance_km": 111
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1140,14 +1148,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 126
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 128
         }
       ],
       "es": [
@@ -1184,6 +1184,14 @@
           "distance_km": 111
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1206,14 +1214,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 126
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 128
         }
       ],
       "fr": [
@@ -1250,6 +1250,14 @@
           "distance_km": 111
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1272,14 +1280,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 126
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 128
         }
       ],
       "it": [
@@ -1316,6 +1316,14 @@
           "distance_km": 111
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1338,14 +1346,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 126
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 128
         }
       ],
       "nl": [
@@ -1382,6 +1382,14 @@
           "distance_km": 111
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1404,14 +1412,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 126
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 128
         }
       ]
     },
@@ -6530,6 +6530,14 @@
           "distance_km": 17
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -6576,14 +6584,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "de": [
@@ -6594,6 +6594,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 17
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubitz",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
         },
         {
           "id": "cz-dvur-kralove-nad-labem",
@@ -6642,14 +6650,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
         }
       ],
       "en": [
@@ -6660,6 +6660,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 17
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
         },
         {
           "id": "cz-dvur-kralove-nad-labem",
@@ -6705,14 +6713,6 @@
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
@@ -6728,6 +6728,14 @@
           "distance_km": 17
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -6771,14 +6779,6 @@
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
@@ -6794,6 +6794,14 @@
           "distance_km": 17
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -6837,14 +6845,6 @@
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
@@ -6860,6 +6860,14 @@
           "distance_km": 17
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -6903,14 +6911,6 @@
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
@@ -6926,6 +6926,14 @@
           "distance_km": 17
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -6969,14 +6977,6 @@
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 49
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
@@ -10722,6 +10722,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -10752,14 +10760,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Václavské náměstí",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 55
         }
       ],
       "de": [
@@ -10786,6 +10786,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 21
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubitz",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
         },
         {
           "id": "cz-benesov",
@@ -10818,14 +10826,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Wenzelsplatz",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 55
         }
       ],
       "en": [
@@ -10854,6 +10854,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -10884,14 +10892,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Wenceslas Square",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 55
         }
       ],
       "es": [
@@ -10920,6 +10920,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -10950,14 +10958,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Plaza de Wenceslao",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 55
         }
       ],
       "fr": [
@@ -10986,6 +10986,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -11016,14 +11024,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Place Venceslas",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 55
         }
       ],
       "it": [
@@ -11052,6 +11052,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -11082,14 +11090,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Piazza San Venceslao",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 55
         }
       ],
       "nl": [
@@ -11118,6 +11118,14 @@
           "distance_km": 21
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -11148,14 +11156,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Wenceslausplein",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 55
         }
       ]
     },
@@ -11186,6 +11186,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -11216,14 +11224,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Václavské náměstí",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
         }
       ],
       "de": [
@@ -11250,6 +11250,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 31
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubitz",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
         },
         {
           "id": "cz-benesov",
@@ -11282,14 +11290,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Wenzelsplatz",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
         }
       ],
       "en": [
@@ -11318,6 +11318,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -11348,14 +11356,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Wenceslas Square",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
         }
       ],
       "es": [
@@ -11384,6 +11384,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -11414,14 +11422,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Plaza de Wenceslao",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
         }
       ],
       "fr": [
@@ -11450,6 +11450,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -11480,14 +11488,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Place Venceslas",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
         }
       ],
       "it": [
@@ -11516,6 +11516,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -11546,14 +11554,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Piazza San Venceslao",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
         }
       ],
       "nl": [
@@ -11582,6 +11582,14 @@
           "distance_km": 31
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-benesov",
           "name": "Benešov",
           "route": "/places/czechia/benesov",
@@ -11612,14 +11620,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-prague-wenceslas-square",
-          "name": "Wenceslausplein",
-          "route": "/places/czechia/prague/wenceslas-square",
-          "country_code": "CZ",
-          "type": "landmark",
-          "distance_km": 62
         }
       ]
     },
@@ -15386,20 +15386,20 @@
           "distance_km": 46
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-semily",
-          "name": "Semily",
-          "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "de": [
@@ -15452,20 +15452,20 @@
           "distance_km": 46
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubitz",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-jicin",
           "name": "Gitschin",
           "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-semily",
-          "name": "Semily",
-          "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "en": [
@@ -15518,20 +15518,20 @@
           "distance_km": 46
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-semily",
-          "name": "Semily",
-          "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "es": [
@@ -15584,20 +15584,20 @@
           "distance_km": 46
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-semily",
-          "name": "Semily",
-          "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "fr": [
@@ -15650,20 +15650,20 @@
           "distance_km": 46
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-semily",
-          "name": "Semily",
-          "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "it": [
@@ -15716,20 +15716,20 @@
           "distance_km": 46
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-semily",
-          "name": "Semily",
-          "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ],
       "nl": [
@@ -15782,20 +15782,20 @@
           "distance_km": 46
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
           "id": "cz-jicin",
           "name": "Jičín",
           "route": "/places/czechia/jicin",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 58
-        },
-        {
-          "id": "cz-semily",
-          "name": "Semily",
-          "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 62
         }
       ]
     },
@@ -18162,6 +18162,14 @@
           "distance_km": 37
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Václavské náměstí",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -18175,14 +18183,6 @@
           "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Staroměstské náměstí",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 50
         }
       ],
@@ -18228,6 +18228,14 @@
           "distance_km": 37
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubitz",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Wenzelsplatz",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -18241,14 +18249,6 @@
           "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Altstädter Ring",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 50
         }
       ],
@@ -18294,6 +18294,14 @@
           "distance_km": 37
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Wenceslas Square",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -18307,14 +18315,6 @@
           "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Old Town Square",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 50
         }
       ],
@@ -18360,6 +18360,14 @@
           "distance_km": 37
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Plaza de Wenceslao",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -18373,14 +18381,6 @@
           "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Plaza de la Ciudad Vieja",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 50
         }
       ],
@@ -18426,6 +18426,14 @@
           "distance_km": 37
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Place Venceslas",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -18439,14 +18447,6 @@
           "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Place de la Vieille-Ville",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 50
         }
       ],
@@ -18492,6 +18492,14 @@
           "distance_km": 37
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Piazza San Venceslao",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -18505,14 +18513,6 @@
           "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Piazza della Città Vecchia",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 50
         }
       ],
@@ -18558,6 +18558,14 @@
           "distance_km": 37
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
           "id": "cz-prague-wenceslas-square",
           "name": "Wenceslausplein",
           "route": "/places/czechia/prague/wenceslas-square",
@@ -18571,14 +18579,6 @@
           "route": "/places/czechia/turnov",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 50
-        },
-        {
-          "id": "cz-prague-old-town",
-          "name": "Oudestadsplein",
-          "route": "/places/czechia/prague/old-town-square",
-          "country_code": "CZ",
-          "type": "landmark",
           "distance_km": 50
         }
       ]
@@ -25114,6 +25114,14 @@
           "distance_km": 111
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -25136,14 +25144,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 126
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 127
         }
       ],
       "de": [
@@ -25180,6 +25180,14 @@
           "distance_km": 111
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubitz",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -25202,14 +25210,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 126
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kuttenberg",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 127
         }
       ],
       "en": [
@@ -25246,6 +25246,14 @@
           "distance_km": 111
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -25268,14 +25276,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 126
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 127
         }
       ],
       "es": [
@@ -25312,6 +25312,14 @@
           "distance_km": 111
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -25334,14 +25342,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 126
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 127
         }
       ],
       "fr": [
@@ -25378,6 +25378,14 @@
           "distance_km": 111
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -25400,14 +25408,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 126
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 127
         }
       ],
       "it": [
@@ -25444,6 +25444,14 @@
           "distance_km": 111
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -25466,14 +25474,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 126
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 127
         }
       ],
       "nl": [
@@ -25510,6 +25510,14 @@
           "distance_km": 111
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -25532,14 +25540,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 126
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 127
         }
       ]
     },
@@ -27450,20 +27450,20 @@
           "distance_km": 91
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 93
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 103
         }
       ],
       "de": [
@@ -27516,20 +27516,20 @@
           "distance_km": 91
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubitz",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kuttenberg",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 93
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 103
         }
       ],
       "en": [
@@ -27582,20 +27582,20 @@
           "distance_km": 91
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 93
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 103
         }
       ],
       "es": [
@@ -27648,20 +27648,20 @@
           "distance_km": 91
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 93
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 103
         }
       ],
       "fr": [
@@ -27714,20 +27714,20 @@
           "distance_km": 91
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 93
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 103
         }
       ],
       "it": [
@@ -27780,20 +27780,20 @@
           "distance_km": 91
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 93
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 103
         }
       ],
       "nl": [
@@ -27846,20 +27846,20 @@
           "distance_km": 91
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 92
+        },
+        {
           "id": "cz-kutna-hora",
           "name": "Kutná Hora",
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 93
-        },
-        {
-          "id": "cz-kolin",
-          "name": "Kolín",
-          "route": "/places/czechia/kolin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 103
         }
       ]
     },
@@ -36738,9 +36738,9 @@
           "distance_km": 39
         },
         {
-          "id": "cz-rychnov-nad-kneznou",
-          "name": "Rychnov nad Kněžnou",
-          "route": "/places/czechia/rychnov-nad-kneznou",
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
@@ -36804,9 +36804,9 @@
           "distance_km": 39
         },
         {
-          "id": "cz-rychnov-nad-kneznou",
-          "name": "Reichenau an der Knieschna",
-          "route": "/places/czechia/rychnov-nad-kneznou",
+          "id": "cz-pardubice",
+          "name": "Pardubitz",
+          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
@@ -36870,9 +36870,9 @@
           "distance_km": 39
         },
         {
-          "id": "cz-rychnov-nad-kneznou",
-          "name": "Rychnov nad Kněžnou",
-          "route": "/places/czechia/rychnov-nad-kneznou",
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
@@ -36936,9 +36936,9 @@
           "distance_km": 39
         },
         {
-          "id": "cz-rychnov-nad-kneznou",
-          "name": "Rychnov nad Kněžnou",
-          "route": "/places/czechia/rychnov-nad-kneznou",
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
@@ -37002,9 +37002,9 @@
           "distance_km": 39
         },
         {
-          "id": "cz-rychnov-nad-kneznou",
-          "name": "Rychnov nad Kněžnou",
-          "route": "/places/czechia/rychnov-nad-kneznou",
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
@@ -37068,9 +37068,9 @@
           "distance_km": 39
         },
         {
-          "id": "cz-rychnov-nad-kneznou",
-          "name": "Rychnov nad Kněžnou",
-          "route": "/places/czechia/rychnov-nad-kneznou",
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
@@ -37134,9 +37134,9 @@
           "distance_km": 39
         },
         {
-          "id": "cz-rychnov-nad-kneznou",
-          "name": "Rychnov nad Kněžnou",
-          "route": "/places/czechia/rychnov-nad-kneznou",
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
@@ -37186,6 +37186,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
@@ -37200,14 +37208,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-semily",
-          "name": "Semily",
-          "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "de": [
@@ -37252,6 +37252,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubitz",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-vrchlabi",
           "name": "Hohenelbe",
           "route": "/places/czechia/vrchlabi",
@@ -37266,14 +37274,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-semily",
-          "name": "Semily",
-          "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "en": [
@@ -37318,6 +37318,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
@@ -37332,14 +37340,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-semily",
-          "name": "Semily",
-          "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "es": [
@@ -37384,6 +37384,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
@@ -37398,14 +37406,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-semily",
-          "name": "Semily",
-          "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "fr": [
@@ -37450,6 +37450,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
@@ -37464,14 +37472,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-semily",
-          "name": "Semily",
-          "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "it": [
@@ -37516,6 +37516,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
@@ -37530,14 +37538,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-semily",
-          "name": "Semily",
-          "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "nl": [
@@ -37582,6 +37582,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
@@ -37596,14 +37604,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 41
-        },
-        {
-          "id": "cz-semily",
-          "name": "Semily",
-          "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ]
     },
@@ -37632,6 +37632,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 33
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
         },
         {
           "id": "cz-dvur-kralove-nad-labem",
@@ -37664,14 +37672,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 76
         }
       ],
       "de": [
@@ -37698,6 +37698,14 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 33
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubitz",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
         },
         {
           "id": "cz-dvur-kralove-nad-labem",
@@ -37730,14 +37738,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kuttenberg",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 76
         }
       ],
       "en": [
@@ -37766,6 +37766,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -37796,14 +37804,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 76
         }
       ],
       "es": [
@@ -37832,6 +37832,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -37862,14 +37870,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 76
         }
       ],
       "fr": [
@@ -37898,6 +37898,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -37928,14 +37936,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 76
         }
       ],
       "it": [
@@ -37964,6 +37964,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -37994,14 +38002,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 76
         }
       ],
       "nl": [
@@ -38030,6 +38030,14 @@
           "distance_km": 33
         },
         {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -38060,6 +38068,26 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 72
+        }
+      ]
+    },
+    "cz-pardubice": {
+      "cs": [
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
         },
         {
           "id": "cz-kutna-hora",
@@ -38067,7 +38095,443 @@
           "route": "/places/czechia/kutna-hora",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 76
+          "distance_km": 38
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Königgrätz",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kuttenberg",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Reichenau an der Knieschna",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Königinhof an der Elbe",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Podiebrad",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Nachod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 19
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 38
+        },
+        {
+          "id": "cz-kolin",
+          "name": "Kolín",
+          "route": "/places/czechia/kolin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-podebrady",
+          "name": "Poděbrady",
+          "route": "/places/czechia/podebrady",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 49
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
         }
       ]
     }
