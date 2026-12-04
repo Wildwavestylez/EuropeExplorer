@@ -165,7 +165,7 @@ export async function onRequestGet({ params }) {
       name: 'Krnov',
       alternateName: ['Jägerndorf'],
       containedInPlace: { '@type': 'AdministrativeArea', name: 'Moravian-Silesian Region' },
-      geo: { '@type': 'GeoCoordinates', latitude: 49.9903794, longitude: 17.4647331 },
+      geo: { '@type': 'GeoCoordinates', latitude: 50.08976, longitude: 17.7035 },
       description: t.description,
       url: canonical,
       image: PHOTO.src
