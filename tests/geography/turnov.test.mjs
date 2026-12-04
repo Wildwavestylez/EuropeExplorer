@@ -5,8 +5,7 @@ import { onRequestGet } from '../../functions/[lang]/places/czechia/turnov.js'
 
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
-const relations = JSON.parse(readFileSync(new URL('../../data/geography/relations.json', import.meta.url), 'utf8'))
-const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
+import relations from './relation-shard-fixture.mjs';const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 
 test('Turnov renders its credited square photograph and localized story in all seven locales', async () => {
   for (const locale of ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']) {
