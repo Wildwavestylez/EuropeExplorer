@@ -1,5 +1,5 @@
 {
-  "registry_version": 32,
+  "registry_version": 33,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3082,6 +3082,49 @@
         "Vrchlabi"
       ],
       "editorial_notes": "Historické město v údolí horního Labe a vstupní centrum do středních Krkonoš. Renesanční zámek Kryštofa Gendorfa dokončený roku 1546, původně s dvanáctimetrovým vodním příkopem a třemi mosty; panství Albrechta z Valdštejna od roku 1624, místní železárny a zbrojní výroba; augustiniánský klášter založený roku 1705. Reprezentativní bod je renesanční zámek.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-dvur-kralove-nad-labem",
+      "name": "Dvůr Králové nad Labem",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/dvur-kralove-nad-labem",
+      "source_file": "functions/[lang]/places/czechia/dvur-kralove-nad-labem.js",
+      "coordinates": {
+        "lat": 50.4339,
+        "lon": 15.8136
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dvůr Králové nad Labem",
+        "de": "Königinhof an der Elbe",
+        "en": "Dvůr Králové nad Labem",
+        "es": "Dvůr Králové nad Labem",
+        "fr": "Dvůr Králové nad Labem",
+        "it": "Dvůr Králové nad Labem",
+        "nl": "Dvůr Králové nad Labem"
+      },
+      "aliases": [
+        "Dvůr Králové",
+        "Dvur Kralove nad Labem",
+        "Königinhof an der Elbe"
+      ],
+      "editorial_notes": "Historické město na horním Labi s dominantou kostela sv. Jana Křtitele. Středověké osídlení kolem roku 1200, první písemná zmínka 1270; příběh Rukopisu královédvorského, jehož pravost je vyvrácena; významná textilní výroba od cechů 16. století přes manufaktury od konce 18. století až po přezdívku Český Manchester. Městské muzeum sídlí v barokním Kohoutově dvoře.",
       "created_from": "new_city_landing_page"
     }
   ]
