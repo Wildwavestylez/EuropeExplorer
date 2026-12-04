@@ -147,7 +147,7 @@ function breadcrumbHtml(lang) {
     '<span aria-hidden="true">›</span>' +
     '<a href="/' + lang + '/places/czechia/north-moravia-silesia">' + escapeHtml(REGION[lang]) + '</a>' +
     '<span aria-hidden="true">›</span>' +
-    '<span aria-current="page">Karviná</span></nav>'
+    '<span aria-current="page">Havířov</span></nav>'
 }
 
 export async function onRequestGet({ params }) {
@@ -163,7 +163,7 @@ export async function onRequestGet({ params }) {
       '@context': 'https://schema.org',
       '@type': 'City',
       name: 'Havířov',
-      alternateName: ['Oderberg'],
+      alternateName: ['Hawierzów'],
       containedInPlace: { '@type': 'AdministrativeArea', name: 'Moravian-Silesian Region' },
       geo: { '@type': 'GeoCoordinates', latitude: 49.780000, longitude: 18.430064 },
       description: t.description,
@@ -176,7 +176,7 @@ export async function onRequestGet({ params }) {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: COUNTRY[lang], item: SITE + '/' + lang + '/places/czechia' },
         { '@type': 'ListItem', position: 2, name: REGION[lang], item: SITE + '/' + lang + '/places/czechia/north-moravia-silesia' },
-        { '@type': 'ListItem', position: 3, name: 'Karviná', item: canonical }
+        { '@type': 'ListItem', position: 3, name: 'Havířov', item: canonical }
       ]
     }
   ]
@@ -208,7 +208,7 @@ export async function onRequestGet({ params }) {
     '<header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">' + languageLinks + '</nav></header>',
     '<main>',
     '<section class="hero"><div class="crumb">' + breadcrumbHtml(lang) + '</div><div class="hero-grid">',
-    '<div class="copy"><p class="kicker">' + escapeHtml(t.kicker) + '</p><h1>Karviná</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><div class="hero-action"><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div></div>',
+    '<div class="copy"><p class="kicker">' + escapeHtml(t.kicker) + '</p><h1>Havířov</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><div class="hero-action"><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div></div>',
     '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="3204" height="1785" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure>',
     '</div></section>',
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section>',
