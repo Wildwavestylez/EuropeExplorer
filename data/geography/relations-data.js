@@ -1,7 +1,7 @@
 export default {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight_incremental_add",
-  "source_registry_version": 38,
+  "source_registry_version": 39,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -21,7 +21,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 85,
+  "destination_count": 86,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -970,6 +970,14 @@ export default {
           "distance_km": 53
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -1008,14 +1016,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 117
         }
       ],
       "de": [
@@ -1034,6 +1034,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 53
+        },
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Böhmisch Trübau",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
         },
         {
           "id": "cz-usti-nad-orlici",
@@ -1074,14 +1082,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 117
         }
       ],
       "en": [
@@ -1102,6 +1102,14 @@ export default {
           "distance_km": 53
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -1140,14 +1148,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 117
         }
       ],
       "es": [
@@ -1168,6 +1168,14 @@ export default {
           "distance_km": 53
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -1206,14 +1214,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 117
         }
       ],
       "fr": [
@@ -1234,6 +1234,14 @@ export default {
           "distance_km": 53
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -1272,14 +1280,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 117
         }
       ],
       "it": [
@@ -1300,6 +1300,14 @@ export default {
           "distance_km": 53
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -1338,14 +1346,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 117
         }
       ],
       "nl": [
@@ -1366,6 +1366,14 @@ export default {
           "distance_km": 53
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -1404,14 +1412,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 117
         }
       ]
     },
@@ -16282,6 +16282,14 @@ export default {
           "distance_km": 120
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 132
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -16320,14 +16328,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 149
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 165
         }
       ],
       "de": [
@@ -16346,6 +16346,14 @@ export default {
           "country_code": "SK",
           "type": "destination_cluster",
           "distance_km": 120
+        },
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Böhmisch Trübau",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 132
         },
         {
           "id": "cz-usti-nad-orlici",
@@ -16386,14 +16394,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 149
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Nachod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 165
         }
       ],
       "en": [
@@ -16414,6 +16414,14 @@ export default {
           "distance_km": 120
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 132
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -16452,14 +16460,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 149
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 165
         }
       ],
       "es": [
@@ -16480,6 +16480,14 @@ export default {
           "distance_km": 120
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 132
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -16518,14 +16526,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 149
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 165
         }
       ],
       "fr": [
@@ -16546,6 +16546,14 @@ export default {
           "distance_km": 120
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 132
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -16584,14 +16592,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 149
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 165
         }
       ],
       "it": [
@@ -16612,6 +16612,14 @@ export default {
           "distance_km": 120
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 132
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -16650,14 +16658,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 149
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 165
         }
       ],
       "nl": [
@@ -16678,6 +16678,14 @@ export default {
           "distance_km": 120
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 132
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -16716,14 +16724,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 149
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 165
         }
       ]
     },
@@ -25098,6 +25098,14 @@ export default {
           "distance_km": 52
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -25136,14 +25144,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "de": [
@@ -25162,6 +25162,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 52
+        },
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Böhmisch Trübau",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
         },
         {
           "id": "cz-usti-nad-orlici",
@@ -25202,14 +25210,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "en": [
@@ -25230,6 +25230,14 @@ export default {
           "distance_km": 52
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -25268,14 +25276,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "es": [
@@ -25296,6 +25296,14 @@ export default {
           "distance_km": 52
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -25334,14 +25342,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "fr": [
@@ -25362,6 +25362,14 @@ export default {
           "distance_km": 52
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -25400,14 +25408,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "it": [
@@ -25428,6 +25428,14 @@ export default {
           "distance_km": 52
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -25466,14 +25474,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ],
       "nl": [
@@ -25494,6 +25494,14 @@ export default {
           "distance_km": 52
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 79
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
@@ -25532,14 +25540,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 111
-        },
-        {
-          "id": "cz-jindrichuv-hradec",
-          "name": "Jindřichův Hradec",
-          "route": "/places/czechia/jindrichuv-hradec",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 116
         }
       ]
     },
@@ -27450,20 +27450,20 @@ export default {
           "distance_km": 84
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 91
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 92
         }
       ],
       "de": [
@@ -27516,20 +27516,20 @@ export default {
           "distance_km": 84
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Böhmisch Trübau",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 91
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubitz",
-          "route": "/places/czechia/pardubice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 92
         }
       ],
       "en": [
@@ -27582,20 +27582,20 @@ export default {
           "distance_km": 84
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 91
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 92
         }
       ],
       "es": [
@@ -27648,20 +27648,20 @@ export default {
           "distance_km": 84
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 91
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 92
         }
       ],
       "fr": [
@@ -27714,20 +27714,20 @@ export default {
           "distance_km": 84
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 91
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 92
         }
       ],
       "it": [
@@ -27780,20 +27780,20 @@ export default {
           "distance_km": 84
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 91
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 92
         }
       ],
       "nl": [
@@ -27846,20 +27846,20 @@ export default {
           "distance_km": 84
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 87
+        },
+        {
           "id": "cz-tabor",
           "name": "Tábor",
           "route": "/places/czechia/tabor",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 91
-        },
-        {
-          "id": "cz-pardubice",
-          "name": "Pardubice",
-          "route": "/places/czechia/pardubice",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 92
         }
       ]
     },
@@ -33954,12 +33954,12 @@ export default {
           "distance_km": 193
         },
         {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 242
+          "distance_km": 235
         }
       ],
       "de": [
@@ -34020,12 +34020,12 @@ export default {
           "distance_km": 193
         },
         {
-          "id": "cz-usti-nad-orlici",
-          "name": "Wildenschwert",
-          "route": "/places/czechia/usti-nad-orlici",
+          "id": "cz-ceska-trebova",
+          "name": "Böhmisch Trübau",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 242
+          "distance_km": 235
         }
       ],
       "en": [
@@ -34086,12 +34086,12 @@ export default {
           "distance_km": 193
         },
         {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 242
+          "distance_km": 235
         }
       ],
       "es": [
@@ -34152,12 +34152,12 @@ export default {
           "distance_km": 193
         },
         {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 242
+          "distance_km": 235
         }
       ],
       "fr": [
@@ -34218,12 +34218,12 @@ export default {
           "distance_km": 193
         },
         {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 242
+          "distance_km": 235
         }
       ],
       "it": [
@@ -34284,12 +34284,12 @@ export default {
           "distance_km": 193
         },
         {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 242
+          "distance_km": 235
         }
       ],
       "nl": [
@@ -34350,12 +34350,12 @@ export default {
           "distance_km": 193
         },
         {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 242
+          "distance_km": 235
         }
       ]
     },
@@ -34418,12 +34418,12 @@ export default {
           "distance_km": 195
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 204
+          "distance_km": 200
         }
       ],
       "de": [
@@ -34484,12 +34484,12 @@ export default {
           "distance_km": 195
         },
         {
-          "id": "cz-trebic",
-          "name": "Trebitsch",
-          "route": "/places/czechia/trebic",
+          "id": "cz-ceska-trebova",
+          "name": "Böhmisch Trübau",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 204
+          "distance_km": 200
         }
       ],
       "en": [
@@ -34550,12 +34550,12 @@ export default {
           "distance_km": 195
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 204
+          "distance_km": 200
         }
       ],
       "es": [
@@ -34616,12 +34616,12 @@ export default {
           "distance_km": 195
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 204
+          "distance_km": 200
         }
       ],
       "fr": [
@@ -34682,12 +34682,12 @@ export default {
           "distance_km": 195
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 204
+          "distance_km": 200
         }
       ],
       "it": [
@@ -34748,12 +34748,12 @@ export default {
           "distance_km": 195
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 204
+          "distance_km": 200
         }
       ],
       "nl": [
@@ -34814,12 +34814,12 @@ export default {
           "distance_km": 195
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 204
+          "distance_km": 200
         }
       ]
     },
@@ -35346,12 +35346,12 @@ export default {
           "distance_km": 344
         },
         {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 379
+          "distance_km": 373
         }
       ],
       "de": [
@@ -35412,12 +35412,12 @@ export default {
           "distance_km": 344
         },
         {
-          "id": "cz-usti-nad-orlici",
-          "name": "Wildenschwert",
-          "route": "/places/czechia/usti-nad-orlici",
+          "id": "cz-ceska-trebova",
+          "name": "Böhmisch Trübau",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 379
+          "distance_km": 373
         }
       ],
       "en": [
@@ -35478,12 +35478,12 @@ export default {
           "distance_km": 344
         },
         {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 379
+          "distance_km": 373
         }
       ],
       "es": [
@@ -35544,12 +35544,12 @@ export default {
           "distance_km": 344
         },
         {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 379
+          "distance_km": 373
         }
       ],
       "fr": [
@@ -35610,12 +35610,12 @@ export default {
           "distance_km": 344
         },
         {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 379
+          "distance_km": 373
         }
       ],
       "it": [
@@ -35676,12 +35676,12 @@ export default {
           "distance_km": 344
         },
         {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 379
+          "distance_km": 373
         }
       ],
       "nl": [
@@ -35742,12 +35742,12 @@ export default {
           "distance_km": 344
         },
         {
-          "id": "cz-usti-nad-orlici",
-          "name": "Ústí nad Orlicí",
-          "route": "/places/czechia/usti-nad-orlici",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 379
+          "distance_km": 373
         }
       ]
     },
@@ -35802,20 +35802,20 @@ export default {
           "distance_km": 169
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 182
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 189
-        },
-        {
-          "id": "sk-kosice",
-          "name": "Košice",
-          "route": "/places/slovakia/kosice",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 192
         }
       ],
       "de": [
@@ -35868,20 +35868,20 @@ export default {
           "distance_km": 169
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Böhmisch Trübau",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 182
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Wildenschwert",
           "route": "/places/czechia/usti-nad-orlici",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 189
-        },
-        {
-          "id": "sk-kosice",
-          "name": "Košice",
-          "route": "/places/slovakia/kosice",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 192
         }
       ],
       "en": [
@@ -35934,20 +35934,20 @@ export default {
           "distance_km": 169
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 182
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 189
-        },
-        {
-          "id": "sk-kosice",
-          "name": "Košice",
-          "route": "/places/slovakia/kosice",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 192
         }
       ],
       "es": [
@@ -36000,20 +36000,20 @@ export default {
           "distance_km": 169
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 182
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 189
-        },
-        {
-          "id": "sk-kosice",
-          "name": "Košice",
-          "route": "/places/slovakia/kosice",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 192
         }
       ],
       "fr": [
@@ -36066,20 +36066,20 @@ export default {
           "distance_km": 169
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 182
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 189
-        },
-        {
-          "id": "sk-kosice",
-          "name": "Košice",
-          "route": "/places/slovakia/kosice",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 192
         }
       ],
       "it": [
@@ -36132,20 +36132,20 @@ export default {
           "distance_km": 169
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 182
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 189
-        },
-        {
-          "id": "sk-kosice",
-          "name": "Košice",
-          "route": "/places/slovakia/kosice",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 192
         }
       ],
       "nl": [
@@ -36198,20 +36198,20 @@ export default {
           "distance_km": 169
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 182
+        },
+        {
           "id": "cz-usti-nad-orlici",
           "name": "Ústí nad Orlicí",
           "route": "/places/czechia/usti-nad-orlici",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 189
-        },
-        {
-          "id": "sk-kosice",
-          "name": "Košice",
-          "route": "/places/slovakia/kosice",
-          "country_code": "SK",
-          "type": "city",
-          "distance_km": 192
         }
       ]
     },
@@ -37626,6 +37626,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -37664,14 +37672,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-trutnov",
-          "name": "Trutnov",
-          "route": "/places/czechia/trutnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "de": [
@@ -37690,6 +37690,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 29
+        },
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Böhmisch Trübau",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
         },
         {
           "id": "cz-hradec-kralove",
@@ -37730,14 +37738,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-trutnov",
-          "name": "Trautenau",
-          "route": "/places/czechia/trutnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "en": [
@@ -37758,6 +37758,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -37796,14 +37804,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-trutnov",
-          "name": "Trutnov",
-          "route": "/places/czechia/trutnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "es": [
@@ -37824,6 +37824,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -37862,14 +37870,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-trutnov",
-          "name": "Trutnov",
-          "route": "/places/czechia/trutnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "fr": [
@@ -37890,6 +37890,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -37928,14 +37936,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-trutnov",
-          "name": "Trutnov",
-          "route": "/places/czechia/trutnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "it": [
@@ -37956,6 +37956,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -37994,14 +38002,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-trutnov",
-          "name": "Trutnov",
-          "route": "/places/czechia/trutnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "nl": [
@@ -38022,6 +38022,14 @@ export default {
           "distance_km": 29
         },
         {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -38060,14 +38068,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 44
-        },
-        {
-          "id": "cz-trutnov",
-          "name": "Trutnov",
-          "route": "/places/czechia/trutnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ]
     },
@@ -38594,12 +38594,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 53
+          "distance_km": 47
         }
       ],
       "de": [
@@ -38660,12 +38660,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-podebrady",
-          "name": "Podiebrad",
-          "route": "/places/czechia/podebrady",
+          "id": "cz-ceska-trebova",
+          "name": "Böhmisch Trübau",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 53
+          "distance_km": 47
         }
       ],
       "en": [
@@ -38726,12 +38726,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 53
+          "distance_km": 47
         }
       ],
       "es": [
@@ -38792,12 +38792,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 53
+          "distance_km": 47
         }
       ],
       "fr": [
@@ -38858,12 +38858,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 53
+          "distance_km": 47
         }
       ],
       "it": [
@@ -38924,12 +38924,12 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 53
+          "distance_km": 47
         }
       ],
       "nl": [
@@ -38990,17 +38990,25 @@ export default {
           "distance_km": 46
         },
         {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 53
+          "distance_km": 47
         }
       ]
     },
     "cz-usti-nad-orlici": {
       "cs": [
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
         {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
@@ -39056,17 +39064,17 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
-        },
-        {
-          "id": "cz-trutnov",
-          "name": "Trutnov",
-          "route": "/places/czechia/trutnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "de": [
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Böhmisch Trübau",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
         {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Reichenau an der Knieschna",
@@ -39122,11 +39130,467 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 66
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
         },
         {
-          "id": "cz-trutnov",
-          "name": "Trautenau",
-          "route": "/places/czechia/trutnov",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 54
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 54
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 54
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 54
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-ceska-trebova",
+          "name": "Česká Třebová",
+          "route": "/places/czechia/ceska-trebova",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 43
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 45
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 48
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 52
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 54
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 66
+        }
+      ]
+    },
+    "cz-ceska-trebova": {
+      "cs": [
+        {
+          "id": "cz-usti-nad-orlici",
+          "name": "Ústí nad Orlicí",
+          "route": "/places/czechia/usti-nad-orlici",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubice",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 74
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-usti-nad-orlici",
+          "name": "Wildenschwert",
+          "route": "/places/czechia/usti-nad-orlici",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Reichenau an der Knieschna",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-chrudim",
+          "name": "Chrudim",
+          "route": "/places/czechia/chrudim",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 47
+        },
+        {
+          "id": "cz-pardubice",
+          "name": "Pardubitz",
+          "route": "/places/czechia/pardubice",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Königgrätz",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 56
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Nachod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 61
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 63
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Königinhof an der Elbe",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
@@ -39134,12 +39598,20 @@ export default {
       ],
       "en": [
         {
+          "id": "cz-usti-nad-orlici",
+          "name": "Ústí nad Orlicí",
+          "route": "/places/czechia/usti-nad-orlici",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 23
+          "distance_km": 32
         },
         {
           "id": "cz-chrudim",
@@ -39147,7 +39619,7 @@ export default {
           "route": "/places/czechia/chrudim",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 43
+          "distance_km": 47
         },
         {
           "id": "cz-pardubice",
@@ -39155,7 +39627,7 @@ export default {
           "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 45
+          "distance_km": 50
         },
         {
           "id": "cz-hradec-kralove",
@@ -39163,7 +39635,7 @@ export default {
           "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 48
+          "distance_km": 56
         },
         {
           "id": "cz-nachod",
@@ -39171,7 +39643,7 @@ export default {
           "route": "/places/czechia/nachod",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 52
+          "distance_km": 61
         },
         {
           "id": "cz-jaromer",
@@ -39179,20 +39651,12 @@ export default {
           "route": "/places/czechia/jaromer",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 54
+          "distance_km": 63
         },
         {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-trutnov",
-          "name": "Trutnov",
-          "route": "/places/czechia/trutnov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
@@ -39200,12 +39664,20 @@ export default {
       ],
       "es": [
         {
+          "id": "cz-usti-nad-orlici",
+          "name": "Ústí nad Orlicí",
+          "route": "/places/czechia/usti-nad-orlici",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 23
+          "distance_km": 32
         },
         {
           "id": "cz-chrudim",
@@ -39213,7 +39685,7 @@ export default {
           "route": "/places/czechia/chrudim",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 43
+          "distance_km": 47
         },
         {
           "id": "cz-pardubice",
@@ -39221,7 +39693,7 @@ export default {
           "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 45
+          "distance_km": 50
         },
         {
           "id": "cz-hradec-kralove",
@@ -39229,7 +39701,7 @@ export default {
           "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 48
+          "distance_km": 56
         },
         {
           "id": "cz-nachod",
@@ -39237,7 +39709,7 @@ export default {
           "route": "/places/czechia/nachod",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 52
+          "distance_km": 61
         },
         {
           "id": "cz-jaromer",
@@ -39245,20 +39717,12 @@ export default {
           "route": "/places/czechia/jaromer",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 54
+          "distance_km": 63
         },
         {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-trutnov",
-          "name": "Trutnov",
-          "route": "/places/czechia/trutnov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
@@ -39266,12 +39730,20 @@ export default {
       ],
       "fr": [
         {
+          "id": "cz-usti-nad-orlici",
+          "name": "Ústí nad Orlicí",
+          "route": "/places/czechia/usti-nad-orlici",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 23
+          "distance_km": 32
         },
         {
           "id": "cz-chrudim",
@@ -39279,7 +39751,7 @@ export default {
           "route": "/places/czechia/chrudim",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 43
+          "distance_km": 47
         },
         {
           "id": "cz-pardubice",
@@ -39287,7 +39759,7 @@ export default {
           "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 45
+          "distance_km": 50
         },
         {
           "id": "cz-hradec-kralove",
@@ -39295,7 +39767,7 @@ export default {
           "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 48
+          "distance_km": 56
         },
         {
           "id": "cz-nachod",
@@ -39303,7 +39775,7 @@ export default {
           "route": "/places/czechia/nachod",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 52
+          "distance_km": 61
         },
         {
           "id": "cz-jaromer",
@@ -39311,20 +39783,12 @@ export default {
           "route": "/places/czechia/jaromer",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 54
+          "distance_km": 63
         },
         {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-trutnov",
-          "name": "Trutnov",
-          "route": "/places/czechia/trutnov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
@@ -39332,12 +39796,20 @@ export default {
       ],
       "it": [
         {
+          "id": "cz-usti-nad-orlici",
+          "name": "Ústí nad Orlicí",
+          "route": "/places/czechia/usti-nad-orlici",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 23
+          "distance_km": 32
         },
         {
           "id": "cz-chrudim",
@@ -39345,7 +39817,7 @@ export default {
           "route": "/places/czechia/chrudim",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 43
+          "distance_km": 47
         },
         {
           "id": "cz-pardubice",
@@ -39353,7 +39825,7 @@ export default {
           "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 45
+          "distance_km": 50
         },
         {
           "id": "cz-hradec-kralove",
@@ -39361,7 +39833,7 @@ export default {
           "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 48
+          "distance_km": 56
         },
         {
           "id": "cz-nachod",
@@ -39369,7 +39841,7 @@ export default {
           "route": "/places/czechia/nachod",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 52
+          "distance_km": 61
         },
         {
           "id": "cz-jaromer",
@@ -39377,20 +39849,12 @@ export default {
           "route": "/places/czechia/jaromer",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 54
+          "distance_km": 63
         },
         {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-trutnov",
-          "name": "Trutnov",
-          "route": "/places/czechia/trutnov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
@@ -39398,12 +39862,20 @@ export default {
       ],
       "nl": [
         {
+          "id": "cz-usti-nad-orlici",
+          "name": "Ústí nad Orlicí",
+          "route": "/places/czechia/usti-nad-orlici",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 9
+        },
+        {
           "id": "cz-rychnov-nad-kneznou",
           "name": "Rychnov nad Kněžnou",
           "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 23
+          "distance_km": 32
         },
         {
           "id": "cz-chrudim",
@@ -39411,7 +39883,7 @@ export default {
           "route": "/places/czechia/chrudim",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 43
+          "distance_km": 47
         },
         {
           "id": "cz-pardubice",
@@ -39419,7 +39891,7 @@ export default {
           "route": "/places/czechia/pardubice",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 45
+          "distance_km": 50
         },
         {
           "id": "cz-hradec-kralove",
@@ -39427,7 +39899,7 @@ export default {
           "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 48
+          "distance_km": 56
         },
         {
           "id": "cz-nachod",
@@ -39435,7 +39907,7 @@ export default {
           "route": "/places/czechia/nachod",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 52
+          "distance_km": 61
         },
         {
           "id": "cz-jaromer",
@@ -39443,20 +39915,12 @@ export default {
           "route": "/places/czechia/jaromer",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 54
+          "distance_km": 63
         },
         {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 66
-        },
-        {
-          "id": "cz-trutnov",
-          "name": "Trutnov",
-          "route": "/places/czechia/trutnov",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
