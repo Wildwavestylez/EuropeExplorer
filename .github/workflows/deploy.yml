@@ -37,4 +37,4 @@ jobs:
       - name: Build
         run: npm run build
       - name: Verify generated network is committed
-        run: git diff --exit-code -- data/geography/relations.json data/geography/relations-data.js
+        run: git diff --exit-code -- data/geography/relations.json data/geography/relations-data.js data/geography/relations functions/_lib/relations-loader.js
