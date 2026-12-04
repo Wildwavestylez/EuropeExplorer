@@ -254,3 +254,48 @@ test("incremental plan rejects a stale source-index count before reading shards"
     /Source-index count does not match/
   );
 });
+
+
+test("incremental plan rejects missing spatial and source-index cell shards", async () => {
+  const oldDestinations = [
+    makeDestination("missing-a", 51.0, 17.0, ["cs"]),
+    makeDestination("missing-b", 51.01, 17.01, ["cs"])
+  ];
+  const oldRegistry = {registry_version: 100, destinations: oldDestinations};
+  const added = makeDestination("missing-new", 51.005, 17.005, ["cs"]);
+  const nextRegistry = {
+    registry_version: 101,
+    destinations: [...oldDestinations, added]
+  };
+  const previousIndex = buildSourceIndex(oldRegistry);
+  const previousSpatial = buildSpatialShards(oldRegistry);
+  const sourceShards = new Map(Object.entries(previousIndex.shards));
+  const spatialShards = new Map(Object.entries(previousSpatial.shards));
+
+  const common = {
+    registry: nextRegistry,
+    rules: RULES,
+    destinationId: added.id,
+    spatialManifest: previousSpatial.manifest,
+    sourceIndexManifest: previousIndex.manifest,
+    existingRelationIds: oldDestinations.map(destination => destination.id)
+  };
+
+  await assert.rejects(
+    planIncrementalGeographyUpdate({
+      ...common,
+      loadSpatialCell: async () => null,
+      loadSourceIndexCell: async cell => sourceShards.get(cell.file)
+    }),
+    /Invalid spatial cell shard/
+  );
+
+  await assert.rejects(
+    planIncrementalGeographyUpdate({
+      ...common,
+      loadSpatialCell: async cell => spatialShards.get(cell.file),
+      loadSourceIndexCell: async () => null
+    }),
+    /Invalid source-index cell shard/
+  );
+});
