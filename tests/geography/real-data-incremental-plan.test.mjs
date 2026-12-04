@@ -14,6 +14,7 @@ const RULES = readJson("data/geography/rules.json");
 
 test("real registry supports a targeted incremental plan without legacy relation monoliths", async () => {
   const registry = readJson("data/geography/registry.json");
+  const spatialManifest = readJson("data/geography/spatial/manifest.json");
   const sourceIndexManifest = readJson("data/geography/spatial/source-index/manifest.json");
   const added = {
     id: "test-incremental-candidate",
@@ -45,6 +46,8 @@ test("real registry supports a targeted incremental plan without legacy relation
     registry: nextRegistry,
     rules: RULES,
     destinationId: added.id,
+    spatialManifest,
+    loadSpatialCell: async cell => readJson(cell.file),
     sourceIndexManifest,
     loadSourceIndexCell: async cell => readJson(cell.file)
   });
