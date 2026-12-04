@@ -19,6 +19,7 @@ const loaders = {
   "cz-hluboka-nad-vltavou": () => import("../../data/geography/relations/cz-hluboka-nad-vltavou.json", { assert: { type: "json" } }),
   "cz-holasovice": () => import("../../data/geography/relations/cz-holasovice.json", { assert: { type: "json" } }),
   "cz-hradec-kralove": () => import("../../data/geography/relations/cz-hradec-kralove.json", { assert: { type: "json" } }),
+  "cz-humpolec": () => import("../../data/geography/relations/cz-humpolec.json", { assert: { type: "json" } }),
   "cz-jablonec-nad-nisou": () => import("../../data/geography/relations/cz-jablonec-nad-nisou.json", { assert: { type: "json" } }),
   "cz-jaromer": () => import("../../data/geography/relations/cz-jaromer.json", { assert: { type: "json" } }),
   "cz-jicin": () => import("../../data/geography/relations/cz-jicin.json", { assert: { type: "json" } }),

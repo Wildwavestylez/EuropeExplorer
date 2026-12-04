@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-humpolec",
+      "name": "Humpolec",
+      "route": "/places/czechia/humpolec",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5415,
+        "lon": 15.3598
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Humpolec",
+        "de": "Humpoletz",
+        "en": "Humpolec",
+        "es": "Humpolec",
+        "fr": "Humpolec",
+        "it": "Humpolec",
+        "nl": "Humpolec"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-jihlava",
       "name": "Jihlava",
       "route": "/places/czechia/jihlava",

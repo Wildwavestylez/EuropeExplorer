@@ -14,7 +14,7 @@ Generated relationships used by production are stored in `relations/<destination
 
 ## Current seed
 
-The initial registry was populated from the existing `functions/[lang]/places/**` landing-page source files present on the main branch on 2026-12-01. Since then it has expanded; the spatial-shard build currently indexes 91 eligible destination records across the countries represented in the registry, including the separately registered Prague National Theatre page. There are currently no Polish destination records.
+The initial registry was populated from the existing `functions/[lang]/places/**` landing-page source files present on the main branch on 2026-12-01. Since then it has expanded; the spatial-shard build currently indexes 92 eligible destination records across the countries represented in the registry, including the separately registered Prague National Theatre page. There are currently no Polish destination records.
 
 The source inventory proves that the page implementation exists in the repository. It does **not** prove that every route is deployed, returns a successful production response, or is indexed by Google. Those states are tracked separately in each record.
 
@@ -83,7 +83,7 @@ The global nearest-eight implementation is now present in the repository:
 
 The spatial-shard workflow is now the default full nearest-eight generation path:
 
-- `spatial/manifest.json` and `spatial/cells/<cell-id>.json` partition the 89 currently eligible destinations into 19 occupied one-degree spatial cells. These are technical partitions, not administrative-region boundaries.
+- `spatial/manifest.json` and `spatial/cells/<cell-id>.json` partition the 92 currently eligible destinations into 19 occupied one-degree spatial cells. These are technical partitions, not administrative-region boundaries.
 - `scripts/geography/find-nearest-spatial.mjs` progressively loads cells by a conservative geographic lower bound. It stops only when no unvisited cell can contain a closer result, preserving exact Haversine ranking and stable-ID tie-breaking.
 - `scripts/geography/build-relations-spatial.mjs` performs a full nearest-eight rebuild using only spatial-cell shards. It does not read `relations.json` or `relations-data.js`.
 - `tests/geography/spatial-full-generation.test.mjs` compares the complete spatial result with the independent test-only global oracle across the real registry. The previous 87-destination parity check passed before Telč was added. The current 89-destination network is awaiting the post-addition CI validation.
