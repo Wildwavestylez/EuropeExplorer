@@ -3,7 +3,7 @@ import path from "node:path";
 import {fileURLToPath} from "node:url";
 import test from "node:test";
 import assert from "node:assert/strict";
-import {buildRelations} from "../../scripts/geography/generate-relations.mjs";
+import {buildRelations} from "./helpers/build-relations-oracle.mjs";
 import {buildRelationsFromSpatialShards} from "../../scripts/geography/build-relations-spatial.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
