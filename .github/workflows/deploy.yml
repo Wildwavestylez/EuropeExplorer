@@ -7,7 +7,7 @@ on:
   schedule:
     - cron: '17 4 * * 1'
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
   cancel-in-progress: true
@@ -51,6 +51,57 @@ jobs:
         if: steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.test_files != '' || steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_build == 'true'
         run: npm install
 
+      - name: Apply a single additive destination to spatial shards
+        if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true'
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs'
+          import { execFileSync } from 'node:child_process'
+
+          const read = path => JSON.parse(fs.readFileSync(path, 'utf8'))
+          const registry = read('data/geography/registry.json')
+          const spatial = read('data/geography/spatial/manifest.json')
+          const sourceIndex = read('data/geography/spatial/source-index/manifest.json')
+          const eligible = registry.destinations.filter(destination =>
+            destination.record_status === 'active'
+            && ['source_implemented', 'published'].includes(destination.publication_status)
+          )
+
+          if (
+            spatial.source_registry_version === registry.registry_version
+            && sourceIndex.source_registry_version === registry.registry_version
+            && spatial.destination_count === eligible.length
+            && sourceIndex.source_count === eligible.length
+          ) {
+            console.log('Spatial and source-index manifests already match the registry.')
+            process.exit(0)
+          }
+
+          const missing = eligible.filter(destination => {
+            const cellId = (Math.floor(destination.coordinates.lat + 90)) + '-' + (Math.floor(destination.coordinates.lon + 180))
+            const cell = spatial.cells.find(item => item.id === cellId)
+            if (!cell) return true
+            const shard = read(cell.file)
+            return !shard.destinations.some(item => item.id === destination.id)
+          })
+
+          const isSingleAdd = missing.length === 1
+            && spatial.source_registry_version === registry.registry_version - 1
+            && sourceIndex.source_registry_version === registry.registry_version - 1
+            && spatial.destination_count === eligible.length - 1
+            && sourceIndex.source_count === eligible.length - 1
+
+          if (!isSingleAdd) {
+            throw new Error(
+              'Spatial index is stale but the registry change is not exactly one additive destination. '
+              + 'Refusing an unsafe incremental update; perform the approved full spatial rebuild.'
+            )
+          }
+
+          console.log('Incrementally integrating ' + missing[0].id + ' into the spatial network.')
+          execFileSync('node', ['scripts/geography/generate-relations.mjs', '--add', missing[0].id], {stdio: 'inherit'})
+          NODE
+
       - name: Verify spatial and source-index shard data
         if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true'
         run: npm run geography:spatial:check && npm run geography:source-index:check
@@ -89,6 +140,19 @@ jobs:
       - name: Build production application
         if: steps.plan.outputs.run_build == 'true'
         run: npm run build
+
+      - name: Commit generated geography shards
+        if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/geography/relations/ data/geography/spatial/ functions/_lib/relations-loader.js
+          if git diff --cached --quiet; then
+            echo "Generated geography shards already match the committed files."
+          else
+            git commit -m "Regenerate generated geography discovery shards"
+            git push origin HEAD:main
+          fi
 
       - name: Verify generated network is committed
         if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true'
