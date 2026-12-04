@@ -1,5 +1,5 @@
 {
-  "registry_version": 58,
+  "registry_version": 59,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3990,7 +3990,48 @@
         "Hawirzow"
       ],
       "editorial_notes": "Poválečné hornické město založené roku 1955, jehož centrum představuje výrazný soubor socialistického realismu (Sorela) s Hlavní třídou; kontrastem je Kotulova dřevěnka z roku 1781."
+    },
+    {
+      "id": "cz-cesky-tesin",
+      "name": "Český Těšín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/cesky-tesin",
+      "source_file": "functions/[lang]/places/czechia/cesky-tesin.js",
+      "coordinates": {
+        "lat": 49.746317,
+        "lon": 18.625572
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Český Těšín",
+        "de": "Český Těšín",
+        "en": "Český Těšín",
+        "es": "Český Těšín",
+        "fr": "Český Těšín",
+        "it": "Český Těšín",
+        "nl": "Český Těšín"
+      },
+      "aliases": [
+        "Czeski Cieszyn",
+        "Teschen",
+        "Těšín"
+      ],
+      "editorial_notes": "Pohraniční město na levém břehu Olše, oddělené od historického Těšína rozhodnutím z 28. července 1920. Charakteristickými motivy jsou společný příběh s polským Cieszynem, kavárna Avion a Muzeum Těšínska."
     }
   ]
 }
-
