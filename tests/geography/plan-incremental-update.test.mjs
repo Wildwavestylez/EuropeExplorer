@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {buildSourceIndex} from "../../scripts/geography/build-source-index.mjs";
 import {buildSpatialShards} from "../../scripts/geography/build-spatial-shards.mjs";
-import {buildRelations} from "../../scripts/geography/generate-relations.mjs";
+import {buildRelations} from "./helpers/build-relations-oracle.mjs";
 import {planIncrementalGeographyUpdate} from "../../scripts/geography/plan-incremental-update.mjs";
 import {getSpatialCellId} from "../../scripts/geography/spatial-shards.mjs";
 
