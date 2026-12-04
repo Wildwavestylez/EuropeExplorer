@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };
-import relations from "../../data/geography/relations.json" with { type: "json" };
+import relations from './relation-shard-fixture.mjs';
 import { destinationDiscoveryHtml } from "../../functions/_lib/destination-discovery.js";
 import { onRequest } from "../../functions/[lang]/places/_middleware.js";
 
