@@ -55,10 +55,14 @@ test("incremental plan matches full nearest-eight oracle and emits only targeted
 
   const previousIndex = buildSourceIndex(oldRegistry);
   const oldIndexShards = new Map(Object.entries(previousIndex.shards));
+  const previousSpatial = buildSpatialShards(oldRegistry);
+  const oldSpatialShards = new Map(Object.entries(previousSpatial.shards));
   const plan = await planIncrementalGeographyUpdate({
     registry: nextRegistry,
     rules: RULES,
     destinationId: added.id,
+    spatialManifest: previousSpatial.manifest,
+    loadSpatialCell: async cell => oldSpatialShards.get(cell.file),
     sourceIndexManifest: previousIndex.manifest,
     loadSourceIndexCell: async cell => oldIndexShards.get(cell.file)
   });
