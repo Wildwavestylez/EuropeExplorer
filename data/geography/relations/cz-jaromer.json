@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-jaromer",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Königinhof an der Elbe",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Königgrätz",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Nachod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trautenau",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Reichenau an der Knieschna",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubitz",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Hohenelbe",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Gitschin",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 41
+      }
+    ]
+  }
+}
