@@ -1,5 +1,5 @@
 import {findNearestFromSpatialShards} from "./find-nearest-spatial.mjs";
-import {validateRegistry} from "./generate-relations.mjs";
+import {validateRegistry} from "./validate-registry.mjs";
 
 const eligible = destination =>
   destination.record_status === "active"
