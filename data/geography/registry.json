@@ -1,5 +1,5 @@
 {
-  "registry_version": 31,
+  "registry_version": 32,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3041,6 +3041,48 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-vrchlabi",
+      "name": "Vrchlabí",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/vrchlabi",
+      "source_file": "functions/[lang]/places/czechia/vrchlabi.js",
+      "coordinates": {
+        "lat": 50.62707,
+        "lon": 15.60901
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vrchlabí",
+        "de": "Hohenelbe",
+        "en": "Vrchlabí",
+        "es": "Vrchlabí",
+        "fr": "Vrchlabí",
+        "it": "Vrchlabí",
+        "nl": "Vrchlabí"
+      },
+      "aliases": [
+        "Hohenelbe",
+        "Vrchlabi"
+      ],
+      "editorial_notes": "Historické město v údolí horního Labe a vstupní centrum do středních Krkonoš. Renesanční zámek Kryštofa Gendorfa dokončený roku 1546, původně s dvanáctimetrovým vodním příkopem a třemi mosty; panství Albrechta z Valdštejna od roku 1624, místní železárny a zbrojní výroba; augustiniánský klášter založený roku 1705. Reprezentativní bod je renesanční zámek.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
