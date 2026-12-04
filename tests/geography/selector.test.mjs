@@ -42,6 +42,23 @@ test('shared destination discovery changes select comprehensive registry-wide in
   assert.equal(plan.runBuild, true)
 })
 
+test('test-selection logic changes validate runtime integration and production build', () => {
+  const plan = selectTestPlan(['scripts/testing/select-tests.mjs'])
+  assert.ok(plan.tests.includes('selector.test.mjs'))
+  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
+  assert.equal(plan.runBuild, true)
+  assert.equal(plan.runFullGeography, false)
+})
+
+test('the production legacy-relation guard validates runtime integration and production build', () => {
+  const plan = selectTestPlan(['tests/geography/no-legacy-relation-imports.test.mjs'])
+  assert.ok(plan.tests.includes('no-legacy-relation-imports.test.mjs'))
+  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
+  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.equal(plan.runBuild, true)
+  assert.equal(plan.runFullGeography, false)
+})
+
 test('documentation-only changes skip application checks', () => {
   const plan = selectTestPlan(['docs/CITY_LANDING_CONTENT_STANDARD.md', 'README.md'])
   assert.equal(plan.skipApplicationChecks, true)
