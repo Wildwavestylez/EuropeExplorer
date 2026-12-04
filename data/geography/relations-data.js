@@ -1,6 +1,6 @@
 export default {
   "schema_version": 2,
-  "generation_mode": "incremental_add",
+  "generation_mode": "global_nearest_eight",
   "source_registry_version": 40,
   "settings": {
     "selection": "exactly_eight_nearest",
