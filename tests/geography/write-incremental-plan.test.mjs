@@ -86,3 +86,52 @@ test("writer restores an existing file when a later rename fails", () => {
     assert.equal(fs.existsSync(path.join(root, "functions/_lib/relations-loader.js")), false);
   });
 });
+
+
+test("writer rolls back earlier installed files when a later replacement fails", () => {
+  withTempRoot(root => {
+    const firstTarget = path.join(root, "data/geography/relations/cz-first.json");
+    const secondTarget = path.join(root, "functions/_lib/relations-loader.js");
+    fs.mkdirSync(path.dirname(firstTarget), {recursive: true});
+    fs.mkdirSync(path.dirname(secondTarget), {recursive: true});
+    fs.writeFileSync(firstTarget, "first-previous", "utf8");
+    fs.writeFileSync(secondTarget, "second-previous", "utf8");
+
+    let renameCalls = 0;
+    const failingFs = {
+      accessSync: fs.accessSync.bind(fs),
+      mkdirSync: fs.mkdirSync.bind(fs),
+      writeFileSync: fs.writeFileSync.bind(fs),
+      unlinkSync: fs.unlinkSync.bind(fs),
+      renameSync(from, to) {
+        renameCalls += 1;
+        if (renameCalls === 4) throw new Error("simulated later replacement failure");
+        return fs.renameSync(from, to);
+      }
+    };
+
+    assert.throws(
+      () => writeIncrementalPlan({
+        files: {
+          "data/geography/relations/cz-first.json": {destination_id: "cz-first"},
+          "functions/_lib/relations-loader.js": "export const updated = true;\\n"
+        }
+      }, {root, fsModule: failingFs}),
+      /simulated later replacement failure/
+    );
+
+    assert.equal(fs.readFileSync(firstTarget, "utf8"), "first-previous");
+    assert.equal(fs.readFileSync(secondTarget, "utf8"), "second-previous");
+
+    const leftovers = [];
+    const walk = directory => {
+      for (const entry of fs.readdirSync(directory, {withFileTypes: true})) {
+        const file = path.join(directory, entry.name);
+        if (entry.isDirectory()) walk(file);
+        else if (/\\.(stage|backup)-/.test(entry.name)) leftovers.push(file);
+      }
+    };
+    walk(root);
+    assert.deepEqual(leftovers, []);
+  });
+});
