@@ -6,7 +6,7 @@ const LANGS = {
     "locale": "cs_CZ",
     "title": "Ostrava – industriální dědictví, památky a příběhy města | Europe Explorer",
     "description": "Ostrava spojuje industriální dědictví, hornickou historii, architekturu i současnou kulturu. Prozkoumejte město s Europe Explorerem.",
-    "eyebrow": "MORAVSKOSLEZSKÝ KRAJ · ČESKO",
+    "eyebrow": "SEVERNÍ MORAVA A SLEZSKO",
     "kicker": "Město, které proměnilo svou industriální minulost",
     "hook": "Ostrava vyrostla v průmyslové srdce regionu díky uhlí a železu. Dnes se její industriální dědictví – od Dolních Vítkovic po Landek – potkává s historickým centrem a živou kulturou.",
     "support": "Objevuj známé ostravské dominanty, městské příběhy i méně nápadná zákoutí. Všechna tahle místa najdeš přímo v mapě Europe Exploreru.",
@@ -19,7 +19,7 @@ const LANGS = {
     "locale": "de_DE",
     "title": "Ostrava – Industriekultur, Sehenswürdigkeiten und Stadtgeschichten | Europe Explorer",
     "description": "Ostrava verbindet industrielles Erbe, Bergbaugeschichte, Architektur und moderne Kultur. Entdecke die Stadt mit Europe Explorer.",
-    "eyebrow": "MÄHRISCH-SCHLESISCHE REGION · TSCHECHIEN",
+    "eyebrow": "NORDMÄHREN UND SCHLESIEN",
     "kicker": "Eine Stadt, die ihre Industriegeschichte neu entdeckt",
     "hook": "Kohle und Eisen machten Ostrava zum industriellen Herzen der Region. Heute trifft ihr industrielles Erbe – von Dolní Vítkovice bis Landek – auf eine historische Altstadt und eine lebendige Kulturszene.",
     "support": "Entdecke bekannte Wahrzeichen, lokale Geschichten und weniger bekannte Ecken. All diese Orte findest du direkt auf der Europe-Explorer-Karte.",
@@ -32,7 +32,7 @@ const LANGS = {
     "locale": "en_US",
     "title": "Ostrava – industrial heritage, sights and city stories | Europe Explorer",
     "description": "Ostrava brings together industrial heritage, mining history, architecture and contemporary culture. Explore the city with Europe Explorer.",
-    "eyebrow": "MORAVIAN-SILESIAN REGION · CZECHIA",
+    "eyebrow": "NORTH MORAVIA AND SILESIA",
     "kicker": "A city reinventing its industrial past",
     "hook": "Coal and iron turned Ostrava into the industrial heart of the region. Today, its industrial heritage – from Dolní Vítkovice to Landek – meets a historic centre and a lively cultural scene.",
     "support": "Discover Ostrava’s best-known landmarks, local stories and quieter corners. Find them all directly on the Europe Explorer map.",
@@ -45,7 +45,7 @@ const LANGS = {
     "locale": "es_ES",
     "title": "Ostrava – patrimonio industrial, monumentos e historias | Europe Explorer",
     "description": "Ostrava combina patrimonio industrial, historia minera, arquitectura y cultura contemporánea. Descubre la ciudad con Europe Explorer.",
-    "eyebrow": "REGIÓN DE MORAVIA-SILESIA · CHEQUIA",
+    "eyebrow": "MORAVIA DEL NORTE Y SILESIA",
     "kicker": "Una ciudad que reinventó su pasado industrial",
     "hook": "El carbón y el hierro convirtieron Ostrava en el corazón industrial de la región. Hoy, su patrimonio industrial – de Dolní Vítkovice a Landek – convive con un centro histórico y una animada vida cultural.",
     "support": "Descubre los monumentos más conocidos de Ostrava, sus historias locales y rincones menos conocidos. Encuéntralos directamente en el mapa de Europe Explorer.",
@@ -58,7 +58,7 @@ const LANGS = {
     "locale": "fr_FR",
     "title": "Ostrava – patrimoine industriel, monuments et histoires | Europe Explorer",
     "description": "Ostrava réunit patrimoine industriel, histoire minière, architecture et culture contemporaine. Explorez la ville avec Europe Explorer.",
-    "eyebrow": "RÉGION DE MORAVIE-SILÉSIE · TCHÉQUIE",
+    "eyebrow": "MORAVIE DU NORD ET SILÉSIE",
     "kicker": "Une ville qui réinvente son passé industriel",
     "hook": "Le charbon et le fer ont fait d’Ostrava le cœur industriel de la région. Aujourd’hui, son patrimoine industriel – de Dolní Vítkovice à Landek – côtoie un centre historique et une scène culturelle dynamique.",
     "support": "Découvrez les monuments emblématiques d’Ostrava, ses histoires locales et ses recoins moins connus. Retrouvez-les directement sur la carte Europe Explorer.",
@@ -71,7 +71,7 @@ const LANGS = {
     "locale": "it_IT",
     "title": "Ostrava – patrimonio industriale, luoghi da scoprire e storie | Europe Explorer",
     "description": "Ostrava unisce patrimonio industriale, storia mineraria, architettura e cultura contemporanea. Scopri la città con Europe Explorer.",
-    "eyebrow": "REGIONE MORAVIA-SLESIA · CECHIA",
+    "eyebrow": "MORAVIA SETTENTRIONALE E SLESIA",
     "kicker": "Una città che ha reinventato il proprio passato industriale",
     "hook": "Il carbone e il ferro hanno trasformato Ostrava nel cuore industriale della regione. Oggi il suo patrimonio industriale – da Dolní Vítkovice a Landek – convive con un centro storico e una vivace scena culturale.",
     "support": "Scopri i monumenti più noti di Ostrava, le storie locali e gli angoli meno conosciuti. Li trovi tutti direttamente sulla mappa di Europe Explorer.",
@@ -84,7 +84,7 @@ const LANGS = {
     "locale": "nl_NL",
     "title": "Ostrava – industrieel erfgoed, bezienswaardigheden en verhalen | Europe Explorer",
     "description": "Ostrava combineert industrieel erfgoed, mijnbouwgeschiedenis, architectuur en hedendaagse cultuur. Verken de stad met Europe Explorer.",
-    "eyebrow": "MORAVIË-SILEZIË · TSJECHIË",
+    "eyebrow": "NOORD-MORAVIË EN SILEZIË",
     "kicker": "Een stad die haar industriële verleden opnieuw ontdekt",
     "hook": "Steenkool en ijzer maakten Ostrava tot het industriële hart van de regio. Tegenwoordig gaat het industriële erfgoed – van Dolní Vítkovice tot Landek – samen met een historisch centrum en een levendige culturele scene.",
     "support": "Ontdek de bekendste bezienswaardigheden, lokale verhalen en minder bekende plekken van Ostrava. Je vindt ze allemaal rechtstreeks op de kaart van Europe Explorer.",
@@ -127,7 +127,7 @@ export async function onRequestGet({ params }) {
 </head>
 <body><div class="shell">
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
-<main><section class="hero"><div class="copy"><div class="eyebrow">${escapeHtml(t.eyebrow)}</div><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Ostrava</h1><p class="hook">${escapeHtml(t.hook)}</p><div class="hero-action"><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div></div><div class="art" aria-hidden="true"><div class="orb"><div class="grid"></div><i class="pin one"></i><i class="pin two"></i><i class="pin three"></i></div><div class="orbit"></div><div class="orbit two"></div><span class="visual-label a">${escapeHtml(t.tag)}</span><span class="visual-label b">${CENTER.lat}° N · ${CENTER.lon}° E</span></div></section>
+<main><section class="hero"><div class="copy"><nav class="eyebrow" aria-label="Region"><a href="/${lang}/places/czechia/north-moravia-silesia" style="color:inherit;text-decoration:none">${escapeHtml(t.eyebrow)}</a></nav><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Ostrava</h1><p class="hook">${escapeHtml(t.hook)}</p><div class="hero-action"><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div></div><div class="art" aria-hidden="true"><div class="orb"><div class="grid"></div><i class="pin one"></i><i class="pin two"></i><i class="pin three"></i></div><div class="orbit"></div><div class="orbit two"></div><span class="visual-label a">${escapeHtml(t.tag)}</span><span class="visual-label b">${CENTER.lat}° N · ${CENTER.lon}° E</span></div></section>
 <section class="explore"><div><h2>${escapeHtml(t.tagline)}</h2><p>${escapeHtml(t.support)}</p></div></section></main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`
