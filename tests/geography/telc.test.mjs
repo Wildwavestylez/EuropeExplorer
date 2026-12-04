@@ -57,9 +57,10 @@ test('Telč has eight localized Europe-wide discovery destinations and seven sit
   for (const locale of locales) {
     const nearest = relations.relations['cz-telc'][locale]
     assert.equal(nearest.length, 8, locale)
-    assert.deepEqual(nearest.slice(0, 4).map(item => item.id), ['cz-slavonice', 'cz-jihlava', 'cz-trebic', 'cz-jindrichuv-hradec'], locale)
+    assert.deepEqual(nearest.slice(0, 4).map(item => item.id), ['cz-slavonice', 'cz-jihlava', 'cz-trebic', 'cz-pelhrimov'], locale)
     assert.ok(relations.relations['cz-jihlava'][locale].some(item => item.id === 'cz-telc'), locale + ': Telč must update Jihlava')
     assert.ok(relations.relations['cz-trebic'][locale].some(item => item.id === 'cz-telc'), locale + ': Telč must update Třebíč')
+    assert.ok(relations.relations['cz-pelhrimov'][locale].some(item => item.id === 'cz-telc'), locale + ': Pelhřimov must include Telč')
     assert.equal(((await destinationDiscoveryHtml(locale, 'cz-telc')).match(/class="destination-discovery-card"/g) || []).length, 8, locale)
   }
   const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
