@@ -22,7 +22,7 @@ test("source index finds every potentially affected source without scanning all 
   const destinations = [
     makeDestination("source", 50, 16, locales),
     ...Array.from({length: 12}, (_, index) => index < 8
-      ? makeDestination("old-" + index, 50.05 + index * 0.08, 16.05 + index * 0.08, locales)
+      ? makeDestination("old-" + index, 50.2 + index * 0.16, 16.2 + index * 0.16, locales)
       : makeDestination("old-" + index, 54.0 + (index - 8) * 0.2, 21.0 + (index - 8) * 0.2, locales)),
     makeDestination("other-country", 50.1, 16.1, ["cs", "en"], {country_code: "DE"})
   ];
