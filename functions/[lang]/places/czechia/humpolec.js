@@ -1,3 +1,4 @@
+// Seven-language destination guide for Humpolec and its historic centre.
 import regionRegistry from '../../../../data/geography/regions.json' assert { type: 'json' }
 import { destinationDiscoveryHtml } from '../../../../functions/_lib/destination-discovery.js'
 
