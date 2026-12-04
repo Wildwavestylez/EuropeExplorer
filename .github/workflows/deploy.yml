@@ -19,6 +19,8 @@ jobs:
           node-version: 20
       - name: Install dependencies
         run: npm install
+      - name: Export deterministic source-index bootstrap from the project Node runtime
+        run: node scripts/geography/dump-source-index.mjs
       - name: Regenerate complete global nearest-eight network
         run: npm run geography:generate
       - name: Test global nearest-eight generator
