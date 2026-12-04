@@ -4,7 +4,7 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/opava'
 const CENTER = { lat: '49.93886', lon: '17.90264', zoom: '17' }
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/8/8d/Slezsk%C3%A9_divadlo_a_radnice_Hl%C3%A1ska%2C_Opava_-_panoramio.jpg',
+  src: 'https://commons.wikimedia.org/wiki/Special:Redirect/file/Slezsk%C3%A9_divadlo_a_radnice_Hl%C3%A1ska%2C_Opava_-_panoramio.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Slezské_divadlo_a_radnice_Hláska,_Opava_-_panoramio.jpg',
   author: 'Vladimír Jadrný',
   license: 'CC BY 3.0',
