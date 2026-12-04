@@ -50,6 +50,7 @@ test("source index finds every potentially affected source without scanning all 
     }
     if (affectedLocales.length) expected.push({id: source.id, affected_locales: affectedLocales});
   }
+  expected.sort((a, b) => a.id.localeCompare(b.id));
   assert.deepEqual(result.affected_sources, expected);
   assert.ok(result.diagnostics.loaded_source_count < result.diagnostics.total_source_count);
 });
