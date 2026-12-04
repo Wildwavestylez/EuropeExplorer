@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-koprivnice",
+      "name": "Kopřivnice",
+      "route": "/places/czechia/koprivnice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.59323,
+        "lon": 18.14439
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kopřivnice",
+        "de": "Nesselsdorf",
+        "en": "Kopřivnice",
+        "es": "Kopřivnice",
+        "fr": "Kopřivnice",
+        "it": "Kopřivnice",
+        "nl": "Kopřivnice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-novy-jicin",
       "name": "Nový Jičín",
       "route": "/places/czechia/novy-jicin",
