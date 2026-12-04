@@ -79,6 +79,18 @@ The global nearest-eight implementation is now present in the repository:
 - The eight-link selection remains strict and global: no country restriction and no editorial or hierarchy weighting. Candidate discovery uses progressive spatial-grid annuli: each source page visits each grid cell at most once, retains discovered candidates, and calculates each source-to-destination Haversine distance once. Locale lists stop independently at eight; the source-page search stops when all of its locales are complete. A full-registry fallback preserves global correctness if a configured search radius is ever lower than the full geographic range. Only active records with implemented/published source files are eligible; locale matching is applied per source page.
 - A successful build validates source implementation, not production deployment or Google indexing. Keep `deployment_verified` and `indexing_status` truthful; do not infer them from generated relationships.
 
+### Spatial-shard migration prototype — 4 December 2026
+
+A separate spatial-shard prototype has been added alongside the existing generator; it is **not yet the production generation path**:
+
+- `spatial/manifest.json` and `spatial/cells/<cell-id>.json` partition the 87 currently eligible destinations into 19 occupied one-degree spatial cells. These cells are technical partitions, not administrative-region boundaries.
+- `scripts/geography/find-nearest-spatial.mjs` progressively loads cells by a conservative geographic lower bound. It stops only when no unvisited cell can contain a closer result, preserving exact Haversine ranking and stable-ID tie-breaking.
+- `tests/geography/litomysl-spatial-parity.test.mjs` compares the Litomyšl result with the existing city relation shard for all seven locales. The pilot reads four of the nineteen cells (26 of 87 destination records) and reproduces all seven existing nearest-eight lists.
+- `spatial/source-index/manifest.json` and its cell shards store each source page's exact eighth-neighbour distance per locale. `scripts/geography/build-source-index.mjs` builds this bootstrap index; `findPotentiallyAffectedSources` uses conservative cell bounds and per-source thresholds to identify pages that may be displaced by a new destination.
+- `npm run geography:spatial:build` / `npm run geography:spatial:check` manage the destination spatial shards. `npm run geography:source-index:build` / `npm run geography:source-index:check` manage the source-impact index.
+
+The spatial search and source-impact index are migration components only. The existing `geography:generate` and `--add` commands still use the legacy global registry/relations workflow; production renderers remain on their current per-destination relation shards. Do not remove or bypass `relations.json` or `relations-data.js` until the incremental spatial add path, parity tests, full geography tests, and production build are all verified.
+
 The legacy `overrides.json` file is retained for historical reference only and is not an input to the generator. Do not use it to change the nearest-eight list.
 
 ### Adding a destination
