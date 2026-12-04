@@ -51,6 +51,15 @@ test('test-selection logic changes validate runtime integration and production b
   assert.equal(plan.runFullGeography, false)
 })
 
+test('selector test changes validate runtime integration and production build', () => {
+  const plan = selectTestPlan(['tests/geography/selector.test.mjs'])
+  assert.ok(plan.tests.includes('selector.test.mjs'))
+  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
+  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.equal(plan.runBuild, true)
+  assert.equal(plan.runFullGeography, false)
+})
+
 test('the production legacy-relation guard validates runtime integration and production build', () => {
   const plan = selectTestPlan(['tests/geography/no-legacy-relation-imports.test.mjs'])
   assert.ok(plan.tests.includes('no-legacy-relation-imports.test.mjs'))
