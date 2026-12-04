@@ -38,7 +38,7 @@ test('Zelená hora renders its localized landmark guide, map and credited panora
     assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'), locale + ': license URL')
     assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Zelen%C3%A1_Hora_ve_%C5%BD%C4%8F%C3%A1%C5%99e_nad_S%C3%A1zavou.jpg'), locale + ': source file')
     assert.match(html, /class="hero-photo"[^>]+width="1280" height="663" alt=/, locale + ': panorama dimensions')
-    assert.ok(html.includes('"latitude":49.5802,"longitude":15.579'), locale + ': structured coordinates')
+    assert.ok(html.includes('"latitude":49.5802,"longitude":15.942058'), locale + ': structured coordinates')
     assert.ok(html.includes('class="story"'), locale + ': editorial story')
     assert.ok(html.includes('class="fact"'), locale + ': landmark fact')
     const storyStart = html.indexOf('<section class="story"')
