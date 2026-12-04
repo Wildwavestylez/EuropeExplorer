@@ -1,0 +1,436 @@
+{
+  "cell_id": "140-194",
+  "bounds": {
+    "minLat": 50,
+    "maxLat": 51,
+    "minLon": 14,
+    "maxLon": 15
+  },
+  "destinations": [
+    {
+      "id": "cz-ceska-lipa",
+      "name": "Česká Lípa",
+      "route": "/places/czechia/ceska-lipa",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.6864319,
+        "lon": 14.5378875
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Česká Lípa",
+        "de": "Böhmisch Leipa",
+        "en": "Česká Lípa",
+        "es": "Česká Lípa",
+        "fr": "Česká Lípa",
+        "it": "Česká Lípa",
+        "nl": "Česká Lípa"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-decin",
+      "name": "Děčín",
+      "route": "/places/czechia/decin",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.78066,
+        "lon": 14.21346
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Děčín",
+        "de": "Tetschen",
+        "en": "Děčín",
+        "es": "Děčín",
+        "fr": "Děčín",
+        "it": "Děčín",
+        "nl": "Děčín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-kladno",
+      "name": "Kladno",
+      "route": "/places/czechia/kladno",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.14731,
+        "lon": 14.10345
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kladno",
+        "de": "Kladno",
+        "en": "Kladno",
+        "es": "Kladno",
+        "fr": "Kladno",
+        "it": "Kladno",
+        "nl": "Kladno"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-litomerice",
+      "name": "Litoměřice",
+      "route": "/places/czechia/litomerice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.53348,
+        "lon": 14.13181
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Litoměřice",
+        "de": "Leitmeritz",
+        "en": "Litoměřice",
+        "es": "Litoměřice",
+        "fr": "Litoměřice",
+        "it": "Litoměřice",
+        "nl": "Litoměřice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-melnik",
+      "name": "Mělník",
+      "route": "/places/czechia/melnik",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.35056,
+        "lon": 14.47417
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mělník",
+        "de": "Melnik",
+        "en": "Mělník",
+        "es": "Mělník",
+        "fr": "Mělník",
+        "it": "Mělník",
+        "nl": "Mělník"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-mlada-boleslav",
+      "name": "Mladá Boleslav",
+      "route": "/places/czechia/mlada-boleslav",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.4102,
+        "lon": 14.9026
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mladá Boleslav",
+        "de": "Jungbunzlau",
+        "en": "Mladá Boleslav",
+        "es": "Mladá Boleslav",
+        "fr": "Mladá Boleslav",
+        "it": "Mladá Boleslav",
+        "nl": "Mladá Boleslav"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-prague-castle",
+      "name": "Pražský hrad",
+      "route": "/places/czechia/prague/castle",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.0909,
+        "lon": 14.4005
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pražský hrad",
+        "de": "Prager Burg",
+        "en": "Prague Castle",
+        "es": "Castillo de Praga",
+        "fr": "Château de Prague",
+        "it": "Castello di Praga",
+        "nl": "Praagse Burcht"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-prague-charles-bridge",
+      "name": "Karlův most",
+      "route": "/places/czechia/prague/charles-bridge",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.0865,
+        "lon": 14.4114
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Karlův most",
+        "de": "Karlsbrücke",
+        "en": "Charles Bridge",
+        "es": "Puente de Carlos",
+        "fr": "Pont Charles",
+        "it": "Ponte Carlo",
+        "nl": "Karelsbrug"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-prague-national-theatre",
+      "name": "Národní divadlo",
+      "route": "/places/czechia/prague/national-theatre",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.081,
+        "lon": 14.4136
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Nationaltheater Prag",
+        "en": "National Theatre",
+        "es": "Teatro Nacional",
+        "fr": "Théâtre national",
+        "it": "Teatro Nazionale",
+        "nl": "Nationaal Theater"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-prague-old-town",
+      "name": "Staroměstské náměstí",
+      "route": "/places/czechia/prague/old-town-square",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.087,
+        "lon": 14.4206
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Staroměstské náměstí",
+        "de": "Altstädter Ring",
+        "en": "Old Town Square",
+        "es": "Plaza de la Ciudad Vieja",
+        "fr": "Place de la Vieille-Ville",
+        "it": "Piazza della Città Vecchia",
+        "nl": "Oudestadsplein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-prague-wenceslas-square",
+      "name": "Václavské náměstí",
+      "route": "/places/czechia/prague/wenceslas-square",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.0798,
+        "lon": 14.4297
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Václavské náměstí",
+        "de": "Wenzelsplatz",
+        "en": "Wenceslas Square",
+        "es": "Plaza de Wenceslao",
+        "fr": "Place Venceslas",
+        "it": "Piazza San Venceslao",
+        "nl": "Wenceslausplein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-rumburk",
+      "name": "Rumburk",
+      "route": "/places/czechia/rumburk",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9515918,
+        "lon": 14.5593316
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rumburk",
+        "de": "Rumburg",
+        "en": "Rumburk",
+        "es": "Rumburk",
+        "fr": "Rumburk",
+        "it": "Rumburk",
+        "nl": "Rumburk"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-usti-nad-labem",
+      "name": "Ústí nad Labem",
+      "route": "/places/czechia/usti-nad-labem",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.66016,
+        "lon": 14.04105
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-varnsdorf",
+      "name": "Varnsdorf",
+      "route": "/places/czechia/varnsdorf",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.9121494,
+        "lon": 14.6205708
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Varnsdorf",
+        "de": "Warnsdorf",
+        "en": "Varnsdorf",
+        "es": "Varnsdorf",
+        "fr": "Varnsdorf",
+        "it": "Varnsdorf",
+        "nl": "Varnsdorf"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
