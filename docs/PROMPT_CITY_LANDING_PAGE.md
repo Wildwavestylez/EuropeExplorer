@@ -153,7 +153,7 @@ Fotografie musí návštěvníkovi pomoci poznat, čím je právě toto město j
 
 - Po hero sekci a fotografii zařaď samostatný editorialní příběh o cílové délce **700–800 znaků včetně mezer v každém jazyce**. Jde o stručný příběh, nikoli dlouhý článek. Vyber jen několik nejsilnějších ověřených detailů a propojuj je do čtivého odstavce; neopakuj hero lead, nevypisuj katalog památek a text uměle nenatahuj. Pokud by přesný rozsah vedl k vatě nebo opakování, upřednostni přirozený kvalitní text, ale bezdůvodně nepřekračuj 800 znaků.
 - Pod příběhem se automaticky zobrazí společná sekce **„Pokračujte v objevování Evropy“**, lokalizovaná do všech sedmi jazyků. Nepřipravuj pro jednotlivé stránky vlastní ruční seznam sousedů.
-- Obsah sekce pochází výhradně z vygenerovaných dat `data/geography/relations-data.js` a z centrálního registru `data/geography/registry.json`. Stránka musí být v registru a její route musí odpovídat skutečné implementaci.
+- Obsah sekce pochází z produkčního shardu `data/geography/relations/<destination-id>.json`, který načítá `functions/_lib/relations-loader.js`, a z centrálního registru `data/geography/registry.json`. Stránka musí být v registru a její route musí odpovídat skutečné implementaci.
 - Každá stránka zobrazuje **přesně osm nejbližších jiných způsobilých destinací**, pokud jich existuje alespoň osm; jinak zobrazí všechny dostupné. Osm je pevný cílový počet, nikoliv počet pro každé jednotlivé kolo.
 - Kandidáty vyhledávej progresivně v geografických prstencích se vzrůstajícím poloměrem: **30 km → 50 km → 70 km → 100 km → 150 km, následně vždy podle konfigurovaného růstového faktoru 1,5 (např. 225 km, 337,5 km, 506,25 km atd.)**. Pokud ani poté není osm způsobilých kandidátů, pokračuj rozšířením na celý zbývající evropský registr.
 - Každé další kolo navštíví pouze dosud nenavštívené buňky prostorového indexu, které nově pokrývá aktuální poloměr. Již navštívené buňky se znovu neprocházejí. Kandidáty nalezené v dřívějších buňkách vždy zachovej: buňka může být zahrnuta do konzervativního ohraničujícího obdélníku dříve, než se její bod dostane do přesného kruhového poloměru. V takovém případě kandidáta při dalších kolech znovu nepřidávej ani znovu nepočítej jeho Haversinovu vzdálenost; pouze ověř, zda už jeho přesná vzdálenost spadá do aktuálního poloměru.
@@ -267,7 +267,7 @@ Pokud nemůžeš některou věc skutečně otestovat, výslovně to uveď. Nikdy
 Cílem je udržet pracovní konverzaci lehkou. Velké datové soubory patří do repozitáře, nikoli do historie chatu.
 
 1. **Nikdy nevkládej ani nepřikládej do konverzace celý obsah** těchto souborů:
-   - `data/geography/relations-data.js` (runtime data geografických vztahů);
+   - `data/geography/relations/<destination-id>.json` (produkční shard vztahů aktuální destinace);
    - `data/geography/relations.json` (úplný generovaný přehled vztahů);
    - `data/geography/registry.json` (centrální registr);
    - `public/sitemap.xml` (úplná sitemap);
