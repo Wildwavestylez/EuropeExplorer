@@ -14,7 +14,7 @@ Pracuj maximálně samostatně. Nezdržuj uživatele zbytečnými dotazy, pokud 
 - **Nikdy nenačítej celý soubor `data/geography/relations-data.js` ani celý `data/geography/relations.json` při běžné tvorbě nebo kontrole jedné landing page.** Jde o velký globální dataset a jeho načítání do pracovní konverzace je zbytečně náročné.
 - Pro aktuální destinaci načti pouze její malý shard: `data/geography/relations/<destination-id>.json`.
 - Pro ověření route a jazyků používej jen potřebné záznamy z `data/geography/registry.json`; globální kontrolu prováděj skriptem/testem a do konverzace vypisuj jen souhrny.
-- `relations-data.js` a `relations.json` jsou generované kontrolní/kompatibilní artefakty. Nesmí být součástí produkčního importního řetězce.
+- `relations-data.js` a `relations.json` jsou legacy kontrolní/kompatibilní artefakty. Nesmí být součástí produkčního importního řetězce ani importů testů; testy používají jednotlivé shardy přes `tests/geography/relation-shard-fixture.mjs`.
 - Při přidání destinace aktualizuj geografická data generátorem `npm run geography:generate -- --add <destination-id>`; generátor aktualizuje také shardy a `functions/_lib/relations-loader.js`. Loader se neupravuje ručně.
 - Každá destinace musí mít vlastní shard a loader musí obsahovat všechny aktuální ID. Výběr sousedů zůstává globální napříč celou Evropou; rozdělení souborů nesmí omezovat geografické kandidáty podle regionu nebo státu.
 
