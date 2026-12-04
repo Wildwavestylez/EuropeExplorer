@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { onRequestGet } from '../../functions/[lang]/places/czechia/vrchlabi.js'
-import relationsData from '../../data/geography/relations-data.js'
+import relationsData from './relation-shard-fixture.mjs'
 
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
