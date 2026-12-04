@@ -1,0 +1,34 @@
+{
+  "cell_id": "133-191",
+  "bounds": {
+    "minLat": 43,
+    "maxLat": 44,
+    "minLon": 11,
+    "maxLon": 12
+  },
+  "destinations": [
+    {
+      "id": "it-prato",
+      "name": "Prato",
+      "route": "/places/italy/prato",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 43.8808,
+        "lon": 11.0967
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
