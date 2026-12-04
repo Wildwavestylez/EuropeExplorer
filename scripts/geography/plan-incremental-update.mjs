@@ -6,7 +6,7 @@ import {
   getSpatialCellId,
   getSpatialCellRadiusKm
 } from "./spatial-shards.mjs";
-import {validateRegistry} from "./generate-relations.mjs";
+import {validateRegistry} from "./validate-registry.mjs";
 
 const eligible = destination =>
   destination.record_status === "active"
