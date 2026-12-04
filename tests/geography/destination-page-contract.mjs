@@ -72,6 +72,7 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   { file: 'rychnov-nad-kneznou.js', slug: '/places/czechia/rychnov-nad-kneznou', name: 'Rychnov nad Kněžnou', lat: '50.16617', lon: '16.27537' },
   { file: 'pardubice.js', slug: '/places/czechia/pardubice', name: 'Pardubice', lat: '50.0383643', lon: '15.7790772' },
   { file: 'chrudim.js', slug: '/places/czechia/chrudim', name: 'Chrudim', lat: '49.95127', lon: '15.79532' },
+  { file: 'litomysl.js', slug: '/places/czechia/litomysl', name: 'Litomyšl', lat: '49.87361', lon: '16.31444' },
 ]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
