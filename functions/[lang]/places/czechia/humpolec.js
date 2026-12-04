@@ -148,7 +148,7 @@ export async function onRequestGet({ params }) {
     { '@type': 'ListItem', position: 3, name: 'Humpolec', item: canonical }
   ]
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'City', name: 'Humpolec', alternateName: ['Gumpolds', 'Humpolec'], description: t.description, url: canonical, geo: { '@type': 'GeoCoordinates', latitude: 49.5415, longitude: 15.3598 } },
+    { '@context': 'https://schema.org', '@type': 'City', name: 'Humpolec', alternateName: ['Humpoletz'], description: t.description, url: canonical, geo: { '@type': 'GeoCoordinates', latitude: 49.5415, longitude: 15.3598 } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: breadcrumbItems }
   ]
   const html = `<!doctype html>
