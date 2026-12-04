@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight_incremental_add",
-  "source_registry_version": 33,
+  "source_registry_version": 34,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -21,7 +21,7 @@
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 80,
+  "destination_count": 81,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -6522,6 +6522,14 @@
     "cz-hradec-kralove": {
       "cs": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -6576,17 +6584,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "de": [
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
         {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Königinhof an der Elbe",
@@ -6642,18 +6650,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Podiebrad",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "en": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -6708,18 +6716,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "es": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -6774,18 +6782,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "fr": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -6840,18 +6848,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "it": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -6906,18 +6914,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ],
       "nl": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
           "id": "cz-dvur-kralove-nad-labem",
           "name": "Dvůr Králové nad Labem",
           "route": "/places/czechia/dvur-kralove-nad-labem",
@@ -6972,14 +6980,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-podebrady",
-          "name": "Poděbrady",
-          "route": "/places/czechia/podebrady",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 51
         }
       ]
     },
@@ -15338,6 +15338,14 @@
     "cz-nachod": {
       "cs": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-trutnov",
           "name": "Trutnov",
           "route": "/places/czechia/trutnov",
@@ -15392,17 +15400,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "de": [
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
         {
           "id": "cz-trutnov",
           "name": "Trautenau",
@@ -15458,18 +15466,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Gablonz an der Neiße",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "en": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-trutnov",
           "name": "Trutnov",
           "route": "/places/czechia/trutnov",
@@ -15524,18 +15532,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "es": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-trutnov",
           "name": "Trutnov",
           "route": "/places/czechia/trutnov",
@@ -15590,18 +15598,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "fr": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-trutnov",
           "name": "Trutnov",
           "route": "/places/czechia/trutnov",
@@ -15656,18 +15664,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "it": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-trutnov",
           "name": "Trutnov",
           "route": "/places/czechia/trutnov",
@@ -15722,18 +15730,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ],
       "nl": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
           "id": "cz-trutnov",
           "name": "Trutnov",
           "route": "/places/czechia/trutnov",
@@ -15788,14 +15796,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 74
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 78
         }
       ]
     },
@@ -16314,20 +16314,20 @@
           "distance_km": 165
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 179
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 181
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 187
         }
       ],
       "de": [
@@ -16380,20 +16380,20 @@
           "distance_km": 165
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 179
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Königgrätz",
           "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 181
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Trebitsch",
-          "route": "/places/czechia/trebic",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 187
         }
       ],
       "en": [
@@ -16446,20 +16446,20 @@
           "distance_km": 165
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 179
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 181
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 187
         }
       ],
       "es": [
@@ -16512,20 +16512,20 @@
           "distance_km": 165
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 179
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 181
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 187
         }
       ],
       "fr": [
@@ -16578,20 +16578,20 @@
           "distance_km": 165
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 179
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 181
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 187
         }
       ],
       "it": [
@@ -16644,20 +16644,20 @@
           "distance_km": 165
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 179
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 181
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 187
         }
       ],
       "nl": [
@@ -16710,20 +16710,20 @@
           "distance_km": 165
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 179
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 181
-        },
-        {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 187
         }
       ]
     },
@@ -28346,6 +28346,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -28384,14 +28392,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 53
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
         }
       ],
       "de": [
@@ -28407,6 +28407,14 @@
           "id": "cz-vrchlabi",
           "name": "Hohenelbe",
           "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 23
@@ -28450,14 +28458,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 53
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Gablonz an der Neiße",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
         }
       ],
       "en": [
@@ -28478,6 +28478,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -28516,14 +28524,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 53
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
         }
       ],
       "es": [
@@ -28544,6 +28544,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -28582,14 +28590,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 53
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
         }
       ],
       "fr": [
@@ -28610,6 +28610,14 @@
           "distance_km": 23
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -28648,14 +28656,6 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 53
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
         }
       ],
       "it": [
@@ -28676,67 +28676,9 @@
           "distance_km": 23
         },
         {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 24
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 40
-        },
-        {
-          "id": "cz-semily",
-          "name": "Semily",
-          "route": "/places/czechia/semily",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 41
-        },
-        {
-          "id": "cz-jicin",
-          "name": "Jičín",
-          "route": "/places/czechia/jicin",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 42
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 53
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 55
-        }
-      ],
-      "nl": [
-        {
-          "id": "cz-dvur-kralove-nad-labem",
-          "name": "Dvůr Králové nad Labem",
-          "route": "/places/czechia/dvur-kralove-nad-labem",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 16
-        },
-        {
-          "id": "cz-vrchlabi",
-          "name": "Vrchlabí",
-          "route": "/places/czechia/vrchlabi",
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 23
@@ -28780,14 +28722,72 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 53
-        },
+        }
+      ],
+      "nl": [
         {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 55
+          "distance_km": 16
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 24
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 40
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 42
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 53
         }
       ]
     },
@@ -36266,20 +36266,20 @@
           "distance_km": 33
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-liberec",
           "name": "Liberec",
           "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "de": [
@@ -36332,20 +36332,20 @@
           "distance_km": 33
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-liberec",
           "name": "Reichenberg",
           "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Nachod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "en": [
@@ -36398,20 +36398,20 @@
           "distance_km": 33
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-liberec",
           "name": "Liberec",
           "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "es": [
@@ -36464,20 +36464,20 @@
           "distance_km": 33
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-liberec",
           "name": "Liberec",
           "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "fr": [
@@ -36530,20 +36530,20 @@
           "distance_km": 33
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-liberec",
           "name": "Liberec",
           "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "it": [
@@ -36596,20 +36596,20 @@
           "distance_km": 33
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-liberec",
           "name": "Liberec",
           "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ],
       "nl": [
@@ -36662,25 +36662,33 @@
           "distance_km": 33
         },
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
           "id": "cz-liberec",
           "name": "Liberec",
           "route": "/places/czechia/liberec",
           "country_code": "CZ",
           "type": "city",
           "distance_km": 42
-        },
-        {
-          "id": "cz-nachod",
-          "name": "Náchod",
-          "route": "/places/czechia/nachod",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 46
         }
       ]
     },
     "cz-dvur-kralove-nad-labem": {
       "cs": [
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
         {
           "id": "cz-trutnov",
           "name": "Trutnov",
@@ -36736,17 +36744,17 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "de": [
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
         {
           "id": "cz-trutnov",
           "name": "Trautenau",
@@ -36802,18 +36810,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Gablonz an der Neiße",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "en": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
           "id": "cz-trutnov",
           "name": "Trutnov",
           "route": "/places/czechia/trutnov",
@@ -36868,18 +36876,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "es": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
           "id": "cz-trutnov",
           "name": "Trutnov",
           "route": "/places/czechia/trutnov",
@@ -36934,18 +36942,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "fr": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
           "id": "cz-trutnov",
           "name": "Trutnov",
           "route": "/places/czechia/trutnov",
@@ -37000,18 +37008,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "it": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
           "id": "cz-trutnov",
           "name": "Trutnov",
           "route": "/places/czechia/trutnov",
@@ -37066,18 +37074,18 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 56
         }
       ],
       "nl": [
         {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
           "id": "cz-trutnov",
           "name": "Trutnov",
           "route": "/places/czechia/trutnov",
@@ -37132,14 +37140,470 @@
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
+        }
+      ]
+    },
+    "cz-jaromer": {
+      "cs": [
         {
-          "id": "cz-jablonec-nad-nisou",
-          "name": "Jablonec nad Nisou",
-          "route": "/places/czechia/jablonec-nad-nisou",
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 56
+          "distance_km": 12
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Königinhof an der Elbe",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Königgrätz",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Nachod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trautenau",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Hohenelbe",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Gitschin",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnau",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 12
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 17
+        },
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 18
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 23
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 37
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 41
+        },
+        {
+          "id": "cz-semily",
+          "name": "Semily",
+          "route": "/places/czechia/semily",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 50
+        },
+        {
+          "id": "cz-turnov",
+          "name": "Turnov",
+          "route": "/places/czechia/turnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 60
         }
       ]
     }
