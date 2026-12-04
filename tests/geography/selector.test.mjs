@@ -1,6 +1,11 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { spawnSync } from 'node:child_process'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { selectTestPlan } from '../../scripts/testing/select-tests.mjs'
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 
 test('one Czech destination route selects only its focused tests and shared contract entry', () => {
   const plan = selectTestPlan(['functions/[lang]/places/czechia/litomysl.js'])
@@ -56,4 +61,15 @@ test('workflow changes validate the selector, runtime smoke test and build witho
   assert.equal(plan.runBuild, true)
   assert.ok(plan.tests.includes('selector.test.mjs'))
   assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
+})
+
+test('targeted shared SSR contract runner executes only the requested destination', () => {
+  const result = spawnSync(process.execPath, ['--test', 'tests/geography/destination-page-contract.test.mjs'], {
+    cwd: ROOT,
+    encoding: 'utf8',
+    env: { ...process.env, EE_CONTRACT_SLUGS: '/places/czechia/plzen' },
+  })
+  assert.equal(result.status, 0, result.stdout + result.stderr)
+  assert.match(result.stdout, /Plzeň renders the shared destination contract/)
+  assert.doesNotMatch(result.stdout, /Rumburk renders the shared destination contract/)
 })
