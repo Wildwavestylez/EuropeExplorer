@@ -6,7 +6,7 @@ const registry = JSON.parse(readFileSync(new URL('../../data/geography/regions.j
 const region = registry.regions.find(item => item.id === 'cz-vysocina')
 test('Vysočina is registered as a geographic region, not an administrative region', () => {
  assert.ok(region); assert.equal(region.type, 'geographic'); assert.equal(region.name, 'Vysočina')
- assert.deepEqual(region.destination_ids, ['cz-jihlava', 'cz-trebic', 'cz-telc', 'cz-nove-mesto-na-morave', 'cz-pelhrimov', 'cz-humpolec', 'cz-havlickuv-brod']); assert.equal(region.route, '/places/czechia/vysocina')
+ assert.deepEqual(region.destination_ids, ['cz-jihlava', 'cz-trebic', 'cz-telc', 'cz-nove-mesto-na-morave', 'cz-pelhrimov', 'cz-humpolec', 'cz-havlickuv-brod', 'cz-zdar-nad-sazavou']); assert.equal(region.route, '/places/czechia/vysocina')
 })
 test('Vysočina page renders all seven localized variants, map links and existing city guide', async () => {
  for (const lang of ['cs','de','en','es','fr','it','nl']) {
@@ -20,6 +20,7 @@ test('Vysočina page renders all seven localized variants, map links and existin
   assert.ok(html.includes('href="/'+lang+'/places/czechia/pelhrimov"'))
   assert.ok(html.includes('href="/'+lang+'/places/czechia/humpolec"'))
   assert.ok(html.includes('href="/'+lang+'/places/czechia/havlickuv-brod"'))
+  assert.ok(html.includes('href="/'+lang+'/places/czechia/zdar-nad-sazavou"'))
   assert.ok(html.includes(lang === 'de' ? '>Teltsch</a>' : '>Telč</a>'))
   assert.ok(html.includes('href="/'+lang+'/places/czechia/jihlava"'))
   assert.ok(html.includes('href="/'+lang+'/places/czechia"'))
@@ -40,5 +41,6 @@ test('Vysočina, Jihlava and Telč have all seven localized sitemap entries', ()
   assert.ok(sitemap.includes('https://europe-explorer.org/' + lang + '/places/czechia/pelhrimov'))
   assert.ok(sitemap.includes('https://europe-explorer.org/' + lang + '/places/czechia/humpolec'))
   assert.ok(sitemap.includes('https://europe-explorer.org/' + lang + '/places/czechia/havlickuv-brod'))
+  assert.ok(sitemap.includes('https://europe-explorer.org/' + lang + '/places/czechia/zdar-nad-sazavou'))
  }
 })
