@@ -23,7 +23,6 @@ test('Žďár nad Sázavou is registered as a city in the Vysočina tourism regi
   assert.deepEqual(item.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   assert.equal(item.localized_names.de, 'Saar')
   assert.ok(region.destination_ids.includes(item.id))
-  assert.equal(item.localized_names.de, 'Saar')
   assert.doesNotMatch(readFileSync(new URL('../../functions/[lang]/places/czechia/zdar-nad-sazavou.js', import.meta.url), 'utf8'), /Zelená hora|Green Hill|Grüner Berg/i)
 })
 
@@ -37,7 +36,7 @@ test('Žďár nad Sázavou renders its localized city guide, map and credited pa
     assert.ok(html.includes('Photo: Herbert Frank'), locale + ': image attribution')
     assert.ok(html.includes('CC BY 2.0'), locale + ': image license')
     assert.ok(html.includes('https://creativecommons.org/licenses/by/2.0/'), locale + ': license URL')
-    assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Žďár nad Sázavou,_Horn%C3%AD_n%C3%A1m%C4%9Bst%C3%AD_%C4%8Dp._301,_304,_306.jpg'), locale + ': source file')
+    assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:%C5%BD%C4%8F%C3%A1r_nad_S%C3%A1zavou_(Saar),_Hauptplatz_mit_Pests%C3%A4ule_und_Rathaus_(39627995870).jpg'), locale + ': source file')
     assert.match(html, /class="hero-photo"[^>]+width="1280" height="865" alt=/, locale + ': panorama dimensions')
     assert.ok(html.includes('"latitude":49.562180,"longitude":15.940138'), locale + ': structured coordinates')
     assert.ok(html.includes('class="story"'), locale + ': editorial story')
