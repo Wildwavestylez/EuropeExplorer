@@ -12,7 +12,7 @@ const slug = '/places/czechia/chrudim'
 const lat = '49.95127'
 const lon = '15.79532'
 
-test('Chrudim keeps its verified identity and Ressel Square coordinates', () => {
+test('Chrudim keeps its verified identity and Ressel Square coordinates', async () => {
   const item = registry.destinations.find(entry => entry.id === 'cz-chrudim')
   assert.ok(item)
   assert.deepEqual(item.coordinates, { lat: Number(lat), lon: Number(lon) })
@@ -48,10 +48,10 @@ test('Chrudim uses a licensed Ressel Square photograph with complete attribution
   assert.match(html, /\.hero-photo\{display:block;width:100%;height:auto;object-fit:contain/)
 })
 
-test('Chrudim has eight localized Europe-wide discovery destinations and sitemap entries', () => {
+test('Chrudim has eight localized Europe-wide discovery destinations and sitemap entries', async () => {
   for (const lang of locales) {
     assert.equal(relations.relations['cz-chrudim'][lang].length, 8, lang + ' must have exactly eight destinations')
-    const html = destinationDiscoveryHtml(lang, 'cz-chrudim')
+    const html = await destinationDiscoveryHtml(lang, 'cz-chrudim')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, lang)
   }
   const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
