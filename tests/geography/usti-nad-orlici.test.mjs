@@ -12,7 +12,7 @@ const slug = '/places/czechia/usti-nad-orlici'
 const lat = '49.97363'
 const lon = '16.39391'
 
-test('Ústí nad Orlicí is registered with its verified Mírové Square coordinates', () => {
+test('Ústí nad Orlicí is registered with its verified Mírové Square coordinates', async () => {
   const item = registry.destinations.find(entry => entry.id === 'cz-usti-nad-orlici')
   assert.ok(item)
   assert.deepEqual(item.coordinates, { lat: Number(lat), lon: Number(lon) })
@@ -48,10 +48,10 @@ test('hero image has Commons attribution and its original aspect ratio', async (
   assert.match(html, /\.hero-photo\{display:block;width:100%;height:auto;object-fit:contain/)
 })
 
-test('Ústí nad Orlicí has eight localized discovery links and seven sitemap routes', () => {
+test('Ústí nad Orlicí has eight localized discovery links and seven sitemap routes', async () => {
   for (const lang of locales) {
     assert.equal(relations.relations['cz-usti-nad-orlici'][lang].length, 8, lang)
-    const html = destinationDiscoveryHtml(lang, 'cz-usti-nad-orlici')
+    const html = await destinationDiscoveryHtml(lang, 'cz-usti-nad-orlici')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, lang)
   }
   const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
