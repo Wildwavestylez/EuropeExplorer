@@ -1,5 +1,5 @@
 {
-  "registry_version": 56,
+  "registry_version": 57,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3907,6 +3907,48 @@
       ],
       "editorial_notes": "Historické hornické město s městskými právy doloženými roku 1223, renesančně-barokním zámkem s vějířovitým půdorysem a sopečným Uhlířským vrchem s poutním kostelem.",
       "created_from": "city_landing_page_2026"
+    },
+    {
+      "id": "cz-karvina",
+      "name": "Karviná",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/karvina",
+      "source_file": "functions/[lang]/places/czechia/karvina.js",
+      "coordinates": {
+        "lat": 49.853958,
+        "lon": 18.541442
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Karviná",
+        "de": "Karwin",
+        "en": "Karviná",
+        "es": "Karviná",
+        "fr": "Karviná",
+        "it": "Karviná",
+        "nl": "Karviná"
+      },
+      "aliases": [
+        "Karwin",
+        "Fryštát",
+        "Freistadt"
+      ],
+      "editorial_notes": "Historické centrum Fryštát se zámkem Larischů a kostelem Povýšení svatého Kříže, hornická minulost a šikmý kostel sv. Petra z Alkantary v části Doly; lázeňská tradice Darkova založená na jodobromové vodě."
     }
   ]
 }
