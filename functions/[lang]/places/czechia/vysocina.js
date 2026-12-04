@@ -149,11 +149,11 @@ const AREAS = {
 const VYSOCINA_PLACES = {
   cs: [['Jihlava', 'jihlava'], ['Telč', 'telc'], ['Třebíč', 'trebic'], ['Nové Město na Moravě', 'nove-mesto-na-morave'], ['Pelhřimov', 'pelhrimov'], ['Humpolec', 'humpolec']],
   de: [['Iglau', 'jihlava'], ['Teltsch', 'telc'], ['Třebíč', 'trebic'], ['Neustadt in Mähren', 'nove-mesto-na-morave'], ['Pilgrams', 'pelhrimov'], ['Humpoletz', 'humpolec']],
-  en: [['Jihlava', 'jihlava'], ['Telč', 'telc'], ['Třebíč', 'trebic'], ['Nové Město na Moravě', 'nove-mesto-na-morave'], ['Pelhřimov', 'pelhrimov']],
-  es: [['Jihlava', 'jihlava'], ['Telč', 'telc'], ['Třebíč', 'trebic'], ['Nové Město na Moravě', 'nove-mesto-na-morave'], ['Pelhřimov', 'pelhrimov']],
-  fr: [['Jihlava', 'jihlava'], ['Telč', 'telc'], ['Třebíč', 'trebic'], ['Nové Město na Moravě', 'nove-mesto-na-morave'], ['Pelhřimov', 'pelhrimov']],
-  it: [['Jihlava', 'jihlava'], ['Telč', 'telc'], ['Třebíč', 'trebic'], ['Nové Město na Moravě', 'nove-mesto-na-morave'], ['Pelhřimov', 'pelhrimov']],
-  nl: [['Jihlava', 'jihlava'], ['Telč', 'telc'], ['Třebíč', 'trebic'], ['Nové Město na Moravě', 'nove-mesto-na-morave'], ['Pelhřimov', 'pelhrimov']]
+  en: [['Jihlava', 'jihlava'], ['Telč', 'telc'], ['Třebíč', 'trebic'], ['Nové Město na Moravě', 'nove-mesto-na-morave'], ['Pelhřimov', 'pelhrimov'], ['Humpolec', 'humpolec']],
+  es: [['Jihlava', 'jihlava'], ['Telč', 'telc'], ['Třebíč', 'trebic'], ['Nové Město na Moravě', 'nove-mesto-na-morave'], ['Pelhřimov', 'pelhrimov'], ['Humpolec', 'humpolec']],
+  fr: [['Jihlava', 'jihlava'], ['Telč', 'telc'], ['Třebíč', 'trebic'], ['Nové Město na Moravě', 'nove-mesto-na-morave'], ['Pelhřimov', 'pelhrimov'], ['Humpolec', 'humpolec']],
+  it: [['Jihlava', 'jihlava'], ['Telč', 'telc'], ['Třebíč', 'trebic'], ['Nové Město na Moravě', 'nove-mesto-na-morave'], ['Pelhřimov', 'pelhrimov'], ['Humpolec', 'humpolec']],
+  nl: [['Jihlava', 'jihlava'], ['Telč', 'telc'], ['Třebíč', 'trebic'], ['Nové Město na Moravě', 'nove-mesto-na-morave'], ['Pelhřimov', 'pelhrimov'], ['Humpolec', 'humpolec']]
 }
 
 function escapeHtml(value = '') {
