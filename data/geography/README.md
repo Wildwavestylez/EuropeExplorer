@@ -158,6 +158,7 @@ The regional registry now contains active, source-implemented Czech hub pages fo
 - Středočeský kraj — `/places/czechia/central-bohemia`
 - Východní Čechy — `/places/czechia/east-bohemia`
 - Vysočina — `/places/czechia/vysocina`
+- Severní Morava a Slezsko — `/places/czechia/north-moravia-silesia`
 
 Vysočina is deliberately a wider tourism-geographic area on the historic Bohemian–Moravian boundary, not a synonym for the present-day administrative region. Its current explicit destination membership includes Jihlava, Telč and Třebíč; membership is maintained in `regions.json` and rendered by the regional page. Telč's historic centre is inscribed on the UNESCO World Heritage List (1992), and its destination guide focuses on the Renaissance square, arcades, chateau and surrounding pond landscape.
 
