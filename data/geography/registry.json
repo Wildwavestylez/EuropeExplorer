@@ -1,5 +1,5 @@
 {
-  "registry_version": 33,
+  "registry_version": 34,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3125,6 +3125,48 @@
         "Königinhof an der Elbe"
       ],
       "editorial_notes": "Historické město na horním Labi s dominantou kostela sv. Jana Křtitele. Středověké osídlení kolem roku 1200, první písemná zmínka 1270; příběh Rukopisu královédvorského, jehož pravost je vyvrácena; významná textilní výroba od cechů 16. století přes manufaktury od konce 18. století až po přezdívku Český Manchester. Městské muzeum sídlí v barokním Kohoutově dvoře.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-jaromer",
+      "name": "Jaroměř",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/jaromer",
+      "source_file": "functions/[lang]/places/czechia/jaromer.js",
+      "coordinates": {
+        "lat": 50.356,
+        "lon": 15.9213
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jaroměř",
+        "de": "Jaroměř",
+        "en": "Jaroměř",
+        "es": "Jaroměř",
+        "fr": "Jaroměř",
+        "it": "Jaroměř",
+        "nl": "Jaroměř"
+      },
+      "aliases": [
+        "Jaromer",
+        "Jermer"
+      ],
+      "editorial_notes": "Historické věnné město na soutoku Labe, Úpy a Metuje. První písemná zmínka 1126, městský status 1298 a věnné město českých královen od roku 1307; gotický chrám sv. Mikuláše, Braunův Mariánský sloup (1723–1727) a Wenkeův dům Josefa Gočára (1911). Součástí Jaroměře je od roku 1948 pevnostní město Josefov, budované v letech 1780–1787 s rozsáhlým podzemním systémem.",
       "created_from": "new_city_landing_page"
     }
   ]
