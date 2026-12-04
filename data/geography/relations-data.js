@@ -1,7 +1,7 @@
 export default {
   "schema_version": 2,
   "generation_mode": "global_nearest_eight_incremental_add",
-  "source_registry_version": 34,
+  "source_registry_version": 35,
   "settings": {
     "selection": "exactly_eight_nearest",
     "max_links_per_page": 8,
@@ -21,7 +21,7 @@ export default {
     "country_boundaries_restrict_candidates": false,
     "parent_child_or_editorial_boost": false
   },
-  "destination_count": 81,
+  "destination_count": 82,
   "relations": {
     "cz-benesov": {
       "cs": [
@@ -978,6 +978,14 @@ export default {
           "distance_km": 94
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1008,14 +1016,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 128
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "de": [
@@ -1042,6 +1042,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 94
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Reichenau an der Knieschna",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
         },
         {
           "id": "cz-jindrichuv-hradec",
@@ -1074,14 +1082,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 128
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "en": [
@@ -1110,6 +1110,14 @@ export default {
           "distance_km": 94
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1140,14 +1148,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 128
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "es": [
@@ -1176,6 +1176,14 @@ export default {
           "distance_km": 94
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1206,14 +1214,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 128
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "fr": [
@@ -1242,6 +1242,14 @@ export default {
           "distance_km": 94
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1272,14 +1280,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 128
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "it": [
@@ -1308,6 +1308,14 @@ export default {
           "distance_km": 94
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1338,14 +1346,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 128
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "nl": [
@@ -1374,6 +1374,14 @@ export default {
           "distance_km": 94
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -1404,14 +1412,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 128
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ]
     },
@@ -6538,6 +6538,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -6576,14 +6584,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "de": [
@@ -6602,6 +6602,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 25
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Reichenau an der Knieschna",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
         },
         {
           "id": "cz-nachod",
@@ -6642,14 +6650,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kuttenberg",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "en": [
@@ -6670,6 +6670,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -6708,14 +6716,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "es": [
@@ -6736,6 +6736,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -6774,14 +6782,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "fr": [
@@ -6802,6 +6802,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -6840,14 +6848,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "it": [
@@ -6868,6 +6868,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -6906,14 +6914,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ],
       "nl": [
@@ -6934,6 +6934,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -6972,14 +6980,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 49
-        },
-        {
-          "id": "cz-kutna-hora",
-          "name": "Kutná Hora",
-          "route": "/places/czechia/kutna-hora",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 50
         }
       ]
     },
@@ -15362,6 +15362,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -15392,14 +15400,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "de": [
@@ -15426,6 +15426,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 25
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Reichenau an der Knieschna",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
         },
         {
           "id": "cz-hradec-kralove",
@@ -15458,14 +15466,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnau",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "en": [
@@ -15494,6 +15494,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -15524,14 +15532,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "es": [
@@ -15560,6 +15560,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -15590,14 +15598,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "fr": [
@@ -15626,6 +15626,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -15656,14 +15664,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "it": [
@@ -15692,6 +15692,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -15722,14 +15730,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ],
       "nl": [
@@ -15758,6 +15758,14 @@ export default {
           "distance_km": 25
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
           "id": "cz-hradec-kralove",
           "name": "Hradec Králové",
           "route": "/places/czechia/hradec-kralove",
@@ -15788,14 +15796,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 62
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 74
         }
       ]
     },
@@ -16306,6 +16306,14 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 149
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -16320,14 +16328,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 179
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 181
         }
       ],
       "de": [
@@ -16372,6 +16372,14 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Reichenau an der Knieschna",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 149
+        },
+        {
           "id": "cz-nachod",
           "name": "Nachod",
           "route": "/places/czechia/nachod",
@@ -16386,14 +16394,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 179
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Königgrätz",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 181
         }
       ],
       "en": [
@@ -16438,6 +16438,14 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 149
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -16452,14 +16460,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 179
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 181
         }
       ],
       "es": [
@@ -16504,6 +16504,14 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 149
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -16518,14 +16526,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 179
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 181
         }
       ],
       "fr": [
@@ -16570,6 +16570,14 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 149
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -16584,14 +16592,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 179
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 181
         }
       ],
       "it": [
@@ -16636,6 +16636,14 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 149
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -16650,14 +16658,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 179
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 181
         }
       ],
       "nl": [
@@ -16702,6 +16702,14 @@ export default {
           "distance_km": 141
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 149
+        },
+        {
           "id": "cz-nachod",
           "name": "Náchod",
           "route": "/places/czechia/nachod",
@@ -16716,14 +16724,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 179
-        },
-        {
-          "id": "cz-hradec-kralove",
-          "name": "Hradec Králové",
-          "route": "/places/czechia/hradec-kralove",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 181
         }
       ]
     },
@@ -25106,6 +25106,14 @@ export default {
           "distance_km": 93
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -25136,14 +25144,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 127
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "de": [
@@ -25170,6 +25170,14 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 93
+        },
+        {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Reichenau an der Knieschna",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
         },
         {
           "id": "cz-jindrichuv-hradec",
@@ -25202,14 +25210,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 127
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "en": [
@@ -25238,6 +25238,14 @@ export default {
           "distance_km": 93
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -25268,14 +25276,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 127
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "es": [
@@ -25304,6 +25304,14 @@ export default {
           "distance_km": 93
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -25334,14 +25342,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 127
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "fr": [
@@ -25370,6 +25370,14 @@ export default {
           "distance_km": 93
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -25400,14 +25408,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 127
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "it": [
@@ -25436,6 +25436,14 @@ export default {
           "distance_km": 93
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -25466,14 +25474,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 127
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ],
       "nl": [
@@ -25502,6 +25502,14 @@ export default {
           "distance_km": 93
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 111
+        },
+        {
           "id": "cz-jindrichuv-hradec",
           "name": "Jindřichův Hradec",
           "route": "/places/czechia/jindrichuv-hradec",
@@ -25532,14 +25540,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 127
-        },
-        {
-          "id": "cz-trebon",
-          "name": "Třeboň",
-          "route": "/places/czechia/trebon",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 135
         }
       ]
     },
@@ -28386,12 +28386,12 @@ export default {
           "distance_km": 42
         },
         {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 53
+          "distance_km": 51
         }
       ],
       "de": [
@@ -28452,12 +28452,12 @@ export default {
           "distance_km": 42
         },
         {
-          "id": "cz-turnov",
-          "name": "Turnau",
-          "route": "/places/czechia/turnov",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Reichenau an der Knieschna",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 53
+          "distance_km": 51
         }
       ],
       "en": [
@@ -28518,12 +28518,12 @@ export default {
           "distance_km": 42
         },
         {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 53
+          "distance_km": 51
         }
       ],
       "es": [
@@ -28584,12 +28584,12 @@ export default {
           "distance_km": 42
         },
         {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 53
+          "distance_km": 51
         }
       ],
       "fr": [
@@ -28650,12 +28650,12 @@ export default {
           "distance_km": 42
         },
         {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 53
+          "distance_km": 51
         }
       ],
       "it": [
@@ -28716,12 +28716,12 @@ export default {
           "distance_km": 42
         },
         {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 53
+          "distance_km": 51
         }
       ],
       "nl": [
@@ -28782,12 +28782,12 @@ export default {
           "distance_km": 42
         },
         {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 53
+          "distance_km": 51
         }
       ]
     },
@@ -35346,12 +35346,12 @@ export default {
           "distance_km": 344
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 396
+          "distance_km": 394
         }
       ],
       "de": [
@@ -35412,12 +35412,12 @@ export default {
           "distance_km": 344
         },
         {
-          "id": "cz-trebic",
-          "name": "Trebitsch",
-          "route": "/places/czechia/trebic",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Reichenau an der Knieschna",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 396
+          "distance_km": 394
         }
       ],
       "en": [
@@ -35478,12 +35478,12 @@ export default {
           "distance_km": 344
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 396
+          "distance_km": 394
         }
       ],
       "es": [
@@ -35544,12 +35544,12 @@ export default {
           "distance_km": 344
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 396
+          "distance_km": 394
         }
       ],
       "fr": [
@@ -35610,12 +35610,12 @@ export default {
           "distance_km": 344
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 396
+          "distance_km": 394
         }
       ],
       "it": [
@@ -35676,12 +35676,12 @@ export default {
           "distance_km": 344
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 396
+          "distance_km": 394
         }
       ],
       "nl": [
@@ -35742,12 +35742,12 @@ export default {
           "distance_km": 344
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 396
+          "distance_km": 394
         }
       ]
     },
@@ -35810,12 +35810,12 @@ export default {
           "distance_km": 192
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 208
+          "distance_km": 206
         }
       ],
       "de": [
@@ -35876,12 +35876,12 @@ export default {
           "distance_km": 192
         },
         {
-          "id": "cz-trebic",
-          "name": "Trebitsch",
-          "route": "/places/czechia/trebic",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Reichenau an der Knieschna",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 208
+          "distance_km": 206
         }
       ],
       "en": [
@@ -35942,12 +35942,12 @@ export default {
           "distance_km": 192
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 208
+          "distance_km": 206
         }
       ],
       "es": [
@@ -36008,12 +36008,12 @@ export default {
           "distance_km": 192
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 208
+          "distance_km": 206
         }
       ],
       "fr": [
@@ -36074,12 +36074,12 @@ export default {
           "distance_km": 192
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 208
+          "distance_km": 206
         }
       ],
       "it": [
@@ -36140,12 +36140,12 @@ export default {
           "distance_km": 192
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 208
+          "distance_km": 206
         }
       ],
       "nl": [
@@ -36206,12 +36206,12 @@ export default {
           "distance_km": 192
         },
         {
-          "id": "cz-trebic",
-          "name": "Třebíč",
-          "route": "/places/czechia/trebic",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 208
+          "distance_km": 206
         }
       ]
     },
@@ -36738,12 +36738,12 @@ export default {
           "distance_km": 39
         },
         {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 49
+          "distance_km": 44
         }
       ],
       "de": [
@@ -36804,12 +36804,12 @@ export default {
           "distance_km": 39
         },
         {
-          "id": "cz-turnov",
-          "name": "Turnau",
-          "route": "/places/czechia/turnov",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Reichenau an der Knieschna",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 49
+          "distance_km": 44
         }
       ],
       "en": [
@@ -36870,12 +36870,12 @@ export default {
           "distance_km": 39
         },
         {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 49
+          "distance_km": 44
         }
       ],
       "es": [
@@ -36936,12 +36936,12 @@ export default {
           "distance_km": 39
         },
         {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 49
+          "distance_km": 44
         }
       ],
       "fr": [
@@ -37002,12 +37002,12 @@ export default {
           "distance_km": 39
         },
         {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 49
+          "distance_km": 44
         }
       ],
       "it": [
@@ -37068,12 +37068,12 @@ export default {
           "distance_km": 39
         },
         {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 49
+          "distance_km": 44
         }
       ],
       "nl": [
@@ -37134,12 +37134,12 @@ export default {
           "distance_km": 39
         },
         {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 49
+          "distance_km": 44
         }
       ]
     },
@@ -37178,6 +37178,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
@@ -37200,14 +37208,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 60
         }
       ],
       "de": [
@@ -37244,6 +37244,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Reichenau an der Knieschna",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-vrchlabi",
           "name": "Hohenelbe",
           "route": "/places/czechia/vrchlabi",
@@ -37266,14 +37274,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnau",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 60
         }
       ],
       "en": [
@@ -37310,6 +37310,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
@@ -37332,14 +37340,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 60
         }
       ],
       "es": [
@@ -37376,6 +37376,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
@@ -37398,14 +37406,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 60
         }
       ],
       "fr": [
@@ -37442,6 +37442,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
@@ -37464,14 +37472,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 60
         }
       ],
       "it": [
@@ -37508,6 +37508,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
@@ -37530,14 +37538,6 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
-        {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
-          "country_code": "CZ",
-          "type": "city",
-          "distance_km": 60
         }
       ],
       "nl": [
@@ -37574,6 +37574,14 @@ export default {
           "distance_km": 23
         },
         {
+          "id": "cz-rychnov-nad-kneznou",
+          "name": "Rychnov nad Kněžnou",
+          "route": "/places/czechia/rychnov-nad-kneznou",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
           "id": "cz-vrchlabi",
           "name": "Vrchlabí",
           "route": "/places/czechia/vrchlabi",
@@ -37596,14 +37604,470 @@ export default {
           "country_code": "CZ",
           "type": "city",
           "distance_km": 50
-        },
+        }
+      ]
+    },
+    "cz-rychnov-nad-kneznou": {
+      "cs": [
         {
-          "id": "cz-turnov",
-          "name": "Turnov",
-          "route": "/places/czechia/turnov",
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
           "country_code": "CZ",
           "type": "city",
-          "distance_km": 60
+          "distance_km": 29
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        }
+      ],
+      "de": [
+        {
+          "id": "cz-nachod",
+          "name": "Nachod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Königgrätz",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Königinhof an der Elbe",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trautenau",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Hohenelbe",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Gitschin",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kuttenberg",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        }
+      ],
+      "en": [
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        }
+      ],
+      "es": [
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        }
+      ],
+      "fr": [
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        }
+      ],
+      "it": [
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
+        }
+      ],
+      "nl": [
+        {
+          "id": "cz-nachod",
+          "name": "Náchod",
+          "route": "/places/czechia/nachod",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 29
+        },
+        {
+          "id": "cz-hradec-kralove",
+          "name": "Hradec Králové",
+          "route": "/places/czechia/hradec-kralove",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 32
+        },
+        {
+          "id": "cz-jaromer",
+          "name": "Jaroměř",
+          "route": "/places/czechia/jaromer",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 33
+        },
+        {
+          "id": "cz-dvur-kralove-nad-labem",
+          "name": "Dvůr Králové nad Labem",
+          "route": "/places/czechia/dvur-kralove-nad-labem",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 44
+        },
+        {
+          "id": "cz-trutnov",
+          "name": "Trutnov",
+          "route": "/places/czechia/trutnov",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 51
+        },
+        {
+          "id": "cz-vrchlabi",
+          "name": "Vrchlabí",
+          "route": "/places/czechia/vrchlabi",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 70
+        },
+        {
+          "id": "cz-jicin",
+          "name": "Jičín",
+          "route": "/places/czechia/jicin",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 72
+        },
+        {
+          "id": "cz-kutna-hora",
+          "name": "Kutná Hora",
+          "route": "/places/czechia/kutna-hora",
+          "country_code": "CZ",
+          "type": "city",
+          "distance_km": 76
         }
       ]
     }
