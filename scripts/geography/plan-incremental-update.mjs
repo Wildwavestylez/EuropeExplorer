@@ -1,7 +1,11 @@
-import {buildSpatialShards} from "./build-spatial-shards.mjs";
 import {findNearestFromSpatialShards} from "./find-nearest-spatial.mjs";
 import {findPotentiallyAffectedSources} from "./build-source-index.mjs";
-import {getSpatialCellId} from "./spatial-shards.mjs";
+import {
+  getSpatialCellBounds,
+  getSpatialCellCenter,
+  getSpatialCellId,
+  getSpatialCellRadiusKm
+} from "./spatial-shards.mjs";
 import {validateRegistry} from "./generate-relations.mjs";
 
 const eligible = destination =>
@@ -10,24 +14,79 @@ const eligible = destination =>
 
 const stableSort = (a, b) => a.id.localeCompare(b.id);
 
+function makeSpatialRecord(destination) {
+  return {
+    id: destination.id,
+    name: destination.name,
+    route: destination.route,
+    country_code: destination.country_code,
+    type: destination.type,
+    coordinates: destination.coordinates,
+    supported_languages: [...destination.supported_languages].sort(),
+    localized_names: destination.localized_names || {},
+    record_status: destination.record_status,
+    publication_status: destination.publication_status
+  };
+}
+
+function buildUpdatedSpatialCell(cellId, previousCell, addedDestination) {
+  const destinations = [
+    ...(previousCell?.destinations || []),
+    makeSpatialRecord(addedDestination)
+  ].sort(stableSort);
+  const localeCounts = {};
+
+  for (const destination of destinations) {
+    for (const locale of destination.supported_languages) {
+      localeCounts[locale] = (localeCounts[locale] || 0) + 1;
+    }
+  }
+
+  return {
+    shard: {
+      cell_id: cellId,
+      bounds: getSpatialCellBounds(cellId),
+      destinations
+    },
+    manifestCell: {
+      id: cellId,
+      file: "data/geography/spatial/cells/" + cellId + ".json",
+      destination_count: destinations.length,
+      locale_counts: Object.fromEntries(
+        Object.entries(localeCounts).sort(([a], [b]) => a.localeCompare(b))
+      ),
+      bounds: getSpatialCellBounds(cellId),
+      center: getSpatialCellCenter(cellId),
+      radius_km: Number(getSpatialCellRadiusKm(cellId).toFixed(6))
+    }
+  };
+}
+
 /**
  * Build a write plan for adding one destination without reading or rewriting
  * the legacy global relations.json / relations-data.js files.
  *
- * loadSourceIndexCell receives a source-index manifest cell and must return
- * its parsed shard. The returned files object contains only changed paths.
- * This function performs no filesystem writes.
+ * loadSpatialCell and loadSourceIndexCell receive their respective manifest
+ * entries and must return parsed JSON shards. This function performs no writes.
  */
 export async function planIncrementalGeographyUpdate({
   registry,
   rules,
   destinationId,
+  spatialManifest,
+  loadSpatialCell,
   sourceIndexManifest,
   loadSourceIndexCell
 }) {
   validateRegistry(registry);
   if (rules?.selection?.max_links_per_page !== 8) {
     throw new Error("rules.selection.max_links_per_page must be exactly 8.");
+  }
+  if (!Array.isArray(spatialManifest?.cells)) {
+    throw new Error("A spatial manifest is required.");
+  }
+  if (typeof loadSpatialCell !== "function") {
+    throw new Error("loadSpatialCell must be a function.");
   }
   if (!Array.isArray(sourceIndexManifest?.cells)) {
     throw new Error("A source-index manifest is required.");
@@ -44,24 +103,59 @@ export async function planIncrementalGeographyUpdate({
   if (sourceIndexManifest.source_count !== active.length - 1) {
     throw new Error("Source-index count does not match a single newly added destination.");
   }
-  if (sourceIndexManifest.source_registry_version >= registry.registry_version) {
-    throw new Error("Source-index manifest is not older than the updated registry.");
+  if (spatialManifest.destination_count !== active.length - 1) {
+    throw new Error("Spatial-manifest count does not match a single newly added destination.");
+  }
+  if (
+    sourceIndexManifest.source_registry_version >= registry.registry_version
+    || spatialManifest.source_registry_version >= registry.registry_version
+  ) {
+    throw new Error("Spatial/source-index manifests are not older than the updated registry.");
   }
 
-  const addedSourceCellId = getSpatialCellId(added.coordinates);
-  const previousAddedCell = sourceIndexManifest.cells.find(cell => cell.id === addedSourceCellId);
-  if (previousAddedCell) {
-    const previousAddedShard = await loadSourceIndexCell(previousAddedCell);
-    if (!previousAddedShard || previousAddedShard.cell_id !== addedSourceCellId || !Array.isArray(previousAddedShard.sources)) {
-      throw new Error("Invalid source-index cell shard: " + addedSourceCellId);
+  const addedCellId = getSpatialCellId(added.coordinates);
+  const previousSpatialCell = spatialManifest.cells.find(cell => cell.id === addedCellId);
+  const spatialCellCache = new Map();
+
+  if (previousSpatialCell) {
+    const existingShard = await loadSpatialCell(previousSpatialCell);
+    if (!existingShard || existingShard.cell_id !== addedCellId || !Array.isArray(existingShard.destinations)) {
+      throw new Error("Invalid spatial cell shard: " + addedCellId);
+    }
+    if (existingShard.destinations.some(destination => destination.id === destinationId)) {
+      throw new Error("Destination is already present in the spatial index: " + destinationId);
+    }
+  }
+
+  const previousAddedSourceCell = sourceIndexManifest.cells.find(cell => cell.id === addedCellId);
+  if (previousAddedSourceCell) {
+    const previousAddedShard = await loadSourceIndexCell(previousAddedSourceCell);
+    if (!previousAddedShard || previousAddedShard.cell_id !== addedCellId || !Array.isArray(previousAddedShard.sources)) {
+      throw new Error("Invalid source-index cell shard: " + addedCellId);
     }
     if (previousAddedShard.sources.some(source => source.id === destinationId)) {
       throw new Error("Destination is already present in the source index: " + destinationId);
     }
   }
 
-  const spatial = buildSpatialShards(registry);
-  const spatialCellsByFile = new Map(Object.entries(spatial.shards));
+  const previousSpatialShard = previousSpatialCell
+    ? await loadSpatialCell(previousSpatialCell)
+    : null;
+  const updatedSpatial = buildUpdatedSpatialCell(addedCellId, previousSpatialShard, added);
+  spatialCellCache.set(addedCellId, updatedSpatial.shard);
+
+  const nextSpatialCells = new Map(
+    spatialManifest.cells.map(cell => [cell.id, structuredClone(cell)])
+  );
+  nextSpatialCells.set(addedCellId, updatedSpatial.manifestCell);
+  const nextSpatialManifest = {
+    ...spatialManifest,
+    source_registry_version: registry.registry_version,
+    destination_count: spatialManifest.destination_count + 1,
+    cell_count: nextSpatialCells.size,
+    cells: [...nextSpatialCells.values()].sort(stableSort)
+  };
+
   const sourceCellsById = new Map(sourceIndexManifest.cells.map(cell => [cell.id, cell]));
   const sourceShardCache = new Map();
 
@@ -83,12 +177,14 @@ export async function planIncrementalGeographyUpdate({
   });
 
   const affectedIds = impact.affected_sources.map(source => source.id);
+  const affectedIdSet = new Set(affectedIds);
   const sourceRecords = new Map();
+
   for (const cellId of impact.diagnostics.loaded_cell_ids) {
     const cell = sourceIndexManifest.cells.find(item => item.id === cellId);
     const shard = await loadSourceCell(cell);
     for (const source of shard.sources) {
-      if (affectedIds.includes(source.id)) sourceRecords.set(source.id, source);
+      if (affectedIdSet.has(source.id)) sourceRecords.set(source.id, source);
     }
   }
 
@@ -108,11 +204,22 @@ export async function planIncrementalGeographyUpdate({
   const relationShards = {};
   const refreshedSourceEntries = new Map();
 
+  const loadSpatial = async cell => {
+    if (!spatialCellCache.has(cell.id)) {
+      const shard = await loadSpatialCell(cell);
+      if (!shard || shard.cell_id !== cell.id || !Array.isArray(shard.destinations)) {
+        throw new Error("Invalid spatial cell shard: " + cell.id);
+      }
+      spatialCellCache.set(cell.id, shard);
+    }
+    return spatialCellCache.get(cell.id);
+  };
+
   for (const source of updatedSources) {
     const result = await findNearestFromSpatialShards({
       source,
-      manifest: spatial.manifest,
-      loadCell: async cell => spatialCellsByFile.get(cell.file)
+      manifest: nextSpatialManifest,
+      loadCell: loadSpatial
     });
 
     relationShards["data/geography/relations/" + source.id + ".json"] = {
@@ -131,9 +238,7 @@ export async function planIncrementalGeographyUpdate({
   }
 
   const changedSourceCellIds = new Set(
-    [...refreshedSourceEntries.keys()].map(id =>
-      getSpatialCellId(updatedSources.find(source => source.id === id).coordinates)
-    )
+    [...refreshedSourceEntries.values()].map(entry => getSpatialCellId(entry.coordinates))
   );
 
   for (const cellId of changedSourceCellIds) {
@@ -185,14 +290,10 @@ export async function planIncrementalGeographyUpdate({
     cells: [...nextSourceCells.values()].sort(stableSort)
   };
 
-  const addedCellId = getSpatialCellId(added.coordinates);
-  const addedSpatialCell = spatial.manifest.cells.find(cell => cell.id === addedCellId);
-  if (!addedSpatialCell) throw new Error("New destination spatial cell is missing from generated manifest.");
-
   const files = {
     ...relationShards,
-    [addedSpatialCell.file]: spatial.shards[addedSpatialCell.file],
-    "data/geography/spatial/manifest.json": spatial.manifest,
+    [updatedSpatial.manifestCell.file]: updatedSpatial.shard,
+    "data/geography/spatial/manifest.json": nextSpatialManifest,
     "data/geography/spatial/source-index/manifest.json": sourceManifest
   };
 
@@ -212,7 +313,8 @@ export async function planIncrementalGeographyUpdate({
       total_source_cell_count: impact.diagnostics.total_cell_count,
       loaded_source_count: impact.diagnostics.loaded_source_count,
       total_source_count: impact.diagnostics.total_source_count,
-      relation_shard_count: Object.keys(relationShards).length
+      relation_shard_count: Object.keys(relationShards).length,
+      loaded_spatial_cell_count: spatialCellCache.size
     }
   };
 }
