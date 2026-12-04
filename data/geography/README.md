@@ -56,7 +56,7 @@ The approved target behavior for the Europe Explorer destination network is:
 - Ranking uses only exact Haversine distance. Self-links and duplicate targets are excluded; equal distances use stable destination ID as a deterministic tie-break.
 - A locale stops expanding as soon as its eight nearest eligible destinations are known. If a configured radius limit is reached before eight are found, the generator checks the remaining registry as a correctness fallback. If at least eight eligible destinations exist anywhere in the registry for that locale, include exactly the eight nearest; if fewer exist, include all available ones.
 - Parent-child relationships, destination type, significance tiers, manual includes/excludes, pinned order, and editorial relevance must not influence the eight-place selection.
-- A relevant registry or coordinate change triggers a complete regeneration for all eligible source destinations. A new closer destination can enter existing lists and displace the previous eighth-place destination.
+- A newly added destination can use the add-only incremental generator. It identifies every existing source whose top-eight list could be changed, then recalculates only those lists plus the new page. Removals, pauses, coordinate edits, or an untrusted generated baseline require full regeneration.
 - As local coverage grows, nearby destinations naturally replace distant cities. This is expected behavior, not a manual editorial change.
 - Locale-specific output may include only destinations with a real published route in the same locale.
 - Public page requests read precomputed output; they never calculate distances or discover neighbours.
@@ -73,7 +73,9 @@ The global nearest-eight implementation is now present in the repository:
 - The generator has one full-network mode. The former 250 km radius, pilot selector, preview mode, parent-child boosts, and manual include/exclude/pin ranking have been removed from execution.
 - `data/geography/relations.json` and `relations-data.js` are generated from the complete registry. The current network includes all registered active destination pages, including the Prague National Theatre.
 - `functions/[lang]/places/_middleware.js` injects the localized generated discovery section into destination pages that do not already render the shared West Bohemia discovery section. The National Theatre's former manually maintained cards have been replaced by this generated section.
-- `npm run geography:generate` recalculates the entire network. GitHub Actions runs it before tests and build, then checks that the generated output was committed and is reproducible.
+- `npm run geography:generate` recalculates the entire network and is reserved for explicit global rebuilds or non-additive registry changes.
+- `npm run geography:generate -- --add <destination-id>` incrementally adds one active destination. It reads registry and generated-relation metadata, does not open other destination source files, and updates the new page plus existing pages whose current top-eight may be displaced.
+- Incremental add is valid only when generated relations match the registry immediately before the new destination was added. If that baseline is missing or stale, use full generation.
 - The eight-link selection remains strict and global: no country restriction and no editorial or hierarchy weighting. Candidate discovery uses progressive spatial-grid annuli: each source page visits each grid cell at most once, retains discovered candidates, and calculates each source-to-destination Haversine distance once. Locale lists stop independently at eight; the source-page search stops when all of its locales are complete. A full-registry fallback preserves global correctness if a configured search radius is ever lower than the full geographic range. Only active records with implemented/published source files are eligible; locale matching is applied per source page.
 - A successful build validates source implementation, not production deployment or Google indexing. Keep `deployment_verified` and `indexing_status` truthful; do not infer them from generated relationships.
 
@@ -104,7 +106,7 @@ A source file or successful build does not prove production deployment. Only gen
 ### Runtime and validation
 
 - `npm run test:geography` runs the focused geographic-network unit tests.
-- The full relationship generation must run after relevant registry or coordinate changes and before the generated output is committed/deployed.
+- Use incremental `--add` after adding one destination to an up-to-date registry. Run full `npm run geography:generate` after coordinate edits, removals, pauses/archives, multiple non-additive changes, or whenever the generated baseline cannot be trusted. Commit registry and generated outputs together.
 - Keep the focused geography tests lean. They cover Haversine distance, global nearest-eight selection, cross-border candidates, locale filtering, self exclusion, deterministic tie-breaking, full-network regeneration, displacement of a former eighth-place destination, progressive expansion, and retention of candidates first discovered by a bounding-box cell before their exact distance enters the radius. Do not duplicate shared behavior in city-specific test files.
 - Tests must also cover multi-page cities: pages in the same city are separate candidates at their own coordinates, and parent-child metadata does not alter ranking.
 - Public rendering must use the generated output, not a manually maintained list or preview artifact.
