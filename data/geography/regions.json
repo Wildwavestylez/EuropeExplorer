@@ -1,5 +1,5 @@
 {
-  "registry_version": 14,
+  "registry_version": 15,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -510,7 +510,8 @@
       "destination_ids": [
         "cz-jihlava",
         "cz-trebic",
-        "cz-telc"
+        "cz-telc",
+        "cz-nove-mesto-na-morave"
       ],
       "child_region_ids": [],
       "supported_languages": [
@@ -548,12 +549,13 @@
           49.9
         ]
       },
-      "editorial_notes": "Širší turisticko-geografická oblast na pomezí historických Čech a Moravy, nikoli pouze administrativní Kraj Vysočina. Zahrnuje vrchovinnou krajinu, lesy, rybníky, Žďárské vrchy a významná kulturní centra včetně Jihlavy, Telče, Třebíče a poutní krajiny Zelené hory. destination_ids obsahují aktuálně implementované městské průvodce Jihlavy, Telče a Třebíče; další cíle se přidávají po ověření a vytvoření vlastních stránek.",
+      "editorial_notes": "Širší turisticko-geografická oblast na pomezí historických Čech a Moravy, nikoli pouze administrativní Kraj Vysočina. Zahrnuje vrchovinnou krajinu, lesy, rybníky, Žďárské vrchy a významná kulturní centra včetně Jihlavy, Telče, Třebíče a poutní krajiny Zelené hory. destination_ids obsahují aktuálně implementované městské průvodce Jihlavy, Telče, Třebíče a Nového Města na Moravě; další cíle se přidávají po ověření a vytvoření vlastních stránek.",
       "created_from": "new_tourism_region_page",
       "deployment_verified": false,
       "indexing_status": "unknown",
       "route": "/places/czechia/vysocina",
-      "source_file": "functions/[lang]/places/czechia/vysocina.js"
+      "source_file": "functions/[lang]/places/czechia/vysocina.js",
+      "registry_updated_at": "2026-12-04"
     }
   ]
 }
