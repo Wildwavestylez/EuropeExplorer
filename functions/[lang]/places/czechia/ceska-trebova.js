@@ -1,6 +1,6 @@
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/ceska-trebova'
-const CENTER = { lat: '49.9015', lon: '16.4474', zoom: '16' }
+const CENTER = { lat: '49.90182', lon: '16.44765', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
   src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rotunda_svat%C3%A9_Kate%C5%99iny.jpg/960px-Rotunda_svat%C3%A9_Kate%C5%99iny.jpg',
@@ -139,7 +139,7 @@ export async function onRequestGet({ params }) {
     { '@type':'ListItem', position:2, name:'Česká Třebová', item:canonical }
   ]
   const jsonLd = [
-    { '@context':'https://schema.org', '@type':'City', name:'Česká Třebová', alternateName:['Ceska Trebova'], description:t.description, url:canonical, geo:{ '@type':'GeoCoordinates', latitude:49.9015, longitude:16.4474 }, containedInPlace:{ '@type':'AdministrativeArea', name:'Pardubický kraj, Czechia' } },
+    { '@context':'https://schema.org', '@type':'City', name:'Česká Třebová', alternateName:['Ceska Trebova'], description:t.description, url:canonical, geo:{ '@type':'GeoCoordinates', latitude:49.90182, longitude:16.44765 }, containedInPlace:{ '@type':'AdministrativeArea', name:'Pardubický kraj, Czechia' } },
     { '@context':'https://schema.org', '@type':'BreadcrumbList', itemListElement:breadcrumbItems }
   ]
   const html = `<!doctype html>
