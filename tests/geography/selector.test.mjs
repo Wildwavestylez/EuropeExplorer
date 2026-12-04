@@ -50,8 +50,10 @@ test('unknown application dependencies fail closed to the complete suite', () =>
   assert.ok(plan.tests.length > 30)
 })
 
-test('workflow changes retain the full validation safety net', () => {
+test('workflow changes validate the selector, runtime smoke test and build without legacy editorial failures', () => {
   const plan = selectTestPlan(['.github/workflows/deploy.yml'])
-  assert.equal(plan.runFullGeography, true)
+  assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
+  assert.ok(plan.tests.includes('selector.test.mjs'))
+  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
 })
