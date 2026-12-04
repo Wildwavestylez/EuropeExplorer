@@ -1,5 +1,5 @@
 {
-  "registry_version": 12,
+  "registry_version": 13,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -444,6 +444,7 @@
       "publication_status": "source_implemented",
       "destination_ids": [
         "cz-hradec-kralove",
+        "cz-jaromer",
         "cz-nachod",
         "cz-trutnov"
       ],
@@ -482,7 +483,7 @@
           51.2
         ]
       },
-      "editorial_notes": "Východní Čechy jsou zde vedeny jako společná turisticko-geografická oblast bez rozdělení na samostatné krajské rozcestníky. Pod tímto regionálním průvodcem budou postupně přibývat samostatné stránky okresních měst a dalších významných destinací. Nově je zařazen také Trutnov, historické věnné město českých královen v údolí Úpy pod Krkonošemi s Krakonošovým náměstím, podloubím, Starou radnicí a dračí legendou. Nově je zařazen také Náchod, okresní město na česko-polské hranici s hradem a zámkem založeným ve 13. století, historickým Masarykovým náměstím a literární stopou Josefa Škvoreckého.",
+      "editorial_notes": "Východní Čechy jsou zde vedeny jako společná turisticko-geografická oblast bez rozdělení na samostatné krajské rozcestníky. Pod tímto regionálním průvodcem budou postupně přibývat samostatné stránky okresních měst a dalších významných destinací. Nově je zařazen také Trutnov, historické věnné město českých královen v údolí Úpy pod Krkonošemi s Krakonošovým náměstím, podloubím, Starou radnicí a dračí legendou. Nově je zařazen také Náchod, okresní město na česko-polské hranici s hradem a zámkem založeným ve 13. století, historickým Masarykovým náměstím a literární stopou Josefa Škvoreckého. Nově je zařazena také Jaroměř, historické věnné město na soutoku tří řek s gotickým chrámem sv. Mikuláše, Braunovým Mariánským sloupem, Wenkeovým domem a pevnostním Josefovem.",
       "created_from": "regional_hub_pilot",
       "route": "/places/czechia/east-bohemia",
       "source_file": "functions/[lang]/places/czechia/east-bohemia.js",
