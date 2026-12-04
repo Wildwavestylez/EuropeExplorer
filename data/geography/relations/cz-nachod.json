@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-nachod",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 52
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trautenau",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Königinhof an der Elbe",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Reichenau an der Knieschna",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Königgrätz",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Hohenelbe",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubitz",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Wildenschwert",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 52
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 52
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 52
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 52
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 52
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 52
+      }
+    ]
+  }
+}

@@ -10,7 +10,7 @@ This directory contains the editable source data for the Europe Explorer geograp
 - `registry.schema.json` — JSON Schema for validating the registry structure.
 - `overrides.json` — retained legacy file; the global nearest-eight generator does not read or apply manual relationship overrides.
 
-Generated relationships are stored in `relations.json` for inspection and `relations-data.js` for runtime imports. Both are generated outputs; never edit them by hand.
+Generated relationships are stored in `relations.json` for inspection, `relations-data.js` as a compatibility/test artifact, and `relations/<destination-id>.json` as production runtime shards. `functions/_lib/relations-loader.js` is generated alongside the shards. Never edit generated outputs by hand. Production code must load only the shard for the current destination; it must not import the monolithic `relations-data.js` or `relations.json`.
 
 ## Current seed
 

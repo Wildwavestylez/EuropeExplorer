@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-nymburk",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-prague-wenceslas-square",
+        "name": "Václavské náměstí",
+        "route": "/places/czechia/prague/wenceslas-square",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-podebrady",
+        "name": "Podiebrad",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Jungbunzlau",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kuttenberg",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Gitschin",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Melnik",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-prague-wenceslas-square",
+        "name": "Wenzelsplatz",
+        "route": "/places/czechia/prague/wenceslas-square",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnau",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-prague-wenceslas-square",
+        "name": "Wenceslas Square",
+        "route": "/places/czechia/prague/wenceslas-square",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-prague-wenceslas-square",
+        "name": "Plaza de Wenceslao",
+        "route": "/places/czechia/prague/wenceslas-square",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-prague-wenceslas-square",
+        "name": "Place Venceslas",
+        "route": "/places/czechia/prague/wenceslas-square",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-prague-wenceslas-square",
+        "name": "Piazza San Venceslao",
+        "route": "/places/czechia/prague/wenceslas-square",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-podebrady",
+        "name": "Poděbrady",
+        "route": "/places/czechia/podebrady",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kolin",
+        "name": "Kolín",
+        "route": "/places/czechia/kolin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-mlada-boleslav",
+        "name": "Mladá Boleslav",
+        "route": "/places/czechia/mlada-boleslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-prague-wenceslas-square",
+        "name": "Wenceslausplein",
+        "route": "/places/czechia/prague/wenceslas-square",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      }
+    ]
+  }
+}

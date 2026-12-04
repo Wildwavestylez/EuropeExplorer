@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-trebon",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatitz",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      }
+    ]
+  }
+}

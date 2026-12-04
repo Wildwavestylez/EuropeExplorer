@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-prato",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-vatican",
+        "name": "Vatikán",
+        "route": "/places/italy/rome/vatican",
+        "country_code": "VA",
+        "type": "landmark",
+        "distance_km": 246
+      },
+      {
+        "id": "it-rome-north-villa-borghese",
+        "name": "Severní Řím a Villa Borghese",
+        "route": "/places/italy/rome/tridente-borghese",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 246
+      },
+      {
+        "id": "it-rome-historic-centre",
+        "name": "Historické centrum Říma",
+        "route": "/places/italy/rome/centro-storico",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 247
+      },
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 247
+      },
+      {
+        "id": "it-rome-trastevere",
+        "name": "Trastevere",
+        "route": "/places/italy/rome/trastevere",
+        "country_code": "IT",
+        "type": "neighbourhood",
+        "distance_km": 248
+      },
+      {
+        "id": "it-rome-ancient",
+        "name": "Antický Řím",
+        "route": "/places/italy/rome/ancient-rome",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 249
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipensko",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 587
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 601
+      }
+    ],
+    "de": [
+      {
+        "id": "it-vatican",
+        "name": "Vatikán",
+        "route": "/places/italy/rome/vatican",
+        "country_code": "VA",
+        "type": "landmark",
+        "distance_km": 246
+      },
+      {
+        "id": "it-rome-north-villa-borghese",
+        "name": "Severní Řím a Villa Borghese",
+        "route": "/places/italy/rome/tridente-borghese",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 246
+      },
+      {
+        "id": "it-rome-historic-centre",
+        "name": "Historické centrum Říma",
+        "route": "/places/italy/rome/centro-storico",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 247
+      },
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 247
+      },
+      {
+        "id": "it-rome-trastevere",
+        "name": "Trastevere",
+        "route": "/places/italy/rome/trastevere",
+        "country_code": "IT",
+        "type": "neighbourhood",
+        "distance_km": 248
+      },
+      {
+        "id": "it-rome-ancient",
+        "name": "Antický Řím",
+        "route": "/places/italy/rome/ancient-rome",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 249
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-Gebiet",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 587
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 601
+      }
+    ],
+    "en": [
+      {
+        "id": "it-vatican",
+        "name": "Vatikán",
+        "route": "/places/italy/rome/vatican",
+        "country_code": "VA",
+        "type": "landmark",
+        "distance_km": 246
+      },
+      {
+        "id": "it-rome-north-villa-borghese",
+        "name": "Severní Řím a Villa Borghese",
+        "route": "/places/italy/rome/tridente-borghese",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 246
+      },
+      {
+        "id": "it-rome-historic-centre",
+        "name": "Historické centrum Říma",
+        "route": "/places/italy/rome/centro-storico",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 247
+      },
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 247
+      },
+      {
+        "id": "it-rome-trastevere",
+        "name": "Trastevere",
+        "route": "/places/italy/rome/trastevere",
+        "country_code": "IT",
+        "type": "neighbourhood",
+        "distance_km": 248
+      },
+      {
+        "id": "it-rome-ancient",
+        "name": "Antický Řím",
+        "route": "/places/italy/rome/ancient-rome",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 249
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno Region",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 587
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 601
+      }
+    ],
+    "es": [
+      {
+        "id": "it-vatican",
+        "name": "Vatikán",
+        "route": "/places/italy/rome/vatican",
+        "country_code": "VA",
+        "type": "landmark",
+        "distance_km": 246
+      },
+      {
+        "id": "it-rome-north-villa-borghese",
+        "name": "Severní Řím a Villa Borghese",
+        "route": "/places/italy/rome/tridente-borghese",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 246
+      },
+      {
+        "id": "it-rome-historic-centre",
+        "name": "Historické centrum Říma",
+        "route": "/places/italy/rome/centro-storico",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 247
+      },
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 247
+      },
+      {
+        "id": "it-rome-trastevere",
+        "name": "Trastevere",
+        "route": "/places/italy/rome/trastevere",
+        "country_code": "IT",
+        "type": "neighbourhood",
+        "distance_km": 248
+      },
+      {
+        "id": "it-rome-ancient",
+        "name": "Antický Řím",
+        "route": "/places/italy/rome/ancient-rome",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 249
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Región de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 587
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 601
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-vatican",
+        "name": "Vatikán",
+        "route": "/places/italy/rome/vatican",
+        "country_code": "VA",
+        "type": "landmark",
+        "distance_km": 246
+      },
+      {
+        "id": "it-rome-north-villa-borghese",
+        "name": "Severní Řím a Villa Borghese",
+        "route": "/places/italy/rome/tridente-borghese",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 246
+      },
+      {
+        "id": "it-rome-historic-centre",
+        "name": "Historické centrum Říma",
+        "route": "/places/italy/rome/centro-storico",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 247
+      },
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 247
+      },
+      {
+        "id": "it-rome-trastevere",
+        "name": "Trastevere",
+        "route": "/places/italy/rome/trastevere",
+        "country_code": "IT",
+        "type": "neighbourhood",
+        "distance_km": 248
+      },
+      {
+        "id": "it-rome-ancient",
+        "name": "Antický Řím",
+        "route": "/places/italy/rome/ancient-rome",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 249
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Région de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 587
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 601
+      }
+    ],
+    "it": [
+      {
+        "id": "it-vatican",
+        "name": "Vatikán",
+        "route": "/places/italy/rome/vatican",
+        "country_code": "VA",
+        "type": "landmark",
+        "distance_km": 246
+      },
+      {
+        "id": "it-rome-north-villa-borghese",
+        "name": "Severní Řím a Villa Borghese",
+        "route": "/places/italy/rome/tridente-borghese",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 246
+      },
+      {
+        "id": "it-rome-historic-centre",
+        "name": "Historické centrum Říma",
+        "route": "/places/italy/rome/centro-storico",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 247
+      },
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 247
+      },
+      {
+        "id": "it-rome-trastevere",
+        "name": "Trastevere",
+        "route": "/places/italy/rome/trastevere",
+        "country_code": "IT",
+        "type": "neighbourhood",
+        "distance_km": 248
+      },
+      {
+        "id": "it-rome-ancient",
+        "name": "Antický Řím",
+        "route": "/places/italy/rome/ancient-rome",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 249
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Regione di Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 587
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 601
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-vatican",
+        "name": "Vatikán",
+        "route": "/places/italy/rome/vatican",
+        "country_code": "VA",
+        "type": "landmark",
+        "distance_km": 246
+      },
+      {
+        "id": "it-rome-north-villa-borghese",
+        "name": "Severní Řím a Villa Borghese",
+        "route": "/places/italy/rome/tridente-borghese",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 246
+      },
+      {
+        "id": "it-rome-historic-centre",
+        "name": "Historické centrum Říma",
+        "route": "/places/italy/rome/centro-storico",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 247
+      },
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 247
+      },
+      {
+        "id": "it-rome-trastevere",
+        "name": "Trastevere",
+        "route": "/places/italy/rome/trastevere",
+        "country_code": "IT",
+        "type": "neighbourhood",
+        "distance_km": 248
+      },
+      {
+        "id": "it-rome-ancient",
+        "name": "Antický Řím",
+        "route": "/places/italy/rome/ancient-rome",
+        "country_code": "IT",
+        "type": "historic_area",
+        "distance_km": 249
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-regio",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 587
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 601
+      }
+    ]
+  }
+}
