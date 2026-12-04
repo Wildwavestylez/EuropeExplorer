@@ -1,5 +1,5 @@
 {
-  "registry_version": 36,
+  "registry_version": 37,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3250,6 +3250,47 @@
         "Pardubitz"
       ],
       "editorial_notes": "Historické centrum utvářené Pernštejny od roku 1491; renesanční zámek přestavěný z vodního hradu s pozdně gotickým opevněním, raně renesančními interiéry a sgrafitovými fasádami. Dominantou města je Zelená brána s téměř šedesátimetrovou věží a reliéfem podle návrhu Mikoláše Alše. Reprezentativní bod je Pernštýnské náměstí.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-chrudim",
+      "name": "Chrudim",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/chrudim",
+      "source_file": "functions/[lang]/places/czechia/chrudim.js",
+      "coordinates": {
+        "lat": 49.95127,
+        "lon": 15.79532
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chrudim",
+        "de": "Chrudim",
+        "en": "Chrudim",
+        "es": "Chrudim",
+        "fr": "Chrudim",
+        "it": "Chrudim",
+        "nl": "Chrudim"
+      },
+      "aliases": [
+        "Chrudim"
+      ],
+      "editorial_notes": "Historické centrum východních Čech s dominantou kostela Nanebevzetí Panny Marie na Resslově náměstí; Mydlářovský dům přestavěný Matějem Mydlářem v letech 1573–1577 s renesančními arkádovými lodžiemi a minaretovým dvojvěžím; od roku 1972 sídlo Muzea loutkářských kultur, navazujícího na festival Loutkářská Chrudim pořádaný od roku 1951. Rodiště Josefa Ressela, konstruktéra lodního šroubu. Reprezentativní bod je Resslovo náměstí.",
       "created_from": "new_city_landing_page"
     }
   ]
