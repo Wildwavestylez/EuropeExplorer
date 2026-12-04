@@ -1,5 +1,5 @@
 {
-  "registry_version": 37,
+  "registry_version": 38,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3291,6 +3291,48 @@
         "Chrudim"
       ],
       "editorial_notes": "Historické centrum východních Čech s dominantou kostela Nanebevzetí Panny Marie na Resslově náměstí; Mydlářovský dům přestavěný Matějem Mydlářem v letech 1573–1577 s renesančními arkádovými lodžiemi a minaretovým dvojvěžím; od roku 1972 sídlo Muzea loutkářských kultur, navazujícího na festival Loutkářská Chrudim pořádaný od roku 1951. Rodiště Josefa Ressela, konstruktéra lodního šroubu. Reprezentativní bod je Resslovo náměstí.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-usti-nad-orlici",
+      "name": "Ústí nad Orlicí",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/usti-nad-orlici",
+      "source_file": "functions/[lang]/places/czechia/usti-nad-orlici.js",
+      "coordinates": {
+        "lat": 49.97363,
+        "lon": 16.39391
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ústí nad Orlicí",
+        "de": "Wildenschwert",
+        "en": "Ústí nad Orlicí",
+        "es": "Ústí nad Orlicí",
+        "fr": "Ústí nad Orlicí",
+        "it": "Ústí nad Orlicí",
+        "nl": "Ústí nad Orlicí"
+      },
+      "aliases": [
+        "Wildenschwert",
+        "Oustí"
+      ],
+      "editorial_notes": "Historické Mírové náměstí s téměř čtvercovým půdorysem, podloubími a mariánským sloupem vysvěceným roku 1739; železniční trať Olomouc–Praha z let 1843–1845 podpořila rozmach textilního průmyslu a přinesla městu přezdívku východočeský Manchester. Secesní Hernychova vila z roku 1906 dnes slouží jako městské muzeum; funkcionalistické Roškotovo divadlo dokončené roku 1936 je národní kulturní památkou. Reprezentativní bod je Mírové náměstí.",
       "created_from": "new_city_landing_page"
     }
   ]
