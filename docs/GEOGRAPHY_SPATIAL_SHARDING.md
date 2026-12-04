@@ -47,7 +47,7 @@ This stopping condition is stronger than stopping after eight matches in a fixed
 
 The default `npm run geography:generate` command now uses `build-relations-spatial.mjs` and the committed spatial-cell shards. It progressively loads only the cells needed for each source and writes the per-destination relation shards plus the static runtime loader. It never reads or rewrites `relations.json` or `relations-data.js`.
 
-The complete real-registry parity test compares every generated relation and locale with the independent legacy `buildRelations` oracle. The legacy implementation is retained temporarily as a test oracle and can be invoked explicitly with `npm run geography:generate:legacy`; it is not the routine generation path.
+The complete real-registry parity test compares every generated relation and locale with the independent `buildRelations` oracle in `tests/geography/helpers/build-relations-oracle.mjs`. The production generator has no legacy writer or `--legacy` CLI; the oracle is imported only by tests.
 
 Before a full rebuild after bulk registry changes, regenerate both spatial indexes with `npm run geography:spatial:build` and `npm run geography:source-index:build`. A single new destination should continue to use `--add`, which requires the manifests to represent exactly the immediately preceding registry version.
 
@@ -88,7 +88,7 @@ The following parts of the migration are implemented and verified on `main`:
 2. Incremental-add tests verify that only the new destination and potentially displaced source shards/index cells are written; rollback behavior is covered.
 3. Runtime, geography scripts, and geography tests are checked for imports of the legacy relation monoliths. The production renderer reads per-destination shards through `functions/_lib/relations-loader.js`.
 4. A dedicated Node runtime smoke test exercises every eligible relation shard, every supported locale, the discovery HTML renderer, and the destination Pages middleware. The Vite production build is also run in CI.
-5. The normal full generator and incremental-add path leave `relations.json` and `relations-data.js` untouched. The explicitly named `geography:generate:legacy` command remains temporarily available as a comparison oracle only.
+5. The normal full generator and incremental-add path leave `relations.json` and `relations-data.js` untouched. The production generator has no `--legacy` branch; the comparison implementation exists only in the test helper.
 
 The Node smoke test validates the Pages Functions modules and their shard imports under Node's runtime. It does **not** claim that a live Cloudflare Pages deployment or the Cloudflare production runtime has been verified. That remains a separate deployment-level check.
 
@@ -100,4 +100,4 @@ The absence of Polish records is a data-coverage milestone, not a defect in the 
 
 ### Legacy artifact retirement
 
-Do not delete the frozen `relations.json` and `relations-data.js` artifacts yet. First move the legacy oracle implementation into an explicitly test-only location or otherwise remove the need for the legacy CLI, verify all tests and generated outputs, and confirm the repository has no remaining runtime or operational consumer. The five known editorial/SEO failures in the complete geography suite are tracked separately; they must remain visible and must not be hidden by the migration checks.
+The legacy oracle has now been moved to `tests/geography/helpers/build-relations-oracle.mjs`, and the production `--legacy` writer/CLI plus its npm script have been removed. Keep the frozen `relations.json` and `relations-data.js` artifacts for now: they have not been deleted. The latest full geography audit passed 253/258 tests, including the complete spatial-vs-oracle parity test, all-locale nearest-eight parity, and Pages Functions relation-loader smoke checks. Five known editorial/SEO failures remain visible (Rumburk, Jaroměř, Litomyšl, Varnsdorf, Vrchlabí); the production build was skipped by the fail-fast workflow. Before deleting frozen artifacts, verify a successful production build and confirm there are no remaining runtime or operational consumers.
