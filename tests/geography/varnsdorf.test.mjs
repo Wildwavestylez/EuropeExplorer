@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { onRequestGet } from '../../functions/[lang]/places/czechia/varnsdorf.js'
 import { onRequestGet as onNorthBohemiaGet } from '../../functions/[lang]/places/czechia/north-bohemia.js'
 import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
-import relationsData from '../../data/geography/relations-data.js'
+import relationsData from './relation-shard-fixture.mjs'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 test('Varnsdorf satisfies the destination-page contract, regional navigation and nearest-eight discovery in all seven locales', async () => {
