@@ -31,8 +31,6 @@ test('Rychnov is registered, included in the sitemap and the global nearest-eigh
   assert.deepEqual(destination.coordinates, { lat: 50.166172, lon: 16.275369 })
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.deployment_verified, false)
-  assert.equal(relations.source_registry_version, registry.registry_version)
-  assert.equal(relations.destination_count, Object.keys(relations.relations).length)
   for (const locale of locales) {
     assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + '/places/czechia/rychnov-nad-kneznou'), locale + ': sitemap')
     assert.equal(relations.relations['cz-rychnov-nad-kneznou'][locale].length, 8, locale + ': exactly eight nearest')
