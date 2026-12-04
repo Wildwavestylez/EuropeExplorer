@@ -3,6 +3,7 @@ import path from "node:path";
 import {fileURLToPath} from "node:url";
 import test from "node:test";
 import assert from "node:assert/strict";
+import {getDestinationRelations} from "../../functions/_lib/relations-loader.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const SCAN_ROOTS = [
@@ -29,4 +30,13 @@ test("runtime, geography scripts and geography tests do not import legacy relati
   });
 
   assert.deepEqual(offenders, []);
+});
+
+
+test("generated relation loader resolves representative destination shards", async () => {
+  for (const id of ["cz-dvur-kralove-nad-labem", "cz-jaromer", "cz-vrchlabi"]) {
+    const locales = await getDestinationRelations(id);
+    assert.ok(locales, id + " must resolve a relation shard");
+    assert.equal(locales.cs?.length, 8, id + " must expose eight Czech neighbours");
+  }
 });
