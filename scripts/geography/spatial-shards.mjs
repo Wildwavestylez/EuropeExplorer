@@ -61,5 +61,8 @@ export function getSpatialCellRadiusKm(cellId) {
 
 export function getSpatialCellLowerBoundKm(origin, cellId) {
   const centerDistance = haversineKm(origin, getSpatialCellCenter(cellId));
-  return Math.max(0, centerDistance - getSpatialCellRadiusKm(cellId));
+  // Floating-point round-off must never turn this conservative lower bound
+  // into a tiny overestimate that prunes a true nearest-neighbour candidate.
+  const numericalSafetyMarginKm = 1e-9;
+  return Math.max(0, centerDistance - getSpatialCellRadiusKm(cellId) - numericalSafetyMarginKm);
 }
