@@ -38,7 +38,7 @@ test('Žďár nad Sázavou renders its localized city guide, map and credited pa
     assert.ok(html.includes('https://creativecommons.org/licenses/by/2.0/'), locale + ': license URL')
     assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:%C5%BD%C4%8F%C3%A1r_nad_S%C3%A1zavou_(Saar),_Hauptplatz_mit_Pests%C3%A4ule_und_Rathaus_(39627995870).jpg'), locale + ': source file')
     assert.match(html, /class="hero-photo"[^>]+width="1280" height="865" alt=/, locale + ': panorama dimensions')
-    assert.ok(html.includes('"latitude":49.562180,"longitude":15.940138'), locale + ': structured coordinates')
+    assert.ok(html.includes('"latitude":49.56218,"longitude":15.940138'), locale + ': structured coordinates')
     assert.ok(html.includes('class="story"'), locale + ': editorial story')
     assert.ok(html.includes('class="fact"'), locale + ': city fact')
     const storyStart = html.indexOf('<section class="story"')
