@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * 1'
 permissions:
   contents: read
 jobs:
@@ -13,15 +15,43 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
           node-version: 20
+
+      - name: Select tests affected by this change
+        id: plan
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          PUSH_BEFORE: ${{ github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          if [ "$EVENT_NAME" = "schedule" ] || [ "$EVENT_NAME" = "workflow_dispatch" ] || [ -z "$PUSH_BEFORE" ] || [ "$PUSH_BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            {
+              echo "test_files="
+              echo "contract_slugs="
+              echo "run_spatial=true"
+              echo "run_full_geography=true"
+              echo "run_build=true"
+              echo "skip_application_checks=false"
+              echo "reasons=scheduled, manually requested, or initial full audit"
+            } >> "$GITHUB_OUTPUT"
+          else
+            node scripts/testing/select-tests.mjs "$PUSH_BEFORE" "$HEAD_SHA" --github-output "$GITHUB_OUTPUT"
+          fi
+
       - name: Install dependencies
+        if: steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.test_files != '' || steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_build == 'true'
         run: npm install
+
       - name: Verify spatial and source-index shard data
+        if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true'
         run: npm run geography:spatial:check && npm run geography:source-index:check
+
       - name: Test spatial-shard migration and incremental updates
+        if: steps.plan.outputs.run_spatial == 'true' && steps.plan.outputs.run_full_geography != 'true'
         run: >
           node --test
           tests/geography/spatial-shards.test.mjs
@@ -34,35 +64,27 @@ jobs:
           tests/geography/real-data-incremental-plan.test.mjs
           tests/geography/write-incremental-plan.test.mjs
           tests/geography/spatial-full-generation.test.mjs
+
       - name: Regenerate full nearest-eight network from spatial shards
+        if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true'
         run: npm run geography:generate
-      - name: Test complete geography suite
-        id: complete_geography_suite
-        continue-on-error: true
+
+      - name: Run complete geography audit
+        if: steps.plan.outputs.run_full_geography == 'true'
         run: npm run test:geography
-      - name: Test global nearest-eight generator
-        run: node --test tests/geography/generator.test.mjs
-      - name: Test only the destination changed in this commit
+
+      - name: Run only tests selected by changed dependencies
+        if: steps.plan.outputs.run_full_geography != 'true' && steps.plan.outputs.test_files != ''
         env:
-          PUSH_BEFORE: ${{ github.event.before }}
-          EVENT_NAME: ${{ github.event_name }}
+          EE_CONTRACT_SLUGS: ${{ steps.plan.outputs.contract_slugs }}
+          SELECTED_TEST_FILES: ${{ steps.plan.outputs.test_files }}
         run: |
-          if [ "$EVENT_NAME" = "push" ] && [ -n "$PUSH_BEFORE" ] && [ "$PUSH_BEFORE" != "0000000000000000000000000000000000000000" ]; then
-            export EE_BASE_SHA="$PUSH_BEFORE"
-          else
-            export EE_BASE_SHA="HEAD^"
-          fi
-          npm run test:changed-cities
-      - name: Verify Pages Functions relation runtime
-        run: node --test tests/geography/pages-functions-relations.test.mjs
-      - name: Build
+          node --test $SELECTED_TEST_FILES
+
+      - name: Build production application
+        if: steps.plan.outputs.run_build == 'true'
         run: npm run build
+
       - name: Verify generated network is committed
+        if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true'
         run: git diff --exit-code -- data/geography/relations.json data/geography/relations-data.js data/geography/relations functions/_lib/relations-loader.js
-      - name: Preserve complete geography suite failure status
-        if: always()
-        run: |
-          if [ "${{ steps.complete_geography_suite.outcome }}" = "failure" ]; then
-            echo "::error::The complete geography suite failed; see its test output above."
-            exit 1
-          fi
