@@ -15,7 +15,10 @@ Pracuj maximálně samostatně. Nezdržuj uživatele zbytečnými dotazy, pokud 
 - Pro aktuální destinaci načti pouze její malý shard: `data/geography/relations/<destination-id>.json`.
 - Pro ověření route a jazyků používej jen potřebné záznamy z `data/geography/registry.json`; globální kontrolu prováděj skriptem/testem a do konverzace vypisuj jen souhrny.
 - `relations-data.js` a `relations.json` jsou legacy kontrolní/kompatibilní artefakty. Nesmí být součástí produkčního importního řetězce ani importů testů; testy používají jednotlivé shardy přes `tests/geography/relation-shard-fixture.mjs`.
-- Při přidání destinace aktualizuj geografická data generátorem `npm run geography:generate -- --add <destination-id>`; generátor aktualizuje také shardy a `functions/_lib/relations-loader.js`. Loader se neupravuje ručně.
+- Při přidání jedné destinace aktualizuj geografická data generátorem `npm run geography:generate -- --add <destination-id>`; inkrementální plán aktualizuje pouze nový shard, potenciálně ovlivněné sousední shardy, potřebné indexy a `functions/_lib/relations-loader.js`. Loader se neupravuje ručně.
+- `npm run geography:generate` je výchozí kompletní přepočet nad prostorovými shardy. Nečte ani nepřepisuje legacy monolity `relations.json` a `relations-data.js`.
+- Po hromadných změnách registry nejprve spusť `npm run geography:spatial:build` a `npm run geography:source-index:build`, potom `npm run geography:generate`.
+- `npm run geography:generate:legacy` je pouze dočasný referenční generátor pro porovnání; nepoužívej ho v běžném workflow.
 - Každá destinace musí mít vlastní shard a loader musí obsahovat všechny aktuální ID. Výběr sousedů zůstává globální napříč celou Evropou; rozdělení souborů nesmí omezovat geografické kandidáty podle regionu nebo státu.
 
 Repozitář:
