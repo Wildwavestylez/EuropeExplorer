@@ -5,6 +5,7 @@ import { onRequestGet } from '../../functions/[lang]/places/czechia/ceska-trebov
 
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
+const relations = JSON.parse(readFileSync(new URL('../../data/geography/relations.json', import.meta.url), 'utf8'))
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
 test('Česká Třebová renders localized, credited destination content in all seven locales', async () => {
@@ -32,7 +33,9 @@ test('Česká Třebová is registered and all seven localized routes are in the 
   assert.deepEqual(destination.coordinates, { lat: 49.9015, lon: 16.4474 })
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.deployment_verified, false)
+  assert.equal(relations.source_registry_version, registry.registry_version)
   for (const locale of locales) {
+    assert.equal(relations.relations['cz-ceska-trebova'][locale].length, 8, locale + ': eight nearest destinations')
     assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + '/places/czechia/ceska-trebova'), locale + ': sitemap')
   }
 })
