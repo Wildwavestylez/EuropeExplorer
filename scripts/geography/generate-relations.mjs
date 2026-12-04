@@ -1,6 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import {fileURLToPath} from "node:url";
+import {haversineKm} from "./distance.mjs";
+export {haversineKm} from "./distance.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const readJson = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8"));
@@ -50,14 +52,6 @@ function writeRelationLoader(output) {
   fs.writeFileSync(path.join(ROOT, "functions/_lib/relations-loader.js"), lines.join("\n"));
 }
 
-export function haversineKm(a, b) {
-  const radians = value => value * Math.PI / 180;
-  const dLat = radians(b.lat - a.lat);
-  const dLon = radians(b.lon - a.lon);
-  const value = Math.sin(dLat / 2) ** 2
-    + Math.cos(radians(a.lat)) * Math.cos(radians(b.lat)) * Math.sin(dLon / 2) ** 2;
-  return 6371.0088 * 2 * Math.atan2(Math.sqrt(value), Math.sqrt(1 - value));
-}
 
 const eligible = destination =>
   destination.record_status === "active"
