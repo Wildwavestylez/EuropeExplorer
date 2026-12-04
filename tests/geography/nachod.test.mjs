@@ -10,7 +10,7 @@ import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
-test('Náchod keeps its verified destination identity and Masaryk Square coordinates', () => {
+test('Náchod keeps its verified destination identity and Masaryk Square coordinates', async () => {
   const item = registry.destinations.find(entry => entry.id === 'cz-nachod')
   assert.ok(item)
   assert.deepEqual(item.coordinates, { lat: 50.417313, lon: 16.162809 })
@@ -43,10 +43,10 @@ test('Náchod uses the verified Commons photograph with complete attribution and
   assert.match(html, /\.hero-photo\{display:block;width:100%;height:auto;object-fit:contain/)
 })
 
-test('Náchod has eight localized Europe-wide discovery destinations and sitemap entries', () => {
+test('Náchod has eight localized Europe-wide discovery destinations and sitemap entries', async () => {
   for (const lang of locales) {
     assert.equal(relations.relations['cz-nachod'][lang].length, 8, lang + ' must have exactly eight destinations')
-    const html = destinationDiscoveryHtml(lang, 'cz-nachod')
+    const html = await destinationDiscoveryHtml(lang, 'cz-nachod')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, lang)
   }
   const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
