@@ -94,6 +94,13 @@ export function selectTestPlan(changedFiles) {
       if (name === 'destination-page-contract.test.mjs' || name === 'destination-page-contract.mjs') {
         add('destination-page-contract.test.mjs')
         contractSlugs.add('*')
+      } else if (name === 'selector.test.mjs') {
+        add(name)
+        add('pages-functions-relations.test.mjs')
+        add('destination-discovery.test.mjs')
+        runBuild = true
+        hasApplicationChange = true
+        reasons.push('test selector contract changed; validating discovery, runtime integration and production build')
       } else if (name === 'no-legacy-relation-imports.test.mjs') {
         add(name)
         add('pages-functions-relations.test.mjs')
