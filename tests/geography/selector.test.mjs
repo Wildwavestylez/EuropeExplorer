@@ -5,7 +5,7 @@ import { selectTestPlan } from '../../scripts/testing/select-tests.mjs'
 test('one Czech destination route selects only its focused tests and shared contract entry', () => {
   const plan = selectTestPlan(['functions/[lang]/places/czechia/litomysl.js'])
   assert.ok(plan.tests.includes('litomysl.test.mjs'))
-  assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
+  assert.ok(plan.tests.includes('destination-page-contract.test.mjs'), JSON.stringify(plan))
   assert.deepEqual(plan.contractSlugs, ['/places/czechia/litomysl'])
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runSpatial, false)
