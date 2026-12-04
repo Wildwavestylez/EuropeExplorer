@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import { pragueBreadcrumb, pragueBreadcrumbSchema, pragueRelated } from '../../functions/_lib/prague-navigation.js'
-import relationsData from '../../data/geography/relations-data.js'
+import relationsData from './relation-shard-fixture.mjs'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const currentId = 'cz-prague-castle'
