@@ -1,5 +1,5 @@
 {
-  "registry_version": 39,
+  "registry_version": 40,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-04",
   "supported_languages": [
@@ -3375,6 +3375,47 @@
         "Böhmisch Trübau"
       ],
       "editorial_notes": "Historické město na Třebovce s románskou rotundou sv. Kateřiny z první poloviny 13. století, renesanční radnicí na Starém náměstí a výrazným železničním příběhem od roku 1845; muzeum připomíná také vývoj Velorexu bratří Stránských. Reprezentativní bod je historické centrum u Starého náměstí.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-litomysl",
+      "name": "Litomyšl",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/litomysl",
+      "source_file": "functions/[lang]/places/czechia/litomysl.js",
+      "coordinates": {
+        "lat": 49.87361,
+        "lon": 16.31444
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Litomyšl",
+        "de": "Leitomischl",
+        "en": "Litomyšl",
+        "es": "Litomyšl",
+        "fr": "Litomyšl",
+        "it": "Litomyšl",
+        "nl": "Litomyšl"
+      },
+      "aliases": [
+        "Leitomischl"
+      ],
+      "editorial_notes": "Renesanční arkádový zámek se sgrafitovou výzdobou, stavěný 1568–1581, zapsaný na seznam UNESCO roku 1999; dochované zámecké divadlo z let 1796–1797; v zámeckém pivovaru se narodil Bedřich Smetana; Portmoneum uchovává Váchalovu výmalbu; Smetanovo náměstí je téměř 500 metrů dlouhé. Reprezentativní bod je v areálu zámku dle UNESCO.",
       "created_from": "new_city_landing_page"
     }
   ]
