@@ -30,7 +30,7 @@ test('Varnsdorf satisfies the destination-page contract, regional navigation and
     const regionHtml = await regionResponse.text()
     assert.ok(regionHtml.includes('href="/' + locale + '/places/czechia/varnsdorf"'), locale + ': Varnsdorf regional card link')
 
-    assert.ok(html.includes('Draceane'), locale + ': image author credit')
+    assert.ok(html.includes('VitVit'), locale + ': image author credit')
     assert.ok(html.includes('CC BY-SA 4.0'), locale + ': image license credit')
     assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'), locale + ': image license URL')
 

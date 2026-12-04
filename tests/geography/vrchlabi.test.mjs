@@ -33,7 +33,7 @@ test('Vrchlabí renders localized SEO, map CTA, licensed castle image and editor
     assert.match(html, /CC BY-SA 4\.0/)
     assert.match(html, /aria-label="Breadcrumb"/)
     assert.match(html, /"@type":"BreadcrumbList"/)
-    assert.match(html, /Keep exploring Europe|Pokračujte v objevování Evropy|Europa weiter entdecken|Sigue descubriendo Europa|Continuez à explorer l’Europe|Continua a esplorare l’Europe|Ontdek verder in Europa/)
+    assert.match(html, /Keep exploring Europe|Pokračujte v objevování Evropy|Europa weiter entdecken|Sigue descubriendo Europa|Continuez à explorer l’Europe|Continua a esplorare l’Europa|Ontdek verder in Europa/)
     const story = html.match(/id="story-title"[^>]*>.*?<\/h2><p>(.*?)<\/p>/)
     assert.ok(story, 'editorial story missing for ' + lang)
     assert.ok(story[1].length >= 700 && story[1].length <= 800, 'story length ' + story[1].length + ' for ' + lang)
