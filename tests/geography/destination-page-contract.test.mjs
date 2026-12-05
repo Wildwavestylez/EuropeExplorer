@@ -35,3 +35,15 @@ for (const page of pages) {
     }
   })
 }
+
+test('Olomouc editorial stories stay within the 700–800 character target in all locales', async () => {
+  const route = await import(new URL('../../functions/[lang]/places/czechia/olomouc.js', import.meta.url))
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const response = await route.onRequestGet({ params: { lang: locale } })
+    const html = await response.text()
+    const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
+    assert.ok(match, 'Olomouc story is rendered for ' + locale)
+    const story = match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+  }
+})
