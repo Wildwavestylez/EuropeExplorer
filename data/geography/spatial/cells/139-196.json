@@ -62,6 +62,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-ivancice",
+      "name": "Ivančice",
+      "route": "/places/czechia/ivancice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1014447,
+        "lon": 16.3775183
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ivančice",
+        "de": "Ivančice",
+        "en": "Ivančice",
+        "es": "Ivančice",
+        "fr": "Ivančice",
+        "it": "Ivančice",
+        "nl": "Ivančice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-litomysl",
       "name": "Litomyšl",
       "route": "/places/czechia/litomysl",

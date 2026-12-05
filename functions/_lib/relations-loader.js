@@ -28,6 +28,7 @@ const loaders = {
   "cz-hradec-kralove": () => import("../../data/geography/relations/cz-hradec-kralove.json", { assert: { type: "json" } }),
   "cz-hranice": () => import("../../data/geography/relations/cz-hranice.json", { assert: { type: "json" } }),
   "cz-humpolec": () => import("../../data/geography/relations/cz-humpolec.json", { assert: { type: "json" } }),
+  "cz-ivancice": () => import("../../data/geography/relations/cz-ivancice.json", { assert: { type: "json" } }),
   "cz-jablonec-nad-nisou": () => import("../../data/geography/relations/cz-jablonec-nad-nisou.json", { assert: { type: "json" } }),
   "cz-jaromer": () => import("../../data/geography/relations/cz-jaromer.json", { assert: { type: "json" } }),
   "cz-jesenik": () => import("../../data/geography/relations/cz-jesenik.json", { assert: { type: "json" } }),
