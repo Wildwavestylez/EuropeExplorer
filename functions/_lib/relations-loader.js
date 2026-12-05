@@ -129,6 +129,7 @@ const loaders = {
   "cz-zatec": () => import("../../data/geography/relations/cz-zatec.json", { assert: { type: "json" } }),
   "cz-zdar-nad-sazavou": () => import("../../data/geography/relations/cz-zdar-nad-sazavou.json", { assert: { type: "json" } }),
   "cz-zelena-hora": () => import("../../data/geography/relations/cz-zelena-hora.json", { assert: { type: "json" } }),
+  "cz-zidlochovice": () => import("../../data/geography/relations/cz-zidlochovice.json", { assert: { type: "json" } }),
   "cz-zlin": () => import("../../data/geography/relations/cz-zlin.json", { assert: { type: "json" } }),
   "cz-znojmo": () => import("../../data/geography/relations/cz-znojmo.json", { assert: { type: "json" } }),
   "it-prato": () => import("../../data/geography/relations/it-prato.json", { assert: { type: "json" } }),

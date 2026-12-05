@@ -548,6 +548,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-zidlochovice",
+      "name": "Židlochovice",
+      "route": "/places/czechia/zidlochovice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.03725,
+        "lon": 16.61793
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Židlochovice",
+        "de": "Seelowitz",
+        "en": "Židlochovice",
+        "es": "Židlochovice",
+        "fr": "Židlochovice",
+        "it": "Židlochovice",
+        "nl": "Židlochovice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
