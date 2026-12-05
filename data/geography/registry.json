@@ -1,5 +1,5 @@
 {
-  "registry_version": 65,
+  "registry_version": 66,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -4284,6 +4284,48 @@
         "Sumperk"
       ],
       "editorial_notes": "Historické město v podhůří Jeseníků s první písemnou zmínkou z roku 1278. V letech 1496–1504 Žerotínové přestavěli původní hrad na renesanční zámek; po požáru roku 1513 vzniklo městské opevnění. Roku 1562 se Šumperk vykoupil z poddanství a stal svobodným královským městem. Později se proslavil textilní výrobou; region poznamenaly čarodějnické procesy v letech 1678–1693. Reprezentativní bod je radnice a mariánský sloup na náměstí Míru. Mapový výřez je soustředěn na radnici a mariánský sloup na náměstí Míru.",
+      "created_from": "city_landing_page_2026"
+    },
+    {
+      "id": "cz-zabreh",
+      "name": "Zábřeh",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zabreh",
+      "source_file": "functions/[lang]/places/czechia/zabreh.js",
+      "coordinates": {
+        "lat": 49.8819,
+        "lon": 16.872
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zábřeh",
+        "de": "Zábřeh",
+        "en": "Zábřeh",
+        "es": "Zábřeh",
+        "fr": "Zábřeh",
+        "it": "Zábřeh",
+        "nl": "Zábřeh"
+      },
+      "aliases": [
+        "Zábřeh na Moravě",
+        "Zabreh"
+      ],
+      "editorial_notes": "Historické město na Moravské Sázavě, poprvé písemně doložené roku 1254 a městem nejpozději roku 1278. Za Tunklů se stalo centrem rozsáhlého panství; pozdně gotickou přestavbu hradu připomíná erbovní deska s letopočtem 1478. Zámek získal renesanční a barokní podobu. Železniční trať Olomouc–Praha a odbočka do Šumperka a Sobotína od roku 1871 podpořily rozvoj města. Rodiště polárního cestovatele Jana Eskymo Welzla. Reprezentativní bod je zámek Zábřeh na ostrohu nad Moravskou Sázavou.",
       "created_from": "city_landing_page_2026"
     }
   ]
