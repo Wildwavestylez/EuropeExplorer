@@ -1,5 +1,5 @@
 {
-  "registry_version": 29,
+  "registry_version": 70,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -635,6 +635,7 @@
       "source_file": "functions/[lang]/places/czechia/central-moravia.js",
       "destination_ids": [
         "cz-olomouc",
+        "cz-litovel",
         "cz-prostejov",
         "cz-prerov"
       ],
@@ -661,7 +662,7 @@
         "Central Moravia",
         "Mittelmähren"
       ],
-      "editorial_notes": "Redakčně vymezený turisticko-geografický celek zahrnující Olomoucký a Zlínský kraj. Nejde o historickou zemi ani samostatnou správní jednotku. Rozcestník představuje Hanou, Olomouc, Prostějov a Přerov, Litovelské Pomoraví, severní podhůří Jeseníků, Hostýnské vrchy, Valašsko, Slovácko a Bílé Karpaty. Vlastní průvodce Europe Exploreru jsou postupně doplňovány podle dokončení a ověření jednotlivých destinací."
+      "editorial_notes": "Redakčně vymezený turisticko-geografický celek zahrnující Olomoucký a Zlínský kraj. Nejde o historickou zemi ani samostatnou správní jednotku. Rozcestník představuje Hanou, Olomouc, Litovel, Prostějov a Přerov, Litovelské Pomoraví, severní podhůří Jeseníků, Hostýnské vrchy, Valašsko, Slovácko a Bílé Karpaty. Vlastní průvodce Europe Exploreru jsou postupně doplňovány podle dokončení a ověření jednotlivých destinací."
     },
     {
       "id": "cz-south-moravia",
