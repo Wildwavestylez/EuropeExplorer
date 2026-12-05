@@ -6,6 +6,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  * contract. Legacy pages remain publishable while they are migrated.
  */
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'ivancice.js', slug: '/places/czechia/ivancice', name: 'Ivančice', lat: '49.1014447', lon: '16.3775183' },
   { file: 'rosice.js', slug: '/places/czechia/rosice', name: 'Rosice', lat: '49.182445', lon: '16.386256' },
   { file: 'cesky-tesin.js', slug: '/places/czechia/cesky-tesin', name: 'Český Těšín', lat: '49.746317', lon: '18.625572' },
   { file: 'trinec.js', slug: '/places/czechia/trinec', name: 'Třinec', lat: '49.6775', lon: '18.6708' },
