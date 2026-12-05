@@ -240,6 +240,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-tisnov",
+      "name": "Tišnov",
+      "route": "/places/czechia/tisnov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.34872,
+        "lon": 16.42438
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tišnov",
+        "de": "Tišnov",
+        "en": "Tišnov",
+        "es": "Tišnov",
+        "fr": "Tišnov",
+        "it": "Tišnov",
+        "nl": "Tišnov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-usti-nad-orlici",
       "name": "Ústí nad Orlicí",
       "route": "/places/czechia/usti-nad-orlici",

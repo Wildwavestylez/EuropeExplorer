@@ -96,6 +96,7 @@ const loaders = {
   "cz-tachov": () => import("../../data/geography/relations/cz-tachov.json", { assert: { type: "json" } }),
   "cz-telc": () => import("../../data/geography/relations/cz-telc.json", { assert: { type: "json" } }),
   "cz-teplice": () => import("../../data/geography/relations/cz-teplice.json", { assert: { type: "json" } }),
+  "cz-tisnov": () => import("../../data/geography/relations/cz-tisnov.json", { assert: { type: "json" } }),
   "cz-trebic": () => import("../../data/geography/relations/cz-trebic.json", { assert: { type: "json" } }),
   "cz-trebon": () => import("../../data/geography/relations/cz-trebon.json", { assert: { type: "json" } }),
   "cz-trinec": () => import("../../data/geography/relations/cz-trinec.json", { assert: { type: "json" } }),
