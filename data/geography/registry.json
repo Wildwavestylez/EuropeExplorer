@@ -1122,6 +1122,49 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-jesenik",
+      "name": "Jeseník",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/jesenik",
+      "source_file": "functions/[lang]/places/czechia/jesenik.js",
+      "coordinates": {
+        "lat": 50.2297,
+        "lon": 17.2069
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jeseník",
+        "de": "Freiwaldau",
+        "en": "Jeseník",
+        "es": "Jeseník",
+        "fr": "Jeseník",
+        "it": "Jeseník",
+        "nl": "Jeseník"
+      },
+      "aliases": [
+        "Frývaldov",
+        "Freiwaldau",
+        "Vriwald"
+      ],
+      "editorial_notes": "Historické hornické město v horské kotlině na soutoku Bělé a Staříče. Středověká Vodní tvrz dnes hostí Vlastivědné muzeum Jesenicka. Nad městem leží Gräfenberk, kde Vincenz Priessnitz roku 1822 založil moderní vodoléčebný ústav; Frývaldov byl roku 1947 přejmenován na Jeseník. Reprezentativní bod a mapový výřez míří na Vodní tvrz v historickém centru.",
+      "created_from": "city_landing_page_2026"
+    },
+    {
       "id": "cz-jicin",
       "name": "Jičín",
       "country_code": "CZ",
@@ -1813,6 +1856,49 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-litovel",
+      "name": "Litovel",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/litovel",
+      "source_file": "functions/[lang]/places/czechia/litovel.js",
+      "coordinates": {
+        "lat": 49.7016,
+        "lon": 17.0752
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Litovel",
+        "de": "Littau",
+        "en": "Litovel",
+        "es": "Litovel",
+        "fr": "Litovel",
+        "it": "Litovel",
+        "nl": "Litovel"
+      },
+      "aliases": [
+        "Littau",
+        "Hanácké Benátky",
+        "Hana Venice"
+      ],
+      "editorial_notes": "Historické královské město na šesti ramenech Moravy, založené Přemyslem Otakarem II. přibližně v letech 1252–1256. Přezdívku Hanácké Benátky připomíná říční síť v centru a mlýnský náhon Nečíz pod radniční věží. Radnice je doložena roku 1287; k památkám patří kostel sv. Marka, morový sloup z roku 1724 a Svatojánský most postavený před rokem 1592. Na okraji města začíná CHKO Litovelské Pomoraví s lužními lesy, mokřady a meandry Moravy. Reprezentativní bod: historická radnice na náměstí Přemysla Otakara. Pivovarnická tradice města sahá podle místních historických podkladů do roku 1291; současný pivovar vaří od roku 1893.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
       "id": "cz-louny",
       "name": "Louny",
       "country_code": "CZ",
@@ -2180,6 +2266,47 @@
       ],
       "editorial_notes": "Královské město na Labi založené Přemyslem Otakarem II., charakteristické dochovanými cihlovými gotickými hradbami, kostelem sv. Jiljí a spojením s Bohumilem Hrabalem.",
       "created_from": "new_central_bohemia_destination"
+    },
+    {
+      "id": "cz-olomouc",
+      "name": "Olomouc",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/olomouc",
+      "source_file": "functions/[lang]/places/czechia/olomouc.js",
+      "coordinates": {
+        "lat": 49.593933,
+        "lon": 17.250458
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Olomouc",
+        "de": "Olmütz",
+        "en": "Olomouc",
+        "es": "Olomouc",
+        "fr": "Olomouc",
+        "it": "Olomouc",
+        "nl": "Olomouc"
+      },
+      "aliases": [
+        "Olmütz"
+      ],
+      "editorial_notes": "Historické centrum Moravy s raně středověkým knížecím hradem, biskupstvím obnoveným roku 1063 a univerzitou založenou roku 1573. V Neředíně byl odkryt římský pochodový tábor z konce 2. století n. l. Na Horním náměstí stojí Sloup Nejsvětější Trojice, monument vysoký přibližně 35 metrů, budovaný v letech 1716–1754 a zapsaný na seznam UNESCO roku 2000. Radniční orloj získal po druhé světové válce podobu socialistického realismu. Reprezentativní bod je Sloup Nejsvětější Trojice.",
+      "created_from": "new_destination_landing_page"
     },
     {
       "id": "cz-opava",
@@ -2744,6 +2871,48 @@
       "created_from": "new_destination_page"
     },
     {
+      "id": "cz-prerov",
+      "name": "Přerov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prerov",
+      "source_file": "functions/[lang]/places/czechia/prerov.js",
+      "coordinates": {
+        "lat": 49.455792,
+        "lon": 17.451161
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Přerov",
+        "de": "Prerau",
+        "en": "Přerov",
+        "es": "Přerov",
+        "fr": "Přerov",
+        "it": "Přerov",
+        "nl": "Přerov"
+      },
+      "aliases": [
+        "Prerau",
+        "Prerov"
+      ],
+      "editorial_notes": "Město na obou březích Bečvy s pravěkým nalezištěm lovců mamutů v Předmostí, kde jsou doloženy zvířecí kosti staré přibližně 27 000 let. První písemná zmínka pochází z roku 1141, městská práva udělil Přemysl Otakar II. roku 1256. Historické Horní náměstí a přerovský zámek navazují na opevněné hradiště z 11.–12. století; renesanční přestavba probíhala v 16. a na počátku 17. století. S městem jsou spojeni Jan Blahoslav a Jan Amos Komenský. Reprezentativní bod: Horní náměstí a zámek Přerov.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
       "id": "cz-prestice",
       "name": "Přeštice",
       "country_code": "CZ",
@@ -2825,6 +2994,48 @@
       ],
       "editorial_notes": "Okresní město na úpatí Brd s významným dědictvím těžby stříbra, olova a uranu; královské horní město od roku 1579. Dominantou města je barokní poutní areál Svatá Hora; reprezentativní souřadnice ukazují na náměstí T. G. Masaryka.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-prostejov",
+      "name": "Prostějov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prostejov",
+      "source_file": "functions/[lang]/places/czechia/prostejov.js",
+      "coordinates": {
+        "lat": 49.472214,
+        "lon": 17.109372
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prostějov",
+        "de": "Proßnitz",
+        "en": "Prostějov",
+        "es": "Prostějov",
+        "fr": "Prostějov",
+        "it": "Prostějov",
+        "nl": "Prostějov"
+      },
+      "aliases": [
+        "Prossnitz",
+        "Proßnitz"
+      ],
+      "editorial_notes": "Historické město v srdci Hané, poprvé písemně doložené roku 1141 a povýšené na město roku 1390. Renesanční stará radnice z počátku 16. století připomíná rozkvět za Pernštejnů; nová radnice z let 1911–1914 má 66metrovou věž s astronomickým orlojem, jehož ciferník vychází z astrolábu. V 19. století se Prostějov stal významným centrem textilní a oděvní výroby.",
+      "created_from": "new_destination_landing_page"
     },
     {
       "id": "cz-rakovnik",
@@ -3189,6 +3400,48 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "cz-sumperk",
+      "name": "Šumperk",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/sumperk",
+      "source_file": "functions/[lang]/places/czechia/sumperk.js",
+      "coordinates": {
+        "lat": 49.96537,
+        "lon": 16.97058
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Šumperk",
+        "de": "Mährisch Schönberg",
+        "en": "Šumperk",
+        "es": "Šumperk",
+        "fr": "Šumperk",
+        "it": "Šumperk",
+        "nl": "Šumperk"
+      },
+      "aliases": [
+        "Mährisch Schönberg",
+        "Sumperk"
+      ],
+      "editorial_notes": "Historické město v podhůří Jeseníků s první písemnou zmínkou z roku 1278. V letech 1496–1504 Žerotínové přestavěli původní hrad na renesanční zámek; po požáru roku 1513 vzniklo městské opevnění. Roku 1562 se Šumperk vykoupil z poddanství a stal svobodným královským městem. Později se proslavil textilní výrobou; region poznamenaly čarodějnické procesy v letech 1678–1693. Reprezentativní bod je radnice a mariánský sloup na náměstí Míru. Mapový výřez je soustředěn na radnici a mariánský sloup na náměstí Míru.",
+      "created_from": "city_landing_page_2026"
+    },
+    {
       "id": "cz-tabor",
       "name": "Tábor",
       "country_code": "CZ",
@@ -3548,6 +3801,50 @@
       "editorial_notes": "Historické město na Jizeře a přirozená brána do Českého ráje; světové centrum broušení drahokamů a výroby šperků s českými granáty, kamenářské bratrstvo (1715), odborná šperkařská škola (1884), Muzeum Českého ráje (1886), synagoga a Dlaskův statek v Dolánkách."
     },
     {
+      "id": "cz-unicov",
+      "name": "Uničov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/unicov",
+      "source_file": "functions/[lang]/places/czechia/unicov.js",
+      "coordinates": {
+        "lat": 49.7709167,
+        "lon": 17.1214361
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Uničov",
+        "de": "Mährisch Neustadt",
+        "en": "Uničov",
+        "es": "Uničov",
+        "fr": "Uničov",
+        "it": "Uničov",
+        "nl": "Uničov"
+      },
+      "aliases": [
+        "Mährisch Neustadt",
+        "Neustadt in Mähren",
+        "Vnisov",
+        "Nova Civitas"
+      ],
+      "editorial_notes": "Jedno z nejstarších královských měst Moravy, založené kolem roku 1213 moravským markrabětem Vladislavem Jindřichem. Listina z roku 1223 potvrzuje městská práva a patří k raným dokladům jeho dějin. Uničov byl jedním z prvních moravských měst organizovaných podle magdeburského práva. Historické jádro na Masarykově náměstí tvoří radnice s věží, barokní Mariánský sloup a kostel Nanebevzetí Panny Marie. Z pěti původních bran se dochovala Medelská brána a části městského opevnění; významný je také bývalý minoritský klášter s kostelem Povýšení svatého Kříže a Muzeum U Vodní branky. Reprezentativní bod je Masarykovo náměstí u radnice.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
       "id": "cz-usti-nad-labem",
       "name": "Ústí nad Labem",
       "country_code": "CZ",
@@ -3705,6 +4002,48 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-zabreh",
+      "name": "Zábřeh",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zabreh",
+      "source_file": "functions/[lang]/places/czechia/zabreh.js",
+      "coordinates": {
+        "lat": 49.8819,
+        "lon": 16.872
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zábřeh",
+        "de": "Zábřeh",
+        "en": "Zábřeh",
+        "es": "Zábřeh",
+        "fr": "Zábřeh",
+        "it": "Zábřeh",
+        "nl": "Zábřeh"
+      },
+      "aliases": [
+        "Zábřeh na Moravě",
+        "Zabreh"
+      ],
+      "editorial_notes": "Historické město na Moravské Sázavě, poprvé písemně doložené roku 1254 a městem nejpozději roku 1278. Za Tunklů se stalo centrem rozsáhlého panství; pozdně gotickou přestavbu hradu připomíná erbovní deska s letopočtem 1478. Zámek získal renesanční a barokní podobu. Železniční trať Olomouc–Praha a odbočka do Šumperka a Sobotína od roku 1871 podpořily rozvoj města. Rodiště polárního cestovatele Jana Eskymo Welzla. Reprezentativní bod je zámek Zábřeh na ostrohu nad Moravskou Sázavou.",
+      "created_from": "city_landing_page_2026"
+    },
+    {
       "id": "cz-zatec",
       "name": "Žatec",
       "country_code": "CZ",
@@ -3828,6 +4167,47 @@
         "Grüneberg"
       ],
       "editorial_notes": "Samostatná kulturní a poutní památka UNESCO, nikoli součást stránky města Žďár nad Sázavou. Reprezentativní bod je u poutního kostela sv. Jana Nepomuckého na kopci Zelená hora (49.5802, 15.942058). Kostel postavil Jan Blažej Santini-Aichel v letech 1719–1727 z iniciativy opata Václava Vejmluvy. Pěticípý půdorys, kruhový ambit s pěti branami a pěti kaplemi odkazují k symbolice pěti hvězd sv. Jana Nepomuckého. Zapsán na Seznam světového dědictví UNESCO roku 1994; areál si zachovává duchovní funkci a je přístupný s průvodcem. Fotografie Karel od Žďáru, CC BY-SA 4.0."
+    },
+    {
+      "id": "cz-znojmo",
+      "name": "Znojmo",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/znojmo",
+      "source_file": "functions/[lang]/places/czechia/znojmo.js",
+      "coordinates": {
+        "lat": 48.8555,
+        "lon": 16.0488
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Znojmo",
+        "de": "Znaim",
+        "en": "Znojmo",
+        "es": "Znojmo",
+        "fr": "Znojmo",
+        "it": "Znojmo",
+        "nl": "Znojmo"
+      },
+      "aliases": [
+        "Znaim"
+      ],
+      "editorial_notes": "Historické královské město nad údolím Dyje. Přemyslovský hrad s románskou rotundou sv. Kateřiny, založenou před rokem 1100; město se v letech 1222–1226 proměnilo ve velké hrazené královské město za Přemysla Otakara I. a markraběte Vladislava Jindřicha. Výrazné dominanty: kostel sv. Mikuláše, radniční věž, středověké hradby a rozsáhlé podzemí. Reprezentativní bod je historické centrum v okolí Masarykova náměstí.",
+      "created_from": "new_destination_landing_page"
     },
     {
       "id": "it-prato",
@@ -4200,342 +4580,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-jesenik",
-      "name": "Jeseník",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/jesenik",
-      "source_file": "functions/[lang]/places/czechia/jesenik.js",
-      "coordinates": {
-        "lat": 50.2297,
-        "lon": 17.2069
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Jeseník",
-        "de": "Freiwaldau",
-        "en": "Jeseník",
-        "es": "Jeseník",
-        "fr": "Jeseník",
-        "it": "Jeseník",
-        "nl": "Jeseník"
-      },
-      "aliases": [
-        "Frývaldov",
-        "Freiwaldau",
-        "Vriwald"
-      ],
-      "editorial_notes": "Historické hornické město v horské kotlině na soutoku Bělé a Staříče. Středověká Vodní tvrz dnes hostí Vlastivědné muzeum Jesenicka. Nad městem leží Gräfenberk, kde Vincenz Priessnitz roku 1822 založil moderní vodoléčebný ústav; Frývaldov byl roku 1947 přejmenován na Jeseník. Reprezentativní bod a mapový výřez míří na Vodní tvrz v historickém centru.",
-      "created_from": "city_landing_page_2026"
-    },
-    {
-      "id": "cz-sumperk",
-      "name": "Šumperk",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/sumperk",
-      "source_file": "functions/[lang]/places/czechia/sumperk.js",
-      "coordinates": {
-        "lat": 49.96537,
-        "lon": 16.97058
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Šumperk",
-        "de": "Mährisch Schönberg",
-        "en": "Šumperk",
-        "es": "Šumperk",
-        "fr": "Šumperk",
-        "it": "Šumperk",
-        "nl": "Šumperk"
-      },
-      "aliases": [
-        "Mährisch Schönberg",
-        "Sumperk"
-      ],
-      "editorial_notes": "Historické město v podhůří Jeseníků s první písemnou zmínkou z roku 1278. V letech 1496–1504 Žerotínové přestavěli původní hrad na renesanční zámek; po požáru roku 1513 vzniklo městské opevnění. Roku 1562 se Šumperk vykoupil z poddanství a stal svobodným královským městem. Později se proslavil textilní výrobou; region poznamenaly čarodějnické procesy v letech 1678–1693. Reprezentativní bod je radnice a mariánský sloup na náměstí Míru. Mapový výřez je soustředěn na radnici a mariánský sloup na náměstí Míru.",
-      "created_from": "city_landing_page_2026"
-    },
-    {
-      "id": "cz-zabreh",
-      "name": "Zábřeh",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/zabreh",
-      "source_file": "functions/[lang]/places/czechia/zabreh.js",
-      "coordinates": {
-        "lat": 49.8819,
-        "lon": 16.872
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Zábřeh",
-        "de": "Zábřeh",
-        "en": "Zábřeh",
-        "es": "Zábřeh",
-        "fr": "Zábřeh",
-        "it": "Zábřeh",
-        "nl": "Zábřeh"
-      },
-      "aliases": [
-        "Zábřeh na Moravě",
-        "Zabreh"
-      ],
-      "editorial_notes": "Historické město na Moravské Sázavě, poprvé písemně doložené roku 1254 a městem nejpozději roku 1278. Za Tunklů se stalo centrem rozsáhlého panství; pozdně gotickou přestavbu hradu připomíná erbovní deska s letopočtem 1478. Zámek získal renesanční a barokní podobu. Železniční trať Olomouc–Praha a odbočka do Šumperka a Sobotína od roku 1871 podpořily rozvoj města. Rodiště polárního cestovatele Jana Eskymo Welzla. Reprezentativní bod je zámek Zábřeh na ostrohu nad Moravskou Sázavou.",
-      "created_from": "city_landing_page_2026"
-    },
-    {
-      "id": "cz-prostejov",
-      "name": "Prostějov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/prostejov",
-      "source_file": "functions/[lang]/places/czechia/prostejov.js",
-      "coordinates": {
-        "lat": 49.472214,
-        "lon": 17.109372
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Prostějov",
-        "de": "Proßnitz",
-        "en": "Prostějov",
-        "es": "Prostějov",
-        "fr": "Prostějov",
-        "it": "Prostějov",
-        "nl": "Prostějov"
-      },
-      "aliases": [
-        "Prossnitz",
-        "Proßnitz"
-      ],
-      "editorial_notes": "Historické město v srdci Hané, poprvé písemně doložené roku 1141 a povýšené na město roku 1390. Renesanční stará radnice z počátku 16. století připomíná rozkvět za Pernštejnů; nová radnice z let 1911–1914 má 66metrovou věž s astronomickým orlojem, jehož ciferník vychází z astrolábu. V 19. století se Prostějov stal významným centrem textilní a oděvní výroby.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-olomouc",
-      "name": "Olomouc",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/olomouc",
-      "source_file": "functions/[lang]/places/czechia/olomouc.js",
-      "coordinates": {
-        "lat": 49.593933,
-        "lon": 17.250458
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Olomouc",
-        "de": "Olmütz",
-        "en": "Olomouc",
-        "es": "Olomouc",
-        "fr": "Olomouc",
-        "it": "Olomouc",
-        "nl": "Olomouc"
-      },
-      "aliases": [
-        "Olmütz"
-      ],
-      "editorial_notes": "Historické centrum Moravy s raně středověkým knížecím hradem, biskupstvím obnoveným roku 1063 a univerzitou založenou roku 1573. V Neředíně byl odkryt římský pochodový tábor z konce 2. století n. l. Na Horním náměstí stojí Sloup Nejsvětější Trojice, monument vysoký přibližně 35 metrů, budovaný v letech 1716–1754 a zapsaný na seznam UNESCO roku 2000. Radniční orloj získal po druhé světové válce podobu socialistického realismu. Reprezentativní bod je Sloup Nejsvětější Trojice.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-prerov",
-      "name": "Přerov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/prerov",
-      "source_file": "functions/[lang]/places/czechia/prerov.js",
-      "coordinates": {
-        "lat": 49.455792,
-        "lon": 17.451161
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Přerov",
-        "de": "Prerau",
-        "en": "Přerov",
-        "es": "Přerov",
-        "fr": "Přerov",
-        "it": "Přerov",
-        "nl": "Přerov"
-      },
-      "aliases": [
-        "Prerau",
-        "Prerov"
-      ],
-      "editorial_notes": "Město na obou březích Bečvy s pravěkým nalezištěm lovců mamutů v Předmostí, kde jsou doloženy zvířecí kosti staré přibližně 27 000 let. První písemná zmínka pochází z roku 1141, městská práva udělil Přemysl Otakar II. roku 1256. Historické Horní náměstí a přerovský zámek navazují na opevněné hradiště z 11.–12. století; renesanční přestavba probíhala v 16. a na počátku 17. století. S městem jsou spojeni Jan Blahoslav a Jan Amos Komenský. Reprezentativní bod: Horní náměstí a zámek Přerov.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-litovel",
-      "name": "Litovel",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/litovel",
-      "source_file": "functions/[lang]/places/czechia/litovel.js",
-      "coordinates": {
-        "lat": 49.7016,
-        "lon": 17.0752
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Litovel",
-        "de": "Littau",
-        "en": "Litovel",
-        "es": "Litovel",
-        "fr": "Litovel",
-        "it": "Litovel",
-        "nl": "Litovel"
-      },
-      "aliases": [
-        "Littau",
-        "Hanácké Benátky",
-        "Hana Venice"
-      ],
-      "editorial_notes": "Historické královské město na šesti ramenech Moravy, založené Přemyslem Otakarem II. přibližně v letech 1252–1256. Přezdívku Hanácké Benátky připomíná říční síť v centru a mlýnský náhon Nečíz pod radniční věží. Radnice je doložena roku 1287; k památkám patří kostel sv. Marka, morový sloup z roku 1724 a Svatojánský most postavený před rokem 1592. Na okraji města začíná CHKO Litovelské Pomoraví s lužními lesy, mokřady a meandry Moravy. Reprezentativní bod: historická radnice na náměstí Přemysla Otakara. Pivovarnická tradice města sahá podle místních historických podkladů do roku 1291; současný pivovar vaří od roku 1893.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-znojmo",
-      "name": "Znojmo",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/znojmo",
-      "source_file": "functions/[lang]/places/czechia/znojmo.js",
-      "coordinates": {
-        "lat": 48.8555,
-        "lon": 16.0488
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Znojmo",
-        "de": "Znaim",
-        "en": "Znojmo",
-        "es": "Znojmo",
-        "fr": "Znojmo",
-        "it": "Znojmo",
-        "nl": "Znojmo"
-      },
-      "aliases": [
-        "Znaim"
-      ],
-      "editorial_notes": "Historické královské město nad údolím Dyje. Přemyslovský hrad s románskou rotundou sv. Kateřiny, založenou před rokem 1100; město se v letech 1222–1226 proměnilo ve velké hrazené královské město za Přemysla Otakara I. a markraběte Vladislava Jindřicha. Výrazné dominanty: kostel sv. Mikuláše, radniční věž, středověké hradby a rozsáhlé podzemí. Reprezentativní bod je historické centrum v okolí Masarykova náměstí.",
-      "created_from": "new_destination_landing_page"
     }
   ]
 }
