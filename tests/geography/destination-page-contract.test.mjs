@@ -64,3 +64,19 @@ test('Přerov editorial stories and landmark photo credit satisfy the localized 
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
   }
 })
+
+
+test('Litovel editorial stories and public-domain town hall photo satisfy the localized contract', async () => {
+  const route = await import(new URL('../../functions/[lang]/places/czechia/litovel.js', import.meta.url))
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const response = await route.onRequestGet({ params: { lang: locale } })
+    assert.equal(response.status, 200, 'Litovel page returns HTTP 200 for ' + locale)
+    const html = await response.text()
+    assert.ok(html.includes('Litovel_-_radnice.JPG'), 'Litovel town hall image is present for ' + locale)
+    assert.ok(html.includes('Public domain'), 'photo license credit is present for ' + locale)
+    const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\\s\\S]*?<\\/h2><p>([\\s\\S]*?)<\\/p>/)
+    assert.ok(match, 'Litovel story is rendered for ' + locale)
+    const story = match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+  }
+})
