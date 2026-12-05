@@ -100,6 +100,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'kyjov.js', slug: '/places/czechia/kyjov', name: 'Kyjov', lat: '49.010278', lon: '17.1225' },
   { file: 'hodonin.js', slug: '/places/czechia/hodonin', name: 'Hodonín', lat: '48.848319', lon: '17.128369' },
   { file: 'breclav.js', slug: '/places/czechia/breclav', name: 'Břeclav', lat: '48.758950', lon: '16.880646' },
+  { file: 'lednicko-valticky-areal.js', slug: '/places/czechia/lednicko-valticky-areal', name: 'Lednicko-valtický areál', lat: '48.799944', lon: '16.803386', mapLat: '48.799944', mapLon: '16.803386', entityType: 'Place' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
