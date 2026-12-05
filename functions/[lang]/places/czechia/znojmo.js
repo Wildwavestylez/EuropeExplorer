@@ -7,7 +7,7 @@ const SUPPORTED = ["cs","de","en","es","fr","it","nl"]
 const COUNTRY = { cs:'Česká republika',de:'Tschechien',en:'Czechia',es:'Chequia',fr:'Tchéquie',it:'Cechia',nl:'Tsjechië' }
 const REGION = { cs:'Jižní Morava',de:'Südmähren',en:'South Moravia',es:'Moravia del Sur',fr:'Moravie du Sud',it:'Moravia meridionale',nl:'Zuid-Moravië' }
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/7/7e/Znojmo_castle.jpg',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/5/51/Znojmo_castle.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Znojmo_castle.jpg',
   author: 'Michal Maňas',
   license: 'CC BY 2.5',
@@ -113,7 +113,7 @@ const LANGS ={
     "support": "Verken het historische centrum van Znojmo, de bezienswaardigheden en het omliggende landschap op de Europe Explorer-kaart.",
     "cta": "Ontdek op de kaart",
     "storyTitle": "De stad die de zuidelijke poort van Moravië bewaakte",
-    "story": "De geschiedenis van Znojmo gaat verder terug dan de huidige stad. Op Hradiště van Sint-Hippolytus lag een belangrijke versterkte nederzetting uit de tijd van Groot-Moravië. In de elfde eeuw verrees op de rotsachtige uitloper boven de Dyje een Přemyslidenkasteel. Daar staat de rotonde van Sint-Catharina, met romaanse muurschilderingen die tot de bijzondere monumenten van de Tsjechische middeleeuwen behoren. Onder markgraaf Vladislav Hendrik en zijn broer, koning Přemysl Otakar I, groeide Znojmo tussen 1222 en 1226 uit tot een grote ommuurde koningsstad. De ligging aan handelsroutes tussen de Tsjechische landen en het Dona gebied bracht welvaart en strategisch belang. Middeleeuwse muren, de Sint-Nicolaaskerk en de stadhuistoren bepalen nog altijd de skyline.",
+    "story": "De geschiedenis van Znojmo gaat verder terug dan de huidige stad. Op Hradiště van Sint-Hippolytus lag een belangrijke versterkte nederzetting uit de tijd van Groot-Moravië. In de elfde eeuw verrees op de rotsachtige uitloper boven de Dyje een Přemyslidenkasteel. Daar staat de rotonde van Sint-Catharina, met romaanse muurschilderingen die tot de bijzondere monumenten van de Tsjechische middeleeuwen behoren. Onder markgraaf Vladislav Hendrik en zijn broer, koning Přemysl Otakar I, groeide Znojmo tussen 1222 en 1226 uit tot een grote ommuurde koningsstad. De ligging aan handelsroutes tussen de Tsjechische landen en het Donaubekken bracht welvaart en strategisch belang. Middeleeuwse muren, de Sint-Nicolaaskerk en de stadhuistoren bepalen nog altijd de skyline.",
     "factLabel": "Wist je dat?",
     "fact": "Het ondergrondse gangenstelsel van Znojmo omvat ongeveer 30 kilometer aan gangen onder het historische centrum. De kelders en verbindingen ontstonden geleidelijk in de loop van meerdere eeuwen.",
     "imageAlt": "Panorama van Znojmo met het kasteel en de rotonde van Sint-Catharina",
