@@ -89,6 +89,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'kromeriz.js', slug: '/places/czechia/kromeriz', name: 'Kroměříž', lat: '49.2994', lon: '17.3932' },
   { file: 'zlin.js', slug: '/places/czechia/zlin', name: 'Zlín', lat: '49.222775', lon: '17.659306' },
   { file: 'vizovice.js', slug: '/places/czechia/vizovice', name: 'Vizovice', lat: '49.2199086', lon: '17.8506533' },
+  { file: 'luhacovice.js', slug: '/places/czechia/luhacovice', name: 'Luhačovice', lat: '49.106225', lon: '17.761664' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
