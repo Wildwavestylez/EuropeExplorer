@@ -8,7 +8,7 @@ const PHOTO = {
   "filePage": "https://commons.wikimedia.org/wiki/File:Ba%C5%A5a%27s_Skyscraper,_a.k.a._Building_No._21_in_Zl%C3%ADn,_Czech_Republic.jpg",
   "author": "NearEMPTiness",
   "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
 }
 const SUPPORTED = ["cs","de","en","es","fr","it","nl"]
 const COUNTRY = {
