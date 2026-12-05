@@ -89,3 +89,17 @@ test('Litovel localized story and public-domain town hall photo satisfy the page
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
   }
 })
+
+
+test('Uničov localized stories and town hall photo credit satisfy the destination contract', async () => {
+  const route = await import(new URL('../../functions/[lang]/places/czechia/unicov.js', import.meta.url))
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const response = await route.onRequestGet({ params: { lang: locale } })
+    assert.equal(response.status, 200, 'Uničov page returns HTTP 200 for ' + locale)
+    const html = await response.text()
+    assert.ok(html.includes('Uni%C4%8Dov_-_Townhall.jpg'), 'Uničov town hall image is present for ' + locale)
+    assert.ok(html.includes('CC BY-SA 3.0'), 'photo license credit is present for ' + locale)
+    const story = extractStory(html, 'Uničov', locale)
+    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+  }
+})
