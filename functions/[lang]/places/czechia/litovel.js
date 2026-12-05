@@ -4,7 +4,7 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/litovel'
 const CENTER = { lat: '49.701600', lon: '17.075200', zoom: '16' }
 const PHOTO = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Litovel_-_radnice.JPG/800px-Litovel_-_radnice.JPG",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Litovel_-_radnice.JPG",
   "filePage": "https://commons.wikimedia.org/wiki/File:Litovel_-_radnice.JPG",
   "author": "Marzper",
   "license": "Public domain",
@@ -209,7 +209,7 @@ export async function onRequestGet({ params }) {
     '<main>',
     '<section class="hero"><div class="crumb">' + breadcrumbHtml(lang) + '</div><div class="hero-grid">',
     '<div class="copy"><p class="kicker">' + escapeHtml(t.kicker) + '</p><h1>Litovel</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><div class="hero-action"><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div></div>',
-    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="960" height="1280" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure>',
+    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="1600" height="1200" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure>',
     '</div></section>',
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section>',
     discovery,
