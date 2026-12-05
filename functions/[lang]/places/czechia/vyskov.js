@@ -15,6 +15,10 @@ const COUNTRY = {
   cs: 'Česká republika', de: 'Tschechien', en: 'Czechia', es: 'Chequia',
   fr: 'Tchéquie', it: 'Cechia', nl: 'Tsjechië'
 }
+const BREADCRUMB = {
+  cs: 'Drobečková navigace', de: 'Brotkrumennavigation', en: 'Breadcrumb',
+  es: 'Ruta de navegación', fr: 'Fil d’Ariane', it: 'Percorso di navigazione', nl: 'Kruimelpad'
+}
 const LANGS = {
   cs: {
     locale: 'cs_CZ',
@@ -135,7 +139,7 @@ function mapUrl(lang) {
 }
 
 function breadcrumbHtml(lang) {
-  return '<nav class="eyebrow breadcrumb" aria-label="Breadcrumb"><a href="/' + lang + '/places/czechia">' +
+  return '<nav class="eyebrow breadcrumb" aria-label="' + escapeHtml(BREADCRUMB[lang]) + '"><a href="/' + lang + '/places/czechia">' +
     escapeHtml(COUNTRY[lang]) + '</a><span aria-hidden="true">›</span><span aria-current="page">Vyškov</span></nav>'
 }
 
