@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-kromeriz",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-holesov",
+        "name": "Holleschau",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Prerau",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Proßnitz",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olmütz",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Mährisch Weißkirchen",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Wsetin",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Wallachisch Meseritsch",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Littau",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      }
+    ]
+  }
+}

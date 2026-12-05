@@ -95,6 +95,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-kromeriz",
+      "name": "Kroměříž",
+      "route": "/places/czechia/kromeriz",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2994,
+        "lon": 17.3932
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kroměříž",
+        "de": "Kremsier",
+        "en": "Kroměříž",
+        "es": "Kroměříž",
+        "fr": "Kroměříž",
+        "it": "Kroměříž",
+        "nl": "Kroměříž"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-litovel",
       "name": "Litovel",
       "route": "/places/czechia/litovel",
