@@ -33,6 +33,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-hranice",
+      "name": "Hranice",
+      "route": "/places/czechia/hranice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5486,
+        "lon": 17.7343
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hranice",
+        "de": "Mährisch Weißkirchen",
+        "en": "Hranice",
+        "es": "Hranice",
+        "fr": "Hranice",
+        "it": "Hranice",
+        "nl": "Hranice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-litovel",
       "name": "Litovel",
       "route": "/places/czechia/litovel",
