@@ -140,3 +140,20 @@ if (shouldRunCitySpecific('hranice')) {
   
 }
 
+
+
+if (shouldRunCitySpecific('blansko')) {
+  test('Blansko localized stories and Wikimedia photo credit satisfy the destination contract', async () => {
+    const route = await import(new URL('../../functions/[lang]/places/czechia/blansko.js', import.meta.url))
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+      const response = await route.onRequestGet({ params: { lang: locale } })
+      assert.equal(response.status, 200, 'Blansko page returns HTTP 200 for ' + locale)
+      const html = await response.text()
+      assert.ok(html.includes('Blansko_-_n%C3%A1m%C4%9Bst%C3%AD_Republiky_04.jpg'), 'Blansko square photo is present for ' + locale)
+      assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
+      const story = extractStory(html, 'Blansko', locale)
+      assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+      assert.ok(html.includes('cz-blansko'), 'generated discovery section is present for ' + locale)
+    }
+  })
+}
