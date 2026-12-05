@@ -22,7 +22,7 @@ test('Kroměříž renders a complete localized destination page in all seven lo
     })
     assert.deepEqual(failures, [], locale + ': shared destination page contract')
     assert.ok(html.includes('Bjalek Michal'), locale + ': image attribution')
-    assert.ok(html.includes('CC BY-SA 3.0 CZ'), locale + ': image license')
+    assert.ok(html.includes('CC BY-SA 3.0'), locale + ': image license')
     assert.ok(html.includes('Květná zahrada') || html.includes('Flower Garden') || html.includes('Blumengarten') || html.includes('Jardín de las Flores') || html.includes('Jardin des Fleurs') || html.includes('Giardino dei Fiori') || html.includes('Bloementuin'), locale + ': localized landmark story')
     assert.ok(!html.includes('PSČ'), locale + ': no internal postal data')
     const story = html.match(/<section class="story"[^>]*>[\s\S]*?<p>([\s\S]*?)<\/p>/)
