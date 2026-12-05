@@ -11,7 +11,7 @@ test('Zábřeh renders seven localized destination pages with verified regional 
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale)
     const html = await response.text()
-    const failures = inspectDestinationHtml(html, { locale, slug: '/places/czechia/zabreh', name: 'Zábřeh', lat: '49.8819', lon: '16.8720' })
+    const failures = inspectDestinationHtml(html, { locale, slug: '/places/czechia/zabreh', name: 'Zábřeh', lat: '49.8819', lon: '16.872' })
     assert.deepEqual(failures, [], locale + ': destination page contract: ' + failures.join(', '))
     assert.ok(html.includes('view=map&country=CZ&lat=49.8819&lon=16.872&zoom=16&lang=' + locale), locale + ': map deep link')
     assert.ok(html.includes('"latitude":49.8819,"longitude":16.872'), locale + ': structured coordinates')
