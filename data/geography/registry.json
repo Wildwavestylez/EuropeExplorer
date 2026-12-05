@@ -1,5 +1,5 @@
 {
-  "registry_version": 84,
+  "registry_version": 85,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -5080,6 +5080,48 @@
         "Rossitz"
       ],
       "editorial_notes": "Historické město nad údolím Bobravy s gotickými kořeny a renesančním zámkem Žerotínů. Jan starší ze Žerotína získal panství roku 1562; roku 1607 zámek hostil důležitá jednání o moravsko-rakousko-uherské konfederaci. Charakteristické jsou arkádové nádvoří, renesanční a barokní štukové stropy a kryt civilní obrany pod zámeckou zahradou. Historické jádro města se soustředí kolem zámku a zámecké zahrady.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-ivancice",
+      "name": "Ivančice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/ivancice",
+      "source_file": "functions/[lang]/places/czechia/ivancice.js",
+      "coordinates": {
+        "lat": 49.1014447,
+        "lon": 16.3775183
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ivančice",
+        "de": "Ivančice",
+        "en": "Ivančice",
+        "es": "Ivančice",
+        "fr": "Ivančice",
+        "it": "Ivančice",
+        "nl": "Ivančice"
+      },
+      "aliases": [
+        "Ivancice",
+        "Eibenschütz"
+      ],
+      "editorial_notes": "Jedno z nejstarších měst Moravy na soutoku Jihlavy, Oslavy a Rokytné. Ve 13. století získalo královská privilegia a v 16. století se stalo významným centrem Jednoty bratrské, kde působil Jan Blahoslav a tiskl se zde Nový zákon. Rodiště Alfonse Muchy a Vladimíra Menšíka; historické jádro, románský kostel v Řeznovicích, židovský hřbitov a tradice chřestu.",
       "created_from": "new_city_landing_page"
     }
   ]
