@@ -1,7 +1,7 @@
 {
-  "registry_version": 96,
+  "registry_version": 97,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-05T21:55:51.529Z",
   "supported_languages": [
     "cs",
     "de",
@@ -5373,6 +5373,48 @@
       ],
       "editorial_notes": "Přírodní krasová oblast v devonských vápencích severně od Brna. Reprezentativní bod je u informačního centra Skalní mlýn; mapa záměrně otevírá širší okolí a podrobné přírodní cíle se zobrazují v existující mapové/PSČ vrstvě.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-slavkov-u-brna",
+      "name": "Slavkov u Brna",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/slavkov-u-brna",
+      "source_file": "functions/[lang]/places/czechia/slavkov-u-brna.js",
+      "coordinates": {
+        "lat": 49.1539,
+        "lon": 16.8765
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Slavkov u Brna",
+        "de": "Slavkov u Brna",
+        "en": "Slavkov u Brna",
+        "es": "Slavkov u Brna",
+        "fr": "Slavkov u Brna",
+        "it": "Slavkov u Brna",
+        "nl": "Slavkov u Brna"
+      },
+      "aliases": [
+        "Austerlitz",
+        "Slavkov"
+      ],
+      "editorial_notes": "Historické město na jižní Moravě s barokním zámkem rodu Kouniců, zámeckým parkem, Palackého náměstím, radnicí, kostelem Vzkříšení Páně a synagogou. Samostatná landing page je zaměřena na město a zámecký areál; Bitva u Slavkova / bojiště není součástí této destinace a má mít vlastní stránku.",
+      "created_from": "new_destination_page"
     }
   ]
 }
