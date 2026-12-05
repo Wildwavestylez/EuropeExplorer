@@ -337,6 +337,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-vizovice",
+      "name": "Vizovice",
+      "route": "/places/czechia/vizovice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2199086,
+        "lon": 17.8506533
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vizovice",
+        "de": "Wisowitz",
+        "en": "Vizovice",
+        "es": "Vizovice",
+        "fr": "Vizovice",
+        "it": "Vizovice",
+        "nl": "Vizovice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-vsetin",
       "name": "Vsetín",
       "route": "/places/czechia/vsetin",
