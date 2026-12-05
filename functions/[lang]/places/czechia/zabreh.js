@@ -30,7 +30,7 @@ const LANGS = {
     "title": "Zábřeh – hrad Tunklů, železnice a Jan Eskymo Welzl | Europe Explorer",
     "description": "Objevte Zábřeh: středověký hrad přestavěný na zámek, Masarykovo náměstí, rybník Oborník a příběh polárníka Jana Eskymo Welzla.",
     "kicker": "Město, odkud se vypravil rodák až na daleký sever",
-    "lead": "Zábřeh spojuje středověké šlechtické sídlo, železniční historii a mimořádný příběh cestovatele Jana Eskymo Welzla. Jeho historické jádro leží nad údolím Moravské Sázavy.",
+    "lead": "Zábřeh spojuje středověké šlechtické sídlo s železniční historií a příběhem Jana Eskymo Welzla. Historické centrum se zvedá nad údolím Moravské Sázavy.",
     "support": "Na mapě objevujte historické centrum Zábřehu a jeho okolí podle aktuálního pokrytí Europe Exploreru.",
     "cta": "Prozkoumat Zábřeh na mapě",
     "storyTitle": "Od hradu Tunklů k příběhům z polárního severu",
