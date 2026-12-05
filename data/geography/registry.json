@@ -1,5 +1,5 @@
 {
-  "registry_version": 66,
+  "registry_version": 67,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -4327,6 +4327,48 @@
       ],
       "editorial_notes": "Historické město na Moravské Sázavě, poprvé písemně doložené roku 1254 a městem nejpozději roku 1278. Za Tunklů se stalo centrem rozsáhlého panství; pozdně gotickou přestavbu hradu připomíná erbovní deska s letopočtem 1478. Zámek získal renesanční a barokní podobu. Železniční trať Olomouc–Praha a odbočka do Šumperka a Sobotína od roku 1871 podpořily rozvoj města. Rodiště polárního cestovatele Jana Eskymo Welzla. Reprezentativní bod je zámek Zábřeh na ostrohu nad Moravskou Sázavou.",
       "created_from": "city_landing_page_2026"
+    },
+    {
+      "id": "cz-prostejov",
+      "name": "Prostějov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prostejov",
+      "source_file": "functions/[lang]/places/czechia/prostejov.js",
+      "coordinates": {
+        "lat": 49.472214,
+        "lon": 17.109372
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prostějov",
+        "de": "Proßnitz",
+        "en": "Prostějov",
+        "es": "Prostějov",
+        "fr": "Prostějov",
+        "it": "Prostějov",
+        "nl": "Prostějov"
+      },
+      "aliases": [
+        "Prossnitz",
+        "Proßnitz"
+      ],
+      "editorial_notes": "Historické město v srdci Hané s renesanční starou radnicí, novou radnicí z let 1911–1914 s 66metrovou věží a astronomickým orlojem; významné centrum textilního a oděvního průmyslu v 19. a 20. století.",
+      "created_from": "new_destination_landing_page"
     }
   ]
 }
