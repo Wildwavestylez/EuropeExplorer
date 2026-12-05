@@ -337,6 +337,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-uhersky-brod",
+      "name": "Uherský Brod",
+      "route": "/places/czechia/uhersky-brod",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.024923,
+        "lon": 17.647382
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Uherský Brod",
+        "de": "Ungarisch Brod",
+        "en": "Uherský Brod",
+        "es": "Uherský Brod",
+        "fr": "Uherský Brod",
+        "it": "Uherský Brod",
+        "nl": "Uherský Brod"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-unicov",
       "name": "Uničov",
       "route": "/places/czechia/unicov",
