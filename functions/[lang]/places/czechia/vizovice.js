@@ -158,8 +158,8 @@ export async function onRequestGet({ params }) {
       '@type': 'City',
       name: 'Vizovice',
       alternateName: ['Wisowitz'],
-      containedInPlace: { '@type': 'AdministrativeArea', name: 'Vizovice District, Vizovice Region' },
-      geo: { '@type': 'GeoCoordinates', latitude: 49.222775, longitude: 17.659306 },
+      containedInPlace: { '@type': 'AdministrativeArea', name: 'Zlín District, Zlín Region' },
+      geo: { '@type': 'GeoCoordinates', latitude: 49.2199086, longitude: 17.8506533 },
       description: t.description,
       url: canonical,
       image: PHOTO.src
