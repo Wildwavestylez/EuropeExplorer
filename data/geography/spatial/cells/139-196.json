@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-bitva-u-slavkova",
+      "name": "Bitva u Slavkova",
+      "route": "/places/czechia/bitva-u-slavkova",
+      "country_code": "CZ",
+      "type": "historic_area",
+      "coordinates": {
+        "lat": 49.12827,
+        "lon": 16.76233
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bitva u Slavkova",
+        "de": "Schlacht bei Austerlitz",
+        "en": "Battle of Austerlitz",
+        "es": "Batalla de Austerlitz",
+        "fr": "Bataille d’Austerlitz",
+        "it": "Battaglia di Austerlitz",
+        "nl": "Slag bij Austerlitz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-blansko",
       "name": "Blansko",
       "route": "/places/czechia/blansko",
