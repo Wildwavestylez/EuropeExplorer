@@ -146,12 +146,11 @@ function mapUrl(lang) {
 }
 
 function breadcrumbHtml(lang) {
-  return '<nav class="breadcrumb" aria-label="Breadcrumb">' +
-    '<a href="/' + lang + '/places/czechia">' + escapeHtml(COUNTRY[lang]) + '</a>' +
+  return '<a href="/' + lang + '/places/czechia">' + escapeHtml(COUNTRY[lang]) + '</a>' +
     '<span aria-hidden="true">›</span>' +
     '<a href="/' + lang + '/places/czechia/south-moravia">' + escapeHtml(REGION[lang]) + '</a>' +
     '<span aria-hidden="true">›</span>' +
-    '<span aria-current="page">Brno</span></nav>'
+    '<span aria-current="page">Brno</span>'
 }
 
 export async function onRequestGet({ params }) {
@@ -224,7 +223,7 @@ export async function onRequestGet({ params }) {
     '<body><div class="shell">',
     '<header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">' + languageLinks + '</nav></header>',
     '<main>',
-    '<section class="hero"><div class="hero-inner"><nav class="breadcrumb" aria-label="Breadcrumb">' + breadcrumbHtml(lang).replace('<nav class="breadcrumb" aria-label="Breadcrumb">', '').replace('</nav>', '') + '</nav><div class="hero-grid">',
+    '<section class="hero"><div class="hero-inner"><nav class="breadcrumb" aria-label="Breadcrumb">' + breadcrumbHtml(lang) + '</nav><div class="hero-grid">',
     '<div class="copy"><p class="kicker">' + escapeHtml(t.kicker) + '</p><h1>Brno</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><div class="hero-action"><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div></div>',
     '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="3264" height="2448" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure>',
     '</div></div></section>',
