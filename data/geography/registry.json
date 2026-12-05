@@ -1,5 +1,5 @@
 {
-  "registry_version": 78,
+  "registry_version": 79,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -4832,6 +4832,48 @@
         "Kromeriz"
       ],
       "editorial_notes": "Historické město u řeky Moravy s Arcibiskupským zámkem a souborem Květné a Podzámecké zahrady zapsaným na seznamu UNESCO roku 1998. Květná zahrada vznikla v letech 1665–1675; 244 metrů dlouhá kolonáda a centrální rotunda patří k jejím charakteristickým prvkům. V roce 1848 se ve městě konal ústavodárný říšský sněm. Reprezentativní bod destinace leží v historickém centru u Arcibiskupského zámku.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-zlin",
+      "name": "Zlín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zlin",
+      "source_file": "functions/[lang]/places/czechia/zlin.js",
+      "coordinates": {
+        "lat": 49.222775,
+        "lon": 17.659306
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zlín",
+        "de": "Zlin",
+        "en": "Zlín",
+        "es": "Zlín",
+        "fr": "Zlín",
+        "it": "Zlín",
+        "nl": "Zlín"
+      },
+      "aliases": [
+        "Zlin",
+        "Gottwaldov"
+      ],
+      "editorial_notes": "Město s první písemnou zmínkou z roku 1322, jehož moderní podobu zásadně utvářel obuvnický podnik sourozenců Baťových založený 21. září 1894. Tomáš Baťa se stal starostou roku 1923 a podpořil rozvoj funkcionalistického průmyslového a zahradního města. Dominantou baťovského areálu je správní budova č. 21, navržená Vladimírem Karfíkem a dokončená v letech 1937–1938; její výška činí 77,5 metru. Reprezentativní bod destinace leží u Baťova mrakodrapu.",
       "created_from": "new_city_landing_page"
     }
   ]
