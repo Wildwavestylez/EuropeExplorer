@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-holesov",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-prerov",
+        "name": "Prerau",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Mährisch Weißkirchen",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Wsetin",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Wallachisch Meseritsch",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Proßnitz",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olmütz",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Neu Titschein",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      }
+    ]
+  }
+}
