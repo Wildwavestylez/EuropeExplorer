@@ -15,7 +15,7 @@ test('Svitavy landing page renders all seven localized SEO routes', async () => 
     assert.match(html, /class="cta"/)
     assert.match(html, /view=map/)
     assert.match(html, /Ottendorfer/)
-    assert.match(html, /Esperanto/)
+    assert.match(html, /esperant|espéranto/i)
     assert.match(html, /photo-credit/)
     assert.match(html, /CC BY-SA 4\.0/)
   }
