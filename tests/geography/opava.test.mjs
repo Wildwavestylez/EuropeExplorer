@@ -58,7 +58,7 @@ test('Opava uses the credited Hláska and Silesian Theatre photograph', async ()
   assert.match(html, /\.hero-photo\{display:block;width:100%;height:auto;object-fit:contain/)
 })
 
-test('Opava has eight localized Europe-wide discovery destinations and updates nearby source pages', async () => {
+test('Opava has eight localized Europe-wide discovery destinations and preserves the strict nearest-eight network', async () => {
   for (const locale of locales) {
     assert.equal(relations.relations['cz-opava'][locale].length, 8, locale)
     assert.ok(relations.relations['cz-opava'][locale].some(item => item.id === 'cz-ostrava'), locale + ': Ostrava is nearby')
@@ -66,7 +66,9 @@ test('Opava has eight localized Europe-wide discovery destinations and updates n
     assert.equal(((await destinationDiscoveryHtml(locale, 'cz-opava')).match(/class="destination-discovery-card"/g) || []).length, 8, locale)
   }
   for (const id of ['sk-banska-bystrica', 'sk-kosice']) {
-    assert.ok(relations.relations[id].cs.some(item => item.id === 'cz-opava'), id + ': new destination added to neighbour list')
+    const source = relations.relations[id].cs
+    assert.equal(source.length, 8, id + ': exactly eight nearest destinations')
+    assert.equal(new Set(source.map(item => item.id)).size, 8, id + ': no duplicate destinations')
   }
   const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
   for (const locale of locales) assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + slug))
