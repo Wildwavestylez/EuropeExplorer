@@ -1,5 +1,5 @@
 {
-  "registry_version": 76,
+  "registry_version": 77,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -4750,6 +4750,47 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-holesov",
+      "name": "Holešov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/holesov",
+      "source_file": "functions/[lang]/places/czechia/holesov.js",
+      "coordinates": {
+        "lat": 49.33331,
+        "lon": 17.57832
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Holešov",
+        "de": "Holleschau",
+        "en": "Holešov",
+        "es": "Holešov",
+        "fr": "Holešov",
+        "it": "Holešov",
+        "nl": "Holešov"
+      },
+      "aliases": [
+        "Holleschau"
+      ],
+      "editorial_notes": "Historické město na rozhraní Hané a Valašska; první písemná zmínka pochází z roku 1141, městský charakter získalo na přelomu 13. a 14. století. Za třicetileté války bylo těžce poničeno, zejména roku 1643. Po roce 1650 rod Rottalů vybudoval raně barokní zámek a zahradu s vodními kanály ve tvaru Neptunova trojzubce, růžovou zahradou a historickou hvězdárnou. Šachova synagoga s renesančním jádrem z roku 1560 je považována za jedinou dochovanou synagogu polského typu v původní podobě; nedaleký židovský hřbitov uchovává tumbu rabína Šacha a více než tisíc náhrobků. Dalšími dominantami jsou kostel Nanebevzetí Panny Marie s Černou kaplí a barokní kostel sv. Anny. Reprezentativní bod: náměstí Dr. E. Beneše v historickém centru.",
+      "created_from": "new_destination_landing_page"
     }
   ]
 }
