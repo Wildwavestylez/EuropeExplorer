@@ -180,6 +180,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-unicov",
+      "name": "Uničov",
+      "route": "/places/czechia/unicov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7709167,
+        "lon": 17.1214361
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Uničov",
+        "de": "Mährisch Neustadt",
+        "en": "Uničov",
+        "es": "Uničov",
+        "fr": "Uničov",
+        "it": "Uničov",
+        "nl": "Uničov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
