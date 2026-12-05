@@ -20,7 +20,7 @@ export async function onRequestGet({params}){
  const alternates=SUPPORTED.map(code=>'<link rel="alternate" hreflang="'+code+'" href="'+SITE+'/'+code+SLUG+'">').join('\n')
  const languageLinks=SUPPORTED.map(code=>'<a href="/'+code+SLUG+'" hreflang="'+code+'" lang="'+code+'"'+(code===lang?' aria-current="page" class="active"':'')+'>'+code.toUpperCase()+'</a>').join('')
  const jsonLd=[
-  {'@context':'https://schema.org','@type':'City',name:'Hodonín',alternateName:['Hodonínské Dolňácko'],containedInPlace:{'@type':'AdministrativeArea',name:'South Moravian Region, Czechia'},geo:{'@type':'GeoCoordinates',latitude:48.848319,longitude:17.128369},description:t.description,url:canonical,image:PHOTO.src},
+  {'@context':'https://schema.org','@type':'City',name:'Hodonín',alternateName:['Göding'],containedInPlace:{'@type':'AdministrativeArea',name:'South Moravian Region, Czechia'},geo:{'@type':'GeoCoordinates',latitude:48.848319,longitude:17.128369},description:t.description,url:canonical,image:PHOTO.src},
   {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
    {'@type':'ListItem',position:1,name:COUNTRY[lang],item:SITE+'/'+lang+'/places/czechia'},
    {'@type':'ListItem',position:2,name:REGION[lang],item:SITE+'/'+lang+'/places/czechia/south-moravia'},
