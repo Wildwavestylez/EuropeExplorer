@@ -1,5 +1,5 @@
 {
-  "registry_version": 99,
+  "registry_version": 100,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -5459,6 +5459,46 @@
         "Slavkovské bojiště"
       ],
       "editorial_notes": "Samostatná historická destinace pro krajinu bojiště z 2. prosince 1805. Reprezentativní bod je u Mohyly míru na Prateckém kopci; mapový výřez pokrývá širší bojiště, nikoli centrum města Slavkov u Brna. Městská stránka cz-slavkov-u-brna zůstává samostatná."
+    },
+    {
+      "id": "cz-kyjov",
+      "name": "Kyjov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kyjov",
+      "source_file": "functions/[lang]/places/czechia/kyjov.js",
+      "coordinates": {
+        "lat": 49.010278,
+        "lon": 17.1225
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kyjov",
+        "de": "Gaya",
+        "en": "Kyjov",
+        "es": "Kyjov",
+        "fr": "Kyjov",
+        "it": "Kyjov",
+        "nl": "Kyjov"
+      },
+      "aliases": [
+        "Kyjovské Dolňácko"
+      ],
+      "editorial_notes": "Městská landing page zaměřená na historické centrum, renesanční radnici, Vlastivědné muzeum a živou folklorní kulturu Slovácka. Moravské Toskánsko lze zmínit jako okolní krajinný region, nikoli zaměnit za polohu centra města."
     }
   ]
 }
