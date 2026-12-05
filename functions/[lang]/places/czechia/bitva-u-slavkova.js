@@ -156,7 +156,7 @@ export async function onRequestGet({ params }) {
     { '@type': 'ListItem', position: 3, name: 'Slavkov u Brna', item: canonical }
   ]
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'City', name: 'Slavkov u Brna', alternateName: ['Austerlitz', 'Slavkov'], description: t.description, url: canonical, geo: { '@type': 'GeoCoordinates', latitude: 49.1539, longitude: 16.8765 } },
+    { '@context': 'https://schema.org', '@type': 'Place', name: t.name, alternateName: ['Battle of the Three Emperors', 'Austerlitz', 'Bitva u Slavkova'], description: t.description, url: canonical, geo: { '@type': 'GeoCoordinates', latitude: DESTINATION.lat, longitude: DESTINATION.lon } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: breadcrumbItems }
   ]
   const html = `<!doctype html>
