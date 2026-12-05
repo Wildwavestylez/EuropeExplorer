@@ -1,5 +1,5 @@
 {
-  "registry_version": 73,
+  "registry_version": 74,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -994,6 +994,50 @@
       ],
       "editorial_notes": "Historické královské věnné město na soutoku Labe a Orlice; katedrála sv. Ducha, Bílá věž a urbanistický rozvoj 20. století spojený s Janem Kotěrou a Josefem Gočárem. Reprezentativní bod je historické centrum u Velkého náměstí.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-hranice",
+      "name": "Hranice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/hranice",
+      "source_file": "functions/[lang]/places/czechia/hranice.js",
+      "coordinates": {
+        "lat": 49.5486,
+        "lon": 17.7343
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hranice",
+        "de": "Mährisch Weißkirchen",
+        "en": "Hranice",
+        "es": "Hranice",
+        "fr": "Hranice",
+        "it": "Hranice",
+        "nl": "Hranice"
+      },
+      "aliases": [
+        "Hranice na Moravě",
+        "Mährisch Weißkirchen",
+        "Weißkirchen in Mähren",
+        "Weisskirchen in Mähren"
+      ],
+      "editorial_notes": "Historické město v Moravské bráně, jehož nejstarší zmínka pochází z listinného falza datovaného rokem 1169; městská práva se formovala od roku 1276 a byla dokončena roku 1292. Za Pernštejnů se Hranice rozvinuly v opevněné hospodářské centrum. Historické jádro tvoří renesanční zámek s unikátně proskleným nádvořím, stará radnice a barokní kostel Stětí svatého Jana Křtitele na Masarykově náměstí. Významnou památkou židovské komunity je synagoga z roku 1863 v maursko-byzantském stylu. V okolní krajině leží Hranická propast s potvrzenou hloubkou 519,5 metru. Reprezentativní bod: historické centrum u kostela Stětí svatého Jana Křtitele a Masarykova náměstí.",
+      "created_from": "new_destination_landing_page"
     },
     {
       "id": "cz-humpolec",
@@ -3918,6 +3962,48 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-valasske-mezirici",
+      "name": "Valašské Meziříčí",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/valasske-mezirici",
+      "source_file": "functions/[lang]/places/czechia/valasske-mezirici.js",
+      "coordinates": {
+        "lat": 49.471944,
+        "lon": 17.971667
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Valašské Meziříčí",
+        "de": "Wallachisch Meseritsch",
+        "en": "Valašské Meziříčí",
+        "es": "Valašské Meziříčí",
+        "fr": "Valašské Meziříčí",
+        "it": "Valašské Meziříčí",
+        "nl": "Valašské Meziříčí"
+      },
+      "aliases": [
+        "Valmez",
+        "Wallachisch Meseritsch"
+      ],
+      "editorial_notes": "Historické město vzniklé roku 1924 spojením Meziříčí a Krásna nad Bečvou; první písemná zmínka o Meziříčí pochází z roku 1297. Leží na soutoku Rožnovské a Vsetínské Bečvy. Výraznými památkami jsou zámek Žerotínů, jehož stavbu zahájil roku 1538 Jan z Pernštejna, a empírový zámek Kinských, dnes sídlo Muzea regionu Valašsko. Město uchovává tradici Moravské gobelínové manufaktury a hvězdárny s historickou dřevěnou Ballnerovou budovou z roku 1929. Reprezentativní bod: historické náměstí ve Valašském Meziříčí.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
       "id": "cz-varnsdorf",
       "name": "Varnsdorf",
       "country_code": "CZ",
@@ -4580,50 +4666,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-hranice",
-      "name": "Hranice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/hranice",
-      "source_file": "functions/[lang]/places/czechia/hranice.js",
-      "coordinates": {
-        "lat": 49.5486,
-        "lon": 17.7343
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hranice",
-        "de": "Mährisch Weißkirchen",
-        "en": "Hranice",
-        "es": "Hranice",
-        "fr": "Hranice",
-        "it": "Hranice",
-        "nl": "Hranice"
-      },
-      "aliases": [
-        "Hranice na Moravě",
-        "Mährisch Weißkirchen",
-        "Weißkirchen in Mähren",
-        "Weisskirchen in Mähren"
-      ],
-      "editorial_notes": "Historické město v Moravské bráně, jehož nejstarší zmínka pochází z listinného falza datovaného rokem 1169; městská práva se formovala od roku 1276 a byla dokončena roku 1292. Za Pernštejnů se Hranice rozvinuly v opevněné hospodářské centrum. Historické jádro tvoří renesanční zámek s unikátně proskleným nádvořím, stará radnice a barokní kostel Stětí svatého Jana Křtitele na Masarykově náměstí. Významnou památkou židovské komunity je synagoga z roku 1863 v maursko-byzantském stylu. V okolní krajině leží Hranická propast s potvrzenou hloubkou 519,5 metru. Reprezentativní bod: historické centrum u kostela Stětí svatého Jana Křtitele a Masarykova náměstí.",
-      "created_from": "new_destination_landing_page"
     }
   ]
 }

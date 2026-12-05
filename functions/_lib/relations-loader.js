@@ -98,6 +98,7 @@ const loaders = {
   "cz-unicov": () => import("../../data/geography/relations/cz-unicov.json", { assert: { type: "json" } }),
   "cz-usti-nad-labem": () => import("../../data/geography/relations/cz-usti-nad-labem.json", { assert: { type: "json" } }),
   "cz-usti-nad-orlici": () => import("../../data/geography/relations/cz-usti-nad-orlici.json", { assert: { type: "json" } }),
+  "cz-valasske-mezirici": () => import("../../data/geography/relations/cz-valasske-mezirici.json", { assert: { type: "json" } }),
   "cz-varnsdorf": () => import("../../data/geography/relations/cz-varnsdorf.json", { assert: { type: "json" } }),
   "cz-vrchlabi": () => import("../../data/geography/relations/cz-vrchlabi.json", { assert: { type: "json" } }),
   "cz-zabreh": () => import("../../data/geography/relations/cz-zabreh.json", { assert: { type: "json" } }),
