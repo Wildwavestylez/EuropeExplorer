@@ -70,6 +70,7 @@ const loaders = {
   "cz-prague-national-theatre": () => import("../../data/geography/relations/cz-prague-national-theatre.json", { assert: { type: "json" } }),
   "cz-prague-old-town": () => import("../../data/geography/relations/cz-prague-old-town.json", { assert: { type: "json" } }),
   "cz-prague-wenceslas-square": () => import("../../data/geography/relations/cz-prague-wenceslas-square.json", { assert: { type: "json" } }),
+  "cz-prerov": () => import("../../data/geography/relations/cz-prerov.json", { assert: { type: "json" } }),
   "cz-prestice": () => import("../../data/geography/relations/cz-prestice.json", { assert: { type: "json" } }),
   "cz-pribram": () => import("../../data/geography/relations/cz-pribram.json", { assert: { type: "json" } }),
   "cz-prostejov": () => import("../../data/geography/relations/cz-prostejov.json", { assert: { type: "json" } }),

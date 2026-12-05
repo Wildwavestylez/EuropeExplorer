@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-prerov",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-bruntal",
+        "name": "Bruntál",
+        "route": "/places/czechia/bruntal",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-olomouc",
+        "name": "Olmütz",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Proßnitz",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Neu Titschein",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Nesselsdorf",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-bruntal",
+        "name": "Freudenthal",
+        "route": "/places/czechia/bruntal",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "cz-opava",
+        "name": "Troppau",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Mährisch Schönberg",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-bruntal",
+        "name": "Bruntál",
+        "route": "/places/czechia/bruntal",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-bruntal",
+        "name": "Bruntál",
+        "route": "/places/czechia/bruntal",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-bruntal",
+        "name": "Bruntál",
+        "route": "/places/czechia/bruntal",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-bruntal",
+        "name": "Bruntál",
+        "route": "/places/czechia/bruntal",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-bruntal",
+        "name": "Bruntál",
+        "route": "/places/czechia/bruntal",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 59
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      }
+    ]
+  }
+}

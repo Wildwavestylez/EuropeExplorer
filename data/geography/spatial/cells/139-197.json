@@ -89,6 +89,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-prerov",
+      "name": "Přerov",
+      "route": "/places/czechia/prerov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.455792,
+        "lon": 17.451161
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Přerov",
+        "de": "Prerau",
+        "en": "Přerov",
+        "es": "Přerov",
+        "fr": "Přerov",
+        "it": "Přerov",
+        "nl": "Přerov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-prostejov",
       "name": "Prostějov",
       "route": "/places/czechia/prostejov",
