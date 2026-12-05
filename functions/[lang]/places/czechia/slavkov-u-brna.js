@@ -3,7 +3,7 @@ const SLUG = '/places/czechia/slavkov-u-brna'
 const CENTER = { lat: '49.1539', lon: '16.8765', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/7/7d/Slavkov.u.Brna-Austerlitz.castle.jpg',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Slavkov.u.Brna-Austerlitz.castle.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Slavkov.u.Brna-Austerlitz.castle.jpg',
   author: 'Julo',
   license: 'Public domain',
