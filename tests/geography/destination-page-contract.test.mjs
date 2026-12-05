@@ -41,6 +41,8 @@ test('Olomouc editorial stories stay within the 700–800 character target in al
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
     const html = await response.text()
+    assert.ok(html.includes('Holy_Trinity_Column-2.jpg'), 'licensed landmark image is present for ' + locale)
+    assert.ok(html.includes('CC BY 4.0'), 'photo license credit is present for ' + locale)
     const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
     assert.ok(match, 'Olomouc story is rendered for ' + locale)
     const story = match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
