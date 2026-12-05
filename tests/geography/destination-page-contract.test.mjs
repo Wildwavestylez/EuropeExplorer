@@ -49,3 +49,18 @@ test('Olomouc editorial stories stay within the 700–800 character target in al
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
   }
 })
+
+test('Přerov editorial stories and landmark photo credit satisfy the localized contract', async () => {
+  const route = await import(new URL('../../functions/[lang]/places/czechia/prerov.js', import.meta.url))
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const response = await route.onRequestGet({ params: { lang: locale } })
+    assert.equal(response.status, 200, 'Přerov page returns HTTP 200 for ' + locale)
+    const html = await response.text()
+    assert.ok(html.includes('P%C5%99erov%2C_Horn%C3%AD_n%C3%A1m%C4%9Bst%C3%AD'), 'Přerov landmark image is present for ' + locale)
+    assert.ok(html.includes('CC BY 3.0'), 'photo license credit is present for ' + locale)
+    const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
+    assert.ok(match, 'Přerov story is rendered for ' + locale)
+    const story = match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+  }
+})
