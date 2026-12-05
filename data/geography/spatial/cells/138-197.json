@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-hodonin",
+      "name": "Hodonín",
+      "route": "/places/czechia/hodonin",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.848319,
+        "lon": 17.128369
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hodonín",
+        "de": "Göding",
+        "en": "Hodonín",
+        "es": "Hodonín",
+        "fr": "Hodonín",
+        "it": "Hodonín",
+        "nl": "Hodonín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-bratislava",
       "name": "Bratislava",
       "route": "/places/slovakia/bratislava",

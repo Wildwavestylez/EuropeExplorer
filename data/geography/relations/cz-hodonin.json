@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-hodonin",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Bitva u Slavkova",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-vyskov",
+        "name": "Vyškov",
+        "route": "/places/czechia/vyskov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 54
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-kyjov",
+        "name": "Gaya",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Schlacht bei Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Ungarisch Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-vyskov",
+        "name": "Wischau",
+        "route": "/places/czechia/vyskov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kremsier",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 54
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Battle of Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-vyskov",
+        "name": "Vyškov",
+        "route": "/places/czechia/vyskov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 54
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Batalla de Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-vyskov",
+        "name": "Vyškov",
+        "route": "/places/czechia/vyskov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 54
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Bataille d’Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-vyskov",
+        "name": "Vyškov",
+        "route": "/places/czechia/vyskov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 54
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Battaglia di Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-vyskov",
+        "name": "Vyškov",
+        "route": "/places/czechia/vyskov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 54
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Slag bij Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 41
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-vyskov",
+        "name": "Vyškov",
+        "route": "/places/czechia/vyskov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 54
+      }
+    ]
+  }
+}
