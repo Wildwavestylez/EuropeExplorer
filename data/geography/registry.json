@@ -1,5 +1,5 @@
 {
-  "registry_version": 92,
+  "registry_version": 93,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -5287,6 +5287,47 @@
         "Boskowitz"
       ],
       "editorial_notes": "Historické město na severu jižní Moravy s mimořádně zachovalou židovskou čtvrtí, synagogou Maior z roku 1639, mikve a rozsáhlým židovským hřbitovem. Nad městem stojí goticko-renesanční hradní zřícenina a v centru empírový zámek spojený s rodem Mensdorff-Pouilly. Reprezentativní bod je u Synagogy Maior a historické židovské čtvrti.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-vyskov",
+      "name": "Vyškov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/vyskov",
+      "source_file": "functions/[lang]/places/czechia/vyskov.js",
+      "coordinates": {
+        "lat": 49.2775,
+        "lon": 16.9989
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vyškov",
+        "de": "Wischau",
+        "en": "Vyškov",
+        "es": "Vyškov",
+        "fr": "Vyškov",
+        "it": "Vyškov",
+        "nl": "Vyškov"
+      },
+      "aliases": [
+        "Wischau"
+      ],
+      "editorial_notes": "Historické biskupské město na řece Hané. První písemná zmínka z roku 1141; více než šest století spojeno s olomouckými biskupy. Zámek přestavěný z gotického hradu, renesanční radnice s věží a prampouchy, kostel Nanebevzetí Panny Marie. Reprezentativní bod je historické centrum u Masarykova náměstí.",
       "created_from": "new_city_landing_page"
     }
   ]
