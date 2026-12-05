@@ -1,7 +1,7 @@
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 
 const SITE = 'https://europe-explorer.org'
-const SLUG = '/places/czechia/olomouc'
+const SLUG = '/places/czechia/prerov'
 const CENTER = { lat: '49.455792', lon: '17.451161', zoom: '16' }
 const PHOTO = {
   src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/P%C5%99erov%2C_Horn%C3%AD_n%C3%A1m%C4%9Bst%C3%AD_a_z%C3%A1mek_%282%29.jpg/960px-P%C5%99erov%2C_Horn%C3%AD_n%C3%A1m%C4%9Bst%C3%AD_a_z%C3%A1mek_%282%29.jpg',
