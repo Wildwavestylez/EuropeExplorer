@@ -104,7 +104,7 @@ jobs:
 
       - name: Verify spatial and source-index shard data
         if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true'
-        run: npm run geography:spatial:check && npm run geography:source-index && npm run geography:source-index:check
+        run: npm run geography:spatial:check && npm run geography:source-index:build && npm run geography:source-index:check
 
       - name: Test spatial-shard migration and incremental updates
         if: steps.plan.outputs.run_spatial == 'true' && steps.plan.outputs.run_full_geography != 'true'
