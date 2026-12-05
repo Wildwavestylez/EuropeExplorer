@@ -1,5 +1,5 @@
 {
-  "registry_version": 80,
+  "registry_version": 81,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -4915,6 +4915,47 @@
         "Wisowitz"
       ],
       "editorial_notes": "Historické město ve Vizovických vrších s barokním zámkem F. A. Grimma, někdejším klášterem Smilheim a více než čtyřsetletou tradicí ovocných destilátů; historické jádro je městskou památkovou zónou od roku 1995. Reprezentativní bod je u zámku.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-luhacovice",
+      "name": "Luhačovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/luhacovice",
+      "source_file": "functions/[lang]/places/czechia/luhacovice.js",
+      "coordinates": {
+        "lat": 49.106225,
+        "lon": 17.761664
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Luhačovice",
+        "de": "Luhačovice",
+        "en": "Luhačovice",
+        "es": "Luhačovice",
+        "fr": "Luhačovice",
+        "it": "Luhačovice",
+        "nl": "Luhačovice"
+      },
+      "aliases": [
+        "Luhatschowitz"
+      ],
+      "editorial_notes": "Významné moravské lázeňské město v údolí Šťávnice s minerálními prameny, kolonádou a mimořádným souborem lidově secesních staveb Dušana Jurkoviče; reprezentativní bod je u Jurkovičova domu.",
       "created_from": "new_city_landing_page"
     }
   ]
