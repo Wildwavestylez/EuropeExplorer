@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-mikulov",
+      "name": "Mikulov",
+      "route": "/places/czechia/mikulov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.80556,
+        "lon": 16.6373
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mikulov",
+        "de": "Nikolsburg",
+        "en": "Mikulov",
+        "es": "Mikulov",
+        "fr": "Mikulov",
+        "it": "Mikulov",
+        "nl": "Mikulov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-znojmo",
       "name": "Znojmo",
       "route": "/places/czechia/znojmo",
