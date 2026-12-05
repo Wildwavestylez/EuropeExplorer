@@ -15,7 +15,7 @@ test('Hradec Králové is registered as an East Bohemia city destination', () =>
   assert.deepEqual(city.supported_languages, locales)
   const east = regions.regions.find(item => item.id === 'cz-east-bohemia')
   assert.ok(east)
-  assert.deepEqual(east.destination_ids, ["cz-ceska-trebova","cz-chrudim","cz-dvur-kralove-nad-labem","cz-hradec-kralove","cz-jaromer","cz-jicin","cz-litomysl","cz-nachod","cz-pardubice","cz-rychnov-nad-kneznou","cz-trutnov","cz-usti-nad-orlici"])
+  assert.deepEqual(east.destination_ids, ["cz-ceska-trebova","cz-chrudim","cz-dvur-kralove-nad-labem","cz-hradec-kralove","cz-jaromer","cz-jicin","cz-litomysl","cz-nachod","cz-pardubice","cz-rychnov-nad-kneznou","cz-svitavy","cz-trutnov","cz-usti-nad-orlici"])
   assert.deepEqual(east.child_region_ids, [])
   assert.equal(regions.regions.some(item => ['cz-kralovehradecky-kraj', 'cz-pardubicky-kraj'].includes(item.id)), false)
 })
