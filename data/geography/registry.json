@@ -1,7 +1,7 @@
 {
-  "registry_version": 98,
+  "registry_version": 99,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-05T21:55:51.529Z",
+  "updated_at": "2026-12-05",
   "supported_languages": [
     "cs",
     "de",
@@ -5415,6 +5415,50 @@
       ],
       "editorial_notes": "Historické město na jižní Moravě s barokním zámkem rodu Kouniců, zámeckým parkem, Palackého náměstím, radnicí, kostelem Vzkříšení Páně a synagogou. Samostatná landing page je zaměřena na město a zámecký areál; Bitva u Slavkova / bojiště není součástí této destinace a má mít vlastní stránku.",
       "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-bitva-u-slavkova",
+      "name": "Bitva u Slavkova",
+      "country_code": "CZ",
+      "type": "historic_area",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/bitva-u-slavkova",
+      "source_file": "functions/[lang]/places/czechia/bitva-u-slavkova.js",
+      "coordinates": {
+        "lat": 49.12827,
+        "lon": 16.76233
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bitva u Slavkova",
+        "de": "Schlacht bei Austerlitz",
+        "en": "Battle of Austerlitz",
+        "es": "Batalla de Austerlitz",
+        "fr": "Bataille d’Austerlitz",
+        "it": "Battaglia di Austerlitz",
+        "nl": "Slag bij Austerlitz"
+      },
+      "aliases": [
+        "Bitva tří císařů",
+        "Austerlitz",
+        "Battle of the Three Emperors",
+        "Schlacht der drei Kaiser",
+        "Slavkovské bojiště"
+      ],
+      "editorial_notes": "Samostatná historická destinace pro krajinu bojiště z 2. prosince 1805. Reprezentativní bod je u Mohyly míru na Prateckém kopci; mapový výřez pokrývá širší bojiště, nikoli centrum města Slavkov u Brna. Městská stránka cz-slavkov-u-brna zůstává samostatná."
     }
   ]
 }
