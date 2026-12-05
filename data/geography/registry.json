@@ -1,5 +1,5 @@
 {
-  "registry_version": 85,
+  "registry_version": 86,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -954,6 +954,47 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "cz-holesov",
+      "name": "Holešov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/holesov",
+      "source_file": "functions/[lang]/places/czechia/holesov.js",
+      "coordinates": {
+        "lat": 49.33331,
+        "lon": 17.57832
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Holešov",
+        "de": "Holleschau",
+        "en": "Holešov",
+        "es": "Holešov",
+        "fr": "Holešov",
+        "it": "Holešov",
+        "nl": "Holešov"
+      },
+      "aliases": [
+        "Holleschau"
+      ],
+      "editorial_notes": "Historické město na rozhraní Hané a Valašska; první písemná zmínka pochází z roku 1141, městský charakter získalo na přelomu 13. a 14. století. Za třicetileté války bylo těžce poničeno, zejména roku 1643. Po roce 1650 rod Rottalů vybudoval raně barokní zámek a zahradu s vodními kanály ve tvaru Neptunova trojzubce, růžovou zahradou a historickou hvězdárnou. Šachova synagoga s renesančním jádrem z roku 1560 je považována za jedinou dochovanou synagogu polského typu v původní podobě; nedaleký židovský hřbitov uchovává tumbu rabína Šacha a více než tisíc náhrobků. Dalšími dominantami jsou kostel Nanebevzetí Panny Marie s Černou kaplí a barokní kostel sv. Anny. Reprezentativní bod: náměstí Dr. E. Beneše v historickém centru.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
       "id": "cz-hradec-kralove",
       "name": "Hradec Králové",
       "country_code": "CZ",
@@ -1079,6 +1120,48 @@
         "Humpolec"
       ],
       "editorial_notes": "Historické město na staré zemské cestě mezi Čechami a Moravou. Reprezentativní bod je na Horním náměstí. První písemné zmínky pocházejí z 12. století; stříbrné doly ve 13. století vystřídalo soukenictví, které městu vyneslo přezdívku Český Manchester. Pivovar založený roku 1597 navazuje dnes Rodinný pivovar Bernard. Významné cíle: gotický kostel sv. Mikuláše s vyhlídkovou věží, čtvrť Zichpil s židovským dědictvím a tolerančním kostelem z roku 1785, Medova vila od Josefa Gočára, galerie 8smička a zřícenina hradu Orlík s rozhlednou. Město je známé také filmovou hláškou o Hliníkovi."
+    },
+    {
+      "id": "cz-ivancice",
+      "name": "Ivančice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/ivancice",
+      "source_file": "functions/[lang]/places/czechia/ivancice.js",
+      "coordinates": {
+        "lat": 49.1014447,
+        "lon": 16.3775183
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ivančice",
+        "de": "Ivančice",
+        "en": "Ivančice",
+        "es": "Ivančice",
+        "fr": "Ivančice",
+        "it": "Ivančice",
+        "nl": "Ivančice"
+      },
+      "aliases": [
+        "Ivancice",
+        "Eibenschütz"
+      ],
+      "editorial_notes": "Jedno z nejstarších měst Moravy na soutoku Jihlavy, Oslavy a Rokytné. Ve 13. století získalo královská privilegia a v 16. století se stalo významným centrem Jednoty bratrské, kde působil Jan Blahoslav a tiskl se zde Nový zákon. Rodiště Alfonse Muchy a Vladimíra Menšíka; historické jádro, románský kostel v Řeznovicích, židovský hřbitov a tradice chřestu. Každoročně se zde konají Slavnosti chřestu a vína.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-jablonec-nad-nisou",
@@ -1691,6 +1774,48 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-kromeriz",
+      "name": "Kroměříž",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kromeriz",
+      "source_file": "functions/[lang]/places/czechia/kromeriz.js",
+      "coordinates": {
+        "lat": 49.2994,
+        "lon": 17.3932
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kroměříž",
+        "de": "Kremsier",
+        "en": "Kroměříž",
+        "es": "Kroměříž",
+        "fr": "Kroměříž",
+        "it": "Kroměříž",
+        "nl": "Kroměříž"
+      },
+      "aliases": [
+        "Kremsier",
+        "Kromeriz"
+      ],
+      "editorial_notes": "Historické město u řeky Moravy s Arcibiskupským zámkem a souborem Květné a Podzámecké zahrady zapsaným na seznamu UNESCO roku 1998. Květná zahrada vznikla v letech 1665–1675; 244 metrů dlouhá kolonáda a centrální rotunda patří k jejím charakteristickým prvkům. V roce 1848 se ve městě konal ústavodárný říšský sněm. Reprezentativní bod destinace leží v historickém centru u Arcibiskupského zámku.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-kutna-hora",
       "name": "Kutná Hora",
       "country_code": "CZ",
@@ -1982,6 +2107,47 @@
       ],
       "editorial_notes": "Královské město na Ohři s pozdně gotickým chrámem sv. Mikuláše spojovaným s Benediktem Rejtem, Žateckou branou a dochovanými úseky městského opevnění; první písemná zmínka 1115, královské město ve 13. století.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-luhacovice",
+      "name": "Luhačovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/luhacovice",
+      "source_file": "functions/[lang]/places/czechia/luhacovice.js",
+      "coordinates": {
+        "lat": 49.106225,
+        "lon": 17.761664
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Luhačovice",
+        "de": "Luhačovice",
+        "en": "Luhačovice",
+        "es": "Luhačovice",
+        "fr": "Luhačovice",
+        "it": "Luhačovice",
+        "nl": "Luhačovice"
+      },
+      "aliases": [
+        "Luhatschowitz"
+      ],
+      "editorial_notes": "Významné moravské lázeňské město v údolí Šťávnice s minerálními prameny, kolonádou a mimořádným souborem lidově secesních staveb Dušana Jurkoviče; účinky místních vod popsal Jan Hertod z Todtenfeldu už roku 1669; reprezentativní bod je u Jurkovičova domu.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-marianske-lazne",
@@ -3164,6 +3330,48 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-rosice",
+      "name": "Rosice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/rosice",
+      "source_file": "functions/[lang]/places/czechia/rosice.js",
+      "coordinates": {
+        "lat": 49.182445,
+        "lon": 16.386256
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rosice",
+        "de": "Rosice",
+        "en": "Rosice",
+        "es": "Rosice",
+        "fr": "Rosice",
+        "it": "Rosice",
+        "nl": "Rosice"
+      },
+      "aliases": [
+        "Rosice u Brna",
+        "Rossitz"
+      ],
+      "editorial_notes": "Historické město nad údolím Bobravy s gotickými kořeny a renesančním zámkem Žerotínů. Jan starší ze Žerotína získal panství roku 1562; roku 1607 zámek hostil důležitá jednání o moravsko-rakousko-uherské konfederaci. Charakteristické jsou arkádové nádvoří, renesanční a barokní štukové stropy a kryt civilní obrany pod zámeckou zahradou. Historické jádro města se soustředí kolem zámku a zámecké zahrady.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-roznov-pod-radhostem",
       "name": "Rožnov pod Radhoštěm",
       "country_code": "CZ",
@@ -3687,6 +3895,48 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-tisnov",
+      "name": "Tišnov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/tisnov",
+      "source_file": "functions/[lang]/places/czechia/tisnov.js",
+      "coordinates": {
+        "lat": 49.34872,
+        "lon": 16.42438
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tišnov",
+        "de": "Tišnov",
+        "en": "Tišnov",
+        "es": "Tišnov",
+        "fr": "Tišnov",
+        "it": "Tišnov",
+        "nl": "Tišnov"
+      },
+      "aliases": [
+        "Tisnov",
+        "Tischnowitz"
+      ],
+      "editorial_notes": "Historické město na jihovýchodním okraji Českomoravské vrchoviny, jehož dějiny jsou úzce spojené s cisterciáckým klášterem Porta coeli v sousedním Předklášteří. Reprezentativní bod je na náměstí Míru u historické radnice; výraznými prvky okolní krajiny jsou přírodní památka Květnice a rozhledna Klucanina.",
+      "created_from": "new_destination_page"
+    },
+    {
       "id": "cz-trebic",
       "name": "Třebíč",
       "country_code": "CZ",
@@ -3885,6 +4135,88 @@
         "Turnov"
       ],
       "editorial_notes": "Historické město na Jizeře a přirozená brána do Českého ráje; světové centrum broušení drahokamů a výroby šperků s českými granáty, kamenářské bratrstvo (1715), odborná šperkařská škola (1884), Muzeum Českého ráje (1886), synagoga a Dlaskův statek v Dolánkách."
+    },
+    {
+      "id": "cz-uherske-hradiste",
+      "name": "Uherské Hradiště",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/uherske-hradiste",
+      "source_file": "functions/[lang]/places/czechia/uherske-hradiste.js",
+      "coordinates": {
+        "lat": 49.06975,
+        "lon": 17.45969
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Uherské Hradiště",
+        "de": "Uherské Hradiště",
+        "en": "Uherské Hradiště",
+        "es": "Uherské Hradiště",
+        "fr": "Uherské Hradiště",
+        "it": "Uherské Hradiště",
+        "nl": "Uherské Hradiště"
+      },
+      "aliases": [
+        "Ungarisch Hradisch"
+      ],
+      "editorial_notes": "Královské město založené Přemyslem Otakarem II. roku 1257 na ostrově v řece Moravě; území dnešního města a okolí patřilo k centrům Velké Moravy. V městské části Sady leží Výšina svatého Metoděje s pozůstatky církevního areálu a kostela z 9. století. Město bylo během své historie dobyto pouze jednou, pruskými vojsky roku 1742. Historické jádro tvoří dvě starobylá náměstí, barokní kostel sv. Františka Xaverského a stará radnice s nakloněnou věží; městská památková zóna byla vyhlášena roku 1990. Uherské Hradiště je kulturním centrem Slovácka s folklorními, hudebními a vinařskými tradicemi. Reprezentativní bod je u historického centra.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-uhersky-brod",
+      "name": "Uherský Brod",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/uhersky-brod",
+      "source_file": "functions/[lang]/places/czechia/uhersky-brod.js",
+      "coordinates": {
+        "lat": 49.024923,
+        "lon": 17.647382
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Uherský Brod",
+        "de": "Ungarisch Brod",
+        "en": "Uherský Brod",
+        "es": "Uherský Brod",
+        "fr": "Uherský Brod",
+        "it": "Uherský Brod",
+        "nl": "Uherský Brod"
+      },
+      "aliases": [
+        "Ungarisch Brod"
+      ],
+      "editorial_notes": "Jedno z nejstarších sídel jihovýchodní Moravy, původně osada u brodu přes Olšavu; první písemná zmínka 1131, královským městem od 29. října 1272. Historická radnice na Masarykově náměstí má figurku Černého Janka a hodinový stroj z roku 1723. Město je spojeno s Janem Amosem Komenským a jeho muzeem; historické jádro s kostely, dominikánským klášterem, zámkem a zbytky opevnění je městskou památkovou zónou od roku 1990. Reprezentativní bod je u Masarykova náměstí.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-unicov",
@@ -4086,6 +4418,47 @@
       ],
       "editorial_notes": "Pohraniční město v údolí Mandavy; textilní průmysl, liturgická premiéra Beethovenovy Missy solemnis v kostele sv. Petra a Pavla roku 1830, starokatolické biskupství od roku 1872 a výletní restaurace s rozhlednou Hrádek z roku 1904. Reprezentativní bod je u kostela sv. Petra a Pavla na náměstí E. Beneše.",
       "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-vizovice",
+      "name": "Vizovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/vizovice",
+      "source_file": "functions/[lang]/places/czechia/vizovice.js",
+      "coordinates": {
+        "lat": 49.2199086,
+        "lon": 17.8506533
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vizovice",
+        "de": "Wisowitz",
+        "en": "Vizovice",
+        "es": "Vizovice",
+        "fr": "Vizovice",
+        "it": "Vizovice",
+        "nl": "Vizovice"
+      },
+      "aliases": [
+        "Wisowitz"
+      ],
+      "editorial_notes": "Historické město ve Vizovických vrších s barokním zámkem F. A. Grimma, někdejším klášterem Smilheim a více než čtyřsetletou tradicí ovocných destilátů; historické jádro je městskou památkovou zónou od roku 1995. Reprezentativní bod je u zámku.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-vrchlabi",
@@ -4337,6 +4710,48 @@
         "Grüneberg"
       ],
       "editorial_notes": "Samostatná kulturní a poutní památka UNESCO, nikoli součást stránky města Žďár nad Sázavou. Reprezentativní bod je u poutního kostela sv. Jana Nepomuckého na kopci Zelená hora (49.5802, 15.942058). Kostel postavil Jan Blažej Santini-Aichel v letech 1719–1727 z iniciativy opata Václava Vejmluvy. Pěticípý půdorys, kruhový ambit s pěti branami a pěti kaplemi odkazují k symbolice pěti hvězd sv. Jana Nepomuckého. Zapsán na Seznam světového dědictví UNESCO roku 1994; areál si zachovává duchovní funkci a je přístupný s průvodcem. Fotografie Karel od Žďáru, CC BY-SA 4.0."
+    },
+    {
+      "id": "cz-zlin",
+      "name": "Zlín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zlin",
+      "source_file": "functions/[lang]/places/czechia/zlin.js",
+      "coordinates": {
+        "lat": 49.222775,
+        "lon": 17.659306
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zlín",
+        "de": "Zlin",
+        "en": "Zlín",
+        "es": "Zlín",
+        "fr": "Zlín",
+        "it": "Zlín",
+        "nl": "Zlín"
+      },
+      "aliases": [
+        "Zlin",
+        "Gottwaldov"
+      ],
+      "editorial_notes": "Město s první písemnou zmínkou z roku 1322, jehož moderní podobu zásadně utvářel obuvnický podnik sourozenců Baťových založený 21. září 1894. Tomáš Baťa se stal starostou roku 1923 a podpořil rozvoj funkcionalistického průmyslového a zahradního města. Dominantou baťovského areálu je správní budova č. 21, navržená Vladimírem Karfíkem a dokončená v letech 1937–1938; její výška činí 77,5 metru. Reprezentativní bod destinace leží u Baťova mrakodrapu. V letech 1949–1990 nesl Zlín název Gottwaldov.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-znojmo",
@@ -4750,379 +5165,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-holesov",
-      "name": "Holešov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/holesov",
-      "source_file": "functions/[lang]/places/czechia/holesov.js",
-      "coordinates": {
-        "lat": 49.33331,
-        "lon": 17.57832
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Holešov",
-        "de": "Holleschau",
-        "en": "Holešov",
-        "es": "Holešov",
-        "fr": "Holešov",
-        "it": "Holešov",
-        "nl": "Holešov"
-      },
-      "aliases": [
-        "Holleschau"
-      ],
-      "editorial_notes": "Historické město na rozhraní Hané a Valašska; první písemná zmínka pochází z roku 1141, městský charakter získalo na přelomu 13. a 14. století. Za třicetileté války bylo těžce poničeno, zejména roku 1643. Po roce 1650 rod Rottalů vybudoval raně barokní zámek a zahradu s vodními kanály ve tvaru Neptunova trojzubce, růžovou zahradou a historickou hvězdárnou. Šachova synagoga s renesančním jádrem z roku 1560 je považována za jedinou dochovanou synagogu polského typu v původní podobě; nedaleký židovský hřbitov uchovává tumbu rabína Šacha a více než tisíc náhrobků. Dalšími dominantami jsou kostel Nanebevzetí Panny Marie s Černou kaplí a barokní kostel sv. Anny. Reprezentativní bod: náměstí Dr. E. Beneše v historickém centru.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-kromeriz",
-      "name": "Kroměříž",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/kromeriz",
-      "source_file": "functions/[lang]/places/czechia/kromeriz.js",
-      "coordinates": {
-        "lat": 49.2994,
-        "lon": 17.3932
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kroměříž",
-        "de": "Kremsier",
-        "en": "Kroměříž",
-        "es": "Kroměříž",
-        "fr": "Kroměříž",
-        "it": "Kroměříž",
-        "nl": "Kroměříž"
-      },
-      "aliases": [
-        "Kremsier",
-        "Kromeriz"
-      ],
-      "editorial_notes": "Historické město u řeky Moravy s Arcibiskupským zámkem a souborem Květné a Podzámecké zahrady zapsaným na seznamu UNESCO roku 1998. Květná zahrada vznikla v letech 1665–1675; 244 metrů dlouhá kolonáda a centrální rotunda patří k jejím charakteristickým prvkům. V roce 1848 se ve městě konal ústavodárný říšský sněm. Reprezentativní bod destinace leží v historickém centru u Arcibiskupského zámku.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-zlin",
-      "name": "Zlín",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/zlin",
-      "source_file": "functions/[lang]/places/czechia/zlin.js",
-      "coordinates": {
-        "lat": 49.222775,
-        "lon": 17.659306
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Zlín",
-        "de": "Zlin",
-        "en": "Zlín",
-        "es": "Zlín",
-        "fr": "Zlín",
-        "it": "Zlín",
-        "nl": "Zlín"
-      },
-      "aliases": [
-        "Zlin",
-        "Gottwaldov"
-      ],
-      "editorial_notes": "Město s první písemnou zmínkou z roku 1322, jehož moderní podobu zásadně utvářel obuvnický podnik sourozenců Baťových založený 21. září 1894. Tomáš Baťa se stal starostou roku 1923 a podpořil rozvoj funkcionalistického průmyslového a zahradního města. Dominantou baťovského areálu je správní budova č. 21, navržená Vladimírem Karfíkem a dokončená v letech 1937–1938; její výška činí 77,5 metru. Reprezentativní bod destinace leží u Baťova mrakodrapu. V letech 1949–1990 nesl Zlín název Gottwaldov.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-vizovice",
-      "name": "Vizovice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/vizovice",
-      "source_file": "functions/[lang]/places/czechia/vizovice.js",
-      "coordinates": {
-        "lat": 49.2199086,
-        "lon": 17.8506533
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Vizovice",
-        "de": "Wisowitz",
-        "en": "Vizovice",
-        "es": "Vizovice",
-        "fr": "Vizovice",
-        "it": "Vizovice",
-        "nl": "Vizovice"
-      },
-      "aliases": [
-        "Wisowitz"
-      ],
-      "editorial_notes": "Historické město ve Vizovických vrších s barokním zámkem F. A. Grimma, někdejším klášterem Smilheim a více než čtyřsetletou tradicí ovocných destilátů; historické jádro je městskou památkovou zónou od roku 1995. Reprezentativní bod je u zámku.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-luhacovice",
-      "name": "Luhačovice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/luhacovice",
-      "source_file": "functions/[lang]/places/czechia/luhacovice.js",
-      "coordinates": {
-        "lat": 49.106225,
-        "lon": 17.761664
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Luhačovice",
-        "de": "Luhačovice",
-        "en": "Luhačovice",
-        "es": "Luhačovice",
-        "fr": "Luhačovice",
-        "it": "Luhačovice",
-        "nl": "Luhačovice"
-      },
-      "aliases": [
-        "Luhatschowitz"
-      ],
-      "editorial_notes": "Významné moravské lázeňské město v údolí Šťávnice s minerálními prameny, kolonádou a mimořádným souborem lidově secesních staveb Dušana Jurkoviče; účinky místních vod popsal Jan Hertod z Todtenfeldu už roku 1669; reprezentativní bod je u Jurkovičova domu.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-uherske-hradiste",
-      "name": "Uherské Hradiště",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/uherske-hradiste",
-      "source_file": "functions/[lang]/places/czechia/uherske-hradiste.js",
-      "coordinates": {
-        "lat": 49.06975,
-        "lon": 17.45969
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Uherské Hradiště",
-        "de": "Uherské Hradiště",
-        "en": "Uherské Hradiště",
-        "es": "Uherské Hradiště",
-        "fr": "Uherské Hradiště",
-        "it": "Uherské Hradiště",
-        "nl": "Uherské Hradiště"
-      },
-      "aliases": [
-        "Ungarisch Hradisch"
-      ],
-      "editorial_notes": "Královské město založené Přemyslem Otakarem II. roku 1257 na ostrově v řece Moravě; území dnešního města a okolí patřilo k centrům Velké Moravy. V městské části Sady leží Výšina svatého Metoděje s pozůstatky církevního areálu a kostela z 9. století. Město bylo během své historie dobyto pouze jednou, pruskými vojsky roku 1742. Historické jádro tvoří dvě starobylá náměstí, barokní kostel sv. Františka Xaverského a stará radnice s nakloněnou věží; městská památková zóna byla vyhlášena roku 1990. Uherské Hradiště je kulturním centrem Slovácka s folklorními, hudebními a vinařskými tradicemi. Reprezentativní bod je u historického centra.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-uhersky-brod",
-      "name": "Uherský Brod",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/uhersky-brod",
-      "source_file": "functions/[lang]/places/czechia/uhersky-brod.js",
-      "coordinates": {
-        "lat": 49.024923,
-        "lon": 17.647382
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Uherský Brod",
-        "de": "Ungarisch Brod",
-        "en": "Uherský Brod",
-        "es": "Uherský Brod",
-        "fr": "Uherský Brod",
-        "it": "Uherský Brod",
-        "nl": "Uherský Brod"
-      },
-      "aliases": [
-        "Ungarisch Brod"
-      ],
-      "editorial_notes": "Jedno z nejstarších sídel jihovýchodní Moravy, původně osada u brodu přes Olšavu; první písemná zmínka 1131, královským městem od 29. října 1272. Historická radnice na Masarykově náměstí má figurku Černého Janka a hodinový stroj z roku 1723. Město je spojeno s Janem Amosem Komenským a jeho muzeem; historické jádro s kostely, dominikánským klášterem, zámkem a zbytky opevnění je městskou památkovou zónou od roku 1990. Reprezentativní bod je u Masarykova náměstí.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-rosice",
-      "name": "Rosice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/rosice",
-      "source_file": "functions/[lang]/places/czechia/rosice.js",
-      "coordinates": {
-        "lat": 49.182445,
-        "lon": 16.386256
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rosice",
-        "de": "Rosice",
-        "en": "Rosice",
-        "es": "Rosice",
-        "fr": "Rosice",
-        "it": "Rosice",
-        "nl": "Rosice"
-      },
-      "aliases": [
-        "Rosice u Brna",
-        "Rossitz"
-      ],
-      "editorial_notes": "Historické město nad údolím Bobravy s gotickými kořeny a renesančním zámkem Žerotínů. Jan starší ze Žerotína získal panství roku 1562; roku 1607 zámek hostil důležitá jednání o moravsko-rakousko-uherské konfederaci. Charakteristické jsou arkádové nádvoří, renesanční a barokní štukové stropy a kryt civilní obrany pod zámeckou zahradou. Historické jádro města se soustředí kolem zámku a zámecké zahrady.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-ivancice",
-      "name": "Ivančice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/ivancice",
-      "source_file": "functions/[lang]/places/czechia/ivancice.js",
-      "coordinates": {
-        "lat": 49.1014447,
-        "lon": 16.3775183
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ivančice",
-        "de": "Ivančice",
-        "en": "Ivančice",
-        "es": "Ivančice",
-        "fr": "Ivančice",
-        "it": "Ivančice",
-        "nl": "Ivančice"
-      },
-      "aliases": [
-        "Ivancice",
-        "Eibenschütz"
-      ],
-      "editorial_notes": "Jedno z nejstarších měst Moravy na soutoku Jihlavy, Oslavy a Rokytné. Ve 13. století získalo královská privilegia a v 16. století se stalo významným centrem Jednoty bratrské, kde působil Jan Blahoslav a tiskl se zde Nový zákon. Rodiště Alfonse Muchy a Vladimíra Menšíka; historické jádro, románský kostel v Řeznovicích, židovský hřbitov a tradice chřestu. Každoročně se zde konají Slavnosti chřestu a vína.",
-      "created_from": "new_city_landing_page"
     }
   ]
 }
