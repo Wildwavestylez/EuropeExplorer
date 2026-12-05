@@ -1,5 +1,5 @@
 {
-  "registry_version": 86,
+  "registry_version": 87,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -5165,6 +5165,47 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-svitavy",
+      "name": "Svitavy",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/svitavy",
+      "source_file": "functions/[lang]/places/czechia/svitavy.js",
+      "coordinates": {
+        "lat": 49.7546583,
+        "lon": 16.4725583
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Svitavy",
+        "de": "Zwittau",
+        "en": "Svitavy",
+        "es": "Svitavy",
+        "fr": "Svitavy",
+        "it": "Svitavy",
+        "nl": "Svitavy"
+      },
+      "aliases": [
+        "Zwittau"
+      ],
+      "editorial_notes": "Historické město na česko-moravském pomezí s dlouhým náměstím Míru a podloubím, významnou textilní minulostí a novorenesanční Ottendorferovou knihovnou otevřenou roku 1892. Valentin Oswald Ottendorfer (1826–1900), rodák ze Svitav, se stal významným vydavatelem v New Yorku a podporoval školství, zdravotnictví a sociální instituce ve svém rodišti. V budově knihovny sídlí Muzeum esperanta, otevřené roku 2008. Reprezentativní bod je Ottendorferova knihovna.",
+      "created_from": "restored_city_landing_page"
     }
   ]
 }
