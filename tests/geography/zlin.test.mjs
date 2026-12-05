@@ -25,7 +25,7 @@ test('Zlín renders a complete localized destination page in all seven locales',
     assert.ok(html.includes('CC BY 4.0'), locale + ': image license')
     assert.ok(html.includes('Baťův mrakodrap') || html.includes('Baťa-Wolkenkratzer') || html.includes('Baťa skyscraper') || html.includes('rascacielos Baťa') || html.includes('gratte-ciel Baťa') || html.includes('grattacielo Baťa') || html.includes('Baťa-wolkenkrabber'), locale + ': localized landmark story')
     assert.ok(!html.includes('PSČ'), locale + ': no internal postal data')
-    const story = html.match(/<section class="story"[^>]*>[\\s\\S]*?<p>([\\s\\S]*?)<\\/p>/)
+    const story = html.match(/<section class="story"[^>]*>[\s\S]*?<p>([\s\S]*?)<\/p>/)
     assert.ok(story, locale + ': editorial story')
     assert.ok(story[1].length >= 700 && story[1].length <= 800, locale + ': story length')
   }
