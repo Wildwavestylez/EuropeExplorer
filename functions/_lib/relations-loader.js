@@ -49,6 +49,7 @@ const loaders = {
   "cz-krnov": () => import("../../data/geography/relations/cz-krnov.json", { assert: { type: "json" } }),
   "cz-kromeriz": () => import("../../data/geography/relations/cz-kromeriz.json", { assert: { type: "json" } }),
   "cz-kutna-hora": () => import("../../data/geography/relations/cz-kutna-hora.json", { assert: { type: "json" } }),
+  "cz-kyjov": () => import("../../data/geography/relations/cz-kyjov.json", { assert: { type: "json" } }),
   "cz-liberec": () => import("../../data/geography/relations/cz-liberec.json", { assert: { type: "json" } }),
   "cz-lipensko": () => import("../../data/geography/relations/cz-lipensko.json", { assert: { type: "json" } }),
   "cz-litomerice": () => import("../../data/geography/relations/cz-litomerice.json", { assert: { type: "json" } }),
