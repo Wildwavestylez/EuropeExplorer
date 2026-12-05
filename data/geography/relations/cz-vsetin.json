@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-vsetin",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Wallachisch Meseritsch",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Neu Titschein",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Nesselsdorf",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Mährisch Weißkirchen",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Prerau",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Friedeck-Mistek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 58
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 58
+      }
+    ]
+  }
+}

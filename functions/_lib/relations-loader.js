@@ -101,6 +101,7 @@ const loaders = {
   "cz-valasske-mezirici": () => import("../../data/geography/relations/cz-valasske-mezirici.json", { assert: { type: "json" } }),
   "cz-varnsdorf": () => import("../../data/geography/relations/cz-varnsdorf.json", { assert: { type: "json" } }),
   "cz-vrchlabi": () => import("../../data/geography/relations/cz-vrchlabi.json", { assert: { type: "json" } }),
+  "cz-vsetin": () => import("../../data/geography/relations/cz-vsetin.json", { assert: { type: "json" } }),
   "cz-zabreh": () => import("../../data/geography/relations/cz-zabreh.json", { assert: { type: "json" } }),
   "cz-zatec": () => import("../../data/geography/relations/cz-zatec.json", { assert: { type: "json" } }),
   "cz-zdar-nad-sazavou": () => import("../../data/geography/relations/cz-zdar-nad-sazavou.json", { assert: { type: "json" } }),
