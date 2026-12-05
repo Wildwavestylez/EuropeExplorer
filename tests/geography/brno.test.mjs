@@ -13,6 +13,7 @@ test('Brno satisfies the current destination-page contract in all seven locales'
       file: 'brno.js',
       slug: '/places/czechia/brno',
       name: 'Brno',
+      locale,
       lat: '49.1947',
       lon: '16.6059'
     })
