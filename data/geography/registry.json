@@ -1,5 +1,5 @@
 {
-  "registry_version": 75,
+  "registry_version": 76,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -3162,6 +3162,48 @@
       ],
       "editorial_notes": "Historické královské město v okrese Rokycany. Reprezentativní bod je na náměstí Josefa Urbana u kostela Panny Marie Sněžné a Mariánského sloupu; městskou památkovou zónu doplňuje radnice s monumentálním obrazem Jana Rokycany od Alfonse Muchy.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-roznov-pod-radhostem",
+      "name": "Rožnov pod Radhoštěm",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/roznov-pod-radhostem",
+      "source_file": "functions/[lang]/places/czechia/roznov-pod-radhostem.js",
+      "coordinates": {
+        "lat": 49.45811369127332,
+        "lon": 18.142359272300606
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rožnov pod Radhoštěm",
+        "de": "Rožnov pod Radhoštěm",
+        "en": "Rožnov pod Radhoštěm",
+        "es": "Rožnov pod Radhoštěm",
+        "fr": "Rožnov pod Radhoštěm",
+        "it": "Rožnov pod Radhoštěm",
+        "nl": "Rožnov pod Radhoštěm"
+      },
+      "aliases": [
+        "Rožnov",
+        "Rosenau unter dem Radhoscht"
+      ],
+      "editorial_notes": "Historické město na Rožnovské Bečvě pod Radhoštěm; první pravděpodobná písemná zmínka pochází z roku 1267. V 17. století zde fungovala papírna (1687) a pivovar (1712), od konce 18. století se rozvíjela tradice klimatických lázní. Valašské muzeum v přírodě vzniklo roku 1925, kdy byly při slavnostech Valašský rok přeneseny dva dřevěné domy z náměstí do městského parku; dnes zahrnuje Dřevěné městečko, Valašskou dědinu a Mlýnskou dolinu. Nad muzeem stojí 31 metrů vysoká Jurkovičova rozhledna, dokončená roku 2012 podle návrhu z roku 1896. Reprezentativní bod: Masarykovo náměstí v historickém centru.",
+      "created_from": "new_destination_landing_page"
     },
     {
       "id": "cz-rumburk",
