@@ -633,7 +633,9 @@
       "indexing_status": "unknown",
       "route": "/places/czechia/central-moravia",
       "source_file": "functions/[lang]/places/czechia/central-moravia.js",
-      "destination_ids": [],
+      "destination_ids": [
+        "cz-prostejov"
+      ],
       "child_region_ids": [],
       "supported_languages": [
         "cs",
