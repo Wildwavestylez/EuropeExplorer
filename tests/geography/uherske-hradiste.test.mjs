@@ -28,7 +28,8 @@ test('Uherské Hradiště renders a complete localized destination page in all s
     assert.ok(!html.includes('PSČ'), locale + ': no internal postal data')
     const story = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
     assert.ok(story, locale + ': editorial story')
-    assert.ok(story[1].length >= 700 && story[1].length <= 800, locale + ': story length')
+    const storyText = story[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    assert.ok(storyText.length >= 700 && storyText.length <= 800, locale + ': story length ' + storyText.length)
   }
 })
 
