@@ -20,6 +20,11 @@ const COUNTRY = {
   "it": "Cechia",
   "nl": "Tsjechië"
 }
+const REGION = {
+  cs: 'Střední Morava', de: 'Mittelmähren', en: 'Central Moravia',
+  es: 'Moravia Central', fr: 'Moravie centrale',
+  it: 'Moravia centrale', nl: 'Centraal-Moravië'
+}
 const LANGS = {
   "cs": {
     "locale": "cs_CZ",
@@ -141,6 +146,8 @@ function breadcrumbHtml(lang) {
   return '<nav class="eyebrow breadcrumb" aria-label="Breadcrumb">' +
     '<a href="/' + lang + '/places/czechia">' + escapeHtml(COUNTRY[lang]) + '</a>' +
     '<span aria-hidden="true">›</span>' +
+    '<a href="/' + lang + '/places/czechia/central-moravia">' + escapeHtml(REGION[lang]) + '</a>' +
+    '<span aria-hidden="true">›</span>' +
     '<span aria-current="page">Uherský Brod</span></nav>'
 }
 
@@ -169,7 +176,8 @@ export async function onRequestGet({ params }) {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: COUNTRY[lang], item: SITE + '/' + lang + '/places/czechia' },
-        { '@type': 'ListItem', position: 2, name: 'Uherský Brod', item: canonical }
+        { '@type': 'ListItem', position: 2, name: REGION[lang], item: SITE + '/' + lang + '/places/czechia/central-moravia' },
+        { '@type': 'ListItem', position: 3, name: 'Uherský Brod', item: canonical }
       ]
     }
   ]
