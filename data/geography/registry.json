@@ -1,5 +1,5 @@
 {
-  "registry_version": 77,
+  "registry_version": 78,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -4791,6 +4791,48 @@
       ],
       "editorial_notes": "Historické město na rozhraní Hané a Valašska; první písemná zmínka pochází z roku 1141, městský charakter získalo na přelomu 13. a 14. století. Za třicetileté války bylo těžce poničeno, zejména roku 1643. Po roce 1650 rod Rottalů vybudoval raně barokní zámek a zahradu s vodními kanály ve tvaru Neptunova trojzubce, růžovou zahradou a historickou hvězdárnou. Šachova synagoga s renesančním jádrem z roku 1560 je považována za jedinou dochovanou synagogu polského typu v původní podobě; nedaleký židovský hřbitov uchovává tumbu rabína Šacha a více než tisíc náhrobků. Dalšími dominantami jsou kostel Nanebevzetí Panny Marie s Černou kaplí a barokní kostel sv. Anny. Reprezentativní bod: náměstí Dr. E. Beneše v historickém centru.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-kromeriz",
+      "name": "Kroměříž",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kromeriz",
+      "source_file": "functions/[lang]/places/czechia/kromeriz.js",
+      "coordinates": {
+        "lat": 49.2994,
+        "lon": 17.3932
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kroměříž",
+        "de": "Kremsier",
+        "en": "Kroměříž",
+        "es": "Kroměříž",
+        "fr": "Kroměříž",
+        "it": "Kroměříž",
+        "nl": "Kroměříž"
+      },
+      "aliases": [
+        "Kremsier",
+        "Kromeriz"
+      ],
+      "editorial_notes": "Historické město u řeky Moravy s Arcibiskupským zámkem a souborem Květné a Podzámecké zahrady zapsaným na seznamu UNESCO roku 1998. Květná zahrada vznikla v letech 1665–1675; 244 metrů dlouhá kolonáda a centrální rotunda patří k jejím charakteristickým prvkům. V roce 1848 se ve městě konal ústavodárný říšský sněm.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
