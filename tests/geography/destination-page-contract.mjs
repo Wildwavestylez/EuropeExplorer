@@ -97,6 +97,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'uherske-hradiste.js', slug: '/places/czechia/uherske-hradiste', name: 'Uherské Hradiště', lat: '49.06975', lon: '17.45969', mapLat: '49.068600', mapLon: '17.460200' },
   { file: 'uhersky-brod.js', slug: '/places/czechia/uhersky-brod', name: 'Uherský Brod', lat: '49.024923', lon: '17.647382' },
   { file: 'bitva-u-slavkova.js', slug: '/places/czechia/bitva-u-slavkova', name: 'Bitva u Slavkova', lat: '49.12827', lon: '16.76233', mapLat: '49.12827', mapLon: '16.76233', entityType: 'Place' },
+  { file: 'kyjov.js', slug: '/places/czechia/kyjov', name: 'Kyjov', lat: '49.010278', lon: '17.1225' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
