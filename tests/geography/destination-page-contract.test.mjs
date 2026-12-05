@@ -154,6 +154,7 @@ if (shouldRunCitySpecific('blansko')) {
       const story = extractStory(html, 'Blansko', locale)
       assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
       assert.ok(html.includes('cz-blansko'), 'generated discovery section is present for ' + locale)
+      assert.ok(html.includes('1936'), 'wooden church history fact is present for ' + locale)
     }
   })
 }
