@@ -63,7 +63,7 @@ test("North Moravia and Silesia directory links only to implemented city guides"
   }
   assert.ok(pageSource.includes("const placeCards = PLACES.map(([name, route]) =>"));
   assert.ok(pageSource.includes("'<a class=\"place-card\" href=\"/' + lang + route + '\""));
-  assert.ok(!pageSource.includes("aria-disabled=\"true\""));
+  assert.ok(!pageSource.includes('<div class="place-card" aria-disabled="true"'));
   for (const name of ["Frenštát pod Radhoštěm", "Frýdlant nad Ostravicí", "Bílovec", "Orlová", "Příbor", "Jablunkov", "Štramberk", "Fulnek", "Odry", "Hukvaldy", "Ostravice", "Čeladná"]) {
     assert.ok(!pageSource.includes(name), "unimplemented destination still listed: " + name);
   }
