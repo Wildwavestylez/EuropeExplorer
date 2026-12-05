@@ -8,7 +8,7 @@ const PHOTO = {
   "filePage": "https://commons.wikimedia.org/wiki/File:Ba%C5%A5a%27s_Skyscraper,_a.k.a._Building_No._21_in_Zl%C3%ADn,_Czech_Republic.jpg",
   "author": "NearEMPTiness",
   "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
 }
 const SUPPORTED = ["cs","de","en","es","fr","it","nl"]
 const COUNTRY = {
@@ -33,7 +33,7 @@ const LANGS = {
     "story": "První písemná zmínka o Zlíně pochází z roku 1322. Zásadní obrat nastal 21. září 1894, kdy sourozenci Tomáš, Antonín a Anna Baťovi založili obuvnickou dílnu. Z podniku vyrostla továrna a s ní nové město. Když se Tomáš Baťa roku 1923 stal starostou, spojil průmyslový růst s promyšleným urbanismem. Architekti František Lýdie Gahura, Jan Kotěra, Miroslav Lorenc a Vladimír Karfík utvářeli Zlín jako moderní průmyslové i zahradní město. Červené cihly, železobetonové konstrukce, ploché střechy a pravidelné obytné čtvrti dodnes dávají centru osobitý výraz. Symbolem této éry je správní budova č. 21, dokončená v letech 1937–1938 podle návrhu Vladimíra Karfíka. Baťův mrakodrap vysoký 77,5 metru měl dokonce pojízdnou kancelář umístěnou ve výtahu.",
     "factLabel": "Věděli jste?",
     "fact": "Baťův mrakodrap, správní budova č. 21, dosahuje výšky 77,5 metru. Navrhl jej architekt Vladimír Karfík a dokončen byl v roce 1938.",
-    "imageAlt": "Baťův mrakodrap, funkcionalistická správní budova číslo 21 ve Zlíně",
+    "imageAlt": "Baťův mrakodrap, funkcionalistická budova číslo 21 ve Zlíně",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -157,7 +157,7 @@ export async function onRequestGet({ params }) {
       '@context': 'https://schema.org',
       '@type': 'City',
       name: 'Zlín',
-      alternateName: ['Zlin', 'Wallachisch Meseritsch'],
+      alternateName: ['Zlin', 'Gottwaldov'],
       containedInPlace: { '@type': 'AdministrativeArea', name: 'Zlín District, Zlín Region' },
       geo: { '@type': 'GeoCoordinates', latitude: 49.222775, longitude: 17.659306 },
       description: t.description,
@@ -202,7 +202,7 @@ export async function onRequestGet({ params }) {
     '<main>',
     '<section class="hero"><div class="crumb">' + breadcrumbHtml(lang) + '</div><div class="hero-grid">',
     '<div class="copy"><p class="kicker">' + escapeHtml(t.kicker) + '</p><h1>Zlín</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><div class="hero-action"><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div></div>',
-    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="4032" height="3024" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure>',
+    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="5184" height="3888" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure>',
     '</div></section>',
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section>',
     discovery,
