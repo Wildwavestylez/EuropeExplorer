@@ -1,5 +1,5 @@
 {
-  "registry_version": 93,
+  "registry_version": 94,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -5329,6 +5329,50 @@
       ],
       "editorial_notes": "Historické biskupské město na řece Hané. První písemná zmínka z roku 1141; více než šest století spojeno s olomouckými biskupy. Zámek přestavěný z gotického hradu, renesanční radnice s věží a prampouchy, kostel Nanebevzetí Panny Marie. Reprezentativní bod je historické centrum u Masarykova náměstí.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-moravian-karst",
+      "name": "Moravský kras",
+      "country_code": "CZ",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/moravsky-kras",
+      "source_file": "functions/[lang]/places/czechia/moravsky-kras.js",
+      "coordinates": {
+        "lat": 49.3636,
+        "lon": 16.7089
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moravský kras",
+        "de": "Mährischer Karst",
+        "en": "Moravian Karst",
+        "es": "Karst de Moravia",
+        "fr": "Karst morave",
+        "it": "Carso moravo",
+        "nl": "Moravische Karst"
+      },
+      "aliases": [
+        "Moravian Karst",
+        "Mährischer Karst",
+        "Karst de Moravie",
+        "Carso moravo"
+      ],
+      "editorial_notes": "Přírodní krasová oblast v devonských vápencích severně od Brna. Reprezentativní bod je u informačního centra Skalní mlýn; mapa záměrně otevírá širší okolí a podrobné přírodní cíle se zobrazují v existující mapové/PSČ vrstvě.",
+      "created_from": "new_destination_landing_page"
     }
   ]
 }
