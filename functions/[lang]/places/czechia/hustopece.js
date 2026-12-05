@@ -4,11 +4,11 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/hustopece'
 const CENTER = { lat: '48.94085', lon: '16.73762', zoom: '16' }
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Mandlo%C5%88ov%C3%A9_sady_v_Hustope%C4%8D%C3%ADch.jpg/1280px-Mandlo%C5%88ov%C3%A9_sady_v_Hustope%C4%8D%C3%ADch.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Mandlo%C5%88ov%C3%A9_sady_v_Hustope%C4%8D%C3%ADch.jpg',
-  author: 'Andrej4502',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Hustope%C4%8De_-_Dukelsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_obr1.jpg/1280px-Hustope%C4%8De_-_Dukelsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_obr1.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Hustope%C4%8De_-_Dukelsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_obr1.jpg',
+  author: 'RomanM82',
+  license: 'CC BY-SA 3.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY = {
@@ -34,7 +34,7 @@ const LANGS = {
     story: 'Hustopeče se v písemných pramenech objevují už roku 1247. Ve 14. století přešly pod starobrněnský klášter Aula Regia a jejich poloha na Uherské cestě podporovala obchod i trhy. Roku 1572 povýšil císař Maxmilián městečko na město a udělil mu znak s vinařskými motivy. Pečeť z roku 1322 zobrazovala vinnou révu a vinařské nože; místní horenský soud patřil k nejpřísnějším na Moravě. Dukelské náměstí připomíná minulost renesančním domem U Synků z roku 1579, kašnou z roku 1595 a novorenesanční radnicí z roku 1906. Na svazích nad městem byly roku 1949 vysazeny mandloňové sady. V šedesátých letech tu rostlo asi 50 000 stromů na 185 hektarech. Rozhledna otevřená v roce 2012 nabízí pohled na sady, město i Pálavu.',
     factLabel: 'Věděli jste?',
     fact: 'V šedesátých letech 20. století rostlo v Hustopečích asi 50 000 mandloní na ploše 185 hektarů.',
-    imageAlt: 'Mandloňové sady nad Hustopečemi s výhledem na město a Pálavu',
+    imageAlt: 'Dukelské náměstí v Hustopečích s historickou radnicí',
     back: 'Zpět na Europe Explorer'
   },
   de: {
@@ -49,7 +49,7 @@ const LANGS = {
     story: 'Hustopeče wird erstmals 1247 schriftlich erwähnt. Im 14. Jahrhundert kam der Ort an das Kloster Aula Regia im alten Brünn; seine Lage an der Ungarischen Straße förderte Handel und Märkte. 1572 erhob Kaiser Maximilian Hustopeče zur Stadt und verlieh ein Wappen mit Weinbausymbolen. Das Stadtsiegel von 1322 zeigte eine Weinrebe und Winzermesser; das örtliche Berggericht galt als eines der strengsten in Mähren. Am Dukelské náměstí erzählen das Renaissancehaus U Synků von 1579, ein Brunnen von 1595 und das Rathaus von 1906 von der Stadtgeschichte. Auf den Hängen oberhalb wurden 1949 Mandelhaine angelegt. In den 1960er-Jahren wuchsen dort rund 50.000 Bäume auf 185 Hektar. Der 2012 eröffnete Aussichtsturm bietet einen Blick über die Haine, die Stadt und die Pollauer Berge.',
     factLabel: 'Schon gewusst?',
     fact: 'In den 1960er-Jahren standen in Hustopeče rund 50.000 Mandelbäume auf einer Fläche von 185 Hektar.',
-    imageAlt: 'Mandelhaine oberhalb von Hustopeče mit Blick auf die Stadt und die Pollauer Berge',
+    imageAlt: 'Dukelské-Platz in Hustopeče mit dem historischen Rathaus',
     back: 'Zurück zu Europe Explorer'
   },
   en: {
@@ -64,7 +64,7 @@ const LANGS = {
     story: 'Hustopeče first appears in written records in 1247. In the fourteenth century it came under the Aula Regia monastery in Old Brno, and its position on the Hungarian Road supported local trade. In 1572, Emperor Maximilian granted it town status and a coat of arms with wine-growing symbols. The town seal of 1322 already showed a vine and pruning knives; its vineyard court was among Moravia’s strictest. Around Dukelské Square, the Renaissance U Synků house (1579), a fountain (1595) and the Neo-Renaissance town hall (1906) preserve the town’s past. Large almond orchards were planted on the slopes in 1949. At their peak in the 1960s, around 50,000 trees covered 185 hectares. A lookout tower opened in 2012 offers views across the orchards, the town and the Pálava hills.',
     factLabel: 'Did you know?',
     fact: 'In the 1960s, around 50,000 almond trees grew in Hustopeče across 185 hectares.',
-    imageAlt: 'Almond orchards above Hustopeče with the town and Pálava hills in the distance',
+    imageAlt: 'Dukelské Square in Hustopeče with its historic town hall',
     back: 'Back to Europe Explorer'
   },
   es: {
@@ -79,7 +79,7 @@ const LANGS = {
     story: 'Hustopeče aparece por primera vez en documentos escritos en 1247. En el siglo XIV pasó al monasterio Aula Regia de la antigua Brno, y su posición junto a la Ruta Húngara favoreció el comercio. En 1572, el emperador Maximiliano le concedió el rango de ciudad y un escudo con símbolos del vino. El sello municipal de 1322 ya mostraba una vid y cuchillos de podar; su tribunal de viñedos era uno de los más estrictos de Moravia. En la plaza Dukelské, la casa renacentista U Synků (1579), una fuente (1595) y el ayuntamiento neorrenacentista (1906) conservan la memoria del pasado. En las colinas se plantaron almendrales en 1949. En los años sesenta, unos 50.000 árboles ocupaban 185 hectáreas. La torre mirador, inaugurada en 2012, permite contemplar los almendrales, la ciudad y las colinas de Pálava.',
     factLabel: '¿Sabías que…?',
     fact: 'En los años sesenta, Hustopeče llegó a tener unos 50.000 almendros repartidos en 185 hectáreas.',
-    imageAlt: 'Almendrales sobre Hustopeče con vistas a la ciudad y las colinas de Pálava',
+    imageAlt: 'Plaza Dukelské de Hustopeče con su ayuntamiento histórico',
     back: 'Volver a Europe Explorer'
   },
   fr: {
@@ -94,7 +94,7 @@ const LANGS = {
     story: 'Hustopeče apparaît dans les sources dès 1247. Au XIVe siècle, la localité passa sous l’autorité du monastère Aula Regia de l’ancienne Brno. Sa position sur la route de Hongrie favorisa les échanges. En 1572, l’empereur Maximilien lui accorda le statut de ville et des armoiries aux motifs viticoles. Le sceau de 1322 montrait déjà une vigne et des outils viticoles. Sur la place Dukelské, la maison Renaissance U Synků (1579), une fontaine (1595) et l’hôtel de ville néo-Renaissance (1906) témoignent du passé. De grands vergers d’amandiers furent plantés sur les coteaux en 1949. Dans les années 1960, environ 50 000 arbres couvraient 185 hectares. La tour panoramique, inaugurée en 2012, offre une vue sur les vergers, la ville et les collines de Pálava.',
     factLabel: 'Le saviez-vous ?',
     fact: 'Dans les années 1960, environ 50 000 amandiers poussaient à Hustopeče sur 185 hectares.',
-    imageAlt: 'Vergers d’amandiers au-dessus de Hustopeče avec la ville et les collines de Pálava au loin',
+    imageAlt: 'Place Dukelské à Hustopeče avec son hôtel de ville historique',
     back: 'Retour à Europe Explorer'
   },
   it: {
@@ -109,7 +109,7 @@ const LANGS = {
     story: 'Hustopeče compare nei documenti scritti nel 1247. Nel XIV secolo passò sotto il monastero Aula Regia della vecchia Brno; la posizione lungo la Strada Ungherese favorì mercati e commerci. Nel 1572 l’imperatore Massimiliano le conferì il titolo di città e uno stemma con simboli della viticoltura. Il sigillo del 1322 raffigurava già una vite e coltelli da potatura; il tribunale dei vigneti era tra i più severi della Moravia. In piazza Dukelské, la casa rinascimentale U Synků (1579), una fontana (1595) e il municipio neorinascimentale (1906) raccontano il passato cittadino. Sulle colline furono piantati mandorleti nel 1949. Negli anni Sessanta circa 50.000 alberi occupavano 185 ettari. La torre panoramica, aperta nel 2012, offre una vista sui mandorleti, sulla città e sulle colline di Pálava.',
     factLabel: 'Lo sapevi?',
     fact: 'Negli anni Sessanta a Hustopeče crescevano circa 50.000 mandorli su una superficie di 185 ettari.',
-    imageAlt: 'Mandorleti sopra Hustopeče con la città e le colline di Pálava sullo sfondo',
+    imageAlt: 'Piazza Dukelské a Hustopeče con il municipio storico',
     back: 'Torna a Europe Explorer'
   },
   nl: {
@@ -124,7 +124,7 @@ const LANGS = {
     story: 'Hustopeče wordt al in 1247 schriftelijk genoemd. In de veertiende eeuw kwam de plaats onder het klooster Aula Regia in het oude Brno. De ligging aan de Hongaarse Weg stimuleerde handel en markten. In 1572 verhief keizer Maximiliaan Hustopeče tot stad en gaf hij een wapenschild met wijnbouwsymbolen. Het stadszegel uit 1322 toonde al een wijnrank en snoeimessen; de wijngaardrechtbank gold als een van de strengste van Moravië. Rond het Dukelsképlein vertellen het renaissancehuis U Synků (1579), een fontein (1595) en het neorenaissance stadhuis (1906) over het verleden. Op de hellingen werden in 1949 amandelboomgaarden aangelegd. In de jaren zestig stonden er ongeveer 50.000 bomen op 185 hectare. De uitkijktoren uit 2012 biedt uitzicht op de boomgaarden, de stad en de heuvels van Pálava.',
     factLabel: 'Wist je dat?',
     fact: 'In de jaren zestig groeiden in Hustopeče ongeveer 50.000 amandelbomen op een gebied van 185 hectare.',
-    imageAlt: 'Amandelboomgaarden boven Hustopeče met uitzicht op de stad en de heuvels van Pálava',
+    imageAlt: 'Dukelsképlein in Hustopeče met het historische stadhuis',
     back: 'Terug naar Europe Explorer'
   }
 }
@@ -184,7 +184,7 @@ export async function onRequestGet({ params }) {
 <main>
 <section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span><a href="/${lang}/places/czechia/south-moravia">${escapeHtml(REGION[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">Hustopeče</span></nav>
 <div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Hustopeče</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="958" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="963" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 ${discovery}
