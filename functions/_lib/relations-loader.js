@@ -80,6 +80,7 @@ const loaders = {
   "cz-sokolov": () => import("../../data/geography/relations/cz-sokolov.json", { assert: { type: "json" } }),
   "cz-spilberk": () => import("../../data/geography/relations/cz-spilberk.json", { assert: { type: "json" } }),
   "cz-strakonice": () => import("../../data/geography/relations/cz-strakonice.json", { assert: { type: "json" } }),
+  "cz-sumperk": () => import("../../data/geography/relations/cz-sumperk.json", { assert: { type: "json" } }),
   "cz-tabor": () => import("../../data/geography/relations/cz-tabor.json", { assert: { type: "json" } }),
   "cz-tachov": () => import("../../data/geography/relations/cz-tachov.json", { assert: { type: "json" } }),
   "cz-telc": () => import("../../data/geography/relations/cz-telc.json", { assert: { type: "json" } }),
