@@ -163,9 +163,9 @@ export async function onRequestGet({ params }) {
       '@context': 'https://schema.org',
       '@type': 'City',
       name: 'Šumperk',
-      alternateName: ['Frývaldov', 'Freiwaldau', 'Vriwald'],
+      alternateName: ['Mährisch Schönberg', 'Sumperk'],
       containedInPlace: { '@type': 'AdministrativeArea', name: 'Olomouc Region' },
-      geo: { '@type': 'GeoCoordinates', latitude: 50.2297, longitude: 17.2069 },
+      geo: { '@type': 'GeoCoordinates', latitude: 49.96537, longitude: 16.97058 },
       description: t.description,
       url: canonical,
       image: PHOTO.src
