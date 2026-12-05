@@ -124,6 +124,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-rosice",
+      "name": "Rosice",
+      "route": "/places/czechia/rosice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.182445,
+        "lon": 16.386256
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rosice",
+        "de": "Rosice",
+        "en": "Rosice",
+        "es": "Rosice",
+        "fr": "Rosice",
+        "it": "Rosice",
+        "nl": "Rosice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-spilberk",
       "name": "Špilberk",
       "route": "/places/czechia/brno/spilberk",

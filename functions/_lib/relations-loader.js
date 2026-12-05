@@ -81,6 +81,7 @@ const loaders = {
   "cz-prostejov": () => import("../../data/geography/relations/cz-prostejov.json", { assert: { type: "json" } }),
   "cz-rakovnik": () => import("../../data/geography/relations/cz-rakovnik.json", { assert: { type: "json" } }),
   "cz-rokycany": () => import("../../data/geography/relations/cz-rokycany.json", { assert: { type: "json" } }),
+  "cz-rosice": () => import("../../data/geography/relations/cz-rosice.json", { assert: { type: "json" } }),
   "cz-roznov-pod-radhostem": () => import("../../data/geography/relations/cz-roznov-pod-radhostem.json", { assert: { type: "json" } }),
   "cz-rumburk": () => import("../../data/geography/relations/cz-rumburk.json", { assert: { type: "json" } }),
   "cz-rychnov-nad-kneznou": () => import("../../data/geography/relations/cz-rychnov-nad-kneznou.json", { assert: { type: "json" } }),
