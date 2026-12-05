@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
+import { onRequestGet as centralMoraviaRequest } from "../../functions/[lang]/places/czechia/central-moravia.js";
 
 const readJson = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const regions = readJson("../../data/geography/regions.json");
@@ -74,31 +75,47 @@ test("North Moravia and Silesia directory links only to implemented city guides"
 });
 
 
-test("Central Moravia hub is linked from Czechia and lists implemented city guides", () => {
+test("Central Moravia hub links all implemented city guides from both administrative regions", async () => {
   const pageSource = readFileSync(new URL("../../functions/[lang]/places/czechia/central-moravia.js", import.meta.url), "utf8");
   const countrySource = readFileSync(new URL("../../functions/[lang]/places/czechia.js", import.meta.url), "utf8");
   const region = regions.regions.find(entry => entry.id === "cz-central-moravia");
+  const expectedIds = ["cz-olomouc","cz-litovel","cz-unicov","cz-prostejov","cz-prerov","cz-hranice","cz-sumperk","cz-zabreh","cz-jesenik","cz-kromeriz","cz-holesov","cz-zlin","cz-vizovice","cz-luhacovice","cz-uherske-hradiste","cz-uhersky-brod","cz-valasske-mezirici","cz-vsetin","cz-roznov-pod-radhostem"];
   assert.ok(region, "Central Moravia region record exists");
   assert.equal(region.route, "/places/czechia/central-moravia");
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
-  assert.deepEqual(region.destination_ids, ["cz-olomouc", "cz-litovel", "cz-unicov", "cz-prostejov", "cz-prerov", "cz-hranice"]);
+  assert.deepEqual(region.destination_ids, expectedIds);
   assert.ok(region.editorial_notes.includes("Olomoucký a Zlínský kraj"));
+  assert.ok(region.editorial_notes.includes("19 dokončených městských průvodců"));
   assert.ok(countrySource.includes("regionCard(t.centralMoravia, '/' + lang + '/places/czechia/central-moravia')"));
-  assert.ok(pageSource.includes("const PLACES = [") && pageSource.includes("Olomouc") && pageSource.includes("Litovel") && pageSource.includes("Uničov") && pageSource.includes("Prostějov") && pageSource.includes("Přerov"));
-  for (const id of region.destination_ids) {
-    const destination = destinations.destinations.find(entry => entry.id === id);
-    assert.ok(destination, "missing regional destination " + id);
-    assert.ok(pageSource.includes(destination.name) && pageSource.includes(destination.route), id + ": linked in Central Moravia directory");
+  assert.ok(pageSource.includes("const PLACES = REGION.destination_ids"));
+  assert.ok(pageSource.includes("destinationRegistry.destinations.find"));
+  assert.ok(pageSource.includes(".map(destination => [destination.name, destination.route])"));
+  const expected = expectedIds.map(id => destinations.destinations.find(entry => entry.id === id));
+  assert.equal(expected.length, 19);
+  for (const item of expected) {
+    assert.ok(item, "missing regional destination record");
+    assert.equal(item.record_status, "active", item.id);
+    assert.ok(["source_implemented", "published"].includes(item.publication_status), item.id);
+    assert.ok(item.source_file, item.id + ": source file");
+    assert.ok(item.route, item.id + ": route");
+    const source = readFileSync(new URL("../../" + item.source_file, import.meta.url), "utf8");
+    assert.ok(source.length > 0, item.id + ": source file exists");
   }
   assert.ok(pageSource.includes("PLACES.length ? PLACES.map"));
   assert.ok(pageSource.includes("t.emptyPlaces"));
   for (const language of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
     assert.ok(pageSource.includes('"' + language + '": {'), "missing language " + language);
+    const response = await centralMoraviaRequest({ params: { lang: language } });
+    assert.equal(response.status, 200, language + ": regional page response");
+    const html = await response.text();
+    for (const item of expected) {
+      assert.ok(html.includes('href="/' + language + item.route + '"'), language + ": missing " + item.name);
+      assert.ok(html.includes(item.name), language + ": missing localized card name for " + item.id);
+    }
   }
   assert.ok(pageSource.includes("const CENTER = { lat: 49.55, lon: 17.55, zoom: 8 }"));
 });
-
 
 test("Central Moravia regional URLs are present in all supported sitemap locales", () => {
   const pageSource = readFileSync(new URL("../../functions/[lang]/places/czechia/central-moravia.js", import.meta.url), "utf8");
