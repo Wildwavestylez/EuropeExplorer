@@ -1,5 +1,5 @@
-import regionRegistry from '../../../../data/geography/regions.json'
-import destinationRegistry from '../../../../data/geography/registry.json'
+import regionRegistry from '../../../../data/geography/regions.json' assert { type: 'json' }
+import destinationRegistry from '../../../../data/geography/registry.json' assert { type: 'json' }
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/central-moravia'
