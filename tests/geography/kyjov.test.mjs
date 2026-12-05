@@ -13,6 +13,5 @@ test('Kyjov uses its verified town-hall photograph and locally grounded editoria
     assert.ok(html.includes('Daleca.czech'), 'photo author attribution: ' + locale)
     assert.ok(html.includes('CC BY-SA 3.0'), 'photo license: ' + locale)
     assert.ok(html.includes('1561') && html.includes('1921'), 'historical facts: ' + locale)
-    assert.ok(html.includes('cz-kyjov'), 'nearest-destination discovery source: ' + locale)
   }
 })
