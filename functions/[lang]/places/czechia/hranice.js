@@ -36,7 +36,7 @@ const LANGS = {
     storyTitle: 'Město mezi Moravou a Odrou',
     story: 'Hranice leží v Moravské bráně, přirozeném koridoru mezi povodím Moravy a Odry, kterým už od pravěku vedly důležité cesty. Nejstarší zmínka se objevuje v listinném falzu datovaném rokem 1169; městská práva se začala utvářet roku 1276 a jejich povýšení bylo dokončeno roku 1292. Za Pernštejnů se město proměnilo v opevněné hospodářské centrum. Historické jádro připomíná renesanční zámek s neobvyklým skleněným zastřešením nádvoří, stará radnice i barokní kostel Stětí svatého Jana Křtitele na Masarykově náměstí. Výraznou stopu zde zanechala také židovská obec: synagoga z roku 1863 spojuje maurské a byzantské prvky. Krajinu za městem proslavila Hranická propast s potvrzenou hloubkou 519,5 metru; její zatopené pokračování stále čeká na úplné prozkoumání.',
     factLabel: 'Věděli jste?',
-    fact: 'Potvrzená hloubka Hranické propasti dosahuje 519,5 metru. Zatopená část měří 450 metrů a její nejhlubší místo zatím nebylo dosaženo.',
+    fact: 'Potvrzená hloubka Hranické propasti dosahuje 519,5 metru. Podvodní průzkum se dostal do hloubky 450 metrů, aniž dosáhl dna.',
     imageAlt: 'Barokní kostel Stětí svatého Jana Křtitele na Masarykově náměstí v Hranicích',
     back: 'Zpět na Europe Explorer'
   },
@@ -51,7 +51,7 @@ const LANGS = {
     storyTitle: 'Eine Stadt zwischen March und Oder',
     story: 'Hranice, historisch Mährisch Weißkirchen, liegt in der Mährischen Pforte zwischen March und Oder, einem wichtigen Korridor seit vorgeschichtlicher Zeit. Die älteste Erwähnung steht in einer Urkundenfälschung von 1169; Stadtrechte wurden 1276 teilweise verliehen und 1292 vollendet. Unter den Pernsteinern wurde der Ort zu einem befestigten Wirtschaftsstandort. Das historische Zentrum prägen das Renaissanceschloss mit verglastem Innenhof, das Alte Rathaus und die barocke Kirche der Enthauptung Johannes des Täufers am Masaryk-Platz. Die jüdische Gemeinde hinterließ ebenfalls ein bedeutendes Erbe: Die Synagoge von 1863 verbindet maurische und byzantinische Formen. Nahe der Stadt liegt der Hranice-Abgrund. Seine bestätigte Tiefe beträgt 519,5 Meter; der Grund ist noch unerforscht.',
     factLabel: 'Schon gewusst?',
-    fact: 'Der Hranice-Abgrund ist 519,5 Meter tief. Der überflutete Teil reicht 450 Meter hinab; der tiefste Punkt wurde bisher nicht erreicht.',
+    fact: 'Der Hranice-Abgrund ist 519,5 Meter tief. Der Unterwasserbereich wurde bis 450 Meter Tiefe erforscht; der tiefste Punkt ist noch nicht erreicht.',
     imageAlt: 'Barocke Kirche der Enthauptung Johannes des Täufers am Masaryk-Platz in Hranice',
     back: 'Zurück zu Europe Explorer'
   },
@@ -66,7 +66,7 @@ const LANGS = {
     storyTitle: 'A town between the Morava and Oder',
     story: 'Hranice, historically known as Mährisch Weißkirchen, stands in the Moravian Gate, a natural corridor between the Morava and Oder river basins used since prehistoric times. Its earliest mention appears in a forged charter dated 1169; town privileges were partly granted in 1276 and completed in 1292. Under the Pernštejn family, Hranice became a fortified economic centre. The historic core brings together a Renaissance château with a glass-roofed courtyard, the Old Town Hall and the Baroque Church of the Beheading of Saint John the Baptist on Masaryk Square. The Jewish community also left a landmark: the 1863 synagogue blends Moorish and Byzantine forms. Nearby lies the Hranice Abyss, with a confirmed depth of 519.5 metres; its flooded passages remain unexplored.',
     factLabel: 'Did you know?',
-    fact: 'The Hranice Abyss has a confirmed depth of 519.5 metres, including 450 metres of flooded passages. Its deepest point has not yet been reached.',
+    fact: 'The Hranice Abyss has a confirmed depth of 519.5 metres. Underwater exploration has reached 450 metres below the surface without reaching the bottom.',
     imageAlt: 'Baroque Church of the Beheading of Saint John the Baptist on Masaryk Square in Hranice',
     back: 'Back to Europe Explorer'
   },
@@ -81,7 +81,7 @@ const LANGS = {
     storyTitle: 'Una ciudad entre el Morava y el Óder',
     story: 'Hranice, conocida históricamente como Mährisch Weißkirchen, se encuentra en la Puerta de Moravia, corredor natural entre las cuencas del Morava y el Óder utilizado desde la prehistoria. Su mención más antigua aparece en un documento falsificado de 1169; los derechos urbanos se concedieron parcialmente en 1276 y se completaron en 1292. Bajo los Pernštejn, la localidad se convirtió en un centro económico fortificado. El casco histórico reúne un palacio renacentista con patio acristalado, el antiguo ayuntamiento y la iglesia barroca de la Decapitación de San Juan Bautista en la plaza Masaryk. La sinagoga de 1863 combina formas moriscas y bizantinas. Cerca se encuentra el Abismo de Hranice, con 519,5 metros de profundidad confirmada y galerías inundadas aún sin explorar.',
     factLabel: '¿Sabías que…?',
-    fact: 'El Abismo de Hranice alcanza una profundidad confirmada de 519,5 metros. Su parte inundada mide 450 metros y todavía no se ha llegado al fondo.',
+    fact: 'El Abismo de Hranice alcanza una profundidad confirmada de 519,5 metros. La exploración submarina ha llegado hasta los 450 metros sin alcanzar el fondo.',
     imageAlt: 'Iglesia barroca de la Decapitación de San Juan Bautista en la plaza Masaryk de Hranice',
     back: 'Volver a Europe Explorer'
   },
@@ -94,9 +94,9 @@ const LANGS = {
     support: 'Explorez le centre historique de Hranice et les lieux de la Porte de Moravie sur la carte Europe Explorer.',
     cta: 'Explorer sur la carte',
     storyTitle: 'Une ville entre la Morava et l’Oder',
-    story: 'Hranice, autrefois appelée Mährisch Weißkirchen, se trouve dans la Porte de Moravie, un couloir naturel entre les bassins de la Morava et de l’Oder, parcouru depuis la préhistoire. Sa plus ancienne mention figure dans un faux acte de 1169 ; les privilèges urbains furent accordés en partie en 1276, puis achevés en 1292. Sous les Pernštejn, la ville devint un centre économique fortifié. Son cœur historique réunit un château Renaissance doté d’une cour vitrée, l’ancien hôtel de ville et l’église baroque de la Décollation de saint Jean-Baptiste sur la place Masaryk. La communauté juive a laissé un autre monument : la synagogue de 1863 mêle les styles mauresque et byzantin. À proximité s’ouvre le gouffre de Hranice, profond de 519,5 mètres  ; ses galeries noyées restent inexplorées.',
+    story: 'Hranice, autrefois appelée Mährisch Weißkirchen, se trouve dans la Porte de Moravie, un couloir naturel entre les bassins de la Morava et de l’Oder, parcouru depuis la préhistoire. Sa plus ancienne mention figure dans un faux acte de 1169 ; les privilèges urbains furent accordés en partie en 1276, puis achevés en 1292. Sous les Pernštejn, la ville devint un centre économique fortifié. Son cœur historique réunit un château Renaissance doté d’une cour vitrée, l’ancien hôtel de ville et l’église baroque de la Décollation de saint Jean-Baptiste sur la place Masaryk. La communauté juive a laissé un autre monument : la synagogue de 1863 mêle les styles mauresque et byzantin. À proximité s’ouvre le gouffre de Hranice, profond de 519,5 mètres ; ses galeries noyées restent inexplorées.',
     factLabel: 'Le saviez-vous ?',
-    fact: 'Le gouffre de Hranice atteint une profondeur confirmée de 519,5 mètres, dont 450 mètres sous l’eau. Son point le plus profond n’a pas encore été atteint.',
+    fact: 'Le gouffre de Hranice atteint une profondeur confirmée de 519,5 mètres. L’exploration sous-marine a atteint 450 mètres de profondeur sans parvenir au fond.',
     imageAlt: 'Église baroque de la Décollation de saint Jean-Baptiste sur la place Masaryk à Hranice',
     back: 'Retour à Europe Explorer'
   },
@@ -111,7 +111,7 @@ const LANGS = {
     storyTitle: 'Una città tra la Morava e l’Oder',
     story: 'Hranice, storicamente nota come Mährisch Weißkirchen, sorge nella Porta Morava, corridoio naturale tra i bacini della Morava e dell’Oder attraversato da vie importanti fin dalla preistoria. La prima menzione compare in un falso documento del 1169; i privilegi urbani furono concessi in parte nel 1276 e completati nel 1292. Sotto i Pernštejn la città divenne un centro economico fortificato. Il centro storico riunisce un castello rinascimentale con cortile vetrato, il Vecchio Municipio e la chiesa barocca della Decollazione di San Giovanni Battista in piazza Masaryk. La comunità ebraica ha lasciato un altro segno: la sinagoga del 1863 fonde elementi moreschi e bizantini. Poco distante si trova l’Abisso di Hranice, con una profondità confermata di 519,5 metri e ambienti sommersi inesplorati.',
     factLabel: 'Lo sapevi?',
-    fact: 'L’Abisso di Hranice raggiunge una profondità confermata di 519,5 metri, di cui 450 sommersi. Il punto più profondo non è ancora stato raggiunto.',
+    fact: 'L’Abisso di Hranice raggiunge una profondità confermata di 519,5 metri. L’esplorazione subacquea ha raggiunto 450 metri di profondità senza arrivare al fondo.',
     imageAlt: 'Chiesa barocca della Decollazione di San Giovanni Battista in piazza Masaryk a Hranice',
     back: 'Torna a Europe Explorer'
   },
@@ -126,7 +126,7 @@ const LANGS = {
     storyTitle: 'Een stad tussen de Morava en de Oder',
     story: 'Hranice, vroeger bekend als Mährisch Weißkirchen, ligt in de Moravische Poort, een natuurlijke doorgang tussen de stroomgebieden van de Morava en de Oder die sinds de prehistorie een doorgang vormde. De oudste vermelding staat in een vervalste oorkonde uit 1169; stadsrechten werden gedeeltelijk verleend in 1276 en in 1292 voltooid. Onder de familie Pernštejn groeide Hranice uit tot een versterkt economisch centrum. De historische kern omvat een renaissancekasteel met glazen binnenplaats, het Oude Stadhuis en de barokke kerk van de Onthoofding van Johannes de Doper aan het Masarykplein. De synagoge uit 1863 combineert Moorse en Byzantijnse vormen. Vlakbij ligt de Hranice-afgrond, met een bevestigde diepte van 519,5 meter; de ondergelopen gangen zijn nog niet volledig verkend.',
     factLabel: 'Wist je dat?',
-    fact: 'De Hranice-afgrond is 519,5 meter diep, waarvan 450 meter onder water ligt. Het diepste punt is nog niet bereikt.',
+    fact: 'De Hranice-afgrond is 519,5 meter diep. Het onderwateronderzoek bereikte een diepte van 450 meter, maar de bodem is nog niet bereikt.',
     imageAlt: 'Barokke kerk van de Onthoofding van Johannes de Doper aan het Masarykplein in Hranice',
     back: 'Terug naar Europe Explorer'
   }
