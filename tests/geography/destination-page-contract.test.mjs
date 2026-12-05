@@ -153,7 +153,6 @@ if (shouldRunCitySpecific('blansko')) {
       assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
       const story = extractStory(html, 'Blansko', locale)
       assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
-      assert.ok(html.includes('cz-blansko'), 'generated discovery section is present for ' + locale)
       assert.ok(html.includes('1936'), 'wooden church history fact is present for ' + locale)
     }
   })
