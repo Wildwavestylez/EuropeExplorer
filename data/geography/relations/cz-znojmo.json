@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-znojmo",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 78
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 79
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-trebic",
+        "name": "Trebitsch",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-telc",
+        "name": "Teltsch",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Iglau",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Neustadt in Mähren",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 78
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Saar",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 79
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 78
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 79
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 78
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 79
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 78
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 79
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 78
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 79
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 42
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "cz-telc",
+        "name": "Telč",
+        "route": "/places/czechia/telc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 57
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 78
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 79
+      }
+    ]
+  }
+}
