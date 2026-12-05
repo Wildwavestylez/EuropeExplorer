@@ -5,6 +5,7 @@ const loaders = {
   "cz-beroun": () => import("../../data/geography/relations/cz-beroun.json", { assert: { type: "json" } }),
   "cz-blansko": () => import("../../data/geography/relations/cz-blansko.json", { assert: { type: "json" } }),
   "cz-bohumin": () => import("../../data/geography/relations/cz-bohumin.json", { assert: { type: "json" } }),
+  "cz-boskovice": () => import("../../data/geography/relations/cz-boskovice.json", { assert: { type: "json" } }),
   "cz-brno": () => import("../../data/geography/relations/cz-brno.json", { assert: { type: "json" } }),
   "cz-bruntal": () => import("../../data/geography/relations/cz-bruntal.json", { assert: { type: "json" } }),
   "cz-ceska-lipa": () => import("../../data/geography/relations/cz-ceska-lipa.json", { assert: { type: "json" } }),

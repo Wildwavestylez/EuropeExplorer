@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-boskovice",
+      "name": "Boskovice",
+      "route": "/places/czechia/boskovice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4875,
+        "lon": 16.6599
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Boskovice",
+        "de": "Boskovice",
+        "en": "Boskovice",
+        "es": "Boskovice",
+        "fr": "Boskovice",
+        "it": "Boskovice",
+        "nl": "Boskovice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-brno",
       "name": "Brno",
       "route": "/places/czechia/brno",
