@@ -1,5 +1,5 @@
 {
-  "registry_version": 74,
+  "registry_version": 75,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -4086,6 +4086,48 @@
       ],
       "editorial_notes": "Historické město v údolí horního Labe a vstupní centrum do středních Krkonoš. Renesanční zámek Kryštofa Gendorfa dokončený roku 1546, původně s dvanáctimetrovým vodním příkopem a třemi mosty; panství Albrechta z Valdštejna od roku 1624, místní železárny a zbrojní výroba; augustiniánský klášter založený roku 1705. Reprezentativní bod je renesanční zámek.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-vsetin",
+      "name": "Vsetín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/vsetin",
+      "source_file": "functions/[lang]/places/czechia/vsetin.js",
+      "coordinates": {
+        "lat": 49.34089454103963,
+        "lon": 17.99941618562994
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vsetín",
+        "de": "Wsetin",
+        "en": "Vsetín",
+        "es": "Vsetín",
+        "fr": "Vsetín",
+        "it": "Vsetín",
+        "nl": "Vsetín"
+      },
+      "aliases": [
+        "Wsetin",
+        "Vsetin"
+      ],
+      "editorial_notes": "Historické město v údolí Vsetínské Bečvy; první písemná zmínka pochází z roku 1308, kdy je osada uvedena jako Setteinz. Na místě středověké tvrze vznikl na počátku 17. století renesanční zámek, který po požáru roku 1708 získal klasicistní podobu v letech 1833–1834. Dnes zde sídlí Muzeum regionu Valašsko s expozicí Živá paměť regionu a vyhlídkou ze zámecké věže. V 19. století město proslavil průmysl ohýbaného nábytku: Thonet zde založil továrnu roku 1862, Kohn roku 1873. Valašské folklorní tradice udržují soubory Jasénka a Vsacan. Reprezentativní bod: zámek Vsetín na Horním náměstí.",
+      "created_from": "new_destination_landing_page"
     },
     {
       "id": "cz-zabreh",
