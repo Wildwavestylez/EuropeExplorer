@@ -3,6 +3,14 @@
   "locales": {
     "cs": [
       {
+        "id": "cz-moravian-karst",
+        "name": "Moravský kras",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 5
+      },
+      {
         "id": "cz-boskovice",
         "name": "Boskovice",
         "route": "/places/czechia/boskovice",
@@ -57,17 +65,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-prostejov",
-        "name": "Prostějov",
-        "route": "/places/czechia/prostejov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
       }
     ],
     "de": [
+      {
+        "id": "cz-moravian-karst",
+        "name": "Mährischer Karst",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 5
+      },
       {
         "id": "cz-boskovice",
         "name": "Boskovice",
@@ -123,18 +131,18 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-prostejov",
-        "name": "Proßnitz",
-        "route": "/places/czechia/prostejov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
       }
     ],
     "en": [
       {
+        "id": "cz-moravian-karst",
+        "name": "Moravian Karst",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 5
+      },
+      {
         "id": "cz-boskovice",
         "name": "Boskovice",
         "route": "/places/czechia/boskovice",
@@ -189,18 +197,18 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-prostejov",
-        "name": "Prostějov",
-        "route": "/places/czechia/prostejov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
       }
     ],
     "es": [
       {
+        "id": "cz-moravian-karst",
+        "name": "Karst de Moravia",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 5
+      },
+      {
         "id": "cz-boskovice",
         "name": "Boskovice",
         "route": "/places/czechia/boskovice",
@@ -255,18 +263,18 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-prostejov",
-        "name": "Prostějov",
-        "route": "/places/czechia/prostejov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
       }
     ],
     "fr": [
       {
+        "id": "cz-moravian-karst",
+        "name": "Karst morave",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 5
+      },
+      {
         "id": "cz-boskovice",
         "name": "Boskovice",
         "route": "/places/czechia/boskovice",
@@ -321,18 +329,18 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-prostejov",
-        "name": "Prostějov",
-        "route": "/places/czechia/prostejov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
       }
     ],
     "it": [
       {
+        "id": "cz-moravian-karst",
+        "name": "Carso moravo",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 5
+      },
+      {
         "id": "cz-boskovice",
         "name": "Boskovice",
         "route": "/places/czechia/boskovice",
@@ -387,18 +395,18 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-prostejov",
-        "name": "Prostějov",
-        "route": "/places/czechia/prostejov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
       }
     ],
     "nl": [
       {
+        "id": "cz-moravian-karst",
+        "name": "Moravische Karst",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 5
+      },
+      {
         "id": "cz-boskovice",
         "name": "Boskovice",
         "route": "/places/czechia/boskovice",
@@ -453,14 +461,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-prostejov",
-        "name": "Prostějov",
-        "route": "/places/czechia/prostejov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
       }
     ]
   }

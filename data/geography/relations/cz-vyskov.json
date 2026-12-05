@@ -11,6 +11,14 @@
         "distance_km": 23
       },
       {
+        "id": "cz-moravian-karst",
+        "name": "Moravský kras",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 23
+      },
+      {
         "id": "cz-blansko",
         "name": "Blansko",
         "route": "/places/czechia/blansko",
@@ -57,14 +65,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 38
-      },
-      {
-        "id": "cz-olomouc",
-        "name": "Olomouc",
-        "route": "/places/czechia/olomouc",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
       }
     ],
     "de": [
@@ -74,6 +74,14 @@
         "route": "/places/czechia/prostejov",
         "country_code": "CZ",
         "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-moravian-karst",
+        "name": "Mährischer Karst",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
         "distance_km": 23
       },
       {
@@ -123,14 +131,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 38
-      },
-      {
-        "id": "cz-olomouc",
-        "name": "Olmütz",
-        "route": "/places/czechia/olomouc",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
       }
     ],
     "en": [
@@ -143,6 +143,14 @@
         "distance_km": 23
       },
       {
+        "id": "cz-moravian-karst",
+        "name": "Moravian Karst",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 23
+      },
+      {
         "id": "cz-blansko",
         "name": "Blansko",
         "route": "/places/czechia/blansko",
@@ -189,14 +197,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 38
-      },
-      {
-        "id": "cz-olomouc",
-        "name": "Olomouc",
-        "route": "/places/czechia/olomouc",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
       }
     ],
     "es": [
@@ -209,6 +209,14 @@
         "distance_km": 23
       },
       {
+        "id": "cz-moravian-karst",
+        "name": "Karst de Moravia",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 23
+      },
+      {
         "id": "cz-blansko",
         "name": "Blansko",
         "route": "/places/czechia/blansko",
@@ -255,14 +263,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 38
-      },
-      {
-        "id": "cz-olomouc",
-        "name": "Olomouc",
-        "route": "/places/czechia/olomouc",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
       }
     ],
     "fr": [
@@ -275,6 +275,14 @@
         "distance_km": 23
       },
       {
+        "id": "cz-moravian-karst",
+        "name": "Karst morave",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 23
+      },
+      {
         "id": "cz-blansko",
         "name": "Blansko",
         "route": "/places/czechia/blansko",
@@ -321,14 +329,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 38
-      },
-      {
-        "id": "cz-olomouc",
-        "name": "Olomouc",
-        "route": "/places/czechia/olomouc",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
       }
     ],
     "it": [
@@ -341,69 +341,11 @@
         "distance_km": 23
       },
       {
-        "id": "cz-blansko",
-        "name": "Blansko",
-        "route": "/places/czechia/blansko",
+        "id": "cz-moravian-karst",
+        "name": "Carso moravo",
+        "route": "/places/czechia/moravsky-kras",
         "country_code": "CZ",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "cz-kromeriz",
-        "name": "Kroměříž",
-        "route": "/places/czechia/kromeriz",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
-        "id": "cz-brno",
-        "name": "Brno",
-        "route": "/places/czechia/brno",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
-        "id": "cz-spilberk",
-        "name": "Špilberk",
-        "route": "/places/czechia/brno/spilberk",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 30
-      },
-      {
-        "id": "cz-boskovice",
-        "name": "Boskovice",
-        "route": "/places/czechia/boskovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "cz-prerov",
-        "name": "Přerov",
-        "route": "/places/czechia/prerov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "cz-olomouc",
-        "name": "Olomouc",
-        "route": "/places/czechia/olomouc",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-prostejov",
-        "name": "Prostějov",
-        "route": "/places/czechia/prostejov",
-        "country_code": "CZ",
-        "type": "city",
+        "type": "destination_cluster",
         "distance_km": 23
       },
       {
@@ -453,14 +395,72 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 38
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "cz-olomouc",
-        "name": "Olomouc",
-        "route": "/places/czechia/olomouc",
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 40
+        "distance_km": 23
+      },
+      {
+        "id": "cz-moravian-karst",
+        "name": "Moravische Karst",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-blansko",
+        "name": "Blansko",
+        "route": "/places/czechia/blansko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-boskovice",
+        "name": "Boskovice",
+        "route": "/places/czechia/boskovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
       }
     ]
   }

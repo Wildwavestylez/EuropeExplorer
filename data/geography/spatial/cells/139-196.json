@@ -186,6 +186,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-moravian-karst",
+      "name": "Moravský kras",
+      "route": "/places/czechia/moravsky-kras",
+      "country_code": "CZ",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 49.3636,
+        "lon": 16.7089
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moravský kras",
+        "de": "Mährischer Karst",
+        "en": "Moravian Karst",
+        "es": "Karst de Moravia",
+        "fr": "Karst morave",
+        "it": "Carso moravo",
+        "nl": "Moravische Karst"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-nove-mesto-na-morave",
       "name": "Nové Město na Moravě",
       "route": "/places/czechia/nove-mesto-na-morave",
@@ -390,6 +421,37 @@
         "fr": "Ústí nad Orlicí",
         "it": "Ústí nad Orlicí",
         "nl": "Ústí nad Orlicí"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-vyskov",
+      "name": "Vyškov",
+      "route": "/places/czechia/vyskov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2775,
+        "lon": 16.9989
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vyškov",
+        "de": "Wischau",
+        "en": "Vyškov",
+        "es": "Vyškov",
+        "fr": "Vyškov",
+        "it": "Vyškov",
+        "nl": "Vyškov"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
