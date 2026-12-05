@@ -1,5 +1,5 @@
 {
-  "registry_version": 68,
+  "registry_version": 69,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -4409,6 +4409,47 @@
         "Olmütz"
       ],
       "editorial_notes": "Historické centrum Moravy s raně středověkým knížecím hradem, biskupstvím obnoveným roku 1063 a univerzitou založenou roku 1573. V Neředíně byl odkryt římský pochodový tábor z konce 2. století n. l. Na Horním náměstí stojí Sloup Nejsvětější Trojice, monument vysoký přibližně 35 metrů, budovaný v letech 1716–1754 a zapsaný na seznam UNESCO roku 2000. Radniční orloj získal po druhé světové válce podobu socialistického realismu. Reprezentativní bod je Sloup Nejsvětější Trojice.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-prerov",
+      "name": "Přerov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prerov",
+      "source_file": "functions/[lang]/places/czechia/prerov.js",
+      "coordinates": {
+        "lat": 49.455792,
+        "lon": 17.451161
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Přerov",
+        "de": "Prerau",
+        "en": "Přerov",
+        "es": "Přerov",
+        "fr": "Přerov",
+        "it": "Přerov",
+        "nl": "Přerov"
+      },
+      "aliases": [
+        "Prerau"
+      ],
+      "editorial_notes": "Město na obou březích Bečvy s pravěkým nalezištěm lovců mamutů v Předmostí, kde jsou doloženy zvířecí kosti staré přibližně 27 000 let. První písemná zmínka pochází z roku 1141, městská práva udělil Přemysl Otakar II. roku 1256. Historické Horní náměstí a přerovský zámek navazují na opevněné hradiště z 11.–12. století; renesanční přestavba probíhala v 16. a na počátku 17. století. S městem jsou spojeni Jan Blahoslav a Jan Amos Komenský. Reprezentativní bod: Horní náměstí a zámek Přerov.",
       "created_from": "new_destination_landing_page"
     }
   ]
