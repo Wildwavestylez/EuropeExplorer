@@ -1,5 +1,5 @@
 {
-  "registry_version": 83,
+  "registry_version": 84,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -5039,7 +5039,48 @@
       ],
       "editorial_notes": "Jedno z nejstarších sídel jihovýchodní Moravy, původně osada u brodu přes Olšavu; první písemná zmínka 1131, královským městem od 29. října 1272. Historická radnice na Masarykově náměstí má figurku Černého Janka a hodinový stroj z roku 1723. Město je spojeno s Janem Amosem Komenským a jeho muzeem; historické jádro s kostely, dominikánským klášterem, zámkem a zbytky opevnění je městskou památkovou zónou od roku 1990. Reprezentativní bod je u Masarykova náměstí.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-rosice",
+      "name": "Rosice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/rosice",
+      "source_file": "functions/[lang]/places/czechia/rosice.js",
+      "coordinates": {
+        "lat": 49.182445,
+        "lon": 16.386256
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rosice",
+        "de": "Rosice",
+        "en": "Rosice",
+        "es": "Rosice",
+        "fr": "Rosice",
+        "it": "Rosice",
+        "nl": "Rosice"
+      },
+      "aliases": [
+        "Rosice u Brna",
+        "Rossitz"
+      ],
+      "editorial_notes": "Historické město nad údolím Bobravy s gotickými kořeny a renesančním zámkem Žerotínů. Jan starší ze Žerotína získal panství roku 1562; roku 1607 zámek hostil důležitá jednání o moravsko-rakousko-uherské konfederaci. Charakteristické jsou arkádové nádvoří, renesanční a barokní štukové stropy a kryt civilní obrany pod zámeckou zahradou.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
-
