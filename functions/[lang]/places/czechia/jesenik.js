@@ -163,7 +163,7 @@ export async function onRequestGet({ params }) {
       '@context': 'https://schema.org',
       '@type': 'City',
       name: 'Jeseník',
-      alternateName: ['Freiwaldau'],
+      alternateName: ['Frývaldov', 'Freiwaldau', 'Vriwald'],
       containedInPlace: { '@type': 'AdministrativeArea', name: 'Olomouc Region' },
       geo: { '@type': 'GeoCoordinates', latitude: 50.2297, longitude: 17.2069 },
       description: t.description,
