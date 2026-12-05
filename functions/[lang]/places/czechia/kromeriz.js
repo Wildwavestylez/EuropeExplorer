@@ -4,11 +4,11 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/kromeriz'
 const CENTER = { lat: '49.2994', lon: '17.3932', zoom: '16' }
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Krom%C4%9B%C5%99%C3%AD%C5%BE%2C_Arcibiskupsk%C3%BD_z%C3%A1mek_%2804%29.jpg/768px-Krom%C4%9B%C5%99%C3%AD%C5%BE%2C_Arcibiskupsk%C3%BD_z%C3%A1mek_%2804%29.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Krom%C4%9B%C5%99%C3%AD%C5%BE,_Arcibiskupsk%C3%BD_z%C3%A1mek_(04).jpg',
-  author: 'Radim Holiš',
-  license: 'CC BY-SA 3.0 CZ',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/cz/'
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Z%C3%A1mek_Krom%C4%9B%C5%99%C3%AD%C5%BE.JPG/1280px-Z%C3%A1mek_Krom%C4%9B%C5%99%C3%AD%C5%BE.JPG',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Z%C3%A1mek_Krom%C4%9B%C5%99%C3%AD%C5%BE.JPG',
+  author: 'Bjalek Michal',
+  license: 'CC BY-SA 3.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
 }
 const SUPPORTED = ["cs","de","en","es","fr","it","nl"]
 const COUNTRY = {
@@ -33,7 +33,7 @@ const LANGS = {
     "story": "Kroměříž vyrostla u brodu přes Moravu na křižovatce obchodních cest. První písemná zmínka o místě zvaném Cromesir pochází z roku 1141; městem se stala ve 13. století za olomouckého biskupa Bruna ze Schauenburku. Její dnešní podobu zásadně ovlivnil biskup Karel II. z Lichtenštejna-Kastelkornu, který po třicetileté válce obnovil rezidenci a vytvořil reprezentativní zahradní areál. Květná zahrada, založená v letech 1665–1675, dodnes uchovává barokní geometrii, centrální rotundu, vodní prvky a 244 metrů dlouhou kolonádu. Podzámecká zahrada se naopak proměnila v rozlehlý krajinářský park. Zámek s oběma zahradami byl roku 1998 zapsán na seznam UNESCO. Roku 1848 se zde navíc na čas usadil ústavodárný říšský sněm. Kroměříž tak spojuje zahradní umění, církevní moc i evropské politické dějiny.",
     "factLabel": "Věděli jste?",
     "fact": "Květná zahrada vznikala v letech 1665–1675 a její kolonáda měří 244 metrů.",
-    "imageAlt": "Věž Arcibiskupského zámku v Kroměříži s hodinami a barokní architekturou",
+    "imageAlt": "Arcibiskupský zámek v Kroměříži s výraznou věží a barokní fasádou",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -48,7 +48,7 @@ const LANGS = {
     "story": "Kremsier entstand an einer Furt über die March und an wichtigen Handelswegen. Der Ort wird 1141 erstmals als Cromesir erwähnt; im 13. Jahrhundert erhob ihn Bischof Bruno von Schauenburg zur Stadt. Seine prägende Gestalt erhielt Kremsier unter Bischof Karl II. von Liechtenstein-Kastelkorn. Nach den Verwüstungen des Dreißigjährigen Krieges ließ er die Residenz erneuern und eine repräsentative Gartenanlage schaffen. Der Blumengarten, zwischen 1665 und 1675 angelegt, bewahrt seine barocke Geometrie mit Rotunde, Wasseranlagen und einer 244 Meter langen Kolonnade. Der Schlossgarten entwickelte sich dagegen zu einem weitläufigen Landschaftspark. Schloss und beide Gärten wurden 1998 in die UNESCO-Welterbeliste aufgenommen.",
     "factLabel": "Schon gewusst?",
     "fact": "Der Blumengarten entstand zwischen 1665 und 1675; seine Kolonnade ist 244 Meter lang.",
-    "imageAlt": "Uhrturm des Erzbischöflichen Schlosses in Kremsier mit barocker Architektur",
+    "imageAlt": "Das Erzbischöfliche Schloss in Kremsier mit markantem Turm und barocker Fassade",
     "back": "Zurück zu Europe Explorer"
   },
   "en": {
@@ -63,7 +63,7 @@ const LANGS = {
     "story": "Kroměříž grew beside a ford across the River Morava, where important trade routes met. The settlement appears in records in 1141 as Cromesir and became a town in the thirteenth century under Bishop Bruno of Schauenburg. Its defining transformation came under Bishop Karl II von Liechtenstein-Castelcorn. After the Thirty Years’ War, he rebuilt the residence and created an ambitious garden ensemble. The Flower Garden, laid out between 1665 and 1675, preserves its formal Baroque design, with a central rotunda, water features and a 244-metre colonnade. The adjoining Chateau Garden gradually became a spacious landscape park. Together with the château, both gardens were inscribed on the UNESCO World Heritage List in 1998.",
     "factLabel": "Did you know?",
     "fact": "The Flower Garden was created between 1665 and 1675, and its colonnade is 244 metres long.",
-    "imageAlt": "Clock tower of the Archbishop’s Château in Kroměříž with Baroque architecture",
+    "imageAlt": "The Archbishop’s Château in Kroměříž with its distinctive tower and Baroque façade",
     "back": "Back to Europe Explorer"
   },
   "es": {
@@ -78,7 +78,7 @@ const LANGS = {
     "story": "Kroměříž nació junto a un vado del río Morava, en el cruce de rutas comerciales. El lugar aparece documentado en 1141 como Cromesir y obtuvo rango de ciudad en el siglo XIII bajo el obispo Bruno de Schauenburg. Su transformación decisiva llegó con el obispo Carlos II de Liechtenstein-Castelcorn. Tras los daños de la guerra de los Treinta Años, reconstruyó la residencia y creó un gran conjunto de jardines. El Jardín de las Flores, diseñado entre 1665 y 1675, conserva su composición barroca geométrica, con rotonda central, juegos de agua y una columnata de 244 metros. El Jardín del Palacio evolucionó hasta convertirse en un amplio parque paisajístico. El palacio y ambos jardines ingresaron en la lista del Patrimonio Mundial de la UNESCO en 1998.",
     "factLabel": "¿Sabías que…?",
     "fact": "El Jardín de las Flores se creó entre 1665 y 1675 y su columnata mide 244 metros.",
-    "imageAlt": "Torre del reloj del Palacio Arzobispal de Kroměříž con arquitectura barroca",
+    "imageAlt": "El Palacio Arzobispal de Kroměříž con su torre y fachada barroca",
     "back": "Volver a Europe Explorer"
   },
   "fr": {
@@ -93,7 +93,7 @@ const LANGS = {
     "story": "Kroměříž s’est développée près d’un gué sur la Morava, au croisement de routes commerciales. Le lieu apparaît dans les sources en 1141 sous le nom de Cromesir et devient une ville au XIIIe siècle sous l’évêque Bruno de Schauenburg. Sa transformation majeure survient sous l’évêque Charles II de Liechtenstein-Castelcorn. Après les ravages de la guerre de Trente Ans, il fait reconstruire la résidence et aménager un ensemble de jardins prestigieux. Le Jardin des Fleurs, créé entre 1665 et 1675, conserve sa composition baroque géométrique, avec rotonde centrale, jeux d’eau et colonnade de 244 mètres. Le Jardin du Château devient progressivement un vaste parc paysager. Le château et les deux jardins sont inscrits au patrimoine mondial de l’UNESCO en 1998.",
     "factLabel": "Le saviez-vous ?",
     "fact": "Le Jardin des Fleurs a été aménagé entre 1665 et 1675 ; sa colonnade mesure 244 mètres.",
-    "imageAlt": "Tour-horloge du château archiépiscopal de Kroměříž et son architecture baroque",
+    "imageAlt": "Le château archiépiscopal de Kroměříž et sa façade baroque",
     "back": "Retour à Europe Explorer"
   },
   "it": {
@@ -108,7 +108,7 @@ const LANGS = {
     "story": "Kroměříž nacque accanto a un guado sul fiume Morava, all’incrocio di importanti vie commerciali. Il luogo compare nei documenti nel 1141 con il nome latino di Cromesir e divenne città nel XIII secolo sotto il vescovo Bruno di Schauenburg. La trasformazione decisiva arrivò con il vescovo Carlo II di Liechtenstein-Castelcorn. Dopo le devastazioni della guerra dei Trent’anni, fece ricostruire la residenza e realizzare un grande complesso di giardini. Il Giardino dei Fiori, progettato tra il 1665 e il 1675, conserva la composizione barocca con rotonda centrale, giochi d’acqua e un colonnato lungo 244 metri. Il Giardino del Castello si trasformò invece in un vasto parco paesaggistico. Il castello e i due giardini entrarono nella lista UNESCO nel 1998.",
     "factLabel": "Lo sapevi?",
     "fact": "Il Giardino dei Fiori fu realizzato tra il 1665 e il 1675 e il suo colonnato è lungo 244 metri.",
-    "imageAlt": "Torre dell’orologio del Castello arcivescovile di Kroměříž con architettura barocca",
+    "imageAlt": "Il Castello arcivescovile di Kroměříž con la sua torre e facciata barocca",
     "back": "Torna a Europe Explorer"
   },
   "nl": {
@@ -123,7 +123,7 @@ const LANGS = {
     "story": "Kroměříž ontstond bij een voorde in de Morava, op het kruispunt van belangrijke handelsroutes. De plaats wordt in 1141 vermeld als Cromesir en kreeg in de dertiende eeuw stadsrechten onder bisschop Bruno van Schauenburg. De grote verandering volgde onder bisschop Karl II von Liechtenstein-Castelcorn. Na de verwoestingen van de Dertigjarige Oorlog liet hij de residentie herbouwen en een indrukwekkend tuinencomplex aanleggen. De Bloementuin, ontworpen tussen 1665 en 1675, behield haar barokke aanleg met een centrale rotonde, waterpartijen en een 244 meter lange colonnade. De Kasteeltuin ontwikkelde zich tot een uitgestrekt landschapspark. Het kasteel en beide tuinen werden in 1998 opgenomen op de Werelderfgoedlijst van UNESCO.",
     "factLabel": "Wist je dat?",
     "fact": "De Bloementuin werd tussen 1665 en 1675 aangelegd en de colonnade is 244 meter lang.",
-    "imageAlt": "Klokkentoren van het aartsbisschoppelijk kasteel in Kroměříž met barokke architectuur",
+    "imageAlt": "Het aartsbisschoppelijk kasteel van Kroměříž met zijn toren en barokke gevel",
     "back": "Terug naar Europe Explorer"
   }
 }
@@ -203,7 +203,7 @@ export async function onRequestGet({ params }) {
     '<main>',
     '<section class="hero"><div class="crumb">' + breadcrumbHtml(lang) + '</div><div class="hero-grid">',
     '<div class="copy"><p class="kicker">' + escapeHtml(t.kicker) + '</p><h1>Kroměříž</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><div class="hero-action"><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div></div>',
-    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="2448" height="3264" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure>',
+    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="3872" height="2592" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure>',
     '</div></section>',
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section>',
     discovery,
