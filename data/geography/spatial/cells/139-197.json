@@ -33,6 +33,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-litovel",
+      "name": "Litovel",
+      "route": "/places/czechia/litovel",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7016,
+        "lon": 17.0752
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Litovel",
+        "de": "Littau",
+        "en": "Litovel",
+        "es": "Litovel",
+        "fr": "Litovel",
+        "it": "Litovel",
+        "nl": "Litovel"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-olomouc",
       "name": "Olomouc",
       "route": "/places/czechia/olomouc",
