@@ -2,7 +2,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/roznov-pod-radhostem'
-const CENTER = { lat: '49.4600', lon: '18.1460', zoom: '15' }
+const CENTER = { lat: '49.45811369127332', lon: '18.142359272300606', zoom: '15' }
 const PHOTO = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Jurkovi%C4%8Dova_rozhledna%2C_Karl%C5%AFv_kopec%2C_Ro%C5%BEnov_pod_Radho%C5%A1t%C4%9Bm.jpg/960px-Jurkovi%C4%8Dova_rozhledna%2C_Karl%C5%AFv_kopec%2C_Ro%C5%BEnov_pod_Radho%C5%A1t%C4%9Bm.jpg",
   "filePage": "https://commons.wikimedia.org/wiki/File:Jurkovi%C4%8Dova_rozhledna,_Karl%C5%AFv_kopec,_Ro%C5%BEnov_pod_Radho%C5%A1t%C4%9Bm.jpg",
