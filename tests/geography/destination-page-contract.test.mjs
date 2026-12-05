@@ -103,3 +103,16 @@ test('Uničov localized stories and town hall photo credit satisfy the destinati
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
   }
 })
+
+test('Hranice localized stories and Baroque church photo credit satisfy the destination contract', async () => {
+  const route = await import(new URL('../../functions/[lang]/places/czechia/hranice.js', import.meta.url))
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const response = await route.onRequestGet({ params: { lang: locale } })
+    assert.equal(response.status, 200, 'Hranice page returns HTTP 200 for ' + locale)
+    const html = await response.text()
+    assert.ok(html.includes('Hranice%2C_kostel_St%C4%9Bt%C3%AD'), 'Hranice landmark image is present for ' + locale)
+    assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
+    const story = extractStory(html, 'Hranice', locale)
+    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+  }
+})

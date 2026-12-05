@@ -82,7 +82,7 @@ test("Central Moravia hub is linked from Czechia and lists implemented city guid
   assert.equal(region.route, "/places/czechia/central-moravia");
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
-  assert.deepEqual(region.destination_ids, ["cz-olomouc", "cz-litovel", "cz-unicov", "cz-prostejov", "cz-prerov"]);
+  assert.deepEqual(region.destination_ids, ["cz-olomouc", "cz-litovel", "cz-unicov", "cz-prostejov", "cz-prerov", "cz-hranice"]);
   assert.ok(region.editorial_notes.includes("Olomoucký a Zlínský kraj"));
   assert.ok(countrySource.includes("regionCard(t.centralMoravia, '/' + lang + '/places/czechia/central-moravia')"));
   assert.ok(pageSource.includes("const PLACES = [") && pageSource.includes("Olomouc") && pageSource.includes("Litovel") && pageSource.includes("Uničov") && pageSource.includes("Prostějov") && pageSource.includes("Přerov"));

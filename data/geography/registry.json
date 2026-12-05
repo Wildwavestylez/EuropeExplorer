@@ -1,5 +1,5 @@
 {
-  "registry_version": 72,
+  "registry_version": 73,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -4580,6 +4580,50 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-hranice",
+      "name": "Hranice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/hranice",
+      "source_file": "functions/[lang]/places/czechia/hranice.js",
+      "coordinates": {
+        "lat": 49.5486,
+        "lon": 17.7343
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hranice",
+        "de": "Mährisch Weißkirchen",
+        "en": "Hranice",
+        "es": "Hranice",
+        "fr": "Hranice",
+        "it": "Hranice",
+        "nl": "Hranice"
+      },
+      "aliases": [
+        "Hranice na Moravě",
+        "Mährisch Weißkirchen",
+        "Weißkirchen in Mähren",
+        "Weisskirchen in Mähren"
+      ],
+      "editorial_notes": "Historické město v Moravské bráně, jehož nejstarší zmínka pochází z listinného falza datovaného rokem 1169; městská práva se formovala od roku 1276 a byla dokončena roku 1292. Za Pernštejnů se Hranice rozvinuly v opevněné hospodářské centrum. Historické jádro tvoří renesanční zámek s unikátně proskleným nádvořím, stará radnice a barokní kostel Stětí svatého Jana Křtitele na Masarykově náměstí. Významnou památkou židovské komunity je synagoga z roku 1863 v maursko-byzantském stylu. V okolní krajině leží Hranická propast s potvrzenou hloubkou 519,5 metru. Reprezentativní bod: historické centrum u kostela Stětí svatého Jana Křtitele a Masarykova náměstí.",
+      "created_from": "new_destination_landing_page"
     }
   ]
 }
