@@ -17,6 +17,10 @@ if (requested && !requested.includes('*') && pages.length !== requested.length) 
   })
 }
 
+function shouldRunCitySpecific(slug) {
+  return !requested || requested.includes('*') || requested.includes('/places/czechia/' + slug)
+}
+
 function extractStory(html, label, locale) {
   const sectionStart = html.indexOf('<section class="story"')
   const headingEnd = html.indexOf('</h2>', sectionStart)
@@ -50,69 +54,89 @@ for (const page of pages) {
   })
 }
 
-test('Olomouc editorial stories stay within the 700–800 character target in all locales', async () => {
-  const route = await import(new URL('../../functions/[lang]/places/czechia/olomouc.js', import.meta.url))
-  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
-    const response = await route.onRequestGet({ params: { lang: locale } })
-    const html = await response.text()
-    assert.ok(html.includes('Holy_Trinity_Column-2.jpg'), 'licensed landmark image is present for ' + locale)
-    assert.ok(html.includes('CC BY 4.0'), 'photo license credit is present for ' + locale)
-    const story = extractStory(html, 'Olomouc', locale)
-    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
-  }
-})
-test('Přerov editorial stories and landmark photo credit satisfy the localized contract', async () => {
-  const route = await import(new URL('../../functions/[lang]/places/czechia/prerov.js', import.meta.url))
-  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
-    const response = await route.onRequestGet({ params: { lang: locale } })
-    assert.equal(response.status, 200, 'Přerov page returns HTTP 200 for ' + locale)
-    const html = await response.text()
-    assert.ok(html.includes('P%C5%99erov%2C_Horn%C3%AD_n%C3%A1m%C4%9Bst%C3%AD'), 'Přerov landmark image is present for ' + locale)
-    assert.ok(html.includes('CC BY 3.0'), 'photo license credit is present for ' + locale)
-    const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
-    assert.ok(match, 'Přerov story is rendered for ' + locale)
-    const story = match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
-    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
-  }
-})
+if (shouldRunCitySpecific('olomouc')) {
+  test('Olomouc editorial stories stay within the 700–800 character target in all locales', async () => {
+    const route = await import(new URL('../../functions/[lang]/places/czechia/olomouc.js', import.meta.url))
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+      const response = await route.onRequestGet({ params: { lang: locale } })
+      const html = await response.text()
+      assert.ok(html.includes('Holy_Trinity_Column-2.jpg'), 'licensed landmark image is present for ' + locale)
+      assert.ok(html.includes('CC BY 4.0'), 'photo license credit is present for ' + locale)
+      const story = extractStory(html, 'Olomouc', locale)
+      assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+    }
+  })
+  
+}
 
+if (shouldRunCitySpecific('prerov')) {
+  test('Přerov editorial stories and landmark photo credit satisfy the localized contract', async () => {
+    const route = await import(new URL('../../functions/[lang]/places/czechia/prerov.js', import.meta.url))
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+      const response = await route.onRequestGet({ params: { lang: locale } })
+      assert.equal(response.status, 200, 'Přerov page returns HTTP 200 for ' + locale)
+      const html = await response.text()
+      assert.ok(html.includes('P%C5%99erov%2C_Horn%C3%AD_n%C3%A1m%C4%9Bst%C3%AD'), 'Přerov landmark image is present for ' + locale)
+      assert.ok(html.includes('CC BY 3.0'), 'photo license credit is present for ' + locale)
+      const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
+      assert.ok(match, 'Přerov story is rendered for ' + locale)
+      const story = match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+      assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+    }
+  })
+  
+  
+  
+}
 
-test('Litovel localized story and public-domain town hall photo satisfy the page contract', async () => {
-  const route = await import(new URL('../../functions/[lang]/places/czechia/litovel.js', import.meta.url))
-  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
-    const response = await route.onRequestGet({ params: { lang: locale } })
-    assert.equal(response.status, 200, 'Litovel page returns HTTP 200 for ' + locale)
-    const html = await response.text()
-    assert.ok(html.includes('Litovel_-_radnice.JPG'), 'Litovel town hall image is present for ' + locale)
-    assert.ok(html.includes('Public domain'), 'photo license credit is present for ' + locale)
-    const story = extractStory(html, 'Litovel', locale)
-    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
-  }
-})
+if (shouldRunCitySpecific('litovel')) {
+  test('Litovel localized story and public-domain town hall photo satisfy the page contract', async () => {
+    const route = await import(new URL('../../functions/[lang]/places/czechia/litovel.js', import.meta.url))
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+      const response = await route.onRequestGet({ params: { lang: locale } })
+      assert.equal(response.status, 200, 'Litovel page returns HTTP 200 for ' + locale)
+      const html = await response.text()
+      assert.ok(html.includes('Litovel_-_radnice.JPG'), 'Litovel town hall image is present for ' + locale)
+      assert.ok(html.includes('Public domain'), 'photo license credit is present for ' + locale)
+      const story = extractStory(html, 'Litovel', locale)
+      assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+    }
+  })
+  
+  
+  
+}
 
+if (shouldRunCitySpecific('unicov')) {
+  test('Uničov localized stories and town hall photo credit satisfy the destination contract', async () => {
+    const route = await import(new URL('../../functions/[lang]/places/czechia/unicov.js', import.meta.url))
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+      const response = await route.onRequestGet({ params: { lang: locale } })
+      assert.equal(response.status, 200, 'Uničov page returns HTTP 200 for ' + locale)
+      const html = await response.text()
+      assert.ok(html.includes('Uni%C4%8Dov_-_Townhall.jpg'), 'Uničov town hall image is present for ' + locale)
+      assert.ok(html.includes('CC BY-SA 3.0'), 'photo license credit is present for ' + locale)
+      const story = extractStory(html, 'Uničov', locale)
+      assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+    }
+  })
+  
+  
+}
 
-test('Uničov localized stories and town hall photo credit satisfy the destination contract', async () => {
-  const route = await import(new URL('../../functions/[lang]/places/czechia/unicov.js', import.meta.url))
-  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
-    const response = await route.onRequestGet({ params: { lang: locale } })
-    assert.equal(response.status, 200, 'Uničov page returns HTTP 200 for ' + locale)
-    const html = await response.text()
-    assert.ok(html.includes('Uni%C4%8Dov_-_Townhall.jpg'), 'Uničov town hall image is present for ' + locale)
-    assert.ok(html.includes('CC BY-SA 3.0'), 'photo license credit is present for ' + locale)
-    const story = extractStory(html, 'Uničov', locale)
-    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
-  }
-})
+if (shouldRunCitySpecific('hranice')) {
+  test('Hranice localized stories and Baroque church photo credit satisfy the destination contract', async () => {
+    const route = await import(new URL('../../functions/[lang]/places/czechia/hranice.js', import.meta.url))
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+      const response = await route.onRequestGet({ params: { lang: locale } })
+      assert.equal(response.status, 200, 'Hranice page returns HTTP 200 for ' + locale)
+      const html = await response.text()
+      assert.ok(html.includes('Hranice%2C_kostel_St%C4%9Bt%C3%AD'), 'Hranice landmark image is present for ' + locale)
+      assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
+      const story = extractStory(html, 'Hranice', locale)
+      assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+    }
+  })
+  
+}
 
-test('Hranice localized stories and Baroque church photo credit satisfy the destination contract', async () => {
-  const route = await import(new URL('../../functions/[lang]/places/czechia/hranice.js', import.meta.url))
-  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
-    const response = await route.onRequestGet({ params: { lang: locale } })
-    assert.equal(response.status, 200, 'Hranice page returns HTTP 200 for ' + locale)
-    const html = await response.text()
-    assert.ok(html.includes('Hranice%2C_kostel_St%C4%9Bt%C3%AD'), 'Hranice landmark image is present for ' + locale)
-    assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
-    const story = extractStory(html, 'Hranice', locale)
-    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
-  }
-})
