@@ -1,5 +1,5 @@
 {
-  "registry_version": 77,
+  "registry_version": 78,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -742,6 +742,59 @@
       "indexing_status": "unknown",
       "route": "/places/czechia/south-moravia",
       "source_file": "functions/[lang]/places/czechia/south-moravia.js"
+    },
+    {
+      "id": "cz-moravian-karst",
+      "name": "Moravský kras",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "natural",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moravský kras",
+        "de": "Mährischer Karst",
+        "en": "Moravian Karst",
+        "es": "Karst de Moravia",
+        "fr": "Karst morave",
+        "it": "Carso moravo",
+        "nl": "Moravische Karst"
+      },
+      "aliases": [
+        "Moravian Karst",
+        "Mährischer Karst",
+        "Karst de Moravie",
+        "Carso moravo"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ],
+        "bbox": [
+          16.55,
+          49.25,
+          16.85,
+          49.47
+        ]
+      },
+      "editorial_notes": "Přírodní oblast a chráněná krajinná oblast; nejde o správní region. Stránka představuje krajinu jako celek a návštěvnické body nechává na existující interaktivní mapové/PSČ vrstvě.",
+      "created_from": "regional_hub_landing_page",
+      "route": "/places/czechia/moravsky-kras",
+      "source_file": "functions/[lang]/places/czechia/moravsky-kras.js"
     }
   ]
 }
