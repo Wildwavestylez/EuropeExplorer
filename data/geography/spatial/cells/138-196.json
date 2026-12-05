@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-lednicko-valticky-areal",
+      "name": "Lednicko-valtický areál",
+      "route": "/places/czechia/lednicko-valticky-areal",
+      "country_code": "CZ",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 48.799944,
+        "lon": 16.803386
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lednicko-valtický areál",
+        "de": "Kulturlandschaft Lednice-Valtice",
+        "en": "Lednice-Valtice Cultural Landscape",
+        "es": "Paisaje cultural de Lednice-Valtice",
+        "fr": "Paysage culturel de Lednice-Valtice",
+        "it": "Paesaggio culturale di Lednice-Valtice",
+        "nl": "Cultuurlandschap Lednice-Valtice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-znojmo",
       "name": "Znojmo",
       "route": "/places/czechia/znojmo",
