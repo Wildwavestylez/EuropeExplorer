@@ -1,5 +1,5 @@
 {
-  "registry_version": 27,
+  "registry_version": 28,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -619,6 +619,45 @@
       "indexing_status": "unknown",
       "route": "/places/czechia/north-moravia-silesia",
       "source_file": "functions/[lang]/places/czechia/north-moravia-silesia.js"
+    },
+    {
+      "id": "cz-central-moravia",
+      "name": "Střední Morava",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "tourism",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/central-moravia",
+      "source_file": "functions/[lang]/places/czechia/central-moravia.js",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Střední Morava",
+        "de": "Mittelmähren",
+        "en": "Central Moravia",
+        "es": "Moravia Central",
+        "fr": "Moravie centrale",
+        "it": "Moravia centrale",
+        "nl": "Centraal-Moravië"
+      },
+      "aliases": [
+        "Central Moravia",
+        "Mittelmähren"
+      ],
+      "editorial_notes": "Redakčně vymezený turisticko-geografický celek zahrnující Olomoucký a Zlínský kraj. Nejde o historickou zemi ani samostatnou správní jednotku. Rozcestník představuje Hanou, Olomouc a Litovelské Pomoraví, severní podhůří Jeseníků, Hostýnské vrchy, Valašsko, Slovácko a Bílé Karpaty. destination_ids je zatím prázdné: města a další cíle se přidají až po ověření, že mají vlastní dokončené stránky Europe Exploreru."
     }
   ]
 }
