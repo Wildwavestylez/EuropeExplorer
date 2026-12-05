@@ -184,11 +184,11 @@ const AREAS = {
 const DISTRICT_TOWNS = {
   cs: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', 'svitavy'], ['Ústí nad Orlicí', null]],
   de: [['Königgrätz', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jitschin', null], ['Nachod', 'nachod'], ['Reichenau an der Knieschna', null], ['Trautenau', null], ['Chrudim', null], ['Pardubitz', null], ['Zwittau', 'svitavy'], ['Wildenschwert', null]],
-  en: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]],
-  es: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]],
-  fr: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]],
-  it: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]],
-  nl: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', null], ['Ústí nad Orlicí', null]]
+  en: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', 'svitavy'], ['Ústí nad Orlicí', null]],
+  es: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', 'svitavy'], ['Ústí nad Orlicí', null]],
+  fr: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', 'svitavy'], ['Ústí nad Orlicí', null]],
+  it: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', 'svitavy'], ['Ústí nad Orlicí', null]],
+  nl: [['Hradec Králové', 'hradec-kralove'], ['Jaroměř', 'jaromer'], ['Jičín', null], ['Náchod', 'nachod'], ['Rychnov nad Kněžnou', null], ['Trutnov', null], ['Chrudim', null], ['Pardubice', null], ['Svitavy', 'svitavy'], ['Ústí nad Orlicí', null]]
 }
 
 function escapeHtml(value = '') {
