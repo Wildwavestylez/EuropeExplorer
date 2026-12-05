@@ -366,6 +366,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-zlin",
+      "name": "Zlín",
+      "route": "/places/czechia/zlin",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.222775,
+        "lon": 17.659306
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zlín",
+        "de": "Zlin",
+        "en": "Zlín",
+        "es": "Zlín",
+        "fr": "Zlín",
+        "it": "Zlín",
+        "nl": "Zlín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
