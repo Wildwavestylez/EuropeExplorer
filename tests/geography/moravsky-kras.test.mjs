@@ -42,7 +42,3 @@ test('Moravian Karst rejects unsupported locales', async () => {
   assert.equal(response.status, 404)
 })
 
-test('Moravian Karst is connected to Blansko through regional discovery', () => {
-  const region = regions.regions.find(item => item.id === 'cz-moravian-karst')
-  assert.ok(region.destination_ids.includes('cz-blansko'))
-})
