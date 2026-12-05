@@ -21,8 +21,8 @@ test('Zlín renders a complete localized destination page in all seven locales',
       lon: '17.659306'
     })
     assert.deepEqual(failures, [], locale + ': shared destination page contract')
-    assert.ok(html.includes('ŠJů'), locale + ': image attribution')
-    assert.ok(html.includes('CC BY 4.0'), locale + ': image license')
+    assert.ok(html.includes('NearEMPTiness'), locale + ': image attribution')
+    assert.ok(html.includes('CC BY-SA 4.0'), locale + ': image license')
     assert.ok(html.includes('Baťův mrakodrap') || html.includes('Baťa-Wolkenkratzer') || html.includes('Baťa skyscraper') || html.includes('rascacielos Baťa') || html.includes('gratte-ciel Baťa') || html.includes('grattacielo Baťa') || html.includes('Baťa-wolkenkrabber'), locale + ': localized landmark story')
     assert.ok(!html.includes('PSČ'), locale + ': no internal postal data')
     const story = html.match(/<section class="story"[^>]*>[\s\S]*?<p>([\s\S]*?)<\/p>/)
