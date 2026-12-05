@@ -56,6 +56,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-prostejov",
+      "name": "Prostějov",
+      "route": "/places/czechia/prostejov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.472214,
+        "lon": 17.109372
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prostějov",
+        "de": "Proßnitz",
+        "en": "Prostějov",
+        "es": "Prostějov",
+        "fr": "Prostějov",
+        "it": "Prostějov",
+        "nl": "Prostějov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

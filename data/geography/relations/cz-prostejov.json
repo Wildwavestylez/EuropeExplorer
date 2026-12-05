@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-prostejov",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 48
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "cz-bruntal",
+        "name": "Bruntál",
+        "route": "/places/czechia/bruntal",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 73
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 48
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Mährisch Schönberg",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "cz-bruntal",
+        "name": "Freudenthal",
+        "route": "/places/czechia/bruntal",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Neu Titschein",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Böhmisch Trübau",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Leitomischl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 73
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 48
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "cz-bruntal",
+        "name": "Bruntál",
+        "route": "/places/czechia/bruntal",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 73
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 48
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "cz-bruntal",
+        "name": "Bruntál",
+        "route": "/places/czechia/bruntal",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 73
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 48
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "cz-bruntal",
+        "name": "Bruntál",
+        "route": "/places/czechia/bruntal",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 73
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 48
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "cz-bruntal",
+        "name": "Bruntál",
+        "route": "/places/czechia/bruntal",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 73
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 48
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 49
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "cz-bruntal",
+        "name": "Bruntál",
+        "route": "/places/czechia/bruntal",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 73
+      }
+    ]
+  }
+}

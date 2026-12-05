@@ -71,6 +71,7 @@ const loaders = {
   "cz-prague-wenceslas-square": () => import("../../data/geography/relations/cz-prague-wenceslas-square.json", { assert: { type: "json" } }),
   "cz-prestice": () => import("../../data/geography/relations/cz-prestice.json", { assert: { type: "json" } }),
   "cz-pribram": () => import("../../data/geography/relations/cz-pribram.json", { assert: { type: "json" } }),
+  "cz-prostejov": () => import("../../data/geography/relations/cz-prostejov.json", { assert: { type: "json" } }),
   "cz-rakovnik": () => import("../../data/geography/relations/cz-rakovnik.json", { assert: { type: "json" } }),
   "cz-rokycany": () => import("../../data/geography/relations/cz-rokycany.json", { assert: { type: "json" } }),
   "cz-rumburk": () => import("../../data/geography/relations/cz-rumburk.json", { assert: { type: "json" } }),
