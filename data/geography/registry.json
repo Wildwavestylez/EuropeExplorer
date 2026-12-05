@@ -1,5 +1,5 @@
 {
-  "registry_version": 91,
+  "registry_version": 92,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -5247,6 +5247,47 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-boskovice",
+      "name": "Boskovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/boskovice",
+      "source_file": "functions/[lang]/places/czechia/boskovice.js",
+      "coordinates": {
+        "lat": 49.4875,
+        "lon": 16.6599
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Boskovice",
+        "de": "Boskovice",
+        "en": "Boskovice",
+        "es": "Boskovice",
+        "fr": "Boskovice",
+        "it": "Boskovice",
+        "nl": "Boskovice"
+      },
+      "aliases": [
+        "Boskowitz"
+      ],
+      "editorial_notes": "Historické město na severu jižní Moravy s mimořádně zachovalou židovskou čtvrtí, synagogou Maior z roku 1639, mikve a rozsáhlým židovským hřbitovem. Nad městem stojí goticko-renesanční hradní zřícenina a v centru empírový zámek spojený s rodem Mensdorff-Pouilly.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
