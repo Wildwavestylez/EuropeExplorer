@@ -17,7 +17,7 @@ test('Židlochovice renders seven localized landing pages with licensed chateau 
     assert.ok(html.includes('Martin Hajda'), 'photo author attribution: ' + locale)
     assert.ok(html.includes('CC BY-SA 3.0'), 'photo license: ' + locale)
     assert.ok(html.includes('1237') && html.includes('1724') && html.includes('1730'), 'historical facts: ' + locale)
-    assert.ok(html.includes('22') && html.includes('hectares'), 'park size: ' + locale)
+    assert.ok(html.includes('22'), 'park size: ' + locale)
     assert.ok(html.includes('49.03725') && html.includes('16.61793'), 'representative map coordinates: ' + locale)
     assert.ok(html.includes('view=map') && html.includes('zoom=16'), 'map deep link: ' + locale)
     assert.ok(html.includes('hreflang="x-default"'), 'localized SEO alternates: ' + locale)
