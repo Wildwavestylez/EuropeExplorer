@@ -1,5 +1,5 @@
 {
-  "registry_version": 70,
+  "registry_version": 71,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -4494,6 +4494,47 @@
         "Hana Venice"
       ],
       "editorial_notes": "Historické královské město na šesti ramenech Moravy, založené Přemyslem Otakarem II. přibližně v letech 1252–1256. Přezdívku Hanácké Benátky připomíná říční síť v centru a mlýnský náhon Nečíz pod radniční věží. Radnice je doložena roku 1287; k památkám patří kostel sv. Marka, morový sloup z roku 1724 a Svatojánský most postavený před rokem 1592. Na okraji města začíná CHKO Litovelské Pomoraví s lužními lesy, mokřady a meandry Moravy. Reprezentativní bod: historická radnice na náměstí Přemysla Otakara. Pivovarnická tradice města sahá podle místních historických podkladů do roku 1291; současný pivovar vaří od roku 1893.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-znojmo",
+      "name": "Znojmo",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/znojmo",
+      "source_file": "functions/[lang]/places/czechia/znojmo.js",
+      "coordinates": {
+        "lat": 48.8555,
+        "lon": 16.0488
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Znojmo",
+        "de": "Znaim",
+        "en": "Znojmo",
+        "es": "Znojmo",
+        "fr": "Znojmo",
+        "it": "Znojmo",
+        "nl": "Znojmo"
+      },
+      "aliases": [
+        "Znaim"
+      ],
+      "editorial_notes": "Historické královské město nad údolím Dyje. Přemyslovský hrad s románskou rotundou sv. Kateřiny, založenou před rokem 1100; město se v letech 1222–1226 proměnilo ve velké hrazené královské město za Přemysla Otakara I. a markraběte Vladislava Jindřicha. Výrazné dominanty: kostel sv. Mikuláše, radniční věž, středověké hradby a rozsáhlé podzemí. Reprezentativní bod je historické centrum v okolí Masarykova náměstí.",
       "created_from": "new_destination_landing_page"
     }
   ]
