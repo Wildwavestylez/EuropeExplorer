@@ -157,7 +157,7 @@ export async function onRequestGet({ params }) {
       '@context': 'https://schema.org',
       '@type': 'City',
       name: 'Rožnov pod Radhoštěm',
-      alternateName: ['Valmez', 'Wallachisch Meseritsch'],
+      alternateName: ['Rožnov', 'Rosenau unter dem Radhoscht'],
       containedInPlace: { '@type': 'AdministrativeArea', name: 'Rožnov pod Radhoštěm District, Zlín Region' },
       geo: { '@type': 'GeoCoordinates', latitude: 49.45811369127332, longitude: 18.142359272300606 },
       description: t.description,
