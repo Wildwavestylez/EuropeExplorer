@@ -23,6 +23,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'zabreh.js', slug: '/places/czechia/zabreh', name: 'Zábřeh', lat: '49.8819', lon: '16.872' },
   { file: 'prostejov.js', slug: '/places/czechia/prostejov', name: 'Prostějov', lat: '49.472214', lon: '17.109372' },
   { file: 'olomouc.js', slug: '/places/czechia/olomouc', name: 'Olomouc', lat: '49.593933', lon: '17.250458' },
+  { file: 'unicov.js', slug: '/places/czechia/unicov', name: 'Uničov', lat: '49.7709167', lon: '17.1214361' },
   { file: 'prerov.js', slug: '/places/czechia/prerov', name: 'Přerov', lat: '49.455792', lon: '17.451161' },
   { file: 'litovel.js', slug: '/places/czechia/litovel', name: 'Litovel', lat: '49.701600', lon: '17.075200' },
   { file: 'bohumin.js', slug: '/places/czechia/bohumin', name: 'Bohumín', lat: '49.903203', lon: '18.357958' },
