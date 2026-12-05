@@ -1,5 +1,5 @@
 {
-  "registry_version": 63,
+  "registry_version": 64,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -4200,6 +4200,49 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-jesenik",
+      "name": "Jeseník",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/jesenik",
+      "source_file": "functions/[lang]/places/czechia/jesenik.js",
+      "coordinates": {
+        "lat": 50.2297,
+        "lon": 17.2069
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jeseník",
+        "de": "Freiwaldau",
+        "en": "Jeseník",
+        "es": "Jeseník",
+        "fr": "Jeseník",
+        "it": "Jeseník",
+        "nl": "Jeseník"
+      },
+      "aliases": [
+        "Frývaldov",
+        "Freiwaldau",
+        "Vriwald"
+      ],
+      "editorial_notes": "Historické hornické město v horské kotlině na soutoku Bělé a Staříče. Středověká Vodní tvrz dnes hostí Vlastivědné muzeum Jesenicka. Nad městem leží Gräfenberk, kde Vincenz Priessnitz roku 1822 založil moderní vodoléčebný ústav; Frývaldov byl roku 1947 přejmenován na Jeseník.",
+      "created_from": "city_landing_page_2026"
     }
   ]
 }
