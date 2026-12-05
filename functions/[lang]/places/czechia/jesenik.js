@@ -181,7 +181,7 @@ export async function onRequestGet({ params }) {
     }
   ]
 
-  const discovery = await destinationDiscoveryHtml(lang, 'cz-bruntal')
+  const discovery = await destinationDiscoveryHtml(lang, 'cz-jesenik')
   const html = [
     '<!doctype html>',
     '<html lang="' + lang + '">',

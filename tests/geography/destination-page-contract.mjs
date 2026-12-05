@@ -17,6 +17,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'opava.js', slug: '/places/czechia/opava', name: 'Opava', lat: '49.93886', lon: '17.90264' },
   { file: 'bruntal.js', slug: '/places/czechia/bruntal', name: 'Bruntál', lat: '49.9903794', lon: '17.4647331' },
   { file: 'jesenik.js', slug: '/places/czechia/jesenik', name: 'Jeseník', lat: '50.2297', lon: '17.2069' },
+  { file: 'sumperk.js', slug: '/places/czechia/sumperk', name: 'Šumperk', lat: '49.96537', lon: '16.97058' },
   { file: 'bohumin.js', slug: '/places/czechia/bohumin', name: 'Bohumín', lat: '49.903203', lon: '18.357958' },
   { file: 'most.js', slug: '/places/czechia/most', name: 'Most', lat: '50.5075', lon: '13.6440' },
   { file: 'teplice.js', slug: '/places/czechia/teplice', name: 'Teplice', lat: '50.637778', lon: '13.825306' },

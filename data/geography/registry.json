@@ -1,5 +1,5 @@
 {
-  "registry_version": 64,
+  "registry_version": 65,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -4242,6 +4242,48 @@
         "Vriwald"
       ],
       "editorial_notes": "Historické hornické město v horské kotlině na soutoku Bělé a Staříče. Středověká Vodní tvrz dnes hostí Vlastivědné muzeum Jesenicka. Nad městem leží Gräfenberk, kde Vincenz Priessnitz roku 1822 založil moderní vodoléčebný ústav; Frývaldov byl roku 1947 přejmenován na Jeseník. Reprezentativní bod a mapový výřez míří na Vodní tvrz v historickém centru.",
+      "created_from": "city_landing_page_2026"
+    },
+    {
+      "id": "cz-sumperk",
+      "name": "Šumperk",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/sumperk",
+      "source_file": "functions/[lang]/places/czechia/sumperk.js",
+      "coordinates": {
+        "lat": 49.96537,
+        "lon": 16.97058
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Šumperk",
+        "de": "Mährisch Schönberg",
+        "en": "Šumperk",
+        "es": "Šumperk",
+        "fr": "Šumperk",
+        "it": "Šumperk",
+        "nl": "Šumperk"
+      },
+      "aliases": [
+        "Mährisch Schönberg",
+        "Sumperk"
+      ],
+      "editorial_notes": "Historické město v podhůří Jeseníků s první písemnou zmínkou z roku 1278. V letech 1496–1504 Žerotínové přestavěli původní hrad na renesanční zámek; po požáru roku 1513 vzniklo městské opevnění. Roku 1562 se Šumperk vykoupil z poddanství a stal svobodným královským městem. Později se proslavil textilní výrobou; region poznamenaly čarodějnické procesy v letech 1678–1693. Reprezentativní bod je radnice a mariánský sloup na náměstí Míru.",
       "created_from": "city_landing_page_2026"
     }
   ]
