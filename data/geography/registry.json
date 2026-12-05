@@ -1,5 +1,5 @@
 {
-  "registry_version": 67,
+  "registry_version": 68,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -4368,6 +4368,47 @@
         "Proßnitz"
       ],
       "editorial_notes": "Historické město v srdci Hané, poprvé písemně doložené roku 1141 a povýšené na město roku 1390. Renesanční stará radnice z počátku 16. století připomíná rozkvět za Pernštejnů; nová radnice z let 1911–1914 má 66metrovou věž s astronomickým orlojem, jehož ciferník vychází z astrolábu. V 19. století se Prostějov stal významným centrem textilní a oděvní výroby.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-olomouc",
+      "name": "Olomouc",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/olomouc",
+      "source_file": "functions/[lang]/places/czechia/olomouc.js",
+      "coordinates": {
+        "lat": 49.593933,
+        "lon": 17.250458
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Olomouc",
+        "de": "Olmütz",
+        "en": "Olomouc",
+        "es": "Olomouc",
+        "fr": "Olomouc",
+        "it": "Olomouc",
+        "nl": "Olomouc"
+      },
+      "aliases": [
+        "Olmütz"
+      ],
+      "editorial_notes": "Historické centrum Moravy s raně středověkým knížecím hradem, biskupstvím obnoveným roku 1063 a univerzitou založenou roku 1573. Na Horním náměstí stojí Sloup Nejsvětější Trojice, monument vysoký přibližně 35 metrů, budovaný v letech 1716–1754 a zapsaný na seznam UNESCO roku 2000. Radniční orloj získal po druhé světové válce podobu socialistického realismu. Reprezentativní bod je Sloup Nejsvětější Trojice.",
       "created_from": "new_destination_landing_page"
     }
   ]
