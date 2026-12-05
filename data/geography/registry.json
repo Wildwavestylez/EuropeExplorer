@@ -1,7 +1,7 @@
 {
-  "registry_version": 103,
+  "registry_version": 104,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "supported_languages": [
     "cs",
     "de",
@@ -5582,6 +5582,49 @@
       ],
       "editorial_notes": "Městská landing page pro Břeclav, zaměřená na historický zámek (romantická podoba umělé zříceniny), železniční uzel od roku 1839, synagogu, Lichtenštejnský dům a slovanské Pohansko. Lednicko-valtický areál je širší okolní kulturní krajina, nikoli náhrada vlastního městského obsahu.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-lednicko-valticky-areal",
+      "name": "Lednicko-valtický areál",
+      "country_code": "CZ",
+      "type": "destination_cluster",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/lednicko-valticky-areal",
+      "source_file": "functions/[lang]/places/czechia/lednicko-valticky-areal.js",
+      "coordinates": {
+        "lat": 48.799944,
+        "lon": 16.803386
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lednicko-valtický areál",
+        "de": "Kulturlandschaft Lednice-Valtice",
+        "en": "Lednice-Valtice Cultural Landscape",
+        "es": "Paisaje cultural de Lednice-Valtice",
+        "fr": "Paysage culturel de Lednice-Valtice",
+        "it": "Paesaggio culturale di Lednice-Valtice",
+        "nl": "Cultuurlandschap Lednice-Valtice"
+      },
+      "aliases": [
+        "Lednicko-valtická kulturní krajina",
+        "Lednice-Valtice Cultural Landscape",
+        "Lednice-Valtice UNESCO World Heritage Site"
+      ],
+      "editorial_notes": "Samostatná zastřešující landing page pro celou kulturní krajinu UNESCO Lednice-Valtice. Neduplikuje jednotlivé památky ani jejich mapové piny; představuje komponovanou krajinu mezi Lednicí, Valticemi a Břeclaví jako jeden celek. Reprezentativní bod vychází z oficiálních souřadnic statku UNESCO (48°47′59.8″ N, 16°48′12.19″ E).",
+      "created_from": "new_destination_page"
     }
   ]
 }
