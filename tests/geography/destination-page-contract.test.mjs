@@ -43,10 +43,14 @@ test('Olomouc editorial stories stay within the 700–800 character target in al
     const html = await response.text()
     assert.ok(html.includes('Holy_Trinity_Column-2.jpg'), 'licensed landmark image is present for ' + locale)
     assert.ok(html.includes('CC BY 4.0'), 'photo license credit is present for ' + locale)
-    const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
-    assert.ok(match, 'Olomouc story is rendered for ' + locale)
-    const story = match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
-    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+    const storySection = html.indexOf('<section class="story"')
+    const headingEnd = html.indexOf('</h2>', storySection)
+    const paragraphStart = html.indexOf('<p>', headingEnd) + 3
+    const paragraphEnd = html.indexOf('</p>', paragraphStart)
+    assert.ok(storySection >= 0 && headingEnd >= 0 && paragraphStart >= 3 && paragraphEnd >= paragraphStart, 'Litovel story is rendered for ' + locale)
+    const story = html.slice(paragraphStart, paragraphEnd)    assert.ok(match, 'Olomouc story is rendered for ' + locale)
+    const decodedStory = story.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    assert.ok(decodedStory.length >= 700 && decodedStory.length <= 800, locale + ' story length is ' + decodedStory.length)
   }
 })
 
