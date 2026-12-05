@@ -3,6 +3,7 @@
 const loaders = {
   "cz-benesov": () => import("../../data/geography/relations/cz-benesov.json", { assert: { type: "json" } }),
   "cz-beroun": () => import("../../data/geography/relations/cz-beroun.json", { assert: { type: "json" } }),
+  "cz-blansko": () => import("../../data/geography/relations/cz-blansko.json", { assert: { type: "json" } }),
   "cz-bohumin": () => import("../../data/geography/relations/cz-bohumin.json", { assert: { type: "json" } }),
   "cz-brno": () => import("../../data/geography/relations/cz-brno.json", { assert: { type: "json" } }),
   "cz-bruntal": () => import("../../data/geography/relations/cz-bruntal.json", { assert: { type: "json" } }),
@@ -92,6 +93,7 @@ const loaders = {
   "cz-spilberk": () => import("../../data/geography/relations/cz-spilberk.json", { assert: { type: "json" } }),
   "cz-strakonice": () => import("../../data/geography/relations/cz-strakonice.json", { assert: { type: "json" } }),
   "cz-sumperk": () => import("../../data/geography/relations/cz-sumperk.json", { assert: { type: "json" } }),
+  "cz-svitavy": () => import("../../data/geography/relations/cz-svitavy.json", { assert: { type: "json" } }),
   "cz-tabor": () => import("../../data/geography/relations/cz-tabor.json", { assert: { type: "json" } }),
   "cz-tachov": () => import("../../data/geography/relations/cz-tachov.json", { assert: { type: "json" } }),
   "cz-telc": () => import("../../data/geography/relations/cz-telc.json", { assert: { type: "json" } }),

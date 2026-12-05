@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-svitavy",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Böhmisch Trübau",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Leitomischl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Wildenschwert",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Neustadt in Mähren",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Mährisch Schönberg",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Grünberg",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Littau",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-sumperk",
+        "name": "Šumperk",
+        "route": "/places/czechia/sumperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
+      }
+    ]
+  }
+}

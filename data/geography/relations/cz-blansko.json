@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-blansko",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Proßnitz",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Zwittau",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Neustadt in Mähren",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-prostejov",
+        "name": "Prostějov",
+        "route": "/places/czechia/prostejov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 45
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      }
+    ]
+  }
+}
