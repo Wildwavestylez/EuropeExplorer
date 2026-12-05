@@ -25,6 +25,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'olomouc.js', slug: '/places/czechia/olomouc', name: 'Olomouc', lat: '49.593933', lon: '17.250458' },
   { file: 'unicov.js', slug: '/places/czechia/unicov', name: 'Uničov', lat: '49.7709167', lon: '17.1214361' },
   { file: 'hranice.js', slug: '/places/czechia/hranice', name: 'Hranice', lat: '49.5486', lon: '17.7343' },
+  { file: 'valasske-mezirici.js', slug: '/places/czechia/valasske-mezirici', name: 'Valašské Meziříčí', lat: '49.471944', lon: '17.971667' },
   { file: 'prerov.js', slug: '/places/czechia/prerov', name: 'Přerov', lat: '49.455792', lon: '17.451161' },
   { file: 'litovel.js', slug: '/places/czechia/litovel', name: 'Litovel', lat: '49.701600', lon: '17.075200' },
   { file: 'bohumin.js', slug: '/places/czechia/bohumin', name: 'Bohumín', lat: '49.903203', lon: '18.357958' },
