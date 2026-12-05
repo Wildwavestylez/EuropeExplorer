@@ -16,7 +16,7 @@ test('Hustopeče renders seven localized landing pages with licensed almond-orch
     assert.ok(html.includes('Hustopeče'), 'destination name: ' + locale)
     assert.ok(html.includes('Andrej4502'), 'photo author attribution: ' + locale)
     assert.ok(html.includes('CC BY-SA 4.0'), 'photo license: ' + locale)
-    assert.ok(html.includes('mandlo'), 'almond-orchard story: ' + locale)
+    assert.match(html, /50[., ]?000/, 'almond-orchard history: ' + locale)
     assert.ok(html.includes('1572') && html.includes('1322'), 'town status and wine-seal facts: ' + locale)
     assert.ok(html.includes('48.94085') && html.includes('16.73762'), 'representative map coordinates: ' + locale)
     assert.ok(html.includes('view=map') && html.includes('zoom=16'), 'map deep link: ' + locale)
