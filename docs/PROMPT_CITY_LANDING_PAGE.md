@@ -206,126 +206,93 @@ Neprováděj nesouvisející změny aplikace.
 
 ## 8.1 POVINNÉ ZAŘAZENÍ DO GEOGRAFICKÉ SÍTĚ
 
-**Každá nová landing page je samostatná destinace a musí být zapsána do centrálního registru.** Nestačí vytvořit SSR route ani ručně doplnit kartu na jiné stránce.
+Každá nová landing page je samostatná destinace. Musí být správně zapsaná v `data/geography/registry.json` a zapojená do automatické sítě. Samotná SSR route nestačí.
 
-Povinný postup:
+### Postup při přidání jedné destinace
 
-1. Při prvním městě v pracovní sérii načti geografické README, schéma, pravidla, generátor a relevantní testy. U dalších měst znovu načti pouze soubory, které se změnily nebo jejichž konkrétní pravidlo potřebuješ ověřit.
-2. V registru vyhledej název, alternativní názvy, route i možné existující ID. Pokud záznam existuje, aktualizuj jej; nikdy nezakládej duplicitu.
-3. Ověř kanonický název, stát, typ destinace, skutečnou route, zdrojový soubor a podporované jazykové verze.
-4. Zjisti a ověř reprezentativní souřadnice konkrétního místa, které stránka představuje. U stránky památky použij souřadnice památky, nikoliv automaticky centrum města. Nezaměňuj je za souřadnice mapového výřezu.
-5. Zapiš nebo aktualizuj stabilní záznam v `data/geography/registry.json`. Stav publikace a nasazení musí odpovídat skutečnosti. Samotný commit ani zelený CI build nejsou důkazem veřejného nasazení.
-6. Ověř schéma, jedinečnost ID a route, rozsah souřadnic a existenci zdrojové route.
-7. Pro novou stránku spusť progresivní vyhledávání 30 → 50 → 70 → 100 → 150 km, následně podle růstového faktoru a maximálního poloměru v `data/geography/rules.json`. V každém kole navštiv pouze dosud neprohledané buňky prostorového indexu. Nalezené kandidáty uchovej a jejich Haversinovu vzdálenost počítej pouze jednou pro danou zdrojovou stránku. Jednotlivé jazyky ukončuj samostatně po nalezení osmi výsledků; celé hledání stránky ukonči, jakmile jsou dokončeny všechny její jazyky. Pokud některý jazyk nemá osm výsledků ani po dosažení maximálního poloměru, prohledej pro něj zbývající evropský registr jako bezpečnostní fallback.
-8. Při přidání jediné nové destinace použij inkrementální režim `npm run geography:generate -- --add <destination-id>`. Ten vypočítá sousedy nové stránky a aktualizuje pouze existující zdrojové stránky, u nichž může nová destinace vstoupit do osmi nejbližších. Ostatní vztahy zachová. Režim `--add` používej pouze tehdy, když existující relation shardy a spatial/source-index manifesty odpovídají registru bezprostředně před přidáním nové destinace. Při změně souřadnic, odebrání/pozastavení destinace, více ne-additivních změnách nebo neověřeném výchozím stavu proveď samostatnou úplnou regeneraci.
-9. Ověř pořadí podle nezaokrouhlené Haversinovy vzdálenosti. Zobrazenou vzdálenost lze zaokrouhlit na celé kilometry; zaokrouhlené hodnoty se nesmějí používat pro řazení.
-10. Ověř všech sedm jazyků samostatně. Do každé jazykové verze smějí vstoupit pouze cíle, které mají skutečnou publikovanou route v témže jazyce.
-11. Zkontroluj, že veřejné stránky čtou aktuální vygenerovaný výstup. Žádná stránka nesmí používat zastaralý ruční seznam jako náhradu automatické sítě.
-12. Po nasazení ověř novou stránku a alespoň jednu existující stránku, jejíž seznam se měl změnit. Výslovně rozliš zdrojovou implementaci, úspěšný build, veřejné nasazení, přepočet sítě a skutečné zobrazení odkazu.
+1. Na začátku pracovní série načti geografické README, schéma, pravidla a relevantní části generátoru/testů. U dalších měst znovu otevírej jen soubory, které se změnily nebo jejichž konkrétní pravidlo potřebuješ ověřit.
+2. V registru ověř název, alternativní názvy, ID, stát, typ destinace, route, jazykové verze a případný existující záznam. Existující záznam aktualizuj; nevytvářej duplicitu.
+3. Ověř reprezentativní souřadnice konkrétní destinace. U památky použij její vlastní polohu, ne automaticky centrum města. Souřadnice destinace nezaměňuj za střed mapového výřezu.
+4. Zapiš stabilní záznam do registru. Stav publikace musí odpovídat skutečnosti; commit ani zelený build samy o sobě nepotvrzují veřejné nasazení.
+5. Ověř jedinečnost ID a route, rozsah souřadnic a existenci zdrojové route.
+6. Při přidání jediné nové destinace spusť `npm run geography:generate -- --add <destination-id>`. Inkrementální režim používej jen tehdy, pokud relation shardy a spatial/source-index manifesty odpovídají registru před přidáním. Při změně souřadnic, odebrání či pozastavení destinace, více ne-additivních změnách nebo neověřeném výchozím stavu použij bezpečnou úplnou regeneraci podle pravidel v geografické dokumentaci.
+7. Dodrž algoritmus osmi nejbližších destinací popsaný v části 6. Nepřipravuj ruční seznam sousedů a neupravuj loader ručně.
+8. Ověř, že veřejné stránky používají aktuální vygenerovaný výstup a že každý jazyk zobrazuje pouze cíle se skutečně implementovanou route v témže jazyce.
 
-### Závazná pravidla výběru osmi destinací
+### Úsporný režim geografické práce
 
-**Úsporný režim běžného zpracování:** Kvůli jedné nové stránce nikdy nenačítej ani neprocházej kompletní zdrojové soubory ostatních měst. Pro sousedskou sekci používej pouze metadata geografického registru a předpočítané vztahy. Obsah, rešerši, překlady, fotografie a SEO zpracovávej pouze pro právě zadané město. Úplný audit všech destinací ani úplná regenerace sítě nejsou součástí běžného CITY MODE.
-
-- Každá stránka zobrazuje **přesně osm nejbližších jiných způsobilých destinací**, pokud jich v registru existuje alespoň osm. Pokud jich existuje méně, zobrazí všechny dostupné.
-- Kandidáti se hledají v celé evropské databázi bez ohledu na stát, region nebo hranice, ale **nikoliv jedním plošným prohledáním**. Použij progresivní geografické prstence 30 → 50 → 70 → 100 → 150 km, následně podle konfigurovaného růstového faktoru 1,5.
-- Každé další kolo navštěvuje pouze dosud nenavštívené buňky prostorového indexu; již nalezené kandidáty a jejich jednou vypočtené vzdálenosti zachovává. Kandidát z dříve navštívené buňky se může stát způsobilým až při větším přesném poloměru.
-- Každý jazyk ukonči po nalezení jeho osmi nejbližších výsledků. Celé hledání zdrojové stránky ukonči, jakmile jsou hotové všechny její jazyky. Pokud některý jazyk nemá osm výsledků ani při maximálním poloměru v `data/geography/rules.json`, prohledej pro něj celý zbývající registr jako bezpečnostní fallback. Pevný produktový limit vzdálenosti neexistuje.
-- Rozhoduje výhradně přímá vzdálenost vypočítaná Haversinovou formulí z ověřených reprezentativních souřadnic.
-- Vlastní stránka a duplicitní cíle se vždy vyloučí.
-- Při shodné vzdálenosti rozhoduje stabilní ID, aby byl výsledek deterministický.
-- Rodičovská vazba, významnost, typ destinace, ruční relevance ani ruční pořadí nesmějí změnit výběr nebo pořadí osmi nejbližších.
-- Vzdálenosti se řadí podle přesné vypočtené hodnoty; případné zobrazení v celých kilometrech je pouze prezentační zaokrouhlení.
-
-### Síť se automaticky zpřesňuje s růstem databáze
-
-Velká města mohou mít více samostatných landing pages pro své hlavní památky, historické oblasti, čtvrti nebo jiné významné části. Každá stránka je samostatný bod s vlastními ověřenými souřadnicemi. Obvykle počítej se čtyřmi až pěti zásadními stránkami pro velké město, ale nevynucuj pevný limit. Již existujících šest římských destinací může zůstat, pokud každá představuje samostatné významné místo.
-
-V počáteční fázi může stránka zobrazovat i vzdálenější evropské destinace, protože v databázi zatím chybí bližší místa. Při přidání nových destinací se dotčené seznamy aktualizují inkrementálně pouze tehdy, pokud generátor umí prokazatelně určit všechny ovlivněné stránky; jinak proveď bezpečné úplné přegenerování. Nová bližší místa se zařadí před vzdálenější kandidáty a dosavadní osmá nejvzdálenější destinace vypadne, pokud už nepatří mezi osm nejbližších.
-
-Výsledkem má být postupně hustší a lokálnější síť. Vzdálená města se z okolních seznamů přirozeně vytratí, jakmile je nahradí nově zpracované bližší destinace. Neudržuj ručně seznamy sousedů a nevytvářej zvláštní výjimky pro jednotlivá města.
-
-Osm nejbližších míst vytváří přirozené kroky pro objevování Evropy. Samotný algoritmus nejbližších sousedů však matematicky nezaručuje souvislost celé sítě. Pokud kontrola odhalí oddělené části, nahlas to jako samostatný problém pokrytí nebo navigace; nepřidávej kvůli tomu vzdálený devátý odkaz a neporušuj pravidlo osmi nejbližších.
+- Kvůli jedné nové stránce nikdy nenačítej kompletní zdrojové soubory ostatních měst ani celý globální registr do konverzace.
+- Pro aktuální destinaci používej její shard `data/geography/relations/<destination-id>.json` a potřebná metadata registru. Pro globální ověření používej skripty a testy; do konverzace vrať pouze souhrn.
+- Jedna nová destinace neznamená automaticky úplný přepočet celé sítě. Inkrementální generátor musí aktualizovat všechny skutečně dotčené zdrojové stránky; pokud úplnost neumí bezpečně prokázat, použij úplný přepočet.
+- Úplný audit všech destinací ani úplná regenerace sítě nejsou součástí běžného CITY MODE.
+- Nezobrazuj interní PSČ, ID ani datové struktury návštěvníkům.
 
 ## 9. KONTROLA A DOKONČENÍ
 
-Před dokončením ověř:
+Kontrolu rozděl na dvě části. Každou věc ověř pouze jednou; neopakuj ručně test, který už pro stejný commit úspěšně provedlo CI.
 
-- všech sedm jazykových verzí;
-- správnost historických a turistických faktů;
-- SEO metadata;
-- URL, canonical a hreflang;
-- sitemap;
-- funkčnost mapového deep linku;
-- správný střed a zoom mapy;
-- zachování výřezu po načtení aplikace;
-- nepřítomnost interních PSČ a databázových údajů ve veřejném obsahu.
+### Obsahová kontrola — součást práce na každém městě
 
-Pokud nemůžeš některou věc skutečně otestovat, výslovně to uveď. Nikdy netvrď, že je něco ověřeno, pokud jsi to neověřil.
+- Ověřitelnost historických a turistických faktů a důvěryhodnost použitých zdrojů.
+- Přirozenost a úplnost všech sedmi jazykových verzí.
+- Správnost reprezentativních souřadnic a mapového výřezu.
+- Pravdivost fotografie, její zdroj, autora a licenci.
+- Kvalitu textu, SEO title, meta description, H1, CTA a lokalizovaných popisků.
+- Nepřítomnost interních PSČ a databázových údajů ve veřejném obsahu.
+
+### Technická kontrola — primárně automaticky v CI
+
+Sdílený page contract a cílené testy ověřují technickou strukturu stránky, SSR, metadata, jazykové verze, CTA, fotografie a další společné požadavky podle aktuální konfigurace projektu. CI navíc spouští build a geografické kontroly pouze tehdy, když je vyžadují změněné soubory.
+
+- Po zeleném CI pro aktuální commit tyto stejné technické kontroly znovu ručně nespouštěj.
+- Pokud CI neproběhlo nebo nepokrývá konkrétní změnu, spusť pouze odpovídající cílený test a build.
+- Kompletní geografickou sadu a globální audit spouštěj jen v GLOBAL AUDIT MODE nebo při změně, která je skutečně vyžaduje.
+- Veřejné nasazení ověř odděleně od commitu a buildu. Pokud nemáš přístup k veřejné stránce nebo nasazení ještě neproběhlo, označ ho jako neověřené.
+
+Pokud některou kontrolu nelze skutečně provést, výslovně to uveď. Nikdy netvrď, že je něco ověřeno, pokud to nepotvrdil příslušný test nebo přímá kontrola.
 
 ## 10. PRACOVNÍ REŽIM
 
-### Ochrana konverzace a práce s velkými generovanými soubory — POVINNÉ
+### Ochrana konverzace a velkých souborů
 
-Cílem je udržet pracovní konverzaci lehkou. Velké datové soubory patří do repozitáře, nikoli do historie chatu.
+Velké datové soubory patří do repozitáře, nikoli do historie chatu.
 
-1. **Nikdy nevkládej ani nepřikládej do konverzace celý obsah** těchto souborů:
-   - `data/geography/relations/<destination-id>.json` (produkční shard vztahů aktuální destinace);
-   - `data/geography/relations.json` (zmrazený historický srovnávací artefakt, nikoli produkční vstup);
-   - `data/geography/registry.json` (centrální registr);
-   - `public/sitemap.xml` (úplná sitemap);
-   - ani jiné velké generované JSON, JS, XML nebo datové soubory.
-   Zákaz platí i tehdy, když byl soubor právě změněn nebo znovu vygenerován.
+- Nikdy nevkládej do konverzace celý obsah relation shardů, `relations.json`, `relations-data.js`, `registry.json`, sitemap ani jiných velkých generovaných souborů.
+- Upravuj je přímo v repozitáři. Po úspěšném zápisu je znovu nenačítej jen kvůli potvrzení; stačí potvrzení nástroje, commit SHA a stručná metadata.
+- Pro kontrolu používej cílené vyhledání nebo omezený výřez. V konverzaci zobraz nejvýše osm sousedů aktuální stránky, a jen pokud je to pro rozhodnutí potřeba.
+- Po změně uveď stručně změněné soubory, provedenou práci, výsledek kontrol a commit SHA. Odděl skutečně změněné soubory od pouze ověřených a neověřených položek.
+- Zachovej všechny potřebné aktualizace registru, geografických vztahů, sitemap, překladů a testů. Úsporný režim mění způsob práce a výpisů, nikoli požadovaný výsledek.
 
-2. Tyto soubory upravuj přímo v repozitáři pomocí příslušného nástroje/API. Po úspěšném zápisu **nevyžaduj jejich opětovné načtení do konverzace jen kvůli potvrzení**. Použij potvrzení zápisu od GitHubu, commit SHA a případně stručná metadata vrácená nástrojem.
+### Režimy práce
 
-3. Po aktualizaci geografické sítě nikdy nevypisuj obsah `relations-data.js` ani `relations.json`. Pro kontrolu nové stránky zobraz pouze jejích nejvýše osm výsledných sousedů v potřebném jazyce, pokud je tato kontrola skutečně nutná. Nezobrazuj kompletní vztahy ostatních destinací.
+- **CITY MODE (výchozí):** dokonči pouze zadané město. Obsahovou kontrolu proveď jednou. Technickou kontrolu přenech cílenému CI workflow; po zeleném CI neopakuj stejnou sadu ručně. Neotvírej stránky ostatních měst.
+- **NETWORK MODE:** po dávce destinací aktualizuj geografické vazby. Pro nové additivní záznamy použij inkrementální `--add`; úplný přepočet proveď jen tehdy, když ho vyžaduje typ změny nebo bezpečnost generátoru.
+- **GLOBAL AUDIT MODE:** úplný audit všech stránek, jazyků nebo úplnou regeneraci sítě proveď pouze na výslovný pokyn, případně když konkrétní technická změna objektivně vyžaduje globální ověření.
 
-4. Po změně registru, sitemap nebo testů uveď pouze:
-   - cestu změněného souboru;
-   - stručný popis změny;
-   - potvrzení úspěšného zápisu;
-   - commit SHA.
-   Nezakládej v konverzaci souborové přílohy ani karty s kompletními výstupy. Pokud nástroj automaticky nabízí pouze odkaz na soubor, nepřidávej jeho celý obsah do odpovědi.
+Nikdy nespouštěj úplný geografický přepočet jen proto, že byla přidána jedna nová stránka. Nikdy znovu nečti kompletní obsah všech měst kvůli ověření sousedů.
 
-5. Při běžném CITY MODE načti pouze nezbytné části vstupních souborů. Pokud potřebuješ ověřit konkrétní záznam registru nebo vztahů, použij cílené vyhledání či omezený výřez. Nečti znovu celý soubor jen proto, že se změnilo jedno město.
+Pracuj samostatně a dokonči celé zadané město, ne pouze návrh textů. Nezastavuj práci kvůli drobným rozhodnutím, která lze rozumně vyřešit podle referenční implementace. Při technickém problému nejprve prozkoumej existující řešení a pokus se ho opravit bez nesouvisejících zásahů.
 
-6. Zachovej plnou funkčnost webu. Toto pravidlo **neznamená** vynechat aktualizaci registru, geografických vztahů, sitemap, překladů ani testů. Mění se pouze způsob práce a předávání výsledků: úplné soubory se ukládají do GitHubu, do konverzace se vrací jen stručné potvrzení.
-
-7. Při závěrečném souhrnu vždy odděl:
-   - soubory skutečně změněné v repozitáři;
-   - soubory pouze ověřené;
-   - kontroly, které nebylo možné provést.
-   Nikdy netvrď, že byl soubor úspěšně zapsán nebo testován, pokud to nepotvrdil příslušný nástroj.
-
-### Oddělení pracovních režimů
-
-- **CITY MODE (výchozí):** dokonči pouze zadané město. Standard a reference načti jednou za pracovní sérii, pokud se nezměnily. Neotvírej stránky ostatních měst. Pro sousedy použij pouze metadata registru a osm nejbližších způsobilých výsledků. Otestuj právě vytvořené město ve všech sedmi jazycích.
-- **NETWORK MODE:** po dokončení dávky nových destinací aktualizuj geografické vazby. Pro jednotlivé nově přidané stránky použij inkrementální `--add`; úplný přepočet je samostatná operace, nikoli automatická součást tvorby každého města.
-- **GLOBAL AUDIT MODE:** pouze na výslovný pokyn proveď úplný audit všech stránek, jazyků nebo úplnou regeneraci sítě.
-
-Nikdy nespouštěj úplný geografický přepočet jen proto, že byla přidána jedna nová stránka. Nikdy znovu nečti kompletní obsah všech měst kvůli ověření osmi sousedů.
-
-Pracuj samostatně a dokonči celé zadané město, ne pouze návrh textů.
-
-Nezastavuj práci kvůli drobným rozhodnutím, která lze rozumně vyřešit podle referenční implementace.
-
-Pokud narazíš na skutečný technický problém, nejprve prozkoumej existující řešení v projektu a pokus se ho vyřešit bez zbytečného zásahu do ostatních částí aplikace.
+### Závěrečný souhrn
 
 Na konci uveď:
-- co bylo vytvořeno;
-- které soubory byly změněny;
-- jaké zdroje byly použity;
+- co bylo vytvořeno a které soubory byly změněny;
+- jaké hlavní zdroje byly použity;
 - zda jsou všechny jazykové verze hotové;
-- zda je stránka nasazena;
+- výsledek cílených automatických testů a buildu;
+- zda je stránka skutečně nasazena, nebo nasazení nebylo ověřeno;
 - co případně nebylo možné ověřit.
+
+Stav dokončení označ jednoznačně: **DONE**, **ERROR** nebo **NOT VERIFIED**. Nepoužívej DONE, pokud zůstává nevyřešená chyba nebo chybí povinná kontrola.
 
 **Základní pravidlo: Každé město musí působit jako součást jednoho profesionálního produktu Europe Explorer, nikoliv jako samostatný generický SEO web.**
 
 ## TESTING AND TEMPLATE MAINTENANCE — MANDATORY
 
-Use the central executable page contract in `tests/geography/destination-page-contract.mjs`. Do not create city-specific copies of common SEO, layout, CTA, photo, language, or SSR tests. Shared requirements must be added or corrected once in the contract helper.
+Use the central executable page contract in `tests/geography/destination-page-contract.mjs`. Never create city-specific copies of shared SEO, layout, CTA, photo, language or SSR tests. Add or correct common requirements once in the shared contract.
 
-A destination enters `CURRENT_DESTINATION_PAGES` only after its rendered server response passes the contract in all seven locales. Keep legacy pages explicitly outside that registry until migrated; never weaken the shared contract merely to make a legacy page pass. Keep destination-specific tests limited to genuinely unique factual requirements such as verified map coordinates, photo attribution, or special structured data.
+A destination may enter `CURRENT_DESTINATION_PAGES` only after its rendered server response passes the contract in all seven locales. Keep legacy pages outside that registry until migrated; never weaken the shared contract to make a legacy page pass. Destination-specific tests are reserved for genuinely unique requirements, such as verified coordinates, photo attribution or special structured data.
+
+**CI is the single technical quality gate for a changed page.** Let the existing changed-file selector choose the focused city test, shared page contract and production build. Do not manually repeat those same checks after they pass for the same commit. If CI did not run or a change is not covered, run only the missing focused check. Do not invoke the full geography suite for an ordinary city-page change; reserve it for explicit global audits or changes that affect the whole geography system.
 
 The long-term implementation target is `functions/_lib/destination-page-renderer.js`: shared page frame, metadata, responsive structure and common styles rendered once, with route files supplying localized destination data. Migrate in small verified batches. Preserve existing route URLs, SSR, canonical/hreflang, structured data, image attribution and map deep-link behavior. Do not modify the map application or map data as part of landing-page refactoring.
