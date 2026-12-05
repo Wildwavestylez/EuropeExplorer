@@ -89,3 +89,13 @@ test("Central Moravia hub is linked from Czechia and waits for verified city gui
   }
   assert.ok(pageSource.includes("const CENTER = { lat: 49.55, lon: 17.55, zoom: 8 }"));
 });
+
+
+test("Central Moravia regional URLs are present in all supported sitemap locales", () => {
+  const pageSource = readFileSync(new URL("../../functions/[lang]/places/czechia/central-moravia.js", import.meta.url), "utf8");
+  const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
+  assert.ok(pageSource.includes("49.55° N · 17.55° E"), "regional map label matches its focus");
+  for (const language of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
+    assert.ok(sitemap.includes("https://europe-explorer.org/" + language + "/places/czechia/central-moravia"), "missing sitemap URL for " + language);
+  }
+});
