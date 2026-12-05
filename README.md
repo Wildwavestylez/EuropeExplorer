@@ -37,3 +37,4 @@ npm run build
 ```
 
 The API requires the Cloudflare Pages Functions runtime and the encrypted `DATABASE_URL` secret. GitHub Actions currently validates the Vite build only; it does not deploy this API-dependent frontend to GitHub Pages.
+
