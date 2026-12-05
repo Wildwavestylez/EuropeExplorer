@@ -74,7 +74,7 @@ test("North Moravia and Silesia directory links only to implemented city guides"
 });
 
 
-test("Central Moravia hub is linked from Czechia and waits for verified city guides", () => {
+test("Central Moravia hub is linked from Czechia and lists implemented city guides", () => {
   const pageSource = readFileSync(new URL("../../functions/[lang]/places/czechia/central-moravia.js", import.meta.url), "utf8");
   const countrySource = readFileSync(new URL("../../functions/[lang]/places/czechia.js", import.meta.url), "utf8");
   const region = regions.regions.find(entry => entry.id === "cz-central-moravia");
@@ -82,10 +82,10 @@ test("Central Moravia hub is linked from Czechia and waits for verified city gui
   assert.equal(region.route, "/places/czechia/central-moravia");
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
-  assert.deepEqual(region.destination_ids, []);
+  assert.deepEqual(region.destination_ids, ["cz-prostejov", "cz-olomouc"]);
   assert.ok(region.editorial_notes.includes("Olomoucký a Zlínský kraj"));
   assert.ok(countrySource.includes("regionCard(t.centralMoravia, '/' + lang + '/places/czechia/central-moravia')"));
-  assert.ok(pageSource.includes("const PLACES = []"));
+  assert.ok(pageSource.includes("const PLACES = [") && pageSource.includes("Olomouc") && pageSource.includes("Prostějov"));
   assert.ok(pageSource.includes("PLACES.length ? PLACES.map"));
   assert.ok(pageSource.includes("t.emptyPlaces"));
   for (const language of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
