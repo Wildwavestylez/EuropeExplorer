@@ -1,5 +1,5 @@
 {
-  "registry_version": 78,
+  "registry_version": 79,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -754,7 +754,9 @@
       "publication_status": "source_implemented",
       "deployment_verified": false,
       "indexing_status": "unknown",
-      "destination_ids": [],
+      "destination_ids": [
+        "cz-blansko"
+      ],
       "child_region_ids": [],
       "supported_languages": [
         "cs",
