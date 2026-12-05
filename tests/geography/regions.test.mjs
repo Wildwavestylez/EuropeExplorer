@@ -125,3 +125,31 @@ test("Central Moravia regional URLs are present in all supported sitemap locales
     assert.ok(sitemap.includes("https://europe-explorer.org/" + language + "/places/czechia/central-moravia"), "missing sitemap URL for " + language);
   }
 });
+
+test("Central Moravia destination breadcrumbs include the regional ancestor in HTML and JSON-LD", async () => {
+  const region = regions.regions.find(entry => entry.id === "cz-central-moravia");
+  assert.ok(region, "Central Moravia region exists");
+  for (const id of region.destination_ids) {
+    const destination = destinations.destinations.find(entry => entry.id === id);
+    assert.ok(destination, "missing destination " + id);
+    const page = await import("../../" + destination.source_file);
+    assert.equal(typeof page.onRequestGet, "function", destination.id + ": page handler");
+    for (const language of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
+      const response = await page.onRequestGet({ params: { lang: language } });
+      assert.equal(response.status, 200, destination.id + " " + language + ": page response");
+      const html = await response.text();
+      const regionUrl = "/" + language + region.route;
+      assert.ok(html.includes('href="' + regionUrl + '"'), destination.id + " " + language + ": visible regional breadcrumb link");
+      assert.ok(html.includes(region.localized_names[language]), destination.id + " " + language + ": localized regional name");
+      const match = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+      assert.ok(match, destination.id + " " + language + ": JSON-LD exists");
+      const structured = JSON.parse(match[1]);
+      const breadcrumb = structured.find(item => item["@type"] === "BreadcrumbList");
+      assert.ok(breadcrumb, destination.id + " " + language + ": BreadcrumbList exists");
+      assert.equal(breadcrumb.itemListElement.length, 3, destination.id + " " + language + ": three breadcrumb levels");
+      assert.equal(breadcrumb.itemListElement[1].name, region.localized_names[language], destination.id + " " + language + ": JSON-LD region name");
+      assert.equal(breadcrumb.itemListElement[1].item, "https://europe-explorer.org" + regionUrl, destination.id + " " + language + ": JSON-LD region URL");
+    }
+  }
+});
+
