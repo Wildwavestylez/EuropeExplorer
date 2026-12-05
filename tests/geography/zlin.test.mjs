@@ -1,0 +1,45 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { onRequestGet } from '../../functions/[lang]/places/czechia/zlin.js'
+import { inspectDestinationHtml } from './destination-page-contract.mjs'
+
+const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
+const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
+const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
+
+test('Zlín renders a complete localized destination page in all seven locales', async () => {
+  for (const locale of locales) {
+    const response = await onRequestGet({ params: { lang: locale } })
+    assert.equal(response.status, 200, locale)
+    const html = await response.text()
+    const failures = inspectDestinationHtml(html, {
+      locale,
+      slug: '/places/czechia/zlin',
+      name: 'Zlín',
+      lat: '49.222775',
+      lon: '17.659306'
+    })
+    assert.deepEqual(failures, [], locale + ': shared destination page contract')
+    assert.ok(html.includes('ŠJů'), locale + ': image attribution')
+    assert.ok(html.includes('CC BY 4.0'), locale + ': image license')
+    assert.ok(html.includes('Baťův mrakodrap') || html.includes('Baťa-Wolkenkratzer') || html.includes('Baťa skyscraper') || html.includes('rascacielos Baťa') || html.includes('gratte-ciel Baťa') || html.includes('grattacielo Baťa') || html.includes('Baťa-wolkenkrabber'), locale + ': localized landmark story')
+    assert.ok(!html.includes('PSČ'), locale + ': no internal postal data')
+    const story = html.match(/<section class="story"[^>]*>[\\s\\S]*?<p>([\\s\\S]*?)<\\/p>/)
+    assert.ok(story, locale + ': editorial story')
+    assert.ok(story[1].length >= 700 && story[1].length <= 800, locale + ': story length')
+  }
+})
+
+test('Zlín is registered and all seven localized URLs are in the sitemap', () => {
+  const destination = registry.destinations.find(item => item.id === 'cz-zlin')
+  assert.ok(destination)
+  assert.equal(destination.route, '/places/czechia/zlin')
+  assert.deepEqual(destination.coordinates, { lat: 49.222775, lon: 17.659306 })
+  assert.equal(destination.publication_status, 'source_implemented')
+  assert.equal(destination.deployment_verified, false)
+  for (const locale of locales) {
+    assert.ok(destination.supported_languages.includes(locale), locale + ': registry locale')
+    assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + '/places/czechia/zlin'), locale + ': sitemap URL')
+  }
+})
