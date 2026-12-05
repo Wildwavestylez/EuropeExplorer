@@ -114,7 +114,7 @@ const LANGS = {
   "nl": {
     "locale": "nl_NL",
     "title": "Luhačovice – kuurarchitectuur van Jurkovič en de bron Vincentka | Europe Explorer",
-    "description": "Ontdek Luhačovice met het Jurkovič-huis, de ku colonnade, mineraalbron Vincentka en het landschap van de Witte Karpaten.",
+    "description": "Ontdek Luhačovice met het Jurkovič-huis, de kuurcolonnade, mineraalbron Vincentka en het landschap van de Witte Karpaten.",
     "kicker": "Een kuuroord vol volkskunst, art nouveau en mineraalbronnen",
     "lead": "Luhačovice heeft een eigen architectonische signatuur: kleurrijke gebouwen van Dušan Jurkovič, een colonnade en beroemde bronnen.",
     "support": "Ontdek op de Europe Explorer-kaart het Jurkovič-huis, de colonnade, de bron Vincentka, het kuurpark en meer plekken in het dal.",
@@ -157,7 +157,7 @@ export async function onRequestGet({ params }) {
       '@context': 'https://schema.org',
       '@type': 'City',
       name: 'Luhačovice',
-      alternateName: ['Wisowitz'],
+      alternateName: ['Luhatschowitz'],
       containedInPlace: { '@type': 'AdministrativeArea', name: 'Zlín District, Czechia' },
       geo: { '@type': 'GeoCoordinates', latitude: 49.106225, longitude: 17.761664 },
       description: t.description,
