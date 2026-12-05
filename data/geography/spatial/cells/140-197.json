@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-jesenik",
+      "name": "Jeseník",
+      "route": "/places/czechia/jesenik",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.2297,
+        "lon": 17.2069
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jeseník",
+        "de": "Freiwaldau",
+        "en": "Jeseník",
+        "es": "Jeseník",
+        "fr": "Jeseník",
+        "it": "Jeseník",
+        "nl": "Jeseník"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-krnov",
       "name": "Krnov",
       "route": "/places/czechia/krnov",
