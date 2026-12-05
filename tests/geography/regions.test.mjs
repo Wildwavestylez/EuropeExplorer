@@ -82,10 +82,10 @@ test("Central Moravia hub is linked from Czechia and lists implemented city guid
   assert.equal(region.route, "/places/czechia/central-moravia");
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
-  assert.deepEqual(region.destination_ids, ["cz-prostejov", "cz-olomouc"]);
+  assert.deepEqual(region.destination_ids, ["cz-olomouc", "cz-prostejov", "cz-prerov"]);
   assert.ok(region.editorial_notes.includes("Olomoucký a Zlínský kraj"));
   assert.ok(countrySource.includes("regionCard(t.centralMoravia, '/' + lang + '/places/czechia/central-moravia')"));
-  assert.ok(pageSource.includes("const PLACES = [") && pageSource.includes("Olomouc") && pageSource.includes("Prostějov"));
+  assert.ok(pageSource.includes("const PLACES = [") && pageSource.includes("Olomouc") && pageSource.includes("Prostějov") && pageSource.includes("Přerov"));
   for (const id of region.destination_ids) {
     const destination = destinations.destinations.find(entry => entry.id === id);
     assert.ok(destination, "missing regional destination " + id);
