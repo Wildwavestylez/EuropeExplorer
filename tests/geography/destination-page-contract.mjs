@@ -13,6 +13,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'frydek-mistek.js', slug: '/places/czechia/frydek-mistek', name: 'Frýdek-Místek', lat: '49.685816', lon: '18.345829' },
   { file: 'havirov.js', slug: '/places/czechia/havirov', name: 'Havířov', lat: '49.78', lon: '18.430064', mapLat: '49.780000', mapLon: '18.430064' },
   { file: 'plzen.js', slug: '/places/czechia/plzen', name: 'Plzeň', lat: '49.7475', lon: '13.3776' },
+  { file: 'brno.js', slug: '/places/czechia/brno', name: 'Brno', lat: '49.1947', lon: '16.6059' },
   { file: 'ostrava.js', slug: '/places/czechia/ostrava', name: 'Ostrava', lat: '49.835894', lon: '18.292448' },
   { file: 'opava.js', slug: '/places/czechia/opava', name: 'Opava', lat: '49.93886', lon: '17.90264' },
   { file: 'bruntal.js', slug: '/places/czechia/bruntal', name: 'Bruntál', lat: '49.9903794', lon: '17.4647331' },
