@@ -1,5 +1,5 @@
 {
-  "registry_version": 104,
+  "registry_version": 105,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -5625,6 +5625,47 @@
       ],
       "editorial_notes": "Samostatná zastřešující landing page pro celou kulturní krajinu UNESCO Lednice-Valtice. Neduplikuje jednotlivé památky ani jejich mapové piny; představuje komponovanou krajinu mezi Lednicí, Valticemi a Břeclaví jako jeden celek. Reprezentativní bod vychází z oficiálních souřadnic statku UNESCO (48°47′59.8″ N, 16°48′12.19″ E).",
       "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-mikulov",
+      "name": "Mikulov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/mikulov",
+      "source_file": "functions/[lang]/places/czechia/mikulov.js",
+      "coordinates": {
+        "lat": 48.80556,
+        "lon": 16.6373
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mikulov",
+        "de": "Nikolsburg",
+        "en": "Mikulov",
+        "es": "Mikulov",
+        "fr": "Mikulov",
+        "it": "Mikulov",
+        "nl": "Mikulov"
+      },
+      "aliases": [
+        "Nikolsburg"
+      ],
+      "editorial_notes": "Městská landing page pro Mikulov. Reprezentativní bod je historické centrum u náměstí; hlavní vizuální dominanta je zámek na vápencovém návrší. Obsah propojuje šlechtickou historii Lichtenštejnů a Dietrichsteinů, historické náměstí, židovské dědictví, Svatý kopeček a vinařskou krajinu Pálavy. Nezaměňovat město s širším Lednicko-valtickým areálem.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
