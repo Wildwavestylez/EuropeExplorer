@@ -33,6 +33,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-olomouc",
+      "name": "Olomouc",
+      "route": "/places/czechia/olomouc",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.593933,
+        "lon": 17.250458
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Olomouc",
+        "de": "Olmütz",
+        "en": "Olomouc",
+        "es": "Olomouc",
+        "fr": "Olomouc",
+        "it": "Olomouc",
+        "nl": "Olomouc"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-opava",
       "name": "Opava",
       "route": "/places/czechia/opava",
