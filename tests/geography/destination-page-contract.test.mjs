@@ -66,7 +66,7 @@ test('Přerov editorial stories and landmark photo credit satisfy the localized 
 })
 
 
-test('Litovel editorial stories and public-domain town hall photo satisfy the localized contract', async () => {
+test('Litovel localized story and public-domain town hall photo satisfy the page contract', async () => {
   const route = await import(new URL('../../functions/[lang]/places/czechia/litovel.js', import.meta.url))
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await route.onRequestGet({ params: { lang: locale } })
