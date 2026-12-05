@@ -325,7 +325,7 @@ const LANGS = {
   }
 }
 
-const PLACES = [['Olomouc', '/places/czechia/olomouc'], ['Prostějov', '/places/czechia/prostejov'], ['Přerov', '/places/czechia/prerov']]
+const PLACES = [['Olomouc', '/places/czechia/olomouc'], ['Litovel', '/places/czechia/litovel'], ['Prostějov', '/places/czechia/prostejov'], ['Přerov', '/places/czechia/prerov']]
 
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
