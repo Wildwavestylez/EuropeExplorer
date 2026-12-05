@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-hustopece",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednicko-valtický areál",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Bitva u Slavkova",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Kulturlandschaft Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Nikolsburg",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Schlacht bei Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Lundenburg",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Gaya",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednice-Valtice Cultural Landscape",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Battle of Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paisaje cultural de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Batalla de Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paysage culturel de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Bataille d’Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paesaggio culturale di Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Battaglia di Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Cultuurlandschap Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Slag bij Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-slavkov-u-brna",
+        "name": "Slavkov u Brna",
+        "route": "/places/czechia/slavkov-u-brna",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 30
+      }
+    ]
+  }
+}

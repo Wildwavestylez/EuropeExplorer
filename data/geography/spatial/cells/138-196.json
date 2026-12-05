@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-hustopece",
+      "name": "Hustopeče",
+      "route": "/places/czechia/hustopece",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.94085,
+        "lon": 16.73762
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hustopeče",
+        "de": "Auspitz",
+        "en": "Hustopeče",
+        "es": "Hustopeče",
+        "fr": "Hustopeče",
+        "it": "Hustopeče",
+        "nl": "Hustopeče"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-lednicko-valticky-areal",
       "name": "Lednicko-valtický areál",
       "route": "/places/czechia/lednicko-valticky-areal",
