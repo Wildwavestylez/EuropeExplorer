@@ -109,6 +109,10 @@ jobs:
         if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true'
         run: npm run geography:spatial:check && npm run geography:source-index:check
 
+      - name: Regenerate full nearest-eight network from spatial shards
+        if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true'
+        run: npm run geography:generate
+
       - name: Test spatial-shard migration and incremental updates
         if: steps.plan.outputs.run_spatial == 'true' && steps.plan.outputs.run_full_geography != 'true'
         run: >
@@ -123,10 +127,6 @@ jobs:
           tests/geography/real-data-incremental-plan.test.mjs
           tests/geography/write-incremental-plan.test.mjs
           tests/geography/spatial-full-generation.test.mjs
-
-      - name: Regenerate full nearest-eight network from spatial shards
-        if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true'
-        run: npm run geography:generate
 
       - name: Run complete geography audit
         if: steps.plan.outputs.run_full_geography == 'true'
