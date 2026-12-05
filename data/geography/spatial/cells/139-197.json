@@ -273,6 +273,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-vsetin",
+      "name": "Vsetín",
+      "route": "/places/czechia/vsetin",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.34089454103963,
+        "lon": 17.99941618562994
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vsetín",
+        "de": "Wsetin",
+        "en": "Vsetín",
+        "es": "Vsetín",
+        "fr": "Vsetín",
+        "it": "Vsetín",
+        "nl": "Vsetín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
