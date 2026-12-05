@@ -1,5 +1,5 @@
 {
-  "registry_version": 110,
+  "registry_version": 111,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -5707,6 +5707,48 @@
         "Nikolsburg"
       ],
       "editorial_notes": "Městská landing page pro Mikulov. Reprezentativní bod je historické centrum u náměstí; hlavní vizuální dominanta je zámek na vápencovém návrší. Obsah propojuje šlechtickou historii Lichtenštejnů a Dietrichsteinů, historické náměstí, židovské dědictví, Svatý kopeček a vinařskou krajinu Pálavy. Nezaměňovat město s širším Lednicko-valtickým areálem.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-zidlochovice",
+      "name": "Židlochovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zidlochovice",
+      "source_file": "functions/[lang]/places/czechia/zidlochovice.js",
+      "coordinates": {
+        "lat": 49.03725,
+        "lon": 16.61793
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Židlochovice",
+        "de": "Seelowitz",
+        "en": "Židlochovice",
+        "es": "Židlochovice",
+        "fr": "Židlochovice",
+        "it": "Židlochovice",
+        "nl": "Židlochovice"
+      },
+      "aliases": [
+        "Seelowitz",
+        "Zidlochovice"
+      ],
+      "editorial_notes": "Historické město poprvé písemně doložené roku 1237. Na místě dnešního zámku stávala vodní tvrz, později přestavěná šlechtickými rody. Kostel Povýšení svatého Kříže vznikl v letech 1724–1730 podle plánů Johanna Lukase von Hildebrandta. Zámecký park založený na počátku 18. století byl upraven jako anglický krajinářský park, má 22 hektarů a je celoročně přístupný. Ve 20. a 30. letech zde opakovaně pobýval T. G. Masaryk. Reprezentativní bod je u náměstí Míru v historickém centru.",
       "created_from": "new_city_landing_page"
     }
   ]
