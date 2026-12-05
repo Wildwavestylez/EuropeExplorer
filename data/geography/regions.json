@@ -1,5 +1,5 @@
 {
-  "registry_version": 76,
+  "registry_version": 77,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -690,6 +690,7 @@
       "record_status": "active",
       "publication_status": "source_implemented",
       "destination_ids": [
+        "cz-blansko",
         "cz-brno",
         "cz-ivancice",
         "cz-rosice",
@@ -735,7 +736,7 @@
           49.6
         ]
       },
-      "editorial_notes": "Širší turisticko-geografická oblast jižní Moravy, nikoli přesně vymezená správní jednotka. Rozcestník představuje Brno, Znojmo, Mikulov, Břeclav, Hodonín, Vyškov, Blansko, Boskovice, Kyjov, Strážnici, Slavkov u Brna, Moravský Krumlov, Lednici a Valtice. destination_ids zatím obsahují pouze Brno, jehož samostatný průvodce je v destination registry veden jako source_implemented. Ostatní městské a místní karty jsou v této fázi redakční a zůstávají bez odkazů; napojení se provede až po ověření skutečných route a stavu jednotlivých stránek. Mapový výřez je orientační a nepředstavuje přesnou hranici regionu.",
+      "editorial_notes": "Širší turisticko-geografická oblast jižní Moravy, nikoli přesně vymezená správní jednotka. Rozcestník propojuje městské průvodce pro Brno, Blansko, Ivančice, Rosice, Tišnov a Znojmo; další významná místa regionu zůstávají redakčními tipy, dokud pro ně nebude ověřena samostatná route. Mapový výřez je orientační a nepředstavuje přesnou hranici regionu.",
       "created_from": "regional_hub_pilot",
       "deployment_verified": false,
       "indexing_status": "unknown",
