@@ -99,6 +99,7 @@ const loaders = {
   "cz-trinec": () => import("../../data/geography/relations/cz-trinec.json", { assert: { type: "json" } }),
   "cz-trutnov": () => import("../../data/geography/relations/cz-trutnov.json", { assert: { type: "json" } }),
   "cz-turnov": () => import("../../data/geography/relations/cz-turnov.json", { assert: { type: "json" } }),
+  "cz-uherske-hradiste": () => import("../../data/geography/relations/cz-uherske-hradiste.json", { assert: { type: "json" } }),
   "cz-unicov": () => import("../../data/geography/relations/cz-unicov.json", { assert: { type: "json" } }),
   "cz-usti-nad-labem": () => import("../../data/geography/relations/cz-usti-nad-labem.json", { assert: { type: "json" } }),
   "cz-usti-nad-orlici": () => import("../../data/geography/relations/cz-usti-nad-orlici.json", { assert: { type: "json" } }),
