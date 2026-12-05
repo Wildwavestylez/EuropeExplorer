@@ -1,5 +1,5 @@
 {
-  "registry_version": 28,
+  "registry_version": 29,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -661,6 +661,64 @@
         "Mittelmähren"
       ],
       "editorial_notes": "Redakčně vymezený turisticko-geografický celek zahrnující Olomoucký a Zlínský kraj. Nejde o historickou zemi ani samostatnou správní jednotku. Rozcestník představuje Hanou, Olomouc a Litovelské Pomoraví, severní podhůří Jeseníků, Hostýnské vrchy, Valašsko, Slovácko a Bílé Karpaty. Vlastní průvodce Europe Exploreru jsou postupně doplňovány podle dokončení a ověření jednotlivých destinací."
+    },
+    {
+      "id": "cz-south-moravia",
+      "name": "Jižní Morava",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "geographic",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-brno"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jižní Morava",
+        "de": "Südmähren",
+        "en": "South Moravia",
+        "es": "Moravia del Sur",
+        "fr": "Moravie du Sud",
+        "it": "Moravia meridionale",
+        "nl": "Zuid-Moravië"
+      },
+      "aliases": [
+        "Jižní Morava",
+        "South Moravia",
+        "Südmähren",
+        "Moravia del Sur",
+        "Moravie du Sud",
+        "Moravia meridionale",
+        "Zuid-Moravië"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ],
+        "bbox": [
+          15.8,
+          48.6,
+          17.6,
+          49.6
+        ]
+      },
+      "editorial_notes": "Širší turisticko-geografická oblast jižní Moravy, nikoli přesně vymezená správní jednotka. Rozcestník představuje Brno, Znojmo, Mikulov, Břeclav, Hodonín, Vyškov, Blansko, Boskovice, Kyjov, Strážnici, Slavkov u Brna, Moravský Krumlov, Lednici a Valtice. destination_ids zatím obsahují pouze Brno, jehož samostatný průvodce je v destination registry veden jako source_implemented. Ostatní městské a místní karty jsou v této fázi redakční a zůstávají bez odkazů; napojení se provede až po ověření skutečných route a stavu jednotlivých stránek. Mapový výřez je orientační a nepředstavuje přesnou hranici regionu.",
+      "created_from": "regional_hub_pilot",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/south-moravia",
+      "source_file": "functions/[lang]/places/czechia/south-moravia.js"
     }
   ]
 }
