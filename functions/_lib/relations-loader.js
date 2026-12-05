@@ -94,6 +94,7 @@ const loaders = {
   "cz-usti-nad-orlici": () => import("../../data/geography/relations/cz-usti-nad-orlici.json", { assert: { type: "json" } }),
   "cz-varnsdorf": () => import("../../data/geography/relations/cz-varnsdorf.json", { assert: { type: "json" } }),
   "cz-vrchlabi": () => import("../../data/geography/relations/cz-vrchlabi.json", { assert: { type: "json" } }),
+  "cz-zabreh": () => import("../../data/geography/relations/cz-zabreh.json", { assert: { type: "json" } }),
   "cz-zatec": () => import("../../data/geography/relations/cz-zatec.json", { assert: { type: "json" } }),
   "cz-zdar-nad-sazavou": () => import("../../data/geography/relations/cz-zdar-nad-sazavou.json", { assert: { type: "json" } }),
   "cz-zelena-hora": () => import("../../data/geography/relations/cz-zelena-hora.json", { assert: { type: "json" } }),
