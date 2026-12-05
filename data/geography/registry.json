@@ -1,5 +1,5 @@
 {
-  "registry_version": 82,
+  "registry_version": 83,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-05",
   "supported_languages": [
@@ -4998,6 +4998,47 @@
       ],
       "editorial_notes": "Královské město založené Přemyslem Otakarem II. roku 1257 na ostrově v řece Moravě; území dnešního města a okolí patřilo k centrům Velké Moravy. V městské části Sady leží Výšina svatého Metoděje s pozůstatky církevního areálu a kostela z 9. století. Město bylo během své historie dobyto pouze jednou, pruskými vojsky roku 1742. Historické jádro tvoří dvě starobylá náměstí, barokní kostel sv. Františka Xaverského a stará radnice s nakloněnou věží; městská památková zóna byla vyhlášena roku 1990. Uherské Hradiště je kulturním centrem Slovácka s folklorními, hudebními a vinařskými tradicemi. Reprezentativní bod je u historického centra.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-uhersky-brod",
+      "name": "Uherský Brod",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/uhersky-brod",
+      "source_file": "functions/[lang]/places/czechia/uhersky-brod.js",
+      "coordinates": {
+        "lat": 49.024923,
+        "lon": 17.647382
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Uherský Brod",
+        "de": "Ungarisch Brod",
+        "en": "Uherský Brod",
+        "es": "Uherský Brod",
+        "fr": "Uherský Brod",
+        "it": "Uherský Brod",
+        "nl": "Uherský Brod"
+      },
+      "aliases": [
+        "Ungarisch Brod"
+      ],
+      "editorial_notes": "Jedno z nejstarších sídel jihovýchodní Moravy, původně osada u brodu přes Olšavu; první písemná zmínka 1131, královským městem od 29. října 1272. Historická radnice na Masarykově náměstí má figurku Černého Janka a hodinový stroj z roku 1723. Město je spojeno s Janem Amosem Komenským a jeho muzeem; historické jádro s kostely, dominikánským klášterem, zámkem a zbytky opevnění je městskou památkovou zónou od roku 1990. Reprezentativní bod je u Masarykova náměstí.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
