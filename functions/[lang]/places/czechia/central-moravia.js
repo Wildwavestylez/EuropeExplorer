@@ -1,4 +1,5 @@
 import regionRegistry from '../../../../data/geography/regions.json'
+import destinationRegistry from '../../../../data/geography/registry.json'
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/central-moravia'
@@ -325,7 +326,10 @@ const LANGS = {
   }
 }
 
-const PLACES = [['Olomouc', '/places/czechia/olomouc'], ['Litovel', '/places/czechia/litovel'], ['Uničov', '/places/czechia/unicov'], ['Prostějov', '/places/czechia/prostejov'], ['Přerov', '/places/czechia/prerov'], ['Hranice', '/places/czechia/hranice']]
+const PLACES = REGION.destination_ids
+  .map(id => destinationRegistry.destinations.find(destination => destination.id === id))
+  .filter(destination => destination && destination.record_status === 'active' && ['source_implemented', 'published'].includes(destination.publication_status) && destination.source_file && destination.route)
+  .map(destination => [destination.name, destination.route])
 
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
