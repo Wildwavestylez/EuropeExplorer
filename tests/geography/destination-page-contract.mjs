@@ -86,7 +86,6 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'usti-nad-orlici.js', slug: '/places/czechia/usti-nad-orlici', name: 'Ústí nad Orlicí', lat: '49.97363', lon: '16.39391' },
   { file: 'jihlava.js', slug: '/places/czechia/jihlava', name: 'Jihlava', lat: '49.395736', lon: '15.590197' },
   { file: 'telc.js', slug: '/places/czechia/telc', name: 'Telč', lat: '49.183808', lon: '15.454158' },
-  { file: 'kromeriz.js', slug: '/places/czechia/kromeriz', name: 'Kroměříž', lat: '49.2994', lon: '17.3932' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
