@@ -4,7 +4,7 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/zidlochovice'
 const CENTER = { lat: '49.03725', lon: '16.61793', zoom: '16' }
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Z%C3%A1mek_%C5%BDidlochovice.jpg/1280px-Z%C3%A1mek_%C5%BDidlochovice.jpg',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Z%C3%A1mek_%C5%BDidlochovice.jpg?width=1280',
   filePage: 'https://commons.wikimedia.org/wiki/File:Z%C3%A1mek_%C5%BDidlochovice.jpg',
   author: 'Martin Hajda',
   license: 'CC BY-SA 3.0',
