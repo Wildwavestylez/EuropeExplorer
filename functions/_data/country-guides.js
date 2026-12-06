@@ -150,6 +150,7 @@ export const COUNTRY_GUIDES = {
         }
       },
       {
+        "route": "/places/slovakia/kosice-region",
         "names": {
           "cs": "Košický kraj",
           "de": "Region Košice",
