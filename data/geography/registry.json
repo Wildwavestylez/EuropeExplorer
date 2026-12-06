@@ -6258,6 +6258,50 @@
       ],
       "editorial_notes": "Město založené roku 1586, přirozené centrum kopaničiarského regionu v Myjavské pahorkatině. Dne 19. září 1848 zde byla na veřejném shromáždění vyhlášena Slovenská národní rada. Charakteristickou dominantou centra je evangelický toleranční kostel z roku 1785 s věží dokončenou roku 1856; regionální identitu doplňují rozptýlené kopanice a usedlost Gazdovský dvor v Turej Lúke. Reprezentativní bod a mapový výřez jsou zaměřeny na historické centrum Myjavy. Landing page obsahuje sedm jazykových verzí a používá automaticky generovanou evropskou sekci osmi nejbližších destinací.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-nove-mesto-nad-vahom",
+      "name": "Nové Mesto nad Váhom",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/nove-mesto-nad-vahom",
+      "source_file": "functions/[lang]/places/slovakia/nove-mesto-nad-vahom.js",
+      "coordinates": {
+        "lat": 48.75623,
+        "lon": 17.83283
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nové Mesto nad Váhom",
+        "de": "Neustadt an der Waag",
+        "en": "Nové Mesto nad Váhom",
+        "es": "Nové Mesto nad Váhom",
+        "fr": "Nové Mesto nad Váhom",
+        "it": "Nové Mesto nad Váhom",
+        "nl": "Nové Mesto nad Váhom"
+      },
+      "aliases": [
+        "Vágujhely",
+        "Wag Neustadt",
+        "Neustadt an der Waag",
+        "Nova Civitas"
+      ],
+      "editorial_notes": "Historické město na Pováží u staré obchodní cesty do Moravy. První autentický písemný doklad pochází z roku 1263; listina z roku 1253, dlouho považovaná za první zmínku, byla odborně vyhodnocena jako nepravá. U Mnešic jsou doloženy paleolitické stopy staré přibližně 240 000 let. Dominantou historického jádra je opevněný kostel Narození Panny Marie s románským jádrem, gotickou přestavbou a barokním trojlodím. Landing page používá fotografii kostela s ověřenou licencí CC BY-SA 3.0 a mapový výřez zaměřený na jeho polohu.",
+      "created_from": "city_landing_page"
     }
   ]
 }
