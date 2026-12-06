@@ -41,8 +41,8 @@ test("Ilava is registered in the Trenčín Region and all seven localized URLs a
   assert.ok(destination);
   assert.equal(destination.route, "/places/slovakia/ilava");
   assert.deepEqual(destination.coordinates, { lat: 48.997906, lon: 18.23223 });
-  assert.equal(destination.publication_status, "source_implemented");
-  assert.equal(destination.deployment_verified, false);
+  assert.equal(destination.publication_status, "published");
+  assert.equal(destination.deployment_verified, true);
   assert.ok(region.destination_ids.includes("sk-ilava"));
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     assert.ok(destination.supported_languages.includes(locale), locale + ": registry locale");
