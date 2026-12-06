@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "sk-ilava",
+      "name": "Ilava",
+      "route": "/places/slovakia/ilava",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.997906,
+        "lon": 18.23223
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ilava",
+        "de": "Illau",
+        "en": "Ilava",
+        "es": "Ilava",
+        "fr": "Ilava",
+        "it": "Ilava",
+        "nl": "Ilava"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-prievidza",
       "name": "Prievidza",
       "route": "/places/slovakia/prievidza",
