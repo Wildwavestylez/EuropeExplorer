@@ -37,6 +37,7 @@ test("Skalica satisfies the shared destination contract in all seven locales", a
     assert.ok(html.includes("Skalica%2C_rotunda.jpg"), "Rotunda hero photo is present for " + locale);
     assert.ok(html.includes("Palickap"), "Commons author is credited for " + locale);
     assert.ok(html.includes("CC BY-SA 4.0"), "photo licence is credited for " + locale);
+    assert.ok(html.includes('property="og:image:type" content="image/jpeg"') && html.includes('name="twitter:image:alt"'), "social image metadata is complete for " + locale);
     assert.ok(html.includes('"latitude":48.8428') && html.includes('"longitude":17.2258'), "Skalica coordinates are used in structured data for " + locale);
     assert.ok(html.includes("/" + locale + "/places/slovakia/trnava-region"), "localized Trnava Region breadcrumb is present for " + locale);
     const storyMatch = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/);
