@@ -10,7 +10,7 @@ const PHOTO = {
   author: "LMih",
   license: "CC BY-SA 3.0",
   licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
-
+};
 const SUPPORTED = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const COUNTRY = {
   cs: "Slovensko", de: "Slowakei", en: "Slovakia", es: "Eslovaquia",
@@ -20,7 +20,7 @@ const REGION = {
   cs: "Trenčianský kraj", de: "Region Trenčín", en: "Trenčín Region",
   es: "Región de Trenčín", fr: "Région de Trenčín", it: "Regione di Trenčín",
   nl: "Regio Trenčín"
-
+};
 
 const LANGS = {
   cs: {
