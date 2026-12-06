@@ -29,7 +29,9 @@ test("Senica satisfies the shared destination contract in all seven locales", as
       name: "Senica",
       locale,
       lat: "48.6800",
-      lon: "17.3675"
+      lon: "17.3675",
+      mapLat: "48.6815",
+      mapLon: "17.3683"
     });
     assert.deepEqual(failures, [], "Senica (" + locale + ") violates the shared contract: " + failures.join(", "));
     assert.ok(html.includes("Senica_kastiel.jpg"), "Machatka Manor hero photo is present for " + locale);
