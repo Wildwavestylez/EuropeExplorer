@@ -1,5 +1,5 @@
 {
-  "registry_version": 137,
+  "registry_version": 138,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -6346,6 +6346,48 @@
         "Lewa de circa fluvium Vag"
       ],
       "editorial_notes": "Historické okresní město v Ilavské kotlině na středním Pováží. První hodnověrná písemná zmínka pochází z roku 1339; roku 1405 získali měšťané osvobození od některých mýt a hrad je bezpečně doložen roku 1446. Roku 1694 vznikla zakládací listina kláštera trinitářů, řeholníci přišli roku 1695, barokní kostel byl vybudován v letech 1701–1722 a klášter s nemocnicí dokončen roku 1753. Klášter byl zrušen roku 1783; od roku 1856 slouží hradní komplex vězeňským účelům. Reprezentativní bod je u historického hradního a kostelního areálu.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-povazska-bystrica",
+      "name": "Považská Bystrica",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/povazska-bystrica",
+      "source_file": "functions/[lang]/places/slovakia/povazska-bystrica.js",
+      "coordinates": {
+        "lat": 49.116944,
+        "lon": 18.448333
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Považská Bystrica",
+        "de": "Waagbistritz",
+        "en": "Považská Bystrica",
+        "es": "Považská Bystrica",
+        "fr": "Považská Bystrica",
+        "it": "Považská Bystrica",
+        "nl": "Považská Bystrica"
+      },
+      "aliases": [
+        "Waagbistritz",
+        "Bystrica"
+      ],
+      "editorial_notes": "Okresní město na středním Pováží v údolí Váhu. První písemná zmínka o městě pochází z roku 1330, Bystrický hrad je doložen roku 1316. Hrad na skalním ostrohu souvisel s rodem Podmanických; Ján Podmanický nechal postavit gotický kostel Navštívení Panny Marie s renesančním epitafem Rafaela Podmanického. Hrad po požáru 1543 obnovili, císařské vojsko jej roku 1698 zničilo. Roku 1929 začala výstavba strojírenského závodu Zbrojovka a město se proměnilo v průmyslové centrum. Nedaleká Manínska tiesňava je významnou přírodní lokalitou.",
       "created_from": "city_landing_page"
     }
   ]
