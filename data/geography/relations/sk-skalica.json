@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-skalica",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednicko-valtický areál",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-hodonin",
+        "name": "Göding",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Gaya",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Lundenburg",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Kulturlandschaft Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Ungarisch Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Auspitz",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednice-Valtice Cultural Landscape",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paisaje cultural de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paysage culturel de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paesaggio culturale di Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Cultuurlandschap Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ]
+  }
+}
