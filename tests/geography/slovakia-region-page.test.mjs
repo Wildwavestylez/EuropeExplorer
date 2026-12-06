@@ -22,23 +22,28 @@ test("Bratislava Region is a registered administrative Slovakia guide", () => {
   assert.equal(region.name, "Bratislavský kraj");
   assert.equal(region.type, "administrative");
   assert.equal(region.route, "/places/slovakia/bratislava-region");
-  assert.deepEqual(region.destination_ids, ["sk-bratislava"]);
+  assert.deepEqual(region.destination_ids, ["sk-bratislava", "sk-malacky", "sk-pezinok"]);
   assert.deepEqual(region.supported_languages, languages);
 });
 
-test("Bratislava Region links only to its implemented Bratislava guide", async () => {
+test("Bratislava Region links to all implemented city guides", async () => {
   const region = regions.regions.find(item => item.id === "sk-bratislava-region");
-  const destination = destinations.destinations.find(item => item.id === "sk-bratislava");
-  assert.ok(destination);
-  assert.equal(destination.record_status, "active");
-  assert.ok(["source_implemented", "published"].includes(destination.publication_status));
+  const expectedIds = ["sk-bratislava", "sk-malacky", "sk-pezinok"];
+  const expectedDestinations = expectedIds.map(id => destinations.destinations.find(item => item.id === id));
+  assert.ok(expectedDestinations.every(Boolean));
+  for (const destination of expectedDestinations) {
+    assert.equal(destination.record_status, "active");
+    assert.ok(["source_implemented", "published"].includes(destination.publication_status));
+  }
   for (const language of languages) {
     const response = await bratislavaRegionRequest({ params: { lang: language } });
     assert.equal(response.status, 200, language);
     const html = await response.text();
     assert.ok(html.includes('<html lang="' + language + '">'));
-    assert.ok(html.includes('href="/' + language + destination.route + '"'), language + ": Bratislava link");
-    assert.ok(html.includes("Bratislava"), language + ": destination title");
+    for (const destination of expectedDestinations) {
+      assert.ok(html.includes('href="/' + language + destination.route + '"'), language + ": " + destination.id + " link");
+      assert.ok(html.includes(destination.localized_names?.[language] || destination.name), language + ": " + destination.id + " localized name");
+    }
     assert.ok(html.includes("hreflang"), language + ": language alternates");
   }
 });

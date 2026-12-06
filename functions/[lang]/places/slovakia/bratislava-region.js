@@ -165,6 +165,37 @@ const LANGS = {
   }
 }
 
+const PLACE_DESCRIPTIONS = {
+  "cs": {
+    "sk-malacky": "Záhorácké město s Pálffyovským kaštieľem, františkánským klášterem a maurskou synagogou.",
+    "sk-pezinok": "Vinohradnické město na úpatí Malých Karpat s někdejším vodním hradem a Malokarpatským muzeem."
+  },
+  "de": {
+    "sk-malacky": "Eine Stadt in Záhorie mit Pálffy-Herrenhaus, Franziskanerkloster und maurischer Synagoge.",
+    "sk-pezinok": "Weinstadt am Fuß der Kleinen Karpaten mit ehemaliger Wasserburg und Museum der Kleinen Karpaten."
+  },
+  "en": {
+    "sk-malacky": "A Záhorie town known for its Pálffy manor, Franciscan monastery and Moorish synagogue.",
+    "sk-pezinok": "A wine town beneath the Little Carpathians, with a former water castle and regional wine museum."
+  },
+  "es": {
+    "sk-malacky": "Ciudad de Záhorie con la mansión de los Pálffy, un monasterio franciscano y una sinagoga morisca.",
+    "sk-pezinok": "Ciudad vinícola al pie de los Pequeños Cárpatos, con un antiguo castillo de agua y un museo regional."
+  },
+  "fr": {
+    "sk-malacky": "Ville de Záhorie avec le manoir des Pálffy, un monastère franciscain et une synagogue mauresque.",
+    "sk-pezinok": "Ville viticole au pied des Petites Carpates, avec un ancien château d’eau et un musée régional."
+  },
+  "it": {
+    "sk-malacky": "Città di Záhorie con il palazzo dei Pálffy, un monastero francescano e una sinagoga moresca.",
+    "sk-pezinok": "Città vinicola ai piedi dei Piccoli Carpazi, con un antico castello d’acqua e un museo regionale."
+  },
+  "nl": {
+    "sk-malacky": "Een stad in Záhorie met het Pálffy-landhuis, een franciscanenklooster en een Moorse synagoge.",
+    "sk-pezinok": "Een wijnstad aan de voet van de Kleine Karpaten, met een voormalig waterkasteel en regionaal museum."
+  }
+}
+
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
 }
@@ -180,7 +211,7 @@ export async function onRequestGet({ params }) {
     .map(id => destinationRegistry.destinations.find(item => item.id === id))
     .filter(item => item && item.route && item.source_file && item.record_status === 'active' && ['source_implemented', 'published'].includes(item.publication_status))
   const areaCards = t.areas.map(([name, description]) => '<article class="area-card"><h3>' + escapeHtml(name) + '</h3><p>' + escapeHtml(description) + '</p></article>').join('')
-  const placeCards = destinations.map(item => '<a class="place-card" href="/' + lang + item.route + '"><span class="place-name">' + escapeHtml(item.localized_names?.[lang] || item.name) + '</span><span class="place-description">' + escapeHtml(item.name === 'Bratislava' ? t.areas[0][1] : '') + '</span><span class="card-arrow" aria-hidden="true">↗</span></a>').join('')
+  const placeCards = destinations.map(item => '<a class="place-card" href="/' + lang + item.route + '"><span class="place-name">' + escapeHtml(item.localized_names?.[lang] || item.name) + '</span><span class="place-description">' + escapeHtml(item.name === 'Bratislava' ? t.areas[0][1] : (PLACE_DESCRIPTIONS[lang]?.[item.id] || '')) + '</span><span class="card-arrow" aria-hidden="true">↗</span></a>').join('')
   const placesContent = placeCards || '<p class="empty">' + escapeHtml(t.emptyPlaces) + '</p>'
   const jsonLd = [
     { '@context': 'https://schema.org', '@type': 'AdministrativeArea', name: t.name, containedInPlace: { '@type': 'Country', name: 'Slovakia' }, description: t.description, url: canonical },
