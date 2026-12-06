@@ -5130,8 +5130,8 @@
       "country_code": "SK",
       "type": "destination_cluster",
       "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
+      "record_status": "archived",
+      "publication_status": "retired",
       "deployment_verified": false,
       "indexing_status": "unknown",
       "route": "/places/slovakia/bojnice-prievidza",
@@ -5152,7 +5152,7 @@
       ],
       "localized_names": {},
       "aliases": [],
-      "editorial_notes": "",
+      "editorial_notes": "Původní sdružená landing page pro Bojnice a Prievidzu byla rozdělena na dvě samostatné městské destinace. Starý route zůstává pouze jako přesměrování na rozcestník Trenčianského kraje; záznam je archivovaný a není součástí sítě doporučených destinací.",
       "created_from": "existing_page_inventory"
     },
     {
@@ -6131,6 +6131,91 @@
       ],
       "editorial_notes": "Významné lázeňské město na řece Váh, poprvé písemně doložené roku 1113 jako Pescan. Lázeňská osada Teplice vznikla v 16. století; rod Erdődyů rozvíjel lázně na ostrově v 18. století a Napoleonské lázně fungují dodnes. Mezinárodní rozmach je spojen s rodinou Winterů po roce 1889. Symbolem města je Barlolámač, jehož motiv navrhl Arthur Heyer roku 1894 a bronzovou sochu vytvořil Robert Kühmayer. Kolonádový most od Emila Belluše spojuje lázeňský ostrov s historickým centrem; po zničení na konci druhé světové války byl obnoven. Reprezentativní bod leží u Náměstí Slobody v historickém centru; mapový výřez je samostatně zaměřen tak, aby spojoval centrum, Kolonádový most a lázeňský ostrov.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "parent_id": null,
+      "created_from": "city_landing_page",
+      "id": "sk-prievidza",
+      "name": "Prievidza",
+      "route": "/places/slovakia/prievidza",
+      "source_file": "functions/[lang]/places/slovakia/prievidza.js",
+      "coordinates": {
+        "lat": 48.773414,
+        "lon": 18.624592
+      },
+      "localized_names": {
+        "cs": "Prievidza",
+        "de": "Prievidza",
+        "en": "Prievidza",
+        "es": "Prievidza",
+        "fr": "Prievidza",
+        "it": "Prievidza",
+        "nl": "Prievidza"
+      },
+      "aliases": [
+        "Preuigan",
+        "Privitz"
+      ],
+      "editorial_notes": "Historické město Horní Nitry, poprvé písemně doložené roku 1113 v Zoborské listině; královská městská privilegia získalo roku 1383. Piaristé zde působili od roku 1666 a jejich škola ovlivnila kulturní a vzdělávací život. Dominantou centra je barokní kostel Nejsvětější Trojice budovaný v letech 1740–1753. Výraznou událostí byla vzpoura prievidzských žen roku 1771 proti zásahům bojnického panství do městských práv. Samostatná sedmijazyčná landing page se zaměřuje na historické centrum, Mariánský vŕšok a piaristické dědictví."
+    },
+    {
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "parent_id": null,
+      "created_from": "city_landing_page",
+      "id": "sk-bojnice",
+      "name": "Bojnice",
+      "route": "/places/slovakia/bojnice",
+      "source_file": "functions/[lang]/places/slovakia/bojnice.js",
+      "coordinates": {
+        "lat": 48.781129,
+        "lon": 18.57772
+      },
+      "localized_names": {
+        "cs": "Bojnice",
+        "de": "Bojnice",
+        "en": "Bojnice",
+        "es": "Bojnice",
+        "fr": "Bojnice",
+        "it": "Bojnice",
+        "nl": "Bojnice"
+      },
+      "aliases": [
+        "Bajmóc",
+        "Bojnitz",
+        "Baimoz"
+      ],
+      "editorial_notes": "Historické městečko Horní Nitry, jehož hrad je písemně doložen v Zoborské listině roku 1113. Kamenný hrad se rozvíjel od 13. století; vystřídali se zde Matúš Čák, Korvínové, Turzové a Pálffyové. Hrabě Ján Pálffy nechal areál v letech 1889–1910 romanticky přestavět a přál si jeho zpřístupnění veřejnosti; návštěvníci přišli již roku 1907. Dnes je zámek součástí Slovenského národního muzea. Samostatná sedmijazyčná landing page představuje zámek, historické centrum a lázeňskou tradici Bojnic."
     }
   ]
 }
