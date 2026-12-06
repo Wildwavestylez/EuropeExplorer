@@ -27,9 +27,11 @@ test("Senica satisfies the shared destination contract in all seven locales", as
     assert.ok(html.includes("CC BY-SA 4.0"), "photo licence is credited for " + locale);
     assert.ok(html.includes('"latitude":48.68') && html.includes('"longitude":17.3675'), "Senica coordinates are used in structured data for " + locale);
     assert.ok(html.includes("/" + locale + "/places/slovakia/trnava-region"), "localized Trnava Region breadcrumb is present for " + locale);
-    const storyMatch = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\\s\\S]*?<\\/h2><p>([\\s\\S]*?)<\\/p>/);
-    assert.ok(storyMatch, "Senica story is rendered for " + locale);
-    const story = storyMatch[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+    const storyStart = html.indexOf('<section class="story"');
+    const paragraphStart = html.indexOf("<p>", storyStart) + 3;
+    const paragraphEnd = html.indexOf("</p>", paragraphStart);
+    assert.ok(storyStart >= 0 && paragraphStart >= 3 && paragraphEnd > paragraphStart, "Senica story is rendered for " + locale);
+    const story = html.slice(paragraphStart, paragraphEnd).replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
     assert.ok(story.length >= 700 && story.length <= 800, locale + " story length is " + story.length);
     assert.ok(!html.includes("PSČ") && !html.includes("905 01") && !html.includes("90501"), "postal data remains internal for " + locale);
   }
