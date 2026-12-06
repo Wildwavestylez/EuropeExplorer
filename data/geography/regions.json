@@ -1,5 +1,5 @@
 {
-  "registry_version": 92,
+  "registry_version": 93,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -978,6 +978,58 @@
       "created_from": "slovakia_regional_hub",
       "route": "/places/slovakia/trencin-region",
       "source_file": "functions/[lang]/places/slovakia/trencin-region.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "sk-nitra-region",
+      "name": "Nitriansky kraj",
+      "country_codes": [
+        "SK"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nitrianský kraj",
+        "de": "Region Nitra",
+        "en": "Nitra Region",
+        "es": "Región de Nitra",
+        "fr": "Région de Nitra",
+        "it": "Regione di Nitra",
+        "nl": "Regio Nitra"
+      },
+      "aliases": [
+        "Nitriansky samosprávny kraj",
+        "Nitra Self-Governing Region",
+        "Nitra Region"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SK"
+        ],
+        "bbox": [
+          17.6,
+          47.7,
+          19.1,
+          48.7
+        ]
+      },
+      "editorial_notes": "Administrativní kraj na jihozápadě Slovenska o rozloze přibližně 6 343,7 km², rozdělený do sedmi okresů: Komárno, Levice, Nitra, Nové Zámky, Šaľa, Topoľčany a Zlaté Moravce. Přirozenou osou je řeka Nitra; kraj zahrnuje převážně Podunajskou nížinu, pohoří Tribeč, okraj Štiavnických vrchů a povodí Dunaje, Hronu a Ipeľu. Výraznými cíli jsou historická Nitra, pevnostní Komárno, skalní obydlí v Brhlovcích, Topoľčianky, termální areály a přírodní území Podunají. Regionální rozcestník je vytvořen v sedmi jazycích. Samostatné městské průvodce pro tento kraj zatím nejsou v registru dokončených destinací; odkazy budou doplněny až po jejich vytvoření.",
+      "created_from": "slovakia_regional_hub",
+      "route": "/places/slovakia/nitra-region",
+      "source_file": "functions/[lang]/places/slovakia/nitra-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     }
