@@ -5,22 +5,22 @@ const SITE = "https://europe-explorer.org";
 const SLUG = "/places/slovakia/nove-mesto-nad-vahom";
 const CENTER = { lat: "48.75623", lon: "17.83283", zoom: "16" };
 const PHOTO = {
-  src: "https://upload.wikimedia.org/wikipedia/commons/8/80/Nové Mesto nad Váhom-Town-tower.jpg",
-  filePage: "https://commons.wikimedia.org/wiki/File:Nové Mesto nad Váhom-Town-tower.jpg",
-  author: "Michal Žilinský",
-  license: "CC BY-SA 4.0",
-  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
-};
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nov%C3%A9_Mesto_nad_V%C3%A1hom%2C_kostol%2C_Slovensko.jpg/1280px-Nov%C3%A9_Mesto_nad_V%C3%A1hom%2C_kostol%2C_Slovensko.jpg",
+  filePage: "https://commons.wikimedia.org/wiki/File:Nov%C3%A9_Mesto_nad_V%C3%A1hom,_kostol,_Slovensko.jpg",
+  author: "LMih",
+  license: "CC BY-SA 3.0",
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
+
 const SUPPORTED = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const COUNTRY = {
   cs: "Slovensko", de: "Slowakei", en: "Slovakia", es: "Eslovaquia",
   fr: "Slovaquie", it: "Slovacchia", nl: "Slowakije"
 };
 const REGION = {
-  cs: "Trnavský kraj", de: "Region Nové Mesto nad Váhom", en: "Nové Mesto nad Váhom Region",
-  es: "Región de Nové Mesto nad Váhom", fr: "Région de Nové Mesto nad Váhom", it: "Regione di Nové Mesto nad Váhom",
-  nl: "Regio Nové Mesto nad Váhom"
-};
+  cs: "Trenčianský kraj", de: "Region Trenčín", en: "Trenčín Region",
+  es: "Región de Trenčín", fr: "Région de Trenčín", it: "Regione di Trenčín",
+  nl: "Regio Trenčín"
+
 
 const LANGS = {
   cs: {
@@ -107,7 +107,7 @@ const LANGS = {
     support: "Esplora il centro storico, i suoi monumenti e altri luoghi interessanti nei dintorni sulla mappa di Europe Explorer.",
     cta: "Esplora la città sulla mappa",
     storyTitle: "Una città con una storia molto più antica del Medioevo",
-    story: "Nové Mesto nad Váhom nacque lungo una via commerciale della valle del Váh, con una diramazione verso la Moravia. Il territorio ha una storia più antica: gli scavi di Mnešice hanno rivelato tracce di insediamenti paleolitici risalenti a circa 240.000 anni fa. Per molto tempo il primo riferimento scritto fu considerato un documento attribuito a Béla IV e datato 1253, ma gli studi ne hanno smentito l'autenticità. Il documento più antico confermato risale al 1263. Nel 1388 il re Sigismondo concesse privilegi alla città; poi il duca Stibor fondò una prepositura agostiniana. La sua storia è legata alla chiesa fortificata della Natività della Vergine Maria, con nucleo romanico, trasformazione gotica e navata barocca. I privilegi commerciali confermati da Ferdinando I nel 1550 favorirono i mercati.",
+    story: "Nové Mesto nad Váhom nacque lungo una via commerciale della valle del Váh, con una diramazione verso la Moravia. Il territorio ha storia più antica: gli scavi di Mnešice hanno rivelato tracce di insediamenti paleolitici risalenti a circa 240.000 anni fa. Per molto tempo il primo riferimento scritto fu considerato un documento attribuito a Béla IV e datato 1253, ma gli studi ne hanno smentito l'autenticità. Il documento più antico confermato risale al 1263. Nel 1388 il re Sigismondo concesse privilegi alla città; poi il duca Stibor fondò una prepositura agostiniana. La sua storia è legata alla chiesa fortificata della Natività della Vergine Maria, con nucleo romanico, trasformazione gotica e navata barocca. I privilegi commerciali confermati da Ferdinando I nel 1550 favorirono i mercati.",
     factLabel: "Lo sapevi?",
     fact: "Per molto tempo un documento del 1253 fu considerato la prima testimonianza scritta della città. Gli studi ne hanno però dimostrato la non autenticità; il documento più antico confermato risale al 1263.",
     imageAlt: "La chiesa fortificata della Natività della Vergine Maria a Nové Mesto nad Váhom, con il muro difensivo in pietra e il campanile",
@@ -180,7 +180,7 @@ export async function onRequestGet({ params }) {
   const jsonLd = [
     {
       "@context": "https://schema.org", "@type": "City", name: "Nové Mesto nad Váhom",
-      alternateName: ["Nagyszombat", "Tyrnau", "Tirnavia"],
+      alternateName: ["Vágujhely", "Wag Neustadt", "Neustadt an der Waag"],
       description: t.description, url: canonical,
       geo: { "@type": "GeoCoordinates", latitude: 48.75623, longitude: 17.83283 },
       image: PHOTO.src
