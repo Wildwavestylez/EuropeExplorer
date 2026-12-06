@@ -22,9 +22,9 @@ test("Senica satisfies the shared destination contract in all seven locales", as
       lon: "17.3675"
     });
     assert.deepEqual(failures, [], "Senica (" + locale + ") violates the shared contract: " + failures.join(", "));
-    assert.ok(html.includes("Kostol_senica3.jpg"), "Church of the Visitation hero photo is present for " + locale);
-    assert.ok(html.includes("Akul59"), "Commons author is credited for " + locale);
-    assert.ok(html.includes("CC BY-SA 4.0"), "photo licence is credited for " + locale);
+    assert.ok(html.includes("Senica_kastiel.jpg"), "Machatka Manor hero photo is present for " + locale);
+    assert.ok(html.includes("Stanislav Doronenko"), "Commons author is credited for " + locale);
+    assert.ok(html.includes("CC BY 3.0"), "photo licence is credited for " + locale);
     assert.ok(html.includes('"latitude":48.68') && html.includes('"longitude":17.3675'), "Senica coordinates are used in structured data for " + locale);
     assert.ok(html.includes("/" + locale + "/places/slovakia/trnava-region"), "localized Trnava Region breadcrumb is present for " + locale);
     const storyStart = html.indexOf('<section class="story"');
@@ -33,6 +33,9 @@ test("Senica satisfies the shared destination contract in all seven locales", as
     assert.ok(storyStart >= 0 && paragraphStart >= 3 && paragraphEnd > paragraphStart, "Senica story is rendered for " + locale);
     const story = html.slice(paragraphStart, paragraphEnd).replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
     assert.ok(story.length >= 700 && story.length <= 800, locale + " story length is " + story.length);
+    assert.ok(html.includes('id="destination-discovery"'), "Europe-wide discovery section is rendered for " + locale);
+    assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, "eight nearest destinations are rendered for " + locale);
+    assert.ok(html.includes("Trnava Region") || html.includes("Trnavský kraj") || html.includes("Region Trnava"), "regional context is retained for " + locale);
     assert.ok(!html.includes("PSČ") && !html.includes("905 01") && !html.includes("90501"), "postal data remains internal for " + locale);
   }
 });
