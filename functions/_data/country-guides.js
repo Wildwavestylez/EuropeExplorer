@@ -108,6 +108,7 @@ export const COUNTRY_GUIDES = {
         }
       },
       {
+        "route": "/places/slovakia/banska-bystrica-region",
         "names": {
           "cs": "Banskobystrický kraj",
           "de": "Region Banská Bystrica",
@@ -118,13 +119,13 @@ export const COUNTRY_GUIDES = {
           "nl": "Regio Banská Bystrica"
         },
         "descriptions": {
-          "cs": "Banská Bystrica, Slovenské rudohorie, Horehroní a Gemer.",
-          "de": "Banská Bystrica, das Slowakische Erzgebirge, Horehronie und Gemer.",
-          "en": "Banská Bystrica, the Slovak Ore Mountains, Horehronie and Gemer.",
-          "es": "Banská Bystrica, los Montes Metálicos eslovacos, Horehronie y Gemer.",
-          "fr": "Banská Bystrica, les monts Métallifères slovaques, Horehronie et Gemer.",
-          "it": "Banská Bystrica, i Monti Metalliferi slovacchi, Horehronie e Gemer.",
-          "nl": "Banská Bystrica, het Slowaakse Ertsgebergte, Horehronie en Gemer."
+          "cs": "Banská Bystrica, hornické město, Horehroní, Poľana a Gemer.",
+          "de": "Banská Bystrica, Bergbauerbe, Horehronie, Poľana und Gemer.",
+          "en": "Banská Bystrica, mining heritage, Horehronie, Poľana and Gemer.",
+          "es": "Banská Bystrica, patrimonio minero, Horehronie, Poľana y Gemer.",
+          "fr": "Banská Bystrica, patrimoine minier, Horehronie, Poľana et Gemer.",
+          "it": "Banská Bystrica, eredità mineraria, Horehronie, Poľana e Gemer.",
+          "nl": "Banská Bystrica, mijnbouwerfgoed, Horehronie, Poľana en Gemer."
         }
       },
       {
