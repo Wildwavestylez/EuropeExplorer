@@ -3,6 +3,14 @@
   "locales": {
     "cs": [
       {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 5
+      },
+      {
         "id": "at-vienna",
         "name": "Vídeň",
         "route": "/places/austria/vienna",
@@ -57,17 +65,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 76
-      },
-      {
-        "id": "cz-znojmo",
-        "name": "Znojmo",
-        "route": "/places/czechia/znojmo",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 77
       }
     ],
     "de": [
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 5
+      },
       {
         "id": "at-vienna",
         "name": "Wien",
@@ -123,17 +131,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 76
-      },
-      {
-        "id": "cz-znojmo",
-        "name": "Znaim",
-        "route": "/places/czechia/znojmo",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 77
       }
     ],
     "en": [
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 5
+      },
       {
         "id": "at-vienna",
         "name": "Vienna",
@@ -189,17 +197,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 76
-      },
-      {
-        "id": "cz-znojmo",
-        "name": "Znojmo",
-        "route": "/places/czechia/znojmo",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 77
       }
     ],
     "es": [
+      {
+        "id": "at-hofburg",
+        "name": "Palacio de Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 5
+      },
       {
         "id": "at-vienna",
         "name": "Viena",
@@ -255,17 +263,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 76
-      },
-      {
-        "id": "cz-znojmo",
-        "name": "Znojmo",
-        "route": "/places/czechia/znojmo",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 77
       }
     ],
     "fr": [
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 5
+      },
       {
         "id": "at-vienna",
         "name": "Vienne",
@@ -321,17 +329,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 76
-      },
-      {
-        "id": "cz-znojmo",
-        "name": "Znojmo",
-        "route": "/places/czechia/znojmo",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 77
       }
     ],
     "it": [
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 5
+      },
       {
         "id": "at-vienna",
         "name": "Vienna",
@@ -387,17 +395,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 76
-      },
-      {
-        "id": "cz-znojmo",
-        "name": "Znojmo",
-        "route": "/places/czechia/znojmo",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 77
       }
     ],
     "nl": [
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 5
+      },
       {
         "id": "at-vienna",
         "name": "Wenen",
@@ -453,14 +461,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 76
-      },
-      {
-        "id": "cz-znojmo",
-        "name": "Znojmo",
-        "route": "/places/czechia/znojmo",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 77
       }
     ]
   }

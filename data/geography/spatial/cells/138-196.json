@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-hofburg",
+      "name": "Hofburg",
+      "route": "/places/austria/hofburg",
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.2066,
+        "lon": 16.3665
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hofburg",
+        "de": "Hofburg",
+        "en": "Hofburg",
+        "es": "Palacio de Hofburg",
+        "fr": "Hofburg",
+        "it": "Hofburg",
+        "nl": "Hofburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-schoenbrunn",
       "name": "Schönbrunn Palace",
       "route": "/places/austria/schoenbrunn",
