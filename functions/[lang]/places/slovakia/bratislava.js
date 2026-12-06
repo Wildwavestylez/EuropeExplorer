@@ -4,11 +4,11 @@ const SITE = "https://europe-explorer.org";
 const SLUG = "/places/slovakia/bratislava";
 const CENTER = { lat: "48.1436", lon: "17.1098", zoom: "15" };
 const PHOTO = {
-  src: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Bratislava_Castle_with_Danube.jpeg",
-  filePage: "https://commons.wikimedia.org/wiki/File:Bratislava_Castle_with_Danube.jpeg",
-  author: "Ingo Mehling",
-  license: "CC BY-SA 4.0",
-  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
+  src: "https://commons.wikimedia.org/wiki/Special:FilePath/Bratislava_z_Dunaja_5.jpg?width=1600",
+  filePage: "https://commons.wikimedia.org/wiki/File:Bratislava_z_Dunaja_5.jpg",
+  author: "Author credited on Wikimedia Commons",
+  license: "License details on Wikimedia Commons",
+  licenseUrl: "https://commons.wikimedia.org/wiki/File:Bratislava_z_Dunaja_5.jpg"
 };
 const SUPPORTED = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const COUNTRY = {
@@ -212,7 +212,7 @@ export async function onRequestGet({ params }) {
     '<header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">' + languageLinks + "</nav></header>",
     "<main>",
     '<section class="hero"><div class="hero-inner">' + breadcrumbHtml(lang) + '<div class="hero-grid"><div class="copy"><p class="kicker">' + escapeHtml(t.kicker) + "</p><h1>Bratislava</h1><p class=\"lead\">" + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><div class="hero-action"><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div></div>',
-    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="6000" height="4000" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + "</a></figcaption></figure></div></div></section>",
+    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="3000" height="4000" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + "</a></figcaption></figure></div></div></section>",
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + "</h2><p>" + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + "</strong> " + escapeHtml(t.fact) + "</div></article></section>",
     discovery, "</main>",
     '<footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/">' + escapeHtml(t.back) + " ↗</a></footer>",
