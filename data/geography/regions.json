@@ -1,5 +1,5 @@
 {
-  "registry_version": 82,
+  "registry_version": 83,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -820,7 +820,8 @@
       "publication_status": "source_implemented",
       "destination_ids": [
         "sk-bratislava",
-        "sk-malacky"
+        "sk-malacky",
+        "sk-pezinok"
       ],
       "child_region_ids": [],
       "supported_languages": [
@@ -857,7 +858,7 @@
           48.6
         ]
       },
-      "editorial_notes": "Administrativní kraj na jihozápadě Slovenska při hranicích s Rakouskem a Maďarskem. Zahrnuje hlavní město Bratislavu, Malé Karpaty, Záhorie, Podunajskou nížinu a část Žitného ostrova. Do destination_ids jsou zařazeny pouze existující a implementované průvodce; zatím je to Bratislava. Další města a cíle se připojí po dokončení vlastních stránek.",
+      "editorial_notes": "Administrativní kraj na jihozápadě Slovenska při hranicích s Rakouskem a Maďarskem. Zahrnuje hlavní město Bratislavu, Malé Karpaty, Záhorie, Podunajskou nížinu a část Žitného ostrova. Do destination_ids jsou zařazeny pouze existující a implementované průvodce; aktuálně zahrnují Bratislavu, Malacky a Pezinok. Další města a cíle se připojí po dokončení vlastních stránek.",
       "created_from": "slovakia_regional_hub",
       "route": "/places/slovakia/bratislava-region",
       "source_file": "functions/[lang]/places/slovakia/bratislava-region.js",
