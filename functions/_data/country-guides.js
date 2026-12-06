@@ -275,16 +275,6 @@ export const COUNTRY_GUIDES = {
                 }
           },
 
-                "descriptions": {
-                      "cs": "Salcburk, barokní dědictví, jezera Salzkammergutu a horské oblasti Vysokých Taur.",
-                      "de": "Salzburg, barockes Erbe, die Seen des Salzkammerguts und die Gebirgswelt der Hohen Tauern.",
-                      "en": "Salzburg, Baroque heritage, Salzkammergut lakes and the mountain landscapes of the Hohe Tauern.",
-                      "es": "Salzburgo, patrimonio barroco, lagos de Salzkammergut y montañas del Hohe Tauern.",
-                      "fr": "Salzbourg, patrimoine baroque, lacs du Salzkammergut et montagnes du Hohe Tauern.",
-                      "it": "Salisburgo, patrimonio barocco, laghi del Salzkammergut e montagne degli Alti Tauri.",
-                      "nl": "Salzburg, barok erfgoed, meren van het Salzkammergut en het bergland van de Hohe Tauern."
-                }
-          },
           {
                 "names": {
                       "cs": "Štýrsko",
