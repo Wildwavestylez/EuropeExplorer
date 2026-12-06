@@ -141,6 +141,13 @@ test('a regional landing-page change selects only that region page test', () => 
   assert.equal(plan.runBuild, true)
 })
 
+test('a Slovak regional landing-page change selects only its focused region test', () => {
+  const plan = selectTestPlan(['functions/[lang]/places/slovakia/banska-bystrica-region.js'])
+  assert.deepEqual(plan.tests, ['banska-bystrica-region-page.test.mjs'])
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runBuild, true)
+})
+
 test('shared navigation changes select only their dependent navigation checks', () => {
   const prague = selectTestPlan(['functions/_lib/prague-navigation.js'])
   assert.deepEqual(prague.tests, ['prague-navigation.test.mjs'])
