@@ -91,6 +91,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-malacky",
+      "name": "Malacky",
+      "route": "/places/slovakia/malacky",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.437,
+        "lon": 17.0205
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Malacky",
+        "de": "Malacky",
+        "en": "Malacky",
+        "es": "Malacky",
+        "fr": "Malacky",
+        "it": "Malacky",
+        "nl": "Malacky"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

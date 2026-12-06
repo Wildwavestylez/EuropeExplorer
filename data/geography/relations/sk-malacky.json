@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-malacky",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Bratislavský hrad",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednicko-valtický areál",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 64
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Burg Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Lundenburg",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Kulturlandschaft Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Göding",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Nikolsburg",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Auspitz",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Gaya",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 64
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Bratislava Castle",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednice-Valtice Cultural Landscape",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 64
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Castillo de Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paisaje cultural de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 64
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Château de Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paysage culturel de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 64
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Castello di Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paesaggio culturale di Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 64
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Kasteel van Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Cultuurlandschap Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 64
+      }
+    ]
+  }
+}

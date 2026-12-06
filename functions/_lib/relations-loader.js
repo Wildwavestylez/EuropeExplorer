@@ -144,6 +144,7 @@ const loaders = {
   "sk-bratislava": () => import("../../data/geography/relations/sk-bratislava.json", { assert: { type: "json" } }),
   "sk-bratislava-castle": () => import("../../data/geography/relations/sk-bratislava-castle.json", { assert: { type: "json" } }),
   "sk-kosice": () => import("../../data/geography/relations/sk-kosice.json", { assert: { type: "json" } }),
+  "sk-malacky": () => import("../../data/geography/relations/sk-malacky.json", { assert: { type: "json" } }),
   "sk-zilina": () => import("../../data/geography/relations/sk-zilina.json", { assert: { type: "json" } }),
 };
 
