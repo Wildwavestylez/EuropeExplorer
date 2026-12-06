@@ -195,7 +195,7 @@ The following country-level SSR guides are source-implemented for all seven supp
 - Austria: `functions/[lang]/places/austria.js`
 - Italy: `functions/[lang]/places/italy.js`
 
-Slovakia and Italy link only to destination pages that already have source implementations. Austria currently has no regional or destination landing-page routes in its country folder. Its country guide therefore presents the nine federal provinces and featured places as non-clickable editorial cards; do not convert them into links until their own pages exist. The three new country pages share `functions/_lib/country-guide-renderer.js` and use localized editorial data in `functions/_data/country-guides.js`.
+Slovakia and Italy link only to destination pages that already have source implementations. Austria currently has no regional landing-page routes. Its country guide presents the nine federal provinces as non-clickable editorial cards; featured destinations become links only when their own source pages exist. Vienna now has a localized city landing page and is linked from the country guide. The three new country pages share `functions/_lib/country-guide-renderer.js` and use localized editorial data in `functions/_data/country-guides.js`.
 
 All three new catalogue records are marked `source_implemented` with `deployment_verified: false`. A successful source build or test run does not establish production deployment or search indexing.
 

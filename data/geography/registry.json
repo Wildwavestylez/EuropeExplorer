@@ -1,5 +1,5 @@
 {
-  "registry_version": 143,
+  "registry_version": 144,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -12,6 +12,7 @@
     "nl"
   ],
   "countries_included": [
+    "AT",
     "CZ",
     "IT",
     "SK",
@@ -6437,6 +6438,51 @@
         "Bystrica"
       ],
       "editorial_notes": "Okresní město na středním Pováží v údolí Váhu. První písemná zmínka o městě pochází z roku 1330, Bystrický hrad je doložen roku 1316. Hrad na skalním ostrohu souvisel s rodem Podmanických; Ján Podmanický nechal postavit gotický kostel Navštívení Panny Marie s renesančním epitafem Rafaela Podmanického. Hrad po požáru 1543 obnovili, císařské vojsko jej roku 1698 zničilo. Roku 1929 začala výstavba strojírenského závodu Zbrojovka a město se proměnilo v průmyslové centrum. Nedaleká Manínska tiesňava je významnou přírodní lokalitou.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "at-vienna",
+      "name": "Vienna",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/vienna",
+      "source_file": "functions/[lang]/places/austria/vienna.js",
+      "coordinates": {
+        "lat": 48.2083,
+        "lon": 16.3731
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vídeň",
+        "de": "Wien",
+        "en": "Vienna",
+        "es": "Viena",
+        "fr": "Vienne",
+        "it": "Vienna",
+        "nl": "Wenen"
+      },
+      "aliases": [
+        "Wien",
+        "Viena",
+        "Vienne",
+        "Wenen",
+        "Vindobona"
+      ],
+      "editorial_notes": "Evropská metropole s historickým centrem UNESCO. Městský příběh propojuje římskou Vindobonu, středověké opevněné město, habsburskou rezidenci a Ringstraße z druhé poloviny 19. století. Reprezentativní bod je v historickém centru u Stephansplatz; samostatné památkové stránky mohou později pokrýt Schönbrunn, Hofburg a Stephansdom.",
       "created_from": "city_landing_page"
     }
   ]
