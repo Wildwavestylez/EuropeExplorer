@@ -9,6 +9,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/trnava.js', slug: '/places/slovakia/trnava', name: 'Trnava', lat: '48.3779', lon: '17.5855' },
   { file: 'slovakia/senica.js', slug: '/places/slovakia/senica', name: 'Senica', lat: '48.6800', lon: '17.3675', mapLat: '48.6815', mapLon: '17.3683' },
   { file: 'slovakia/skalica.js', slug: '/places/slovakia/skalica', name: 'Skalica', lat: '48.8428', lon: '17.2258', mapLat: '48.8460', mapLon: '17.2260' },
+  { file: 'slovakia/piestany.js', slug: '/places/slovakia/piestany', name: 'Piešťany', lat: '48.5893', lon: '17.8351', mapLat: '48.5890', mapLon: '17.8375' },
   { file: 'slovakia/senec.js', slug: '/places/slovakia/senec', name: 'Senec', lat: '48.220740', lon: '17.399670' },
   { file: 'slovakia/pezinok.js', slug: '/places/slovakia/pezinok', name: 'Pezinok', lat: '48.28572561', lon: '17.26947575' },
   { file: 'blansko.js', slug: '/places/czechia/blansko', name: 'Blansko', lat: '49.36175', lon: '16.64461', mapLat: '49.36175', mapLon: '16.64461' },
