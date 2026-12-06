@@ -9,20 +9,24 @@ const destinations = JSON.parse(readFileSync(new URL("../../data/geography/regis
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
 const locales = ["cs", "de", "en", "es", "fr", "it", "nl"];
 
-test("Žilina Region is registered as an active administrative region and links to the existing Žilina guide", () => {
+test("Žilina Region is registered as an active administrative region and links to Žilina and Bytča", () => {
   const region = regions.regions.find(item => item.id === "sk-zilina-region");
   assert.ok(region);
   assert.equal(region.type, "administrative");
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
   assert.equal(region.route, "/places/slovakia/zilina-region");
-  assert.deepEqual(region.destination_ids, ["sk-zilina"]);
+  assert.deepEqual(region.destination_ids, ["sk-zilina", "sk-bytca"]);
   assert.deepEqual(region.supported_languages, locales);
   assert.ok(region.editorial_notes.includes("11 okresy"));
   const zilina = destinations.destinations.find(item => item.id === "sk-zilina");
   assert.ok(zilina);
   assert.equal(zilina.record_status, "active");
   assert.ok(["source_implemented", "published"].includes(zilina.publication_status));
+  const bytca = destinations.destinations.find(item => item.id === "sk-bytca");
+  assert.ok(bytca);
+  assert.equal(bytca.route, "/places/slovakia/bytca");
+  assert.ok(["source_implemented", "published"].includes(bytca.publication_status));
 });
 
 test("Žilina Region renders all seven localized pages with five areas, the city guide and sitemap URLs", async () => {
@@ -41,6 +45,7 @@ test("Žilina Region renders all seven localized pages with five areas, the city
     assert.ok(html.includes("Vlkolínec"), "UNESCO settlement coverage for " + locale);
     assert.ok(html.includes("Orava"), "Orava coverage for " + locale);
     assert.ok(html.includes('href="/' + locale + '/places/slovakia/zilina"'), "Žilina city guide link for " + locale);
+    assert.ok(html.includes('href="/' + locale + '/places/slovakia/bytca"'), "Bytča city guide link for " + locale);
     assert.ok(html.includes("Žilina"), "Žilina region content for " + locale);
     assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/slovakia/zilina-region"), "sitemap URL for " + locale);
   }
