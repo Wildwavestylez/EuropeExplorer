@@ -99,3 +99,17 @@ test("Austria country guide presents all nine federal provinces in every locale"
     assert.ok(guide.locales[language].regionHeading.includes(language === "cs" ? "devět" : language === "de" ? "neun" : language === "en" ? "nine" : language === "es" ? "nueve" : language === "fr" ? "neuf" : language === "it" ? "nove" : "negen"));
   }
 });
+
+
+test("Austria country route renders nine non-linked federal-state cards in all locales", async () => {
+  const route = await import("../../functions/[lang]/places/austria.js");
+  for (const language of languages) {
+    const response = await route.onRequestGet({ params: { lang: language } });
+    assert.equal(response.status, 200, `Austria route should render for ${language}`);
+    const html = await response.text();
+    assert.equal((html.match(/class="region-card"/g) || []).length, 9, `Expected nine province cards in ${language}`);
+    assert.equal((html.match(/<article class="region-card">/g) || []).length, 9, `Province cards must remain non-clickable in ${language}`);
+    assert.ok(html.includes('Austria') || html.includes('Österreich') || html.includes('Rakousko') || html.includes('Autriche') || html.includes('Oostenrijk') || html.includes('Austria'));
+    assert.ok(html.includes('canonical'), 'SSR page should include canonical metadata');
+  }
+});
