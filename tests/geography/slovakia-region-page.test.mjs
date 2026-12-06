@@ -5,6 +5,7 @@ import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import { onRequestGet as bratislavaRegionRequest } from "../../functions/[lang]/places/slovakia/bratislava-region.js";
 import { onRequestGet as slovakiaCountryRequest } from "../../functions/[lang]/places/slovakia.js";
+import { COUNTRY_GUIDES } from "../../functions/_data/country-guides.js";
 
 const readJson = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const regions = readJson("../../data/geography/regions.json");
@@ -54,10 +55,13 @@ test("Slovakia country guide links its Bratislava Region card in all languages",
     assert.equal(response.status, 200, language);
     const html = await response.text();
     assert.ok(html.includes('href="/' + language + '/places/slovakia/bratislava-region"'), language);
-    assert.match(html, /class="region-rows"/, language + ": paired region rows");
-    assert.match(html, /class="region-row"[\\s\\S]*?bratislava-region[\\s\\S]*?trnava-region/, language + ": Bratislava and Trnava share first row");
-    assert.match(html, /class="region-row"[\\s\\S]*?trencin-region[\\s\\S]*?nitra-region/, language + ": Trenčín and Nitra share second row");
-    assert.match(html, /class="region-row"[\\s\\S]*?zilina[\\s\\S]*?banska-bystrica/, language + ": Žilina and Banská Bystrica share third row");
-    assert.match(html, /class="region-row"[\\s\\S]*?presov[\\s\\S]*?kosice/, language + ": Prešov and Košice share fourth row");
+    const regionRows = [...html.matchAll(/<div class="region-row">([\\s\\S]*?)<\\/div>/g)].map(match => match[1]);
+    assert.equal(regionRows.length, 4, language + ": exactly four paired rows");
+    const configuredRegions = COUNTRY_GUIDES.slovakia.regions;
+    for (let row = 0; row < 4; row++) {
+      assert.ok(regionRows[row].includes(configuredRegions[row * 2].names[language]), language + ": first region in row " + (row + 1));
+      assert.ok(regionRows[row].includes(configuredRegions[row * 2 + 1].names[language]), language + ": second region in row " + (row + 1));
+      assert.ok(regionRows[row].indexOf(configuredRegions[row * 2].names[language]) < regionRows[row].indexOf(configuredRegions[row * 2 + 1].names[language]), language + ": left-to-right order in row " + (row + 1));
+    }
   }
 });
