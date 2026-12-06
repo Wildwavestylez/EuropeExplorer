@@ -5,9 +5,9 @@ const SITE = "https://europe-explorer.org";
 const SLUG = "/places/slovakia/ilava";
 const CENTER = { lat: "48.997906", lon: "18.23223", zoom: "16" };
 const PHOTO = {
-  src: "https://commons.wikimedia.org/wiki/Special:FilePath/Ilava.jpg?width=1280",
-  filePage: "https://commons.wikimedia.org/wiki/File:Ilava.jpg",
-  author: "Piotr Matyga",
+  src: "https://commons.wikimedia.org/wiki/Special:FilePath/Ilavsk%C3%BD%20hrad%20s%20V%C3%A1p%C4%8Dom.jpg?width=1280",
+  filePage: "https://commons.wikimedia.org/wiki/File:Ilavsk%C3%BD_hrad_s_V%C3%A1p%C4%8Dom.jpg",
+  author: "Vladimír Ruček",
   license: "CC BY-SA 4.0",
   licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 };
@@ -35,7 +35,7 @@ const LANGS = {
     "story": "Ilava leží v Ilavské kotlině u důležitého přechodu přes Váh. První hodnověrná písemná zmínka pochází z roku 1339; už tehdy je sídlo označeno jako městská osada. Roku 1405 osvobodil Ctibor ze Ctibořic Ilavčany od některých mýtních poplatků a v roce 1446 se poprvé bezpečně připomíná zdejší hrad. Jeho areál později sloužil šlechtě i trinitářům. Zakládací listina kláštera vznikla roku 1694 a řeholníci přišli o rok později. V letech 1701–1722 vyrostl barokní kostel, roku 1753 přibyl klášter s nemocnicí. Josef II. klášter v roce 1783 zrušil a chrám se stal farním. Roku 1856 získal komplex uherský stát a zřídil v něm trestnici. Středověký hrad, barokní kostel a vězeňská historie tak dodnes tvoří neobvyklý příběh Ilavy.",
     "factLabel": "Věděli jste?",
     "fact": "V městské části Klobušice se nachází hrobka Gábora Barossa (1848–1892), uherského ministra dopravy a obchodu, který podporoval modernizaci železnic.",
-    "imageAlt": "Panoramatický pohled na Ilavu a její historický hradní areál s horskou krajinou v pozadí",
+    "imageAlt": "Ilavský hrad s vrchem Vápeč v pozadí",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -50,7 +50,7 @@ const LANGS = {
     "story": "Ilava liegt im Talkessel von Ilava an einem wichtigen Übergang über die Waag. Die erste verlässliche schriftliche Erwähnung stammt aus dem Jahr 1339; schon damals wird der Ort als städtische Siedlung bezeichnet. 1405 befreite Ctibor von Ctiborice die Bürger von bestimmten Mautabgaben, und 1446 wird die Burg erstmals sicher erwähnt. Später nutzten sie Adelige und die Trinitarier. Die Gründungsurkunde des Klosters entstand 1694, die Ordensleute kamen ein Jahr später. Zwischen 1701 und 1722 entstand die Barockkirche; 1753 folgten Kloster und Krankenhaus. Joseph II. hob das Kloster 1783 auf, die Kirche wurde Pfarrkirche. 1856 erwarb der ungarische Staat den Komplex und richtete dort ein Zuchthaus ein. Burg, Barockkirche und Gefängnisgeschichte prägen Ilava bis heute.",
     "factLabel": "Schon gewusst?",
     "fact": "Im heutigen Stadtteil Klobušice befindet sich das Grabmal von Gábor Baross (1848–1892), dem ungarischen Verkehrs- und Handelsminister, der die Modernisierung der Eisenbahn förderte.",
-    "imageAlt": "Panoramablick auf Ilava und die historische Burganlage vor der Berglandschaft",
+    "imageAlt": "Die Burganlage von Ilava mit dem Berg Vápeč im Hintergrund",
     "back": "Zurück zu Europe Explorer"
   },
   "en": {
@@ -65,7 +65,7 @@ const LANGS = {
     "story": "Ilava lies in the Ilava Basin beside a crossing of the Váh River. Its first reliable written reference dates to 1339, when the settlement was already described as a small town. In 1405, Ctibor of Ctiborice exempted its townspeople from certain tolls, and the local castle is first documented in 1446. The complex later served noble owners and the Trinitarian order. The monastery’s founding charter was issued in 1694; the friars arrived the following year. A Baroque church was built between 1701 and 1722, followed by a monastery and hospital in 1753. Joseph II dissolved the monastery in 1783, and its church became the parish church. In 1856, the Hungarian state acquired the complex and established a penitentiary there. The castle, church and prison heritage still give Ilava an unusual story.",
     "factLabel": "Did you know?",
     "fact": "The town district of Klobušice is home to the tomb of Gábor Baross (1848–1892), Hungary’s minister of transport and commerce, who championed railway modernisation.",
-    "imageAlt": "Panoramic view of Ilava and its historic castle complex with mountains in the background",
+    "imageAlt": "Ilava Castle with Mount Vápeč in the background",
     "back": "Back to Europe Explorer"
   },
   "es": {
@@ -80,7 +80,7 @@ const LANGS = {
     "story": "Ilava se encuentra en la cuenca de Ilava, junto a un paso sobre el río Váh. La primera referencia escrita fiable data de 1339, cuando el lugar ya se describía como una población urbana. En 1405, Ctibor de Ctiborice eximió a sus habitantes de peajes y el castillo aparece documentado por primera vez en 1446. Más tarde, el conjunto pasó a la nobleza y a los trinitarios. La carta fundacional del monasterio se redactó en 1694 y los religiosos llegaron al año siguiente. La iglesia barroca se construyó entre 1701 y 1722; en 1753 se añadieron el monasterio y un hospital. José II suprimió el convento en 1783 y la iglesia pasó a ser parroquial. En 1856, el Estado húngaro adquirió el recinto y estableció allí una prisión. El castillo, el templo y la historia penitenciaria siguen definiendo Ilava.",
     "factLabel": "¿Sabías que…?",
     "fact": "En el actual barrio de Klobušice se encuentra la tumba de Gábor Baross (1848–1892), ministro húngaro de Transporte y Comercio que impulsó la modernización ferroviaria.",
-    "imageAlt": "Vista panorámica de Ilava y su recinto histórico del castillo con montañas al fondo",
+    "imageAlt": "El castillo de Ilava con el monte Vápeč al fondo",
     "back": "Volver a Europe Explorer"
   },
   "fr": {
@@ -95,7 +95,7 @@ const LANGS = {
     "story": "Ilava se trouve dans le bassin d’Ilava, près d’un ancien passage sur le Váh. La première mention écrite fiable date de 1339, lorsque le lieu est déjà décrit comme un bourg. En 1405, Ctibor de Ctiborice exonéra ses habitants de péages ; le château est attesté pour la première fois en 1446. Le complexe accueillit ensuite des seigneurs et les Trinitaires. L’acte de fondation du monastère fut établi en 1694 et les religieux arrivèrent l’année suivante. Une église baroque fut construite entre 1701 et 1722, puis le monastère et un hôpital furent achevés en 1753. Joseph II supprima le couvent en 1783 et l’église devint paroissiale. En 1856, l’État hongrois acquit le complexe pour y établir un pénitencier. Le château, l’église et cette histoire carcérale donnent à Ilava son caractère singulier.",
     "factLabel": "Le saviez-vous ?",
     "fact": "Dans le quartier de Klobušice se trouve le tombeau de Gábor Baross (1848–1892), ministre hongrois des Transports et du Commerce qui encouragea la modernisation du chemin de fer.",
-    "imageAlt": "Vue panoramique d’Ilava et de son ensemble historique avec les montagnes en arrière-plan",
+    "imageAlt": "Le château d’Ilava avec le mont Vápeč en arrière-plan",
     "back": "Retour à Europe Explorer"
   },
   "it": {
@@ -110,7 +110,7 @@ const LANGS = {
     "story": "Ilava sorge nel bacino omonimo, vicino a un antico attraversamento del fiume Váh. La prima menzione scritta attendibile risale al 1339, quando l’insediamento era già descritto come centro urbano. Nel 1405 Ctibor di Ctiborice esentò gli abitanti da alcuni dazi; il castello è citato per la prima volta nel 1446. In seguito il complesso ospitò nobili e trinitari. L’atto di fondazione del monastero fu redatto nel 1694 e i religiosi arrivarono l’anno seguente. La chiesa barocca fu costruita tra il 1701 e il 1722; nel 1753 furono aggiunti monastero e ospedale. Giuseppe II soppresse il convento nel 1783 e la chiesa divenne parrocchiale. Nel 1856 lo Stato ungherese acquistò il complesso e vi istituì un penitenziario. Il castello, la chiesa e la storia carceraria caratterizzano ancora Ilava.",
     "factLabel": "Lo sapevi?",
     "fact": "Nel quartiere di Klobušice si trova la tomba di Gábor Baross (1848–1892), ministro ungherese dei Trasporti e del Commercio, promotore della modernizzazione ferroviaria.",
-    "imageAlt": "Veduta panoramica di Ilava e del suo complesso storico con le montagne sullo sfondo",
+    "imageAlt": "Il castello di Ilava con il monte Vápeč sullo sfondo",
     "back": "Torna a Europe Explorer"
   },
   "nl": {
@@ -125,7 +125,7 @@ const LANGS = {
     "story": "Ilava ligt in het bekken van Ilava, bij een oude oversteek van de rivier de Váh. De eerste schriftelijke vermelding dateert uit 1339, toen de plaats al als stadje werd omschreven. In 1405 stelde Ctibor van Ctiborice de inwoners vrij van tolheffingen; het kasteel wordt voor het eerst genoemd in 1446. Later werd het complex gebruikt door adellijke families en de trinitariërs. De stichtingsakte van het klooster dateert uit 1694; de monniken arriveerden een jaar later. Tussen 1701 en 1722 werd de barokke kerk gebouwd; in 1753 volgden klooster en ziekenhuis. Keizer Jozef II hief het klooster in 1783 op, waarna de kerk een parochiekerk werd. In 1856 kocht de Hongaarse staat het complex en vestigde er een gevangenis. De burcht, kerk en gevangenisgeschiedenis geven Ilava een bijzonder karakter.",
     "factLabel": "Wist je dat?",
     "fact": "In het stadsdeel Klobušice bevindt zich het graf van Gábor Baross (1848–1892), de Hongaarse minister van Verkeer en Handel die de modernisering van de spoorwegen stimuleerde.",
-    "imageAlt": "Panoramisch uitzicht op Ilava en het historische burchtcomplex met bergen op de achtergrond",
+    "imageAlt": "De burcht van Ilava met de berg Vápeč op de achtergrond",
     "back": "Terug naar Europe Explorer"
   }
 };
