@@ -1,5 +1,5 @@
 {
-  "registry_version": 80,
+  "registry_version": 81,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -808,6 +808,60 @@
       "created_from": "regional_hub_landing_page",
       "route": "/places/czechia/moravsky-kras",
       "source_file": "functions/[lang]/places/czechia/moravsky-kras.js"
+    },
+    {
+      "id": "sk-bratislava-region",
+      "name": "Bratislavský kraj",
+      "country_codes": [
+        "SK"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "sk-bratislava"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bratislavský kraj",
+        "de": "Bratislavaer Region",
+        "en": "Bratislava Region",
+        "es": "Región de Bratislava",
+        "fr": "Région de Bratislava",
+        "it": "Regione di Bratislava",
+        "nl": "Regio Bratislava"
+      },
+      "aliases": [
+        "Bratislavský samosprávny kraj",
+        "Bratislava Region",
+        "Bratislavaer Landschaftsverband"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SK"
+        ],
+        "bbox": [
+          16.8,
+          48,
+          17.6,
+          48.6
+        ]
+      },
+      "editorial_notes": "Administrativní kraj na jihozápadě Slovenska při hranicích s Rakouskem a Maďarskem. Zahrnuje hlavní město Bratislavu, Malé Karpaty, Záhorie, Podunajskou nížinu a část Žitného ostrova. Do destination_ids jsou zařazeny pouze existující a implementované průvodce; zatím je to Bratislava. Další města a cíle se připojí po dokončení vlastních stránek.",
+      "created_from": "slovakia_regional_hub",
+      "route": "/places/slovakia/bratislava-region",
+      "source_file": "functions/[lang]/places/slovakia/bratislava-region.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
     }
   ]
 }
