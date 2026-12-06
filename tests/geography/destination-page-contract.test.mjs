@@ -55,6 +55,23 @@ for (const page of pages) {
   })
 }
 
+
+if (!requested || requested.includes('*') || requested.includes('/places/slovakia/kosice')) {
+  test('Košice localized stories and cathedral photo attribution satisfy the destination contract', async () => {
+    const route = await import(new URL('../../functions/[lang]/places/slovakia/kosice.js', import.meta.url))
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+      const response = await route.onRequestGet({ params: { lang: locale } })
+      assert.equal(response.status, 200, 'Košice page returns HTTP 200 for ' + locale)
+      const html = await response.text()
+      assert.ok(html.includes('St_Elisabeth_Cathedral_Kosice.jpeg'), 'Košice cathedral photo is present for ' + locale)
+      assert.ok(html.includes('CC BY-SA 3.0'), 'photo license credit is present for ' + locale)
+      const story = extractStory(html, 'Košice', locale)
+      assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+      assert.ok(html.includes('1369'), 'historical coat-of-arms fact is present for ' + locale)
+    }
+  })
+}
+
 if (shouldRunCitySpecific('olomouc')) {
   test('Olomouc editorial stories stay within the 700–800 character target in all locales', async () => {
     const route = await import(new URL('../../functions/[lang]/places/czechia/olomouc.js', import.meta.url))
