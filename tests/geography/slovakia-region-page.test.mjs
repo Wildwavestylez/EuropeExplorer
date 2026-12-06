@@ -54,5 +54,10 @@ test("Slovakia country guide links its Bratislava Region card in all languages",
     assert.equal(response.status, 200, language);
     const html = await response.text();
     assert.ok(html.includes('href="/' + language + '/places/slovakia/bratislava-region"'), language);
+    assert.match(html, /class="region-rows"/, language + ": paired region rows");
+    assert.match(html, /class="region-row"[\\s\\S]*?bratislava-region[\\s\\S]*?trnava-region/, language + ": Bratislava and Trnava share first row");
+    assert.match(html, /class="region-row"[\\s\\S]*?trencin-region[\\s\\S]*?nitra-region/, language + ": Trenčín and Nitra share second row");
+    assert.match(html, /class="region-row"[\\s\\S]*?zilina[\\s\\S]*?banska-bystrica/, language + ": Žilina and Banská Bystrica share third row");
+    assert.match(html, /class="region-row"[\\s\\S]*?presov[\\s\\S]*?kosice/, language + ": Prešov and Košice share fourth row");
   }
 });
