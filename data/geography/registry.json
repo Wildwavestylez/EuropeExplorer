@@ -1,5 +1,5 @@
 {
-  "registry_version": 134,
+  "registry_version": 135,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -6301,6 +6301,50 @@
         "Nova Civitas"
       ],
       "editorial_notes": "Historické město na Pováží u staré obchodní cesty do Moravy. První autentický písemný doklad pochází z roku 1263; listina z roku 1253, dlouho považovaná za první zmínku, byla odborně vyhodnocena jako nepravá. U Mnešic jsou doloženy paleolitické stopy staré přibližně 240 000 let. Dominantou historického jádra je opevněný kostel Narození Panny Marie s románským jádrem, gotickou přestavbou a barokním trojlodím. Landing page používá fotografii kostela s ověřenou licencí CC BY-SA 3.0 a mapový výřez zaměřený na jeho polohu.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-ilava",
+      "name": "Ilava",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/ilava",
+      "source_file": "functions/[lang]/places/slovakia/ilava.js",
+      "coordinates": {
+        "lat": 48.997906,
+        "lon": 18.23223
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ilava",
+        "de": "Illau",
+        "en": "Ilava",
+        "es": "Ilava",
+        "fr": "Ilava",
+        "it": "Ilava",
+        "nl": "Ilava"
+      },
+      "aliases": [
+        "Illau",
+        "Illava",
+        "Lewa",
+        "Lewe"
+      ],
+      "editorial_notes": "Historické okresní město v Ilavské kotlině na středním Pováží. První hodnověrná písemná zmínka pochází z roku 1339; roku 1405 získali měšťané osvobození od některých mýt a hrad je bezpečně doložen roku 1446. Roku 1694 vznikla zakládací listina kláštera trinitářů, řeholníci přišli roku 1695, barokní kostel byl vybudován v letech 1701–1722 a klášter s nemocnicí dokončen roku 1753. Klášter byl zrušen roku 1783; od roku 1856 slouží hradní komplex vězeňským účelům. Reprezentativní bod je u historického hradního a kostelního areálu.",
       "created_from": "city_landing_page"
     }
   ]
