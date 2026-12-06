@@ -168,31 +168,38 @@ const LANGS = {
 const PLACE_DESCRIPTIONS = {
   "cs": {
     "sk-malacky": "Záhorácké město s Pálffyovským kaštieľem, františkánským klášterem a maurskou synagogou.",
-    "sk-pezinok": "Vinohradnické město na úpatí Malých Karpat s někdejším vodním hradem a Malokarpatským muzeem."
+    "sk-pezinok": "Vinohradnické město na úpatí Malých Karpat s někdejším vodním hradem a Malokarpatským muzeem.",
+    "sk-senec": "Historické obchodní město s renesančním Tureckým domem a rekreačními Slnečnými jazerami."
   },
   "de": {
     "sk-malacky": "Eine Stadt in Záhorie mit Pálffy-Herrenhaus, Franziskanerkloster und maurischer Synagoge.",
-    "sk-pezinok": "Weinstadt am Fuß der Kleinen Karpaten mit ehemaliger Wasserburg und Museum der Kleinen Karpaten."
+    "sk-pezinok": "Weinstadt am Fuß der Kleinen Karpaten mit ehemaliger Wasserburg und Museum der Kleinen Karpaten.",
+    "sk-senec": "Historische Handelsstadt mit dem befestigten Renaissance-Herrenhaus Türkisches Haus und den Sonnenseen."
   },
   "en": {
     "sk-malacky": "A Záhorie town known for its Pálffy manor, Franciscan monastery and Moorish synagogue.",
-    "sk-pezinok": "A wine town beneath the Little Carpathians, with a former water castle and regional wine museum."
+    "sk-pezinok": "A wine town beneath the Little Carpathians, with a former water castle and regional wine museum.",
+    "sk-senec": "A historic market town with the fortified Renaissance Turkish House and the Sunny Lakes."
   },
   "es": {
     "sk-malacky": "Ciudad de Záhorie con la mansión de los Pálffy, un monasterio franciscano y una sinagoga morisca.",
-    "sk-pezinok": "Ciudad vinícola al pie de los Pequeños Cárpatos, con un antiguo castillo de agua y un museo regional."
+    "sk-pezinok": "Ciudad vinícola al pie de los Pequeños Cárpatos, con un antiguo castillo de agua y un museo regional.",
+    "sk-senec": "Ciudad histórica de mercados con la Casa Turca renacentista fortificada y los Lagos Soleados."
   },
   "fr": {
     "sk-malacky": "Ville de Záhorie avec le manoir des Pálffy, un monastère franciscain et une synagogue mauresque.",
-    "sk-pezinok": "Ville viticole au pied des Petites Carpates, avec un ancien château d’eau et un musée régional."
+    "sk-pezinok": "Ville viticole au pied des Petites Carpates, avec un ancien château d’eau et un musée régional.",
+    "sk-senec": "Ancienne ville de marchés avec la Maison turque fortifiée de la Renaissance et les Lacs ensoleillés."
   },
   "it": {
     "sk-malacky": "Città di Záhorie con il palazzo dei Pálffy, un monastero francescano e una sinagoga moresca.",
-    "sk-pezinok": "Città vinicola ai piedi dei Piccoli Carpazi, con un antico castello d’acqua e un museo regionale."
+    "sk-pezinok": "Città vinicola ai piedi dei Piccoli Carpazi, con un antico castello d’acqua e un museo regionale.",
+    "sk-senec": "Storica città di mercato con la Casa Turca rinascimentale fortificata e i Laghi Solari."
   },
   "nl": {
     "sk-malacky": "Een stad in Záhorie met het Pálffy-landhuis, een franciscanenklooster en een Moorse synagoge.",
-    "sk-pezinok": "Een wijnstad aan de voet van de Kleine Karpaten, met een voormalig waterkasteel en regionaal museum."
+    "sk-pezinok": "Een wijnstad aan de voet van de Kleine Karpaten, met een voormalig waterkasteel en regionaal museum.",
+    "sk-senec": "Historische handelsstad met het versterkte renaissance-landhuis Turkse Huis en de Zonnemeren."
   }
 }
 

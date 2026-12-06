@@ -1,5 +1,5 @@
 {
-  "registry_version": 118,
+  "registry_version": 119,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -5875,6 +5875,49 @@
         "Bozin"
       ],
       "editorial_notes": "Historické vinohradnické město na úpatí Malých Karpat, poprvé písemně doložené roku 1208 jako terra Bozin. Vinařská tradice je doložena od roku 1295, cech vinařů od roku 1494; svobodná královská privilegia získalo roku 1647. Významné dominanty: Šimák Zámok (středověký vodní hrad), renesanční radnice a Malokarpatské muzeum s evropsky významnou sbírkou historických lisů. Samostatná sedmijazyčná landing page představuje Šimák Zámok, renesanční radnici a Malokarpatské muzeum; mapový výřez je zaměřen na historické centrum.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-senec",
+      "name": "Senec",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/senec",
+      "source_file": "functions/[lang]/places/slovakia/senec.js",
+      "coordinates": {
+        "lat": 48.22074,
+        "lon": 17.39967
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Senec",
+        "de": "Senec",
+        "en": "Senec",
+        "es": "Senec",
+        "fr": "Senec",
+        "it": "Senec",
+        "nl": "Senec"
+      },
+      "aliases": [
+        "Zemch",
+        "Szempc",
+        "Wartberg"
+      ],
+      "editorial_notes": "Okresní město v Podunajské nížině, poprvé písemně doložené roku 1252 jako Zemch. Středověké trhy od roku 1333 a mýtní stanice od roku 1412 připomínají jeho obchodní roli. Dominantou centra je renesanční opevněný Turecký dům z let 1556–1560; významný je také kostel svatého Mikuláše a synagoga. Slnečné jazerá vznikla těžbou štěrku pro železnici od roku 1845 a rekreační využití získala roku 1919. Samostatná sedmijazyčná landing page vypráví propojený příběh historického centra a jezer.",
       "created_from": "city_landing_page"
     }
   ]
