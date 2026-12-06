@@ -21,7 +21,7 @@ const LANGS = {
     "intro": "Od velkoměstského Brna přes historická centra Znojma a Mikulova až po vinařská městečka a zámeckou krajinu na jihu. Výběr zachycuje různé tváře jižní Moravy.",
     "back": "Zpět na Českou republiku",
     "tag": "REGIONÁLNÍ PRŮVODCE",
-    "note": "Samostatné průvodce jednotlivých měst a míst budeme postupně propojovat podle jejich skutečné dostupnosti v Europe Exploreru.",
+    "note": "Vyberte si destinaci a otevřete její samostatného průvodce v Europe Exploreru.",
     "names": [
       "Brno",
       "Znojmo",
@@ -68,7 +68,7 @@ const LANGS = {
     "intro": "Vom lebendigen Brünn über die historischen Zentren von Znaim und Mikulov bis zu Weinorten und Schlosslandschaften im Süden.",
     "back": "Zurück zu Tschechien",
     "tag": "REGIONALER REISEFÜHRER",
-    "note": "Eigenständige Stadt- und Ortsführer werden schrittweise verknüpft, sobald ihre tatsächliche Verfügbarkeit auf Europe Explorer bestätigt ist.",
+    "note": "Wählen Sie ein Ziel aus und öffnen Sie den jeweiligen Reiseführer in Europe Explorer.",
     "names": [
       "Brno",
       "Znojmo",
@@ -115,7 +115,7 @@ const LANGS = {
     "intro": "From the lively city of Brno and the historic centres of Znojmo and Mikulov to wine towns and château landscapes in the south.",
     "back": "Back to Czechia",
     "tag": "REGIONAL GUIDE",
-    "note": "Individual town and destination guides will be connected gradually, once their actual availability on Europe Explorer has been confirmed.",
+    "note": "Choose a destination to open its dedicated Europe Explorer guide.",
     "names": [
       "Brno",
       "Znojmo",
@@ -162,7 +162,7 @@ const LANGS = {
     "intro": "Desde la animada Brno y los centros históricos de Znojmo y Mikulov hasta pueblos vinícolas y paisajes de palacios en el sur.",
     "back": "Volver a Chequia",
     "tag": "GUÍA REGIONAL",
-    "note": "Las guías individuales de ciudades y lugares se enlazarán gradualmente cuando se confirme su disponibilidad real en Europe Explorer.",
+    "note": "Elige un destino para abrir su guía propia en Europe Explorer.",
     "names": [
       "Brno",
       "Znojmo",
@@ -209,7 +209,7 @@ const LANGS = {
     "intro": "De Brno, ville animée, aux centres historiques de Znojmo et Mikulov, jusqu’aux villages viticoles et aux paysages de châteaux du sud.",
     "back": "Retour en Tchéquie",
     "tag": "GUIDE RÉGIONAL",
-    "note": "Les guides individuels des villes et des lieux seront reliés progressivement, une fois leur disponibilité réelle sur Europe Explorer confirmée.",
+    "note": "Choisissez une destination pour ouvrir son guide dédié sur Europe Explorer.",
     "names": [
       "Brno",
       "Znojmo",
@@ -256,7 +256,7 @@ const LANGS = {
     "intro": "Dalla vivace Brno ai centri storici di Znojmo e Mikulov, fino ai borghi del vino e ai paesaggi di castelli del sud.",
     "back": "Torna alla Cechia",
     "tag": "GUIDA REGIONALE",
-    "note": "Le guide individuali di città e luoghi saranno collegate gradualmente, dopo averne confermato la disponibilità effettiva su Europe Explorer.",
+    "note": "Scegli una destinazione per aprire la relativa guida su Europe Explorer.",
     "names": [
       "Brno",
       "Znojmo",
@@ -303,7 +303,7 @@ const LANGS = {
     "intro": "Van het levendige Brno en de historische centra van Znojmo en Mikulov tot wijnstadjes en kasteellandschappen in het zuiden.",
     "back": "Terug naar Tsjechië",
     "tag": "REGIONALE GIDS",
-    "note": "Afzonderlijke stads- en bestemmingsgidsen worden geleidelijk gekoppeld zodra hun daadwerkelijke beschikbaarheid op Europe Explorer is bevestigd.",
+    "note": "Kies een bestemming om de bijbehorende Europe Explorer-gids te openen.",
     "names": [
       "Brno",
       "Znojmo",
