@@ -20,6 +20,7 @@ test("Senec satisfies the shared destination contract in all seven locales", asy
     assert.ok(html.includes("Šimák_Zámok_Senec"), "Senec castle hero photo is present for " + locale);
     assert.ok(html.includes("Lad.Szeghö"), "Commons author is credited for " + locale);
     assert.ok(html.includes("CC BY-SA 3.0"), "photo licence is credited for " + locale);
+    assert.ok(html.includes('"latitude":48.22074') && html.includes('"longitude":17.39967'), "Senec coordinates are used in structured data for " + locale);
     assert.ok(html.includes("/" + locale + "/places/slovakia/bratislava-region"), "localized regional breadcrumb is present for " + locale);
     const storyMatch = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/);
     assert.ok(storyMatch, "Senec story is rendered for " + locale);

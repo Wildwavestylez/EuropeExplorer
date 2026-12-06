@@ -175,7 +175,7 @@ export async function onRequestGet({ params }) {
       "@context": "https://schema.org", "@type": "City", name: "Senec",
       alternateName: ["Zemch"],
       containedInPlace: { "@type": "AdministrativeArea", name: REGION[lang] },
-      geo: { "@type": "GeoCoordinates", latitude: 48.28572561, longitude: 17.26947575 },
+      geo: { "@type": "GeoCoordinates", latitude: 48.220740, longitude: 17.399670 },
       description: t.description, url: canonical, image: PHOTO.src
     },
     {
