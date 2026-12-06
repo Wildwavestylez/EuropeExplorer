@@ -1,5 +1,5 @@
 {
-  "registry_version": 120,
+  "registry_version": 121,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -5918,6 +5918,49 @@
         "Wartberg"
       ],
       "editorial_notes": "Okresní město v Podunajské nížině, poprvé písemně doložené roku 1252 jako Zemch. Středověké trhy od roku 1333 a mýtní stanice od roku 1412 připomínají jeho obchodní roli. Dominantou centra je renesanční opevněný Turecký dům z let 1556–1560; významný je také kostel svatého Mikuláše a synagoga. Slnečné jazerá vznikla těžbou štěrku pro železnici od roku 1845 a rekreační využití získala roku 1919. Samostatná sedmijazyčná landing page vypráví propojený příběh historického centra a jezer. Souřadnice mapového bodu odpovídají poloze Tureckého domu na Náměstí 1. mája.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-trencin",
+      "name": "Trenčín",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/trencin",
+      "source_file": "functions/[lang]/places/slovakia/trencin.js",
+      "coordinates": {
+        "lat": 48.894444,
+        "lon": 18.040833
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trenčín",
+        "de": "Trentschin",
+        "en": "Trenčín",
+        "es": "Trenčín",
+        "fr": "Trenčín",
+        "it": "Trenčín",
+        "nl": "Trenčín"
+      },
+      "aliases": [
+        "Laugaricio",
+        "Trentschin",
+        "Trencin"
+      ],
+      "editorial_notes": "Historické krajské město v údolí Váhu pod Trenčianským hradem. Římský nápis na hradní skále z roku 179 připomíná přítomnost 855 vojáků druhé pomocné legie v Laugariciu; první písemná zmínka o středověké osadě pochází z roku 1111. Hrad byl na konci 13. století sídlem Matúše Čáka a Trenčín získal roku 1412 privilegia svobodného královského města. Sedmijazyčná landing page představuje hradní dominantu, římský nápis, Mierové námestie a současnou kulturní identitu města.",
       "created_from": "city_landing_page"
     }
   ]
