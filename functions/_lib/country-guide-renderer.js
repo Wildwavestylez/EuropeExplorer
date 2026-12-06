@@ -20,7 +20,12 @@ export function renderCountryGuide(config, lang) {
     { '@context': 'https://schema.org', '@type': 'Country', name: config.schemaName, alternateName: config.alternateNames, containedInPlace: { '@type': 'Place', name: config.continent || 'Europe' }, description: t.description, url: canonical },
     breadcrumb
   ]
-  const regions = config.regions.map(region => '<article class="region-card"><span class="card-name">' + escapeHtml(region.names[lang]) + '</span><span class="card-description">' + escapeHtml(region.descriptions[lang]) + '</span></article>').join('')
+  const regions = config.regions.map(region => {
+    const card = '<span class="card-name">' + escapeHtml(region.names[lang]) + '</span><span class="card-description">' + escapeHtml(region.descriptions[lang]) + '</span>'
+    return region.route
+      ? '<a class="region-card" href="/' + lang + region.route + '">' + card + '<span class="card-arrow" aria-hidden="true">↗</span></a>'
+      : '<article class="region-card">' + card + '</article>'
+  }).join('')
   const places = (config.places || []).map(place => {
     const name = place.names[lang]
     const description = place.descriptions[lang]
