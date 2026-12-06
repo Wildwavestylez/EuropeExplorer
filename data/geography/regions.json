@@ -1,5 +1,5 @@
 {
-  "registry_version": 94,
+  "registry_version": 95,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -1085,6 +1085,58 @@
       "created_from": "slovakia_regional_hub",
       "route": "/places/slovakia/zilina-region",
       "source_file": "functions/[lang]/places/slovakia/zilina-region.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "sk-banska-bystrica-region",
+      "name": "Banskobystrický kraj",
+      "country_codes": [
+        "SK"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Banskobystrický kraj",
+        "de": "Region Banská Bystrica",
+        "en": "Banská Bystrica Region",
+        "es": "Región de Banská Bystrica",
+        "fr": "Région de Banská Bystrica",
+        "it": "Regione di Banská Bystrica",
+        "nl": "Regio Banská Bystrica"
+      },
+      "aliases": [
+        "Banskobystrický samosprávny kraj",
+        "Banská Bystrica Region",
+        "Region Banská Bystrica"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SK"
+        ],
+        "bbox": [
+          18.2,
+          47.7,
+          20.5,
+          49.1
+        ]
+      },
+      "editorial_notes": "Administrativní kraj ve středním a jižním Slovensku, největší slovenský kraj podle rozlohy (přibližně 9 454 km²), s 13 okresy: Banská Bystrica, Banská Štiavnica, Brezno, Detva, Krupina, Lučenec, Poltár, Revúca, Rimavská Sobota, Veľký Krtíš, Zvolen, Žarnovica a Žiar nad Hronom. Území zahrnuje horní Pohroní a Horehroní, Poľanu a Podpoľanie, historický Gemer a Malohont i jižní Novohrad, Poiplí a Hont. Významné jsou hornické městské dědictví Banské Štiavnice a Kremnice, Nízké Tatry, Muránská planina, dřevěný artikulární kostel v Hronseku zapsaný v UNESCO a geopark Novohrad–Nógrád. Regionální rozcestník je vytvořen v sedmi jazycích; samostatné městské průvodce se připojí až po jejich dokončení.",
+      "created_from": "slovakia_regional_hub",
+      "route": "/places/slovakia/banska-bystrica-region",
+      "source_file": "functions/[lang]/places/slovakia/banska-bystrica-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     }
