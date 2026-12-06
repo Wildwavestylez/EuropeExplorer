@@ -122,6 +122,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-pezinok",
+      "name": "Pezinok",
+      "route": "/places/slovakia/pezinok",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.28572561,
+        "lon": 17.26947575
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pezinok",
+        "de": "Bösing",
+        "en": "Pezinok",
+        "es": "Pezinok",
+        "fr": "Pezinok",
+        "it": "Pezinok",
+        "nl": "Pezinok"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
