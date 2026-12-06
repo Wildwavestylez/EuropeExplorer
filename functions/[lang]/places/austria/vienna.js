@@ -13,11 +13,11 @@ const CITY = {
   fr: "Vienne", it: "Vienna", nl: "Wenen"
 };
 const PHOTO = {
-  src: "https://commons.wikimedia.org/wiki/Special:FilePath/Wien_Ringstra%C3%9Fe_zwischen_Rathaus_und_Burgtheater.jpg?width=1600",
-  filePage: "https://commons.wikimedia.org/wiki/File:Wien_Ringstraße_zwischen_Rathaus_und_Burgtheater.jpg",
-  author: "Invisigoth67",
-  license: "CC BY-SA 3.0",
-  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/"
+  src: "https://commons.wikimedia.org/wiki/Special:FilePath/Ayuntamiento%2C_Viena%2C_Austria%2C_2020-01-31%2C_DD_38-39_PAN.jpg?width=1600",
+  filePage: "https://commons.wikimedia.org/wiki/File:Ayuntamiento,_Viena,_Austria,_2020-01-31,_DD_38-39_PAN.jpg",
+  author: "Diego Delso",
+  license: "CC BY-SA 4.0",
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
 };
 const LANGS = {
   cs: {
@@ -33,7 +33,7 @@ const LANGS = {
     support: "Prozkoumejte historické centrum a okolí Ringstraße na mapě Europe Exploreru; zobrazená místa závisí na aktuálním mapovém pokrytí.",
     cta: "Prozkoumat Vídeň na mapě",
     back: "Zpět na Rakousko",
-    imageAlt: "Historická Ringstraße mezi vídeňskou radnicí a Burgtheaterem"
+    imageAlt: "Vídeňská radnice na Ringstraße"
   },
   de: {
     locale: "de_AT",
@@ -48,7 +48,7 @@ const LANGS = {
     support: "Entdecken Sie die historische Innenstadt und die Umgebung der Ringstraße auf der Europe-Explorer-Karte; die angezeigten Orte richten sich nach der aktuellen Kartenabdeckung.",
     cta: "Wien auf der Karte entdecken",
     back: "Zurück nach Österreich",
-    imageAlt: "Die historische Wiener Ringstraße zwischen Rathaus und Burgtheater"
+    imageAlt: "Das Wiener Rathaus an der Ringstraße"
   },
   en: {
     locale: "en_AT",
@@ -63,7 +63,7 @@ const LANGS = {
     support: "Explore the historic centre and the streets around the Ringstrasse on the Europe Explorer map; displayed places depend on current map coverage.",
     cta: "Explore Vienna on the map",
     back: "Back to Austria",
-    imageAlt: "Vienna’s historic Ringstrasse between City Hall and the Burgtheater"
+    imageAlt: "Vienna City Hall on the Ringstrasse"
   },
   es: {
     locale: "es_AT",
@@ -78,7 +78,7 @@ const LANGS = {
     support: "Explora el centro histórico y las calles de la Ringstraße en el mapa de Europe Explorer; los lugares mostrados dependen de la cobertura cartográfica actual.",
     cta: "Explorar Viena en el mapa",
     back: "Volver a Austria",
-    imageAlt: "La histórica Ringstraße de Viena entre el Ayuntamiento y el Burgtheater"
+    imageAlt: "El Ayuntamiento de Viena en la Ringstraße"
   },
   fr: {
     locale: "fr_AT",
@@ -93,7 +93,7 @@ const LANGS = {
     support: "Explorez le centre historique et les rues autour de la Ringstraße sur la carte Europe Explorer ; les lieux affichés dépendent de la couverture cartographique actuelle.",
     cta: "Explorer Vienne sur la carte",
     back: "Retour à l’Autriche",
-    imageAlt: "La Ringstraße historique de Vienne entre l’hôtel de ville et le Burgtheater"
+    imageAlt: "L’hôtel de ville de Vienne sur la Ringstraße"
   },
   it: {
     locale: "it_AT",
@@ -108,7 +108,7 @@ const LANGS = {
     support: "Esplora il centro storico e le strade intorno alla Ringstraße sulla mappa di Europe Explorer; i luoghi mostrati dipendono dalla copertura cartografica attuale.",
     cta: "Esplora Vienna sulla mappa",
     back: "Torna all’Austria",
-    imageAlt: "La storica Ringstraße di Vienna tra il Municipio e il Burgtheater"
+    imageAlt: "Il Municipio di Vienna sulla Ringstraße"
   },
   nl: {
     locale: "nl_AT",
@@ -123,7 +123,7 @@ const LANGS = {
     support: "Verken de historische binnenstad en de straten rond de Ringstraße op de kaart van Europe Explorer; getoonde plaatsen zijn afhankelijk van de actuele kaartdekking.",
     cta: "Ontdek Wenen op de kaart",
     back: "Terug naar Oostenrijk",
-    imageAlt: "De historische Ringstraße in Wenen tussen het stadhuis en het Burgtheater"
+    imageAlt: "Het stadhuis van Wenen aan de Ringstraße"
   }
 };
 
@@ -199,7 +199,7 @@ export async function onRequestGet({ params }) {
     '<main>',
     '<section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/' + lang + '/places/austria">' + escapeHtml(COUNTRY[lang]) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + escapeHtml(CITY[lang]) + '</span></nav>',
     '<div class="hero-grid"><div class="copy"><p class="kicker">' + escapeHtml(t.kicker) + '</p><h1>' + escapeHtml(CITY[lang]) + '</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><div class="hero-action"><a class="cta" href="' + mapUrl(lang).replace(/&/g, '&amp;') + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div></div>',
-    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="1515" height="1069" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">' + PHOTO.author + ' / Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
+    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="5743" height="2715" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">' + PHOTO.author + ' / Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section>',
     discovery,
     '</main>',
