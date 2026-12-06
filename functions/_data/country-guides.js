@@ -66,6 +66,7 @@ export const COUNTRY_GUIDES = {
         }
       },
       {
+        "route": "/places/slovakia/nitra-region",
         "names": {
           "cs": "Nitriansky kraj",
           "de": "Region Nitra",
