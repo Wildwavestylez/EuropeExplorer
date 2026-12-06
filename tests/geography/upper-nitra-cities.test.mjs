@@ -12,6 +12,7 @@ const registry = JSON.parse(readFileSync(new URL("../../data/geography/registry.
 const regions = JSON.parse(readFileSync(new URL("../../data/geography/regions.json", import.meta.url), "utf8"));
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
 
+// Separate city routes share a renderer but must keep independent geography, stories and image credits.
 const pages = [
   { name: "Prievidza", id: "sk-prievidza", slug: "/places/slovakia/prievidza", get: prievidzaGet, lat: "48.773414", lon: "18.624592", mapLat: "48.7740", mapLon: "18.6243", photo: "Piaristick", author: "Monachus prividziensis" },
   { name: "Bojnice", id: "sk-bojnice", slug: "/places/slovakia/bojnice", get: bojniceGet, lat: "48.781129", lon: "18.577720", mapLat: "48.7805", mapLon: "18.5776", photo: "Bojnice_Castle_Slovakia", author: "Studiowacho" }
