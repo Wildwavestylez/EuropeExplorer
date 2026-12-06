@@ -1,5 +1,5 @@
 {
-  "registry_version": 125,
+  "registry_version": 126,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -6045,6 +6045,48 @@
         "Szenice"
       ],
       "editorial_notes": "Město na severu Záhoří, jehož první písemná zmínka pochází z roku 1256. Leželo na středověké České cestě mezi Budínem a Prahou. Stibor ze Stiboríc mu 24. června 1396 udělil městské výsady včetně práva volit richtáře a městskou radu; Zikmund Lucemburský roku 1419 potvrdil obchodní privilegia a výroční trhy. Nejstarší dochovaná písemnost Senice je listina z roku 1464 s přepisem původních výsad. Historické centrum připomíná kostel Panny Marie z roku 1631 a gotická kaple svaté Anny. Kaštieľ Machatka z 18. století dnes hostí Záhorskou galerii Jána Mudrocha.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-skalica",
+      "name": "Skalica",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/skalica",
+      "source_file": "functions/[lang]/places/slovakia/skalica.js",
+      "coordinates": {
+        "lat": 48.8428,
+        "lon": 17.2258
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Skalica",
+        "de": "Skalica",
+        "en": "Skalica",
+        "es": "Skalica",
+        "fr": "Skalica",
+        "it": "Skalica",
+        "nl": "Skalica"
+      },
+      "aliases": [
+        "Skalitza",
+        "Szenice"
+      ],
+      "editorial_notes": "Historické město na severu Záhoří při hranici s Moravou. Název Zakolcha se objevuje v listině z roku 1217, která však popisuje území, nikoli jednoznačně město. Král Ludvík I. udělil Skalici 6. října 1372 výsady svobodného královského města včetně práva opevnění a pořádání trhů. Dominantou je románská rotunda sv. Jiří, jedna z nejstarších dochovaných staveb na Slovensku; její spodní část sloužila jako kaple a horní měla obrannou funkci. Město proslulo soukenictvím, vinohradnictvím, červeným vínem a Skalickým trdelníkem spojeným s františkánským klášterem. V listopadu 1918 zde několik dní sídlila Dočasná vláda pro Slovensko.",
       "created_from": "city_landing_page"
     }
   ]
