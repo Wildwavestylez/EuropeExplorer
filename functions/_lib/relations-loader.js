@@ -146,6 +146,7 @@ const loaders = {
   "sk-kosice": () => import("../../data/geography/relations/sk-kosice.json", { assert: { type: "json" } }),
   "sk-malacky": () => import("../../data/geography/relations/sk-malacky.json", { assert: { type: "json" } }),
   "sk-myjava": () => import("../../data/geography/relations/sk-myjava.json", { assert: { type: "json" } }),
+  "sk-nove-mesto-nad-vahom": () => import("../../data/geography/relations/sk-nove-mesto-nad-vahom.json", { assert: { type: "json" } }),
   "sk-pezinok": () => import("../../data/geography/relations/sk-pezinok.json", { assert: { type: "json" } }),
   "sk-piestany": () => import("../../data/geography/relations/sk-piestany.json", { assert: { type: "json" } }),
   "sk-prievidza": () => import("../../data/geography/relations/sk-prievidza.json", { assert: { type: "json" } }),
