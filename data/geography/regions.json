@@ -1,5 +1,5 @@
 {
-  "registry_version": 98,
+  "registry_version": 99,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -1303,6 +1303,62 @@
       "created_from": "austria_regional_hub",
       "route": "/places/austria/steiermark",
       "source_file": "functions/[lang]/places/austria/steiermark.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "at-salzburg-region",
+      "name": "Salzburg",
+      "country_codes": [
+        "AT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Salcbursko",
+        "de": "Salzburg",
+        "en": "Salzburg",
+        "es": "Salzburgo",
+        "fr": "Salzbourg",
+        "it": "Salisburghese",
+        "nl": "Salzburg"
+      },
+      "aliases": [
+        "Land Salzburg",
+        "SalzburgerLand",
+        "Salcbursko",
+        "Salzburg",
+        "Salzburgo",
+        "Salzbourg",
+        "Salisburghese"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "AT"
+        ],
+        "bbox": [
+          12.35,
+          46.9,
+          13.85,
+          48.05
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země v západní části Rakouska. Má šest politických okresů včetně statutárního města Salcburk, 119 obcí a rozlohu přibližně 7 154,5 km². Tradiční krajinné oblasti tvoří Flachgau, Tennengau, Pongau, Pinzgau a Lungau; zahrnují jezerní sever, solnou historii Halleinu, údolí Salzachu, Vysoké Taury a biosférickou rezervaci Lungau. Regionální stránka představuje geografické a kulturní celky spolkové země; samostatné destination průvodce se doplňují nezávisle.",
+      "created_from": "austria_regional_hub",
+      "route": "/places/austria/salzburg-region",
+      "source_file": "functions/[lang]/places/austria/salzburg-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     }
