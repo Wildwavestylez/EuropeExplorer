@@ -1097,7 +1097,9 @@
       "type": "administrative",
       "record_status": "active",
       "publication_status": "source_implemented",
-      "destination_ids": [],
+      "destination_ids": [
+        "sk-banska-bystrica"
+      ],
       "child_region_ids": [],
       "supported_languages": [
         "cs",
@@ -1133,7 +1135,7 @@
           49.1
         ]
       },
-      "editorial_notes": "Administrativní kraj ve středním a jižním Slovensku, největší slovenský kraj podle rozlohy (přibližně 9 454 km²), s 13 okresy: Banská Bystrica, Banská Štiavnica, Brezno, Detva, Krupina, Lučenec, Poltár, Revúca, Rimavská Sobota, Veľký Krtíš, Zvolen, Žarnovica a Žiar nad Hronom. Území zahrnuje horní Pohroní a Horehroní, Poľanu a Podpoľanie, historický Gemer a Malohont i jižní Novohrad, Poiplí a Hont. Významné jsou hornické městské dědictví Banské Štiavnice a Kremnice, Nízké Tatry, Muránská planina, dřevěný artikulární kostel v Hronseku zapsaný v UNESCO a geopark Novohrad–Nógrád. Regionální rozcestník je vytvořen v sedmi jazycích; samostatné městské průvodce se připojí až po jejich dokončení.",
+      "editorial_notes": "Administrativní kraj ve středním a jižním Slovensku, největší slovenský kraj podle rozlohy (přibližně 9 454 km²), s 13 okresy: Banská Bystrica, Banská Štiavnica, Brezno, Detva, Krupina, Lučenec, Poltár, Revúca, Rimavská Sobota, Veľký Krtíš, Zvolen, Žarnovica a Žiar nad Hronom. Území zahrnuje horní Pohroní a Horehroní, Poľanu a Podpoľanie, historický Gemer a Malohont i jižní Novohrad, Poiplí a Hont. Významné jsou hornické městské dědictví Banské Štiavnice a Kremnice, Nízké Tatry, Muránská planina, dřevěný artikulární kostel v Hronseku zapsaný v UNESCO a geopark Novohrad–Nógrád. Regionální rozcestník je vytvořen v sedmi jazycích; samostatné městské průvodce se připojují po dokončení; aktuálně je zařazena také Banská Bystrica.",
       "created_from": "slovakia_regional_hub",
       "route": "/places/slovakia/banska-bystrica-region",
       "source_file": "functions/[lang]/places/slovakia/banska-bystrica-region.js",
