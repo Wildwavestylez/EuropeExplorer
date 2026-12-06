@@ -8,14 +8,14 @@
   },
   "destinations": [
     {
-      "id": "sk-bojnice-prievidza",
-      "name": "Bojnice a Prievidza",
-      "route": "/places/slovakia/bojnice-prievidza",
+      "id": "sk-bojnice",
+      "name": "Bojnice",
+      "route": "/places/slovakia/bojnice",
       "country_code": "SK",
-      "type": "destination_cluster",
+      "type": "city",
       "coordinates": {
-        "lat": 48.7768,
-        "lon": 18.6028
+        "lat": 48.781129,
+        "lon": 18.57772
       },
       "supported_languages": [
         "cs",
@@ -26,7 +26,46 @@
         "it",
         "nl"
       ],
-      "localized_names": {},
+      "localized_names": {
+        "cs": "Bojnice",
+        "de": "Bojnice",
+        "en": "Bojnice",
+        "es": "Bojnice",
+        "fr": "Bojnice",
+        "it": "Bojnice",
+        "nl": "Bojnice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-prievidza",
+      "name": "Prievidza",
+      "route": "/places/slovakia/prievidza",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.773414,
+        "lon": 18.624592
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prievidza",
+        "de": "Prievidza",
+        "en": "Prievidza",
+        "es": "Prievidza",
+        "fr": "Prievidza",
+        "it": "Prievidza",
+        "nl": "Prievidza"
+      },
       "record_status": "active",
       "publication_status": "source_implemented"
     },

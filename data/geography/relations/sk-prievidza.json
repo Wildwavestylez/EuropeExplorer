@@ -1,14 +1,22 @@
 {
-  "destination_id": "sk-bojnice-prievidza",
+  "destination_id": "sk-prievidza",
   "locales": {
     "cs": [
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 4
+      },
       {
         "id": "sk-banska-bystrica",
         "name": "Banská Bystrica",
         "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 40
+        "distance_km": 38
       },
       {
         "id": "sk-trencin",
@@ -16,7 +24,7 @@
         "route": "/places/slovakia/trencin",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 43
+        "distance_km": 45
       },
       {
         "id": "sk-zilina",
@@ -32,7 +40,7 @@
         "route": "/places/slovakia/piestany",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 60
+        "distance_km": 61
       },
       {
         "id": "cz-luhacovice",
@@ -40,7 +48,7 @@
         "route": "/places/czechia/luhacovice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 72
+        "distance_km": 73
       },
       {
         "id": "cz-vizovice",
@@ -48,7 +56,7 @@
         "route": "/places/czechia/vizovice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 74
+        "distance_km": 75
       },
       {
         "id": "cz-uhersky-brod",
@@ -56,25 +64,25 @@
         "route": "/places/czechia/uhersky-brod",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "cz-vsetin",
-        "name": "Vsetín",
-        "route": "/places/czechia/vsetin",
-        "country_code": "CZ",
-        "type": "city",
         "distance_km": 77
       }
     ],
     "de": [
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 4
+      },
       {
         "id": "sk-banska-bystrica",
         "name": "Banská Bystrica",
         "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 40
+        "distance_km": 38
       },
       {
         "id": "sk-trencin",
@@ -82,7 +90,7 @@
         "route": "/places/slovakia/trencin",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 43
+        "distance_km": 45
       },
       {
         "id": "sk-zilina",
@@ -98,7 +106,7 @@
         "route": "/places/slovakia/piestany",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 60
+        "distance_km": 61
       },
       {
         "id": "cz-luhacovice",
@@ -106,7 +114,7 @@
         "route": "/places/czechia/luhacovice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 72
+        "distance_km": 73
       },
       {
         "id": "cz-vizovice",
@@ -114,7 +122,7 @@
         "route": "/places/czechia/vizovice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 74
+        "distance_km": 75
       },
       {
         "id": "cz-uhersky-brod",
@@ -122,25 +130,25 @@
         "route": "/places/czechia/uhersky-brod",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "cz-vsetin",
-        "name": "Wsetin",
-        "route": "/places/czechia/vsetin",
-        "country_code": "CZ",
-        "type": "city",
         "distance_km": 77
       }
     ],
     "en": [
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 4
+      },
       {
         "id": "sk-banska-bystrica",
         "name": "Banská Bystrica",
         "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 40
+        "distance_km": 38
       },
       {
         "id": "sk-trencin",
@@ -148,7 +156,7 @@
         "route": "/places/slovakia/trencin",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 43
+        "distance_km": 45
       },
       {
         "id": "sk-zilina",
@@ -164,7 +172,7 @@
         "route": "/places/slovakia/piestany",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 60
+        "distance_km": 61
       },
       {
         "id": "cz-luhacovice",
@@ -172,7 +180,7 @@
         "route": "/places/czechia/luhacovice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 72
+        "distance_km": 73
       },
       {
         "id": "cz-vizovice",
@@ -180,20 +188,12 @@
         "route": "/places/czechia/vizovice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 74
+        "distance_km": 75
       },
       {
         "id": "cz-uhersky-brod",
         "name": "Uherský Brod",
         "route": "/places/czechia/uhersky-brod",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "cz-vsetin",
-        "name": "Vsetín",
-        "route": "/places/czechia/vsetin",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 77
@@ -201,12 +201,20 @@
     ],
     "es": [
       {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
         "id": "sk-banska-bystrica",
         "name": "Banská Bystrica",
         "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 40
+        "distance_km": 38
       },
       {
         "id": "sk-trencin",
@@ -214,7 +222,7 @@
         "route": "/places/slovakia/trencin",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 43
+        "distance_km": 45
       },
       {
         "id": "sk-zilina",
@@ -230,7 +238,7 @@
         "route": "/places/slovakia/piestany",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 60
+        "distance_km": 61
       },
       {
         "id": "cz-luhacovice",
@@ -238,7 +246,7 @@
         "route": "/places/czechia/luhacovice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 72
+        "distance_km": 73
       },
       {
         "id": "cz-vizovice",
@@ -246,20 +254,12 @@
         "route": "/places/czechia/vizovice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 74
+        "distance_km": 75
       },
       {
         "id": "cz-uhersky-brod",
         "name": "Uherský Brod",
         "route": "/places/czechia/uhersky-brod",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "cz-vsetin",
-        "name": "Vsetín",
-        "route": "/places/czechia/vsetin",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 77
@@ -267,12 +267,20 @@
     ],
     "fr": [
       {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
         "id": "sk-banska-bystrica",
         "name": "Banská Bystrica",
         "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 40
+        "distance_km": 38
       },
       {
         "id": "sk-trencin",
@@ -280,7 +288,7 @@
         "route": "/places/slovakia/trencin",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 43
+        "distance_km": 45
       },
       {
         "id": "sk-zilina",
@@ -296,7 +304,7 @@
         "route": "/places/slovakia/piestany",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 60
+        "distance_km": 61
       },
       {
         "id": "cz-luhacovice",
@@ -304,7 +312,7 @@
         "route": "/places/czechia/luhacovice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 72
+        "distance_km": 73
       },
       {
         "id": "cz-vizovice",
@@ -312,20 +320,12 @@
         "route": "/places/czechia/vizovice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 74
+        "distance_km": 75
       },
       {
         "id": "cz-uhersky-brod",
         "name": "Uherský Brod",
         "route": "/places/czechia/uhersky-brod",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "cz-vsetin",
-        "name": "Vsetín",
-        "route": "/places/czechia/vsetin",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 77
@@ -333,12 +333,20 @@
     ],
     "it": [
       {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
         "id": "sk-banska-bystrica",
         "name": "Banská Bystrica",
         "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 40
+        "distance_km": 38
       },
       {
         "id": "sk-trencin",
@@ -346,7 +354,7 @@
         "route": "/places/slovakia/trencin",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 43
+        "distance_km": 45
       },
       {
         "id": "sk-zilina",
@@ -362,7 +370,7 @@
         "route": "/places/slovakia/piestany",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 60
+        "distance_km": 61
       },
       {
         "id": "cz-luhacovice",
@@ -370,7 +378,7 @@
         "route": "/places/czechia/luhacovice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 72
+        "distance_km": 73
       },
       {
         "id": "cz-vizovice",
@@ -378,20 +386,12 @@
         "route": "/places/czechia/vizovice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 74
+        "distance_km": 75
       },
       {
         "id": "cz-uhersky-brod",
         "name": "Uherský Brod",
         "route": "/places/czechia/uhersky-brod",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "cz-vsetin",
-        "name": "Vsetín",
-        "route": "/places/czechia/vsetin",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 77
@@ -399,12 +399,20 @@
     ],
     "nl": [
       {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 4
+      },
+      {
         "id": "sk-banska-bystrica",
         "name": "Banská Bystrica",
         "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 40
+        "distance_km": 38
       },
       {
         "id": "sk-trencin",
@@ -412,7 +420,7 @@
         "route": "/places/slovakia/trencin",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 43
+        "distance_km": 45
       },
       {
         "id": "sk-zilina",
@@ -428,7 +436,7 @@
         "route": "/places/slovakia/piestany",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 60
+        "distance_km": 61
       },
       {
         "id": "cz-luhacovice",
@@ -436,7 +444,7 @@
         "route": "/places/czechia/luhacovice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 72
+        "distance_km": 73
       },
       {
         "id": "cz-vizovice",
@@ -444,20 +452,12 @@
         "route": "/places/czechia/vizovice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 74
+        "distance_km": 75
       },
       {
         "id": "cz-uhersky-brod",
         "name": "Uherský Brod",
         "route": "/places/czechia/uhersky-brod",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 75
-      },
-      {
-        "id": "cz-vsetin",
-        "name": "Vsetín",
-        "route": "/places/czechia/vsetin",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 77

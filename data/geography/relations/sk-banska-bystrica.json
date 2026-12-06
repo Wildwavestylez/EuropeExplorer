@@ -3,12 +3,20 @@
   "locales": {
     "cs": [
       {
-        "id": "sk-bojnice-prievidza",
-        "name": "Bojnice a Prievidza",
-        "route": "/places/slovakia/bojnice-prievidza",
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
         "country_code": "SK",
-        "type": "destination_cluster",
-        "distance_km": 40
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
       },
       {
         "id": "sk-zilina",
@@ -57,24 +65,24 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 109
-      },
-      {
-        "id": "cz-luhacovice",
-        "name": "Luhačovice",
-        "route": "/places/czechia/luhacovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 109
       }
     ],
     "de": [
       {
-        "id": "sk-bojnice-prievidza",
-        "name": "Bojnice a Prievidza",
-        "route": "/places/slovakia/bojnice-prievidza",
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
         "country_code": "SK",
-        "type": "destination_cluster",
-        "distance_km": 40
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
       },
       {
         "id": "sk-zilina",
@@ -123,24 +131,24 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 109
-      },
-      {
-        "id": "cz-luhacovice",
-        "name": "Luhačovice",
-        "route": "/places/czechia/luhacovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 109
       }
     ],
     "en": [
       {
-        "id": "sk-bojnice-prievidza",
-        "name": "Bojnice a Prievidza",
-        "route": "/places/slovakia/bojnice-prievidza",
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
         "country_code": "SK",
-        "type": "destination_cluster",
-        "distance_km": 40
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
       },
       {
         "id": "sk-zilina",
@@ -186,14 +194,6 @@
         "id": "cz-vizovice",
         "name": "Vizovice",
         "route": "/places/czechia/vizovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 109
-      },
-      {
-        "id": "cz-luhacovice",
-        "name": "Luhačovice",
-        "route": "/places/czechia/luhacovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 109
@@ -201,12 +201,20 @@
     ],
     "es": [
       {
-        "id": "sk-bojnice-prievidza",
-        "name": "Bojnice a Prievidza",
-        "route": "/places/slovakia/bojnice-prievidza",
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
         "country_code": "SK",
-        "type": "destination_cluster",
-        "distance_km": 40
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
       },
       {
         "id": "sk-zilina",
@@ -252,14 +260,6 @@
         "id": "cz-vizovice",
         "name": "Vizovice",
         "route": "/places/czechia/vizovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 109
-      },
-      {
-        "id": "cz-luhacovice",
-        "name": "Luhačovice",
-        "route": "/places/czechia/luhacovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 109
@@ -267,12 +267,20 @@
     ],
     "fr": [
       {
-        "id": "sk-bojnice-prievidza",
-        "name": "Bojnice a Prievidza",
-        "route": "/places/slovakia/bojnice-prievidza",
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
         "country_code": "SK",
-        "type": "destination_cluster",
-        "distance_km": 40
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
       },
       {
         "id": "sk-zilina",
@@ -318,14 +326,6 @@
         "id": "cz-vizovice",
         "name": "Vizovice",
         "route": "/places/czechia/vizovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 109
-      },
-      {
-        "id": "cz-luhacovice",
-        "name": "Luhačovice",
-        "route": "/places/czechia/luhacovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 109
@@ -333,12 +333,20 @@
     ],
     "it": [
       {
-        "id": "sk-bojnice-prievidza",
-        "name": "Bojnice a Prievidza",
-        "route": "/places/slovakia/bojnice-prievidza",
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
         "country_code": "SK",
-        "type": "destination_cluster",
-        "distance_km": 40
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
       },
       {
         "id": "sk-zilina",
@@ -384,14 +392,6 @@
         "id": "cz-vizovice",
         "name": "Vizovice",
         "route": "/places/czechia/vizovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 109
-      },
-      {
-        "id": "cz-luhacovice",
-        "name": "Luhačovice",
-        "route": "/places/czechia/luhacovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 109
@@ -399,12 +399,20 @@
     ],
     "nl": [
       {
-        "id": "sk-bojnice-prievidza",
-        "name": "Bojnice a Prievidza",
-        "route": "/places/slovakia/bojnice-prievidza",
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
         "country_code": "SK",
-        "type": "destination_cluster",
-        "distance_km": 40
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
       },
       {
         "id": "sk-zilina",
@@ -450,14 +458,6 @@
         "id": "cz-vizovice",
         "name": "Vizovice",
         "route": "/places/czechia/vizovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 109
-      },
-      {
-        "id": "cz-luhacovice",
-        "name": "Luhačovice",
-        "route": "/places/czechia/luhacovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 109
