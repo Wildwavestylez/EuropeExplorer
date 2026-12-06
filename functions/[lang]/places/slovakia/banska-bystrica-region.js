@@ -20,36 +20,36 @@ const LANGS = {
     "cta": "Prozkoumat kraj na mapě",
     "areasHeading": "Pět krajin Banskobystrického kraje",
     "areasIntro": "Správní hranice spojují několik výrazných historických a přírodních oblastí. Každá nabízí jiný pohled na střední Slovensko – od hornického dědictví po horské lesy a jižní hrady.",
-    "mapHeading": "Pohroní a staré hornické město|Údolí Hronu propojuje Banskou Bystrici, Zvolen, Kremnici i Banskou Štiavnici. Stříbro, zlato a měď přinesly zdejším městům mimořádné bohatství; historické centrum Banské Štiavnice a technické památky v okolí jsou od roku 1993 na seznamu UNESCO.",
-    "mapText": "Horehroní a Nízké Tatry|Horní tok Hronu začíná pod Kráľovou hoľou a vede krajinou horských obcí až k Breznu a Banské Bystrici. Oblast nabízí túry v Nízkých Tatrách, jeskyně, lázně Brusno i Čiernohronskou lesní železnici u Čierného Balogu.",
-    "placesHeading": "Podpoľanie a Poľana|Okolí Detvy a Hriňové je známé rozptýlenými samotami, dřevěnými vyřezávanými kříži, fujarou a silnou folklorní tradicí. Poľana je pozůstatkem mohutné třetihorní sopky a její chráněná krajinná oblast patří do světové sítě biosférických rezervací UNESCO.",
-    "placesIntro": "Gemer a Malohont|Jižní část středního Slovenska spojuje historické oblasti Gemer a Malohont. Muránská planina nabízí krasovou krajinu, hluboké lesy a zříceninu hradu Muráň; kulturní dědictví doplňují kaštiele, hrady a kostely podél Gotické cesty.",
-    "emptyPlaces": "Novohrad, Poiplí a Hont|Jižní pohraničí charakterizují sopečné kopce, vinařská krajina a stopy někdejší obrany proti osmanským vpádům. Najdete tu Fiľakovský a Modrokamenský hrad, geopark Novohrad–Nógrád i termální prameny v Dudincích.",
-    "back": "Objevujte Banskobystrický kraj v mapě",
-    "tag": "Mapa Europe Exploreru nabízí geografický přehled kraje od Nízkých Tater po jižní pohraničí. Jednotlivá místa a jejich podrobnosti se zobrazují podle aktuálního mapového pokrytí.",
-    "breadcrumbHome": "Města a místa k objevování",
     "areas": [
       [
-        "Odkazy se zobrazí pouze u samostatných průvodců, které už jsou v Europe Exploreru skutečně dokončené.",
-        null
+        "Pohroní a hornická města",
+        "Údolí Hronu propojuje Banskou Bystrici, Zvolen, Kremnici i Banskou Štiavnici. Stříbro, zlato a měď přinesly zdejším městům mimořádné bohatství; historické centrum Banské Štiavnice a technické památky v okolí jsou od roku 1993 na seznamu UNESCO."
       ],
       [
-        "Samostatné městské a místní průvodce pro Banskobystrický kraj zatím připravujeme. Odkazy přidáme až po dokončení jednotlivých stránek.",
-        null
+        "Horehroní a Nízké Tatry",
+        "Horní tok Hronu začíná pod Kráľovou hoľou a vede krajinou horských obcí až k Breznu a Banské Bystrici. Oblast nabízí túry v Nízkých Tatrách, jeskyně, lázně Brusno i Čiernohronskou lesní železnici u Čierného Balogu."
       ],
       [
-        "Zpět na průvodce Slovenskem",
-        null
+        "Podpoľanie a Poľana",
+        "Okolí Detvy a Hriňové je známé rozptýlenými samotami, dřevěnými vyřezávanými kříži, fujarou a silnou folklorní tradicí. Poľana je pozůstatkem mohutné třetihorní sopky a její chráněná krajinná oblast patří do světové sítě biosférických rezervací UNESCO."
       ],
       [
-        "REGIONÁLNÍ PRŮVODCE",
-        null
+        "Gemer a Malohont",
+        "Jižní část středního Slovenska spojuje historické oblasti Gemer a Malohont. Muránská planina nabízí krasovou krajinu, hluboké lesy a zříceninu hradu Muráň; kulturní dědictví doplňují kaštiele, hrady a kostely podél Gotické cesty."
       ],
       [
-        "Slovensko",
-        null
+        "Novohrad, Poiplí a Hont",
+        "Jižní pohraničí charakterizují sopečné kopce, vinařská krajina a stopy někdejší obrany proti osmanským vpádům. Najdete tu Fiľakovský a Modrokamenský hrad, geopark Novohrad–Nógrád i termální prameny v Dudincích."
       ]
-    ]
+    ],
+    "mapHeading": "Objevujte Banskobystrický kraj v mapě",
+    "mapText": "Mapa Europe Exploreru nabízí geografický přehled kraje od Nízkých Tater po jižní pohraničí. Jednotlivá místa a jejich podrobnosti se zobrazují podle aktuálního mapového pokrytí.",
+    "placesHeading": "Města a místa k objevování",
+    "placesIntro": "Odkazy se zobrazí pouze u samostatných průvodců, které už jsou v Europe Exploreru skutečně dokončené.",
+    "emptyPlaces": "Samostatné městské a místní průvodce pro Banskobystrický kraj zatím připravujeme. Odkazy přidáme až po dokončení jednotlivých stránek.",
+    "back": "Zpět na průvodce Slovenskem",
+    "tag": "REGIONÁLNÍ PRŮVODCE",
+    "breadcrumbHome": "Slovensko"
   },
   "de": {
     "locale": "de_SK",
@@ -62,36 +62,36 @@ const LANGS = {
     "cta": "Die Region auf der Karte entdecken",
     "areasHeading": "Fünf Landschaften der Region Banská Bystrica",
     "areasIntro": "Die Verwaltungsgrenzen verbinden mehrere markante historische und natürliche Landschaften. Jede zeigt einen anderen Teil der Mittelslowakei – vom Bergbauerbe bis zu Bergwäldern und südlichen Burgen.",
-    "mapHeading": "Pohronie und alte Bergbaustädte|Das Hron-Tal verbindet Banská Bystrica, Zvolen, Kremnica und Banská Štiavnica. Silber, Gold und Kupfer brachten den Städten großen Wohlstand. Die historische Stadt Banská Štiavnica und die technischen Denkmäler ihrer Umgebung gehören seit 1993 zum UNESCO-Welterbe.",
-    "mapText": "Horehronie und die Niederen Tatra|Der obere Hron beginnt unterhalb der Kráľova hoľa und fließt durch Bergdörfer in Richtung Brezno und Banská Bystrica. Die Gegend bietet Wanderwege, Höhlen, den Kurort Brusno und die Čiernohronská Waldeisenbahn bei Čierny Balog.",
-    "placesHeading": "Podpoľanie und Poľana|Die Umgebung von Detva und Hriňová ist für verstreute Berghöfe, geschnitzte Holzkreuze, die Fujara und eine lebendige Folkloretradition bekannt. Poľana ist der Rest eines mächtigen tertiären Vulkans; das Landschaftsschutzgebiet gehört zum UNESCO-Netz der Biosphärenreservate.",
-    "placesIntro": "Gemer und Malohont|Der Süden der Mittelslowakei verbindet die historischen Landschaften Gemer und Malohont. Die Hochebene Muránska planina begeistert mit Karstformen, tiefen Wäldern und den Ruinen der Burg Muráň; Schlösser, Burgen und Kirchen entlang der Gotischen Straße ergänzen das Kulturerbe.",
-    "emptyPlaces": "Novohrad, Poiplie und Hont|Der südliche Grenzraum ist von Vulkankuppen, Weinbergen und Spuren der einstigen Verteidigung gegen die Osmanen geprägt. Hier liegen die Burgen Fiľakovo und Modrý Kameň, der Geopark Novohrad–Nógrád und die Thermalquellen von Dudince.",
-    "back": "Entdecken Sie die Region Banská Bystrica auf der Karte",
-    "tag": "Die Europe-Explorer-Karte bietet einen geografischen Überblick von den Niederen Tatra bis zum südlichen Grenzgebiet. Einzelne Orte und Details sind abhängig von der aktuellen Kartenabdeckung.",
-    "breadcrumbHome": "Städte und Orte zum Entdecken",
     "areas": [
       [
-        "Links erscheinen ausschließlich für eigenständige Reiseführer, die bei Europe Explorer bereits fertiggestellt sind.",
-        null
+        "Pohronie und alte Bergbaustädte",
+        "Das Hron-Tal verbindet Banská Bystrica, Zvolen, Kremnica und Banská Štiavnica. Silber, Gold und Kupfer brachten den Städten großen Wohlstand. Die historische Stadt Banská Štiavnica und die technischen Denkmäler ihrer Umgebung gehören seit 1993 zum UNESCO-Welterbe."
       ],
       [
-        "Eigenständige Stadt- und Ortsführer für die Region Banská Bystrica sind noch in Vorbereitung. Links ergänzen wir nach Fertigstellung der einzelnen Seiten.",
-        null
+        "Horehronie und die Niederen Tatra",
+        "Der obere Hron beginnt unterhalb der Kráľova hoľa und fließt durch Bergdörfer in Richtung Brezno und Banská Bystrica. Die Gegend bietet Wanderwege, Höhlen, den Kurort Brusno und die Čiernohronská Waldeisenbahn bei Čierny Balog."
       ],
       [
-        "Zurück zum Slowakei-Reiseführer",
-        null
+        "Podpoľanie und Poľana",
+        "Die Umgebung von Detva und Hriňová ist für verstreute Berghöfe, geschnitzte Holzkreuze, die Fujara und eine lebendige Folkloretradition bekannt. Poľana ist der Rest eines mächtigen tertiären Vulkans; das Landschaftsschutzgebiet gehört zum UNESCO-Netz der Biosphärenreservate."
       ],
       [
-        "REGIONALER REISEFÜHRER",
-        null
+        "Gemer und Malohont",
+        "Der Süden der Mittelslowakei verbindet die historischen Landschaften Gemer und Malohont. Die Hochebene Muránska planina begeistert mit Karstformen, tiefen Wäldern und den Ruinen der Burg Muráň; Schlösser, Burgen und Kirchen entlang der Gotischen Straße ergänzen das Kulturerbe."
       ],
       [
-        "Slowakei",
-        null
+        "Novohrad, Poiplie und Hont",
+        "Der südliche Grenzraum ist von Vulkankuppen, Weinbergen und Spuren der einstigen Verteidigung gegen die Osmanen geprägt. Hier liegen die Burgen Fiľakovo und Modrý Kameň, der Geopark Novohrad–Nógrád und die Thermalquellen von Dudince."
       ]
-    ]
+    ],
+    "mapHeading": "Entdecken Sie die Region Banská Bystrica auf der Karte",
+    "mapText": "Die Europe-Explorer-Karte bietet einen geografischen Überblick von den Niederen Tatra bis zum südlichen Grenzgebiet. Einzelne Orte und Details sind abhängig von der aktuellen Kartenabdeckung.",
+    "placesHeading": "Städte und Orte zum Entdecken",
+    "placesIntro": "Links erscheinen ausschließlich für eigenständige Reiseführer, die bei Europe Explorer bereits fertiggestellt sind.",
+    "emptyPlaces": "Eigenständige Stadt- und Ortsführer für die Region Banská Bystrica sind noch in Vorbereitung. Links ergänzen wir nach Fertigstellung der einzelnen Seiten.",
+    "back": "Zurück zum Slowakei-Reiseführer",
+    "tag": "REGIONALER REISEFÜHRER",
+    "breadcrumbHome": "Slowakei"
   },
   "en": {
     "locale": "en_SK",
@@ -104,36 +104,36 @@ const LANGS = {
     "cta": "Explore the region on the map",
     "areasHeading": "Five landscapes of the Banská Bystrica Region",
     "areasIntro": "The administrative region brings together several distinctive historic and natural areas. Each offers a different view of central Slovakia, from mining heritage to mountain forests and castles in the south.",
-    "mapHeading": "Pohronie and its historic mining towns|The Hron valley links Banská Bystrica, Zvolen, Kremnica and Banská Štiavnica. Silver, gold and copper brought remarkable wealth to these towns. The historic town of Banská Štiavnica and its nearby technical monuments have been on the UNESCO World Heritage List since 1993.",
-    "mapText": "Horehronie and the Low Tatras|The upper Hron rises below Kráľova hoľa and flows through mountain villages towards Brezno and Banská Bystrica. The area offers hiking in the Low Tatras, caves, the spa town of Brusno and the Čiernohronská Forest Railway near Čierny Balog.",
-    "placesHeading": "Podpoľanie and Poľana|The countryside around Detva and Hriňová is known for scattered farmsteads, carved wooden crosses, the fujara and a strong folk tradition. Poľana is the remnant of a vast Tertiary volcano, and its protected landscape area is part of UNESCO’s World Network of Biosphere Reserves.",
-    "placesIntro": "Gemer and Malohont|The south of central Slovakia brings together the historic areas of Gemer and Malohont. Muránska planina is known for its karst landscape, deep forests and the ruins of Muráň Castle; manor houses, castles and churches along the Gothic Route add to its cultural heritage.",
-    "emptyPlaces": "Novohrad, Poiplie and Hont|The southern borderlands are shaped by volcanic hills, vineyards and traces of historic defences against Ottoman incursions. Highlights include Fiľakovo and Modrý Kameň castles, the Novohrad–Nógrád Geopark and the thermal springs at Dudince.",
-    "back": "Explore the Banská Bystrica Region on the map",
-    "tag": "The Europe Explorer map provides a geographic overview from the Low Tatras to the southern borderlands. Individual places and details depend on current map coverage.",
-    "breadcrumbHome": "Towns and places to discover",
     "areas": [
       [
-        "Links appear only for dedicated guides that have already been completed in Europe Explorer.",
-        null
+        "Pohronie and its historic mining towns",
+        "The Hron valley links Banská Bystrica, Zvolen, Kremnica and Banská Štiavnica. Silver, gold and copper brought remarkable wealth to these towns. The historic town of Banská Štiavnica and its nearby technical monuments have been on the UNESCO World Heritage List since 1993."
       ],
       [
-        "Dedicated town and local guides for the Banská Bystrica Region are still being prepared. Links will be added when each page is complete.",
-        null
+        "Horehronie and the Low Tatras",
+        "The upper Hron rises below Kráľova hoľa and flows through mountain villages towards Brezno and Banská Bystrica. The area offers hiking in the Low Tatras, caves, the spa town of Brusno and the Čiernohronská Forest Railway near Čierny Balog."
       ],
       [
-        "Back to the Slovakia guide",
-        null
+        "Podpoľanie and Poľana",
+        "The countryside around Detva and Hriňová is known for scattered farmsteads, carved wooden crosses, the fujara and a strong folk tradition. Poľana is the remnant of a vast Tertiary volcano, and its protected landscape area is part of UNESCO’s World Network of Biosphere Reserves."
       ],
       [
-        "REGIONAL GUIDE",
-        null
+        "Gemer and Malohont",
+        "The south of central Slovakia brings together the historic areas of Gemer and Malohont. Muránska planina is known for its karst landscape, deep forests and the ruins of Muráň Castle; manor houses, castles and churches along the Gothic Route add to its cultural heritage."
       ],
       [
-        "Slovakia",
-        null
+        "Novohrad, Poiplie and Hont",
+        "The southern borderlands are shaped by volcanic hills, vineyards and traces of historic defences against Ottoman incursions. Highlights include Fiľakovo and Modrý Kameň castles, the Novohrad–Nógrád Geopark and the thermal springs at Dudince."
       ]
-    ]
+    ],
+    "mapHeading": "Explore the Banská Bystrica Region on the map",
+    "mapText": "The Europe Explorer map provides a geographic overview from the Low Tatras to the southern borderlands. Individual places and details depend on current map coverage.",
+    "placesHeading": "Towns and places to discover",
+    "placesIntro": "Links appear only for dedicated guides that have already been completed in Europe Explorer.",
+    "emptyPlaces": "Dedicated town and local guides for the Banská Bystrica Region are still being prepared. Links will be added when each page is complete.",
+    "back": "Back to the Slovakia guide",
+    "tag": "REGIONAL GUIDE",
+    "breadcrumbHome": "Slovakia"
   },
   "es": {
     "locale": "es_SK",
@@ -146,36 +146,36 @@ const LANGS = {
     "cta": "Explorar la región en el mapa",
     "areasHeading": "Cinco paisajes de la región de Banská Bystrica",
     "areasIntro": "Los límites administrativos reúnen varias zonas históricas y naturales muy distintas. Cada una ofrece una mirada diferente a Eslovaquia central: desde el patrimonio minero hasta los bosques de montaña y los castillos del sur.",
-    "mapHeading": "Pohronie y las antiguas ciudades mineras|El valle del Hron conecta Banská Bystrica, Zvolen, Kremnica y Banská Štiavnica. La plata, el oro y el cobre dieron gran prosperidad a estas ciudades. El centro histórico de Banská Štiavnica y los monumentos técnicos de su entorno forman parte del Patrimonio Mundial de la UNESCO desde 1993.",
-    "mapText": "Horehronie y los Bajos Tatras|El curso alto del Hron nace bajo Kráľova hoľa y atraviesa pueblos de montaña hacia Brezno y Banská Bystrica. La zona ofrece rutas por los Bajos Tatras, cuevas, el balneario de Brusno y el ferrocarril forestal Čiernohronská, cerca de Čierny Balog.",
-    "placesHeading": "Podpoľanie y Poľana|Los alrededores de Detva y Hriňová son conocidos por sus casas rurales dispersas, cruces de madera tallada, la fujara y una viva tradición folclórica. Poľana es el vestigio de un enorme volcán del Terciario y su paisaje protegido forma parte de la Red Mundial de Reservas de Biosfera de la UNESCO.",
-    "placesIntro": "Gemer y Malohont|El sur de Eslovaquia central reúne las regiones históricas de Gemer y Malohont. Muránska planina destaca por su relieve kárstico, sus bosques y las ruinas del castillo de Muráň; palacios, castillos e iglesias de la Ruta Gótica completan su patrimonio.",
-    "emptyPlaces": "Novohrad, Poiplie y Hont|La zona fronteriza del sur está marcada por colinas volcánicas, viñedos y vestigios de antiguas defensas frente a las incursiones otomanas. Entre sus lugares destacados están los castillos de Fiľakovo y Modrý Kameň, el Geoparque Novohrad–Nógrád y las aguas termales de Dudince.",
-    "back": "Explora la región de Banská Bystrica en el mapa",
-    "tag": "El mapa de Europe Explorer ofrece una visión geográfica desde los Bajos Tatras hasta la frontera sur. Los lugares y sus detalles dependen de la cobertura cartográfica actual.",
-    "breadcrumbHome": "Ciudades y lugares por descubrir",
     "areas": [
       [
-        "Los enlaces aparecen únicamente para guías propias que ya están terminadas en Europe Explorer.",
-        null
+        "Pohronie y las antiguas ciudades mineras",
+        "El valle del Hron conecta Banská Bystrica, Zvolen, Kremnica y Banská Štiavnica. La plata, el oro y el cobre dieron gran prosperidad a estas ciudades. El centro histórico de Banská Štiavnica y los monumentos técnicos de su entorno forman parte del Patrimonio Mundial de la UNESCO desde 1993."
       ],
       [
-        "Las guías independientes de ciudades y localidades de la región de Banská Bystrica todavía están en preparación. Añadiremos enlaces cuando cada página esté terminada.",
-        null
+        "Horehronie y los Bajos Tatras",
+        "El curso alto del Hron nace bajo Kráľova hoľa y atraviesa pueblos de montaña hacia Brezno y Banská Bystrica. La zona ofrece rutas por los Bajos Tatras, cuevas, el balneario de Brusno y el ferrocarril forestal Čiernohronská, cerca de Čierny Balog."
       ],
       [
-        "Volver a la guía de Eslovaquia",
-        null
+        "Podpoľanie y Poľana",
+        "Los alrededores de Detva y Hriňová son conocidos por sus casas rurales dispersas, cruces de madera tallada, la fujara y una viva tradición folclórica. Poľana es el vestigio de un enorme volcán del Terciario y su paisaje protegido forma parte de la Red Mundial de Reservas de Biosfera de la UNESCO."
       ],
       [
-        "GUÍA REGIONAL",
-        null
+        "Gemer y Malohont",
+        "El sur de Eslovaquia central reúne las regiones históricas de Gemer y Malohont. Muránska planina destaca por su relieve kárstico, sus bosques y las ruinas del castillo de Muráň; palacios, castillos e iglesias de la Ruta Gótica completan su patrimonio."
       ],
       [
-        "Eslovaquia",
-        null
+        "Novohrad, Poiplie y Hont",
+        "La zona fronteriza del sur está marcada por colinas volcánicas, viñedos y vestigios de antiguas defensas frente a las incursiones otomanas. Entre sus lugares destacados están los castillos de Fiľakovo y Modrý Kameň, el Geoparque Novohrad–Nógrád y las aguas termales de Dudince."
       ]
-    ]
+    ],
+    "mapHeading": "Explora la región de Banská Bystrica en el mapa",
+    "mapText": "El mapa de Europe Explorer ofrece una visión geográfica desde los Bajos Tatras hasta la frontera sur. Los lugares y sus detalles dependen de la cobertura cartográfica actual.",
+    "placesHeading": "Ciudades y lugares por descubrir",
+    "placesIntro": "Los enlaces aparecen únicamente para guías propias que ya están terminadas en Europe Explorer.",
+    "emptyPlaces": "Las guías independientes de ciudades y localidades de la región de Banská Bystrica todavía están en preparación. Añadiremos enlaces cuando cada página esté terminada.",
+    "back": "Volver a la guía de Eslovaquia",
+    "tag": "GUÍA REGIONAL",
+    "breadcrumbHome": "Eslovaquia"
   },
   "fr": {
     "locale": "fr_SK",
@@ -188,36 +188,36 @@ const LANGS = {
     "cta": "Explorer la région sur la carte",
     "areasHeading": "Cinq paysages de la région de Banská Bystrica",
     "areasIntro": "Les limites administratives réunissent plusieurs territoires historiques et naturels bien distincts. Chacun offre un autre regard sur le centre de la Slovaquie, du patrimoine minier aux forêts de montagne et aux châteaux du sud.",
-    "mapHeading": "Pohronie et les anciennes villes minières|La vallée du Hron relie Banská Bystrica, Zvolen, Kremnica et Banská Štiavnica. L’argent, l’or et le cuivre ont apporté une grande prospérité à ces villes. Le centre historique de Banská Štiavnica et les monuments techniques voisins sont inscrits au patrimoine mondial de l’UNESCO depuis 1993.",
-    "mapText": "Horehronie et les Basses Tatras|Le cours supérieur du Hron prend sa source sous la Kráľova hoľa et traverse des villages de montagne vers Brezno et Banská Bystrica. La région offre des randonnées, des grottes, la station thermale de Brusno et le chemin de fer forestier Čiernohronská près de Čierny Balog.",
-    "placesHeading": "Podpoľanie et Poľana|Les environs de Detva et Hriňová sont connus pour leurs fermes dispersées, leurs croix de bois sculptées, la fujara et une tradition folklorique vivante. Poľana est le vestige d’un vaste volcan tertiaire ; son paysage protégé fait partie du Réseau mondial des réserves de biosphère de l’UNESCO.",
-    "placesIntro": "Gemer et Malohont|Le sud du centre de la Slovaquie réunit les territoires historiques de Gemer et Malohont. Le plateau de Muránska planina séduit par son relief karstique, ses forêts et les ruines du château de Muráň ; manoirs, châteaux et églises de la Route gothique complètent son patrimoine.",
-    "emptyPlaces": "Novohrad, Poiplie et Hont|La zone frontalière du sud se distingue par ses collines volcaniques, ses vignobles et les traces des anciennes défenses contre les incursions ottomanes. On y trouve les châteaux de Fiľakovo et Modrý Kameň, le géoparc Novohrad–Nógrád et les sources thermales de Dudince.",
-    "back": "Explorer la région de Banská Bystrica sur la carte",
-    "tag": "La carte Europe Explorer donne une vue géographique des Basses Tatras jusqu’à la frontière méridionale. Les lieux et leurs détails dépendent de la couverture cartographique actuelle.",
-    "breadcrumbHome": "Villes et lieux à découvrir",
     "areas": [
       [
-        "Les liens apparaissent uniquement pour les guides dédiés déjà terminés dans Europe Explorer.",
-        null
+        "Pohronie et les anciennes villes minières",
+        "La vallée du Hron relie Banská Bystrica, Zvolen, Kremnica et Banská Štiavnica. L’argent, l’or et le cuivre ont apporté une grande prospérité à ces villes. Le centre historique de Banská Štiavnica et les monuments techniques voisins sont inscrits au patrimoine mondial de l’UNESCO depuis 1993."
       ],
       [
-        "Les guides consacrés aux villes et localités de la région de Banská Bystrica sont encore en préparation. Les liens seront ajoutés lorsque chaque page sera terminée.",
-        null
+        "Horehronie et les Basses Tatras",
+        "Le cours supérieur du Hron prend sa source sous la Kráľova hoľa et traverse des villages de montagne vers Brezno et Banská Bystrica. La région offre des randonnées, des grottes, la station thermale de Brusno et le chemin de fer forestier Čiernohronská près de Čierny Balog."
       ],
       [
-        "Retour au guide de la Slovaquie",
-        null
+        "Podpoľanie et Poľana",
+        "Les environs de Detva et Hriňová sont connus pour leurs fermes dispersées, leurs croix de bois sculptées, la fujara et une tradition folklorique vivante. Poľana est le vestige d’un vaste volcan tertiaire ; son paysage protégé fait partie du Réseau mondial des réserves de biosphère de l’UNESCO."
       ],
       [
-        "GUIDE RÉGIONAL",
-        null
+        "Gemer et Malohont",
+        "Le sud du centre de la Slovaquie réunit les territoires historiques de Gemer et Malohont. Le plateau de Muránska planina séduit par son relief karstique, ses forêts et les ruines du château de Muráň ; manoirs, châteaux et églises de la Route gothique complètent son patrimoine."
       ],
       [
-        "Slovaquie",
-        null
+        "Novohrad, Poiplie et Hont",
+        "La zone frontalière du sud se distingue par ses collines volcaniques, ses vignobles et les traces des anciennes défenses contre les incursions ottomanes. On y trouve les châteaux de Fiľakovo et Modrý Kameň, le géoparc Novohrad–Nógrád et les sources thermales de Dudince."
       ]
-    ]
+    ],
+    "mapHeading": "Explorer la région de Banská Bystrica sur la carte",
+    "mapText": "La carte Europe Explorer donne une vue géographique des Basses Tatras jusqu’à la frontière méridionale. Les lieux et leurs détails dépendent de la couverture cartographique actuelle.",
+    "placesHeading": "Villes et lieux à découvrir",
+    "placesIntro": "Les liens apparaissent uniquement pour les guides dédiés déjà terminés dans Europe Explorer.",
+    "emptyPlaces": "Les guides consacrés aux villes et localités de la région de Banská Bystrica sont encore en préparation. Les liens seront ajoutés lorsque chaque page sera terminée.",
+    "back": "Retour au guide de la Slovaquie",
+    "tag": "GUIDE RÉGIONAL",
+    "breadcrumbHome": "Slovaquie"
   },
   "it": {
     "locale": "it_SK",
@@ -230,36 +230,36 @@ const LANGS = {
     "cta": "Esplora la regione sulla mappa",
     "areasHeading": "Cinque paesaggi della regione di Banská Bystrica",
     "areasIntro": "I confini amministrativi riuniscono diverse aree storiche e naturali ben riconoscibili. Ognuna offre uno sguardo diverso sulla Slovacchia centrale, dal patrimonio minerario alle foreste montane e ai castelli del sud.",
-    "mapHeading": "Pohronie e le antiche città minerarie|La valle dell’Hron collega Banská Bystrica, Zvolen, Kremnica e Banská Štiavnica. Argento, oro e rame portarono grande prosperità a queste città. Il centro storico di Banská Štiavnica e i monumenti tecnici circostanti fanno parte del Patrimonio mondiale UNESCO dal 1993.",
-    "mapText": "Horehronie e i Bassi Tatra|L’alto corso dell’Hron nasce sotto la Kráľova hoľa e attraversa villaggi montani verso Brezno e Banská Bystrica. La zona offre escursioni nei Bassi Tatra, grotte, le terme di Brusno e la ferrovia forestale Čiernohronská vicino a Čierny Balog.",
-    "placesHeading": "Podpoľanie e Poľana|I dintorni di Detva e Hriňová sono noti per le fattorie sparse, le croci lignee intagliate, la fujara e una forte tradizione folcloristica. Poľana è ciò che resta di un grande vulcano del Terziario e la sua area protetta fa parte della Rete mondiale delle riserve della biosfera UNESCO.",
-    "placesIntro": "Gemer e Malohont|Il sud della Slovacchia centrale riunisce le aree storiche di Gemer e Malohont. L’altopiano di Muránska planina è noto per il paesaggio carsico, le foreste e le rovine del castello di Muráň; palazzi, castelli e chiese lungo la Via Gotica completano il patrimonio culturale.",
-    "emptyPlaces": "Novohrad, Poiplie e Hont|La fascia meridionale di confine è caratterizzata da colline vulcaniche, vigneti e tracce delle antiche difese contro le incursioni ottomane. Tra i luoghi da scoprire ci sono i castelli di Fiľakovo e Modrý Kameň, il Geoparco Novohrad–Nógrád e le sorgenti termali di Dudince.",
-    "back": "Esplora la regione di Banská Bystrica sulla mappa",
-    "tag": "La mappa di Europe Explorer offre una panoramica geografica dai Bassi Tatra fino al confine meridionale. I singoli luoghi e i relativi dettagli dipendono dalla copertura cartografica attuale.",
-    "breadcrumbHome": "Città e luoghi da scoprire",
     "areas": [
       [
-        "I collegamenti vengono mostrati soltanto per le guide dedicate già completate in Europe Explorer.",
-        null
+        "Pohronie e le antiche città minerarie",
+        "La valle dell’Hron collega Banská Bystrica, Zvolen, Kremnica e Banská Štiavnica. Argento, oro e rame portarono grande prosperità a queste città. Il centro storico di Banská Štiavnica e i monumenti tecnici circostanti fanno parte del Patrimonio mondiale UNESCO dal 1993."
       ],
       [
-        "Le guide dedicate alle città e alle località della regione di Banská Bystrica sono ancora in preparazione. I collegamenti saranno aggiunti al completamento di ogni pagina.",
-        null
+        "Horehronie e i Bassi Tatra",
+        "L’alto corso dell’Hron nasce sotto la Kráľova hoľa e attraversa villaggi montani verso Brezno e Banská Bystrica. La zona offre escursioni nei Bassi Tatra, grotte, le terme di Brusno e la ferrovia forestale Čiernohronská vicino a Čierny Balog."
       ],
       [
-        "Torna alla guida della Slovacchia",
-        null
+        "Podpoľanie e Poľana",
+        "I dintorni di Detva e Hriňová sono noti per le fattorie sparse, le croci lignee intagliate, la fujara e una forte tradizione folcloristica. Poľana è ciò che resta di un grande vulcano del Terziario e la sua area protetta fa parte della Rete mondiale delle riserve della biosfera UNESCO."
       ],
       [
-        "GUIDA REGIONALE",
-        null
+        "Gemer e Malohont",
+        "Il sud della Slovacchia centrale riunisce le aree storiche di Gemer e Malohont. L’altopiano di Muránska planina è noto per il paesaggio carsico, le foreste e le rovine del castello di Muráň; palazzi, castelli e chiese lungo la Via Gotica completano il patrimonio culturale."
       ],
       [
-        "Slovacchia",
-        null
+        "Novohrad, Poiplie e Hont",
+        "La fascia meridionale di confine è caratterizzata da colline vulcaniche, vigneti e tracce delle antiche difese contro le incursioni ottomane. Tra i luoghi da scoprire ci sono i castelli di Fiľakovo e Modrý Kameň, il Geoparco Novohrad–Nógrád e le sorgenti termali di Dudince."
       ]
-    ]
+    ],
+    "mapHeading": "Esplora la regione di Banská Bystrica sulla mappa",
+    "mapText": "La mappa di Europe Explorer offre una panoramica geografica dai Bassi Tatra fino al confine meridionale. I singoli luoghi e i relativi dettagli dipendono dalla copertura cartografica attuale.",
+    "placesHeading": "Città e luoghi da scoprire",
+    "placesIntro": "I collegamenti vengono mostrati soltanto per le guide dedicate già completate in Europe Explorer.",
+    "emptyPlaces": "Le guide dedicate alle città e alle località della regione di Banská Bystrica sono ancora in preparazione. I collegamenti saranno aggiunti al completamento di ogni pagina.",
+    "back": "Torna alla guida della Slovacchia",
+    "tag": "GUIDA REGIONALE",
+    "breadcrumbHome": "Slovacchia"
   },
   "nl": {
     "locale": "nl_SK",
@@ -272,36 +272,36 @@ const LANGS = {
     "cta": "Ontdek de regio op de kaart",
     "areasHeading": "Vijf landschappen van de regio Banská Bystrica",
     "areasIntro": "De bestuurlijke grenzen brengen verschillende herkenbare historische en natuurlijke gebieden samen. Elk gebied laat een andere kant van Midden-Slowakije zien, van mijnbouwerfgoed tot bergbossen en kastelen in het zuiden.",
-    "mapHeading": "Pohronie en de oude mijnsteden|De Hron-vallei verbindt Banská Bystrica, Zvolen, Kremnica en Banská Štiavnica. Zilver, goud en koper brachten deze steden grote rijkdom. De historische stad Banská Štiavnica en de technische monumenten in de omgeving staan sinds 1993 op de UNESCO-Werelderfgoedlijst.",
-    "mapText": "Horehronie en de Lage Tatra|De bovenloop van de Hron ontspringt onder Kráľova hoľa en stroomt langs bergdorpen richting Brezno en Banská Bystrica. De streek biedt wandelroutes, grotten, kuuroord Brusno en de Čiernohronská-bosspoorlijn bij Čierny Balog.",
-    "placesHeading": "Podpoľanie en Poľana|Het landschap rond Detva en Hriňová staat bekend om verspreide boerderijen, uitgesneden houten kruisen, de fujara en een sterke folkloristische traditie. Poľana is het overblijfsel van een grote tertiaire vulkaan; het beschermde landschap maakt deel uit van het UNESCO-wereldnetwerk van biosfeerreservaten.",
-    "placesIntro": "Gemer en Malohont|In het zuiden van Midden-Slowakije komen de historische gebieden Gemer en Malohont samen. Het plateau Muránska planina is bekend om zijn karstlandschap, diepe bossen en de ruïnes van kasteel Muráň; landhuizen, kastelen en kerken langs de Gotische Route vullen het culturele erfgoed aan.",
-    "emptyPlaces": "Novohrad, Poiplie en Hont|Het zuidelijke grensgebied wordt gekenmerkt door vulkanische heuvels, wijngaarden en sporen van oude verdedigingswerken tegen Ottomaanse invallen. Bezienswaardigheden zijn de kastelen Fiľakovo en Modrý Kameň, het Novohrad–Nógrád Geopark en de thermale bronnen van Dudince.",
-    "back": "Ontdek de regio Banská Bystrica op de kaart",
-    "tag": "De Europe Explorer-kaart geeft een geografisch overzicht van de Lage Tatra tot het zuidelijke grensgebied. De beschikbaarheid van afzonderlijke plaatsen en details hangt af van de actuele kaartdekking.",
-    "breadcrumbHome": "Steden en plaatsen om te ontdekken",
     "areas": [
       [
-        "Er verschijnen alleen links naar afzonderlijke reisgidsen die al in Europe Explorer zijn voltooid.",
-        null
+        "Pohronie en de oude mijnsteden",
+        "De Hron-vallei verbindt Banská Bystrica, Zvolen, Kremnica en Banská Štiavnica. Zilver, goud en koper brachten deze steden grote rijkdom. De historische stad Banská Štiavnica en de technische monumenten in de omgeving staan sinds 1993 op de UNESCO-Werelderfgoedlijst."
       ],
       [
-        "Afzonderlijke stads- en plaatsgidsen voor de regio Banská Bystrica worden nog voorbereid. Links worden toegevoegd zodra de pagina’s klaar zijn.",
-        null
+        "Horehronie en de Lage Tatra",
+        "De bovenloop van de Hron ontspringt onder Kráľova hoľa en stroomt langs bergdorpen richting Brezno en Banská Bystrica. De streek biedt wandelroutes, grotten, kuuroord Brusno en de Čiernohronská-bosspoorlijn bij Čierny Balog."
       ],
       [
-        "Terug naar de Slowakije-gids",
-        null
+        "Podpoľanie en Poľana",
+        "Het landschap rond Detva en Hriňová staat bekend om verspreide boerderijen, uitgesneden houten kruisen, de fujara en een sterke folkloristische traditie. Poľana is het overblijfsel van een grote tertiaire vulkaan; het beschermde landschap maakt deel uit van het UNESCO-wereldnetwerk van biosfeerreservaten."
       ],
       [
-        "REGIONALE GIDS",
-        null
+        "Gemer en Malohont",
+        "In het zuiden van Midden-Slowakije komen de historische gebieden Gemer en Malohont samen. Het plateau Muránska planina is bekend om zijn karstlandschap, diepe bossen en de ruïnes van kasteel Muráň; landhuizen, kastelen en kerken langs de Gotische Route vullen het culturele erfgoed aan."
       ],
       [
-        "Slowakije",
-        null
+        "Novohrad, Poiplie en Hont",
+        "Het zuidelijke grensgebied wordt gekenmerkt door vulkanische heuvels, wijngaarden en sporen van oude verdedigingswerken tegen Ottomaanse invallen. Bezienswaardigheden zijn de kastelen Fiľakovo en Modrý Kameň, het Novohrad–Nógrád Geopark en de thermale bronnen van Dudince."
       ]
-    ]
+    ],
+    "mapHeading": "Ontdek de regio Banská Bystrica op de kaart",
+    "mapText": "De Europe Explorer-kaart geeft een geografisch overzicht van de Lage Tatra tot het zuidelijke grensgebied. De beschikbaarheid van afzonderlijke plaatsen en details hangt af van de actuele kaartdekking.",
+    "placesHeading": "Steden en plaatsen om te ontdekken",
+    "placesIntro": "Er verschijnen alleen links naar afzonderlijke reisgidsen die al in Europe Explorer zijn voltooid.",
+    "emptyPlaces": "Afzonderlijke stads- en plaatsgidsen voor de regio Banská Bystrica worden nog voorbereid. Links worden toegevoegd zodra de pagina’s klaar zijn.",
+    "back": "Terug naar de Slowakije-gids",
+    "tag": "REGIONALE GIDS",
+    "breadcrumbHome": "Slowakije"
   }
 }
 
