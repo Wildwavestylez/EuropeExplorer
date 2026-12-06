@@ -14,7 +14,7 @@ const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url
 
 // Separate city routes share a renderer but must keep independent geography, stories, photo credits and map anchors.
 const pages = [
-  { name: "Prievidza", id: "sk-prievidza", slug: "/places/slovakia/prievidza", get: prievidzaGet, lat: "48.772653", lon: "18.621214", mapLat: "48.7729", mapLon: "18.6213", photo: "Piaristick", author: "Monachus prividziensis" },
+  { name: "Prievidza", id: "sk-prievidza", slug: "/places/slovakia/prievidza", get: prievidzaGet, lat: "48.772653", lon: "18.621214", mapLat: "48.7729", mapLon: "18.6213", photo: "Holy_Trinity_church_in_Prievidza_03", author: "Doronenko" },
   { name: "Bojnice", id: "sk-bojnice", slug: "/places/slovakia/bojnice", get: bojniceGet, lat: "48.781129", lon: "18.577720", mapLat: "48.7805", mapLon: "18.5776", photo: "Bojnice_Castle_Slovakia", author: "Studiowacho" }
 ];
 const REGION_LABELS = {
