@@ -46,7 +46,7 @@ const LANGS = {
     "mapText": "Mapa Europe Exploreru nabízí geografický přehled kraje od Nízkých Tater po jižní pohraničí. Jednotlivá místa a jejich podrobnosti se zobrazují podle aktuálního mapového pokrytí.",
     "placesHeading": "Města a místa k objevování",
     "placesIntro": "Odkazy se zobrazí pouze u samostatných průvodců, které už jsou v Europe Exploreru skutečně dokončené.",
-    "emptyPlaces": "Samostatné městské a místní průvodce pro Banskobystrický kraj zatím připravujeme. Odkazy přidáme až po dokončení jednotlivých stránek.",
+    "emptyPlaces": "Další samostatné městské a místní průvodce pro Banskobystrický kraj doplníme po dokončení jejich stránek.",
     "back": "Zpět na průvodce Slovenskem",
     "tag": "REGIONÁLNÍ PRŮVODCE",
     "breadcrumbHome": "Slovensko"
@@ -88,7 +88,7 @@ const LANGS = {
     "mapText": "Die Europe-Explorer-Karte bietet einen geografischen Überblick von den Niederen Tatra bis zum südlichen Grenzgebiet. Einzelne Orte und Details sind abhängig von der aktuellen Kartenabdeckung.",
     "placesHeading": "Städte und Orte zum Entdecken",
     "placesIntro": "Links erscheinen ausschließlich für eigenständige Reiseführer, die bei Europe Explorer bereits fertiggestellt sind.",
-    "emptyPlaces": "Eigenständige Stadt- und Ortsführer für die Region Banská Bystrica sind noch in Vorbereitung. Links ergänzen wir nach Fertigstellung der einzelnen Seiten.",
+    "emptyPlaces": "Weitere eigenständige Stadt- und Ortsführer für die Region Banská Bystrica ergänzen wir nach Fertigstellung ihrer Seiten.",
     "back": "Zurück zum Slowakei-Reiseführer",
     "tag": "REGIONALER REISEFÜHRER",
     "breadcrumbHome": "Slowakei"
@@ -130,7 +130,7 @@ const LANGS = {
     "mapText": "The Europe Explorer map provides a geographic overview from the Low Tatras to the southern borderlands. Individual places and details depend on current map coverage.",
     "placesHeading": "Towns and places to discover",
     "placesIntro": "Links appear only for dedicated guides that have already been completed in Europe Explorer.",
-    "emptyPlaces": "Dedicated town and local guides for the Banská Bystrica Region are still being prepared. Links will be added when each page is complete.",
+    "emptyPlaces": "Additional dedicated town and local guides for the Banská Bystrica Region will be added as their pages are completed.",
     "back": "Back to the Slovakia guide",
     "tag": "REGIONAL GUIDE",
     "breadcrumbHome": "Slovakia"
@@ -172,7 +172,7 @@ const LANGS = {
     "mapText": "El mapa de Europe Explorer ofrece una visión geográfica desde los Bajos Tatras hasta la frontera sur. Los lugares y sus detalles dependen de la cobertura cartográfica actual.",
     "placesHeading": "Ciudades y lugares por descubrir",
     "placesIntro": "Los enlaces aparecen únicamente para guías propias que ya están terminadas en Europe Explorer.",
-    "emptyPlaces": "Las guías independientes de ciudades y localidades de la región de Banská Bystrica todavía están en preparación. Añadiremos enlaces cuando cada página esté terminada.",
+    "emptyPlaces": "Añadiremos más guías independientes de ciudades y localidades de la región de Banská Bystrica cuando estén terminadas.",
     "back": "Volver a la guía de Eslovaquia",
     "tag": "GUÍA REGIONAL",
     "breadcrumbHome": "Eslovaquia"
@@ -214,7 +214,7 @@ const LANGS = {
     "mapText": "La carte Europe Explorer donne une vue géographique des Basses Tatras jusqu’à la frontière méridionale. Les lieux et leurs détails dépendent de la couverture cartographique actuelle.",
     "placesHeading": "Villes et lieux à découvrir",
     "placesIntro": "Les liens apparaissent uniquement pour les guides dédiés déjà terminés dans Europe Explorer.",
-    "emptyPlaces": "Les guides consacrés aux villes et localités de la région de Banská Bystrica sont encore en préparation. Les liens seront ajoutés lorsque chaque page sera terminée.",
+    "emptyPlaces": "D’autres guides consacrés aux villes et localités de la région de Banská Bystrica seront ajoutés au fur et à mesure de leur réalisation.",
     "back": "Retour au guide de la Slovaquie",
     "tag": "GUIDE RÉGIONAL",
     "breadcrumbHome": "Slovaquie"
@@ -256,7 +256,7 @@ const LANGS = {
     "mapText": "La mappa di Europe Explorer offre una panoramica geografica dai Bassi Tatra fino al confine meridionale. I singoli luoghi e i relativi dettagli dipendono dalla copertura cartografica attuale.",
     "placesHeading": "Città e luoghi da scoprire",
     "placesIntro": "I collegamenti vengono mostrati soltanto per le guide dedicate già completate in Europe Explorer.",
-    "emptyPlaces": "Le guide dedicate alle città e alle località della regione di Banská Bystrica sono ancora in preparazione. I collegamenti saranno aggiunti al completamento di ogni pagina.",
+    "emptyPlaces": "Altre guide dedicate alle città e alle località della regione di Banská Bystrica saranno aggiunte man mano che verranno completate.",
     "back": "Torna alla guida della Slovacchia",
     "tag": "GUIDA REGIONALE",
     "breadcrumbHome": "Slovacchia"
@@ -298,7 +298,7 @@ const LANGS = {
     "mapText": "De Europe Explorer-kaart geeft een geografisch overzicht van de Lage Tatra tot het zuidelijke grensgebied. De beschikbaarheid van afzonderlijke plaatsen en details hangt af van de actuele kaartdekking.",
     "placesHeading": "Steden en plaatsen om te ontdekken",
     "placesIntro": "Er verschijnen alleen links naar afzonderlijke reisgidsen die al in Europe Explorer zijn voltooid.",
-    "emptyPlaces": "Afzonderlijke stads- en plaatsgidsen voor de regio Banská Bystrica worden nog voorbereid. Links worden toegevoegd zodra de pagina’s klaar zijn.",
+    "emptyPlaces": "Meer afzonderlijke stads- en plaatsgidsen voor de regio Banská Bystrica worden toegevoegd zodra de pagina’s klaar zijn.",
     "back": "Terug naar de Slowakije-gids",
     "tag": "REGIONALE GIDS",
     "breadcrumbHome": "Slowakije"
