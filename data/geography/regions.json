@@ -1,5 +1,5 @@
 {
-  "registry_version": 97,
+  "registry_version": 98,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -1247,6 +1247,64 @@
       "indexing_status": "unknown",
       "route": "/places/slovakia/kosice-region",
       "source_file": "functions/[lang]/places/slovakia/kosice-region.js"
+    },
+    {
+      "id": "at-steiermark",
+      "name": "Steiermark",
+      "country_codes": [
+        "AT"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "at-graz"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Štýrsko",
+        "de": "Steiermark",
+        "en": "Styria",
+        "es": "Estiria",
+        "fr": "Styrie",
+        "it": "Stiria",
+        "nl": "Stiermarken"
+      },
+      "aliases": [
+        "Steiermark",
+        "Styria",
+        "Štýrsko",
+        "Estiria",
+        "Styrie",
+        "Stiria",
+        "Stiermarken"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "AT"
+        ],
+        "bbox": [
+          13.55,
+          46.6,
+          16.2,
+          47.85
+        ]
+      },
+      "editorial_notes": "Administrativní spolková země na jihovýchodě Rakouska, jedna z devíti rakouských spolkových zemí. Hlavním městem je Graz; zahrnuje 13 okresů. Krajinné celky zahrnují severní Alpy s Dachsteinem, Gesäuse a Hochschwabem, údolí řek Mur a Mürz, Ennstal a Ausseerland, Grazer Becken, jihovýchodní Vulkanland a jižní vinařské oblasti při hranici se Slovinskem. Samostatná destination stránka je zatím dostupná pro Graz; další města a cíle se připojí po dokončení vlastních průvodců.",
+      "created_from": "austria_regional_hub",
+      "route": "/places/austria/steiermark",
+      "source_file": "functions/[lang]/places/austria/steiermark.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
     }
   ]
 }
