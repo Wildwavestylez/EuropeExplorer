@@ -208,3 +208,10 @@ This is a content-rich hierarchy, not a collection of empty directory pages. Eve
 Breadcrumbs must be ordinary server-rendered HTML anchors, localized consistently, accessible, and aligned with canonical URLs and hreflang. Add matching Schema.org `BreadcrumbList` data where appropriate. Never link to an unimplemented or unverified placeholder route. Editorial pages should also connect visitors to the interactive map through the existing validated map deep-link mechanism; breadcrumb links and map-discovery links serve different purposes.
 
 The detailed editorial, accessibility, structured-data, and validation requirements are defined in `docs/CITY_LANDING_CONTENT_STANDARD.md`, section 3.4–3.5.
+
+
+## Global discovery and local city clusters
+
+The registry supports a planned separation between the Europe-wide nearest-eight network and local visitor-area clusters within major cities. The city hub remains global; explicitly assigned local-cluster members are excluded from the global graph as both sources and candidates. Local navigation is rendered separately from the precomputed global relation shards.
+
+The complete architecture, registry contract, generation requirements, first Rome application, and acceptance tests are documented in [Destination discovery scopes](../../docs/DESTINATION_DISCOVERY_SCOPES.md). This is an implementation specification; do not treat the feature as active until the schema, registry, generators, runtime renderer, middleware, generated artifacts, and tests have all been migrated together.
