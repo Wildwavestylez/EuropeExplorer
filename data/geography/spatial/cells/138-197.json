@@ -155,6 +155,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "sk-piestany",
+      "name": "Piešťany",
+      "route": "/places/slovakia/piestany",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.5893,
+        "lon": 17.8351
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Piešťany",
+        "de": "Piestany",
+        "en": "Piešťany",
+        "es": "Piešťany",
+        "fr": "Piešťany",
+        "it": "Piešťany",
+        "nl": "Piešťany"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-senec",
       "name": "Senec",
       "route": "/places/slovakia/senec",
