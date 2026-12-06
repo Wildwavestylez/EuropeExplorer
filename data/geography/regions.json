@@ -1,5 +1,5 @@
 {
-  "registry_version": 88,
+  "registry_version": 89,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -878,7 +878,8 @@
       "destination_ids": [
         "sk-trnava",
         "sk-senica",
-        "sk-skalica"
+        "sk-skalica",
+        "sk-piestany"
       ],
       "child_region_ids": [],
       "supported_languages": [
@@ -914,7 +915,7 @@
           48.8
         ]
       },
-      "editorial_notes": "Administrativní kraj na západě Slovenska se sedmi okresy: Dunajská Streda, Galanta, Hlohovec, Piešťany, Senica, Skalica a Trnava. Kraj propojuje historickou Trnavu, lázeňské Piešťany, Malé Karpaty a jeskyni Driny, Záhoří, Skalici, Podunajskou nížinu a Žitný ostrov. Regionální landing page je implementována v sedmi jazycích; dokončené městské destinace jsou Trnava, Senica a Skalica. Další města se budou do destination_ids doplňovat po dokončení jejich landing pages.",
+      "editorial_notes": "Administrativní kraj na západě Slovenska se sedmi okresy: Dunajská Streda, Galanta, Hlohovec, Piešťany, Senica, Skalica a Trnava. Kraj propojuje historickou Trnavu, lázeňské Piešťany, Malé Karpaty a jeskyni Driny, Záhoří, Skalici, Podunajskou nížinu a Žitný ostrov. Regionální landing page je implementována v sedmi jazycích; dokončené městské destinace jsou Trnava, Senica, Skalica a Piešťany. Další města se budou do destination_ids doplňovat po dokončení jejich landing pages.",
       "created_from": "slovakia_regional_hub",
       "route": "/places/slovakia/trnava-region",
       "source_file": "functions/[lang]/places/slovakia/trnava-region.js",
