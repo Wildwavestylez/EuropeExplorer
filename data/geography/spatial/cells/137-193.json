@@ -1,0 +1,42 @@
+{
+  "cell_id": "137-193",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 13,
+    "maxLon": 14
+  },
+  "destinations": [
+    {
+      "id": "at-salzburg",
+      "name": "Salzburg",
+      "route": "/places/austria/salzburg",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.7984,
+        "lon": 13.0467
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Salcburk",
+        "de": "Salzburg",
+        "en": "Salzburg",
+        "es": "Salzburgo",
+        "fr": "Salzbourg",
+        "it": "Salisburgo",
+        "nl": "Salzburg"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

@@ -4,6 +4,7 @@ const loaders = {
   "at-belvedere": () => import("../../data/geography/relations/at-belvedere.json", { assert: { type: "json" } }),
   "at-graz": () => import("../../data/geography/relations/at-graz.json", { assert: { type: "json" } }),
   "at-hofburg": () => import("../../data/geography/relations/at-hofburg.json", { assert: { type: "json" } }),
+  "at-salzburg": () => import("../../data/geography/relations/at-salzburg.json", { assert: { type: "json" } }),
   "at-schoenbrunn": () => import("../../data/geography/relations/at-schoenbrunn.json", { assert: { type: "json" } }),
   "at-stephansdom": () => import("../../data/geography/relations/at-stephansdom.json", { assert: { type: "json" } }),
   "at-vienna": () => import("../../data/geography/relations/at-vienna.json", { assert: { type: "json" } }),

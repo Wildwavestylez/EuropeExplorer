@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-salzburg",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-lipensko",
+        "name": "Lipensko",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 152
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 159
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 168
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 173
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 174
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 178
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-Gebiet",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatitz",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 152
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 159
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 168
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 173
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 174
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klattau",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 178
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno Region",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 152
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 159
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 168
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 173
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 174
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 178
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-lipensko",
+        "name": "Región de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 152
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 159
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 168
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 173
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 174
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 178
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-lipensko",
+        "name": "Région de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 152
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 159
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 168
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 173
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 174
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 178
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-lipensko",
+        "name": "Regione di Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 152
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 159
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 168
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 173
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 174
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 178
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-regio",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 131
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 147
+      },
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 152
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 159
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 168
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 173
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 174
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 178
+      }
+    ]
+  }
+}
