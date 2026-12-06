@@ -1,5 +1,5 @@
 {
-  "registry_version": 126,
+  "registry_version": 127,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -6088,6 +6088,49 @@
       ],
       "editorial_notes": "Historické město na severu Záhoří při hranici s Moravou. Název Zakolcha se objevuje v listině z roku 1217, která však popisuje území, nikoli jednoznačně město. Král Ludvík I. udělil Skalici 6. října 1372 výsady svobodného královského města včetně práva opevnění a pořádání trhů. Dominantou je románská rotunda sv. Jiří, jedna z nejstarších dochovaných staveb na Slovensku, obvykle datovaná na přelom 12. a 13. století; její spodní část sloužila jako kaple a horní měla obrannou funkci. Město proslulo soukenictvím, vinohradnictvím, červeným vínem a Skalickým trdelníkem spojeným s františkánským klášterem. V listopadu 1918 zde několik dní sídlila Dočasná vláda pro Slovensko.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-piestany",
+      "name": "Piešťany",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/piestany",
+      "source_file": "functions/[lang]/places/slovakia/piestany.js",
+      "coordinates": {
+        "lat": 48.5893,
+        "lon": 17.8351
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Piešťany",
+        "de": "Piestany",
+        "en": "Piešťany",
+        "es": "Piešťany",
+        "fr": "Piešťany",
+        "it": "Piešťany",
+        "nl": "Piešťany"
+      },
+      "aliases": [
+        "Pistyan",
+        "Pistian",
+        "Pescan"
+      ],
+      "editorial_notes": "Významné lázeňské město na řece Váh, poprvé písemně doložené roku 1113 jako Pescan. Lázeňská osada Teplice vznikla v 16. století; rod Erdődyů rozvíjel lázně na ostrově v 18. století a Napoleonské lázně fungují dodnes. Mezinárodní rozmach je spojen s rodinou Winterů po roce 1889. Symbolem města je Barlolámač, jehož motiv navrhl Arthur Heyer roku 1894 a bronzovou sochu vytvořil Robert Kühmayer. Kolonádový most od Emila Belluše spojuje lázeňský ostrov s historickým centrem; po zničení na konci druhé světové války byl obnoven.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
