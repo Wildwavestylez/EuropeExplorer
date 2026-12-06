@@ -1,6 +1,6 @@
 export const COUNTRY_GUIDES = {
   slovakia: {
-    code: 'SK', slug: '/places/slovakia', schemaName: 'Slovakia', alternateNames: ['Slovak Republic', 'Slovensko'], center: { lat: 48.7, lon: 19.5, zoom: 7 },
+    code: 'SK', slug: '/places/slovakia', schemaName: 'Slovakia', alternateNames: ['Slovak Republic', 'Slovensko'], center: { lat: 48.7, lon: 19.5, zoom: 7 }, regionLayout: 'paired',
     regions: [
       {
         "route": "/places/slovakia/bratislava-region",
