@@ -5,11 +5,11 @@ const SITE = "https://europe-explorer.org";
 const SLUG = "/places/slovakia/povazska-bystrica";
 const CENTER = { lat: "49.116944", lon: "18.448333", zoom: "16" };
 const PHOTO = {
-  src: "https://commons.wikimedia.org/wiki/Special:FilePath/Pova%C5%BEsk%C3%A1_Bystrica_2023_Panorama.jpg?width=1280",
-  filePage: "https://commons.wikimedia.org/wiki/File:Pova%C5%BEsk%C3%A1_Bystrica_2023_Panorama.jpg",
-  author: "Jakub CA",
-  license: "CC BY-SA 4.0",
-  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
+  src: "https://commons.wikimedia.org/wiki/Special:FilePath/Church_of_Visitation_of_Virgin_Mary%2C_Pova%C5%BEsk%C3%A1_Bystrica%2C_Slovakia.jpg?width=1280",
+  filePage: "https://commons.wikimedia.org/wiki/File:Church_of_Visitation_of_Virgin_Mary,_Pova%C5%BEsk%C3%A1_Bystrica,_Slovakia.jpg",
+  author: "Dado Baca",
+  license: "CC BY-SA 2.0",
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
 };
 const SUPPORTED = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const COUNTRY = {
@@ -35,7 +35,7 @@ const LANGS = {
     "story": "Povážská Bystrica vyrostla v údolí Váhu na trase dávných obchodních cest. První písemná zmínka o městě pochází z roku 1330, Bystrický hrad je doložen už roku 1316. Na skalním ostrohu střežil průchod údolím a jeho osudy úzce souvisely s rodem Podmanických. Ján Podmanický nechal postavit gotický kostel Navštívení Panny Marie. Hrad po požáru roku 1543 obnovili, císařské vojsko jej však roku 1698 zničilo a postupně zpustl. Pod ním vznikala pohodlnější šlechtická sídla. Zásadní proměnu přinesl rok 1929 a výstavba strojírenského závodu Zbrojovka. Z někdejšího zemědělsko-řemeslného města se stalo průmyslové centrum, jehož moderní tvář dodnes kontrastuje s hradem nad údolím. Nedaleká Manínska tiesňava otevírá cestu do vápencové krajiny Súľovských vrchů.",
     "factLabel": "Věděli jste?",
     "fact": "Kostel Navštívení Panny Marie uchovává renesanční epitaf Rafaela Podmanického a vitráže podle návrhů Vincenta Hložníka.",
-    "imageAlt": "Panorama Považské Bystrice s městem a údolím Váhu",
+    "imageAlt": "Kostel Navštívení Panny Marie v Považské Bystrici",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -50,7 +50,7 @@ const LANGS = {
     "story": "Považská Bystrica entstand im Waagtal an einer alten Handelsroute. Die erste schriftliche Erwähnung stammt aus dem Jahr 1330, die Burg Bystrica ist bereits 1316 belegt. Auf einem Felsvorsprung bewachte sie den Weg durch das Tal. Ján Podmanický ließ die gotische Kirche Mariä Heimsuchung errichten. Nach einem Brand 1543 wurde die Burg wieder aufgebaut, doch 1698 zerstörten kaiserliche Truppen sie; danach verfiel sie. Einen tiefgreifenden Wandel brachte 1929 der Bau des Maschinenwerks Zbrojovka. Aus einer von Landwirtschaft und Handwerk geprägten Stadt entwickelte sich ein Industriezentrum, dessen modernes Gesicht bis heute einen Kontrast zur Burg über dem Tal bildet. Die nahe Manínska-Schlucht führt in die eindrucksvolle Kalksteinlandschaft der Súľov-Berge.",
     "factLabel": "Schon gewusst?",
     "fact": "Die Kirche Mariä Heimsuchung bewahrt ein Renaissance-Epitaph von Rafael Podmanický sowie Glasfenster nach Entwürfen von Vincent Hložník.",
-    "imageAlt": "Panorama von Považská Bystrica mit Stadt und Waagtal",
+    "imageAlt": "Die Kirche Mariä Heimsuchung in Považská Bystrica",
     "back": "Zurück zu Europe Explorer"
   },
   "en": {
@@ -65,7 +65,7 @@ const LANGS = {
     "story": "Považská Bystrica grew in the Váh valley along an old trade route. The town’s first written record dates to 1330, while Bystrica Castle is documented as early as 1316. Set on a rocky spur, it watched over the valley passage and became closely linked with the Podmanický family. Ján Podmanický commissioned the Gothic Church of the Visitation of the Virgin Mary. Rebuilt after a fire in 1543, the castle was destroyed by imperial troops in 1698 and gradually fell into ruin. A new era began in 1929 with the construction of the Zbrojovka engineering works. Once shaped mainly by farming and crafts, the town became an industrial centre whose modern character still contrasts with the castle above the valley. Nearby Manínska Gorge opens into the limestone scenery of the Súľov Mountains.",
     "factLabel": "Did you know?",
     "fact": "The Church of the Visitation preserves a Renaissance epitaph to Rafael Podmanický and stained-glass windows based on designs by Vincent Hložník.",
-    "imageAlt": "Panorama of Považská Bystrica and the Váh valley",
+    "imageAlt": "Church of the Visitation of the Virgin Mary in Považská Bystrica",
     "back": "Back to Europe Explorer"
   },
   "es": {
@@ -80,7 +80,7 @@ const LANGS = {
     "story": "Považská Bystrica creció en el valle del Váh, junto a una antigua ruta comercial. La primera mención escrita data de 1330 y el castillo de Bystrica ya aparece documentado en 1316. Situado sobre un espolón rocoso, vigilaba el paso del valle y quedó ligado a la familia Podmanický. Ján Podmanický mandó construir la iglesia gótica de la Visitación de la Virgen María. Reconstruido tras un incendio en 1543, el castillo fue destruido por tropas imperiales en 1698 y acabó en ruinas. En 1929 comenzó una nueva etapa con la fábrica Zbrojovka. La antigua ciudad agrícola y artesanal se transformó en un centro industrial cuyo rostro moderno contrasta todavía con el castillo sobre el valle. Cerca, el desfiladero de Manínska abre el camino al paisaje calizo de los montes Súľov.",
     "factLabel": "¿Sabías que…?",
     "fact": "La iglesia de la Visitación conserva un epitafio renacentista de Rafael Podmanický y vidrieras basadas en diseños de Vincent Hložník.",
-    "imageAlt": "Panorama de Považská Bystrica y el valle del Váh",
+    "imageAlt": "Iglesia de la Visitación de la Virgen María en Považská Bystrica",
     "back": "Volver a Europe Explorer"
   },
   "fr": {
@@ -95,7 +95,7 @@ const LANGS = {
     "story": "Považská Bystrica s’est développée dans la vallée du Váh, sur une ancienne route commerciale. La première mention écrite date de 1330 et le château de Bystrica est attesté dès 1316. Établi sur un éperon rocheux, il surveillait le passage de la vallée et son histoire fut liée à la famille Podmanický. Ján Podmanický fit construire l’église gothique de la Visitation de la Vierge Marie. Reconstruit après un incendie en 1543, le château fut détruit par les troupes impériales en 1698 avant de tomber en ruine. Une nouvelle époque commença en 1929 avec l’usine mécanique Zbrojovka. La ville agricole et artisanale devint un centre industriel, dont le visage moderne contraste toujours avec le château dominant la vallée. La gorge voisine de Manínska ouvre sur les paysages calcaires des monts Súľov.",
     "factLabel": "Le saviez-vous ?",
     "fact": "L’église de la Visitation conserve une épitaphe Renaissance de Rafael Podmanický et des vitraux réalisés d’après des dessins de Vincent Hložník.",
-    "imageAlt": "Panorama de Považská Bystrica et de la vallée du Váh",
+    "imageAlt": "Église de la Visitation de la Vierge Marie à Považská Bystrica",
     "back": "Retour à Europe Explorer"
   },
   "it": {
@@ -110,7 +110,7 @@ const LANGS = {
     "story": "Považská Bystrica si è sviluppata nella valle del Váh, lungo un’antica via commerciale. La prima menzione scritta risale al 1330, mentre il castello di Bystrica è documentato già nel 1316. Situato su uno sperone roccioso, controllava il passaggio della valle e la sua storia fu legata alla famiglia Podmanický. Ján Podmanický fece costruire la chiesa gotica della Visitazione della Vergine Maria. Ricostruito dopo un incendio nel 1543, il castello fu distrutto dalle truppe imperiali nel 1698 e cadde in rovina. Una nuova fase iniziò nel 1929 con lo stabilimento meccanico Zbrojovka. Da centro agricolo e artigianale, la città divenne un polo industriale, il cui volto moderno contrasta ancora con il castello che domina la valle. La gola di Manínska conduce ai paesaggi calcarei dei monti Súľov.",
     "factLabel": "Lo sapevi?",
     "fact": "La chiesa della Visitazione conserva l’epitaffio rinascimentale di Rafael Podmanický e vetrate realizzate su disegni di Vincent Hložník.",
-    "imageAlt": "Panorama di Považská Bystrica e della valle del Váh",
+    "imageAlt": "Chiesa della Visitazione della Vergine Maria a Považská Bystrica",
     "back": "Torna a Europe Explorer"
   },
   "nl": {
@@ -125,7 +125,7 @@ const LANGS = {
     "story": "Považská Bystrica groeide in het Váh-dal langs een oude handelsroute. De eerste schriftelijke vermelding dateert uit 1330; de burcht van Bystrica wordt al in 1316 genoemd. Op een rotsrichel bewaakte ze de doorgang door het dal en raakte ze verbonden met de familie Podmanický. Ján Podmanický liet de gotische Visitatiekerk bouwen. Na een brand in 1543 werd de burcht herbouwd, maar keizerlijke troepen verwoestten haar in 1698; daarna raakte ze in verval. In 1929 begon een nieuw tijdperk met de bouw van machinefabriek Zbrojovka. De vroegere landbouw- en ambachtsplaats groeide uit tot een industrieel centrum, waarvan het moderne karakter nog altijd contrasteert met de burcht boven het dal. De nabijgelegen Manínska-kloof voert naar het kalksteenlandschap van het Súľov-gebergte.",
     "factLabel": "Wist je dat?",
     "fact": "De Visitatiekerk bewaart een renaissance-epitaaf voor Rafael Podmanický en glas-in-loodramen naar ontwerpen van Vincent Hložník.",
-    "imageAlt": "Panorama van Považská Bystrica en het Váh-dal",
+    "imageAlt": "Visitatiekerk van de Maagd Maria in Považská Bystrica",
     "back": "Terug naar Europe Explorer"
   }
 };
