@@ -3,6 +3,7 @@ export const COUNTRY_GUIDES = {
     code: 'SK', slug: '/places/slovakia', schemaName: 'Slovakia', alternateNames: ['Slovak Republic', 'Slovensko'], center: { lat: 48.7, lon: 19.5, zoom: 7 },
     regions: [
       {
+        "route": "/places/slovakia/bratislava-region",
         "names": {
           "cs": "Bratislavský kraj",
           "de": "Bratislavaer Landschaftsverband",
