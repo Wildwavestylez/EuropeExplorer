@@ -1,123 +1,79 @@
-const SITE='https://europe-explorer.org'
-const SLUG='/places/slovakia/banska-bystrica'
-const CENTER={lat:'48.7360',lon:'19.1454',zoom:'17'}
-const NAME="Banská Bystrica"
-const ALT="Neusohl"
-const LANGS={
-  "cs": {
-    "locale": "cs_SK",
-    "title": "Banská Bystrica – město mědi a povstalecké historie | Europe Explorer",
-    "description": "Poznejte Banskou Bystrici, historické hornické město s náměstím SNP, Hodinovou věží a příběhem Slovenského národního povstání.",
-    "eyebrow": "Banská Bystrica · Slovensko",
-    "kicker": "Město mědi a povstalecké historie",
-    "hook": "Banská Bystrica vyrostla díky těžbě mědi. Její historické srdce tvoří náměstí SNP s Hodinovou věží a měšťanskými domy; město je také úzce spjato se Slovenským národním povstáním.",
-    "support": "Prozkoumejte historické centrum a příběhy, které formovaly střední Slovensko.",
-    "cta": "Prozkoumat město",
-    "back": "Zpět na Europe Explorer",
-    "tag": "MAPA OBJEVŮ",
-    "tagline": "Místa, příběhy a nečekané objevy"
-  },
-  "de": {
-    "locale": "de_SK",
-    "title": "Banská Bystrica – Kupferstadt mit bewegter Geschichte | Europe Explorer",
-    "description": "Entdecke Banská Bystrica, die historische Bergbaustadt mit SNP-Platz, Uhrturm und der Geschichte des Slowakischen Nationalaufstands.",
-    "eyebrow": "Banská Bystrica · Slowakei",
-    "kicker": "Kupferstadt mit bewegter Geschichte",
-    "hook": "Banská Bystrica wuchs durch den Kupferbergbau. Das historische Herz bildet der SNP-Platz mit Uhrturm und Bürgerhäusern; die Stadt ist eng mit dem Slowakischen Nationalaufstand verbunden.",
-    "support": "Entdecke die Altstadt und die Geschichten, die die Mittelslowakei geprägt haben.",
-    "cta": "Stadt erkunden",
-    "back": "Zurück zu Europe Explorer",
-    "tag": "ENTDECKUNGSKARTE",
-    "tagline": "Orte, Geschichten und unerwartete Entdeckungen"
-  },
-  "en": {
-    "locale": "en_US",
-    "title": "Banská Bystrica – a copper town shaped by history | Europe Explorer",
-    "description": "Discover Banská Bystrica, a historic mining town with SNP Square, the Clock Tower and the story of the Slovak National Uprising.",
-    "eyebrow": "Banská Bystrica · Slovakia",
-    "kicker": "A copper town shaped by history",
-    "hook": "Banská Bystrica grew wealthy through copper mining. Its historic heart is SNP Square, lined with burgher houses and watched over by the Clock Tower. The city is closely linked to the Slovak National Uprising.",
-    "support": "Explore the historic centre and the stories that shaped central Slovakia.",
-    "cta": "Explore the city",
-    "back": "Back to Europe Explorer",
-    "tag": "DISCOVERY MAP",
-    "tagline": "Places, stories and unexpected discoveries"
-  },
-  "es": {
-    "locale": "es_ES",
-    "title": "Banská Bystrica – ciudad del cobre y de una historia decisiva | Europe Explorer",
-    "description": "Descubre Banská Bystrica, ciudad minera histórica con la plaza SNP, la Torre del Reloj y la historia del Levantamiento Nacional Eslovaco.",
-    "eyebrow": "Banská Bystrica · Eslovaquia",
-    "kicker": "Ciudad del cobre y de una historia decisiva",
-    "hook": "Banská Bystrica prosperó gracias a la minería del cobre. Su corazón histórico es la plaza SNP, con casas burguesas y la Torre del Reloj. La ciudad está estrechamente vinculada al Levantamiento Nacional Eslovaco.",
-    "support": "Explora el centro histórico y las historias que marcaron Eslovaquia central.",
-    "cta": "Explorar la ciudad",
-    "back": "Volver a Europe Explorer",
-    "tag": "MAPA DE DESCUBRIMIENTOS",
-    "tagline": "Lugares, historias y descubrimientos inesperados"
-  },
-  "fr": {
-    "locale": "fr_FR",
-    "title": "Banská Bystrica – ville du cuivre et de mémoire | Europe Explorer",
-    "description": "Découvrez Banská Bystrica, ville minière historique avec la place SNP, la tour de l’Horloge et l’histoire du soulèvement national slovaque.",
-    "eyebrow": "Banská Bystrica · Slovaquie",
-    "kicker": "Ville du cuivre et de mémoire",
-    "hook": "Banská Bystrica s’est développée grâce à l’extraction du cuivre. Son cœur historique est la place SNP, bordée de maisons bourgeoises et dominée par la tour de l’Horloge. La ville est liée au soulèvement national slovaque.",
-    "support": "Explorez le centre historique et les récits qui ont façonné la Slovaquie centrale.",
-    "cta": "Explorer la ville",
-    "back": "Retour à Europe Explorer",
-    "tag": "CARTE DES DÉCOUVERTES",
-    "tagline": "Lieux, histoires et découvertes inattendues"
-  },
-  "it": {
-    "locale": "it_IT",
-    "title": "Banská Bystrica – città del rame e della memoria | Europe Explorer",
-    "description": "Scopri Banská Bystrica, storica città mineraria con piazza SNP, Torre dell’Orologio e la storia della Rivolta nazionale slovacca.",
-    "eyebrow": "Banská Bystrica · Slovacchia",
-    "kicker": "Città del rame e della memoria",
-    "hook": "Banská Bystrica prosperò grazie all’estrazione del rame. Il suo cuore storico è la piazza SNP, circondata da case borghesi e dominata dalla Torre dell’Orologio. La città è legata alla Rivolta nazionale slovacca.",
-    "support": "Esplora il centro storico e le storie che hanno plasmato la Slovacchia centrale.",
-    "cta": "Esplora la città",
-    "back": "Torna a Europe Explorer",
-    "tag": "MAPPA DELLE SCOPERTE",
-    "tagline": "Luoghi, storie e scoperte inaspettate"
-  },
-  "nl": {
-    "locale": "nl_NL",
-    "title": "Banská Bystrica – kopermijnstad met een bewogen verleden | Europe Explorer",
-    "description": "Ontdek Banská Bystrica, een historische mijnstad met het SNP-plein, de Klokkentoren en het verhaal van de Slowaakse Nationale Opstand.",
-    "eyebrow": "Banská Bystrica · Slowakije",
-    "kicker": "Kopermijnstad met een bewogen verleden",
-    "hook": "Banská Bystrica groeide dankzij de kopermijnbouw. Het historische hart is het SNP-plein met burgerhuizen en de markante Klokkentoren. De stad is nauw verbonden met de Slowaakse Nationale Opstand.",
-    "support": "Verken het historische centrum en de verhalen die Midden-Slowakije hebben gevormd.",
-    "cta": "Verken de stad",
-    "back": "Terug naar Europe Explorer",
-    "tag": "ONTDEKKINGSKAART",
-    "tagline": "Plekken, verhalen en onverwachte ontdekkingen"
-  }
+import regionRegistry from "../../../../data/geography/regions.json" assert { type: "json" };
+import { destinationDiscoveryHtml } from "../../../_lib/destination-discovery.js";
+
+const SITE = "https://europe-explorer.org";
+const SLUG = "/places/slovakia/banska-bystrica";
+const CENTER = { lat: "48.7354", lon: "19.1455", zoom: "16" };
+const PHOTO = {
+  src: "https://upload.wikimedia.org/wikipedia/commons/8/80/Banska_Bystrica_-_SNP_Square%2C_Clock_Tower.jpg",
+  filePage: "https://commons.wikimedia.org/wiki/File:Banska_Bystrica_-_SNP_Square,_Clock_Tower.jpg",
+  author: "Ingo Mehling",
+  license: "CC BY-SA 4.0",
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
+};
+const SUPPORTED = ["cs", "de", "en", "es", "fr", "it", "nl"];
+const COUNTRY = { cs:"Slovensko",de:"Slowakei",en:"Slovakia",es:"Eslovaquia",fr:"Slovaquie",it:"Slovacchia",nl:"Slowakije" };
+const REGION = { cs:"Banskobystrický kraj",de:"Region Banská Bystrica",en:"Banská Bystrica Region",es:"Región de Banská Bystrica",fr:"Région de Banská Bystrica",it:"Regione di Banská Bystrica",nl:"Regio Banská Bystrica" };
+const LANGS = {
+cs:{locale:"cs_SK",title:"Banská Bystrica – město mědi, historického náměstí a Slovenského národního povstání | Europe Explorer",description:"Objevte Banskou Bystricu: středověké hornické město, Hodinovou věž, městský hrad i příběh Slovenského národního povstání.",kicker:"Město mědi, kde se psaly dějiny Slovenska",lead:"Banská Bystrica vyrostla z bohatství okolních rud a proměnila se v jedno z nejvýznamnějších horních měst Uherska. Její barevné náměstí, Hodinová věž a příběh povstání dávají městu nezaměnitelnou tvář.",support:"Na mapě Europe Exploreru můžete objevovat historické centrum, památníky i zajímavá místa v okolí Banské Bystrice.",cta:"Prozkoumat Banskou Bystricu na mapě",storyTitle:"Od měděného bohatství k městu, které se stalo symbolem odporu",story:"Osada na břehu Hronu získala městská privilegia roku 1255 od krále Bély IV. Rozhodující roli sehrála okolní naleziště stříbra a mědi. Roku 1495 spojili obchodník Ján Thurzo augsburskou finanční síť Fuggerů s místním hornictvím a vznikla společnost, která patřila k nejvýznamnějším evropským producentům mědi své doby. Bohatství se propsalo do náměstí, měšťanských domů i městského hradu. Hodinová věž, jejíž stavba začala roku 1552, se stala jednou z nejznámějších dominant centra; její vyhlídková plošina je dnes spojena také s pověstí mírně nakloněné věže. O několik století později získalo město jiný historický význam: během Slovenského národního povstání roku 1944 bylo jedním z hlavních center protifašistického odporu. Dvě různé kapitoly – měděný obchod a zápas o svobodu – dodnes utvářejí identitu Banské Bystrice.",factLabel:"Věděli jste?",fact:"Hodinová věž se začala stavět roku 1552 a její vyhlídková plošina leží přibližně 20 metrů nad náměstím.",imageAlt:"Hodinová věž a Mariánský sloup na náměstí SNP v Banské Bystrici",back:"Zpět na Europe Explorer"},
+de:{locale:"de_SK",title:"Banská Bystrica – Kupferstadt, historische Altstadt und Slowakischer Nationalaufstand | Europe Explorer",description:"Entdecken Sie Banská Bystrica: eine mittelalterliche Bergbaustadt mit Uhrturm, Stadtburg und der Geschichte des Slowakischen Nationalaufstands.",kicker:"Eine Kupferstadt im Herzen der slowakischen Geschichte",lead:"Banská Bystrica wuchs durch den Reichtum der umliegenden Erzvorkommen zu einer der bedeutendsten Bergstädte des Königreichs Ungarn. Ihr farbenfroher Hauptplatz, der Uhrturm und die Geschichte des Aufstands prägen bis heute ihr Gesicht.",support:"Auf der Europe-Explorer-Karte entdecken Sie die historische Altstadt, Gedenkstätten und weitere Orte rund um Banská Bystrica.",cta:"Banská Bystrica auf der Karte entdecken",storyTitle:"Vom Kupferreichtum zur Stadt des Widerstands",story:"Die Siedlung am Ufer des Hron erhielt 1255 von König Béla IV. die Stadtrechte. Entscheidend waren die reichen Silber- und Kupfervorkommen der Umgebung. 1495 verband der Kaufmann Ján Thurzo den Bergbau mit dem Finanznetzwerk der Augsburger Fugger; das Unternehmen entwickelte sich zu einem der bedeutendsten Kupferproduzenten Europas. Der Wohlstand spiegelte sich auf dem Hauptplatz, in den Bürgerhäusern und in der Stadtburg wider. Der Bau des Uhrturms begann 1552. Heute gehört er zu den bekanntesten Wahrzeichen der Altstadt und ist auch als leicht geneigter Turm bekannt. Jahrhunderte später erhielt die Stadt eine neue historische Bedeutung: Während des Slowakischen Nationalaufstands von 1944 war Banská Bystrica eines der wichtigsten Zentren des antifaschistischen Widerstands. Zwei sehr unterschiedliche Kapitel – der Kupferhandel und der Kampf um Freiheit – prägen bis heute die Identität der Stadt.",factLabel:"Schon gewusst?",fact:"Der Bau des Uhrturms begann 1552; seine Aussichtsterrasse liegt etwa 20 Meter über dem Platz.",imageAlt:"Der Uhrturm und die Mariensäule auf dem SNP-Platz in Banská Bystrica",back:"Zurück zu Europe Explorer"},
+en:{locale:"en_SK",title:"Banská Bystrica – the copper city, historic square and Slovak National Uprising | Europe Explorer",description:"Explore Banská Bystrica, a medieval mining town with a leaning Clock Tower, a town castle and the story of the Slovak National Uprising.",kicker:"A copper city at the heart of Slovakia’s history",lead:"Banská Bystrica grew wealthy from the ores of the surrounding hills and became one of the most important mining towns in the Kingdom of Hungary. Its colourful main square, Clock Tower and story of resistance give the city a distinctive character.",support:"Explore the historic centre, memorials and places around Banská Bystrica on the Europe Explorer map.",cta:"Explore Banská Bystrica on the map",storyTitle:"From copper wealth to a city at the centre of resistance",story:"The settlement beside the Hron River received town privileges from King Béla IV in 1255. Its fortunes were closely tied to the silver and copper deposits in the surrounding hills. In 1495, merchant Ján Thurzo connected local mining with the Augsburg financial network of the Fuggers, creating a company that became one of Europe’s leading copper producers of its age. The wealth shaped the main square, burgher houses and town castle. Construction of the Clock Tower began in 1552; today it is one of the old town’s best-known landmarks and is also remembered for its slight lean. Centuries later, the city took on a different historical role. During the Slovak National Uprising of 1944, Banská Bystrica became one of the principal centres of anti-fascist resistance. These two very different chapters – the copper trade and the struggle for freedom – remain central to the city’s identity.",factLabel:"Did you know?",fact:"Construction of the Clock Tower began in 1552, and its viewing platform stands about 20 metres above the square.",imageAlt:"The Clock Tower and Marian Column on SNP Square in Banská Bystrica",back:"Back to Europe Explorer"},
+es:{locale:"es_SK",title:"Banská Bystrica – la ciudad del cobre, su casco histórico y la Insurrección Nacional Eslovaca | Europe Explorer",description:"Descubre Banská Bystrica, ciudad minera medieval con torre inclinada, castillo urbano y la historia de la Insurrección Nacional Eslovaca.",kicker:"La ciudad del cobre, en el corazón de la historia eslovaca",lead:"Banská Bystrica prosperó gracias a los minerales de las montañas cercanas y llegó a ser una de las ciudades mineras más importantes del Reino de Hungría. Su plaza de colores, la Torre del Reloj y la memoria de la resistencia definen su carácter.",support:"Explora el centro histórico, los memoriales y otros lugares de los alrededores en el mapa de Europe Explorer.",cta:"Explorar Banská Bystrica en el mapa",storyTitle:"De la riqueza del cobre a una ciudad símbolo de resistencia",story:"El asentamiento junto al río Hron recibió privilegios urbanos del rey Bela IV en 1255. Su prosperidad dependía de los yacimientos de plata y cobre de las montañas cercanas. En 1495, el comerciante Ján Thurzo vinculó la minería local con la red financiera de los Fugger de Augsburgo y creó una compañía que llegó a ser uno de los grandes productores europeos de cobre de su época. La riqueza se reflejó en la plaza, las casas burguesas y el castillo urbano. La construcción de la Torre del Reloj comenzó en 1552; hoy es uno de los símbolos del casco antiguo y también se la conoce por su ligera inclinación. Siglos después, la ciudad adquirió otro papel histórico. Durante la Insurrección Nacional Eslovaca de 1944, Banská Bystrica fue uno de los principales centros de la resistencia antifascista. El comercio del cobre y la lucha por la libertad siguen formando parte de su identidad.",factLabel:"¿Sabías que…?",fact:"La construcción de la Torre del Reloj comenzó en 1552 y su mirador se encuentra a unos 20 metros sobre la plaza.",imageAlt:"La Torre del Reloj y la columna mariana en la plaza SNP de Banská Bystrica",back:"Volver a Europe Explorer"},
+fr:{locale:"fr_SK",title:"Banská Bystrica – ville du cuivre, centre historique et insurrection nationale slovaque | Europe Explorer",description:"Découvrez Banská Bystrica, ancienne ville minière avec sa tour penchée, son château urbain et l’histoire de l’insurrection nationale slovaque.",kicker:"La ville du cuivre au cœur de l’histoire slovaque",lead:"Banská Bystrica s’est enrichie grâce aux minerais des montagnes voisines et devint l’une des grandes villes minières du royaume de Hongrie. Sa place colorée, sa tour de l’Horloge et la mémoire de la résistance lui donnent une identité singulière.",support:"Explorez le centre historique, les mémoriaux et les lieux des environs sur la carte Europe Explorer.",cta:"Explorer Banská Bystrica sur la carte",storyTitle:"De la richesse du cuivre à une ville au cœur de la résistance",story:"La localité située au bord du Hron reçut ses privilèges urbains du roi Béla IV en 1255. Sa prospérité reposait sur les gisements d’argent et de cuivre des montagnes voisines. En 1495, le marchand Ján Thurzo associa l’exploitation minière locale au réseau financier des Fugger d’Augsbourg. La compagnie devint l’un des principaux producteurs de cuivre d’Europe à son époque. Cette richesse transforma la place centrale, les maisons bourgeoises et le château urbain. La construction de la tour de l’Horloge commença en 1552 ; elle est aujourd’hui l’un des symboles de la vieille ville et sa légère inclinaison fait partie de sa réputation. Des siècles plus tard, Banská Bystrica joua un autre rôle majeur : pendant l’insurrection nationale slovaque de 1944, elle fut l’un des principaux centres de la résistance antifasciste. Le commerce du cuivre et le combat pour la liberté restent deux chapitres essentiels de son identité.",factLabel:"Le saviez-vous ?",fact:"La construction de la tour de l’Horloge commença en 1552 et sa terrasse panoramique se trouve à environ 20 mètres au-dessus de la place.",imageAlt:"La tour de l’Horloge et la colonne mariale sur la place SNP à Banská Bystrica",back:"Retour à Europe Explorer"},
+it:{locale:"it_SK",title:"Banská Bystrica – la città del rame, il centro storico e l’Insurrezione nazionale slovacca | Europe Explorer",description:"Scopri Banská Bystrica, antica città mineraria con la Torre dell’Orologio inclinata, il castello cittadino e la storia dell’insurrezione slovacca.",kicker:"La città del rame nel cuore della storia slovacca",lead:"Banská Bystrica prosperò grazie ai minerali delle montagne circostanti e divenne una delle più importanti città minerarie del Regno d’Ungheria. La piazza colorata, la Torre dell’Orologio e la memoria della resistenza ne definiscono il carattere.",support:"Sulla mappa di Europe Explorer puoi esplorare il centro storico, i memoriali e i luoghi nei dintorni di Banská Bystrica.",cta:"Esplora Banská Bystrica sulla mappa",storyTitle:"Dalla ricchezza del rame a una città simbolo della resistenza",story:"L’insediamento sulle rive del fiume Hron ricevette i privilegi cittadini dal re Béla IV nel 1255. La sua prosperità era legata ai giacimenti d’argento e rame delle montagne vicine. Nel 1495 il mercante Ján Thurzo collegò l’attività mineraria locale alla rete finanziaria dei Fugger di Augusta, dando vita a una compagnia che divenne uno dei maggiori produttori di rame d’Europa. La ricchezza si rifletté nella piazza, nelle case borghesi e nel castello cittadino. La costruzione della Torre dell’Orologio iniziò nel 1552; oggi è uno dei simboli del centro storico ed è nota anche per la sua lieve inclinazione. Secoli dopo la città assunse un altro ruolo storico: durante l’Insurrezione nazionale slovacca del 1944 fu uno dei principali centri della resistenza antifascista. Il commercio del rame e la lotta per la libertà restano due capitoli fondamentali della sua identità.",factLabel:"Lo sapevi?",fact:"La costruzione della Torre dell’Orologio iniziò nel 1552 e la terrazza panoramica si trova a circa 20 metri sopra la piazza.",imageAlt:"La Torre dell’Orologio e la colonna mariana in piazza SNP a Banská Bystrica",back:"Torna a Europe Explorer"},
+nl:{locale:"nl_SK",title:"Banská Bystrica – koperen mijnstad, historische binnenstad en Slowaakse Nationale Opstand | Europe Explorer",description:"Ontdek Banská Bystrica, een middeleeuwse mijnstad met de Klokkentoren, stadskasteel en de geschiedenis van de Slowaakse Nationale Opstand.",kicker:"De koperen stad in het hart van de Slowaakse geschiedenis",lead:"Banská Bystrica werd rijk dankzij de ertsen in de omliggende heuvels en groeide uit tot een van de belangrijkste mijnsteden van het Koninkrijk Hongarije. Het kleurrijke plein, de Klokkentoren en het verhaal van het verzet geven de stad haar eigen karakter.",support:"Ontdek de historische binnenstad, gedenkplaatsen en andere plekken rond Banská Bystrica op de Europe Explorer-kaart.",cta:"Ontdek Banská Bystrica op de kaart",storyTitle:"Van koperrijkdom tot stad van het verzet",story:"De nederzetting aan de rivier de Hron kreeg in 1255 stadsrechten van koning Béla IV. De welvaart was nauw verbonden met de zilver- en koperertsen in de omliggende heuvels. In 1495 verbond koopman Ján Thurzo de plaatselijke mijnbouw met het financiële netwerk van de Augsburgse Fuggerfamilie. Het bedrijf groeide uit tot een van Europa’s belangrijkste koperproducenten van zijn tijd. De rijkdom is nog te herkennen aan het centrale plein, de burgerhuizen en het stadskasteel. De bouw van de Klokkentoren begon in 1552. Tegenwoordig is hij een van de bekendste herkenningspunten van de oude stad en staat hij ook bekend om zijn lichte scheefstand. Eeuwen later kreeg Banská Bystrica een andere historische betekenis: tijdens de Slowaakse Nationale Opstand van 1944 was de stad een belangrijk centrum van antifascistisch verzet. De kopergeschiedenis en de strijd voor vrijheid blijven samen haar identiteit bepalen.",factLabel:"Wist je dat?",fact:"De bouw van de Klokkentoren begon in 1552; het uitzichtplatform ligt ongeveer 20 meter boven het plein.",imageAlt:"De Klokkentoren en de Mariakolom op het SNP-plein in Banská Bystrica",back:"Terug naar Europe Explorer"}
+};
+
+function escapeHtml(value = "") {
+  return String(value).replace(/[&<>"']/g, char => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" })[char]);
 }
-const SUPPORTED=Object.keys(LANGS)
-function escapeHtml(value=''){return String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]))}
-function mapUrl(lang){const params=new URLSearchParams({view:'map',country:'SK',lat:CENTER.lat,lon:CENTER.lon,zoom:CENTER.zoom,lang});return '/?'+params.toString()}
-export async function onRequestGet({params}){
- const lang=SUPPORTED.includes(String(params.lang||'').toLowerCase())?String(params.lang).toLowerCase():null
- if(!lang)return new Response('Not found',{status:404,headers:{'content-type':'text/plain; charset=utf-8'}})
- const t=LANGS[lang],canonical=SITE+'/'+lang+SLUG
- const alternates=SUPPORTED.map(code=>'<link rel="alternate" hreflang="'+code+'" href="'+SITE+'/'+code+SLUG+'">').join('\n')
- const languageLinks=SUPPORTED.map(code=>'<a href="/'+code+SLUG+'" hreflang="'+code+'" lang="'+code+'"'+(code===lang?' aria-current="page" class="active"':'')+'>'+code.toUpperCase()+'</a>').join('')
- const jsonLd={'@context':'https://schema.org','@type':'City',name:NAME,alternateName:ALT,containedInPlace:{'@type':'Country',name:'Slovakia'},description:t.description,url:canonical}
- const html=`<!doctype html>
-<html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+function mapUrl(lang) {
+  const params = new URLSearchParams({ view:"map",country:"SK",lat:CENTER.lat,lon:CENTER.lon,zoom:CENTER.zoom,lang });
+  return "/?" + params.toString();
+}
+export async function onRequestGet({ params }) {
+  const lang = String(params?.lang || "en").toLowerCase();
+  if (!SUPPORTED.includes(lang)) return new Response("Not found",{status:404,headers:{"content-type":"text/plain; charset=utf-8"}});
+  const region = regionRegistry.regions.find(item => item.id === "sk-banska-bystrica-region");
+  if (!region || region.record_status !== "active" || !["source_implemented","published"].includes(region.publication_status) || !region.route) return new Response("Not found",{status:404});
+  const t=LANGS[lang], canonical=SITE+"/"+lang+SLUG, regionUrl=SITE+"/"+lang+region.route;
+  const alternates=SUPPORTED.map(code=>'<link rel="alternate" hreflang="'+code+'" href="'+SITE+"/"+code+SLUG+'">').join("\\n");
+  const languageLinks=SUPPORTED.map(code=>'<a href="/'+code+SLUG+'" hreflang="'+code+'" lang="'+code+'"'+(code===lang?' aria-current="page" class="active"':'')+'>'+code.toUpperCase()+'</a>').join("");
+  const breadcrumbItems=[
+    {"@type":"ListItem",position:1,name:COUNTRY[lang],item:SITE+"/"+lang+"/places/slovakia"},
+    {"@type":"ListItem",position:2,name:REGION[lang],item:regionUrl},
+    {"@type":"ListItem",position:3,name:"Banská Bystrica",item:canonical}
+  ];
+  const jsonLd=[
+    {"@context":"https://schema.org","@type":"City",name:"Banská Bystrica",alternateName:["Neusohl","Besztercebánya","Neosolium"],description:t.description,url:canonical,geo:{"@type":"GeoCoordinates",latitude:48.73639,longitude:19.14611},image:PHOTO.src},
+    {"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:breadcrumbItems}
+  ];
+  const discovery=await destinationDiscoveryHtml(lang,"sk-banska-bystrica");
+  const html=`<!doctype html>
+<html lang="${lang}"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${escapeHtml(t.title)}</title><meta name="description" content="${escapeHtml(t.description)}">
 <link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="x-default" href="${SITE}/en${SLUG}">${alternates}
-<meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${escapeHtml(t.title)}"><meta property="og:description" content="${escapeHtml(t.description)}"><meta property="og:url" content="${canonical}"><meta name="twitter:card" content="summary">
-<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g,'\\u003c')}</script>
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${escapeHtml(t.title)}"><meta property="og:description" content="${escapeHtml(t.description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${PHOTO.src}"><meta property="og:image:alt" content="${escapeHtml(t.imageAlt)}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${PHOTO.src}">
+<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g,"\\\\u003c")}</script>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-:root{font-family:'DM Sans',sans-serif;color:#e9edf0;background:#101c2b;font-synthesis:none;text-rendering:optimizeLegibility}*{box-sizing:border-box}body{margin:0;min-width:320px;background:#101c2b}.shell{max-width:1800px;margin:auto;min-height:100vh;background:#101c2b}.topbar{min-height:76px;padding:12px clamp(22px,5.5vw,90px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263647;gap:18px}.brand{display:flex;align-items:center;gap:11px;color:#f4f1e9;text-decoration:none;font:800 13px Manrope,sans-serif;letter-spacing:2px;white-space:nowrap}.mark{width:34px;height:34px;border:1px solid #496071;border-radius:50%;display:grid;place-items:center;color:#f2a65a;font-size:19px}.brand-light{font-weight:500;color:#9aabb7;margin-left:4px}.languages{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}.languages a{padding:7px 8px;color:#81919d;text-decoration:none;font:10px 'DM Mono',monospace;border-radius:4px}.languages a:hover,.languages a.active{color:#f2a65a;background:#263647}.hero{position:relative;overflow:hidden;min-height:0;padding:clamp(44px,7vw,88px) clamp(24px,10vw,160px);display:flex;align-items:center;background:radial-gradient(ellipse at 78% 45%,#1e3548 0,transparent 42%),linear-gradient(115deg,#142334,#172b3e 65%,#101c2b)}.copy{max-width:800px;position:relative;z-index:2}.eyebrow,.kicker,.visual-label{font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}.eyebrow{display:flex;align-items:center;gap:10px;color:#f2a65a}.eyebrow:before{content:'';width:25px;height:1px;background:#f2a65a}.kicker{margin-top:20px;color:#9aabb7}.hero h1{font:600 clamp(40px,5.6vw,72px)/1.06 Manrope,sans-serif;letter-spacing:-2.5px;color:#f4f1e9;margin:15px 0 18px}.hook{max-width:760px;color:#c3cdd3;font-size:clamp(16px,1.65vw,19px);line-height:1.68;margin:0}.hero-action{margin-top:20px;display:flex;justify-content:flex-start}.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 22px;background:#f2a65a;color:#172536;text-decoration:none;font:700 13px Manrope,sans-serif;border-radius:3px;min-width:230px;min-height:54px}.cta:hover{background:#ffc17d}.cta span{font-size:19px}.art{position:absolute;right:7%;top:50%;transform:translateY(-50%);width:min(31vw,390px);height:300px;opacity:.85}.orb{position:absolute;inset:32px 50px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#42647a,#203b50 58%,#172a3b);box-shadow:inset -20px -12px 35px #0b1724,0 0 65px #294b6144}.grid{position:absolute;inset:0;border-radius:50%;background:repeating-linear-gradient(0deg,transparent 0 27px,#b1c1c51c 28px 29px),repeating-linear-gradient(90deg,transparent 0 27px,#b1c1c51c 28px 29px);transform:rotate(-18deg)}.orbit{position:absolute;left:14px;top:93px;width:360px;height:130px;border:1px solid #e3a35c66;border-radius:50%;transform:rotate(-28deg)}.orbit.two{transform:rotate(34deg);border-color:#8fa9b744}.pin{position:absolute;width:9px;height:9px;border-radius:50%;background:#f2a65a;box-shadow:0 0 0 7px #f2a65a25}.pin.one{top:83px;left:166px}.pin.two{top:153px;left:243px}.pin.three{top:194px;left:112px}.visual-label{position:absolute;color:#d2a36f;font-size:9px}.visual-label.a{right:0;top:15px}.visual-label.b{left:0;bottom:13px}.explore{padding:38px clamp(24px,10vw,160px) 56px;display:grid;grid-template-columns:1fr;gap:18px}.explore h2{font:600 clamp(22px,3vw,31px) Manrope,sans-serif;color:#f0eee8;margin:0 0 13px}.explore p{font-size:15px;line-height:1.8;color:#aab7c0;margin:0;max-width:760px}.foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d;font:10px 'DM Mono',monospace;letter-spacing:.7px;text-transform:uppercase}.foot a{color:#c4d0d7;text-decoration:none}@media(max-width:850px){.art{right:-55px;opacity:.22}}@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column;padding:12px 18px}.languages{justify-content:flex-start}.hero{padding:40px 23px 42px}.hero h1{font-size:clamp(38px,11vw,52px);letter-spacing:-1.8px;margin-bottom:15px}.kicker{margin-top:16px}.hook{font-size:16px;line-height:1.6}.hero-action{margin-top:17px}.cta{width:100%}.art{right:-155px;top:55%;opacity:.15}.explore{padding:30px 23px 40px}.foot{align-items:flex-start;flex-direction:column}}
+:root{font-family:'DM Sans',sans-serif;color:#e9edf0;background:#101c2b;font-synthesis:none;text-rendering:optimizeLegibility}*{box-sizing:border-box}body{margin:0;min-width:320px;background:#101c2b}.shell{max-width:1800px;margin:auto;min-height:100vh;background:#101c2b}
+.topbar{min-height:76px;padding:12px clamp(22px,5.5vw,90px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263647;gap:18px}.brand{display:flex;align-items:center;gap:11px;color:#f4f1e9;text-decoration:none;font:800 13px Manrope,sans-serif;letter-spacing:2px;white-space:nowrap}.mark{width:34px;height:34px;border:1px solid #496071;border-radius:50%;display:grid;place-items:center;color:#f2a65a;font-size:19px}.brand-light{font-weight:500;color:#9aabb7;margin-left:4px}.languages{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}.languages a{padding:7px 8px;color:#81919d;text-decoration:none;font:10px 'DM Mono',monospace;border-radius:4px}.languages a:hover,.languages a.active{color:#f2a65a;background:#263647}
+.hero{padding:58px clamp(24px,8vw,130px) 48px;background:radial-gradient(ellipse at 75% 35%,#20394d 0,transparent 45%),linear-gradient(115deg,#142334,#172b3e 65%,#101c2b)}.hero-inner{max-width:1320px;margin:0 auto}.crumb{display:flex;align-items:center;gap:10px;margin-bottom:26px;color:#f2a65a;font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase;flex-wrap:wrap}.crumb a{color:inherit;text-decoration:none;border-bottom:1px solid #f2a65a66}.crumb span{color:#9aabb7}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,.92fr);gap:clamp(34px,5vw,76px);align-items:center}.copy{min-width:0}.kicker{margin:0 0 17px;color:#e5a45f;font:11px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}.hero h1{font:700 clamp(46px,6vw,78px)/1.04 Manrope,sans-serif;letter-spacing:-3px;color:#f4f1e9;margin:0 0 20px}.lead{max-width:720px;color:#c3cdd3;font-size:clamp(16px,1.55vw,19px);line-height:1.75;margin:0}.map-support{max-width:650px;color:#aab8c2;font-size:14px;line-height:1.7;margin:17px 0 0}.hero-action{margin-top:24px}.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 22px;background:#f2a65a;color:#172536;text-decoration:none;font:700 13px Manrope,sans-serif;border-radius:3px;min-width:230px;min-height:52px}.cta:hover{background:#ffc17d}.cta:focus-visible{outline:3px solid #fff;outline-offset:3px}.cta span{font-size:19px}
+.photo-wrap{min-width:0;margin:0}.hero-photo{display:block;width:100%;height:auto;object-fit:contain;border:1px solid #40576a;background:#142437}.photo-credit{margin:10px 0 0;color:#91a2ae;font-size:11px;line-height:1.6}.photo-credit a{color:#d8b080;text-decoration:none}
+.story{max-width:1180px;margin:0 auto;padding:58px 28px 66px}.story h2{font:650 clamp(23px,3vw,34px)/1.2 Manrope,sans-serif;color:#f4f1e9;margin:0 0 17px}.story p{font-size:15px;line-height:1.9;color:#b9c6cf;margin:0 0 17px}.fact{margin-top:28px;padding:18px 22px;border-left:2px solid #f2a65a;background:#172b3e;color:#e8c69f;font-size:14px;line-height:1.7}
+.foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d;font:10px 'DM Mono',monospace;letter-spacing:.7px;text-transform:uppercase}.foot a{color:#c4d0d7;text-decoration:none}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero{padding-top:38px}.story{padding:42px 24px 48px}}@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.languages{justify-content:flex-start}.hero{padding:32px 22px 36px}.hero h1{font-size:clamp(42px,11vw,58px);letter-spacing:-1.8px}.cta{width:100%}.story{padding:34px 22px 42px}.foot{align-items:flex-start;flex-direction:column}}
 </style></head><body><div class="shell">
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
-<main><section class="hero"><div class="copy"><div class="eyebrow">${escapeHtml(t.eyebrow)}</div><div class="kicker">${escapeHtml(t.kicker)}</div><h1>${escapeHtml(NAME)}</h1><p class="hook">${escapeHtml(t.hook)}</p><div class="hero-action"><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div></div><div class="art" aria-hidden="true"><div class="orb"><div class="grid"></div><i class="pin one"></i><i class="pin two"></i><i class="pin three"></i></div><div class="orbit"></div><div class="orbit two"></div><span class="visual-label a">${escapeHtml(t.tag)}</span><span class="visual-label b">${CENTER.lat}° N · ${CENTER.lon}° E</span></div></section>
-<section class="explore"><div><h2>${escapeHtml(t.tagline)}</h2><p>${escapeHtml(t.support)}</p></div></section></main><footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/">${escapeHtml(t.back)} ↗</a></footer></div></body></html>`
- return new Response(html,{headers:{'content-type':'text/html; charset=utf-8','cache-control':'public, max-age=300, s-maxage=1800','x-content-type-options':'nosniff'}})
+<main><section class="hero"><div class="hero-inner"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/slovakia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span><a href="/${lang}${region.route}">${escapeHtml(REGION[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">Banská Bystrica</span></nav>
+<div class="hero-grid"><div class="copy"><p class="kicker">${escapeHtml(t.kicker)}</p><h1>Banská Bystrica</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><div class="hero-action"><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div></div>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="5700" height="4000" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">${PHOTO.author} / Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></div></section>
+<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
+${discovery}</main><footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/slovakia">${escapeHtml(t.back)} ↗</a></footer></div></body></html>`;
+  return new Response(html,{headers:{"content-type":"text/html; charset=utf-8","cache-control":"public, max-age=300, s-maxage=1800","x-content-type-options":"nosniff"}});
 }
