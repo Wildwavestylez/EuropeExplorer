@@ -1,7 +1,7 @@
 {
-  "registry_version": 79,
+  "registry_version": 80,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "supported_languages": [
     "cs",
     "de",
@@ -690,14 +690,25 @@
       "record_status": "active",
       "publication_status": "source_implemented",
       "destination_ids": [
-        "cz-blansko",
         "cz-brno",
-        "cz-hustopece",
+        "cz-spilberk",
+        "cz-blansko",
+        "cz-moravian-karst",
+        "cz-boskovice",
+        "cz-vyskov",
+        "cz-slavkov-u-brna",
+        "cz-bitva-u-slavkova",
+        "cz-zidlochovice",
         "cz-ivancice",
         "cz-rosice",
         "cz-tisnov",
-        "cz-zidlochovice",
-        "cz-znojmo"
+        "cz-hustopece",
+        "cz-znojmo",
+        "cz-mikulov",
+        "cz-lednicko-valticky-areal",
+        "cz-breclav",
+        "cz-hodonin",
+        "cz-kyjov"
       ],
       "child_region_ids": [],
       "supported_languages": [
