@@ -35,9 +35,11 @@ test("Malacky satisfies the destination-page contract in all seven locales", asy
       .replace(/&gt;/g, ">");
     assert.ok(story.length >= 700 && story.length <= 800, locale + " story length is " + story.length);
 
-    const cards = html.match(/class="destination-discovery-card"/g) || [];
+    const cards = [...html.matchAll(/<a class="destination-discovery-card" href="([^"]+)"/g)];
     assert.equal(cards.length, 8, "Malacky must show exactly eight generated nearby destinations for " + locale);
+    assert.equal(new Set(cards.map(match => match[1])).size, 8, "nearby destination links must be unique for " + locale);
     assert.ok(html.includes("destination-discovery-region-link"), "regional onward link is rendered for " + locale);
+    assert.ok(!html.includes("901 01") && !html.includes("90101"), "postal codes must remain internal for " + locale);
   }
 });
 

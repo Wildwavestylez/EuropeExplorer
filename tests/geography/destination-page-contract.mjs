@@ -104,6 +104,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'mikulov.js', slug: '/places/czechia/mikulov', name: 'Mikulov', lat: '48.80556', lon: '16.63730', mapLat: '48.80556', mapLon: '16.63730' },
   { file: 'bratislava.js', slug: '/places/slovakia/bratislava', name: 'Bratislava', lat: '48.1436', lon: '17.1098' },
   { file: 'castle.js', slug: '/places/slovakia/bratislava/castle', name: 'Bratislavský hrad', lat: '48.14232', lon: '17.10014', entityType: 'TouristAttraction' },
+  { file: 'malacky.js', slug: '/places/slovakia/malacky', name: 'Malacky', lat: '48.4370', lon: '17.0205' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
