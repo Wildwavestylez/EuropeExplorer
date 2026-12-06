@@ -1,5 +1,5 @@
 {
-  "registry_version": 123,
+  "registry_version": 124,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -6004,6 +6004,47 @@
         "Tirnavia"
       ],
       "editorial_notes": "Krajské město Trnavského kraje, známé jako Malý Řím. Král Béla IV. udělil Trnavě roku 1238 jako prvnímu městu na území dnešního Slovenska privilegia svobodného královského města. Po přesunu ostřihomského arcibiskupství roku 1543 se na téměř tři století stala významným církevním a kulturním centrem Uherska. Dominantami jsou renesanční městská věž na Trojičném náměstí, gotická bazilika sv. Mikuláše, barokní katedrála sv. Jana Křtitele a dochované městské hradby. Sedmijazyčná landing page je propojena s regionálním rozcestníkem Trnavského kraje. Historické centrum bylo roku 1987 vyhlášeno městskou památkovou rezervací.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-senica",
+      "name": "Senica",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/senica",
+      "source_file": "functions/[lang]/places/slovakia/senica.js",
+      "coordinates": {
+        "lat": 48.68,
+        "lon": 17.3675
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Senica",
+        "de": "Senica",
+        "en": "Senica",
+        "es": "Senica",
+        "fr": "Senica",
+        "it": "Senica",
+        "nl": "Senica"
+      },
+      "aliases": [
+        "Szenice"
+      ],
+      "editorial_notes": "Město na severu Záhoří, jehož první písemná zmínka pochází z roku 1256. Leželo na středověké České cestě; městská privilegia získalo roku 1396 od Stibora ze Stiboríc a tržní práva potvrdil roku 1419 král Zikmund. Historické centrum připomíná kostel Navštívení Panny Marie (1631), gotická kaple svaté Anny, klasicistní evangelický kostel a kaštieľ se Záhorskou galerií. Nedaleký hrad Branč a rod Nyáryů ovlivnily dějiny města.",
       "created_from": "city_landing_page"
     }
   ]
