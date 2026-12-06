@@ -1,5 +1,5 @@
 {
-  "registry_version": 147,
+  "registry_version": 148,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -6579,6 +6579,55 @@
         "Paleis Schönbrunn"
       ],
       "editorial_notes": "Barokní letní rezidence Habsburků ve Vídni. Areál a zahrady tvoří jeden celek světového dědictví UNESCO (1996). Historický příběh zahrnuje středověký statek Katterburg, habsburské získání v 16. století, přestavbu po roce 1683 a zásadní podobu za Marie Terezie. Poloha mapy míří na hlavní průčelí paláce; parent_id at-vienna.",
+      "created_from": "landmark_landing_page"
+    },
+    {
+      "id": "at-stephansdom",
+      "name": "St. Stephen’s Cathedral",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stephansdom",
+      "source_file": "functions/[lang]/places/austria/stephansdom.js",
+      "coordinates": {
+        "lat": 48.208333,
+        "lon": 16.372778
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stephansdom",
+        "de": "Stephansdom",
+        "en": "St. Stephen’s Cathedral",
+        "es": "Catedral de San Esteban",
+        "fr": "Cathédrale Saint-Étienne",
+        "it": "Duomo di Santo Stefano",
+        "nl": "Stephansdom"
+      },
+      "aliases": [
+        "Stephansdom",
+        "Stephansdom Wien",
+        "Domkirche St. Stephan",
+        "St. Stephen's Cathedral",
+        "St Stephen's Cathedral",
+        "Vienna Cathedral",
+        "Catedral de San Esteban",
+        "Cathédrale Saint-Étienne de Vienne",
+        "Duomo di Santo Stefano"
+      ],
+      "editorial_notes": "Gotická katedrála v centru Vídně. První známé vysvěcení kostela se datuje do roku 1147; gotická přestavba začala položením základního kamene roku 1359 a jižní věž byla dokončena roku 1433. Jižní věž měří 136 m, na vyhlídkovou místnost vede 343 schodů; slavný zvon Pummerin visí v severní věži. Reprezentativní bod označuje vlastní polohu katedrály, mapový výřez je vystředěn na Stephansplatz.",
       "created_from": "landmark_landing_page"
     }
   ]
