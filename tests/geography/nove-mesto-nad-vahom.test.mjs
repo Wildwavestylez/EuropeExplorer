@@ -41,8 +41,8 @@ test("Nové Mesto nad Váhom is registered in the Trenčín Region and all seven
   assert.ok(destination);
   assert.equal(destination.route, "/places/slovakia/nove-mesto-nad-vahom");
   assert.deepEqual(destination.coordinates, { lat: 48.75623, lon: 17.83283 });
-  assert.equal(destination.publication_status, "source_implemented");
-  assert.equal(destination.deployment_verified, false);
+  assert.equal(destination.publication_status, "published");
+  assert.equal(destination.deployment_verified, true);
   assert.ok(region.destination_ids.includes("sk-nove-mesto-nad-vahom"));
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     assert.ok(destination.supported_languages.includes(locale), locale + ": registry locale");

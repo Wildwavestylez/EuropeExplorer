@@ -17,7 +17,7 @@ test("Trenčín Region is registered as an active administrative region with its
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
   assert.equal(region.route, "/places/slovakia/trencin-region");
-  assert.deepEqual(region.destination_ids, ["sk-trencin"]);
+  assert.deepEqual(region.destination_ids, ["sk-trencin", "sk-nove-mesto-nad-vahom", "sk-prievidza", "sk-bojnice", "sk-myjava", "sk-ilava"]);
   assert.ok(region.editorial_notes.includes("devíti okresy"));
   assert.ok(destination);
   assert.equal(destination.route, "/places/slovakia/trencin");
@@ -35,6 +35,7 @@ test("Trenčín Region renders all seven localized pages and links the existing 
     assert.ok(html.includes("rel=\"canonical\""));
     assert.ok(html.includes('hreflang="x-default"'));
     assert.ok(html.includes('href="/' + locale + '/places/slovakia/trencin"'), "localized Trenčín card for " + locale);
+    assert.ok(html.includes('href="/' + locale + '/places/slovakia/ilava"'), "localized Ilava card for " + locale);
     assert.ok(html.includes('href="/' + locale + '/places/slovakia"'), "localized country breadcrumb for " + locale);
     assert.ok(html.includes('lat=48.9&amp;lon=18.1&amp;zoom=8'), "regional map focus for " + locale);
     assert.ok(html.includes("Bojnice") || html.includes("Bojnický"), "regional editorial content for " + locale);
