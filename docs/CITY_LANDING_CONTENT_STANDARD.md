@@ -799,3 +799,17 @@ The shared destination contract is executable and lives in `tests/geography/dest
 - Existing pages not yet listed remain legacy pages. They are not silently treated as compliant; migrate them to the current presentation contract before adding them to the registry.
 
 This test contract is the migration guardrail. It does not itself replace duplicated page templates. The next implementation step is to move shared HTML/CSS/document rendering into `functions/_lib/destination-page-renderer.js` and keep each route file focused on destination data. Migrate pages in small batches, preserving their SSR output, canonical URLs, hreflang, JSON-LD, and map deep-link semantics. Do not change the interactive map application as part of this refactor.
+
+
+## 3.7 Global discovery and local city clusters
+
+A large city may have a global city hub and a separate local cluster of visitor-area pages. These are two different navigation layers and must not compete for the same global nearest-eight links.
+
+- The city hub remains in the Europe-wide nearest-eight network.
+- Its local area pages belong to a separate cluster and are excluded from the global graph both as sources and as candidates.
+- The hub links to its local area pages in a dedicated local section.
+- Each area page links back to the hub and to other pages in the same cluster.
+- Local links are not distance-ranked, do not count toward the global eight, and must never link to an unrelated city's cluster.
+- Local cluster navigation must be server-rendered, localized, crawlable, accessible, and visually distinct from global discovery.
+
+The registry field and implementation contract are defined in [Destination discovery scopes](DESTINATION_DISCOVERY_SCOPES.md). Existing records without an explicit scope retain the global behavior. Do not infer local-cluster membership merely from `parent_id`; a destination must be explicitly assigned to the local-cluster scope.
