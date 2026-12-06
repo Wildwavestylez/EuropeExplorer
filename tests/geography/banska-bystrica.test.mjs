@@ -23,7 +23,7 @@ test("Banská Bystrica renders seven localized SSR destination pages with its li
     assert.ok(html.includes("Wikimedia Commons"), "photo credit " + locale);
     assert.ok(html.includes("CC BY-SA 4.0"), "photo licence " + locale);
     assert.ok(html.includes('type="application/ld+json"'), "structured data " + locale);
-    assert.ok(html.includes("view=map&amp;country=SK"), "localized map deep link " + locale);
+    assert.ok(html.includes("view=map&country=SK"), "localized map deep link " + locale);
     assert.ok(html.includes('href="/' + locale + '/places/slovakia/banska-bystrica-region"'), "regional breadcrumb " + locale);
     assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/slovakia/banska-bystrica"), "sitemap " + locale);
   }
