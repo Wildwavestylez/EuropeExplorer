@@ -1,5 +1,5 @@
 {
-  "registry_version": 148,
+  "registry_version": 149,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -6628,6 +6628,54 @@
         "Duomo di Santo Stefano"
       ],
       "editorial_notes": "Gotická katedrála v centru Vídně. První známé vysvěcení kostela se datuje do roku 1147; gotická přestavba začala položením základního kamene roku 1359 a jižní věž byla dokončena roku 1433. Jižní věž měří 136 m, na vyhlídkovou místnost vede 343 schodů; slavný zvon Pummerin visí v severní věži. Reprezentativní bod označuje vlastní polohu katedrály, mapový výřez je vystředěn na Stephansplatz.",
+      "created_from": "landmark_landing_page"
+    },
+    {
+      "id": "at-belvedere",
+      "name": "Belvedere",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/belvedere",
+      "source_file": "functions/[lang]/places/austria/belvedere.js",
+      "coordinates": {
+        "lat": 48.1915,
+        "lon": 16.3808
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Belvedere",
+        "de": "Belvedere",
+        "en": "Belvedere",
+        "es": "Belvedere",
+        "fr": "Belvédère",
+        "it": "Belvedere",
+        "nl": "Belvedere"
+      },
+      "aliases": [
+        "Belvedere",
+        "Belvedere Palace",
+        "Upper Belvedere",
+        "Lower Belvedere",
+        "Schloss Belvedere",
+        "Palais du Belvédère",
+        "Palacio Belvedere",
+        "Palazzo del Belvedere"
+      ],
+      "editorial_notes": "Barokní palácový soubor prince Evžena Savojského ve Vídni, tvořený Horním a Dolním Belvederem a zahradami. Dolní palác vznikal od roku 1712, Horní od roku 1717 do 1723 podle návrhu Johanna Lukase von Hildebrandta; zahradu navrhl Dominique Girard. Veřejná obrazárna v Horním Belvederu byla otevřena roku 1777. V Mramorovém sále byl 15. května 1955 podepsán Rakouský státní traktát. Reprezentativní bod označuje Horní Belvedere; mapový výřez zahrnuje palácový areál a zahrady.",
       "created_from": "landmark_landing_page"
     }
   ]
