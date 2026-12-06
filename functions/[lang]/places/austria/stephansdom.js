@@ -6,9 +6,9 @@ const SUPPORTED = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const COUNTRY = { cs:"Vídeň", de:"Wien", en:"Vienna", es:"Viena", fr:"Vienne", it:"Vienna", nl:"Wenen" };
 const CITY = { cs:"Stephansdom", de:"Stephansdom", en:"St. Stephen’s Cathedral", es:"Catedral de San Esteban", fr:"Cathédrale Saint-Étienne", it:"Duomo di Santo Stefano", nl:"Stephansdom" };
 const PHOTO = {
-  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephansdom_-_Wien.jpg?width=1600",
-  "filePage": "https://commons.wikimedia.org/wiki/File:Stephansdom_-_Wien.jpg",
-  "author": "Federicacosta8",
+  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Wien_-_Stephansdom_%283%29.JPG?width=1600",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansdom_%283%29.JPG",
+  "author": "C. Stadler/Bwag",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
 };
@@ -26,7 +26,7 @@ const LANGS = {
     "support": "Prozkoumejte Stephansplatz, historické centrum a další zajímavá místa na mapě Europe Exploreru; zobrazené body závisí na aktuálním mapovém pokrytí.",
     "cta": "Prozkoumat Stephansdom na mapě",
     "back": "Zpět na Vídeň",
-    "imageAlt": "Západní průčelí vídeňského Stephansdomu s vysokou gotickou jižní věží"
+    "imageAlt": "Vídeňský Stephansdom"
   },
   "de": {
     "locale": "de_AT",
@@ -41,7 +41,7 @@ const LANGS = {
     "support": "Entdecken Sie den Stephansplatz, die Wiener Altstadt und weitere Orte auf der Europe-Explorer-Karte; die angezeigten Punkte richten sich nach der aktuellen Kartenabdeckung.",
     "cta": "Stephansdom auf der Karte entdecken",
     "back": "Zurück nach Wien",
-    "imageAlt": "Westfassade des Wiener Stephansdoms mit dem hohen gotischen Südturm"
+    "imageAlt": "Der Wiener Stephansdom"
   },
   "en": {
     "locale": "en_AT",
@@ -56,7 +56,7 @@ const LANGS = {
     "support": "Explore Stephansplatz, the historic centre and nearby points of interest on the Europe Explorer map; displayed places depend on current map coverage.",
     "cta": "Explore St. Stephen’s Cathedral on the map",
     "back": "Back to Vienna",
-    "imageAlt": "The western façade of St. Stephen’s Cathedral in Vienna with its tall Gothic south tower"
+    "imageAlt": "St. Stephen’s Cathedral in Vienna"
   },
   "es": {
     "locale": "es_AT",
@@ -71,7 +71,7 @@ const LANGS = {
     "support": "Explora Stephansplatz, el centro histórico y otros lugares cercanos en el mapa de Europe Explorer; los puntos mostrados dependen de la cobertura cartográfica actual.",
     "cta": "Explorar San Esteban en el mapa",
     "back": "Volver a Viena",
-    "imageAlt": "Fachada occidental de la catedral de San Esteban de Viena y su alta torre gótica sur"
+    "imageAlt": "La catedral de San Esteban de Viena"
   },
   "fr": {
     "locale": "fr_AT",
@@ -86,7 +86,7 @@ const LANGS = {
     "support": "Explorez la Stephansplatz, le centre historique et les lieux voisins sur la carte Europe Explorer ; les points affichés dépendent de la couverture cartographique actuelle.",
     "cta": "Explorer Saint-Étienne sur la carte",
     "back": "Retour à Vienne",
-    "imageAlt": "Façade occidentale de la cathédrale Saint-Étienne de Vienne et sa haute tour gothique sud"
+    "imageAlt": "La cathédrale Saint-Étienne de Vienne"
   },
   "it": {
     "locale": "it_AT",
@@ -101,7 +101,7 @@ const LANGS = {
     "support": "Esplora Stephansplatz, il centro storico e i luoghi vicini sulla mappa di Europe Explorer; i punti mostrati dipendono dalla copertura cartografica attuale.",
     "cta": "Esplora il Duomo sulla mappa",
     "back": "Torna a Vienna",
-    "imageAlt": "La facciata occidentale del Duomo di Santo Stefano a Vienna con l'alta torre gotica sud"
+    "imageAlt": "Il Duomo di Santo Stefano a Vienna"
   },
   "nl": {
     "locale": "nl_AT",
@@ -116,7 +116,7 @@ const LANGS = {
     "support": "Verken Stephansplatz, de historische binnenstad en andere plekken op de kaart van Europe Explorer; getoonde punten zijn afhankelijk van de actuele kaartdekking.",
     "cta": "Ontdek de Stephansdom op de kaart",
     "back": "Terug naar Wenen",
-    "imageAlt": "De westelijke gevel van de Weense Stephansdom met de hoge gotische zuidelijke toren"
+    "imageAlt": "De Stephansdom in Wenen"
   }
 };
 function escapeHtml(value = "") {
@@ -191,7 +191,7 @@ export async function onRequestGet({ params }) {
     '<main>',
     '<section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/' + lang + '/places/austria/vienna">' + escapeHtml(COUNTRY[lang]) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + escapeHtml(CITY[lang]) + '</span></nav>',
     '<div class="hero-grid"><div class="copy"><p class="kicker">' + escapeHtml(t.kicker) + '</p><h1>' + escapeHtml(CITY[lang]) + '</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><div class="hero-action"><a class="cta" href="' + mapUrl(lang).replace(/&/g, '&amp;') + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div></div>',
-    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="3456" height="2304" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">' + PHOTO.author + ' / Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
+    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="3623" height="3914" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">' + PHOTO.author + ' / Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section>',
     discovery,
     '</main>',
