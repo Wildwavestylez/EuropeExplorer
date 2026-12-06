@@ -146,6 +146,7 @@ const loaders = {
   "sk-kosice": () => import("../../data/geography/relations/sk-kosice.json", { assert: { type: "json" } }),
   "sk-malacky": () => import("../../data/geography/relations/sk-malacky.json", { assert: { type: "json" } }),
   "sk-pezinok": () => import("../../data/geography/relations/sk-pezinok.json", { assert: { type: "json" } }),
+  "sk-senec": () => import("../../data/geography/relations/sk-senec.json", { assert: { type: "json" } }),
   "sk-zilina": () => import("../../data/geography/relations/sk-zilina.json", { assert: { type: "json" } }),
 };
 
