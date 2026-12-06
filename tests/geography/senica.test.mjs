@@ -7,6 +7,15 @@ import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from "./destina
 const registry = JSON.parse(readFileSync(new URL("../../data/geography/registry.json", import.meta.url), "utf8"));
 const regions = JSON.parse(readFileSync(new URL("../../data/geography/regions.json", import.meta.url), "utf8"));
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
+const REGION_LABELS = {
+  cs: "Trnavský kraj",
+  de: "Region Trnava",
+  en: "Trnava Region",
+  es: "Región de Trnava",
+  fr: "Région de Trnava",
+  it: "Regione di Trnava",
+  nl: "Regio Trnava"
+};
 
 test("Senica satisfies the shared destination contract in all seven locales", async () => {
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
@@ -35,7 +44,7 @@ test("Senica satisfies the shared destination contract in all seven locales", as
     assert.ok(story.length >= 700 && story.length <= 800, locale + " story length is " + story.length);
     assert.ok(html.includes('id="destination-discovery"'), "Europe-wide discovery section is rendered for " + locale);
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, "eight nearest destinations are rendered for " + locale);
-    assert.ok(html.includes("Trnava Region") || html.includes("Trnavský kraj") || html.includes("Region Trnava"), "regional context is retained for " + locale);
+    assert.ok(html.includes(REGION_LABELS[locale]), "localized regional context is retained for " + locale);
     assert.ok(!html.includes("PSČ") && !html.includes("905 01") && !html.includes("90501"), "postal data remains internal for " + locale);
   }
 });
