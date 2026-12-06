@@ -19,7 +19,7 @@ test("Prešov Region is registered as an active Slovak administrative hub", () =
   assert.deepEqual(region.destination_ids, []);
   assert.deepEqual(region.map_scope.country_codes, ["SK"]);
   assert.ok(region.editorial_notes.includes("13 okresy"));
-  assert.ok(region.editorial_notes.includes("Poloniny"));
+  assert.ok(region.editorial_notes.includes("Poloninami"));
 });
 
 test("Prešov Region renders seven localized pages and four thematic areas", async () => {
