@@ -1,5 +1,5 @@
 {
-  "registry_version": 133,
+  "registry_version": 134,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -6266,8 +6266,8 @@
       "type": "city",
       "significance_tier": "tier_2",
       "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
+      "publication_status": "published",
+      "deployment_verified": true,
       "indexing_status": "unknown",
       "route": "/places/slovakia/nove-mesto-nad-vahom",
       "source_file": "functions/[lang]/places/slovakia/nove-mesto-nad-vahom.js",
