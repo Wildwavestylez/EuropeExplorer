@@ -1,5 +1,5 @@
 {
-  "registry_version": 129,
+  "registry_version": 130,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -6216,6 +6216,48 @@
         "Baimoz"
       ],
       "editorial_notes": "Historické městečko Horní Nitry, jehož hrad je písemně doložen v Zoborské listině roku 1113. Kamenný hrad se rozvíjel od 13. století; vystřídali se zde Matúš Čák, Korvínové, Turzové a Pálffyové. Hrabě Ján Pálffy nechal areál v letech 1889–1910 romanticky přestavět a přál si jeho zpřístupnění veřejnosti; návštěvníci přišli již roku 1907. Dnes je zámek součástí Slovenského národního muzea. Samostatná sedmijazyčná landing page představuje zámek, historické centrum a lázeňskou tradici Bojnic. Reprezentativní souřadnice odpovídají poloze zámku na travertinovém návrší; mapový výřez zahrnuje zámek i historické jádro Bojnic."
+    },
+    {
+      "id": "sk-myjava",
+      "name": "Myjava",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/myjava",
+      "source_file": "functions/[lang]/places/slovakia/myjava.js",
+      "coordinates": {
+        "lat": 48.75056,
+        "lon": 17.56528
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Myjava",
+        "de": "Myjava",
+        "en": "Myjava",
+        "es": "Myjava",
+        "fr": "Myjava",
+        "it": "Myjava",
+        "nl": "Myjava"
+      },
+      "aliases": [
+        "Miava",
+        "Mijava"
+      ],
+      "editorial_notes": "Město založené roku 1586, přirozené centrum kopaničiarského regionu v Myjavské pahorkatině. Dne 19. září 1848 zde byla na veřejném shromáždění vyhlášena Slovenská národní rada. Charakteristickou dominantou centra je evangelický toleranční kostel z roku 1785 s věží dokončenou roku 1856; regionální identitu doplňují rozptýlené kopanice a usedlost Gazdovský dvor v Turej Lúke. Reprezentativní bod a mapový výřez jsou zaměřeny na historické centrum Myjavy.",
+      "created_from": "city_landing_page"
     }
   ]
 }
