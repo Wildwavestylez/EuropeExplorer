@@ -6,6 +6,7 @@ import { onRequestGet as regionGet } from "../../functions/[lang]/places/slovaki
 import { onRequestGet as countryGet } from "../../functions/[lang]/places/slovakia.js";
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from "./destination-page-contract.mjs";
 
+// Exercise the Myjava page contract against its generated Europe-wide nearest-eight shard.
 const registry = JSON.parse(readFileSync(new URL("../../data/geography/registry.json", import.meta.url), "utf8"));
 const regions = JSON.parse(readFileSync(new URL("../../data/geography/regions.json", import.meta.url), "utf8"));
 const page = JSON.parse(readFileSync(new URL("../../functions/_data/myjava-page.json", import.meta.url), "utf8"));
