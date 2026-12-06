@@ -1,5 +1,5 @@
 {
-  "registry_version": 150,
+  "registry_version": 151,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -6721,6 +6721,52 @@
         "Graz, Steiermark"
       ],
       "editorial_notes": "Štýrské hlavní město poprvé písemně doložené roku 1128/29; název vychází ze slovanského Gradec („malý hrad“) a odkazuje na rané opevnění na Schlossbergu. Městská práva získalo roku 1230. V 15. století bylo rezidenčním městem císaře Fridricha III.; univerzita byla založena roku 1585 a Johannes Kepler zde působil v letech 1594–1599. Při demolici pevnosti roku 1809 obyvatelé vykoupili zachování Uhrturmu a zvonové věže. Historické centrum je na seznamu UNESCO od roku 1999; areál byl roku 2010 rozšířen o Schloss Eggenberg. Reprezentativní bod a mapový výřez míří na Hauptplatz a historické centrum; hlavní hero fotografie zachycuje Uhrturm na Schlossbergu."
+    },
+    {
+      "id": "at-salzburg",
+      "name": "Salzburg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/salzburg",
+      "source_file": "functions/[lang]/places/austria/salzburg.js",
+      "coordinates": {
+        "lat": 47.7984,
+        "lon": 13.0467
+      },
+      "parent_id": "at-salzburg-region",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Salcburk",
+        "de": "Salzburg",
+        "en": "Salzburg",
+        "es": "Salzburgo",
+        "fr": "Salzbourg",
+        "it": "Salisburgo",
+        "nl": "Salzburg"
+      },
+      "aliases": [
+        "Salzburg",
+        "Salzburgo",
+        "Salzbourg",
+        "Salisburgo",
+        "Salcburk",
+        "Juvavum"
+      ],
+      "editorial_notes": "Historické město na Salzachu, římské Iuvavum a sídlo knížecích arcibiskupů. Městský příběh propojuje založení kláštera sv. Petra kolem roku 696, vznik arcibiskupské provincie roku 798, pevnost Hohensalzburg (stavba od roku 1077), barokní centrum a Mozartovo rodiště v Getreidegasse. Historické centrum je na seznamu UNESCO od roku 1996. Reprezentativní bod je Residenzplatz; mapový výřez zahrnuje katedrálu, rezidenci, pevnostní kopec a okolní historické ulice.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }

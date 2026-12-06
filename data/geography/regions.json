@@ -1,5 +1,5 @@
 {
-  "registry_version": 99,
+  "registry_version": 100,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -1315,7 +1315,9 @@
       "type": "administrative",
       "record_status": "active",
       "publication_status": "source_implemented",
-      "destination_ids": [],
+      "destination_ids": [
+        "at-salzburg"
+      ],
       "child_region_ids": [],
       "supported_languages": [
         "cs",
