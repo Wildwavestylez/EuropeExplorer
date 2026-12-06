@@ -1,5 +1,5 @@
 {
-  "registry_version": 114,
+  "registry_version": 115,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -5792,6 +5792,47 @@
       ],
       "editorial_notes": "Samostatná památková destinace na hradním návrší nad Dunajem; historické sídlo, součást Slovenského národního muzea, korunovační tradice a barokní zahrada. Samostatná landing page navazuje na městskou stránku Bratislavy a je samostatným bodem pro evropskou síť souvisejících destinací.",
       "created_from": "landmark_landing_page"
+    },
+    {
+      "id": "sk-malacky",
+      "name": "Malacky",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/malacky",
+      "source_file": "functions/[lang]/places/slovakia/malacky.js",
+      "coordinates": {
+        "lat": 48.437,
+        "lon": 17.0205
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Malacky",
+        "de": "Malacky",
+        "en": "Malacky",
+        "es": "Malacky",
+        "fr": "Malacky",
+        "it": "Malacky",
+        "nl": "Malacky"
+      },
+      "aliases": [
+        "Malatzka"
+      ],
+      "editorial_notes": "Okresní město na jižním Záhoří; historickou identitu utvářelo panství Pálffyů, Pálffyovský kaštieľ s parkem, františkánský klášter s kaplí Svatých schodů a maurská synagoga.",
+      "created_from": "city_landing_page"
     }
   ]
 }
