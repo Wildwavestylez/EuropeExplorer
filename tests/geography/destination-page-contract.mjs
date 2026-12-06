@@ -131,6 +131,7 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   { file: 'chrudim.js', slug: '/places/czechia/chrudim', name: 'Chrudim', lat: '49.95127', lon: '15.79532' },
   { file: 'litomysl.js', slug: '/places/czechia/litomysl', name: 'Litomyšl', lat: '49.87361', lon: '16.31444' },
   { file: 'zidlochovice.js', slug: '/places/czechia/zidlochovice', name: 'Židlochovice', lat: '49.03725', lon: '16.61793', mapLat: '49.03725', mapLon: '16.61793', entityType: 'City' },
+  { file: 'slovakia/zilina.js', slug: '/places/slovakia/zilina', name: 'Žilina', lat: '49.2231', lon: '18.7394', mapLat: '49.22386', mapLon: '18.739616', entityType: 'City' },
 ]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
