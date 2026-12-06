@@ -45,6 +45,7 @@ export const COUNTRY_GUIDES = {
         }
       },
       {
+        "route": "/places/slovakia/trencin-region",
         "names": {
           "cs": "Trenčiansky kraj",
           "de": "Region Trenčín",
