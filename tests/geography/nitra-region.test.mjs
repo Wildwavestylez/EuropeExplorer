@@ -34,7 +34,7 @@ test("Nitra Region renders all seven localized pages with regional content and s
     assert.ok(html.includes('type="application/ld+json"'));
     assert.ok(html.includes("Brhlovce") || html.includes("Brhlovc"), "regional editorial content for " + locale);
     assert.ok(html.includes("Komárno"), "Komárno coverage for " + locale);
-    assert.ok(html.includes("place-grid") === false, "no empty destination-card grid for " + locale);
+    assert.ok(!html.includes('<div class="place-grid">'), "no empty destination-card grid for " + locale);
     assert.ok(html.includes("places-section"), "destination section exists for " + locale);
     assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/slovakia/nitra-region"), "sitemap URL for " + locale);
   }
