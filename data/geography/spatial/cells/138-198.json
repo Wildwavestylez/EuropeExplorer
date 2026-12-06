@@ -29,6 +29,37 @@
       "localized_names": {},
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-trencin",
+      "name": "Trenčín",
+      "route": "/places/slovakia/trencin",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.894444,
+        "lon": 18.040833
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trenčín",
+        "de": "Trentschin",
+        "en": "Trenčín",
+        "es": "Trenčín",
+        "fr": "Trenčín",
+        "it": "Trenčín",
+        "nl": "Trenčín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
