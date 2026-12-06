@@ -1,5 +1,5 @@
 {
-  "registry_version": 139,
+  "registry_version": 140,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -5247,6 +5247,42 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "sk-bytca",
+      "name": "Bytča",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/bytca",
+      "source_file": "functions/[lang]/places/slovakia/bytca.js",
+      "coordinates": {
+        "lat": 49.2233,
+        "lon": 18.55883
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [
+        "Biccse",
+        "Nagybiccse",
+        "Bitcha",
+        "Veľká Bytča"
+      ],
+      "editorial_notes": "Město v Horním Pováží a okresní centrum Žilinského kraje. Reprezentativním jádrem příběhu je renesanční kaštieľ postavený v letech 1571–1574 na starších gotických základech a Sobášný palác, který nechal Juraj Thurzo vybudovat roku 1601 pro svatební hostiny svých sedmi dcer. Historické Námestie Slovenskej republiky si zachovalo původní půdorys; kostel Všech svatých je písemně doložen od roku 1392. Město je doloženo v pramenech roku 1234 a jako město se samosprávou roku 1378.",
+      "created_from": "city_landing_page_research"
     },
     {
       "id": "cz-boskovice",
