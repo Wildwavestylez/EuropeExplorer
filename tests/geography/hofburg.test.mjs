@@ -8,7 +8,7 @@ const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 const PAGE = { file:'austria/hofburg.js', slug:'/places/austria/hofburg', name:'Hofburg', lat:'48.2066', lon:'16.3665', mapLat:'48.2066', mapLon:'16.3665', entityType:'TouristAttraction' }
 function extractStory(html) {
- const match=html.match(/<section class="story"[^>]*><article><h2[^>]*>[\\s\\S]*?<\\/h2><p>([\\s\\S]*?)<\\/p>/)
+ const match=html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
  assert.ok(match,'Hofburg editorial story must be rendered')
  return match[1].replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>')
 }
@@ -23,7 +23,7 @@ test('Hofburg renders the destination contract and researched story in all seven
   assert.ok(html.includes('Sandor Somkuti'),locale+' photo author')
   const story=extractStory(html)
   assert.ok(story.length>=700&&story.length<=800,locale+' story length is '+story.length)
-  assert.ok(html.includes('18')&&html.includes('19')&&html.includes('2.600')||html.includes('2,600'),locale+' architectural scale fact')
+  assert.ok(html.includes('18')&&html.includes('19')&&/2[., ]?600/.test(html),locale+' architectural scale fact')
   assert.ok(html.includes('href="/'+locale+'/places/austria/vienna"'),locale+' Vienna parent breadcrumb')
  }
 })
