@@ -88,13 +88,13 @@ Do not hand-edit generated relation shards or the generated loader.
 
 Keep `it-rome` as a global destination. Its European discovery list should be based on genuinely nearby independent destinations in Lazio and elsewhere in Europe as the registry grows.
 
-Assign `local_cluster` to the Rome-area pages:
+Assign `local_cluster` to the Rome-area pages (all five already have `parent_id: "it-rome"`):
 
 - `it-rome-ancient` — Ancient Rome
 - `it-rome-historic-centre` — Historic Centre
 - `it-rome-north-villa-borghese` — Northern Rome & Villa Borghese
 - `it-rome-trastevere` — Trastevere
-- the Rome Vatican area page, after confirming its exact registry ID and parent relationship
+- `it-vatican` — the Vatican area page
 
 The Vatican remains a sovereign state with its correct `country_code: VA`. Its inclusion in the Rome visitor-area cluster is a deliberate navigation relationship, not a claim that Vatican City is part of Italy or an Italian administrative district.
 
