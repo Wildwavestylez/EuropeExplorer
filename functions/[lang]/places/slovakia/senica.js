@@ -3,13 +3,13 @@ import { destinationDiscoveryHtml } from "../../../_lib/destination-discovery.js
 
 const SITE = "https://europe-explorer.org";
 const SLUG = "/places/slovakia/senica";
-const CENTER = { lat: "48.6800", lon: "17.3675", zoom: "16" };
+const CENTER = { lat: "48.6815", lon: "17.3683", zoom: "16" };
 const PHOTO = {
-  src: "https://upload.wikimedia.org/wikipedia/commons/6/6a/Kostol_senica3.jpg",
-  filePage: "https://commons.wikimedia.org/wiki/File:Kostol_senica3.jpg",
-  author: "Akul59",
-  license: "CC BY-SA 4.0",
-  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/"
+  src: "https://upload.wikimedia.org/wikipedia/commons/2/21/Senica_kastiel.jpg",
+  filePage: "https://commons.wikimedia.org/wiki/File:Senica_kastiel.jpg",
+  author: "Stanislav Doronenko",
+  license: "CC BY 3.0",
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0/"
 };
 const SUPPORTED = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const COUNTRY = {
@@ -25,107 +25,107 @@ const REGION = {
 const LANGS = {
   cs: {
     locale: "cs_SK",
-    title: "Senica – historická křižovatka Záhoří a město České cesty | Europe Explorer",
-    description: "Objevte Senici na Záhoří: středověkou Českou cestu, kostel Navštívení Panny Marie, gotickou kapli svaté Anny a Záhorskou galerii.",
-    kicker: "Město na staré obchodní cestě severního Záhoří",
-    lead: "Senica vyrostla na důležité trase mezi Moravou a Uherskem. Její příběh spojuje středověké obchodní privilegia, šlechtický hrad Branč, proměny reformace i historické kostely v centru města.",
-    support: "Na mapě Europe Exploreru můžete prozkoumat historické centrum Senice i zajímavá místa severního Záhoří.",
+    title: "Senica – město na České cestě a domov Záhorské galerie | Europe Explorer",
+    description: "Objevte Senici na severu Záhoří: středověkou Českou cestu, městské výsady z roku 1396, kostel Panny Marie a kaštieľ Machatka.",
+    kicker: "Středověká obchodní cesta a šlechtický kaštieľ v srdci Záhoří",
+    lead: "Na severu Záhoří se potkává příběh středověké obchodní trasy s historickými kostely a pozdně barokním kaštieľem Machatka, v němž dnes sídlí Záhorská galerie Jána Mudrocha.",
+    support: "Mapu Europe Exploreru otevřete přímo nad centrem Senice; dostupné zajímavosti se zobrazí podle aktuálního mapového pokrytí.",
     cta: "Prozkoumat Senici na mapě",
-    storyTitle: "Město, kterým procházela Česká cesta",
-    story: "Senica leží na severu Záhoří, na staré trase mezi Moravou a Uherskem. Archeologické nálezy dokládají pravěké osídlení a první písemná zmínka pochází z roku 1256. Městem vedla středověká Česká cesta, po níž putovali obchodníci mezi českými zeměmi a Uherskem. Roku 1396 udělil Senici městská privilegia Stibor ze Stiboríc; v roce 1419 potvrdil král Zikmund její tržní výsady. Vývoj ovlivňoval hrad Branč a rod Nyáryů, který se kolem roku 1570 přiklonil k reformaci. Na Náměstí oslobodenia stojí kostel Navštívení Panny Marie, postavený roku 1631 jako evangelický a od roku 1654 katolický. Nedaleko se nachází gotická kaple svaté Anny z počátku 15. století. Město doplňuje také klasicistní evangelický kostel; kaštieľ dnes hostí Záhorskou galerii.",
+    storyTitle: "Město, které vyrostlo na České cestě",
+    story: "Senica vyrostla na České cestě, středověké obchodní trase mezi Budínem a Prahou, která přiváděla do severního Záhoří kupce i řemeslníky. První písemná zmínka o osadě pochází z roku 1256. Dne 24. června 1396 udělil Stibor ze Stiboríc Senici městské výsady: obyvatelé mohli volit richtáře a radu a získali vlastní soudní pravomoci. Král Zikmund Lucemburský roku 1419 potvrdil obchodní privilegia a právo pořádat výroční trhy. Vývoj města ovlivňovalo panství hradu Branč i rod Nyáryů, který se kolem roku 1570 přiklonil k reformaci. Na Náměstí oslobodenia stojí kostel Panny Marie, původně evangelický chrám z roku 1631, jenž přešel ke katolíkům v roce 1654. Nedaleko se nachází gotická kaple svaté Anny. Kaštieľ Machatka dnes hostí Záhorskou galerii Jána Mudrocha.",
     factLabel: "Věděli jste?",
-    fact: "Senica získala městská privilegia od Stibora ze Stiboríc roku 1396. Král Zikmund jí roku 1419 potvrdil také tržní výsady.",
-    imageAlt: "Kostel Navštívení Panny Marie na Náměstí oslobodenia v Senici",
+    fact: "Nejstarší dochovaná písemnost Senice je listina z roku 1464, která zachovává doslovný přepis městských výsad udělených roku 1396.",
+    imageAlt: "Pozdně barokní kaštieľ Machatka, dnešní sídlo Záhorské galerie Jána Mudrocha v Senici",
     back: "Zpět na Europe Explorer"
   },
   de: {
     locale: "de_SK",
-    title: "Senica – historische Handelsstadt in der Záhorie | Europe Explorer",
-    description: "Entdecken Sie Senica in der Záhorie: die mittelalterliche Böhmische Straße, die Kirche Mariä Heimsuchung und die Záhorie-Galerie.",
-    kicker: "Eine Stadt an der alten Handelsroute durch die nördliche Záhorie",
-    lead: "Senica entstand an einer wichtigen Verbindung zwischen Mähren und Ungarn. Ihre Geschichte vereint mittelalterliche Handelsrechte, die nahe Burg Branč, die Reformation und historische Kirchen im Stadtzentrum.",
-    support: "Auf der Europe-Explorer-Karte können Sie die Altstadt von Senica und interessante Orte in der nördlichen Záhorie erkunden.",
+    title: "Senica – historische Handelsstadt an der Böhmischen Straße | Europe Explorer",
+    description: "Entdecken Sie Senica in der Záhorie: die mittelalterliche Böhmische Straße, Stadtrechte von 1396, die Marienkirche und das Herrenhaus Machatka.",
+    kicker: "Eine alte Handelsroute und ein Adelssitz im Norden der Záhorie",
+    lead: "Im Norden der Záhorie treffen die Geschichte einer mittelalterlichen Handelsroute, historische Kirchen und das spätbarocke Herrenhaus Machatka aufeinander, in dem heute die Záhorie-Galerie von Ján Mudroch untergebracht ist.",
+    support: "Die Europe-Explorer-Karte öffnet direkt das Zentrum von Senica; verfügbare Sehenswürdigkeiten richten sich nach dem aktuellen Kartenbestand.",
     cta: "Senica auf der Karte entdecken",
     storyTitle: "Eine Stadt an der mittelalterlichen Böhmischen Straße",
-    story: "Senica liegt im Norden der Záhorie an einer alten Route zwischen Mähren und Ungarn. Funde belegen eine vorgeschichtliche Besiedlung; erstmals schriftlich erwähnt wird der Ort 1256. Durch die Stadt führte die mittelalterliche Böhmische Straße, auf der Händler zwischen Böhmen und Ungarn reisten. 1396 verlieh Stibor von Stiboritz Senica Stadtrechte, 1419 bestätigte König Sigismund die Marktrechte. Die Burg Branč und die Familie Nyáry prägten die Entwicklung; um 1570 wandte sich die Familie der Reformation zu. Am Platz Námestie oslobodenia steht die 1631 evangelisch errichtete Kirche Mariä Heimsuchung, die 1654 katholisch wurde. Die gotische Annakapelle aus dem frühen 15. Jahrhundert liegt nahebei. Das Herrenhaus beherbergt heute die Záhorie-Galerie.",
+    story: "Senica entstand an der Böhmischen Straße, einer mittelalterlichen Handelsroute zwischen Buda und Prag. Sie brachte Kaufleute in den Norden der Záhorie. Erstmals erwähnt wird der Ort 1256. Am 24. Juni 1396 verlieh Stibor von Stiboritz Senica Stadtrechte: Die Einwohner durften Richter und Stadtrat wählen und erhielten eigene Gerichtsbefugnisse. König Sigismund bestätigte 1419 Handelsprivilegien und Jahrmärkte. Die Stadtgeschichte prägten die nahe Burg Branč und die Familie Nyáry, die sich um 1570 der Reformation anschloss. Am Platz Námestie oslobodenia steht die Marienkirche, 1631 evangelisch errichtet und 1654 katholisch geworden. In der Nähe liegt die gotische Annakapelle. Das spätbarocke Herrenhaus Machatka beherbergt heute die Záhorie-Galerie von Ján Mudroch.",
     factLabel: "Schon gewusst?",
-    fact: "Senica erhielt 1396 von Stibor von Stiboritz Stadtrechte. König Sigismund bestätigte 1419 zusätzlich die Marktrechte.",
-    imageAlt: "Die Kirche Mariä Heimsuchung am Platz Námestie oslobodenia in Senica",
+    fact: "Die älteste erhaltene Urkunde Senicas stammt aus dem Jahr 1464 und überliefert den Wortlaut der 1396 verliehenen Stadtrechte.",
+    imageAlt: "Das spätbarocke Herrenhaus Machatka, heute Sitz der Záhorie-Galerie von Ján Mudroch in Senica",
     back: "Zurück zu Europe Explorer"
   },
   en: {
     locale: "en_SK",
-    title: "Senica – a historic crossroads in the Záhorie region | Europe Explorer",
-    description: "Discover Senica in Záhorie: the medieval Bohemian Road, the Church of the Visitation, St Anne’s Chapel and the Záhorie Gallery.",
-    kicker: "A town shaped by an old trade route through northern Záhorie",
-    lead: "Senica grew along an important route between Moravia and the Kingdom of Hungary. Its story brings together medieval trading privileges, nearby Branč Castle, the Reformation and historic churches in the town centre.",
-    support: "Explore Senica’s historic centre and places of interest across northern Záhorie on the Europe Explorer map.",
+    title: "Senica – a historic town on the medieval Bohemian Road | Europe Explorer",
+    description: "Discover Senica in northern Záhorie: the medieval Bohemian Road, town privileges granted in 1396, the Church of the Virgin Mary and Machatka Manor.",
+    kicker: "A medieval trade route and a manor reborn as a gallery",
+    lead: "In northern Záhorie, the story of a medieval trade route meets historic churches and the late-Baroque Machatka Manor, now home to the Ján Mudroch Záhorie Gallery.",
+    support: "Open the Europe Explorer map at Senica’s centre; available points of interest depend on current map coverage.",
     cta: "Explore Senica on the map",
-    storyTitle: "A town on the medieval Bohemian Road",
-    story: "Senica lies in northern Záhorie, on an old route linking Moravia with Hungary. Archaeological finds point to prehistoric settlement; the town is first mentioned in writing in 1256. The medieval Bohemian Road passed through here, carrying merchants between the Czech lands and Hungary. In 1396, Stibor of Stiborice granted Senica town privileges; in 1419, King Sigismund confirmed its market rights. Branč Castle and the Nyáry family shaped its development, with the family embracing the Reformation around 1570. On Námestie oslobodenia stands the Church of the Visitation, built as a Protestant church in 1631 and transferred to Catholic use in 1654. The nearby Gothic Chapel of St Anne dates from the early fifteenth century. The manor now houses the Záhorie Gallery.",
+    storyTitle: "A town shaped by the Bohemian Road",
+    story: "Senica grew along the Bohemian Road, a medieval trade route linking Buda with Prague and bringing merchants through northern Záhorie. The settlement was first recorded in 1256. On 24 June 1396, Stibor of Stiborice granted Senica town privileges: residents could elect their judge and council and exercise local judicial powers. In 1419, King Sigismund confirmed trading rights and annual markets. Nearby Branč Castle and the Nyáry family shaped the town’s history; the family embraced the Reformation around 1570. On Námestie oslobodenia stands the Church of the Virgin Mary, built as a Protestant church in 1631 and transferred to Catholic use in 1654. The nearby Gothic Chapel of St Anne adds an older layer to the centre. The late-Baroque Machatka manor now houses the Ján Mudroch Záhorie Gallery.",
     factLabel: "Did you know?",
-    fact: "Senica received town privileges from Stibor of Stiborice in 1396. King Sigismund confirmed its market rights in 1419.",
-    imageAlt: "The Church of the Visitation of the Virgin Mary on Námestie oslobodenia in Senica",
+    fact: "Senica’s oldest surviving written record is a 1464 charter preserving a verbatim copy of the town privileges granted in 1396.",
+    imageAlt: "The late-Baroque Machatka Manor, now home to the Ján Mudroch Záhorie Gallery in Senica",
     back: "Back to Europe Explorer"
   },
   es: {
     locale: "es_SK",
-    title: "Senica – una histórica encrucijada de la región de Záhorie | Europe Explorer",
-    description: "Descubre Senica, en Záhorie: la medieval Ruta Bohemia, la iglesia de la Visitación, la capilla de Santa Ana y la Galería de Záhorie.",
-    kicker: "Una ciudad marcada por una antigua ruta comercial del norte de Záhorie",
-    lead: "Senica creció junto a una importante ruta entre Moravia y el Reino de Hungría. Su historia reúne privilegios comerciales medievales, el cercano castillo de Branč, la Reforma y templos históricos en el centro.",
-    support: "Explora el centro histórico de Senica y otros lugares interesantes del norte de Záhorie en el mapa de Europe Explorer.",
+    title: "Senica – ciudad histórica en la Ruta Bohemia medieval | Europe Explorer",
+    description: "Descubre Senica, en el norte de Záhorie: la Ruta Bohemia medieval, los privilegios urbanos de 1396, la iglesia de la Virgen María y el palacete Machatka.",
+    kicker: "Una antigua ruta comercial y un palacete convertido en galería",
+    lead: "En el norte de Záhorie, la historia de una ruta comercial medieval se encuentra con iglesias históricas y el palacete tardobarroco Machatka, hoy sede de la Galería Záhorie de Ján Mudroch.",
+    support: "Abre el mapa de Europe Explorer directamente sobre el centro de Senica; los puntos disponibles dependen de la cobertura cartográfica actual.",
     cta: "Explorar Senica en el mapa",
-    storyTitle: "Una ciudad en la medieval Ruta Bohemia",
-    story: "Senica está en el norte de Záhorie, en una ruta entre Moravia y Hungría. Los hallazgos arqueológicos prueban un poblamiento prehistórico y la primera mención escrita data de 1256. Por aquí pasaba la medieval Ruta Bohemia, utilizada por comerciantes entre las tierras checas y Hungría. En 1396, Stibor de Stiborice concedió privilegios urbanos y, en 1419, el rey Segismundo confirmó los derechos de mercado. El castillo de Branč y la familia Nyáry influyeron en su desarrollo; hacia 1570, esta familia adoptó la Reforma. En la plaza Námestie oslobodenia se alza la iglesia de la Visitación, construida en 1631 como templo evangélico y convertida al culto católico en 1654. Cerca está la capilla gótica de Santa Ana, de comienzos del siglo XV. La mansión alberga hoy la Galería de Záhorie.",
+    storyTitle: "Una ciudad marcada por la Ruta Bohemia",
+    story: "Senica creció junto a la Ruta Bohemia, vía comercial medieval entre Buda y Praga que llevaba comerciantes al norte de Záhorie. La primera mención escrita data de 1256. El 24 de junio de 1396, Stibor de Stiborice concedió privilegios urbanos: los habitantes pudieron elegir juez y concejo y obtuvieron competencias judiciales propias. En 1419, el rey Segismundo confirmó los derechos comerciales y los mercados anuales. La historia local estuvo ligada al castillo de Branč y a la familia Nyáry, que adoptó la Reforma hacia 1570. En la plaza Námestie oslobodenia se encuentra la iglesia de la Virgen María, construida como templo evangélico en 1631 y convertida al culto católico en 1654. Cerca está la capilla gótica de Santa Ana. El palacete Machatka alberga hoy la Galería Záhorie de Ján Mudroch.",
     factLabel: "¿Sabías que…?",
-    fact: "Senica recibió privilegios urbanos de Stibor de Stiborice en 1396. El rey Segismundo confirmó sus derechos de mercado en 1419.",
-    imageAlt: "La iglesia de la Visitación de la Virgen María en la plaza Námestie oslobodenia de Senica",
+    fact: "El documento más antiguo conservado de Senica data de 1464 y transcribe literalmente los privilegios urbanos concedidos en 1396.",
+    imageAlt: "El palacete tardobarroco Machatka, actual sede de la Galería Záhorie de Ján Mudroch en Senica",
     back: "Volver a Europe Explorer"
   },
   fr: {
     locale: "fr_SK",
-    title: "Senica – carrefour historique de la région de Záhorie | Europe Explorer",
-    description: "Découvrez Senica, en Záhorie : la route médiévale de Bohême, l’église de la Visitation, la chapelle Sainte-Anne et la Galerie de Záhorie.",
-    kicker: "Une ville façonnée par une ancienne route commerciale du nord de la Záhorie",
-    lead: "Senica s’est développée sur un axe important entre la Moravie et le royaume de Hongrie. Son histoire associe privilèges commerciaux médiévaux, château voisin de Branč, Réforme et églises historiques au cœur de la ville.",
-    support: "Explorez le centre historique de Senica et les lieux intéressants du nord de la Záhorie sur la carte Europe Explorer.",
+    title: "Senica – ville historique sur la route médiévale de Bohême | Europe Explorer",
+    description: "Découvrez Senica, au nord de la Záhorie : la route médiévale de Bohême, les privilèges urbains de 1396, l’église de la Vierge Marie et le manoir Machatka.",
+    kicker: "Une ancienne route commerciale et un manoir devenu galerie",
+    lead: "Dans le nord de la Záhorie, l’histoire d’une route commerciale médiévale rencontre des églises anciennes et le manoir Machatka, de style baroque tardif, qui accueille aujourd’hui la Galerie Záhorie de Ján Mudroch.",
+    support: "La carte Europe Explorer s’ouvre directement sur le centre de Senica ; les lieux affichés dépendent de la couverture cartographique actuelle.",
     cta: "Explorer Senica sur la carte",
-    storyTitle: "Une ville sur la route médiévale de Bohême",
-    story: "Senica se situe au nord de la région de Záhorie, sur une ancienne route entre la Moravie et la Hongrie. Des vestiges attestent une occupation ancienne ; la première mention écrite date de 1256. La route de Bohême traversait la ville et reliait les pays tchèques à la Hongrie. En 1396, Stibor de Stiborice accorda à Senica des privilèges urbains ; en 1419, le roi Sigismond confirma ses droits de marché. Le château de Branč et la famille Nyáry marquèrent son histoire ; vers 1570, celle-ci adopta la Réforme. Sur la place Námestie oslobodenia se dresse l’église de la Visitation, construite en 1631 comme temple évangélique avant de devenir catholique en 1654. La chapelle gothique Sainte-Anne, du début du XVe siècle, se trouve à proximité. Le manoir abrite aujourd’hui la Galerie de Záhorie.",
+    storyTitle: "Une ville façonnée par la route de Bohême",
+    story: "Senica s’est développée sur la route de Bohême, axe commercial médiéval reliant Buda à Prague dans le nord de la Záhorie. La première mention écrite date de 1256. Le 24 juin 1396, Stibor de Stiboritz accorda des privilèges urbains : les habitants pouvaient élire leur juge et leur conseil et exercer des compétences judiciaires. En 1419, le roi Sigismond confirma les droits commerciaux et les marchés annuels. L’histoire locale fut marquée par le château de Branč et la famille Nyáry, qui adopta la Réforme vers 1570. Sur la place Námestie oslobodenia se trouve l’église de la Vierge Marie, construite comme temple évangélique en 1631 avant de devenir catholique en 1654. La chapelle gothique Sainte-Anne est toute proche. Le manoir Machatka accueille aujourd’hui la Galerie Záhorie de Ján Mudroch.",
     factLabel: "Le saviez-vous ?",
-    fact: "Senica reçut ses privilèges urbains de Stibor de Stiborice en 1396. Le roi Sigismond confirma ses droits de marché en 1419.",
-    imageAlt: "L’église de la Visitation de la Vierge Marie sur la place Námestie oslobodenia à Senica",
+    fact: "Le plus ancien document conservé de Senica date de 1464 ; il reproduit mot pour mot les privilèges urbains accordés en 1396.",
+    imageAlt: "Le manoir Machatka de style baroque tardif, qui abrite aujourd’hui la Galerie Záhorie de Ján Mudroch à Senica",
     back: "Retour à Europe Explorer"
   },
   it: {
     locale: "it_SK",
-    title: "Senica – crocevia storico della regione di Záhorie | Europe Explorer",
-    description: "Scopri Senica, nella regione di Záhorie: la Via Boema medievale, la chiesa della Visitazione, la cappella di Sant’Anna e la Galleria di Záhorie.",
-    kicker: "Una città segnata da un’antica via commerciale nel nord di Záhorie",
-    lead: "Senica si sviluppò lungo un’importante via tra la Moravia e il Regno d’Ungheria. La sua storia intreccia privilegi commerciali medievali, il vicino castello di Branč, la Riforma e chiese storiche nel centro.",
-    support: "Esplora il centro storico di Senica e i luoghi interessanti del nord di Záhorie sulla mappa di Europe Explorer.",
+    title: "Senica – città storica lungo la Via Boema medievale | Europe Explorer",
+    description: "Scopri Senica, nel nord di Záhorie: la Via Boema medievale, i privilegi cittadini del 1396, la chiesa della Vergine Maria e il palazzo Machatka.",
+    kicker: "Un’antica via commerciale e un palazzo trasformato in galleria",
+    lead: "Nel nord di Záhorie, la storia di una rotta commerciale medievale incontra chiese storiche e il palazzo tardo-barocco Machatka, oggi sede della Galleria Záhorie di Ján Mudroch.",
+    support: "La mappa di Europe Explorer si apre direttamente sul centro di Senica; i luoghi visibili dipendono dalla copertura cartografica attuale.",
     cta: "Esplora Senica sulla mappa",
-    storyTitle: "Una città lungo la medievale Via Boema",
-    story: "Senica si trova nel nord della regione di Záhorie, lungo un’antica via tra la Moravia e l’Ungheria. Reperti archeologici attestano insediamenti antichi; la prima menzione scritta è del 1256. La medievale Via Boema attraversava la città e collegava le terre ceche all’Ungheria. Nel 1396 Stibor di Stiborice concesse a Senica privilegi cittadini; nel 1419 il re Sigismondo confermò i diritti di mercato. Il castello di Branč e la famiglia Nyáry ne influenzarono lo sviluppo; intorno al 1570 la famiglia aderì alla Riforma. In piazza Námestie oslobodenia sorge la chiesa della Visitazione, costruita nel 1631 come tempio evangelico e passata al culto cattolico nel 1654. La vicina cappella gotica di Sant’Anna risale ai primi del Quattrocento. Il palazzo ospita oggi la Galleria di Záhorie.",
+    storyTitle: "Una città lungo la Via Boema medievale",
+    story: "Senica crebbe lungo la Via Boema, rotta commerciale medievale tra Buda e Praga che attraversava il nord di Záhorie. La prima menzione scritta risale al 1256. Il 24 giugno 1396 Stibor di Stiborice concesse a Senica i privilegi cittadini: gli abitanti poterono eleggere giudice e consiglio e ottennero competenze giudiziarie locali. Nel 1419 re Sigismondo confermò i diritti commerciali e i mercati annuali. La storia cittadina fu legata al vicino castello di Branč e alla famiglia Nyáry, che aderì alla Riforma intorno al 1570. In piazza Námestie oslobodenia sorge la chiesa della Vergine Maria, costruita nel 1631 come tempio evangelico e passata al culto cattolico nel 1654. Poco distante si trova la cappella gotica di Sant’Anna. Il palazzo Machatka ospita oggi la Galleria Záhorie di Ján Mudroch.",
     factLabel: "Lo sapevi?",
-    fact: "Senica ricevette i privilegi cittadini da Stibor di Stiborice nel 1396. Nel 1419 il re Sigismondo ne confermò i diritti di mercato.",
-    imageAlt: "La chiesa della Visitazione della Vergine Maria in piazza Námestie oslobodenia a Senica",
+    fact: "Il più antico documento conservato di Senica risale al 1464 e trascrive fedelmente i privilegi cittadini concessi nel 1396.",
+    imageAlt: "Il palazzo tardo-barocco Machatka, oggi sede della Galleria Záhorie di Ján Mudroch a Senica",
     back: "Torna a Europe Explorer"
   },
   nl: {
     locale: "nl_SK",
-    title: "Senica – historische handelsstad in de regio Záhorie | Europe Explorer",
-    description: "Ontdek Senica in Záhorie: de middeleeuwse Boheemse Weg, de kerk van Maria Visitatie, de Sint-Ann kapel en de Záhoriegalerie.",
-    kicker: "Een stad gevormd door een oude handelsroute in noordelijk Záhorie",
-    lead: "Senica groeide langs een belangrijke route tussen Moravië en het Koninkrijk Hongarije. De geschiedenis verbindt middeleeuwse handelsrechten, het nabijgelegen kasteel Branč, de Reformatie en historische kerken in het centrum.",
-    support: "Verken het historische centrum van Senica en interessante plekken in noordelijk Záhorie op de Europe Explorer-kaart.",
+    title: "Senica – historische stad aan de middeleeuwse Boheemse Weg | Europe Explorer",
+    description: "Ontdek Senica in noordelijk Záhorie: de middeleeuwse Boheemse Weg, stadsprivileges uit 1396, de Mariakerk en landhuis Machatka.",
+    kicker: "Een oude handelsroute en een landhuis met een nieuw cultureel leven",
+    lead: "In noordelijk Záhorie komen het verhaal van een middeleeuwse handelsroute, historische kerken en het laatbarokke landhuis Machatka samen, tegenwoordig de thuisbasis van de Záhoriegalerie van Ján Mudroch.",
+    support: "Open de Europe Explorer-kaart direct op het centrum van Senica; beschikbare bezienswaardigheden zijn afhankelijk van de actuele kaartdekking.",
     cta: "Ontdek Senica op de kaart",
-    storyTitle: "Een stad aan de middeleeuwse Boheemse Weg",
-    story: "Senica ligt in het noorden van Záhorie, aan een oude route tussen Moravië en Hongarije. Archeologische vondsten wijzen op prehistorische bewoning; de eerste schriftelijke vermelding dateert uit 1256. De middeleeuwse Boheemse Weg liep door de stad en verbond de Tsjechische landen met Hongarije. In 1396 verleende Stibor van Stiborice Senica stadsrechten; in 1419 bevestigde koning Sigismund de marktrechten. Kasteel Branč en de familie Nyáry beïnvloedden de geschiedenis; rond 1570 koos de familie voor de Reformatie. Aan het plein Námestie oslobodenia staat de kerk van Maria Visitatie, in 1631 gebouwd als protestantse kerk en in 1654 katholiek geworden. De gotische Sint-Ann kapel vlakbij dateert uit het begin van de vijftiende eeuw. Het herenhuis huisvest nu de Záhoriegalerie.",
+    storyTitle: "Een stad gevormd door de Boheemse Weg",
+    story: "Senica groeide langs de Boheemse Weg, een middeleeuwse handelsroute tussen Boeda en Praag door noordelijk Záhorie. De nederzetting werd voor het eerst vermeld in 1256. Op 24 juni 1396 verleende Stibor van Stiborice Senica stadsprivileges: inwoners mochten hun rechter en stadsraad kiezen en kregen zelfstandige rechtspraak. In 1419 bevestigde koning Sigismund de handelsrechten en jaarmarkten. De geschiedenis was verbonden met kasteel Branč en de familie Nyáry, die zich rond 1570 bij de Reformatie aansloot. Aan het plein Námestie oslobodenia staat de Mariakerk, in 1631 gebouwd als protestantse kerk en in 1654 katholiek geworden. Vlakbij ligt de gotische Sint-Annkapel. Het landhuis Machatka huisvest nu de Záhoriegalerie van Ján Mudroch.",
     factLabel: "Wist je dat?",
-    fact: "Senica kreeg in 1396 stadsrechten van Stibor van Stiborice. Koning Sigismund bevestigde de marktrechten in 1419.",
-    imageAlt: "De kerk van Maria Visitatie aan het plein Námestie oslobodenia in Senica",
+    fact: "Het oudste bewaarde document van Senica dateert uit 1464 en bevat een letterlijke kopie van de stadsprivileges uit 1396.",
+    imageAlt: "Het laatbarokke landhuis Machatka, tegenwoordig de thuisbasis van de Záhoriegalerie van Ján Mudroch in Senica",
     back: "Terug naar Europe Explorer"
   }
 };
@@ -155,7 +155,8 @@ export async function onRequestGet({ params }) {
   const region = regionRegistry.regions.find(item => item.id === "sk-trnava-region");
   if (!region || region.record_status !== "active" ||
       !["source_implemented", "published"].includes(region.publication_status) ||
-      !region.route) {
+      !region.route || !region.source_file || !region.supported_languages?.includes(lang) ||
+      !region.destination_ids?.includes("sk-senica")) {
     return new Response("Not found", {
       status: 404, headers: { "content-type": "text/plain; charset=utf-8" }
     });
@@ -181,6 +182,8 @@ export async function onRequestGet({ params }) {
     {
       "@context": "https://schema.org", "@type": "City", name: "Senica",
       description: t.description, url: canonical,
+      alternateName: ["Szenice"],
+      containedInPlace: { "@type": "AdministrativeArea", name: REGION[lang] },
       geo: { "@type": "GeoCoordinates", latitude: 48.6800, longitude: 17.3675 },
       image: PHOTO.src
     },
@@ -195,8 +198,8 @@ export async function onRequestGet({ params }) {
 <title>${escapeHtml(t.title)}</title><meta name="description" content="${escapeHtml(t.description)}">
 <link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="x-default" href="${SITE}/en${SLUG}">${alternates}
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${escapeHtml(t.title)}"><meta property="og:description" content="${escapeHtml(t.description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${PHOTO.src}"><meta property="og:image:alt" content="${escapeHtml(t.imageAlt)}">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${PHOTO.src}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${escapeHtml(t.title)}"><meta property="og:description" content="${escapeHtml(t.description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${PHOTO.src}"><meta property="og:image:alt" content="${escapeHtml(t.imageAlt)}"><meta property="og:image:width" content="800"><meta property="og:image:height" content="530">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${escapeHtml(t.title)}"><meta name="twitter:description" content="${escapeHtml(t.description)}"><meta name="twitter:image" content="${PHOTO.src}">
 <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, "\\u003c")}</script>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
@@ -216,7 +219,7 @@ export async function onRequestGet({ params }) {
 <section class="hero"><div class="hero-inner">
 <nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/slovakia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span><a href="/${lang}${region.route}">${escapeHtml(REGION[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">Senica</span></nav>
 <div class="hero-grid"><div class="copy"><p class="kicker">${escapeHtml(t.kicker)}</p><h1>Senica</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><div class="hero-action"><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div></div>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="3024" height="4032" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">${escapeHtml(PHOTO.author)} / Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></div></section>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="800" height="530" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">${escapeHtml(PHOTO.author)} / Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 ${discovery}
 </main>
