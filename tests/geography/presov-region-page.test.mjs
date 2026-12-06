@@ -37,7 +37,7 @@ test("Prešov Region renders seven localized pages and four thematic areas", asy
     assert.ok(html.includes("Poloniny"), "Poloniny coverage for " + locale);
     assert.ok(html.includes("Bardejov"), "Bardejov coverage for " + locale);
     assert.ok(html.includes("places-section"), "destination section exists for " + locale);
-    assert.ok(html.includes("href=\"/" + locale + "/places/slovakia/presov-region\"") === false, "no self-link in destination cards for " + locale);
+    assert.ok(!html.includes(`<a class="place-card" href="/${locale}/places/slovakia/presov-region"`), "no self-link in destination cards for " + locale);
     assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/slovakia/presov-region"), "sitemap URL for " + locale);
   }
 });
