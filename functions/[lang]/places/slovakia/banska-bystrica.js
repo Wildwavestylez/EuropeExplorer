@@ -5,7 +5,7 @@ const SITE = "https://europe-explorer.org";
 const SLUG = "/places/slovakia/banska-bystrica";
 const CENTER = { lat: "48.7354", lon: "19.1455", zoom: "16" };
 const PHOTO = {
-  src: "https://upload.wikimedia.org/wikipedia/commons/8/80/Banska_Bystrica_-_SNP_Square%2C_Clock_Tower.jpg",
+  src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Banska_Bystrica_-_SNP_Square%2C_Clock_Tower.jpg/1280px-Banska_Bystrica_-_SNP_Square%2C_Clock_Tower.jpg",
   filePage: "https://commons.wikimedia.org/wiki/File:Banska_Bystrica_-_SNP_Square,_Clock_Tower.jpg",
   author: "Ingo Mehling",
   license: "CC BY-SA 4.0",
