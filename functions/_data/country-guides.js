@@ -274,16 +274,7 @@ export const COUNTRY_GUIDES = {
                       "nl": "Linz, de Donau, het Mühlviertel en de meren van het Salzkammergut rond Hallstatt."
                 }
           },
-          {
-                "names": {
-                      "cs": "Salcbursko",
-                      "de": "Salzburg",
-                      "en": "Salzburg",
-                      "es": "Salzburgo",
-                      "fr": "Salzbourg",
-                      "it": "Salisburgo",
-                      "nl": "Salzburg"
-                },
+
                 "descriptions": {
                       "cs": "Salcburk, barokní dědictví, jezera Salzkammergutu a horské oblasti Vysokých Taur.",
                       "de": "Salzburg, barockes Erbe, die Seen des Salzkammerguts und die Gebirgswelt der Hohen Tauern.",
