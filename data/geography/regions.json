@@ -1,5 +1,5 @@
 {
-  "registry_version": 96,
+  "registry_version": 97,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -1193,6 +1193,60 @@
       "indexing_status": "unknown",
       "route": "/places/slovakia/presov-region",
       "source_file": "functions/[lang]/places/slovakia/presov-region.js"
+    },
+    {
+      "id": "sk-kosice-region",
+      "name": "Košický kraj",
+      "country_codes": [
+        "SK"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "sk-kosice"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Košický kraj",
+        "de": "Region Košice",
+        "en": "Košice Region",
+        "es": "Región de Košice",
+        "fr": "Région de Košice",
+        "it": "Regione di Košice",
+        "nl": "Regio Košice"
+      },
+      "aliases": [
+        "Košický samosprávny kraj",
+        "Košice Region",
+        "Kosice Region"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SK"
+        ],
+        "bbox": [
+          20,
+          47.5,
+          22.6,
+          49
+        ]
+      },
+      "editorial_notes": "Administrativní kraj na jihovýchodě Slovenska s 11 okresy a rozlohou přibližně 6 754,3 km². Na jihu sousedí s Maďarskem, na východě s Ukrajinou, na severu s Prešovským a na západě s Banskobystrickým krajem. Zahrnuje historické oblasti Abov, Gemer, Spiš a Zemplín. Významné přírodní a kulturní oblasti zahrnují Košice, Slovenský kras s jeskyněmi UNESCO, Slovenský ráj, Dobšinskou ledovou jeskyni, Zemplínskou šíravu, Vihorlat, Tokajskou vinařskou oblast a historické sídlo Betliar. Zatím je v registru dokončených městských průvodců v regionu Košice dostupná samostatná stránka Košic.",
+      "created_from": "slovakia_regional_hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/kosice-region",
+      "source_file": "functions/[lang]/places/slovakia/kosice-region.js"
     }
   ]
 }
