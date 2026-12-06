@@ -194,9 +194,186 @@ export const COUNTRY_GUIDES = {
   austria: {
     code: 'AT', slug: '/places/austria', schemaName: 'Austria', alternateNames: ['Republic of Austria', 'Österreich'], center: { lat: 47.6, lon: 14.1, zoom: 7 },
     regions: [
-      { names: { cs:'Alpské západní Rakousko',de:'Alpines Westösterreich',en:'The Alpine west',es:'El oeste alpino',fr:'L’ouest alpin',it:'L’ovest alpino',nl:'Het alpine westen' }, descriptions: { cs:'Vorarlbersko a Tyrolsko: vysoké štíty, údolí a horské průsmyky.',de:'Vorarlberg und Tirol: hohe Gipfel, Täler und Alpenpässe.',en:'Vorarlberg and Tyrol: high peaks, valleys and Alpine passes.',es:'Vorarlberg y Tirol: altas cumbres, valles y puertos alpinos.',fr:'Le Vorarlberg et le Tyrol : sommets, vallées et cols alpins.',it:'Vorarlberg e Tirolo: alte vette, valli e passi alpini.',nl:'Vorarlberg en Tirol: hoge toppen, dalen en Alpenpassen.' } },
-      { names: { cs:'Dunaj a sever',de:'Donau und Norden',en:'The Danube and the north',es:'El Danubio y el norte',fr:'Le Danube et le nord',it:'Il Danubio e il nord',nl:'De Donau en het noorden' }, descriptions: { cs:'Horní a Dolní Rakousko s údolím Dunaje, lesy a historickými městy.',de:'Ober- und Niederösterreich mit Donautal, Wäldern und historischen Städten.',en:'Upper and Lower Austria, with the Danube valley, forests and historic towns.',es:'Alta y Baja Austria, con el valle del Danubio, bosques y ciudades históricas.',fr:'La Haute et la Basse-Autriche, entre vallée du Danube, forêts et villes historiques.',it:'Alta e Bassa Austria, tra valle del Danubio, foreste e città storiche.',nl:'Opper- en Neder-Oostenrijk, met de Donauvallei, bossen en historische steden.' } },
-      { names: { cs:'Vídeň, Štýrsko a jih',de:'Wien, Steiermark und Süden',en:'Vienna, Styria and the south',es:'Viena, Estiria y el sur',fr:'Vienne, la Styrie et le sud',it:'Vienna, Stiria e sud',nl:'Wenen, Stiermarken en het zuiden' }, descriptions: { cs:'Císařská metropole, vinařská krajina, jezera a jižní Alpy.',de:'Kaiserliche Metropole, Weinlandschaften, Seen und die südlichen Alpen.',en:'An imperial capital, wine country, lakes and the southern Alps.',es:'Una capital imperial, paisajes vinícolas, lagos y los Alpes meridionales.',fr:'Une capitale impériale, des paysages viticoles, des lacs et les Alpes du Sud.',it:'Una capitale imperiale, paesaggi vinicoli, laghi e Alpi meridionali.',nl:'Een keizerlijke hoofdstad, wijnlandschappen, meren en de zuidelijke Alpen.' } }
+          {
+                "names": {
+                      "cs": "Burgenlandsko",
+                      "de": "Burgenland",
+                      "en": "Burgenland",
+                      "es": "Burgenland",
+                      "fr": "Burgenland",
+                      "it": "Burgenland",
+                      "nl": "Burgenland"
+                },
+                "descriptions": {
+                      "cs": "Eisenstadt, Neziderské jezero, rákosiny a panonská vinařská krajina.",
+                      "de": "Eisenstadt, der Neusiedler See, Schilflandschaften und pannonische Weinregionen.",
+                      "en": "Eisenstadt, Lake Neusiedl, reed beds and Pannonian wine country.",
+                      "es": "Eisenstadt, el lago Neusiedl, carrizales y paisajes vinícolas panónicos.",
+                      "fr": "Eisenstadt, le lac de Neusiedl, les roselières et les vignobles pannonniens.",
+                      "it": "Eisenstadt, il lago di Neusiedl, i canneti e i paesaggi viticoli pannonici.",
+                      "nl": "Eisenstadt, het Neusiedler Meer, rietvelden en het Pannonische wijnland."
+                }
+          },
+          {
+                "names": {
+                      "cs": "Korutany",
+                      "de": "Kärnten",
+                      "en": "Carinthia",
+                      "es": "Carintia",
+                      "fr": "Carinthie",
+                      "it": "Carinzia",
+                      "nl": "Karinthië"
+                },
+                "descriptions": {
+                      "cs": "Klagenfurt, jezera s teplou vodou a jižní Alpy u hranic se Slovinskem a Itálií.",
+                      "de": "Klagenfurt, warme Badeseen und die südlichen Alpen an der Grenze zu Slowenien und Italien.",
+                      "en": "Klagenfurt, warm swimming lakes and the Southern Alps beside Slovenia and Italy.",
+                      "es": "Klagenfurt, lagos de baño templados y los Alpes meridionales junto a Eslovenia e Italia.",
+                      "fr": "Klagenfurt, des lacs propices à la baignade et les Alpes du Sud aux frontières slovène et italienne.",
+                      "it": "Klagenfurt, laghi balneabili e Alpi meridionali ai confini con Slovenia e Italia.",
+                      "nl": "Klagenfurt, warme zwemmeren en de zuidelijke Alpen bij Slovenië en Italië."
+                }
+          },
+          {
+                "names": {
+                      "cs": "Dolní Rakousko",
+                      "de": "Niederösterreich",
+                      "en": "Lower Austria",
+                      "es": "Baja Austria",
+                      "fr": "Basse-Autriche",
+                      "it": "Bassa Austria",
+                      "nl": "Neder-Oostenrijk"
+                },
+                "descriptions": {
+                      "cs": "Sankt Pölten, údolí Wachau na Dunaji, Weinviertel, Waldviertel a historické kláštery.",
+                      "de": "St. Pölten, das Donautal der Wachau, Weinviertel, Waldviertel und historische Klöster.",
+                      "en": "St Pölten, the Danube valley of the Wachau, wine country, forest uplands and historic abbeys.",
+                      "es": "Sankt Pölten, el valle del Danubio en Wachau, viñedos, tierras boscosas y abadías históricas.",
+                      "fr": "Saint-Pölten, la vallée danubienne de la Wachau, vignobles, plateaux boisés et abbayes historiques.",
+                      "it": "Sankt Pölten, la valle danubiana della Wachau, vigneti, altopiani boscosi e abbazie storiche.",
+                      "nl": "Sankt Pölten, het Donaudal van de Wachau, wijngebieden, bosrijke hooglanden en historische abdijen."
+                }
+          },
+          {
+                "names": {
+                      "cs": "Horní Rakousko",
+                      "de": "Oberösterreich",
+                      "en": "Upper Austria",
+                      "es": "Alta Austria",
+                      "fr": "Haute-Autriche",
+                      "it": "Alta Austria",
+                      "nl": "Opper-Oostenrijk"
+                },
+                "descriptions": {
+                      "cs": "Linec, Dunaj, Mühlviertel a jezerní krajina Solné komory kolem Hallstattu.",
+                      "de": "Linz, die Donau, das Mühlviertel und die Seenlandschaft des Salzkammerguts rund um Hallstatt.",
+                      "en": "Linz, the Danube, the Mühlviertel and the Salzkammergut lake district around Hallstatt.",
+                      "es": "Linz, el Danubio, Mühlviertel y los lagos de Salzkammergut alrededor de Hallstatt.",
+                      "fr": "Linz, le Danube, le Mühlviertel et les lacs du Salzkammergut autour de Hallstatt.",
+                      "it": "Linz, il Danubio, il Mühlviertel e i laghi del Salzkammergut intorno a Hallstatt.",
+                      "nl": "Linz, de Donau, het Mühlviertel en de meren van het Salzkammergut rond Hallstatt."
+                }
+          },
+          {
+                "names": {
+                      "cs": "Salcbursko",
+                      "de": "Salzburg",
+                      "en": "Salzburg",
+                      "es": "Salzburgo",
+                      "fr": "Salzbourg",
+                      "it": "Salisburgo",
+                      "nl": "Salzburg"
+                },
+                "descriptions": {
+                      "cs": "Salcburk, barokní dědictví, jezera Salzkammergutu a horské oblasti Vysokých Taur.",
+                      "de": "Salzburg, barockes Erbe, die Seen des Salzkammerguts und die Gebirgswelt der Hohen Tauern.",
+                      "en": "Salzburg, Baroque heritage, Salzkammergut lakes and the mountain landscapes of the Hohe Tauern.",
+                      "es": "Salzburgo, patrimonio barroco, lagos de Salzkammergut y montañas del Hohe Tauern.",
+                      "fr": "Salzbourg, patrimoine baroque, lacs du Salzkammergut et montagnes du Hohe Tauern.",
+                      "it": "Salisburgo, patrimonio barocco, laghi del Salzkammergut e montagne degli Alti Tauri.",
+                      "nl": "Salzburg, barok erfgoed, meren van het Salzkammergut en het bergland van de Hohe Tauern."
+                }
+          },
+          {
+                "names": {
+                      "cs": "Štýrsko",
+                      "de": "Steiermark",
+                      "en": "Styria",
+                      "es": "Estiria",
+                      "fr": "Styrie",
+                      "it": "Stiria",
+                      "nl": "Stiermarken"
+                },
+                "descriptions": {
+                      "cs": "Graz, zelené horské oblasti, termální prameny a vinařské kopce na jihu.",
+                      "de": "Graz, grüne Berglandschaften, Thermalquellen und Weinberge im Süden.",
+                      "en": "Graz, green mountain country, thermal springs and vineyard hills in the south.",
+                      "es": "Graz, montañas verdes, manantiales termales y colinas de viñedos en el sur.",
+                      "fr": "Graz, montagnes verdoyantes, sources thermales et collines viticoles au sud.",
+                      "it": "Graz, montagne verdi, sorgenti termali e colline vitate nel sud.",
+                      "nl": "Graz, groene berggebieden, thermale bronnen en wijngaardheuvels in het zuiden."
+                }
+          },
+          {
+                "names": {
+                      "cs": "Tyrolsko",
+                      "de": "Tirol",
+                      "en": "Tyrol",
+                      "es": "Tirol",
+                      "fr": "Tyrol",
+                      "it": "Tirolo",
+                      "nl": "Tirol"
+                },
+                "descriptions": {
+                      "cs": "Innsbruck, vysokohorská údolí, ledovce a výrazná alpská tradice.",
+                      "de": "Innsbruck, hochalpine Täler, Gletscher und eine ausgeprägte alpine Tradition.",
+                      "en": "Innsbruck, high Alpine valleys, glaciers and a strong mountain culture.",
+                      "es": "Innsbruck, valles de alta montaña, glaciares y una arraigada cultura alpina.",
+                      "fr": "Innsbruck, vallées de haute montagne, glaciers et forte tradition alpine.",
+                      "it": "Innsbruck, valli d’alta montagna, ghiacciai e una forte cultura alpina.",
+                      "nl": "Innsbruck, hoogalpiene dalen, gletsjers en een sterke bergtraditie."
+                }
+          },
+          {
+                "names": {
+                      "cs": "Vorarlbersko",
+                      "de": "Vorarlberg",
+                      "en": "Vorarlberg",
+                      "es": "Vorarlberg",
+                      "fr": "Vorarlberg",
+                      "it": "Vorarlberg",
+                      "nl": "Vorarlberg"
+                },
+                "descriptions": {
+                      "cs": "Bregenz u Bodamského jezera, Bregenzerwald a západní alpské průsmyky.",
+                      "de": "Bregenz am Bodensee, der Bregenzerwald und westliche Alpenpässe.",
+                      "en": "Bregenz on Lake Constance, the Bregenzerwald and western Alpine passes.",
+                      "es": "Bregenz junto al lago de Constanza, Bregenzerwald y los puertos alpinos occidentales.",
+                      "fr": "Bregenz au bord du lac de Constance, le Bregenzerwald et les cols alpins occidentaux.",
+                      "it": "Bregenz sul lago di Costanza, il Bregenzerwald e i passi alpini occidentali.",
+                      "nl": "Bregenz aan de Bodensee, het Bregenzerwald en westelijke Alpenpassen."
+                }
+          },
+          {
+                "names": {
+                      "cs": "Vídeň",
+                      "de": "Wien",
+                      "en": "Vienna",
+                      "es": "Viena",
+                      "fr": "Vienne",
+                      "it": "Vienna",
+                      "nl": "Wenen"
+                },
+                "descriptions": {
+                      "cs": "Hlavní město, samostatná spolková země a někdejší centrum habsburské monarchie.",
+                      "de": "Bundeshauptstadt, eigenes Bundesland und einstiges Zentrum der Habsburgermonarchie.",
+                      "en": "The national capital, a federal province in its own right and the former Habsburg imperial centre.",
+                      "es": "Capital nacional, estado federado por derecho propio y antiguo centro imperial de los Habsburgo.",
+                      "fr": "Capitale fédérale, Land à part entière et ancien centre impérial des Habsbourg.",
+                      "it": "Capitale federale, Land a sé stante ed ex centro imperiale degli Asburgo.",
+                      "nl": "De federale hoofdstad, een deelstaat op zichzelf en het voormalige keizerlijke centrum van de Habsburgers."
+                }
+          }
     ],
     places: [
       { names: { cs:'Vídeň',de:'Wien',en:'Vienna',es:'Viena',fr:'Vienne',it:'Vienna',nl:'Wenen' }, descriptions: { cs:'Bývalé císařské centrum s mimořádnou hudební, architektonickou a kavárenskou tradicí.',de:'Ehemaliges Kaiserzentrum mit großer Musik-, Architektur- und Kaffeehauskultur.',en:'A former imperial centre with an extraordinary musical, architectural and café heritage.',es:'Antiguo centro imperial con una extraordinaria tradición musical, arquitectónica y de cafés.',fr:'Ancien centre impérial à la riche tradition musicale, architecturale et des cafés.',it:'Antico centro imperiale con una straordinaria tradizione musicale, architettonica e dei caffè.',nl:'Voormalig keizerlijk centrum met een rijke muziek-, architectuur- en cafécultuur.' } },
@@ -206,13 +383,13 @@ export const COUNTRY_GUIDES = {
       { names: { cs:'Wachau a Hallstatt',de:'Wachau und Hallstatt',en:'Wachau and Hallstatt',es:'Wachau y Hallstatt',fr:'La Wachau et Hallstatt',it:'Wachau e Hallstatt',nl:'Wachau en Hallstatt' }, descriptions: { cs:'Dunajská kulturní krajina a alpská jezerní oblast s výrazným historickým dědictvím.',de:'Kulturlandschaft an der Donau und alpine Seenregion mit bedeutendem Erbe.',en:'A Danube cultural landscape and an Alpine lake district with a remarkable heritage.',es:'Paisaje cultural del Danubio y región alpina de lagos con un notable patrimonio.',fr:'Paysage culturel du Danube et région de lacs alpins au riche patrimoine.',it:'Paesaggio culturale del Danubio e regione di laghi alpini dal notevole patrimonio.',nl:'Cultureel Donaugebied en een Alpenmerengebied met bijzonder erfgoed.' } }
     ],
     locales: {
-      cs: { locale:'cs_AT',name:'Rakousko',breadcrumb:'Rakousko',title:'Rakousko – Alpy, Dunaj a historická města | Europe Explorer',description:'Objevujte Rakousko od Vídně a údolí Dunaje přes historická města až po Alpy, jezera a vinařskou krajinu.',kicker:'Alpská země na křižovatce střední Evropy',hook:'Rakousko je mnohem víc než horská kulisa známá z pohlednic. Přibližně tři pětiny jeho území tvoří horská krajina Východních Alp, ale podél Dunaje a ve východních nížinách se otevírá úplně jiný svět – historická města, vinice, jezera a kulturní krajina navázaná na středoevropské obchodní cesty. Vídeň připomíná někdejší moc habsburské monarchie, Salcburk propojuje církevní dějiny s hudbou a barokní architekturou a města jako Graz či Innsbruck ukazují, jak rozmanitá je rakouská identita. Devět spolkových zemí přitom nabízí rozdílné krajiny i místní tradice.',support:'Na mapě Europe Exploreru můžete pokračovat od velkých měst k alpským údolím, jezerům, historickým sídlům a dalším místům Rakouska.',cta:'Prozkoumat Rakousko na mapě',regionHeading:'Tři tváře rakouské krajiny',regionIntro:'Rakousko tvoří devět spolkových zemí. Pro první orientaci je ale užitečné vnímat také širší geografické celky: západní Alpy, podunajský sever a východ i jižní oblasti kolem Štýrska a Korutan.',placesHeading:'Města a krajiny, které stojí za pozornost',placesIntro:'Následující výběr představuje známé kulturní a přírodní oblasti Rakouska. U míst, která zatím nemají vlastní stránku Europe Exploreru, karta slouží jako orientační tip, nikoli jako odkaz.',back:'Zpět na Europe Explorer',tag:'PRŮVODCE RAKOUSKEM'},
-      de: { locale:'de_AT',name:'Österreich',breadcrumb:'Österreich',title:'Österreich – Alpen, Donau und historische Städte | Europe Explorer',description:'Entdecken Sie Österreich von Wien und dem Donautal über historische Städte bis zu Alpen, Seen und Weinlandschaften.',kicker:'Ein Alpenland an der Kreuzung Mitteleuropas',hook:'Österreich ist weit mehr als die Bergkulisse auf einer Postkarte. Rund drei Fünftel des Staatsgebiets sind von den Gebirgslandschaften der Ostalpen geprägt; entlang der Donau und in den östlichen Ebenen öffnet sich jedoch eine andere Welt aus historischen Städten, Weinbergen, Seen und Kulturlandschaften an alten mitteleuropäischen Handelswegen. Wien erinnert an die Macht der Habsburgermonarchie, Salzburg verbindet Kirchengeschichte mit Musik und Barock, und Städte wie Graz oder Innsbruck zeigen die Vielfalt österreichischer Identität. Die neun Bundesländer vereinen dabei sehr unterschiedliche Landschaften und regionale Traditionen.',support:'Die Europe-Explorer-Karte führt Sie von den großen Städten zu Alpentälern, Seen, historischen Orten und weiteren Zielen in Österreich.',cta:'Österreich auf der Karte entdecken',regionHeading:'Drei Landschaftsräume Österreichs',regionIntro:'Österreich besteht aus neun Bundesländern. Zur ersten Orientierung helfen auch größere geografische Räume: die westlichen Alpen, der Donauraum im Norden und Osten sowie die südlichen Landschaften rund um Steiermark und Kärnten.',placesHeading:'Städte und Landschaften im Überblick',placesIntro:'Die folgende Auswahl stellt bekannte Kultur- und Naturräume Österreichs vor. Orte ohne eigene Europe-Explorer-Seite sind Orientierungstipps und keine anklickbaren Links.',back:'Zurück zu Europe Explorer',tag:'ÖSTERREICH-LÄNDERGUIDE'},
-      en: { locale:'en_AT',name:'Austria',breadcrumb:'Austria',title:'Austria – the Alps, the Danube and historic cities | Europe Explorer',description:'Explore Austria from Vienna and the Danube valley to historic cities, Alpine landscapes, lakes and wine country.',kicker:'An Alpine country at the crossroads of Central Europe',hook:'Austria is much more than the mountain backdrop of a familiar postcard. Around three-fifths of its territory is mountainous and belongs to the Eastern Alps, yet the Danube corridor and eastern lowlands reveal a different world of historic cities, vineyards, lakes and cultural landscapes shaped by Central European trade routes. Vienna recalls the reach of the Habsburg monarchy; Salzburg brings ecclesiastical history together with music and Baroque architecture; and cities such as Graz and Innsbruck show the variety of Austrian identity. Its nine federal provinces contain strikingly different landscapes and local traditions.',support:'Use the Europe Explorer map to move from major cities to Alpine valleys, lakes, historic settlements and other places across Austria.',cta:'Explore Austria on the map',regionHeading:'Three ways into Austria’s landscape',regionIntro:'Austria is a federal state of nine provinces. For a first geographical overview, it is also useful to think in broader areas: the western Alps, the Danube and northern lowlands, and the southern landscapes around Styria and Carinthia.',placesHeading:'Cities and landscapes to know',placesIntro:'This selection introduces well-known cultural and natural areas of Austria. Places without their own Europe Explorer page are informative suggestions, not clickable links.',back:'Back to Europe Explorer',tag:'AUSTRIA COUNTRY GUIDE'},
+      cs: { locale:'cs_AT',name:'Rakousko',breadcrumb:'Rakousko',title:'Rakousko – Alpy, Dunaj a historická města | Europe Explorer',description:'Objevujte Rakousko od Vídně a údolí Dunaje přes historická města až po Alpy, jezera a vinařskou krajinu.',kicker:'Alpská země na křižovatce střední Evropy',hook:'Rakousko je mnohem víc než horská kulisa známá z pohlednic. Přibližně tři pětiny jeho území tvoří horská krajina Východních Alp, ale podél Dunaje a ve východních nížinách se otevírá úplně jiný svět – historická města, vinice, jezera a kulturní krajina navázaná na středoevropské obchodní cesty. Vídeň připomíná někdejší moc habsburské monarchie, Salcburk propojuje církevní dějiny s hudbou a barokní architekturou a města jako Graz či Innsbruck ukazují, jak rozmanitá je rakouská identita. Devět spolkových zemí přitom nabízí rozdílné krajiny i místní tradice.',support:'Na mapě Europe Exploreru můžete pokračovat od velkých měst k alpským údolím, jezerům, historickým sídlům a dalším místům Rakouska.',cta:'Prozkoumat Rakousko na mapě',regionHeading:'Los nueve estados federados de Austria',regionIntro:'Austria es un estado federal formado por nueve provincias. Cada una tiene su propio paisaje e identidad regional: desde el lago de Constanza y los Alpes tiroleses hasta el valle del Danubio en Wachau y el este panónico. Viena ocupa una posición especial: la capital también es una provincia federada.',placesHeading:'Města a krajiny, které stojí za pozornost',placesIntro:'Následující výběr představuje známé kulturní a přírodní oblasti Rakouska. U míst, která zatím nemají vlastní stránku Europe Exploreru, karta slouží jako orientační tip, nikoli jako odkaz.',back:'Zpět na Europe Explorer',tag:'PRŮVODCE RAKOUSKEM'},
+      de: { locale:'de_AT',name:'Österreich',breadcrumb:'Österreich',title:'Österreich – Alpen, Donau und historische Städte | Europe Explorer',description:'Entdecken Sie Österreich von Wien und dem Donautal über historische Städte bis zu Alpen, Seen und Weinlandschaften.',kicker:'Ein Alpenland an der Kreuzung Mitteleuropas',hook:'Österreich ist weit mehr als die Bergkulisse auf einer Postkarte. Rund drei Fünftel des Staatsgebiets sind von den Gebirgslandschaften der Ostalpen geprägt; entlang der Donau und in den östlichen Ebenen öffnet sich jedoch eine andere Welt aus historischen Städten, Weinbergen, Seen und Kulturlandschaften an alten mitteleuropäischen Handelswegen. Wien erinnert an die Macht der Habsburgermonarchie, Salzburg verbindet Kirchengeschichte mit Musik und Barock, und Städte wie Graz oder Innsbruck zeigen die Vielfalt österreichischer Identität. Die neun Bundesländer vereinen dabei sehr unterschiedliche Landschaften und regionale Traditionen.',support:'Die Europe-Explorer-Karte führt Sie von den großen Städten zu Alpentälern, Seen, historischen Orten und weiteren Zielen in Österreich.',cta:'Österreich auf der Karte entdecken',regionHeading:'Die neun Bundesländer Österreichs',regionIntro:'Österreich ist ein Bundesstaat aus neun Ländern. Jedes besitzt eine eigene Landschaft und regionale Identität – vom Bodensee und den Tiroler Alpen über die Donau-Wachau bis zum pannonisch geprägten Osten. Wien nimmt eine besondere Stellung ein: Die Hauptstadt ist zugleich ein eigenes Bundesland.',placesHeading:'Städte und Landschaften im Überblick',placesIntro:'Die folgende Auswahl stellt bekannte Kultur- und Naturräume Österreichs vor. Orte ohne eigene Europe-Explorer-Seite sind Orientierungstipps und keine anklickbaren Links.',back:'Zurück zu Europe Explorer',tag:'ÖSTERREICH-LÄNDERGUIDE'},
+      en: { locale:'en_AT',name:'Austria',breadcrumb:'Austria',title:'Austria – the Alps, the Danube and historic cities | Europe Explorer',description:'Explore Austria from Vienna and the Danube valley to historic cities, Alpine landscapes, lakes and wine country.',kicker:'An Alpine country at the crossroads of Central Europe',hook:'Austria is much more than the mountain backdrop of a familiar postcard. Around three-fifths of its territory is mountainous and belongs to the Eastern Alps, yet the Danube corridor and eastern lowlands reveal a different world of historic cities, vineyards, lakes and cultural landscapes shaped by Central European trade routes. Vienna recalls the reach of the Habsburg monarchy; Salzburg brings ecclesiastical history together with music and Baroque architecture; and cities such as Graz and Innsbruck show the variety of Austrian identity. Its nine federal provinces contain strikingly different landscapes and local traditions.',support:'Use the Europe Explorer map to move from major cities to Alpine valleys, lakes, historic settlements and other places across Austria.',cta:'Explore Austria on the map',regionHeading:'Austria’s nine federal provinces',regionIntro:'Austria is a federal state made up of nine provinces. Each has its own landscape and regional character, from Lake Constance and the Tyrolean Alps to the Danube’s Wachau valley and the Pannonian east. Vienna has a special role: the national capital is also a province in its own right.',placesHeading:'Cities and landscapes to know',placesIntro:'This selection introduces well-known cultural and natural areas of Austria. Places without their own Europe Explorer page are informative suggestions, not clickable links.',back:'Back to Europe Explorer',tag:'AUSTRIA COUNTRY GUIDE'},
       es: { locale:'es_AT',name:'Austria',breadcrumb:'Austria',title:'Austria – los Alpes, el Danubio y ciudades históricas | Europe Explorer',description:'Descubre Austria desde Viena y el valle del Danubio hasta ciudades históricas, paisajes alpinos, lagos y viñedos.',kicker:'Un país alpino en la encrucijada de Europa Central',hook:'Austria es mucho más que el paisaje montañoso de una postal. Cerca de tres quintas partes de su territorio son montañosas y forman parte de los Alpes orientales, pero el corredor del Danubio y las llanuras orientales muestran otro mundo de ciudades históricas, viñedos, lagos y paisajes culturales ligados a antiguas rutas comerciales centroeuropeas. Viena recuerda el poder de los Habsburgo; Salzburgo une historia eclesiástica, música y arquitectura barroca; y ciudades como Graz e Innsbruck revelan la diversidad de la identidad austríaca. Sus nueve estados federados reúnen paisajes y tradiciones regionales muy distintos.',support:'El mapa de Europe Explorer permite pasar de las grandes ciudades a valles alpinos, lagos, localidades históricas y otros lugares de Austria.',cta:'Explorar Austria en el mapa',regionHeading:'Tres grandes paisajes de Austria',regionIntro:'Austria es un estado federal formado por nueve provincias. Para orientarse, también resulta útil distinguir grandes áreas geográficas: los Alpes occidentales, el norte y el este del Danubio y las regiones meridionales de Estiria y Carintia.',placesHeading:'Ciudades y paisajes que conviene conocer',placesIntro:'Esta selección presenta lugares culturales y naturales conocidos de Austria. Los que aún no tienen una página propia de Europe Explorer son sugerencias informativas, no enlaces.',back:'Volver a Europe Explorer',tag:'GUÍA DE AUSTRIA'},
-      fr: { locale:'fr_AT',name:'Autriche',breadcrumb:'Autriche',title:'Autriche – Alpes, Danube et villes historiques | Europe Explorer',description:'Découvrez l’Autriche, de Vienne et la vallée du Danube aux villes historiques, paysages alpins, lacs et vignobles.',kicker:'Un pays alpin au carrefour de l’Europe centrale',hook:'L’Autriche ne se résume pas au décor montagneux des cartes postales. Environ trois cinquièmes de son territoire sont montagneux et appartiennent aux Alpes orientales ; pourtant, le corridor du Danube et les plaines de l’est révèlent un autre monde de villes historiques, de vignobles, de lacs et de paysages culturels façonnés par les anciennes routes commerciales d’Europe centrale. Vienne rappelle la puissance des Habsbourg, Salzbourg associe histoire religieuse, musique et architecture baroque, tandis que Graz et Innsbruck illustrent la diversité de l’identité autrichienne. Les neuf Länder réunissent des paysages et des traditions régionales très différents.',support:'La carte Europe Explorer vous permet de passer des grandes villes aux vallées alpines, aux lacs, aux villes historiques et à d’autres lieux d’Autriche.',cta:'Explorer l’Autriche sur la carte',regionHeading:'Trois grands paysages autrichiens',regionIntro:'L’Autriche est un État fédéral composé de neuf Länder. Pour une première lecture géographique, on peut aussi distinguer les Alpes occidentales, le nord et l’est danubiens, ainsi que les régions méridionales de Styrie et de Carinthie.',placesHeading:'Villes et paysages à connaître',placesIntro:'Cette sélection présente des lieux culturels et naturels connus d’Autriche. Ceux qui ne possèdent pas encore de page Europe Explorer sont des suggestions informatives, pas des liens.',back:'Retour à Europe Explorer',tag:'GUIDE DE L’AUTRICHE'},
-      it: { locale:'it_AT',name:'Austria',breadcrumb:'Austria',title:'Austria – Alpi, Danubio e città storiche | Europe Explorer',description:'Scopri l’Austria da Vienna e dalla valle del Danubio alle città storiche, ai paesaggi alpini, ai laghi e ai vigneti.',kicker:'Un paese alpino al crocevia dell’Europa centrale',hook:'L’Austria è molto più dello sfondo montano di una cartolina. Circa tre quinti del territorio sono montuosi e appartengono alle Alpi Orientali, ma il corridoio del Danubio e le pianure orientali rivelano un altro mondo fatto di città storiche, vigneti, laghi e paesaggi culturali plasmati dalle antiche rotte commerciali dell’Europa centrale. Vienna ricorda il potere degli Asburgo; Salisburgo unisce storia ecclesiastica, musica e architettura barocca; città come Graz e Innsbruck mostrano la varietà dell’identità austriaca. I nove Länder riuniscono paesaggi e tradizioni regionali molto diversi.',support:'La mappa di Europe Explorer permette di passare dalle grandi città alle valli alpine, ai laghi, ai centri storici e ad altri luoghi dell’Austria.',cta:'Esplora l’Austria sulla mappa',regionHeading:'Tre grandi paesaggi austriaci',regionIntro:'L’Austria è uno Stato federale composto da nove Länder. Per orientarsi è utile distinguere anche aree geografiche più ampie: le Alpi occidentali, il nord e l’est danubiani e le regioni meridionali della Stiria e della Carinzia.',placesHeading:'Città e paesaggi da conoscere',placesIntro:'Questa selezione presenta luoghi culturali e naturali noti dell’Austria. Quelli che non hanno ancora una pagina Europe Explorer sono suggerimenti informativi, non collegamenti.',back:'Torna a Europe Explorer',tag:'GUIDA DELL’AUSTRIA'},
-      nl: { locale:'nl_AT',name:'Oostenrijk',breadcrumb:'Oostenrijk',title:'Oostenrijk – Alpen, Donau en historische steden | Europe Explorer',description:'Ontdek Oostenrijk van Wenen en het Donaudal tot historische steden, Alpenlandschappen, meren en wijngebieden.',kicker:'Een Alpenland op het kruispunt van Centraal-Europa',hook:'Oostenrijk is veel meer dan het bergdecor van een ansichtkaart. Ongeveer drie vijfde van het grondgebied is bergachtig en behoort tot de oostelijke Alpen, maar langs de Donau en in de oostelijke laaglanden ligt een andere wereld van historische steden, wijngaarden, meren en cultuurlandschappen die door oude Midden-Europese handelsroutes zijn gevormd. Wenen herinnert aan de macht van de Habsburgers; Salzburg verbindt kerkgeschiedenis met muziek en barokarchitectuur; en steden als Graz en Innsbruck tonen de veelzijdigheid van de Oostenrijkse identiteit. De negen deelstaten omvatten uiteenlopende landschappen en regionale tradities.',support:'Gebruik de kaart van Europe Explorer om van grote steden verder te gaan naar Alpendalen, meren, historische plaatsen en andere bestemmingen in Oostenrijk.',cta:'Ontdek Oostenrijk op de kaart',regionHeading:'Drie landschappen van Oostenrijk',regionIntro:'Oostenrijk is een federale staat met negen deelstaten. Voor een eerste geografische indruk zijn ook grotere gebieden nuttig: de westelijke Alpen, het Donaugebied in het noorden en oosten en de zuidelijke landschappen rond Stiermarken en Karinthië.',placesHeading:'Steden en landschappen om te leren kennen',placesIntro:'Deze selectie laat bekende culturele en natuurlijke plekken in Oostenrijk zien. Plekken zonder eigen Europe Explorer-pagina zijn informatieve tips en geen links.',back:'Terug naar Europe Explorer',tag:'LANDENGIDS OOSTENRIJK'}
+      fr: { locale:'fr_AT',name:'Autriche',breadcrumb:'Autriche',title:'Autriche – Alpes, Danube et villes historiques | Europe Explorer',description:'Découvrez l’Autriche, de Vienne et la vallée du Danube aux villes historiques, paysages alpins, lacs et vignobles.',kicker:'Un pays alpin au carrefour de l’Europe centrale',hook:'L’Autriche ne se résume pas au décor montagneux des cartes postales. Environ trois cinquièmes de son territoire sont montagneux et appartiennent aux Alpes orientales ; pourtant, le corridor du Danube et les plaines de l’est révèlent un autre monde de villes historiques, de vignobles, de lacs et de paysages culturels façonnés par les anciennes routes commerciales d’Europe centrale. Vienne rappelle la puissance des Habsbourg, Salzbourg associe histoire religieuse, musique et architecture baroque, tandis que Graz et Innsbruck illustrent la diversité de l’identité autrichienne. Les neuf Länder réunissent des paysages et des traditions régionales très différents.',support:'La carte Europe Explorer vous permet de passer des grandes villes aux vallées alpines, aux lacs, aux villes historiques et à d’autres lieux d’Autriche.',cta:'Explorer l’Autriche sur la carte',regionHeading:'Les neuf Länder autrichiens',regionIntro:'L’Autriche est un État fédéral composé de neuf Länder. Chacun possède ses paysages et son identité régionale, du lac de Constance et des Alpes tyroliennes à la Wachau danubienne et à l’est pannonien. Vienne occupe une place particulière : la capitale est également un Land à part entière.',placesHeading:'Villes et paysages à connaître',placesIntro:'Cette sélection présente des lieux culturels et naturels connus d’Autriche. Ceux qui ne possèdent pas encore de page Europe Explorer sont des suggestions informatives, pas des liens.',back:'Retour à Europe Explorer',tag:'GUIDE DE L’AUTRICHE'},
+      it: { locale:'it_AT',name:'Austria',breadcrumb:'Austria',title:'Austria – Alpi, Danubio e città storiche | Europe Explorer',description:'Scopri l’Austria da Vienna e dalla valle del Danubio alle città storiche, ai paesaggi alpini, ai laghi e ai vigneti.',kicker:'Un paese alpino al crocevia dell’Europa centrale',hook:'L’Austria è molto più dello sfondo montano di una cartolina. Circa tre quinti del territorio sono montuosi e appartengono alle Alpi Orientali, ma il corridoio del Danubio e le pianure orientali rivelano un altro mondo fatto di città storiche, vigneti, laghi e paesaggi culturali plasmati dalle antiche rotte commerciali dell’Europa centrale. Vienna ricorda il potere degli Asburgo; Salisburgo unisce storia ecclesiastica, musica e architettura barocca; città come Graz e Innsbruck mostrano la varietà dell’identità austriaca. I nove Länder riuniscono paesaggi e tradizioni regionali molto diversi.',support:'La mappa di Europe Explorer permette di passare dalle grandi città alle valli alpine, ai laghi, ai centri storici e ad altri luoghi dell’Austria.',cta:'Esplora l’Austria sulla mappa',regionHeading:'I nove Länder dell’Austria',regionIntro:'L’Austria è uno Stato federale composto da nove Länder. Ognuno ha paesaggi e identità regionali proprie, dal lago di Costanza e dalle Alpi tirolesi alla valle danubiana della Wachau e all’est pannonico. Vienna ha un ruolo particolare: la capitale è anche un Land autonomo.',placesHeading:'Città e paesaggi da conoscere',placesIntro:'Questa selezione presenta luoghi culturali e naturali noti dell’Austria. Quelli che non hanno ancora una pagina Europe Explorer sono suggerimenti informativi, non collegamenti.',back:'Torna a Europe Explorer',tag:'GUIDA DELL’AUSTRIA'},
+      nl: { locale:'nl_AT',name:'Oostenrijk',breadcrumb:'Oostenrijk',title:'Oostenrijk – Alpen, Donau en historische steden | Europe Explorer',description:'Ontdek Oostenrijk van Wenen en het Donaudal tot historische steden, Alpenlandschappen, meren en wijngebieden.',kicker:'Een Alpenland op het kruispunt van Centraal-Europa',hook:'Oostenrijk is veel meer dan het bergdecor van een ansichtkaart. Ongeveer drie vijfde van het grondgebied is bergachtig en behoort tot de oostelijke Alpen, maar langs de Donau en in de oostelijke laaglanden ligt een andere wereld van historische steden, wijngaarden, meren en cultuurlandschappen die door oude Midden-Europese handelsroutes zijn gevormd. Wenen herinnert aan de macht van de Habsburgers; Salzburg verbindt kerkgeschiedenis met muziek en barokarchitectuur; en steden als Graz en Innsbruck tonen de veelzijdigheid van de Oostenrijkse identiteit. De negen deelstaten omvatten uiteenlopende landschappen en regionale tradities.',support:'Gebruik de kaart van Europe Explorer om van grote steden verder te gaan naar Alpendalen, meren, historische plaatsen en andere bestemmingen in Oostenrijk.',cta:'Ontdek Oostenrijk op de kaart',regionHeading:'De negen deelstaten van Oostenrijk',regionIntro:'Oostenrijk is een federale staat met negen deelstaten. Elke deelstaat heeft een eigen landschap en regionale identiteit, van de Bodensee en de Tiroolse Alpen tot de Donauvallei van de Wachau en het Pannonische oosten. Wenen heeft een bijzondere positie: de hoofdstad is ook een zelfstandige deelstaat.',placesHeading:'Steden en landschappen om te leren kennen',placesIntro:'Deze selectie laat bekende culturele en natuurlijke plekken in Oostenrijk zien. Plekken zonder eigen Europe Explorer-pagina zijn informatieve tips en geen links.',back:'Terug naar Europe Explorer',tag:'LANDENGIDS OOSTENRIJK'}
     }
   },
   italy: {
