@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-vienna",
+      "name": "Vienna",
+      "route": "/places/austria/vienna",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.2083,
+        "lon": 16.3731
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vídeň",
+        "de": "Wien",
+        "en": "Vienna",
+        "es": "Viena",
+        "fr": "Vienne",
+        "it": "Vienna",
+        "nl": "Wenen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-breclav",
       "name": "Břeclav",
       "route": "/places/czechia/breclav",

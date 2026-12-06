@@ -1,6 +1,7 @@
 // Generated relation-shard loader. Do not edit by hand.
 // Literal imports allow Vite/Cloudflare to include each shard in the Functions bundle.
 const loaders = {
+  "at-vienna": () => import("../../data/geography/relations/at-vienna.json", { assert: { type: "json" } }),
   "cz-benesov": () => import("../../data/geography/relations/cz-benesov.json", { assert: { type: "json" } }),
   "cz-beroun": () => import("../../data/geography/relations/cz-beroun.json", { assert: { type: "json" } }),
   "cz-bitva-u-slavkova": () => import("../../data/geography/relations/cz-bitva-u-slavkova.json", { assert: { type: "json" } }),

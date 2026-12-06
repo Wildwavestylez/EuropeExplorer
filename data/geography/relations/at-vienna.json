@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-vienna",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Bratislavský hrad",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednicko-valtický areál",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 73
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 76
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Burg Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Bösing",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Nikolsburg",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Lundenburg",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Kulturlandschaft Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 73
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znaim",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 76
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Bratislava Castle",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednice-Valtice Cultural Landscape",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 73
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 76
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Castillo de Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paisaje cultural de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 73
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 76
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Château de Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paysage culturel de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 73
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 76
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Castello di Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paesaggio culturale di Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 73
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 76
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Kasteel van Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Cultuurlandschap Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 73
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 76
+      }
+    ]
+  }
+}
