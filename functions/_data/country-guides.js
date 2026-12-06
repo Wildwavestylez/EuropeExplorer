@@ -24,6 +24,7 @@ export const COUNTRY_GUIDES = {
         }
       },
       {
+        "route": "/places/slovakia/trnava-region",
         "names": {
           "cs": "Trnavský kraj",
           "de": "Region Trnava",
