@@ -22,8 +22,8 @@ test("Ilava satisfies the shared destination contract in all seven locales", asy
       lon: "18.23223"
     });
     assert.deepEqual(failures, [], "Ilava (" + locale + ") violates the shared contract: " + failures.join(", "));
-    assert.ok(html.includes("Special:FilePath/Ilava.jpg"), "Representative Ilava panorama is present for " + locale);
-    assert.ok(html.includes("Piotr Matyga"), "Commons author is credited for " + locale);
+    assert.ok(html.includes("Special:FilePath/Ilavsk%C3%BD%20hrad%20s%20V%C3%A1p%C4%8Dom.jpg"), "Ilava castle and Vápeč photo is present for " + locale);
+    assert.ok(html.includes("Vladimír Ruček"), "Commons author is credited for " + locale);
     assert.ok(html.includes("CC BY-SA 4.0"), "Photo licence is credited for " + locale);
     assert.ok(html.includes('"latitude":48.997906') && html.includes('"longitude":18.23223'), "Representative coordinates are used in structured data for " + locale);
     assert.ok(html.includes("/" + locale + "/places/slovakia/trencin-region"), "Localized Trenčín Region breadcrumb is present for " + locale);
