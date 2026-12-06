@@ -22,7 +22,7 @@ test("Považská Bystrica satisfies the shared destination contract in all seven
       lon: "18.448333"
     });
     assert.deepEqual(failures, [], "Považská Bystrica (" + locale + ") violates the shared contract: " + failures.join(", "));
-    assert.ok(html.includes("Special:FilePath/Považská Bystrica.jpg"), "Representative Považská Bystrica panorama is present for " + locale);
+    assert.ok(html.includes("Special:FilePath/Pova%C5%BEsk%C3%A1_Bystrica_2023_Panorama.jpg"), "Representative Považská Bystrica panorama is present for " + locale);
     assert.ok(html.includes("Jakub CA"), "Commons author is credited for " + locale);
     assert.ok(html.includes("CC BY-SA 4.0"), "Photo licence is credited for " + locale);
     assert.ok(html.includes('"latitude":49.116944') && html.includes('"longitude":18.448333'), "Representative coordinates are used in structured data for " + locale);
@@ -41,8 +41,8 @@ test("Považská Bystrica is registered in the Trenčín Region and all seven lo
   assert.ok(destination);
   assert.equal(destination.route, "/places/slovakia/povazska-bystrica");
   assert.deepEqual(destination.coordinates, { lat: 49.116944, lon: 18.448333 });
-  assert.equal(destination.publication_status, "published");
-  assert.equal(destination.deployment_verified, true);
+  assert.equal(destination.publication_status, "source_implemented");
+  assert.equal(destination.deployment_verified, false);
   assert.ok(region.destination_ids.includes("sk-povazska-bystrica"));
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     assert.ok(destination.supported_languages.includes(locale), locale + ": registry locale");
