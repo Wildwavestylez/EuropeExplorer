@@ -1,5 +1,5 @@
 {
-  "registry_version": 112,
+  "registry_version": 113,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -5750,6 +5750,48 @@
       ],
       "editorial_notes": "Historické město poprvé písemně doložené roku 1237. Na místě dnešního zámku stávala vodní tvrz, později přestavěná šlechtickými rody. Kostel Povýšení svatého Kříže vznikl v letech 1724–1730 podle plánů Johanna Lukase von Hildebrandta. Zámecký park založený na počátku 18. století byl upraven jako anglický krajinářský park, má 22 hektarů a je celoročně přístupný. Ve 20. a 30. letech zde opakovaně pobýval T. G. Masaryk. Reprezentativní bod je u náměstí Míru v historickém centru. Hlavní vizuální dominantou stránky je zámek Židlochovice.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "sk-bratislava-castle",
+      "name": "Bratislavský hrad",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/bratislava/castle",
+      "source_file": "functions/[lang]/places/slovakia/bratislava/castle.js",
+      "coordinates": {
+        "lat": 48.14232,
+        "lon": 17.10014
+      },
+      "parent_id": "sk-bratislava",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bratislavský hrad",
+        "de": "Burg Bratislava",
+        "en": "Bratislava Castle",
+        "es": "Castillo de Bratislava",
+        "fr": "Château de Bratislava",
+        "it": "Castello di Bratislava",
+        "nl": "Kasteel van Bratislava"
+      },
+      "aliases": [
+        "Pressburg Castle",
+        "Bratislava Castle"
+      ],
+      "editorial_notes": "Samostatná památková destinace na hradním návrší nad Dunajem; historické sídlo, součást Slovenského národního muzea, korunovační tradice a barokní zahrada.",
+      "created_from": "landmark_landing_page"
     }
   ]
 }
