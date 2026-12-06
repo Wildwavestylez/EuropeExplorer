@@ -113,3 +113,17 @@ test("Austria country route renders nine non-linked federal-state cards in all l
     assert.ok(html.includes('canonical'), 'SSR page should include canonical metadata');
   }
 });
+
+
+test("Austria country guide links Vienna to its implemented city landing page", async () => {
+  const vienna = COUNTRY_GUIDES.austria.places.find(place => place.names.en === "Vienna");
+  assert.ok(vienna);
+  assert.equal(vienna.route, "/places/austria/vienna");
+  const route = await import("../../functions/[lang]/places/austria.js");
+  for (const language of languages) {
+    const response = await route.onRequestGet({ params: { lang: language } });
+    assert.equal(response.status, 200, language);
+    const html = await response.text();
+    assert.ok(html.includes('<a class="place-card" href="/' + language + '/places/austria/vienna">'), language + ": Vienna must be a real destination link");
+  }
+});
