@@ -8,14 +8,14 @@ const regions = JSON.parse(readFileSync(new URL("../../data/geography/regions.js
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
 const locales = ["cs", "de", "en", "es", "fr", "it", "nl"];
 
-test("Banská Bystrica Region is registered as an active administrative region without unfinished city links", () => {
+test("Banská Bystrica Region is registered with its completed city guide", () => {
   const region = regions.regions.find(item => item.id === "sk-banska-bystrica-region");
   assert.ok(region);
   assert.equal(region.type, "administrative");
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
   assert.equal(region.route, "/places/slovakia/banska-bystrica-region");
-  assert.deepEqual(region.destination_ids, []);
+  assert.deepEqual(region.destination_ids, ["sk-banska-bystrica"]);
   assert.deepEqual(region.map_scope.country_codes, ["SK"]);
   assert.ok(region.editorial_notes.includes("13 okresy"));
   assert.ok(region.editorial_notes.includes("Muránská planina"));
@@ -36,7 +36,7 @@ test("Banská Bystrica Region renders seven localized pages with five thematic a
     assert.ok(html.includes("Horehron") || html.includes("Horehronie"), "Horehronie coverage for " + locale);
     assert.ok(html.includes("Poľana") || html.includes("Polana"), "Poľana coverage for " + locale);
     assert.ok(html.includes("places-section"), "destination section exists for " + locale);
-    assert.ok(!html.includes('<div class="place-grid">'), "no empty destination-card grid for " + locale);
+    assert.ok(html.includes('href="/' + locale + '/places/slovakia/banska-bystrica"'), "completed Banská Bystrica destination card for " + locale);
     assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/slovakia/banska-bystrica-region"), "sitemap URL for " + locale);
   }
 });
