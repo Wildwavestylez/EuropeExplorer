@@ -41,8 +41,8 @@ test("Považská Bystrica is registered in the Trenčín Region and all seven lo
   assert.ok(destination);
   assert.equal(destination.route, "/places/slovakia/povazska-bystrica");
   assert.deepEqual(destination.coordinates, { lat: 49.116944, lon: 18.448333 });
-  assert.equal(destination.publication_status, "source_implemented");
-  assert.equal(destination.deployment_verified, false);
+  assert.equal(destination.publication_status, "published");
+  assert.equal(destination.deployment_verified, true);
   assert.ok(region.destination_ids.includes("sk-povazska-bystrica"));
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     assert.ok(destination.supported_languages.includes(locale), locale + ": registry locale");
