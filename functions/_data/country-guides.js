@@ -312,7 +312,8 @@ export const COUNTRY_GUIDES = {
                       "fr": "Graz, montagnes verdoyantes, sources thermales et collines viticoles au sud.",
                       "it": "Graz, montagne verdi, sorgenti termali e colline vitate nel sud.",
                       "nl": "Graz, groene berggebieden, thermale bronnen en wijngaardheuvels in het zuiden."
-                }
+                },
+                "route": "/places/austria/steiermark"
           },
           {
                 "names": {
