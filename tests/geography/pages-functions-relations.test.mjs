@@ -13,7 +13,8 @@ test("Belvedere SSR landing page renders its researched story and photo credit i
     const response = await belvedereRoute.onRequestGet({ params: { lang: locale } });
     assert.equal(response.status, 200, locale);
     const html = await response.text();
-    assert.ok(html.includes("<h1>Belvedere</h1>"), locale + " localized H1");
+    const expectedHeading = locale === "fr" ? "Belvédère" : "Belvedere";
+    assert.ok(html.includes("<h1>" + expectedHeading + "</h1>"), locale + " localized H1");
     assert.ok(html.includes("The_Belvedere_Palace"), locale + " hero photograph");
     assert.ok(html.includes("Rosser1954") && html.includes("CC BY-SA 4.0"), locale + " photo attribution");
     assert.ok(html.includes('href="/' + locale + '/places/austria/vienna"'), locale + " Vienna breadcrumb");
