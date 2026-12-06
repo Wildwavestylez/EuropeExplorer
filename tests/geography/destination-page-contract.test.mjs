@@ -37,7 +37,8 @@ function extractStory(html, label, locale) {
 
 for (const page of pages) {
   test(page.name + ' renders the shared destination contract in all seven locales', async () => {
-    const routePath = page.slug.replace(/^\\/places\\//, '') + '.js'\n    const route = await import(new URL('../../functions/[lang]/places/' + routePath, import.meta.url))
+    const routePath = page.slug.replace(/^\/places\//, '') + '.js'
+    const route = await import(new URL('../../functions/[lang]/places/' + routePath, import.meta.url))
     assert.equal(typeof route.onRequestGet, 'function', page.file + ' must export onRequestGet')
 
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
