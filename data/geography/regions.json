@@ -1,5 +1,5 @@
 {
-  "registry_version": 95,
+  "registry_version": 96,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -1141,6 +1141,58 @@
       "source_file": "functions/[lang]/places/slovakia/banska-bystrica-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
+    },
+    {
+      "id": "sk-presov-region",
+      "name": "Prešovský kraj",
+      "country_codes": [
+        "SK"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prešovský kraj",
+        "de": "Region Prešov",
+        "en": "Prešov Region",
+        "es": "Región de Prešov",
+        "fr": "Région de Prešov",
+        "it": "Regione di Prešov",
+        "nl": "Regio Prešov"
+      },
+      "aliases": [
+        "Prešovský samosprávny kraj",
+        "Prešov Region",
+        "Presov Region"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SK"
+        ],
+        "bbox": [
+          19,
+          48.5,
+          22.6,
+          49.6
+        ]
+      },
+      "editorial_notes": "Administrativní kraj na severovýchodě Slovenska s 13 okresy a rozlohou přibližně 8 974 km². Na severu sousedí s Polskem, na východě s Ukrajinou. Zahrnuje Vysoké Tatry a historický Spiš, Šariš s Bardejovem, Pieniny, severní pohraničí a Horný Zemplín s Poloninami. Kraj je známý památkami UNESCO v Levoči a na Spiši, historickým Bardejovem, dřevěnými chrámy a bukovými pralesy Polonin. Samostatné městské průvodce pro tento kraj zatím nejsou v registru dokončených destinací; destination_ids zůstává prázdné a odkazy se doplní až po vytvoření odpovídajících stránek.",
+      "created_from": "slovakia_regional_hub",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/presov-region",
+      "source_file": "functions/[lang]/places/slovakia/presov-region.js"
     }
   ]
 }
