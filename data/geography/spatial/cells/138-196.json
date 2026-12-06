@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-belvedere",
+      "name": "Belvedere",
+      "route": "/places/austria/belvedere",
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.1915,
+        "lon": 16.3808
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Belvedere",
+        "de": "Belvedere",
+        "en": "Belvedere",
+        "es": "Belvedere",
+        "fr": "Belvédère",
+        "it": "Belvedere",
+        "nl": "Belvedere"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-hofburg",
       "name": "Hofburg",
       "route": "/places/austria/hofburg",
