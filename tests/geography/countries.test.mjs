@@ -74,3 +74,28 @@ test("country guide cards link only to existing destination source files", () =>
     }
   }
 });
+
+
+test("Austria country guide presents all nine federal provinces in every locale", () => {
+  const guide = COUNTRY_GUIDES.austria;
+  const expected = [
+    ["Burgenland", "Burgenland"], ["Kärnten", "Carinthia"],
+    ["Niederösterreich", "Lower Austria"], ["Oberösterreich", "Upper Austria"],
+    ["Salzburg", "Salzburg"], ["Steiermark", "Styria"],
+    ["Tirol", "Tyrol"], ["Vorarlberg", "Vorarlberg"], ["Wien", "Vienna"]
+  ];
+  assert.equal(guide.regions.length, 9);
+  for (const [germanName, englishName] of expected) {
+    assert.ok(guide.regions.some(region =>
+      region.names.de === germanName && region.names.en === englishName
+    ), `Missing Austrian federal province: ${germanName}`);
+  }
+  for (const language of languages) {
+    for (const region of guide.regions) {
+      assert.ok(region.names[language], `Missing ${language} name for ${region.names.de}`);
+      assert.ok(region.descriptions[language], `Missing ${language} description for ${region.names.de}`);
+      assert.equal(region.route, undefined, "Unimplemented federal-state pages must not be linked");
+    }
+    assert.ok(guide.locales[language].regionHeading.includes(language === "cs" ? "devět" : language === "de" ? "neun" : language === "en" ? "nine" : language === "es" ? "nueve" : language === "fr" ? "neuf" : language === "it" ? "nove" : "negen"));
+  }
+});
