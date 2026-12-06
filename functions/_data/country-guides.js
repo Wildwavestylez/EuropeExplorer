@@ -129,6 +129,7 @@ export const COUNTRY_GUIDES = {
         }
       },
       {
+        "route": "/places/slovakia/presov-region",
         "names": {
           "cs": "Prešovský kraj",
           "de": "Region Prešov",
