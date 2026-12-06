@@ -1,0 +1,42 @@
+{
+  "cell_id": "137-195",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 15,
+    "maxLon": 16
+  },
+  "destinations": [
+    {
+      "id": "at-graz",
+      "name": "Graz",
+      "route": "/places/austria/graz",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.0707,
+        "lon": 15.4395
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Graz",
+        "de": "Graz",
+        "en": "Graz",
+        "es": "Graz",
+        "fr": "Graz",
+        "it": "Graz",
+        "nl": "Graz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

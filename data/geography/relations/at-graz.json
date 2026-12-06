@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-graz",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-schoenbrunn",
+        "name": "Zámek Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 140
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 143
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 144
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Stephansdom",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 145
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vídeň",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 145
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Bratislavský hrad",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 172
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 173
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 192
+      }
+    ],
+    "de": [
+      {
+        "id": "at-schoenbrunn",
+        "name": "Schloss Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 140
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 143
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 144
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Stephansdom",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 145
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wien",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 145
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Burg Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 172
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 173
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Bösing",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 192
+      }
+    ],
+    "en": [
+      {
+        "id": "at-schoenbrunn",
+        "name": "Schönbrunn Palace",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 140
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 143
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 144
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "St. Stephen’s Cathedral",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 145
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 145
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Bratislava Castle",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 172
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 173
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 192
+      }
+    ],
+    "es": [
+      {
+        "id": "at-schoenbrunn",
+        "name": "Palacio de Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 140
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 143
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Palacio de Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 144
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Catedral de San Esteban",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 145
+      },
+      {
+        "id": "at-vienna",
+        "name": "Viena",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 145
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Castillo de Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 172
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 173
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 192
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-schoenbrunn",
+        "name": "Château de Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 140
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvédère",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 143
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 144
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Cathédrale Saint-Étienne",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 145
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienne",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 145
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Château de Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 172
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 173
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 192
+      }
+    ],
+    "it": [
+      {
+        "id": "at-schoenbrunn",
+        "name": "Palazzo di Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 140
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 143
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 144
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Duomo di Santo Stefano",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 145
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 145
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Castello di Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 172
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 173
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 192
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-schoenbrunn",
+        "name": "Paleis Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 140
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 143
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 144
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Stephansdom",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 145
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wenen",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 145
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Kasteel van Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 172
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 173
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 192
+      }
+    ]
+  }
+}
