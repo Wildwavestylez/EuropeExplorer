@@ -124,6 +124,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "sk-myjava",
+      "name": "Myjava",
+      "route": "/places/slovakia/myjava",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.75056,
+        "lon": 17.56528
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Myjava",
+        "de": "Myjava",
+        "en": "Myjava",
+        "es": "Myjava",
+        "fr": "Myjava",
+        "it": "Myjava",
+        "nl": "Myjava"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-pezinok",
       "name": "Pezinok",
       "route": "/places/slovakia/pezinok",
