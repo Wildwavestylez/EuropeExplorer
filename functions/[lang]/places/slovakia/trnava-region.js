@@ -152,7 +152,7 @@ const LANGS = {
     areasHeading: 'Vier gezichten van de regio Trnava',
     areasIntro: 'In een relatief compact gebied komen historische steden, kuurtraditie, Karpatenbossen, wijngaarden en grote rivieren samen.',
     areas: [
-      ['Trnava en historische steden', 'De regi hoofdstad heeft een opmerkelijk goed bewaard historisch centrum. Skalica, Hlohovec en andere plaatsen vertellen verhalen over handel, ambachten en religieuze instellingen.'],
+      ['Trnava en historische steden', 'De regionale hoofdstad heeft een opmerkelijk goed bewaard historisch centrum. Skalica, Hlohovec en andere plaatsen vertellen verhalen over handel, ambachten en religieuze instellingen.'],
       ['Kleine Karpaten en wijnlandschap', 'Beboste bergkammen, karstlandschap en de grot Driny bepalen het noorden. Aan de voet liggen Smolenice, traditionele wijndorpen en historische adellijke landhuizen.'],
       ['Záhorie en de westelijke rand', 'Het vlakkere westen biedt dennenbossen, vijvers en cultureel erfgoed. Šaštín-Stráže is een belangrijk bedevaartsoord en Skalica bewaart een lange stedelijke traditie.'],
       ['Piešťany, Donau-laagland en Žitný ostrov', 'Piešťany is verbonden met kuuroorden en de rivier de Váh. Verder naar het zuiden wisselen kanalen, ooibossen, thermale bronnen en landbouwplaatsen elkaar af.']
