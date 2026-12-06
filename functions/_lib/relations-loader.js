@@ -3,6 +3,7 @@
 const loaders = {
   "at-hofburg": () => import("../../data/geography/relations/at-hofburg.json", { assert: { type: "json" } }),
   "at-schoenbrunn": () => import("../../data/geography/relations/at-schoenbrunn.json", { assert: { type: "json" } }),
+  "at-stephansdom": () => import("../../data/geography/relations/at-stephansdom.json", { assert: { type: "json" } }),
   "at-vienna": () => import("../../data/geography/relations/at-vienna.json", { assert: { type: "json" } }),
   "cz-benesov": () => import("../../data/geography/relations/cz-benesov.json", { assert: { type: "json" } }),
   "cz-beroun": () => import("../../data/geography/relations/cz-beroun.json", { assert: { type: "json" } }),

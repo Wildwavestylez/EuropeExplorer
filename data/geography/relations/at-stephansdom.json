@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-stephansdom",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-vienna",
+        "name": "Vídeň",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 0
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 1
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Zámek Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Bratislavský hrad",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      }
+    ],
+    "de": [
+      {
+        "id": "at-vienna",
+        "name": "Wien",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 0
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 1
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Schloss Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Burg Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Bösing",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Nikolsburg",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      }
+    ],
+    "en": [
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 0
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 1
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Schönbrunn Palace",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Bratislava Castle",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      }
+    ],
+    "es": [
+      {
+        "id": "at-vienna",
+        "name": "Viena",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 0
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Palacio de Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 1
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Palacio de Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Castillo de Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-vienna",
+        "name": "Vienne",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 0
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 1
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Château de Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Château de Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      }
+    ],
+    "it": [
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 0
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 1
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Palazzo di Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Castello di Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-vienna",
+        "name": "Wenen",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 0
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 1
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Paleis Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 5
+      },
+      {
+        "id": "sk-malacky",
+        "name": "Malacky",
+        "route": "/places/slovakia/malacky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava-castle",
+        "name": "Kasteel van Bratislava",
+        "route": "/places/slovakia/bratislava/castle",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 54
+      },
+      {
+        "id": "sk-bratislava",
+        "name": "Bratislava",
+        "route": "/places/slovakia/bratislava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 67
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 69
+      }
+    ]
+  }
+}

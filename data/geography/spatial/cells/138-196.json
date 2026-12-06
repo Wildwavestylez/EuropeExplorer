@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-stephansdom",
+      "name": "St. Stephen’s Cathedral",
+      "route": "/places/austria/stephansdom",
+      "country_code": "AT",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.208333,
+        "lon": 16.372778
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stephansdom",
+        "de": "Stephansdom",
+        "en": "St. Stephen’s Cathedral",
+        "es": "Catedral de San Esteban",
+        "fr": "Cathédrale Saint-Étienne",
+        "it": "Duomo di Santo Stefano",
+        "nl": "Stephansdom"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-vienna",
       "name": "Vienna",
       "route": "/places/austria/vienna",
