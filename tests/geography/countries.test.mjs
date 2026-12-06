@@ -96,7 +96,7 @@ test("Austria country guide presents all nine federal provinces in every locale"
       assert.ok(region.descriptions[language], `Missing ${language} description for ${region.names.de}`);
       assert.equal(region.route, undefined, "Unimplemented federal-state pages must not be linked");
     }
-    assert.ok(guide.locales[language].regionHeading.includes(language === "cs" ? "devět" : language === "de" ? "neun" : language === "en" ? "nine" : language === "es" ? "nueve" : language === "fr" ? "neuf" : language === "it" ? "nove" : "negen"));
+    assert.ok(guide.locales[language].regionHeading.toLowerCase().includes(language === "cs" ? "devět" : language === "de" ? "neun" : language === "en" ? "nine" : language === "es" ? "nueve" : language === "fr" ? "neuf" : language === "it" ? "nove" : "negen"));
   }
 });
 
