@@ -317,6 +317,27 @@ export const COUNTRY_GUIDES = {
           },
           {
                 "names": {
+                      "cs": "Salcbursko",
+                      "de": "Salzburg",
+                      "en": "Salzburg",
+                      "es": "Salzburgo",
+                      "fr": "Salzbourg",
+                      "it": "Salisburghese",
+                      "nl": "Salzburg"
+                },
+                "descriptions": {
+                      "cs": "Salcburk, jezerní Flachgau, solná historie Halleinu, Vysoké Taury a horský Lungau.",
+                      "de": "Salzburg, die Seen des Flachgaus, Halleins Salzgeschichte, die Hohen Tauern und der Lungau.",
+                      "en": "Salzburg city, the Flachgau lakes, Hallein’s salt heritage, the Hohe Tauern and the Lungau.",
+                      "es": "La ciudad de Salzburgo, los lagos de Flachgau, la historia salinera de Hallein y los Altos Tauern.",
+                      "fr": "La ville de Salzbourg, les lacs du Flachgau, l’histoire du sel de Hallein et les Hohe Tauern.",
+                      "it": "La città di Salisburgo, i laghi del Flachgau, la storia del sale di Hallein e gli Alti Tauri.",
+                      "nl": "De stad Salzburg, de meren van Flachgau, het zoutverleden van Hallein en de Hohe Tauern."
+                },
+                "route": "/places/austria/salzburg-region"
+          },
+          {
+                "names": {
                       "cs": "Tyrolsko",
                       "de": "Tirol",
                       "en": "Tyrol",
