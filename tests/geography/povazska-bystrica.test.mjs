@@ -22,9 +22,9 @@ test("Považská Bystrica satisfies the shared destination contract in all seven
       lon: "18.448333"
     });
     assert.deepEqual(failures, [], "Považská Bystrica (" + locale + ") violates the shared contract: " + failures.join(", "));
-    assert.ok(html.includes("Special:FilePath/Pova%C5%BEsk%C3%A1_Bystrica_2023_Panorama.jpg"), "Representative Považská Bystrica panorama is present for " + locale);
-    assert.ok(html.includes("Jakub CA"), "Commons author is credited for " + locale);
-    assert.ok(html.includes("CC BY-SA 4.0"), "Photo licence is credited for " + locale);
+    assert.ok(html.includes("Special:FilePath/Church_of_Visitation_of_Virgin_Mary%2C_Pova%C5%BEsk%C3%A1_Bystrica%2C_Slovakia.jpg"), "Church of the Visitation photo is present for " + locale);
+    assert.ok(html.includes("Dado Baca"), "Commons author is credited for " + locale);
+    assert.ok(html.includes("CC BY-SA 2.0"), "Photo licence is credited for " + locale);
     assert.ok(html.includes('"latitude":49.116944') && html.includes('"longitude":18.448333'), "Representative coordinates are used in structured data for " + locale);
     assert.ok(html.includes("/" + locale + "/places/slovakia/trencin-region"), "Localized Trenčín Region breadcrumb is present for " + locale);
     const storyMatch = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/);
