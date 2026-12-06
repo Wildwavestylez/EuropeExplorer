@@ -127,3 +127,17 @@ test("Austria country guide links Vienna to its implemented city landing page", 
     assert.ok(html.includes('<a class="place-card" href="/' + language + '/places/austria/vienna">'), language + ": Vienna must be a real destination link");
   }
 });
+
+
+test("Austria country guide links Schönbrunn to its implemented landmark landing page", async () => {
+  const landmark = COUNTRY_GUIDES.austria.places.find(place => place.names.en === "Schönbrunn Palace");
+  assert.ok(landmark);
+  assert.equal(landmark.route, "/places/austria/schoenbrunn");
+  const route = await import("../../functions/[lang]/places/austria.js");
+  for (const language of languages) {
+    const response = await route.onRequestGet({ params: { lang: language } });
+    assert.equal(response.status, 200, language);
+    const html = await response.text();
+    assert.ok(html.includes('<a class="place-card" href="/' + language + '/places/austria/schoenbrunn">'), language + ": Schönbrunn must be a real destination link");
+  }
+});

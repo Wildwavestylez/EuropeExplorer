@@ -1,5 +1,5 @@
 {
-  "registry_version": 144,
+  "registry_version": 145,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -6484,6 +6484,53 @@
       ],
       "editorial_notes": "Evropská metropole s historickým centrem UNESCO. Městský příběh propojuje římskou Vindobonu, středověké opevněné město, habsburskou rezidenci a Ringstraße z druhé poloviny 19. století. Reprezentativní bod je v historickém centru u Stephansplatz; samostatné památkové stránky mohou později pokrýt Schönbrunn, Hofburg a Stephansdom.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "at-schoenbrunn",
+      "name": "Schönbrunn Palace",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schoenbrunn",
+      "source_file": "functions/[lang]/places/austria/schoenbrunn.js",
+      "coordinates": {
+        "lat": 48.18575,
+        "lon": 16.31275
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zámek Schönbrunn",
+        "de": "Schloss Schönbrunn",
+        "en": "Schönbrunn Palace",
+        "es": "Palacio de Schönbrunn",
+        "fr": "Château de Schönbrunn",
+        "it": "Palazzo di Schönbrunn",
+        "nl": "Paleis Schönbrunn"
+      },
+      "aliases": [
+        "Schönbrunn",
+        "Schloss Schönbrunn",
+        "Schönbrunn Palace",
+        "Palacio de Schönbrunn",
+        "Château de Schönbrunn",
+        "Palazzo di Schönbrunn",
+        "Paleis Schönbrunn"
+      ],
+      "editorial_notes": "Barokní letní rezidence Habsburků ve Vídni. Areál a zahrady tvoří jeden celek světového dědictví UNESCO (1996). Historický příběh zahrnuje středověký statek Katterburg, habsburské získání v 16. století, přestavbu po roce 1683 a zásadní podobu za Marie Terezie. Poloha mapy míří na hlavní průčelí paláce; parent_id at-vienna.",
+      "created_from": "landmark_landing_page"
     }
   ]
 }
