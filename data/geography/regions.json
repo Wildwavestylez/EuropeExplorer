@@ -1,5 +1,5 @@
 {
-  "registry_version": 84,
+  "registry_version": 85,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -863,6 +863,57 @@
       "created_from": "slovakia_regional_hub",
       "route": "/places/slovakia/bratislava-region",
       "source_file": "functions/[lang]/places/slovakia/bratislava-region.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "sk-trnava-region",
+      "name": "Trnavský kraj",
+      "country_codes": [
+        "SK"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trnavský kraj",
+        "de": "Region Trnava",
+        "en": "Trnava Region",
+        "es": "Región de Trnava",
+        "fr": "Région de Trnava",
+        "it": "Regione di Trnava",
+        "nl": "Regio Trnava"
+      },
+      "aliases": [
+        "Trnavský samosprávny kraj",
+        "Trnava Region"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SK"
+        ],
+        "bbox": [
+          16.8,
+          47.7,
+          18.5,
+          48.8
+        ]
+      },
+      "editorial_notes": "Administrativní kraj na západě Slovenska se sedmi okresy: Dunajská Streda, Galanta, Hlohovec, Piešťany, Senica, Skalica a Trnava. Kraj propojuje historickou Trnavu, lázeňské Piešťany, Malé Karpaty a jeskyni Driny, Záhoří, Skalici, Podunajskou nížinu a Žitný ostrov. Regionální landing page je implementována v sedmi jazycích. destination_ids zůstává prázdné, protože v katalogu zatím nejsou hotové městské landing pages z tohoto kraje; doplní se až po jejich dokončení.",
+      "created_from": "slovakia_regional_hub",
+      "route": "/places/slovakia/trnava-region",
+      "source_file": "functions/[lang]/places/slovakia/trnava-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     }
