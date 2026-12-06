@@ -9,7 +9,7 @@ const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url
 const countryGuide = readFileSync(new URL("../../functions/_data/country-guides.js", import.meta.url), "utf8");
 const locales = ["cs", "de", "en", "es", "fr", "it", "nl"];
 
-test("Trenčín Region is registered as an active administrative region with its implemented city guide", () => {
+test("Trenčín Region is registered as an active administrative region with all seven completed city guides", () => {
   const region = regions.regions.find(item => item.id === "sk-trencin-region");
   const destination = destinations.destinations.find(item => item.id === "sk-trencin");
   assert.ok(region);
@@ -34,9 +34,17 @@ test("Trenčín Region renders all seven localized pages and links the existing 
     assert.ok(html.includes('<html lang="' + locale + '">'));
     assert.ok(html.includes("rel=\"canonical\""));
     assert.ok(html.includes('hreflang="x-default"'));
-    assert.ok(html.includes('href="/' + locale + '/places/slovakia/trencin"'), "localized Trenčín card for " + locale);
-    assert.ok(html.includes('href="/' + locale + '/places/slovakia/ilava"'), "localized Ilava card for " + locale);
-    assert.ok(html.includes('href="/' + locale + '/places/slovakia/povazska-bystrica"'), "localized Považská Bystrica card for " + locale);
+    for (const slug of [
+      "trencin",
+      "nove-mesto-nad-vahom",
+      "prievidza",
+      "bojnice",
+      "myjava",
+      "ilava",
+      "povazska-bystrica"
+    ]) {
+      assert.ok(html.includes('href="/' + locale + '/places/slovakia/' + slug + '"'), "localized " + slug + " card for " + locale);
+    }
     assert.ok(html.includes('href="/' + locale + '/places/slovakia"'), "localized country breadcrumb for " + locale);
     assert.ok(html.includes('lat=48.9&amp;lon=18.1&amp;zoom=8'), "regional map focus for " + locale);
     assert.ok(html.includes("Bojnice") || html.includes("Bojnický"), "regional editorial content for " + locale);
