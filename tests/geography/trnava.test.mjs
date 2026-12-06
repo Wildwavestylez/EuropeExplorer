@@ -43,7 +43,7 @@ test("Trnava is registered in the Trnava Region and all seven localized URLs are
   assert.deepEqual(destination.coordinates, { lat: 48.3779, lon: 17.5855 });
   assert.equal(destination.publication_status, "source_implemented");
   assert.equal(destination.deployment_verified, false);
-  assert.deepEqual(region.destination_ids, ["sk-trnava"]);
+  assert.deepEqual(region.destination_ids, ["sk-trnava", "sk-senica", "sk-skalica"]);
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     assert.ok(destination.supported_languages.includes(locale), locale + ": registry locale");
     assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/slovakia/trnava"), locale + ": sitemap URL");
