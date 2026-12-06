@@ -1,5 +1,5 @@
 {
-  "registry_version": 145,
+  "registry_version": 146,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -6484,6 +6484,54 @@
       ],
       "editorial_notes": "Evropská metropole s historickým centrem UNESCO. Městský příběh propojuje římskou Vindobonu, středověké opevněné město, habsburskou rezidenci a Ringstraße z druhé poloviny 19. století. Reprezentativní bod je v historickém centru u Stephansplatz; samostatné památkové stránky mohou později pokrýt Schönbrunn, Hofburg a Stephansdom.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "at-hofburg",
+      "name": "Hofburg",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hofburg",
+      "source_file": "functions/[lang]/places/austria/hofburg.js",
+      "coordinates": {
+        "lat": 48.2066,
+        "lon": 16.3665
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hofburg",
+        "de": "Hofburg",
+        "en": "Hofburg",
+        "es": "Palacio de Hofburg",
+        "fr": "Hofburg",
+        "it": "Hofburg",
+        "nl": "Hofburg"
+      },
+      "aliases": [
+        "Hofburg",
+        "Hofburg Wien",
+        "Vienna Hofburg",
+        "Imperial Palace Vienna",
+        "Palacio de Hofburg",
+        "Palais impérial de la Hofburg",
+        "Palazzo imperiale della Hofburg",
+        "Keizerlijke Hofburg"
+      ],
+      "editorial_notes": "Rozsáhlý palácový komplex s počátky ve 13. století, po staletí rezidence Habsburků a do roku 1918 politické centrum monarchie; dnes zde sídlí také rakouský spolkový prezident. Reprezentativní bod leží v areálu Hofburgu; mapový výřez míří na hlavní přístup u Michaelerplatz. Oficiální historický přehled uvádí 18 křídel, 19 nádvoří a přibližně 2 600 místností.",
+      "created_from": "landmark_landing_page"
     },
     {
       "id": "at-schoenbrunn",
