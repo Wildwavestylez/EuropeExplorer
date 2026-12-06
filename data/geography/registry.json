@@ -1,5 +1,5 @@
 {
-  "registry_version": 121,
+  "registry_version": 122,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -5961,6 +5961,49 @@
         "Trencin"
       ],
       "editorial_notes": "Historické krajské město v údolí Váhu pod Trenčianským hradem. Římský nápis na hradní skále z roku 179 připomíná přítomnost 855 vojáků druhé pomocné legie v Laugariciu; první písemná zmínka o středověké osadě pochází z roku 1111. Hrad byl na konci 13. století sídlem Matúše Čáka a Trenčín získal roku 1412 privilegia svobodného královského města. Sedmijazyčná landing page představuje hradní dominantu, římský nápis, Mierové námestie a současnou kulturní identitu města.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-trnava",
+      "name": "Trnava",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/trnava",
+      "source_file": "functions/[lang]/places/slovakia/trnava.js",
+      "coordinates": {
+        "lat": 48.3779,
+        "lon": 17.5855
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trnava",
+        "de": "Tyrnau",
+        "en": "Trnava",
+        "es": "Trnava",
+        "fr": "Trnava",
+        "it": "Trnava",
+        "nl": "Trnava"
+      },
+      "aliases": [
+        "Nagyszombat",
+        "Tyrnau",
+        "Tirnavia"
+      ],
+      "editorial_notes": "Krajské město Trnavského kraje, známé jako Malý Řím. Král Béla IV. udělil Trnavě roku 1238 jako prvnímu městu na území dnešního Slovenska privilegia svobodného královského města. Po přesunu ostřihomského arcibiskupství roku 1543 se na téměř tři století stala významným církevním a kulturním centrem Uherska. Dominantami jsou renesanční městská věž na Trojičném náměstí, gotická bazilika sv. Mikuláše, barokní katedrála sv. Jana Křtitele a dochované městské hradby. Sedmijazyčná landing page je propojena s regionálním rozcestníkem Trnavského kraje.",
       "created_from": "city_landing_page"
     }
   ]
