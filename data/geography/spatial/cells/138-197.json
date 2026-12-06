@@ -184,6 +184,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-trnava",
+      "name": "Trnava",
+      "route": "/places/slovakia/trnava",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.3779,
+        "lon": 17.5855
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trnava",
+        "de": "Tyrnau",
+        "en": "Trnava",
+        "es": "Trnava",
+        "fr": "Trnava",
+        "it": "Trnava",
+        "nl": "Trnava"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
