@@ -1,5 +1,5 @@
 {
-  "registry_version": 93,
+  "registry_version": 94,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -1030,6 +1030,60 @@
       "created_from": "slovakia_regional_hub",
       "route": "/places/slovakia/nitra-region",
       "source_file": "functions/[lang]/places/slovakia/nitra-region.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
+    },
+    {
+      "id": "sk-zilina-region",
+      "name": "Žilinský kraj",
+      "country_codes": [
+        "SK"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "sk-zilina"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Žilinský kraj",
+        "de": "Region Žilina",
+        "en": "Žilina Region",
+        "es": "Región de Žilina",
+        "fr": "Région de Žilina",
+        "it": "Regione di Žilina",
+        "nl": "Regio Žilina"
+      },
+      "aliases": [
+        "Žilinský samosprávny kraj",
+        "Žilina Region",
+        "Region Žilina"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SK"
+        ],
+        "bbox": [
+          18,
+          48.7,
+          20,
+          49.6
+        ]
+      },
+      "editorial_notes": "Administrativní kraj na severozápadě Slovenska o rozloze 6 808,4 km² s 11 okresy: Žilina, Bytča, Kysucké Nové Mesto, Čadca, Martin, Turčianske Teplice, Dolný Kubín, Námestovo, Tvrdošín, Ružomberok a Liptovský Mikuláš. Zahrnuje pět historických oblastí Horní Pováží, Kysuce, Turiec, Liptov a Orava. Výrazné krajinné celky tvoří Malá a Velká Fatra, Západní a Nízké Tatry, Chočské vrchy, Javorníky a Strážovské vrchy; hlavními řekami jsou Váh, Kysuca, Turiec a Orava. Mezi významné cíle patří Oravský hrad, Strečno, Budatín, Čičmany, skanzeny ve Vychylovce, Zuberci a Pribylině, lázně Rajecké a Turčianske Teplice a lokalita UNESCO Vlkolínec. Regionální rozcestník propojuje jediný aktuálně dokončený městský průvodce v kraji – Žilinu; další odkazy se přidají po dokončení příslušných stránek.",
+      "created_from": "slovakia_regional_hub",
+      "route": "/places/slovakia/zilina-region",
+      "source_file": "functions/[lang]/places/slovakia/zilina-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
     }
