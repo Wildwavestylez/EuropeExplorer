@@ -102,6 +102,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'breclav.js', slug: '/places/czechia/breclav', name: 'Břeclav', lat: '48.758950', lon: '16.880646' },
   { file: 'lednicko-valticky-areal.js', slug: '/places/czechia/lednicko-valticky-areal', name: 'Lednicko-valtický areál', lat: '48.799944', lon: '16.803386', mapLat: '48.799944', mapLon: '16.803386', entityType: 'Place' },
   { file: 'mikulov.js', slug: '/places/czechia/mikulov', name: 'Mikulov', lat: '48.80556', lon: '16.63730', mapLat: '48.80556', mapLon: '16.63730' },
+  { file: 'bratislava.js', slug: '/places/slovakia/bratislava', name: 'Bratislava', lat: '48.1436', lon: '17.1098' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
