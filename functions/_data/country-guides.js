@@ -2,10 +2,166 @@ export const COUNTRY_GUIDES = {
   slovakia: {
     code: 'SK', slug: '/places/slovakia', schemaName: 'Slovakia', alternateNames: ['Slovak Republic', 'Slovensko'], center: { lat: 48.7, lon: 19.5, zoom: 7 },
     regions: [
-      { names: { cs: 'Západní Slovensko', de: 'Westslowakei', en: 'Western Slovakia', es: 'Eslovaquia occidental', fr: 'Slovaquie occidentale', it: 'Slovacchia occidentale', nl: 'West-Slowakije' }, descriptions: { cs: 'Bratislava, Malé Karpaty, vinařská města a historické hrady.', de: 'Bratislava, Kleine Karpaten, Weinorte und historische Burgen.', en: 'Bratislava, the Little Carpathians, wine towns and historic castles.', es: 'Bratislava, los Pequeños Cárpatos, pueblos vinícolas y castillos históricos.', fr: 'Bratislava, les Petites Carpates, les villes viticoles et les châteaux historiques.', it: 'Bratislava, i Piccoli Carpazi, borghi del vino e castelli storici.', nl: 'Bratislava, de Kleine Karpaten, wijnplaatsen en historische kastelen.' } },
-      { names: { cs: 'Sever a Tatry', de: 'Norden und Tatra', en: 'The north and the Tatras', es: 'El norte y los Tatras', fr: 'Le nord et les Tatras', it: 'Il nord e i Tatra', nl: 'Het noorden en de Tatra' }, descriptions: { cs: 'Vysoké Tatry, Orava, Liptov a horské doliny Karpat.', de: 'Hohe Tatra, Orava, Liptau und die Gebirgstäler der Karpaten.', en: 'The High Tatras, Orava, Liptov and the mountain valleys of the Carpathians.', es: 'Los Altos Tatras, Orava, Liptov y los valles montañosos de los Cárpatos.', fr: 'Les Hautes Tatras, Orava, Liptov et les vallées montagneuses des Carpates.', it: 'Alti Tatra, Orava, Liptov e le valli montane dei Carpazi.', nl: 'De Hoge Tatra, Orava, Liptov en de bergdalen van de Karpaten.' } },
-      { names: { cs: 'Střední Slovensko', de: 'Mittelslowakei', en: 'Central Slovakia', es: 'Eslovaquia central', fr: 'Slovaquie centrale', it: 'Slovacchia centrale', nl: 'Centraal-Slowakije' }, descriptions: { cs: 'Hornická města, Banská Štiavnica, Horehroní a lesnaté hory.', de: 'Bergbaustädte, Banská Štiavnica, Horehronie und bewaldete Berge.', en: 'Mining towns, Banská Štiavnica, Horehronie and forested mountains.', es: 'Ciudades mineras, Banská Štiavnica, Horehronie y montañas boscosas.', fr: 'Villes minières, Banská Štiavnica, Horehronie et montagnes boisées.', it: 'Città minerarie, Banská Štiavnica, Horehronie e montagne boscose.', nl: 'Mijnsteden, Banská Štiavnica, Horehronie en beboste bergen.' } },
-      { names: { cs: 'Východní Slovensko', de: 'Ostslowakei', en: 'Eastern Slovakia', es: 'Eslovaquia oriental', fr: 'Slovaquie orientale', it: 'Slovacchia orientale', nl: 'Oost-Slowakije' }, descriptions: { cs: 'Košice, Spiš, dřevěné kostely, krasové oblasti a Tokaj.', de: 'Košice, Zips, Holzkirchen, Karstlandschaften und Tokaj.', en: 'Košice, Spiš, wooden churches, karst landscapes and Tokaj.', es: 'Košice, Spiš, iglesias de madera, paisajes kársticos y Tokaj.', fr: 'Košice, le Spiš, les églises en bois, les paysages karstiques et Tokaj.', it: 'Košice, Spiš, chiese lignee, paesaggi carsici e Tokaj.', nl: 'Košice, Spiš, houten kerken, karstlandschappen en Tokaj.' } }
+      {
+        "names": {
+          "cs": "Bratislavský kraj",
+          "de": "Bratislavaer Landschaftsverband",
+          "en": "Bratislava Region",
+          "es": "Región de Bratislava",
+          "fr": "Région de Bratislava",
+          "it": "Regione di Bratislava",
+          "nl": "Regio Bratislava"
+        },
+        "descriptions": {
+          "cs": "Bratislava, Malé Karpaty a Podunajská nížina.",
+          "de": "Bratislava, die Kleinen Karpaten und das Donautiefland.",
+          "en": "Bratislava, the Little Carpathians and the Danubian Lowland.",
+          "es": "Bratislava, los Pequeños Cárpatos y la llanura del Danubio.",
+          "fr": "Bratislava, les Petites Carpates et la plaine du Danube.",
+          "it": "Bratislava, i Piccoli Carpazi e la pianura danubiana.",
+          "nl": "Bratislava, de Kleine Karpaten en het Donau-laagland."
+        }
+      },
+      {
+        "names": {
+          "cs": "Trnavský kraj",
+          "de": "Region Trnava",
+          "en": "Trnava Region",
+          "es": "Región de Trnava",
+          "fr": "Région de Trnava",
+          "it": "Regione di Trnava",
+          "nl": "Regio Trnava"
+        },
+        "descriptions": {
+          "cs": "Trnava, Piešťany, Záhorie a Žitný ostrov.",
+          "de": "Trnava, Piešťany, Záhorie und die Große Schüttinsel.",
+          "en": "Trnava, Piešťany, Záhorie and the Žitný ostrov island.",
+          "es": "Trnava, Piešťany, Záhorie y la isla de Žitný ostrov.",
+          "fr": "Trnava, Piešťany, Záhorie et l’île de Žitný ostrov.",
+          "it": "Trnava, Piešťany, Záhorie e l’isola di Žitný ostrov.",
+          "nl": "Trnava, Piešťany, Záhorie en het eiland Žitný ostrov."
+        }
+      },
+      {
+        "names": {
+          "cs": "Trenčiansky kraj",
+          "de": "Region Trenčín",
+          "en": "Trenčín Region",
+          "es": "Región de Trenčín",
+          "fr": "Région de Trenčín",
+          "it": "Regione di Trenčín",
+          "nl": "Regio Trenčín"
+        },
+        "descriptions": {
+          "cs": "Trenčín, Pováží, Bílé Karpaty a Bojnice.",
+          "de": "Trenčín, das Waagtal, die Weißen Karpaten und Bojnice.",
+          "en": "Trenčín, the Váh valley, the White Carpathians and Bojnice.",
+          "es": "Trenčín, el valle del Váh, los Cárpatos Blancos y Bojnice.",
+          "fr": "Trenčín, la vallée du Váh, les Carpates blanches et Bojnice.",
+          "it": "Trenčín, la valle del Váh, i Carpazi Bianchi e Bojnice.",
+          "nl": "Trenčín, het Váh-dal, de Witte Karpaten en Bojnice."
+        }
+      },
+      {
+        "names": {
+          "cs": "Nitriansky kraj",
+          "de": "Region Nitra",
+          "en": "Nitra Region",
+          "es": "Región de Nitra",
+          "fr": "Région de Nitra",
+          "it": "Regione di Nitra",
+          "nl": "Regio Nitra"
+        },
+        "descriptions": {
+          "cs": "Nitra, Podunají, Ponitří a historické Komárno.",
+          "de": "Nitra, die Donauauen, das Nitratal und das historische Komárno.",
+          "en": "Nitra, the Danubian region, the Nitra valley and historic Komárno.",
+          "es": "Nitra, la región del Danubio, el valle del Nitra y la histórica Komárno.",
+          "fr": "Nitra, la région danubienne, la vallée de la Nitra et la ville historique de Komárno.",
+          "it": "Nitra, la regione danubiana, la valle del Nitra e la storica Komárno.",
+          "nl": "Nitra, de Donauvlakte, het Nitra-dal en het historische Komárno."
+        }
+      },
+      {
+        "names": {
+          "cs": "Žilinský kraj",
+          "de": "Region Žilina",
+          "en": "Žilina Region",
+          "es": "Región de Žilina",
+          "fr": "Région de Žilina",
+          "it": "Regione di Žilina",
+          "nl": "Regio Žilina"
+        },
+        "descriptions": {
+          "cs": "Malá a Velká Fatra, Orava, Liptov a Žilina.",
+          "de": "Kleine und Große Fatra, Orava, Liptau und Žilina.",
+          "en": "The Little and Great Fatra, Orava, Liptov and Žilina.",
+          "es": "La Pequeña y la Gran Fatra, Orava, Liptov y Žilina.",
+          "fr": "La Petite et la Grande Fatra, Orava, Liptov et Žilina.",
+          "it": "La Piccola e la Grande Fatra, Orava, Liptov e Žilina.",
+          "nl": "De Kleine en Grote Fatra, Orava, Liptov en Žilina."
+        }
+      },
+      {
+        "names": {
+          "cs": "Banskobystrický kraj",
+          "de": "Region Banská Bystrica",
+          "en": "Banská Bystrica Region",
+          "es": "Región de Banská Bystrica",
+          "fr": "Région de Banská Bystrica",
+          "it": "Regione di Banská Bystrica",
+          "nl": "Regio Banská Bystrica"
+        },
+        "descriptions": {
+          "cs": "Banská Bystrica, Slovenské rudohorie, Horehroní a Gemer.",
+          "de": "Banská Bystrica, das Slowakische Erzgebirge, Horehronie und Gemer.",
+          "en": "Banská Bystrica, the Slovak Ore Mountains, Horehronie and Gemer.",
+          "es": "Banská Bystrica, los Montes Metálicos eslovacos, Horehronie y Gemer.",
+          "fr": "Banská Bystrica, les monts Métallifères slovaques, Horehronie et Gemer.",
+          "it": "Banská Bystrica, i Monti Metalliferi slovacchi, Horehronie e Gemer.",
+          "nl": "Banská Bystrica, het Slowaakse Ertsgebergte, Horehronie en Gemer."
+        }
+      },
+      {
+        "names": {
+          "cs": "Prešovský kraj",
+          "de": "Region Prešov",
+          "en": "Prešov Region",
+          "es": "Región de Prešov",
+          "fr": "Région de Prešov",
+          "it": "Regione di Prešov",
+          "nl": "Regio Prešov"
+        },
+        "descriptions": {
+          "cs": "Vysoké Tatry, Spiš, Šariš, Bardejov a severovýchodní Karpaty.",
+          "de": "Hohe Tatra, Zips, Šariš, Bardejov und die nordöstlichen Karpaten.",
+          "en": "The High Tatras, Spiš, Šariš, Bardejov and the north-eastern Carpathians.",
+          "es": "Los Altos Tatras, Spiš, Šariš, Bardejov y los Cárpatos nororientales.",
+          "fr": "Les Hautes Tatras, le Spiš, Šariš, Bardejov et les Carpates du nord-est.",
+          "it": "Gli Alti Tatra, Spiš, Šariš, Bardejov e i Carpazi nord-orientali.",
+          "nl": "De Hoge Tatra, Spiš, Šariš, Bardejov en de noordoostelijke Karpaten."
+        }
+      },
+      {
+        "names": {
+          "cs": "Košický kraj",
+          "de": "Region Košice",
+          "en": "Košice Region",
+          "es": "Región de Košice",
+          "fr": "Région de Košice",
+          "it": "Regione di Košice",
+          "nl": "Regio Košice"
+        },
+        "descriptions": {
+          "cs": "Košice, Slovenský kras, Zemplín a tokajská vinařská oblast.",
+          "de": "Košice, der Slowakische Karst, Zemplín und das Tokajer Weinbaugebiet.",
+          "en": "Košice, the Slovak Karst, Zemplín and the Tokaj wine region.",
+          "es": "Košice, el Karst Eslovaco, Zemplín y la región vinícola de Tokaj.",
+          "fr": "Košice, le karst slovaque, Zemplín et la région viticole de Tokaj.",
+          "it": "Košice, il Carso slovacco, Zemplín e la regione vinicola di Tokaj.",
+          "nl": "Košice, de Slowaakse Karst, Zemplín en de Tokaj-wijnstreek."
+        }
+      }
     ],
     places: [
       { route: '/places/slovakia/bratislava', names: { cs: 'Bratislava', de: 'Bratislava', en: 'Bratislava', es: 'Bratislava', fr: 'Bratislava', it: 'Bratislava', nl: 'Bratislava' }, descriptions: { cs: 'Hrad nad Dunajem, korunovační minulost a živé historické centrum.', de: 'Burg über der Donau, Krönungsgeschichte und lebendige Altstadt.', en: 'A castle above the Danube, a coronation past and a lively old town.', es: 'Castillo sobre el Danubio, pasado de coronaciones y un animado casco antiguo.', fr: 'Un château au-dessus du Danube, une histoire de couronnements et un centre vivant.', it: 'Il castello sul Danubio, la storia delle incoronazioni e un centro storico vivace.', nl: 'Een burcht boven de Donau, kroningsgeschiedenis en een levendige oude stad.' } },
@@ -15,13 +171,13 @@ export const COUNTRY_GUIDES = {
       { route: '/places/slovakia/zilina', names: { cs: 'Žilina', de: 'Žilina', en: 'Žilina', es: 'Žilina', fr: 'Žilina', it: 'Žilina', nl: 'Žilina' }, descriptions: { cs: 'Historické centrum na rozhraní kotliny a horských oblastí severozápadu.', de: 'Historisches Zentrum zwischen Beckenlandschaft und Gebirgen des Nordwestens.', en: 'A historic centre between the basin and mountain landscapes of the north-west.', es: 'Centro histórico entre la cuenca y las montañas del noroeste.', fr: 'Un centre historique entre bassin et reliefs du nord-ouest.', it: 'Un centro storico tra conca e paesaggi montani del nord-ovest.', nl: 'Een historisch centrum tussen het bekken en de berglandschappen van het noordwesten.' } }
     ],
     locales: {
-      cs: { locale:'cs_SK', name:'Slovensko', breadcrumb:'Slovensko', title:'Slovensko – Karpaty, historická města a rozmanité regiony | Europe Explorer', description:'Objevujte Slovensko od Dunaje a Bratislavy přes hornická města až po Tatry, Spiš a východní Karpaty.', kicker:'Malá země s velkým příběhem mezi Dunajem a Karpaty', hook:'Slovensko je země, kde se na poměrně krátké vzdálenosti střídají nížiny, hluboká údolí, krasové oblasti i výrazné horské hřebeny. Na jihozápadě udává rytmus Dunaj a Bratislava, jejíž dějiny jsou spojené s mnohonárodnostním prostředím někdejšího Uherského království. Směrem do vnitrozemí se krajina zvedá do oblouku Karpat a přináší zcela jiné příběhy: hornická města středního Slovenska, dřevěné kostely severovýchodu, spišské památky i horský svět Tater. Právě kontrast mezi kulturními vrstvami, lidovými tradicemi a dramatickou přírodou dává Slovensku osobitou tvář.', support:'Mapa Europe Exploreru vám umožní pokračovat od známých měst k horským oblastem, památkám a dalším místům napříč Slovenskem.', cta:'Prozkoumat Slovensko na mapě', regionHeading:'Poznejte slovenské regiony', regionIntro:'Slovensko má osm samosprávných krajů, ale jeho turistická a kulturní mapa je ještě pestřejší. Liptov, Orava, Spiš nebo Gemer mají vlastní historickou a krajinnou identitu, která často překračuje správní hranice.', placesHeading:'Města a místa, od kterých začít', placesIntro:'Vyberte si některé z měst, která ukazují rozdílné tváře Slovenska – od dunajské metropole po hornická a kulturní centra.', back:'Zpět na Europe Explorer', tag:'PRŮVODCE SLOVENSKEM' },
-      de: { locale:'de_SK', name:'Slowakei', breadcrumb:'Slowakei', title:'Slowakei – Karpaten, historische Städte und vielfältige Regionen | Europe Explorer', description:'Entdecken Sie die Slowakei von der Donau und Bratislava über Bergbaustädte bis zur Tatra, zum Zipser Land und zu den östlichen Karpaten.', kicker:'Ein kleines Land mit großer Geschichte zwischen Donau und Karpaten', hook:'Die Slowakei vereint auf relativ engem Raum Tiefländer, tiefe Täler, Karstlandschaften und markante Gebirgskämme. Im Südwesten prägen die Donau und Bratislava das Bild; die Geschichte der Hauptstadt ist eng mit dem vielsprachigen Umfeld des einstigen Königreichs Ungarn verbunden. Weiter im Landesinneren steigt das Gelände zum Karpatenbogen an und erzählt andere Geschichten: jene der Bergbaustädte Mittelslowakei, der Holzkirchen im Nordosten, der Zipser Denkmäler und der Hochgebirgswelt der Tatra. Der Kontrast aus kulturellen Schichten, lebendigen Traditionen und eindrucksvoller Natur verleiht dem Land seinen eigenen Charakter.', support:'Die Europe-Explorer-Karte führt Sie von bekannten Städten zu Gebirgslandschaften, Kulturdenkmälern und weiteren Orten in der Slowakei.', cta:'Slowakei auf der Karte entdecken', regionHeading:'Die Regionen der Slowakei entdecken', regionIntro:'Die Slowakei ist in acht selbstverwaltete Regionen gegliedert; die touristische und kulturelle Landkarte ist jedoch vielfältiger. Liptau, Orava, Zips oder Gemer besitzen eine eigene historische und landschaftliche Identität, die Verwaltungsgrenzen oft überschreitet.', placesHeading:'Städte und Orte für den Einstieg', placesIntro:'Entdecken Sie Städte, die unterschiedliche Seiten der Slowakei zeigen – von der Donaumetropole bis zu Bergbau- und Kulturzentren.', back:'Zurück zu Europe Explorer', tag:'SLOWAKEI-LÄNDERGUIDE' },
-      en: { locale:'en_SK', name:'Slovakia', breadcrumb:'Slovakia', title:'Slovakia – Carpathian landscapes, historic towns and diverse regions | Europe Explorer', description:'Explore Slovakia from the Danube and Bratislava to mining towns, the Tatras, Spiš and the eastern Carpathians.', kicker:'A small country with a layered story between the Danube and the Carpathians', hook:'Slovakia brings lowland plains, deep valleys, karst country and striking mountain ridges together within a relatively compact territory. In the south-west, the Danube and Bratislava set the scene; the capital’s story is closely tied to the multilingual world of the former Kingdom of Hungary. Further inland, the land rises into the Carpathian arc and reveals very different chapters: mining towns in the centre, wooden churches in the north-east, the monuments of Spiš and the high mountain world of the Tatras. It is the contrast between cultural layers, living traditions and dramatic landscapes that gives Slovakia its distinctive character.', support:'Use the Europe Explorer map to continue from the best-known cities to mountain landscapes, heritage sites and other places across Slovakia.', cta:'Explore Slovakia on the map', regionHeading:'Discover Slovakia’s regions', regionIntro:'Slovakia is divided into eight self-governing regions, but its cultural and visitor geography is more varied. Liptov, Orava, Spiš and Gemer each have a distinct historical and landscape identity that often crosses administrative boundaries.', placesHeading:'Cities and places to start exploring', placesIntro:'Choose from towns that reveal different sides of Slovakia, from the Danube capital to historic mining and cultural centres.', back:'Back to Europe Explorer', tag:'SLOVAKIA COUNTRY GUIDE' },
-      es: { locale:'es_SK', name:'Eslovaquia', breadcrumb:'Eslovaquia', title:'Eslovaquia – Cárpatos, ciudades históricas y regiones diversas | Europe Explorer', description:'Descubre Eslovaquia desde el Danubio y Bratislava hasta las ciudades mineras, los Tatras, Spiš y los Cárpatos orientales.', kicker:'Un país pequeño con una gran historia entre el Danubio y los Cárpatos', hook:'Eslovaquia reúne en un territorio relativamente compacto llanuras, valles profundos, paisajes kársticos y crestas montañosas. En el suroeste, el Danubio y Bratislava marcan el paisaje; la historia de la capital está ligada al mundo multicultural del antiguo Reino de Hungría. Hacia el interior, el terreno se eleva en el arco de los Cárpatos y aparecen otros relatos: las ciudades mineras del centro, las iglesias de madera del noreste, el patrimonio de Spiš y las altas montañas de los Tatras. El contraste entre culturas, tradiciones vivas y naturaleza espectacular define la personalidad del país.', support:'El mapa de Europe Explorer permite continuar desde las ciudades conocidas hacia montañas, monumentos y otros lugares de Eslovaquia.', cta:'Explorar Eslovaquia en el mapa', regionHeading:'Descubre las regiones de Eslovaquia', regionIntro:'Eslovaquia se divide administrativamente en ocho regiones autónomas, pero su geografía cultural y turística es más diversa. Liptov, Orava, Spiš y Gemer tienen identidades históricas y paisajísticas propias que a menudo superan los límites administrativos.', placesHeading:'Ciudades y lugares para comenzar', placesIntro:'Elige entre ciudades que muestran distintas facetas del país, desde la capital del Danubio hasta centros mineros y culturales.', back:'Volver a Europe Explorer', tag:'GUÍA DE ESLOVAQUIA' },
-      fr: { locale:'fr_SK', name:'Slovaquie', breadcrumb:'Slovaquie', title:'Slovaquie – Carpates, villes historiques et régions variées | Europe Explorer', description:'Découvrez la Slovaquie, du Danube et de Bratislava aux villes minières, aux Tatras, au Spiš et aux Carpates orientales.', kicker:'Un petit pays à la grande histoire, entre Danube et Carpates', hook:'Sur un territoire relativement compact, la Slovaquie rassemble plaines, vallées profondes, paysages karstiques et crêtes montagneuses. Au sud-ouest, le Danube et Bratislava donnent le ton ; l’histoire de la capitale est liée au monde multiculturel de l’ancien royaume de Hongrie. Plus à l’intérieur, le relief s’élève dans l’arc des Carpates et révèle d’autres histoires : les villes minières du centre, les églises en bois du nord-est, le patrimoine du Spiš et l’univers montagnard des Tatras. Le contraste entre héritages culturels, traditions vivantes et nature spectaculaire donne au pays son caractère singulier.', support:'La carte Europe Explorer vous permet de poursuivre des villes connues vers les montagnes, les monuments et d’autres lieux de Slovaquie.', cta:'Explorer la Slovaquie sur la carte', regionHeading:'Découvrir les régions de Slovaquie', regionIntro:'La Slovaquie compte huit régions autonomes, mais sa géographie culturelle et touristique est plus nuancée. Liptov, Orava, Spiš et Gemer possèdent chacun une identité historique et paysagère qui dépasse souvent les limites administratives.', placesHeading:'Villes et lieux pour commencer', placesIntro:'Choisissez parmi des villes qui révèlent les différentes facettes du pays, de la capitale danubienne aux centres miniers et culturels.', back:'Retour à Europe Explorer', tag:'GUIDE DE LA SLOVAQUIE' },
-      it: { locale:'it_SK', name:'Slovacchia', breadcrumb:'Slovacchia', title:'Slovacchia – Carpazi, città storiche e regioni diverse | Europe Explorer', description:'Scopri la Slovacchia dal Danubio e Bratislava alle città minerarie, ai Tatra, allo Spiš e ai Carpazi orientali.', kicker:'Un piccolo paese dalla grande storia tra Danubio e Carpazi', hook:'In un territorio relativamente compatto, la Slovacchia riunisce pianure, valli profonde, paesaggi carsici e creste montuose. Nel sud-ovest il Danubio e Bratislava definiscono il paesaggio; la storia della capitale è legata al mondo multiculturale dell’antico Regno d’Ungheria. Più all’interno il terreno sale nell’arco dei Carpazi e racconta altre storie: le città minerarie del centro, le chiese lignee del nord-est, il patrimonio dello Spiš e l’alta montagna dei Tatra. Il contrasto tra stratificazioni culturali, tradizioni vive e natura spettacolare dà al paese un’identità particolare.', support:'La mappa di Europe Explorer permette di proseguire dalle città più note verso montagne, monumenti e altri luoghi della Slovacchia.', cta:'Esplora la Slovacchia sulla mappa', regionHeading:'Scopri le regioni della Slovacchia', regionIntro:'La Slovacchia è divisa in otto regioni autonome, ma la sua geografia culturale e turistica è più articolata. Liptov, Orava, Spiš e Gemer hanno identità storiche e paesaggistiche che spesso superano i confini amministrativi.', placesHeading:'Città e luoghi da cui iniziare', placesIntro:'Scegli città che mostrano i diversi volti della Slovacchia, dalla capitale sul Danubio ai centri minerari e culturali.', back:'Torna a Europe Explorer', tag:'GUIDA DELLA SLOVACCHIA' },
-      nl: { locale:'nl_SK', name:'Slowakije', breadcrumb:'Slowakije', title:'Slowakije – Karpaten, historische steden en veelzijdige regio’s | Europe Explorer', description:'Ontdek Slowakije van de Donau en Bratislava tot mijnsteden, de Tatra, Spiš en de oostelijke Karpaten.', kicker:'Een klein land met een gelaagde geschiedenis tussen Donau en Karpaten', hook:'Slowakije brengt laagvlakten, diepe dalen, karstlandschappen en markante bergruggen samen in een relatief compact gebied. In het zuidwesten bepalen de Donau en Bratislava het beeld; de geschiedenis van de hoofdstad is nauw verbonden met de meertalige wereld van het voormalige Koninkrijk Hongarije. Verder landinwaarts stijgt het landschap naar de Karpatenboog en komen andere verhalen naar voren: mijnsteden in het midden, houten kerken in het noordoosten, het erfgoed van Spiš en de hoge bergwereld van de Tatra. Juist het contrast tussen cultuurlagen, levende tradities en indrukwekkende natuur geeft Slowakije zijn eigen karakter.', support:'Gebruik de kaart van Europe Explorer om van bekende steden verder te reizen naar berglandschappen, erfgoed en andere plekken in Slowakije.', cta:'Ontdek Slowakije op de kaart', regionHeading:'Ontdek de regio’s van Slowakije', regionIntro:'Slowakije is bestuurlijk verdeeld in acht zelfbesturende regio’s, maar de culturele en toeristische geografie is veelzijdiger. Liptov, Orava, Spiš en Gemer hebben elk een eigen historische en landschappelijke identiteit die vaak bestuurlijke grenzen overschrijdt.', placesHeading:'Steden en plekken om mee te beginnen', placesIntro:'Kies steden die verschillende kanten van Slowakije laten zien, van de Donauhoofdstad tot historische mijnbouw- en cultuurcentra.', back:'Terug naar Europe Explorer', tag:'LANDENGIDS SLOWAKIJE' }
+      cs: { locale:'cs_SK', name:'Slovensko', breadcrumb:'Slovensko', title:'Slovensko – Karpaty, historická města a rozmanité regiony | Europe Explorer', description:'Objevujte Slovensko od Dunaje a Bratislavy přes hornická města až po Tatry, Spiš a východní Karpaty.', kicker:'Malá země s velkým příběhem mezi Dunajem a Karpaty', hook:'Slovensko je země, kde se na poměrně krátké vzdálenosti střídají nížiny, hluboká údolí, krasové oblasti i výrazné horské hřebeny. Na jihozápadě udává rytmus Dunaj a Bratislava, jejíž dějiny jsou spojené s mnohonárodnostním prostředím někdejšího Uherského království. Směrem do vnitrozemí se krajina zvedá do oblouku Karpat a přináší zcela jiné příběhy: hornická města středního Slovenska, dřevěné kostely severovýchodu, spišské památky i horský svět Tater. Právě kontrast mezi kulturními vrstvami, lidovými tradicemi a dramatickou přírodou dává Slovensku osobitou tvář.', support:'Mapa Europe Exploreru vám umožní pokračovat od známých měst k horským oblastem, památkám a dalším místům napříč Slovenskem.', cta:'Prozkoumat Slovensko na mapě', regionHeading:'Poznejte slovenské regiony', regionIntro:"Slovensko se administrativně člení na osm samosprávných krajů. Každý z nich nabízí jinou kombinaci historických měst, horské krajiny, tradic a přírodních zajímavostí.", placesHeading:'Města a místa, od kterých začít', placesIntro:'Vyberte si některé z měst, která ukazují rozdílné tváře Slovenska – od dunajské metropole po hornická a kulturní centra.', back:'Zpět na Europe Explorer', tag:'PRŮVODCE SLOVENSKEM' },
+      de: { locale:'de_SK', name:'Slowakei', breadcrumb:'Slowakei', title:'Slowakei – Karpaten, historische Städte und vielfältige Regionen | Europe Explorer', description:'Entdecken Sie die Slowakei von der Donau und Bratislava über Bergbaustädte bis zur Tatra, zum Zipser Land und zu den östlichen Karpaten.', kicker:'Ein kleines Land mit großer Geschichte zwischen Donau und Karpaten', hook:'Die Slowakei vereint auf relativ engem Raum Tiefländer, tiefe Täler, Karstlandschaften und markante Gebirgskämme. Im Südwesten prägen die Donau und Bratislava das Bild; die Geschichte der Hauptstadt ist eng mit dem vielsprachigen Umfeld des einstigen Königreichs Ungarn verbunden. Weiter im Landesinneren steigt das Gelände zum Karpatenbogen an und erzählt andere Geschichten: jene der Bergbaustädte Mittelslowakei, der Holzkirchen im Nordosten, der Zipser Denkmäler und der Hochgebirgswelt der Tatra. Der Kontrast aus kulturellen Schichten, lebendigen Traditionen und eindrucksvoller Natur verleiht dem Land seinen eigenen Charakter.', support:'Die Europe-Explorer-Karte führt Sie von bekannten Städten zu Gebirgslandschaften, Kulturdenkmälern und weiteren Orten in der Slowakei.', cta:'Slowakei auf der Karte entdecken', regionHeading:'Die Regionen der Slowakei entdecken', regionIntro:"Die Slowakei ist in acht selbstverwaltete Regionen gegliedert. Jede verbindet historische Städte, Berglandschaften, Traditionen und Natur auf eigene Weise.", placesHeading:'Städte und Orte für den Einstieg', placesIntro:'Entdecken Sie Städte, die unterschiedliche Seiten der Slowakei zeigen – von der Donaumetropole bis zu Bergbau- und Kulturzentren.', back:'Zurück zu Europe Explorer', tag:'SLOWAKEI-LÄNDERGUIDE' },
+      en: { locale:'en_SK', name:'Slovakia', breadcrumb:'Slovakia', title:'Slovakia – Carpathian landscapes, historic towns and diverse regions | Europe Explorer', description:'Explore Slovakia from the Danube and Bratislava to mining towns, the Tatras, Spiš and the eastern Carpathians.', kicker:'A small country with a layered story between the Danube and the Carpathians', hook:'Slovakia brings lowland plains, deep valleys, karst country and striking mountain ridges together within a relatively compact territory. In the south-west, the Danube and Bratislava set the scene; the capital’s story is closely tied to the multilingual world of the former Kingdom of Hungary. Further inland, the land rises into the Carpathian arc and reveals very different chapters: mining towns in the centre, wooden churches in the north-east, the monuments of Spiš and the high mountain world of the Tatras. It is the contrast between cultural layers, living traditions and dramatic landscapes that gives Slovakia its distinctive character.', support:'Use the Europe Explorer map to continue from the best-known cities to mountain landscapes, heritage sites and other places across Slovakia.', cta:'Explore Slovakia on the map', regionHeading:'Discover Slovakia’s regions', regionIntro:"Slovakia is divided into eight self-governing regions. Each brings together its own mix of historic towns, mountain landscapes, traditions and natural highlights.", placesHeading:'Cities and places to start exploring', placesIntro:'Choose from towns that reveal different sides of Slovakia, from the Danube capital to historic mining and cultural centres.', back:'Back to Europe Explorer', tag:'SLOVAKIA COUNTRY GUIDE' },
+      es: { locale:'es_SK', name:'Eslovaquia', breadcrumb:'Eslovaquia', title:'Eslovaquia – Cárpatos, ciudades históricas y regiones diversas | Europe Explorer', description:'Descubre Eslovaquia desde el Danubio y Bratislava hasta las ciudades mineras, los Tatras, Spiš y los Cárpatos orientales.', kicker:'Un país pequeño con una gran historia entre el Danubio y los Cárpatos', hook:'Eslovaquia reúne en un territorio relativamente compacto llanuras, valles profundos, paisajes kársticos y crestas montañosas. En el suroeste, el Danubio y Bratislava marcan el paisaje; la historia de la capital está ligada al mundo multicultural del antiguo Reino de Hungría. Hacia el interior, el terreno se eleva en el arco de los Cárpatos y aparecen otros relatos: las ciudades mineras del centro, las iglesias de madera del noreste, el patrimonio de Spiš y las altas montañas de los Tatras. El contraste entre culturas, tradiciones vivas y naturaleza espectacular define la personalidad del país.', support:'El mapa de Europe Explorer permite continuar desde las ciudades conocidas hacia montañas, monumentos y otros lugares de Eslovaquia.', cta:'Explorar Eslovaquia en el mapa', regionHeading:'Descubre las regiones de Eslovaquia', regionIntro:"Eslovaquia se divide en ocho regiones autónomas. Cada una reúne a su manera ciudades históricas, paisajes de montaña, tradiciones y atractivos naturales.", placesHeading:'Ciudades y lugares para comenzar', placesIntro:'Elige entre ciudades que muestran distintas facetas del país, desde la capital del Danubio hasta centros mineros y culturales.', back:'Volver a Europe Explorer', tag:'GUÍA DE ESLOVAQUIA' },
+      fr: { locale:'fr_SK', name:'Slovaquie', breadcrumb:'Slovaquie', title:'Slovaquie – Carpates, villes historiques et régions variées | Europe Explorer', description:'Découvrez la Slovaquie, du Danube et de Bratislava aux villes minières, aux Tatras, au Spiš et aux Carpates orientales.', kicker:'Un petit pays à la grande histoire, entre Danube et Carpates', hook:'Sur un territoire relativement compact, la Slovaquie rassemble plaines, vallées profondes, paysages karstiques et crêtes montagneuses. Au sud-ouest, le Danube et Bratislava donnent le ton ; l’histoire de la capitale est liée au monde multiculturel de l’ancien royaume de Hongrie. Plus à l’intérieur, le relief s’élève dans l’arc des Carpates et révèle d’autres histoires : les villes minières du centre, les églises en bois du nord-est, le patrimoine du Spiš et l’univers montagnard des Tatras. Le contraste entre héritages culturels, traditions vivantes et nature spectaculaire donne au pays son caractère singulier.', support:'La carte Europe Explorer vous permet de poursuivre des villes connues vers les montagnes, les monuments et d’autres lieux de Slovaquie.', cta:'Explorer la Slovaquie sur la carte', regionHeading:'Découvrir les régions de Slovaquie', regionIntro:"La Slovaquie est divisée en huit régions autonomes. Chacune associe à sa manière villes historiques, paysages montagneux, traditions et sites naturels.", placesHeading:'Villes et lieux pour commencer', placesIntro:'Choisissez parmi des villes qui révèlent les différentes facettes du pays, de la capitale danubienne aux centres miniers et culturels.', back:'Retour à Europe Explorer', tag:'GUIDE DE LA SLOVAQUIE' },
+      it: { locale:'it_SK', name:'Slovacchia', breadcrumb:'Slovacchia', title:'Slovacchia – Carpazi, città storiche e regioni diverse | Europe Explorer', description:'Scopri la Slovacchia dal Danubio e Bratislava alle città minerarie, ai Tatra, allo Spiš e ai Carpazi orientali.', kicker:'Un piccolo paese dalla grande storia tra Danubio e Carpazi', hook:'In un territorio relativamente compatto, la Slovacchia riunisce pianure, valli profonde, paesaggi carsici e creste montuose. Nel sud-ovest il Danubio e Bratislava definiscono il paesaggio; la storia della capitale è legata al mondo multiculturale dell’antico Regno d’Ungheria. Più all’interno il terreno sale nell’arco dei Carpazi e racconta altre storie: le città minerarie del centro, le chiese lignee del nord-est, il patrimonio dello Spiš e l’alta montagna dei Tatra. Il contrasto tra stratificazioni culturali, tradizioni vive e natura spettacolare dà al paese un’identità particolare.', support:'La mappa di Europe Explorer permette di proseguire dalle città più note verso montagne, monumenti e altri luoghi della Slovacchia.', cta:'Esplora la Slovacchia sulla mappa', regionHeading:'Scopri le regioni della Slovacchia', regionIntro:"La Slovacchia è suddivisa in otto regioni autonome. Ognuna combina in modo diverso città storiche, paesaggi montani, tradizioni e luoghi naturali.", placesHeading:'Città e luoghi da cui iniziare', placesIntro:'Scegli città che mostrano i diversi volti della Slovacchia, dalla capitale sul Danubio ai centri minerari e culturali.', back:'Torna a Europe Explorer', tag:'GUIDA DELLA SLOVACCHIA' },
+      nl: { locale:'nl_SK', name:'Slowakije', breadcrumb:'Slowakije', title:'Slowakije – Karpaten, historische steden en veelzijdige regio’s | Europe Explorer', description:'Ontdek Slowakije van de Donau en Bratislava tot mijnsteden, de Tatra, Spiš en de oostelijke Karpaten.', kicker:'Een klein land met een gelaagde geschiedenis tussen Donau en Karpaten', hook:'Slowakije brengt laagvlakten, diepe dalen, karstlandschappen en markante bergruggen samen in een relatief compact gebied. In het zuidwesten bepalen de Donau en Bratislava het beeld; de geschiedenis van de hoofdstad is nauw verbonden met de meertalige wereld van het voormalige Koninkrijk Hongarije. Verder landinwaarts stijgt het landschap naar de Karpatenboog en komen andere verhalen naar voren: mijnsteden in het midden, houten kerken in het noordoosten, het erfgoed van Spiš en de hoge bergwereld van de Tatra. Juist het contrast tussen cultuurlagen, levende tradities en indrukwekkende natuur geeft Slowakije zijn eigen karakter.', support:'Gebruik de kaart van Europe Explorer om van bekende steden verder te reizen naar berglandschappen, erfgoed en andere plekken in Slowakije.', cta:'Ontdek Slowakije op de kaart', regionHeading:'Ontdek de regio’s van Slowakije', regionIntro:"Slowakije is verdeeld in acht zelfbesturende regio’s. Elke regio combineert op eigen wijze historische steden, berglandschappen, tradities en natuur.", placesHeading:'Steden en plekken om mee te beginnen', placesIntro:'Kies steden die verschillende kanten van Slowakije laten zien, van de Donauhoofdstad tot historische mijnbouw- en cultuurcentra.', back:'Terug naar Europe Explorer', tag:'LANDENGIDS SLOWAKIJE' }
     }
   },
   austria: {
