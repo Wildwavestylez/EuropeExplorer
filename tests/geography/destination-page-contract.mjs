@@ -121,6 +121,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/ilava.js', slug: '/places/slovakia/ilava', name: 'Ilava', lat: '48.997906', lon: '18.23223' },
   { file: 'slovakia/povazska-bystrica.js', slug: '/places/slovakia/povazska-bystrica', name: 'Považská Bystrica', lat: '49.116944', lon: '18.448333' },
   { file: 'austria/vienna.js', slug: '/places/austria/vienna', name: 'Vienna', lat: '48.2083', lon: '16.3731', mapLat: '48.2084', mapLon: '16.3731' },
+  { file: 'austria/salzburg.js', slug: '/places/austria/salzburg', name: 'Salzburg', lat: '47.7984', lon: '13.0467', mapLat: '47.7984', mapLon: '13.0467' },
   { file: 'austria/schoenbrunn.js', slug: '/places/austria/schoenbrunn', name: 'Schönbrunn Palace', lat: '48.18575', lon: '16.31275', mapLat: '48.18575', mapLon: '16.31275', entityType: 'TouristAttraction' },
 ])
 

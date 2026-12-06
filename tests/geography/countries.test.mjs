@@ -94,7 +94,12 @@ test("Austria country guide presents all nine federal provinces in every locale"
     for (const region of guide.regions) {
       assert.ok(region.names[language], `Missing ${language} name for ${region.names.de}`);
       assert.ok(region.descriptions[language], `Missing ${language} description for ${region.names.de}`);
-      assert.equal(region.route, undefined, "Unimplemented federal-state pages must not be linked");
+      const expectedRegionRoute = region.names.de === "Steiermark"
+        ? "/places/austria/steiermark"
+        : region.names.de === "Salzburg"
+          ? "/places/austria/salzburg-region"
+          : undefined;
+      assert.equal(region.route, expectedRegionRoute, "Only implemented regional pages may be linked");
     }
     assert.ok(guide.locales[language].regionHeading.toLowerCase().includes(language === "cs" ? "devět" : language === "de" ? "neun" : language === "en" ? "nine" : language === "es" ? "nueve" : language === "fr" ? "neuf" : language === "it" ? "nove" : "negen"));
   }
@@ -108,7 +113,10 @@ test("Austria country route renders nine non-linked federal-state cards in all l
     assert.equal(response.status, 200, `Austria route should render for ${language}`);
     const html = await response.text();
     assert.equal((html.match(/class="region-card"/g) || []).length, 9, `Expected nine province cards in ${language}`);
-    assert.equal((html.match(/<article class="region-card">/g) || []).length, 9, `Province cards must remain non-clickable in ${language}`);
+    assert.equal((html.match(/<article class="region-card">/g) || []).length, 7, `Only seven regions without a landing page remain non-clickable in ${language}`);
+    assert.equal((html.match(/<a class="region-card"/g) || []).length, 2, `Steiermark and Salzburg must link to their implemented regional pages in ${language}`);
+    assert.ok(html.includes('<a class="region-card" href="/' + language + '/places/austria/steiermark">'), language + ": Steiermark region link");
+    assert.ok(html.includes('<a class="region-card" href="/' + language + '/places/austria/salzburg-region">'), language + ": Salzburg region link");
     assert.ok(html.includes('Austria') || html.includes('Österreich') || html.includes('Rakousko') || html.includes('Autriche') || html.includes('Oostenrijk') || html.includes('Austria'));
     assert.ok(html.includes('canonical'), 'SSR page should include canonical metadata');
   }
@@ -139,5 +147,19 @@ test("Austria country guide links Schönbrunn to its implemented landmark landin
     assert.equal(response.status, 200, language);
     const html = await response.text();
     assert.ok(html.includes('<a class="place-card" href="/' + language + '/places/austria/schoenbrunn">'), language + ": Schönbrunn must be a real destination link");
+  }
+});
+
+
+test("Austria country guide links Salzburg to its implemented city landing page", async () => {
+  const salzburg = COUNTRY_GUIDES.austria.places.find(place => place.names.en === "Salzburg");
+  assert.ok(salzburg);
+  assert.equal(salzburg.route, "/places/austria/salzburg");
+  const route = await import("../../functions/[lang]/places/austria.js");
+  for (const language of languages) {
+    const response = await route.onRequestGet({ params: { lang: language } });
+    assert.equal(response.status, 200, language);
+    const html = await response.text();
+    assert.ok(html.includes('<a class="place-card" href="/' + language + '/places/austria/salzburg">'), language + ": Salzburg must be a real city destination link");
   }
 });
