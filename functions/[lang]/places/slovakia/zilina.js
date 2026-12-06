@@ -7,7 +7,7 @@ const CENTER = { lat: "49.22386", lon: "18.739616", zoom: "17" };
 const CITY = { lat: 49.2231, lon: 18.7394 };
 const NAME = "Žilina";
 const PHOTO = {
-  src: "https://commons.wikimedia.org/wiki/Special:FilePath/Marianske_namestie_in_Zilina_(1).jpg?width=1280",
+  src: "https://commons.wikimedia.org/wiki/Special:FilePath/Marianske%20namestie%20in%20Zilina%20(1).jpg?width=1280",
   filePage: "https://commons.wikimedia.org/wiki/File:Marianske_namestie_in_Zilina_(1).jpg",
   author: "Krzysztof Golik",
   license: "CC BY-SA 4.0",
