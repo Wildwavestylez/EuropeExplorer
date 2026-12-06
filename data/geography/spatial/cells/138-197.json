@@ -186,6 +186,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "sk-senica",
+      "name": "Senica",
+      "route": "/places/slovakia/senica",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.68,
+        "lon": 17.3675
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Senica",
+        "de": "Senica",
+        "en": "Senica",
+        "es": "Senica",
+        "fr": "Senica",
+        "it": "Senica",
+        "nl": "Senica"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-trnava",
       "name": "Trnava",
       "route": "/places/slovakia/trnava",

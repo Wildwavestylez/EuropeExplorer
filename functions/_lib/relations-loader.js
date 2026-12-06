@@ -147,6 +147,7 @@ const loaders = {
   "sk-malacky": () => import("../../data/geography/relations/sk-malacky.json", { assert: { type: "json" } }),
   "sk-pezinok": () => import("../../data/geography/relations/sk-pezinok.json", { assert: { type: "json" } }),
   "sk-senec": () => import("../../data/geography/relations/sk-senec.json", { assert: { type: "json" } }),
+  "sk-senica": () => import("../../data/geography/relations/sk-senica.json", { assert: { type: "json" } }),
   "sk-trencin": () => import("../../data/geography/relations/sk-trencin.json", { assert: { type: "json" } }),
   "sk-trnava": () => import("../../data/geography/relations/sk-trnava.json", { assert: { type: "json" } }),
   "sk-zilina": () => import("../../data/geography/relations/sk-zilina.json", { assert: { type: "json" } }),
