@@ -5,6 +5,26 @@ import {getDestinationRelations} from "../../functions/_lib/relations-loader.js"
 import {destinationDiscoveryHtml} from "../../functions/_lib/destination-discovery.js";
 import {onRequest} from "../../functions/[lang]/places/_middleware.js";
 
+
+const belvedereRoute = await import("../../functions/[lang]/places/austria/belvedere.js");
+
+test("Belvedere SSR landing page renders its researched story and photo credit in all seven locales", async () => {
+  for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
+    const response = await belvedereRoute.onRequestGet({ params: { lang: locale } });
+    assert.equal(response.status, 200, locale);
+    const html = await response.text();
+    assert.match(html, /<h1>Belvedere<\\/h1>/, locale + " localized H1");
+    assert.ok(html.includes("The_Belvedere_Palace"), locale + " hero photograph");
+    assert.ok(html.includes("Rosser1954") && html.includes("CC BY-SA 4.0"), locale + " photo attribution");
+    assert.ok(html.includes('href="/' + locale + '/places/austria/vienna"'), locale + " Vienna breadcrumb");
+    const story = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\\s\\S]*?<\\/h2><p>([\\s\\S]*?)<\\/p>/);
+    assert.ok(story, locale + " editorial story exists");
+    assert.ok(story[1].length >= 700 && story[1].length <= 800, locale + " story length: " + story[1].length);
+    assert.ok(html.includes("1712") && html.includes("1717") && html.includes("1723"), locale + " palace chronology");
+    assert.ok(html.includes("1777") && html.includes("1955"), locale + " museum and treaty history");
+  }
+});
+
 const eligible = registry.destinations.filter(destination =>
   destination.record_status === "active"
   && ["source_implemented", "published"].includes(destination.publication_status)
