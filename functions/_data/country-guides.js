@@ -87,6 +87,7 @@ export const COUNTRY_GUIDES = {
         }
       },
       {
+        "route": "/places/slovakia/zilina-region",
         "names": {
           "cs": "Žilinský kraj",
           "de": "Region Žilina",
