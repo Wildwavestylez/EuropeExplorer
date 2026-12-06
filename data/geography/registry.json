@@ -1,5 +1,5 @@
 {
-  "registry_version": 141,
+  "registry_version": 142,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -5106,8 +5106,8 @@
       "route": "/places/slovakia/banska-bystrica",
       "source_file": "functions/[lang]/places/slovakia/banska-bystrica.js",
       "coordinates": {
-        "lat": 48.736,
-        "lon": 19.1454
+        "lat": 48.73639,
+        "lon": 19.14611
       },
       "parent_id": null,
       "supported_languages": [
@@ -5119,9 +5119,22 @@
         "it",
         "nl"
       ],
-      "localized_names": {},
-      "aliases": [],
-      "editorial_notes": "",
+      "localized_names": {
+        "cs": "Banská Bystrica",
+        "de": "Neusohl",
+        "en": "Banská Bystrica",
+        "es": "Banská Bystrica",
+        "fr": "Banská Bystrica",
+        "it": "Banská Bystrica",
+        "nl": "Banská Bystrica"
+      },
+      "aliases": [
+        "Neusohl",
+        "Besztercebánya",
+        "Neosolium",
+        "Banska Bystrica"
+      ],
+      "editorial_notes": "Historické hornické město na řece Hron, kterému Béla IV. udělil městská privilegia roku 1255. Měděné a stříbrné doly v okolí přinesly městu bohatství; roku 1495 vznikla společnost Thurzo-Fugger, jeden z významných evropských producentů mědi své doby. Historické centrum soustřeďuje náměstí SNP, Hodinovou věž z roku 1552, městský hrad s Barbakánem a Thurzův dům. Ve 20. století se Banská Bystrica stala jedním z hlavních center Slovenského národního povstání roku 1944; připomíná je Památník a Muzeum SNP. Reprezentativní bod odpovídá poloze Hodinové věže na horním okraji náměstí SNP.",
       "created_from": "existing_page_inventory"
     },
     {
