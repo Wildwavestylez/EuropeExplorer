@@ -55,6 +55,7 @@ test("Slovakia country guide links its Bratislava Region card in all languages",
     assert.equal(response.status, 200, language);
     const html = await response.text();
     assert.ok(html.includes('href="/' + language + '/places/slovakia/bratislava-region"'), language);
+    // Capture each paired row independently so the left/right order can be verified.
     const regionRows = [...html.matchAll(/<div class="region-row">([\s\S]*?)<\/div>/g)].map(match => match[1]);
     assert.equal(regionRows.length, 4, language + ": exactly four paired rows");
     const configuredRegions = COUNTRY_GUIDES.slovakia.regions;
