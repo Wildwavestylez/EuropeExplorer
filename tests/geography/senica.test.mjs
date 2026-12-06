@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { onRequestGet } from "../../functions/[lang]/places/slovakia/senica.js";
+import { onRequestGet as onRequestRegionGet } from "../../functions/[lang]/places/slovakia/trnava-region.js";
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from "./destination-page-contract.mjs";
 
 const registry = JSON.parse(readFileSync(new URL("../../data/geography/registry.json", import.meta.url), "utf8"));
@@ -68,4 +69,16 @@ test("Senica is registered in the Trnava Region and all seven localized URLs are
 test("Senica rejects unsupported locales", async () => {
   const response = await onRequestGet({ params: { lang: "pl" } });
   assert.equal(response.status, 404);
+});
+
+test("Senica appears as a localized destination card on the Trnava Region page", async () => {
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const response = await onRequestRegionGet({ params: { lang: locale } });
+    assert.equal(response.status, 200, "Trnava Region must return HTTP 200 for " + locale);
+    const html = await response.text();
+    assert.ok(
+      html.includes('href="/' + locale + '/places/slovakia/senica"'),
+      "Senica destination card is visible in the Trnava Region page for " + locale
+    );
+  }
 });
