@@ -1,5 +1,5 @@
 {
-  "registry_version": 149,
+  "registry_version": 150,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-06",
   "supported_languages": [
@@ -6677,6 +6677,50 @@
       ],
       "editorial_notes": "Barokní palácový soubor prince Evžena Savojského ve Vídni, tvořený Horním a Dolním Belvederem a zahradami. Dolní palác vznikal od roku 1712, Horní od roku 1717 do 1723 podle návrhu Johanna Lukase von Hildebrandta; zahradu navrhl Dominique Girard. Veřejná obrazárna v Horním Belvederu byla otevřena roku 1777. V Mramorovém sále byl 15. května 1955 podepsán Rakouský státní traktát. Reprezentativní bod označuje Horní Belvedere; mapový výřez zahrnuje palácový areál a zahrady. Sedm jazykových verzí SSR je implementováno; stav publikace zůstává source_implemented do nezávislého ověření veřejné URL.",
       "created_from": "landmark_landing_page"
+    },
+    {
+      "id": "at-graz",
+      "name": "Graz",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/graz",
+      "source_file": "functions/[lang]/places/austria/graz.js",
+      "coordinates": {
+        "lat": 47.0707,
+        "lon": 15.4395
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Graz",
+        "de": "Graz",
+        "en": "Graz",
+        "es": "Graz",
+        "fr": "Graz",
+        "it": "Graz",
+        "nl": "Graz"
+      },
+      "aliases": [
+        "Gradec",
+        "Grätz",
+        "Graetz",
+        "Graz, Styria",
+        "Graz, Steiermark"
+      ],
+      "editorial_notes": "Štýrské hlavní město poprvé písemně doložené roku 1128/29; název vychází ze slovanského Gradec („malý hrad“) a odkazuje na rané opevnění na Schlossbergu. Městská práva získalo roku 1230. V 15. století bylo rezidenčním městem císaře Fridricha III.; univerzita byla založena roku 1585 a Johannes Kepler zde působil v letech 1594–1599. Při demolici pevnosti roku 1809 obyvatelé vykoupili zachování Uhrturmu a zvonové věže. Historické centrum je na seznamu UNESCO od roku 1999; areál byl roku 2010 rozšířen o Schloss Eggenberg. Reprezentativní bod a mapový výřez míří na Hauptplatz a historické centrum; hlavní hero fotografie zachycuje Uhrturm na Schlossbergu."
     }
   ]
 }
