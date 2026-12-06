@@ -921,6 +921,59 @@
       "source_file": "functions/[lang]/places/slovakia/trnava-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
+    },
+    {
+      "id": "sk-trencin-region",
+      "name": "Trenčianský kraj",
+      "country_codes": [
+        "SK"
+      ],
+      "type": "administrative",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "sk-trencin"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trenčianský kraj",
+        "de": "Region Trenčín",
+        "en": "Trenčín Region",
+        "es": "Región de Trenčín",
+        "fr": "Région de Trenčín",
+        "it": "Regione di Trenčín",
+        "nl": "Regio Trenčín"
+      },
+      "aliases": [
+        "Trenčiansky samosprávny kraj",
+        "Trenčín Region"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "SK"
+        ],
+        "bbox": [
+          17.2,
+          48.5,
+          18.9,
+          49.6
+        ]
+      },
+      "editorial_notes": "Administrativní kraj na severozápadě Slovenska s devíti okresy: Bánovce nad Bebravou, Ilava, Myjava, Nové Mesto nad Váhom, Partizánske, Považská Bystrica, Prievidza, Púchov a Trenčín. Přirozenou osou je údolí Váhu; kraj zahrnuje Bílé Karpaty, Javorníky, Strážovské vrchy i hornonitranskou oblast. Výraznými cíli jsou Trenčín, hrady Beckov a Čachtice, Bojnický zámek a lázeňská místa. Regionální landing page je implementována v sedmi jazycích; aktuálně je v destination_ids zařazen dokončený městský průvodce Trenčín.",
+      "created_from": "slovakia_regional_hub",
+      "route": "/places/slovakia/trencin-region",
+      "source_file": "functions/[lang]/places/slovakia/trencin-region.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown"
     }
   ]
 }
