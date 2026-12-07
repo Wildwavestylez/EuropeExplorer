@@ -278,6 +278,15 @@ export function selectTestPlan(changedFiles) {
       continue
     }
 
+    if (file === 'package.json') {
+      add('local-landmark-discovery.test.mjs')
+      add('destination-discovery.test.mjs')
+      add('pages-functions-relations.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
+      continue
+    }
+
     if (file.startsWith('functions/') || file.startsWith('src/') || file.startsWith('public/') || file === 'vite.config.js' || file === 'index.html' || file === 'package.json') {
       // Unknown application dependencies fail closed to the full suite.
       runFullGeography = true
