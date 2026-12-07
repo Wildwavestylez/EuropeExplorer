@@ -1,5 +1,5 @@
 {
-  "registry_version": 165,
+  "registry_version": 166,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-07",
   "supported_languages": [
@@ -5828,6 +5828,47 @@
         "Castra Albana"
       ],
       "editorial_notes": "Město v Albanských vrších, jehož historické centrum navazuje na římský vojenský tábor Castra Albana zřízený za Septimia Severa kolem roku 202 n. l. pro přibližně 6 000 mužů II. parthské legie. Tábor měl rozměry asi 435 × 232 metrů a rozlohu přibližně 10 hektarů. Dochovaly se části táborového opevnění a Porta Pretoria; Cisternoni představují rozsáhlou podzemní vodní nádrž o kapacitě přibližně 10 000 m³, zásobovanou římskými kanály, z nichž některé jsou stále funkční. Dalšími klíčovými památkami jsou amfiteátr z 3. století, lázně Cellomaio a kostel Santa Maria della Rotonda nad římským nymfeem. Reprezentativní bod je Piazza Pia v historickém centru; mapový výřez zahrnuje hlavní památky starověkých Castra Albana.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "it-frascati",
+      "name": "Frascati",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/frascati",
+      "source_file": "functions/[lang]/places/italy/frascati.js",
+      "coordinates": {
+        "lat": 41.80766,
+        "lon": 12.68034
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frascati",
+        "de": "Frascati",
+        "en": "Frascati",
+        "es": "Frascati",
+        "fr": "Frascati",
+        "it": "Frascati",
+        "nl": "Frascati"
+      },
+      "aliases": [
+        "Tusculum Novum"
+      ],
+      "editorial_notes": "Město v Castelli Romani na svazích Albanských vrchů, jehož význam vzrostl po zničení starověkého Tuscula roku 1191. Roku 1538 udělil papež Pavel III. Frascati titul civitas a jméno Tusculum Novum. Od druhé poloviny 16. století zde římské šlechtické rodiny a církevní hodnostáři budovali reprezentativní vily, zejména Villa Aldobrandini, s terasovitými zahradami a vodními prvky. Historické centrum se soustředí kolem Piazza San Pietro a katedrály sv. Petra. Frascati bylo zastávkou Grand Tour a v roce 1856 získalo železniční spojení s Římem, první v oblasti Castelli Romani. Město je známé místním bílým vínem Frascati DOC a tradičními fraschette. Reprezentativní mapový bod je Piazza San Pietro.",
       "created_from": "new_city_landing_page"
     },
     {
