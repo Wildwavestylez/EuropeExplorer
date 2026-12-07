@@ -155,7 +155,7 @@ jobs:
           node --test $SELECTED_TEST_FILES
 
       - name: Build production application
-        if: steps.plan.outputs.run_build == 'true'
+        if: steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
         run: npm run build
 
       - name: Commit generated geography shards
