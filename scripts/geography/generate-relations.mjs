@@ -75,6 +75,7 @@ function validateSourceFiles(registry) {
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const registry = readJson("data/geography/registry.json");
   const rules = readJson("data/geography/rules.json");
+  // A single new independent destination uses the incremental path; it refreshes only nearest-eight shards that may be affected.
   const addIndex = process.argv.indexOf("--add");
   if (addIndex !== -1) {
     const destinationId = process.argv[addIndex + 1];
