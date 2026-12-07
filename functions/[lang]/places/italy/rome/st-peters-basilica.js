@@ -6,7 +6,7 @@ const COUNTRY={cs:'Itálie',de:'Italien',en:'Italy',es:'Italia',fr:'Italie',it:'
 const PHOTO={src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/01_St_Peter%27s_Basilica_Facade.jpg/1280px-01_St_Peter%27s_Basilica_Facade.jpg",filePage:"https://commons.wikimedia.org/wiki/File:01_St_Peter%27s_Basilica_Facade.jpg",author:'NateBergin',license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/'};
 const OFFICIAL='https://www.basilicasanpietro.va/en';
 const TICKETS='https://www.basilicasanpietro.va/en/products/the-basilica';
-const LANGS={
+const LANGS=const LANGS={
   "cs": {
     "locale": "cs_VA",
     "name": "Bazilika svatého Petra",
