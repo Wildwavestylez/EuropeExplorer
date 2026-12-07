@@ -152,10 +152,10 @@ The implementation is complete only when all of the following hold:
 11. nearest_eight landmark groups are isolated by both parent hub and local group ID, use exact Haversine ranking, and never leak into the global graph.
 12. City hubs render all eligible landmark links in a dedicated section above (not merged with) the global nearest-eight section.
 13. Each landmark page renders up to eight local peers plus a separate parent-city link; locale filtering, directed/non-reciprocal selection, and fewer-than-eight cases are tested.
-10. Middleware injects sections without duplicating existing custom sections.
-11. Rome hub and area pages render the intended local network in all seven supported languages.
-12. Sitemap, canonical/hreflang behavior, map deep links, and the interactive map remain unchanged.
-13. Focused geography tests and the production build pass.
+14. Middleware injects sections without duplicating existing custom sections.
+15. Rome hub and area pages render the intended local network in all seven supported languages.
+16. Sitemap, canonical/hreflang behavior, map deep links, and the interactive map remain unchanged.
+17. Focused geography tests and the production build pass.
 
 ## 10. Explicit non-goals
 
