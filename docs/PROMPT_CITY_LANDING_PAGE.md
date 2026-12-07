@@ -164,7 +164,7 @@ Fotografie musí návštěvníkovi pomoci poznat, čím je právě toto město j
 - Příklad: v okruhu 30 km najdeš 2 místa; v prstenci 30–50 km další 2; v prstenci 50–70 km další 3; v prstenci 70–100 km poslední 1. Výsledkem je přesně 8 míst a hledání končí.
 - Pořadí konečných osmi míst určuje výhradně nezaokrouhlená Haversinova vzdálenost od reprezentativních souřadnic zdrojové stránky. Kandidáty po každém kole udržuj seřazené podle této vzdálenosti. Vlastní stránka a duplicity jsou vyloučeny. Rodičovská vazba, významnost, typ destinace, ruční relevance ani redakční preference pořadí nemění.
 - Pravidlo prstenců platí napříč celou Evropou bez omezení státními či regionálními hranicemi. Neexistuje pevný maximální dosah; při nedostatku kandidátů se hledání rozšiřuje až na celý zbývající registr.
-- Každá samostatná stránka památky, historické oblasti, čtvrti nebo jiné části velkého města je samostatným bodem s vlastními ověřenými souřadnicemi. Neslučuj různé stránky do jednoho městského bodu.
+- Každá samostatná stránka města, památky, historické oblasti, čtvrti nebo jiné destinace má vlastní ověřené souřadnice. Samostatné městské destinace se účastní globální sítě; lokální památkové stránky se řídí odděleným pravidlem v části 7.1 a nikdy se nesmějí omylem zapojit do globálního nearest-eight výběru.
 - Při přidání, odebrání, pozastavení nebo změně souřadnic destinace zachovej správnost celé geografické sítě. Preferuj inkrementální přepočet pouze tehdy, pokud generátor umí prokazatelně určit **všechny** zdrojové stránky, jejichž osm nejbližších výsledků se může změnit, a aktualizovat jejich výstupy bez ztráty vazeb.
 - Pokud úplnost takového výběru nelze matematicky a testy prokázat, použij úplné přegenerování jako bezpečný fallback. Nikdy nevynechávej potenciálně dotčenou stránku jen kvůli rychlosti.
 - Optimalizace vyhledávání kandidátů pro jednu zdrojovou stránku (progresivní prstence a okamžité STOP po osmi výsledcích) je oddělená od rozhodnutí, kolik zdrojových stránek musí být po změně registru přepočítáno.
@@ -180,6 +180,37 @@ Fotografie musí návštěvníkovi pomoci poznat, čím je právě toto město j
 Zachovej konzistentní URL strukturu:
 
 `/{lang}/places/{country-slug}/{city-slug}`
+
+## 6.1 GLOBÁLNÍ MĚSTSKÁ SÍŤ A LOKÁLNÍ PAMÁTKOVÝ NEAREST 8
+
+Pravidla evropské globální sítě v části 6 platí pro běžné městské a samostatné destinace se scope global. Neaplikuj je na stránky památek, které jsou výslovně zařazeny do lokálního památkového clusteru.
+
+### Městské stránky
+
+- Městská landing page zůstává standardní globální destinací, stejně jako každé jiné město v Europe Exploreru.
+- Okolní samostatná města a obce se zpracovávají beze změny podle běžného městského promptu a účastní se globálního nearest-eight systému.
+- Na městské stránce se samostatně zobrazí seznam jejích publikovaných památkových landing pages. Tento seznam musí být umístěn **nad globální sekcí Nearest 8** a nesmí se s ní slučovat.
+- Seznam památek může obsahovat více než osm položek; není omezen pravidlem nearest eight. Odkazuje pouze na skutečně implementované/publikované lokalizované stránky.
+
+### Památkové stránky
+
+- Každá památka s vlastní landing page má vlastní stabilní ID, route, ověřené reprezentativní souřadnice, obsah a lokalizované SEO.
+- Památková stránka je členem lokálního clusteru svého mateřského města a **nesmí být zdrojem ani kandidátem globální evropské sítě měst**.
+- Každá památková stránka dostává vlastní seznam až osmi nejbližších způsobilých památek ze stejného mateřského města a stejné lokální skupiny (například landmarks). Nepoužívej jako kandidáty běžné městské stránky, okolní města, oblasti ani památky z jiného města či skupiny.
+- Pořadí určuje přesná Haversinova vzdálenost mezi vlastními souřadnicemi památek; při shodě rozhoduje stabilní ID. Vyluč vlastní stránku a duplicity. Pokud je v dané jazykové verzi dostupných méně než osm způsobilých památek, zobraz všechny dostupné.
+- Každá památka počítá svých osm sousedů samostatně. Vazba nemusí být vzájemná: pokud A patří mezi osm nejbližších B, neznamená to automaticky, že B patří mezi osm nejbližších A.
+- Památkový Nearest 8 je samostatná lokální sekce. Nesmí měnit, doplňovat ani vytlačovat položky globálního městského Nearest 8.
+- Památková stránka musí mít samostatný návratový odkaz na mateřské město; tento odkaz se nepočítá do osmi nejbližších památek.
+- Samostatnou památkovou stránku vytvoř pouze při vlastním návštěvnickém/vyhledávacím záměru a dostatečné jedinečné redakční hodnotě. Nevytvářej doorway stránky.
+
+### Příklad: Řím
+
+- Řím zůstává běžnou globální městskou landing page.
+- Seznam římských památek se zobrazí na stránce Říma v samostatné sekci nad globálním Nearest 8.
+- Stránka Kolosea zobrazuje až osm nejbližších památek z římské památkové skupiny, nikoli osm nejbližších měst.
+- Tivoli, Frascati, Civitavecchia a další samostatná města zůstávají standardními globálními městskými destinacemi. Toto pravidlo nijak nemění jejich tvorbu ani globální vazby.
+
+Tato pravidla jsou cílovým redakčním a datovým kontraktem. Pokud aktuální generátor nebo renderer lokální památkový Nearest 8 ještě nepodporuje, neobcházej omezení ručními odkazy vydávanými za automatický výpočet. Uveď potřebnou technickou implementaci jako samostatný navazující úkol.
 
 ## 7. INTERNÍ DATA — PŘÍSNÝ ZÁKAZ ZVEŘEJNĚNÍ
 

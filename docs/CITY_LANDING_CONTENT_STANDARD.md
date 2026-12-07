@@ -813,3 +813,36 @@ A large city may have a global city hub and a separate local cluster of visitor-
 - Local cluster navigation must be server-rendered, localized, crawlable, accessible, and visually distinct from global discovery.
 
 The registry field and implementation contract are defined in [Destination discovery scopes](DESTINATION_DISCOVERY_SCOPES.md). Existing records without an explicit scope retain the global behavior. Do not infer local-cluster membership merely from `parent_id`; a destination must be explicitly assigned to the local-cluster scope.
+
+### 3.8 Local landmark nearest-eight network
+
+The existing global city network and local city navigation remain separate. This section adds a second, independent nearest-eight graph for landmark pages; it does not change the standard city-page workflow.
+
+**City hub behavior**
+- A city hub remains an ordinary global destination and keeps its normal Europe-wide nearest-eight section unchanged.
+- The city hub renders a dedicated index of all eligible, implemented/published landmark pages assigned to that city. This index is not capped at eight.
+- The landmark index appears **above** the city's global nearest-eight section and is visually/semantically distinct from it.
+- Ordinary surrounding towns and cities remain ordinary global destinations. They are not members of the city's landmark group merely because they are nearby or share a postal-code range.
+
+**Landmark-page behavior**
+- A standalone landmark page belongs to a local cluster whose parent_id is the city hub. It is excluded from the global network both as a source and as a candidate.
+- Landmark pages additionally share an explicit local discovery group (for example landmarks) so that separate local page types under the same city cannot accidentally mix.
+- Each eligible landmark page receives up to eight nearest other eligible landmark pages from the same parent_id and the same local discovery group, using its own verified coordinates and exact Haversine distance. Use stable destination ID as the deterministic tie-break.
+- Exclude self-links and duplicate targets. Filter candidates by actual route availability in the requested locale. If fewer than eight eligible peers exist, show all available peers; do not invent or pad links.
+- Each page computes its own list. The relationship is directed and does not have to be reciprocal. Do not force reverse links or add a ninth link to make the graph symmetric.
+- The landmark page links separately to its parent city. The parent link is not one of the eight landmark links.
+- This local nearest-eight section never contributes to, replaces, or displaces any item in the city's global nearest-eight section.
+
+**Content and quality safeguards**
+- A landmark receives a standalone page only when it has distinct search/visitor intent and enough verified, unique editorial value.
+- Every landmark has its own coordinates, map deep link, factual content, image/source attribution, canonical URL, hreflang, metadata, and structured data.
+- Do not turn the city hub into an exhaustive article or duplicate the landmark pages' full content in its index. Use concise, useful labels and summaries.
+- Keep all links server-rendered, localized, crawlable, accessible, and based on real implemented routes.
+
+**Registry contract and implementation status**
+- Keep discovery_scope: global for the city hub and discovery_scope: local_cluster for each landmark page.
+- Keep parent_id pointing to the city hub. Add local_discovery_mode: nearest_eight and a stable local_discovery_group value to landmark members. Existing area-cluster members retain their current all-members local navigation behavior; do not silently convert them to nearest-eight pages.
+- The local group is scoped by both parent city and group ID. A landmark from another city or another local group is never a candidate.
+- This is an approved target contract, not a claim that the current local renderer/generator already implements landmark nearest-eight. Do not mark it active until schema validation, local relationship generation/rendering, tests, and deployed pages are verified.
+
+The detailed data and generation contract is defined in [Destination discovery scopes](DESTINATION_DISCOVERY_SCOPES.md).

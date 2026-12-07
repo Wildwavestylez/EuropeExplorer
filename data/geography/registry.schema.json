@@ -216,8 +216,52 @@
               "local_cluster"
             ],
             "description": "Optional discovery graph scope. Missing means global."
+          },
+          "local_discovery_mode": {
+            "type": "string",
+            "enum": [
+              "all_members",
+              "nearest_eight"
+            ],
+            "description": "Optional local-cluster relationship mode. Missing preserves existing all-members behavior. nearest_eight creates a separate local nearest-eight graph."
+          },
+          "local_discovery_group": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z0-9][a-z0-9-]*$",
+            "description": "Stable local candidate group under the same parent hub (for example landmarks). Required when local_discovery_mode is nearest_eight; candidates must share both parent_id and this group."
           }
-        }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "local_discovery_mode": {
+                  "const": "nearest_eight"
+                }
+              },
+              "required": [
+                "local_discovery_mode"
+              ]
+            },
+            "then": {
+              "properties": {
+                "discovery_scope": {
+                  "const": "local_cluster"
+                },
+                "parent_id": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "discovery_scope",
+                "parent_id",
+                "local_discovery_group"
+              ]
+            }
+          }
+        ]
       }
     }
   }
