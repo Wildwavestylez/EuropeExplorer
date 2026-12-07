@@ -21,6 +21,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'italy/castel-gandolfo.js', slug: '/places/italy/castel-gandolfo', name: 'Castel Gandolfo', lat: '41.747147', lon: '12.650297', mapLat: '41.747147', mapLon: '12.650297', entityType: 'City' },
   { file: 'italy/albano-laziale.js', slug: '/places/italy/albano-laziale', name: 'Albano Laziale', lat: '41.73105', lon: '12.65813', mapLat: '41.73105', mapLon: '12.65813', entityType: 'City' },
   { file: 'italy/frascati.js', slug: '/places/italy/frascati', name: 'Frascati', lat: '41.80766', lon: '12.68034', mapLat: '41.80766', mapLon: '12.68034', entityType: 'City' },
+  { file: 'italy/palestrina.js', slug: '/places/italy/palestrina', name: 'Palestrina', lat: '41.8390', lon: '12.8912', mapLat: '41.8405', mapLon: '12.8925', entityType: 'City' },
   { file: 'slovakia/kosice.js', slug: '/places/slovakia/kosice', name: 'Košice', lat: '48.7209', lon: '21.2577', mapLat: '48.7209', mapLon: '21.2577' },
   { file: 'slovakia/trnava.js', slug: '/places/slovakia/trnava', name: 'Trnava', lat: '48.3779', lon: '17.5855' },
   { file: 'slovakia/nove-mesto-nad-vahom.js', slug: '/places/slovakia/nove-mesto-nad-vahom', name: 'Nové Mesto nad Váhom', lat: '48.75623', lon: '17.83283' },

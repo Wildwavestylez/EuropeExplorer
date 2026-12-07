@@ -1,5 +1,5 @@
 {
-  "registry_version": 167,
+  "registry_version": 168,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-07",
   "supported_languages": [
@@ -7227,6 +7227,47 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "it-palestrina",
+      "name": "Palestrina",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/palestrina",
+      "source_file": "functions/[lang]/places/italy/palestrina.js",
+      "coordinates": {
+        "lat": 41.839,
+        "lon": 12.8912
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Palestrina",
+        "de": "Palestrina",
+        "en": "Palestrina",
+        "es": "Palestrina",
+        "fr": "Palestrina",
+        "it": "Palestrina",
+        "nl": "Palestrina"
+      },
+      "aliases": [
+        "Praeneste"
+      ],
+      "created_from": "city_landing_page",
+      "editorial_notes": "Independent Lazio city destination; global nearest-eight network."
     }
   ]
 }
