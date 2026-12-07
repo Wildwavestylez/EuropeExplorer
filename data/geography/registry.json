@@ -1,5 +1,5 @@
 {
-  "registry_version": 155,
+  "registry_version": 156,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-07",
   "supported_languages": [
@@ -6812,6 +6812,50 @@
         "Tibur"
       ],
       "editorial_notes": "Independent global city destination for Tivoli; keep separate from the Rome local landmark and visitor-area clusters.",
+      "created_from": "city_landing_page_research"
+    },
+    {
+      "id": "it-cerveteri",
+      "name": "Cerveteri",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/cerveteri",
+      "source_file": "functions/[lang]/places/italy/cerveteri.js",
+      "coordinates": {
+        "lat": 41.998362,
+        "lon": 12.099153
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cerveteri",
+        "de": "Cerveteri",
+        "en": "Cerveteri",
+        "es": "Cerveteri",
+        "fr": "Cerveteri",
+        "it": "Cerveteri",
+        "nl": "Cerveteri"
+      },
+      "aliases": [
+        "Caere",
+        "Caere Vetus",
+        "Caisra",
+        "Agylla"
+      ],
+      "editorial_notes": "Independent global city destination for Cerveteri; the Etruscan heritage informs the city story, while individual landmark details remain in the postal-area data layer.",
       "created_from": "city_landing_page_research"
     }
   ]
