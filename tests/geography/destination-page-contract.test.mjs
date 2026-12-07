@@ -190,3 +190,19 @@ test('Castel Gandolfo localized stories and Apostolic Palace photo attribution s
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
   }
 })
+
+
+test('Albano Laziale localized stories and Porta Pretoria photo attribution satisfy the destination contract', async () => {
+  const route = await import(new URL('../../functions/[lang]/places/italy/albano-laziale.js', import.meta.url))
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const response = await route.onRequestGet({ params: { lang: locale } })
+    assert.equal(response.status, 200, 'Albano Laziale page returns HTTP 200 for ' + locale)
+    const html = await response.text()
+    assert.ok(html.includes('Albano_Laziale_-_Porta_Pretoria.jpg'), 'Porta Pretoria photo is present for ' + locale)
+    assert.ok(html.includes('Deblu68'), 'photo author attribution is present for ' + locale)
+    assert.ok(html.includes('Public domain'), 'photo public-domain status is present for ' + locale)
+    assert.ok(html.includes('country=IT'), 'map deep link targets Italy for ' + locale)
+    const story = extractStory(html, 'Albano Laziale', locale)
+    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+  }
+})
