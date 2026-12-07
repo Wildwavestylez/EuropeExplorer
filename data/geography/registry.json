@@ -1,5 +1,5 @@
 {
-  "registry_version": 171,
+  "registry_version": 172,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-07",
   "supported_languages": [
@@ -5709,6 +5709,90 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "it-albano-laziale",
+      "name": "Albano Laziale",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/albano-laziale",
+      "source_file": "functions/[lang]/places/italy/albano-laziale.js",
+      "coordinates": {
+        "lat": 41.73105,
+        "lon": 12.65813
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Albano Laziale",
+        "de": "Albano Laziale",
+        "en": "Albano Laziale",
+        "es": "Albano Laziale",
+        "fr": "Albano Laziale",
+        "it": "Albano Laziale",
+        "nl": "Albano Laziale"
+      },
+      "aliases": [
+        "Albano",
+        "Albanum",
+        "Castra Albana"
+      ],
+      "editorial_notes": "Město v Albanských vrších, jehož historické centrum navazuje na římský vojenský tábor Castra Albana zřízený za Septimia Severa kolem roku 202 n. l. pro přibližně 6 000 mužů II. parthské legie. Tábor měl rozměry asi 435 × 232 metrů a rozlohu přibližně 10 hektarů. Dochovaly se části táborového opevnění a Porta Pretoria; Cisternoni představují rozsáhlou podzemní vodní nádrž o kapacitě přibližně 10 000 m³, zásobovanou římskými kanály, z nichž některé jsou stále funkční. Dalšími klíčovými památkami jsou amfiteátr z 3. století, lázně Cellomaio a kostel Santa Maria della Rotonda nad římským nymfeem. Reprezentativní bod je Piazza Pia v historickém centru; mapový výřez zahrnuje hlavní památky starověkých Castra Albana.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "it-anzio",
+      "name": "Anzio",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/italy/anzio",
+      "source_file": "functions/[lang]/places/italy/anzio.js",
+      "coordinates": {
+        "lat": 41.447333,
+        "lon": 12.6286
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Anzio",
+        "de": "Anzio",
+        "en": "Anzio",
+        "es": "Anzio",
+        "fr": "Anzio",
+        "it": "Anzio",
+        "nl": "Anzio"
+      },
+      "aliases": [
+        "Antium"
+      ],
+      "created_from": "new_city_landing_page",
+      "editorial_notes": "Anzio is the modern successor of ancient Antium, a Roman coastal port and birthplace of Nero. The coastal imperial residence known as Villa di Nerone preserves successive phases from aristocratic domus to imperial palace. The town is also associated with the Allied landing of 22 January 1944 and the Landing Museum in Villa Adele. Paradiso sul Mare, designed by Cesare Bazzani and completed in 1924, is the defining Art Nouveau landmark and the selected hero photograph. Representative city coordinates mark Piazza Pia."
+    },
+    {
       "id": "it-bracciano",
       "name": "Bracciano",
       "country_code": "IT",
@@ -5786,91 +5870,6 @@
       ],
       "editorial_notes": "Independent global city destination in the Castelli Romani. Focus on the Apostolic Palace and Piazza della Libertà, Domitian's imperial villa remains within the Pontifical Villas, the Gandolfi and Savelli castle history, Bernini's church of San Tommaso da Villanova and volcanic Lake Albano. Representative coordinates identify Piazza della Libertà and the historic centre. The Roman emissary regulating Lake Albano was excavated in 398 BC and is approximately 1.5 km long.",
       "created_from": "city_landing_page_research"
-    },
-    {
-      "id": "it-albano-laziale",
-      "name": "Albano Laziale",
-      "country_code": "IT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/albano-laziale",
-      "source_file": "functions/[lang]/places/italy/albano-laziale.js",
-      "coordinates": {
-        "lat": 41.73105,
-        "lon": 12.65813
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Albano Laziale",
-        "de": "Albano Laziale",
-        "en": "Albano Laziale",
-        "es": "Albano Laziale",
-        "fr": "Albano Laziale",
-        "it": "Albano Laziale",
-        "nl": "Albano Laziale"
-      },
-      "aliases": [
-        "Albano",
-        "Albanum",
-        "Castra Albana"
-      ],
-      "editorial_notes": "Město v Albanských vrších, jehož historické centrum navazuje na římský vojenský tábor Castra Albana zřízený za Septimia Severa kolem roku 202 n. l. pro přibližně 6 000 mužů II. parthské legie. Tábor měl rozměry asi 435 × 232 metrů a rozlohu přibližně 10 hektarů. Dochovaly se části táborového opevnění a Porta Pretoria; Cisternoni představují rozsáhlou podzemní vodní nádrž o kapacitě přibližně 10 000 m³, zásobovanou římskými kanály, z nichž některé jsou stále funkční. Dalšími klíčovými památkami jsou amfiteátr z 3. století, lázně Cellomaio a kostel Santa Maria della Rotonda nad římským nymfeem. Reprezentativní bod je Piazza Pia v historickém centru; mapový výřez zahrnuje hlavní památky starověkých Castra Albana.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "it-frascati",
-      "name": "Frascati",
-      "country_code": "IT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/frascati",
-      "source_file": "functions/[lang]/places/italy/frascati.js",
-      "coordinates": {
-        "lat": 41.80766,
-        "lon": 12.68034
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Frascati",
-        "de": "Frascati",
-        "en": "Frascati",
-        "es": "Frascati",
-        "fr": "Frascati",
-        "it": "Frascati",
-        "nl": "Frascati"
-      },
-      "aliases": [
-        "Tusculum Novum",
-        "Frascati (Castelli Romani)"
-      ],
-      "editorial_notes": "Město v Castelli Romani na svazích Albanských vrchů, jehož význam vzrostl po zničení starověkého Tuscula roku 1191. Roku 1538 udělil papež Pavel III. Frascati titul civitas a jméno Tusculum Novum. Od druhé poloviny 16. století zde římské šlechtické rodiny a církevní hodnostáři budovali reprezentativní vily, zejména Villa Aldobrandini, s terasovitými zahradami a vodními prvky. Historické centrum se soustředí kolem Piazza San Pietro a katedrály sv. Petra. Frascati bylo zastávkou Grand Tour a v roce 1856 získalo železniční spojení s Římem, první v oblasti Castelli Romani. Město je známé místním bílým vínem Frascati DOC a tradičními fraschette. Reprezentativní mapový bod je Piazza San Pietro.",
-      "created_from": "new_city_landing_page"
     },
     {
       "id": "it-cerveteri",
@@ -5955,6 +5954,59 @@
       "editorial_notes": "Independent global city destination for Civitavecchia; focus on Trajan's ancient harbour (founded AD 106), Forte Michelangelo and the medieval historic centre. The representative coordinates point to Piazza Leandra; distinguish the city from its modern cruise and ferry terminal role."
     },
     {
+      "id": "it-colosseum",
+      "name": "Koloseum",
+      "country_code": "IT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/colosseum",
+      "source_file": "functions/[lang]/places/italy/rome/colosseum.js",
+      "coordinates": {
+        "lat": 41.8902,
+        "lon": 12.4922
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Koloseum",
+        "de": "Kolosseum",
+        "en": "Colosseum",
+        "es": "Coliseo",
+        "fr": "Colisée",
+        "it": "Colosseo",
+        "nl": "Colosseum"
+      },
+      "aliases": [
+        "Colosseum",
+        "The Colosseum",
+        "Flavian Amphitheatre",
+        "Flavian Amphitheater",
+        "Anfiteatro Flavio",
+        "Amphitheatrum Flavium",
+        "Kolosseum",
+        "Colosseo",
+        "Colisée",
+        "Coliseo"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro Flaviovský amfiteátr v archeologickém srdci Říma. Souřadnice označují samotný amfiteátr (41.8902, 12.4922), nikoli střed Říma. Vznikl v 1. století n. l. za Flaviovců; Vespasianus zahájil stavbu a Titus amfiteátr otevřel roku 80. Sloužil gladiátorským zápasům a lovům zvířat; podzemní prostory obsahovaly chodby a zdvihací mechanismy. Stránka je samostatným členem římské lokální památkové skupiny, nikoli evropské globální sítě měst. Obsah a SEO jsou lokalizovány do cs, de, en, es, fr, it a nl. Zdrojová implementace není potvrzením produkčního nasazení ani indexace.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
       "id": "it-fiumicino",
       "name": "Fiumicino",
       "country_code": "IT",
@@ -5996,6 +6048,48 @@
       "created_from": "city_landing_page_research"
     },
     {
+      "id": "it-frascati",
+      "name": "Frascati",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/frascati",
+      "source_file": "functions/[lang]/places/italy/frascati.js",
+      "coordinates": {
+        "lat": 41.80766,
+        "lon": 12.68034
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frascati",
+        "de": "Frascati",
+        "en": "Frascati",
+        "es": "Frascati",
+        "fr": "Frascati",
+        "it": "Frascati",
+        "nl": "Frascati"
+      },
+      "aliases": [
+        "Tusculum Novum",
+        "Frascati (Castelli Romani)"
+      ],
+      "editorial_notes": "Město v Castelli Romani na svazích Albanských vrchů, jehož význam vzrostl po zničení starověkého Tuscula roku 1191. Roku 1538 udělil papež Pavel III. Frascati titul civitas a jméno Tusculum Novum. Od druhé poloviny 16. století zde římské šlechtické rodiny a církevní hodnostáři budovali reprezentativní vily, zejména Villa Aldobrandini, s terasovitými zahradami a vodními prvky. Historické centrum se soustředí kolem Piazza San Pietro a katedrály sv. Petra. Frascati bylo zastávkou Grand Tour a v roce 1856 získalo železniční spojení s Římem, první v oblasti Castelli Romani. Město je známé místním bílým vínem Frascati DOC a tradičními fraschette. Reprezentativní mapový bod je Piazza San Pietro.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "it-ladispoli",
       "name": "Ladispoli",
       "country_code": "IT",
@@ -6035,6 +6129,96 @@
       "created_from": "city_landing_page_research"
     },
     {
+      "id": "it-palestrina",
+      "name": "Palestrina",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/palestrina",
+      "source_file": "functions/[lang]/places/italy/palestrina.js",
+      "coordinates": {
+        "lat": 41.839,
+        "lon": 12.8912
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Palestrina",
+        "de": "Palestrina",
+        "en": "Palestrina",
+        "es": "Palestrina",
+        "fr": "Palestrina",
+        "it": "Palestrina",
+        "nl": "Palestrina"
+      },
+      "aliases": [
+        "Praeneste"
+      ],
+      "created_from": "new_city_landing_page",
+      "editorial_notes": "Palestrina occupies ancient Praeneste on Monte Ginestro. Defining site: the terraced Sanctuary of Fortuna Primigenia, with the National Archaeological Museum in Palazzo Colonna Barberini and the late-Hellenistic Nile Mosaic. Piazza Regina Margherita marks the central historic forum area and is the representative city point. Also the birthplace of Renaissance composer Giovanni Pierluigi da Palestrina."
+    },
+    {
+      "id": "it-pantheon",
+      "name": "Pantheon",
+      "country_code": "IT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/pantheon",
+      "source_file": "functions/[lang]/places/italy/rome/pantheon.js",
+      "coordinates": {
+        "lat": 41.898996,
+        "lon": 12.476993
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pantheon",
+        "de": "Pantheon",
+        "en": "Pantheon",
+        "es": "Panteón de Roma",
+        "fr": "Panthéon de Rome",
+        "it": "Pantheon",
+        "nl": "Pantheon in Rome"
+      },
+      "aliases": [
+        "Pantheon",
+        "Pantheon of Rome",
+        "Pantheon Roma",
+        "Panteón de Roma",
+        "Panthéon de Rome",
+        "Pantheon in Rome"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro římský Pantheon. Reprezentativní souřadnice 41.898996, 12.476993 označují samotnou památku na Piazza della Rotonda. Původní chrám nechal vybudovat Marcus Vipsanius Agrippa v letech 27–25 př. n. l.; dochovaná stavba byla rekonstruována za Hadriána přibližně v letech 118–125 n. l. Kupole má průměr 43,3 m a její oculus měří téměř 9 m. Roku 609 byl objekt vysvěcen jako bazilika Santa Maria ad Martyres. Stránka patří do lokální římské památkové skupiny, nikoli do globální evropské sítě měst. Obsah a SEO jsou lokalizovány do cs, de, en, es, fr, it a nl.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
       "id": "it-prato",
       "name": "Prato",
       "country_code": "IT",
@@ -6064,6 +6248,56 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "it-roman-forum",
+      "name": "Roman Forum",
+      "country_code": "IT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/roman-forum",
+      "source_file": "functions/[lang]/places/italy/rome/roman-forum.js",
+      "coordinates": {
+        "lat": 41.892461,
+        "lon": 12.483667
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Forum Romanum",
+        "de": "Forum Romanum",
+        "en": "Roman Forum",
+        "es": "Foro Romano",
+        "fr": "Forum romain",
+        "it": "Foro Romano",
+        "nl": "Forum Romanum"
+      },
+      "aliases": [
+        "Forum Romanum",
+        "Roman Forum",
+        "Foro Romano",
+        "Foro Romano di Roma",
+        "Foro Romano",
+        "Forum romain",
+        "Forum Romanum Roma"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro Forum Romanum v Římě. Souřadnice 41.892461, 12.483667 odpovídají centrální návštěvnické části areálu a poloze panoramatického záběru; oficiální přístup je Largo della Salara Vecchia 5/6. Areál vznikl po odvodnění údolí na konci 7. století př. n. l. a po více než tisíciletí sloužil jako centrum veřejného života. Oblouk Septimia Severa byl vztyčen roku 203 n. l.; sloup Foky z roku 608 patří k posledním antickým monumentům fóra. Stránka je součástí lokální římské památkové skupiny, nikoli globální sítě měst. Obsah a SEO jsou lokalizovány do cs, de, en, es, fr, it a nl.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "it-rome",
@@ -6344,6 +6578,55 @@
       ],
       "editorial_notes": "Independent global city destination for Tivoli; keep separate from the Rome local landmark and visitor-area clusters.",
       "created_from": "city_landing_page_research"
+    },
+    {
+      "id": "it-trevi-fountain",
+      "name": "Trevi Fountain",
+      "country_code": "IT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/trevi-fountain",
+      "source_file": "functions/[lang]/places/italy/rome/trevi-fountain.js",
+      "coordinates": {
+        "lat": 41.900765,
+        "lon": 12.483238
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fontána di Trevi",
+        "de": "Trevi-Brunnen",
+        "en": "Trevi Fountain",
+        "es": "Fontana di Trevi",
+        "fr": "Fontaine de Trevi",
+        "it": "Fontana di Trevi",
+        "nl": "Trevifontein"
+      },
+      "aliases": [
+        "Fontana di Trevi",
+        "Trevi Fountain",
+        "Trevi-Brunnen",
+        "Fontaine de Trevi",
+        "Fuente de Trevi",
+        "Trevifontein"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro barokní Fontánu di Trevi v Římě. Reprezentativní souřadnice 41.900765, 12.483238 označují samotnou fontánu. Současná monumentální stavba vznikala od roku 1732 podle návrhu Nicoly Salviho a byla dokončena Giuseppem Panninim; otevřena byla roku 1762. Fontána je koncovým bodem antického akvaduktu Aqua Virgo z roku 19 př. n. l., který je dodnes v provozu. Od 2. února 2026 stojí přístup do vnitřního prostoru u nádrže pro turisty a nerezidenty 2 €, pohled zvenčí zůstává zdarma. Stránka patří do lokální římské skupiny památek, nikoli do globální evropské sítě měst. Obsah a SEO jsou lokalizovány do cs, de, en, es, fr a nl.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "it-vatican",
@@ -7227,239 +7510,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "it-palestrina",
-      "name": "Palestrina",
-      "country_code": "IT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/palestrina",
-      "source_file": "functions/[lang]/places/italy/palestrina.js",
-      "coordinates": {
-        "lat": 41.839,
-        "lon": 12.8912
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Palestrina",
-        "de": "Palestrina",
-        "en": "Palestrina",
-        "es": "Palestrina",
-        "fr": "Palestrina",
-        "it": "Palestrina",
-        "nl": "Palestrina"
-      },
-      "aliases": [
-        "Praeneste"
-      ],
-      "created_from": "new_city_landing_page",
-      "editorial_notes": "Palestrina occupies ancient Praeneste on Monte Ginestro. Defining site: the terraced Sanctuary of Fortuna Primigenia, with the National Archaeological Museum in Palazzo Colonna Barberini and the late-Hellenistic Nile Mosaic. Piazza Regina Margherita marks the central historic forum area and is the representative city point. Also the birthplace of Renaissance composer Giovanni Pierluigi da Palestrina."
-    },
-    {
-      "id": "it-anzio",
-      "name": "Anzio",
-      "country_code": "IT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/italy/anzio",
-      "source_file": "functions/[lang]/places/italy/anzio.js",
-      "coordinates": {
-        "lat": 41.447333,
-        "lon": 12.6286
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Anzio",
-        "de": "Anzio",
-        "en": "Anzio",
-        "es": "Anzio",
-        "fr": "Anzio",
-        "it": "Anzio",
-        "nl": "Anzio"
-      },
-      "aliases": [
-        "Antium"
-      ],
-      "created_from": "new_city_landing_page",
-      "editorial_notes": "Anzio is the modern successor of ancient Antium, a Roman coastal port and birthplace of Nero. The coastal imperial residence known as Villa di Nerone preserves successive phases from aristocratic domus to imperial palace. The town is also associated with the Allied landing of 22 January 1944 and the Landing Museum in Villa Adele. Paradiso sul Mare, designed by Cesare Bazzani and completed in 1924, is the defining Art Nouveau landmark and the selected hero photograph. Representative city coordinates mark Piazza Pia."
-    },
-    {
-      "id": "it-colosseum",
-      "name": "Koloseum",
-      "country_code": "IT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/rome/colosseum",
-      "source_file": "functions/[lang]/places/italy/rome/colosseum.js",
-      "coordinates": {
-        "lat": 41.8902,
-        "lon": 12.4922
-      },
-      "parent_id": "it-rome",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Koloseum",
-        "de": "Kolosseum",
-        "en": "Colosseum",
-        "es": "Coliseo",
-        "fr": "Colisée",
-        "it": "Colosseo",
-        "nl": "Colosseum"
-      },
-      "aliases": [
-        "Colosseum",
-        "The Colosseum",
-        "Flavian Amphitheatre",
-        "Flavian Amphitheater",
-        "Anfiteatro Flavio",
-        "Amphitheatrum Flavium",
-        "Kolosseum",
-        "Colosseo",
-        "Colisée",
-        "Coliseo"
-      ],
-      "editorial_notes": "Samostatná památková landing page pro Flaviovský amfiteátr v archeologickém srdci Říma. Souřadnice označují samotný amfiteátr (41.8902, 12.4922), nikoli střed Říma. Vznikl v 1. století n. l. za Flaviovců; Vespasianus zahájil stavbu a Titus amfiteátr otevřel roku 80. Sloužil gladiátorským zápasům a lovům zvířat; podzemní prostory obsahovaly chodby a zdvihací mechanismy. Stránka je samostatným členem římské lokální památkové skupiny, nikoli evropské globální sítě měst. Obsah a SEO jsou lokalizovány do cs, de, en, es, fr, it a nl. Zdrojová implementace není potvrzením produkčního nasazení ani indexace.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "it-trevi-fountain",
-      "name": "Trevi Fountain",
-      "country_code": "IT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/rome/trevi-fountain",
-      "source_file": "functions/[lang]/places/italy/rome/trevi-fountain.js",
-      "coordinates": {
-        "lat": 41.900765,
-        "lon": 12.483238
-      },
-      "parent_id": "it-rome",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Fontána di Trevi",
-        "de": "Trevi-Brunnen",
-        "en": "Trevi Fountain",
-        "es": "Fontana di Trevi",
-        "fr": "Fontaine de Trevi",
-        "it": "Fontana di Trevi",
-        "nl": "Trevifontein"
-      },
-      "aliases": [
-        "Fontana di Trevi",
-        "Trevi Fountain",
-        "Trevi-Brunnen",
-        "Fontaine de Trevi",
-        "Fuente de Trevi",
-        "Trevifontein"
-      ],
-      "editorial_notes": "Samostatná památková landing page pro barokní Fontánu di Trevi v Římě. Reprezentativní souřadnice 41.900765, 12.483238 označují samotnou fontánu. Současná monumentální stavba vznikala od roku 1732 podle návrhu Nicoly Salviho a byla dokončena Giuseppem Panninim; otevřena byla roku 1762. Fontána je koncovým bodem antického akvaduktu Aqua Virgo z roku 19 př. n. l., který je dodnes v provozu. Od 2. února 2026 stojí přístup do vnitřního prostoru u nádrže pro turisty a nerezidenty 2 €, pohled zvenčí zůstává zdarma. Stránka patří do lokální římské skupiny památek, nikoli do globální evropské sítě měst. Obsah a SEO jsou lokalizovány do cs, de, en, es, fr a nl.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "it-pantheon",
-      "name": "Pantheon",
-      "country_code": "IT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/rome/pantheon",
-      "source_file": "functions/[lang]/places/italy/rome/pantheon.js",
-      "coordinates": {
-        "lat": 41.898996,
-        "lon": 12.476993
-      },
-      "parent_id": "it-rome",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pantheon",
-        "de": "Pantheon",
-        "en": "Pantheon",
-        "es": "Panteón de Roma",
-        "fr": "Panthéon de Rome",
-        "it": "Pantheon",
-        "nl": "Pantheon in Rome"
-      },
-      "aliases": [
-        "Pantheon",
-        "Pantheon of Rome",
-        "Pantheon Roma",
-        "Panteón de Roma",
-        "Panthéon de Rome",
-        "Pantheon in Rome"
-      ],
-      "editorial_notes": "Samostatná památková landing page pro římský Pantheon. Reprezentativní souřadnice 41.898996, 12.476993 označují samotnou památku na Piazza della Rotonda. Původní chrám nechal vybudovat Marcus Vipsanius Agrippa v letech 27–25 př. n. l.; dochovaná stavba byla rekonstruována za Hadriána přibližně v letech 118–125 n. l. Kupole má průměr 43,3 m a její oculus měří téměř 9 m. Roku 609 byl objekt vysvěcen jako bazilika Santa Maria ad Martyres. Stránka patří do lokální římské památkové skupiny, nikoli do globální evropské sítě měst. Obsah a SEO jsou lokalizovány do cs, de, en, es, fr, it a nl.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
     }
   ]
 }
