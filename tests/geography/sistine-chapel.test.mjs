@@ -30,7 +30,7 @@ test("Sistine Chapel renders seven complete localized destination pages",async()
   assert.ok(html.includes("CC BY-SA 4.0"),lang+" photo license");
   assert.ok(html.includes("museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html"),lang+" official chapel information");
   assert.ok(html.includes("tickets.museivaticani.va"),lang+" official ticket portal");
-  assert.ok(html.includes("country=VA&lat=41.903056&lon=12.454444&zoom=18"),lang+" Vatican map framing");
+  assert.ok(html.replace(/&amp;/g,"&").includes("country=VA&lat=41.903056&lon=12.454444&zoom=18"),lang+" Vatican map framing");
   assert.ok(html.includes('href="/'+lang+'/places/italy/rome"'),lang+" parent Rome link");
  }
 });
