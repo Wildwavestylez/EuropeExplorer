@@ -173,6 +173,15 @@ test('combined destination and shared discovery changes merge only their require
   assert.equal(plan.runBuild, true)
 })
 
+test("Trevi Fountain route selects its focused localized landing-page test", () => {
+  const plan = selectTestPlan(['functions/[lang]/places/italy/rome/trevi-fountain.js'])
+  assert.ok(plan.tests.includes('trevi-fountain.test.mjs'))
+  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
+  assert.equal(plan.runBuild, true)
+  assert.equal(plan.runFullGeography, false)
+})
+
 test("Pantheon route selects its focused localized landing-page test", () => {
   const plan = selectTestPlan(['functions/[lang]/places/italy/rome/pantheon.js'])
   assert.ok(plan.tests.includes('pantheon.test.mjs'))
