@@ -175,3 +175,18 @@ if (shouldRunCitySpecific('blansko')) {
     }
   })
 }
+
+
+test('Castel Gandolfo localized stories and Apostolic Palace photo attribution satisfy the destination contract', async () => {
+  const route = await import(new URL('../../functions/[lang]/places/italy/castel-gandolfo.js', import.meta.url))
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const response = await route.onRequestGet({ params: { lang: locale } })
+    assert.equal(response.status, 200, 'Castel Gandolfo page returns HTTP 200 for ' + locale)
+    const html = await response.text()
+    assert.ok(html.includes('Castel_Gandolfo_Palazzo_apostolico.JPG'), 'Apostolic Palace photo is present for ' + locale)
+    assert.ok(html.includes('Marco Velliscig'), 'photo author attribution is present for ' + locale)
+    assert.ok(html.includes('CC BY-SA 4.0'), 'photo license is present for ' + locale)
+    const story = extractStory(html, 'Castel Gandolfo', locale)
+    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+  }
+})
