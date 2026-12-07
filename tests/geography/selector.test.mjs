@@ -172,3 +172,17 @@ test('combined destination and shared discovery changes merge only their require
   assert.equal(plan.runSpatial, false)
   assert.equal(plan.runBuild, true)
 })
+
+test("local-cluster renderer and Rome hub use targeted navigation tests", () => {
+  const localRenderer = selectTestPlan(['functions/_lib/local-cluster-discovery.js'])
+  assert.ok(localRenderer.tests.includes('destination-discovery.test.mjs'))
+  assert.ok(localRenderer.tests.includes('pages-functions-relations.test.mjs'))
+  assert.equal(localRenderer.runFullGeography, false)
+  assert.equal(localRenderer.runBuild, true)
+
+  const rome = selectTestPlan(['functions/[lang]/places/italy/rome.js'])
+  assert.ok(rome.tests.includes('destination-discovery.test.mjs'))
+  assert.ok(rome.tests.includes('pages-functions-relations.test.mjs'))
+  assert.equal(rome.runFullGeography, false)
+  assert.equal(rome.runBuild, true)
+})

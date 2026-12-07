@@ -353,3 +353,23 @@ test("incremental plan rejects spatial and source-index manifests older than the
   );
   assert.equal(shardReads, 0, "stale manifests must be rejected before loading shards");
 });
+
+test("incremental global generation rejects local-cluster members", async () => {
+  const hub = makeDestination("global-hub", 50, 16);
+  const local = makeDestination("local-member", 50.1, 16.1);
+  local.parent_id = hub.id;
+  local.discovery_scope = "local_cluster";
+  await assert.rejects(
+    planIncrementalGeographyUpdate({
+      registry: {registry_version: 2, destinations: [hub, local]},
+      rules: RULES,
+      destinationId: local.id,
+      spatialManifest: {cells: []},
+      loadSpatialCell: async () => null,
+      sourceIndexManifest: {cells: []},
+      loadSourceIndexCell: async () => null,
+      existingRelationIds: []
+    }),
+    /Local-cluster destinations are excluded from incremental global generation/
+  );
+});
