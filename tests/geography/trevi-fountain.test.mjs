@@ -45,3 +45,20 @@ test('Trevi is registered only in Rome local landmark discovery and all seven UR
  assert.deepEqual(d.coordinates,{lat:41.900765,lon:12.483238})
  for(const locale of SUPPORTED_DESTINATION_LOCALES)assert.ok(sitemap.includes('https://europe-explorer.org/'+locale+PAGE.slug),locale+' sitemap URL')
 })
+
+import { onRequest as placesMiddleware } from '../../functions/[lang]/places/_middleware.js'
+
+test('Trevi middleware injects the available local landmark cards and keeps the parent link separate',async()=>{
+ const source=await route.onRequestGet({params:{lang:'cs'}})
+ const response=await placesMiddleware({
+  request:new Request('https://europe-explorer.org/cs/places/italy/rome/trevi-fountain'),
+  next:async()=>source
+ })
+ const html=await response.text()
+ assert.match(html,/id="destination-local-landmarks"/,'local landmark section is rendered')
+ assert.match(html,/href="\/cs\/places\/italy\/rome\/pantheon"/,'Pantheon card is rendered')
+ assert.match(html,/href="\/cs\/places\/italy\/rome\/colosseum"/,'Colosseum card is rendered')
+ assert.match(html,/href="\/cs\/places\/italy\/rome"/,'separate parent-city return card is rendered')
+ assert.equal((html.match(/class="destination-local-card"/g)||[]).length,3,'two nearby landmark cards plus the separate city return card')
+ assert.doesNotMatch(html,/id="destination-discovery"/,'landmark page must not receive the global city Nearest 8')
+})
