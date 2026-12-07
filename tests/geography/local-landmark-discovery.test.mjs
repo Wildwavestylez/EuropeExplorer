@@ -14,7 +14,8 @@ const place=(id,lat,lon,extra={})=>({
  ...extra
 });
 const hub={id:"it-rome",name:"Rome",country_code:"IT",type:"city",significance_tier:"tier_1",record_status:"active",publication_status:"published",route:"/places/italy/rome",source_file:"functions/[lang]/places/italy/rome.js",coordinates:{lat:41.9,lon:12.5},parent_id:null,supported_languages:[...locales]};
-const registry=destinations=>({registry_version:1,destinations:[hub,...destinations]});
+const otherHub={...hub,id:"other-city",name:"Other city",route:"/places/italy/other-city"};
+const registry=destinations=>({registry_version:1,destinations:[hub,otherHub,...destinations]});
 
 test("Haversine returns zero for identical points and positive distances",()=>{
  assert.equal(haversineKm({lat:41.9,lon:12.5},{lat:41.9,lon:12.5}),0);
@@ -34,7 +35,7 @@ test("local landmark generation is isolated by parent and group and ranks exact 
  assert.deepEqual(output.relations["landmark-a"].en.map(x=>x.id),["landmark-b","landmark-c"]);
  assert.deepEqual(output.relations["landmark-b"].en.map(x=>x.id),["landmark-a","landmark-c"]);
  assert.ok(!output.relations["landmark-a"].en.some(x=>x.id==="other-parent"||x.id==="other-group"));
- assert.equal(output.relations["landmark-a"].en[0].distance_km,output.relations["landmark-a"].en[0].distance_km);
+ assert.ok(output.relations["landmark-a"].en[0].distance_km>0);
 });
 
 test("local nearest-eight is directed, locale-aware, deterministic and capped at eight",()=>{
@@ -47,7 +48,7 @@ test("local nearest-eight is directed, locale-aware, deterministic and capped at
  assert.deepEqual(output.relations.source.en.map(x=>x.id),[...output.relations.source.en].map(x=>x.id).sort((a,b)=>{
   const ai=Number(a.slice(5)),bi=Number(b.slice(5));return ai-bi;
  }));
- assert.equal(output.relations["peer-00"].en.length,0);
+ assert.equal(Object.hasOwn(output.relations["peer-00"],"en"),false);
  assert.equal(output.relations["peer-00"].cs.length,8);
 });
 
@@ -61,7 +62,8 @@ test("fewer than eight eligible landmarks returns all available peers",()=>{
 test("registry validation requires a local group for nearest_eight and forbids global mode metadata",()=>{
  const valid=registry([place("landmark",41.9,12.5)]);
  assert.equal(validateRegistry(valid),true);
- assert.throws(()=>validateRegistry(registry([place("bad",41.9,12.5,{local_discovery_group:undefined})])),/requires local_discovery_group/);
+ const missingGroup=place("bad",41.9,12.5);delete missingGroup.local_discovery_group;
+ assert.throws(()=>validateRegistry(registry([missingGroup])),/requires local_discovery_group/);
  assert.throws(()=>validateRegistry({registry_version:1,destinations:[{...hub,local_discovery_mode:"nearest_eight",local_discovery_group:"landmarks"}]}),/requires discovery_scope local_cluster/);
  assert.throws(()=>validateRegistry(registry([place("bad-group",41.9,12.5,{local_discovery_group:"Bad Group"})])),/Invalid local_discovery_group/);
 });
