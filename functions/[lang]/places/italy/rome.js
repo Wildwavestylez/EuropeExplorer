@@ -1,3 +1,4 @@
+// Rome city landing page: seven-locale implementation of the current destination contract.
 const SITE = "https://europe-explorer.org";
 const SLUG = "/places/italy/rome";
 const CENTER = { lat: "41.9009", lon: "12.4833", zoom: "14" };
