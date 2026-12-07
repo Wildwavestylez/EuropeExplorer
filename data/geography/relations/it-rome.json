@@ -3,46 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "it-rome-historic-centre",
-        "name": "Historické centrum Říma",
-        "route": "/places/italy/rome/centro-storico",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-north-villa-borghese",
-        "name": "Severní Řím a Villa Borghese",
-        "route": "/places/italy/rome/tridente-borghese",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-ancient",
-        "name": "Antický Řím",
-        "route": "/places/italy/rome/ancient-rome",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-trastevere",
-        "name": "Trastevere",
-        "route": "/places/italy/rome/trastevere",
-        "country_code": "IT",
-        "type": "neighbourhood",
-        "distance_km": 2
-      },
-      {
-        "id": "it-vatican",
-        "name": "Vatikán",
-        "route": "/places/italy/rome/vatican",
-        "country_code": "VA",
-        "type": "landmark",
-        "distance_km": 2
-      },
-      {
         "id": "it-prato",
         "name": "Prato",
         "route": "/places/italy/prato",
@@ -65,50 +25,50 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 657
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Zámek Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 761
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 763
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 764
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Stephansdom",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 765
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vídeň",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 765
       }
     ],
     "de": [
       {
-        "id": "it-rome-historic-centre",
-        "name": "Historické centrum Říma",
-        "route": "/places/italy/rome/centro-storico",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-north-villa-borghese",
-        "name": "Severní Řím a Villa Borghese",
-        "route": "/places/italy/rome/tridente-borghese",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-ancient",
-        "name": "Antický Řím",
-        "route": "/places/italy/rome/ancient-rome",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-trastevere",
-        "name": "Trastevere",
-        "route": "/places/italy/rome/trastevere",
-        "country_code": "IT",
-        "type": "neighbourhood",
-        "distance_km": 2
-      },
-      {
-        "id": "it-vatican",
-        "name": "Vatikán",
-        "route": "/places/italy/rome/vatican",
-        "country_code": "VA",
-        "type": "landmark",
-        "distance_km": 2
-      },
-      {
         "id": "it-prato",
         "name": "Prato",
         "route": "/places/italy/prato",
@@ -131,50 +91,50 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 657
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Schloss Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 761
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 763
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 764
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Stephansdom",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 765
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wien",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 765
       }
     ],
     "en": [
       {
-        "id": "it-rome-historic-centre",
-        "name": "Historické centrum Říma",
-        "route": "/places/italy/rome/centro-storico",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-north-villa-borghese",
-        "name": "Severní Řím a Villa Borghese",
-        "route": "/places/italy/rome/tridente-borghese",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-ancient",
-        "name": "Antický Řím",
-        "route": "/places/italy/rome/ancient-rome",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-trastevere",
-        "name": "Trastevere",
-        "route": "/places/italy/rome/trastevere",
-        "country_code": "IT",
-        "type": "neighbourhood",
-        "distance_km": 2
-      },
-      {
-        "id": "it-vatican",
-        "name": "Vatikán",
-        "route": "/places/italy/rome/vatican",
-        "country_code": "VA",
-        "type": "landmark",
-        "distance_km": 2
-      },
-      {
         "id": "it-prato",
         "name": "Prato",
         "route": "/places/italy/prato",
@@ -197,49 +157,49 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 657
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Schönbrunn Palace",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 761
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 763
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 764
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "St. Stephen’s Cathedral",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 765
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 765
       }
     ],
     "es": [
-      {
-        "id": "it-rome-historic-centre",
-        "name": "Historické centrum Říma",
-        "route": "/places/italy/rome/centro-storico",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-north-villa-borghese",
-        "name": "Severní Řím a Villa Borghese",
-        "route": "/places/italy/rome/tridente-borghese",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-ancient",
-        "name": "Antický Řím",
-        "route": "/places/italy/rome/ancient-rome",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-trastevere",
-        "name": "Trastevere",
-        "route": "/places/italy/rome/trastevere",
-        "country_code": "IT",
-        "type": "neighbourhood",
-        "distance_km": 2
-      },
-      {
-        "id": "it-vatican",
-        "name": "Vatikán",
-        "route": "/places/italy/rome/vatican",
-        "country_code": "VA",
-        "type": "landmark",
-        "distance_km": 2
-      },
       {
         "id": "it-prato",
         "name": "Prato",
@@ -263,49 +223,49 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 657
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Palacio de Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 761
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 763
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Palacio de Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 764
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Catedral de San Esteban",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 765
+      },
+      {
+        "id": "at-vienna",
+        "name": "Viena",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 765
       }
     ],
     "fr": [
-      {
-        "id": "it-rome-historic-centre",
-        "name": "Historické centrum Říma",
-        "route": "/places/italy/rome/centro-storico",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-north-villa-borghese",
-        "name": "Severní Řím a Villa Borghese",
-        "route": "/places/italy/rome/tridente-borghese",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-ancient",
-        "name": "Antický Řím",
-        "route": "/places/italy/rome/ancient-rome",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-trastevere",
-        "name": "Trastevere",
-        "route": "/places/italy/rome/trastevere",
-        "country_code": "IT",
-        "type": "neighbourhood",
-        "distance_km": 2
-      },
-      {
-        "id": "it-vatican",
-        "name": "Vatikán",
-        "route": "/places/italy/rome/vatican",
-        "country_code": "VA",
-        "type": "landmark",
-        "distance_km": 2
-      },
       {
         "id": "it-prato",
         "name": "Prato",
@@ -329,49 +289,49 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 657
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Château de Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 761
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvédère",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 763
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 764
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Cathédrale Saint-Étienne",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 765
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienne",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 765
       }
     ],
     "it": [
-      {
-        "id": "it-rome-historic-centre",
-        "name": "Historické centrum Říma",
-        "route": "/places/italy/rome/centro-storico",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-north-villa-borghese",
-        "name": "Severní Řím a Villa Borghese",
-        "route": "/places/italy/rome/tridente-borghese",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-ancient",
-        "name": "Antický Řím",
-        "route": "/places/italy/rome/ancient-rome",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-trastevere",
-        "name": "Trastevere",
-        "route": "/places/italy/rome/trastevere",
-        "country_code": "IT",
-        "type": "neighbourhood",
-        "distance_km": 2
-      },
-      {
-        "id": "it-vatican",
-        "name": "Vatikán",
-        "route": "/places/italy/rome/vatican",
-        "country_code": "VA",
-        "type": "landmark",
-        "distance_km": 2
-      },
       {
         "id": "it-prato",
         "name": "Prato",
@@ -395,49 +355,49 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 657
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Palazzo di Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 761
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 763
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 764
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Duomo di Santo Stefano",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 765
+      },
+      {
+        "id": "at-vienna",
+        "name": "Vienna",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 765
       }
     ],
     "nl": [
-      {
-        "id": "it-rome-historic-centre",
-        "name": "Historické centrum Říma",
-        "route": "/places/italy/rome/centro-storico",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-north-villa-borghese",
-        "name": "Severní Řím a Villa Borghese",
-        "route": "/places/italy/rome/tridente-borghese",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-ancient",
-        "name": "Antický Řím",
-        "route": "/places/italy/rome/ancient-rome",
-        "country_code": "IT",
-        "type": "historic_area",
-        "distance_km": 1
-      },
-      {
-        "id": "it-rome-trastevere",
-        "name": "Trastevere",
-        "route": "/places/italy/rome/trastevere",
-        "country_code": "IT",
-        "type": "neighbourhood",
-        "distance_km": 2
-      },
-      {
-        "id": "it-vatican",
-        "name": "Vatikán",
-        "route": "/places/italy/rome/vatican",
-        "country_code": "VA",
-        "type": "landmark",
-        "distance_km": 2
-      },
       {
         "id": "it-prato",
         "name": "Prato",
@@ -461,6 +421,46 @@
         "country_code": "AT",
         "type": "city",
         "distance_km": 657
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Paleis Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 761
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 763
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 764
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Stephansdom",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 765
+      },
+      {
+        "id": "at-vienna",
+        "name": "Wenen",
+        "route": "/places/austria/vienna",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 765
       }
     ]
   }
