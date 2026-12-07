@@ -235,6 +235,23 @@
         "allOf": [
           {
             "if": {
+              "required": [
+                "local_discovery_mode"
+              ]
+            },
+            "then": {
+              "properties": {
+                "discovery_scope": {
+                  "const": "local_cluster"
+                }
+              },
+              "required": [
+                "discovery_scope"
+              ]
+            }
+          },
+          {
+            "if": {
               "properties": {
                 "local_discovery_mode": {
                   "const": "nearest_eight"
@@ -246,18 +263,31 @@
             },
             "then": {
               "properties": {
-                "discovery_scope": {
-                  "const": "local_cluster"
-                },
                 "parent_id": {
                   "type": "string",
                   "minLength": 1
                 }
               },
               "required": [
-                "discovery_scope",
                 "parent_id",
                 "local_discovery_group"
+              ]
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "local_discovery_group"
+              ]
+            },
+            "then": {
+              "properties": {
+                "local_discovery_mode": {
+                  "const": "nearest_eight"
+                }
+              },
+              "required": [
+                "local_discovery_mode"
               ]
             }
           }
