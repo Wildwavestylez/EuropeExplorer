@@ -35,6 +35,12 @@ test("Sistine Chapel renders seven complete localized destination pages",async()
  }
 });
 
+test("Sistine Chapel rejects unsupported locales",async()=>{
+ const response=await route.onRequestGet({params:{lang:"pt"}});
+ assert.equal(response.status,404);
+ assert.match(response.headers.get("content-type")||"",/text\/plain/);
+});
+
 test("Sistine Chapel is integrated into the Rome landmark nearest-eight network",async()=>{
  const relations=await getLocalLandmarkRelations("it-sistine-chapel");
  assert.ok(relations,"generated Sistine Chapel relation shard is loaded");
