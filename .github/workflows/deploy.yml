@@ -3,6 +3,8 @@ name: Validate Europe Explorer
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
   schedule:
     - cron: '17 4 * * 1'
@@ -31,9 +33,12 @@ jobs:
         env:
           EVENT_NAME: ${{ github.event_name }}
           PUSH_BEFORE: ${{ github.event.before }}
+          PULL_REQUEST_BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.sha }}
         run: |
-          if [ "$EVENT_NAME" = "schedule" ] || [ "$EVENT_NAME" = "workflow_dispatch" ] || [ -z "$PUSH_BEFORE" ] || [ "$PUSH_BEFORE" = "0000000000000000000000000000000000000000" ]; then
+          if [ "$EVENT_NAME" = "pull_request" ]; then
+            node scripts/testing/select-tests.mjs "$PULL_REQUEST_BASE_SHA" "$HEAD_SHA" --github-output "$GITHUB_OUTPUT"
+          elif [ "$EVENT_NAME" = "schedule" ] || [ "$EVENT_NAME" = "workflow_dispatch" ] || [ -z "$PUSH_BEFORE" ] || [ "$PUSH_BEFORE" = "0000000000000000000000000000000000000000" ]; then
             {
               echo "test_files="
               echo "contract_slugs="
@@ -146,7 +151,7 @@ jobs:
         run: npm run build
 
       - name: Commit generated geography shards
-        if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true'
+        if: (steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true') && github.event_name != 'pull_request'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
