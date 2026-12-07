@@ -154,6 +154,36 @@ Country guides are public SSR editorial pages, not map-country filters or empty 
 
 Country guide tests must validate the catalogue schema, unique country codes/routes, seven-locale coverage, SSR route sources, and the existence of every destination route linked by a country guide.
 
+
+### 3.9 Destination navigation cards — image-led compact cards
+
+This presentation rule applies to cards that link from one destination landing page to another, including local-cluster navigation and related-destination discovery. It does not automatically apply to unrelated UI cards, map markers, product cards, or editorial hero photography.
+
+**Card structure**
+- Render each destination as one full-width, server-rendered HTML anchor with a real localized `href`. The entire card, including its image and text, is one click/tap target.
+- Use a horizontal two-part layout: destination name and short localized type/context label on the left; a representative destination photograph on the right.
+- Stack cards vertically in a single column on narrow mobile screens. Keep consistent gaps, card heights, alignment, border radius, background, border, and focus/hover treatment across the same navigation section.
+- The image occupies approximately 30% of the card width, with a practical mobile minimum around 100px and a maximum around 180px. Keep the text column flexible and prevent long names from overflowing or colliding with the image.
+- Use a stable image frame with `object-fit: cover` for these small thumbnails. This is a deliberate thumbnail crop and does not change the separate hero-image rule, where the representative photograph must be shown in full.
+- Preserve the existing Europe Explorer navy/amber visual identity. Use consistent text hierarchy: destination name first, short type/context label second. Do not rely on browser-default link colors or underlines.
+
+**Image source and fallback**
+- Use a verified, destination-specific image asset already maintained for the target landing page (prefer its canonical `PHOTO.src` or the project's established destination-image metadata).
+- Never construct, guess, shorten, resize, or rewrite an image URL by manipulating Wikimedia thumbnail paths or other provider URLs. A smaller thumbnail URL may be used only when that exact URL has been independently verified to load.
+- Keep image source, author, license, and attribution metadata consistent with the target destination's existing photo record. Do not introduce an image whose usage rights or provenance are unknown.
+- The image must depict the linked destination, not a generic city illustration, unrelated landmark, or decorative placeholder.
+- If no verified image is available, render a clean text-only destination card using the same card system. Never show a broken-image icon, raw alt text, an empty image frame, or a guessed fallback image.
+- Where the destination name is already visible next to the image, treat the thumbnail as decorative for assistive technology (`alt=""`) unless the image conveys additional information that is not present in the text. If meaningful image content is used, provide a concise localized alt description.
+
+**Accessibility, performance, and validation**
+- Keep the destination name as the link's clear accessible name. Ensure keyboard focus is visible and the complete card is operable by keyboard and touch.
+- Use explicit image dimensions or an aspect-ratio frame to prevent layout shift; use lazy loading and async decoding for below-the-fold navigation thumbnails.
+- Validate every configured image URL before release and check the rendered cards at narrow mobile and desktop widths. Confirm that no image is broken, distorted, or associated with the wrong destination.
+- Keep the card's text and image within the same anchor. Do not create a separate image link beside a separate text link.
+- The navigation remains useful without images: valid links and localized names must still render when an image is unavailable.
+
+This is the approved default for destination-to-destination navigation cards. Apply it consistently to new and reworked destination pages where this card pattern is used; do not redesign unrelated components as part of adoption.
+
 ## 4. Required destination page structure
 
 Use this content order for every destination. Adapt spacing and layout responsively without changing the logical hierarchy.
