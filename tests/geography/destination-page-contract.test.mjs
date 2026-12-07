@@ -231,3 +231,27 @@ test('Frascati localized stories and Villa Aldobrandini photo attribution satisf
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
   }
 })
+
+
+test('Anzio localized stories and Paradiso sul Mare photo attribution satisfy the destination contract', async () => {
+  const route = await import(new URL('../../functions/[lang]/places/italy/anzio.js', import.meta.url))
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const response = await route.onRequestGet({ params: { lang: locale } })
+    assert.equal(response.status, 200, 'Anzio page returns HTTP 200 for ' + locale)
+    const html = await response.text()
+    assert.ok(html.includes('Anzio_-_casino_1160096.JPG'), 'Paradiso sul Mare photo is present for ' + locale)
+    assert.ok(html.includes('Lalupa'), 'photo author attribution is present for ' + locale)
+    assert.ok(html.includes('CC BY-SA 3.0'), 'photo license is present for ' + locale)
+    assert.ok(html.includes('country=IT'), 'map deep link targets Italy for ' + locale)
+    assert.ok(html.includes('lat=41.447333') && html.includes('lon=12.628600') && html.includes('zoom=16'), 'map deep link is centred on Piazza Pia for ' + locale)
+    assert.ok(html.includes('rel="canonical"') && html.includes('/' + locale + '/places/italy/anzio'), 'localized canonical route is present for ' + locale)
+    assert.ok(html.includes('id="destination-discovery"'), 'Europe-wide discovery section is rendered for ' + locale)
+    assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, 'Anzio shows exactly eight generated nearest destinations for ' + locale)
+    const hero = html.slice(html.indexOf('<section class="hero"'), html.indexOf('</section>'))
+    assert.ok(hero.indexOf('class="cta"') >= 0 && hero.indexOf('class="cta"') < hero.indexOf('class="photo-wrap"'), 'mobile-first hero places the map CTA before the photograph for ' + locale)
+    assert.ok(html.includes('og:image:alt') && html.includes('twitter:image:alt'), 'social image accessibility text is present for ' + locale)
+    assert.ok(html.includes('44') && html.includes('1988'), 'Tor Caldara reserve fact is present for ' + locale)
+    const story = extractStory(html, 'Anzio', locale)
+    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+  }
+})
