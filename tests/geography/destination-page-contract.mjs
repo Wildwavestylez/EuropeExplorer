@@ -10,6 +10,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/stephansdom.js', slug: '/places/austria/stephansdom', name: 'St. Stephen’s Cathedral', lat: '48.208333', lon: '16.372778', mapLat: '48.2084', mapLon: '16.3730', entityType: 'TouristAttraction' },
   { file: 'austria/hofburg.js', slug: '/places/austria/hofburg', name: 'Hofburg', lat: '48.2066', lon: '16.3665', entityType: 'TouristAttraction' },
   { file: 'italy/prato.js', slug: '/places/italy/prato', name: 'Prato', lat: '43.8808', lon: '11.0967', mapLat: '43.88209', mapLon: '11.097585' },
+  { file: 'italy/rome.js', slug: '/places/italy/rome', name: 'Rome', lat: '41.9009', lon: '12.4833', mapLat: '41.9009', mapLon: '12.4833' },
   { file: 'slovakia/kosice.js', slug: '/places/slovakia/kosice', name: 'Košice', lat: '48.7209', lon: '21.2577', mapLat: '48.7209', mapLon: '21.2577' },
   { file: 'slovakia/trnava.js', slug: '/places/slovakia/trnava', name: 'Trnava', lat: '48.3779', lon: '17.5855' },
   { file: 'slovakia/nove-mesto-nad-vahom.js', slug: '/places/slovakia/nove-mesto-nad-vahom', name: 'Nové Mesto nad Váhom', lat: '48.75623', lon: '17.83283' },
