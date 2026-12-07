@@ -81,6 +81,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     if (!destinationId || process.argv.length !== addIndex + 2) throw Error("Usage: node scripts/geography/generate-relations.mjs --add <destination-id>");
     const target = registry.destinations.find(d => d.id === destinationId);
     if (!target?.source_file) throw Error("Missing source_file for " + destinationId);
+    if (target.discovery_scope === "local_cluster") throw Error("Local-cluster destinations are not added to the global nearest-eight network: " + destinationId);
     const targetFile = path.resolve(ROOT, target.source_file);
     if (!targetFile.startsWith(ROOT + path.sep) || !fs.existsSync(targetFile)) throw Error("Missing landing-page source file for " + destinationId);
 

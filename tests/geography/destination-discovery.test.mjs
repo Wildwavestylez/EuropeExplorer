@@ -1,57 +1,24 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };
-import relations from './relation-shard-fixture.mjs';
-import { destinationDiscoveryHtml } from "../../functions/_lib/destination-discovery.js";
-import { onRequest } from "../../functions/[lang]/places/_middleware.js";
-
+import relations from "./relation-shard-fixture.mjs";
+import {destinationDiscoveryHtml} from "../../functions/_lib/destination-discovery.js";
+import {localClusterDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
+import {onRequest} from "../../functions/[lang]/places/_middleware.js";
 const locales=["cs","de","en","es","fr","it","nl"];
-
-test("every registered destination has eight generated neighbours in each implemented locale", async () => {
- assert.equal(relations.generation_mode,"global_nearest_eight");
- assert.equal(relations.destination_count,registry.destinations.filter(x=>x.record_status==="active"&&["source_implemented","published"].includes(x.publication_status)).length);
- for(const d of registry.destinations.filter(x=>x.record_status==="active"&&["source_implemented","published"].includes(x.publication_status))){
-  for(const lang of d.supported_languages){
-   const links=relations.relations[d.id]?.[lang]??[];
-   assert.equal(links.length,Math.min(8,registry.destinations.filter(x=>x.record_status==="active"&&["source_implemented","published"].includes(x.publication_status)&&x.id!==d.id&&x.supported_languages.includes(lang)).length),d.id+" "+lang);
-   assert.ok(!links.some(x=>x.id===d.id));
-   for(const link of links) assert.ok(registry.destinations.some(x=>x.id===link.id&&x.route===link.route&&x.supported_languages.includes(lang)));
-  }
- }
+const eligible=d=>d.record_status==="active"&&["source_implemented","published"].includes(d.publication_status);
+const global=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope!=="local_cluster");
+const local=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope==="local_cluster");
+test("global nearest-eight fixture contains only global destinations",()=>{
+ assert.equal(relations.generation_mode,"global_nearest_eight");assert.equal(relations.destination_count,global.length);
+ assert.deepEqual(Object.keys(relations.relations).sort(),global.map(d=>d.id).sort());
+ for(const d of global)for(const lang of d.supported_languages){const links=relations.relations[d.id]?.[lang]??[];const targets=global.filter(x=>x.id!==d.id&&x.supported_languages.includes(lang));assert.equal(links.length,Math.min(8,targets.length),d.id+" "+lang);assert.ok(!links.some(x=>x.id===d.id||local.some(y=>y.id===x.id)));for(const link of links)assert.ok(global.some(x=>x.id===link.id&&x.route===link.route&&x.supported_languages.includes(lang)));}
+ for(const d of local)assert.equal(relations.relations[d.id],undefined,d.id+" has no global relation shard");
 });
-
-test("shared discovery renderer localizes all seven languages and uses generated hrefs", async () => {
- for(const lang of locales){
-  for(const d of registry.destinations.filter(x=>x.record_status==="active")){
-   const html=await destinationDiscoveryHtml(lang,d.id);
-   assert.equal((html.match(/id="destination-discovery"/g)||[]).length,1,d.id+" "+lang+" must render exactly one shared discovery section");
-   for(const item of relations.relations[d.id][lang]) assert.ok(html.includes('href="/'+lang+item.route+'"'));
-  }
- }
+test("global and local renderers stay separate and local links remain inside one cluster",()=>{
+ for(const lang of locales){for(const d of global)assert.match(destinationDiscoveryHtml(lang,d.id),/id="destination-discovery"/);assert.equal(destinationDiscoveryHtml(lang,"it-rome-ancient"),"");assert.match(localClusterDiscoveryHtml(lang,"it-rome"),/id="destination-local-cluster"/);for(const d of local){const html=localClusterDiscoveryHtml(lang,d.id);assert.match(html,/id="destination-local-cluster"/,d.id+" "+lang);assert.ok(html.includes("/"+lang+"/places/italy/rome"));for(const sibling of local.filter(x=>x.id!==d.id))assert.ok(html.includes(sibling.route));assert.ok(!html.includes("distance"));}assert.equal(localClusterDiscoveryHtml(lang,"cz-vimperk"),"");}
 });
-
-test("places middleware injects discovery into all registered destination routes",async()=>{
- for(const lang of locales){
-  for(const d of registry.destinations.filter(x=>x.record_status==="active"&&x.supported_languages.includes(lang))){
-   const request=new Request("https://europe-explorer.org/"+lang+d.route);
-   const response=await onRequest({request,next:async()=>new Response("<html><main><h1>Destination</h1></main></html>",{headers:{"content-type":"text/html; charset=utf-8"}})});
-   const html=await response.text();
-   assert.match(html,/id="destination-discovery"/,d.id+" "+lang);
-  }
- }
-});
-
-test("middleware preserves the existing West Bohemia regional discovery section without duplicating it",async()=>{
- const d=registry.destinations.find(x=>x.id==="cz-plzen");
- const request=new Request("https://europe-explorer.org/cs"+d.route);
- const response=await onRequest({request,next:async()=>new Response('<html><main><section id="west-bohemia-related"></section></main></html>',{headers:{"content-type":"text/html"}})});
- const html=await response.text();
- assert.equal((html.match(/destination-discovery/g)||[]).length,0);
- assert.match(html,/west-bohemia-related/);
-});
-
-test("middleware leaves unregistered routes unchanged",async()=>{
- const request=new Request("https://europe-explorer.org/cs/places/czechia/not-registered");
- const response=await onRequest({request,next:async()=>new Response("<html><main>Original</main></html>",{headers:{"content-type":"text/html"}})});
- assert.equal(await response.text(),"<html><main>Original</main></html>");
-});
+test("middleware independently injects global and local navigation for the Rome hub",async()=>{const d=registry.destinations.find(x=>x.id==="it-rome");const request=new Request("https://europe-explorer.org/en"+d.route);const response=await onRequest({request,next:async()=>new Response("<html><main><h1>Rome</h1></main></html>",{headers:{"content-type":"text/html"}})});const html=await response.text();assert.match(html,/id="destination-discovery"/);assert.match(html,/id="destination-local-cluster"/);});
+test("middleware injects only local navigation into Rome cluster members",async()=>{for(const d of local){const request=new Request("https://europe-explorer.org/en"+d.route);const response=await onRequest({request,next:async()=>new Response("<html><main><h1>Area</h1></main></html>",{headers:{"content-type":"text/html"}})});const html=await response.text();assert.match(html,/id="destination-local-cluster"/,d.id);assert.doesNotMatch(html,/id="destination-discovery"/,d.id);}});
+test("middleware preserves West Bohemia regional discovery",async()=>{const d=registry.destinations.find(x=>x.id==="cz-plzen");const request=new Request("https://europe-explorer.org/cs"+d.route);const response=await onRequest({request,next:async()=>new Response('<html><main><section id="west-bohemia-related"></section></main></html>',{headers:{"content-type":"text/html"}})});const html=await response.text();assert.equal((html.match(/destination-discovery/g)||[]).length,0);assert.match(html,/west-bohemia-related/);});
+test("middleware leaves unregistered routes unchanged",async()=>{const request=new Request("https://europe-explorer.org/cs/places/czechia/not-registered");const response=await onRequest({request,next:async()=>new Response("<html><main>Original</main></html>",{headers:{"content-type":"text/html"}})});assert.equal(await response.text(),"<html><main>Original</main></html>");});

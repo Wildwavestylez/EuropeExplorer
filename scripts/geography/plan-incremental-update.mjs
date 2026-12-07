@@ -10,7 +10,8 @@ import {validateRegistry} from "./validate-registry.mjs";
 
 const eligible = destination =>
   destination.record_status === "active"
-  && ["source_implemented", "published"].includes(destination.publication_status);
+  && ["source_implemented", "published"].includes(destination.publication_status)
+  && destination.discovery_scope !== "local_cluster";
 
 const stableSort = (a, b) => a.id.localeCompare(b.id);
 
@@ -101,6 +102,8 @@ export async function planIncrementalGeographyUpdate({
 
   const active = registry.destinations.filter(eligible);
   const added = active.find(destination => destination.id === destinationId);
+  const requested = registry.destinations.find(destination => destination.id === destinationId);
+  if (requested?.discovery_scope === "local_cluster") throw new Error("Local-cluster destinations are excluded from incremental global generation: " + destinationId);
   if (!added) {
     throw new Error("The new destination must be active and eligible: " + destinationId);
   }

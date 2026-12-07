@@ -3,7 +3,8 @@ import {validateRegistry} from "./validate-registry.mjs";
 
 const eligible = destination =>
   destination.record_status === "active"
-  && ["source_implemented", "published"].includes(destination.publication_status);
+  && ["source_implemented", "published"].includes(destination.publication_status)
+  && destination.discovery_scope !== "local_cluster";
 
 /**
  * Full nearest-eight rebuild using only the committed spatial-cell shards.
