@@ -48,6 +48,6 @@ test("Roman Forum local relation shard ranks only other landmarks in the Rome gr
  const relations=await getLocalLandmarkRelations("it-roman-forum");
  assert.deepEqual(relations,forumRelations.locales);
  for(const lang of locales){
-  assert.deepEqual(forumRelations.locales[lang].map(x=>x.id),["it-colosseum","it-trevi-fountain","it-pantheon"],lang+" nearest Rome landmarks");
+  assert.deepEqual(forumRelations.locales[lang].map(x=>x.id),["it-colosseum","it-pantheon","it-trevi-fountain"],lang+" nearest Rome landmarks");
  }
 });
