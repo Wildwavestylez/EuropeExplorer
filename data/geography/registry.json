@@ -1,5 +1,5 @@
 {
-  "registry_version": 173,
+  "registry_version": 174,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-07",
   "supported_languages": [
@@ -7557,6 +7557,51 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "it-vatican-museums",
+      "name": "Vatikánská muzea",
+      "country_code": "VA",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/vatican-museums",
+      "source_file": "functions/[lang]/places/italy/rome/vatican-museums.js",
+      "coordinates": {
+        "lat": 41.906994,
+        "lon": 12.453481
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vatikánská muzea",
+        "de": "Vatikanische Museen",
+        "en": "Vatican Museums",
+        "es": "Museos Vaticanos",
+        "fr": "Musées du Vatican",
+        "it": "Musei Vaticani",
+        "nl": "Vaticaanse Musea"
+      },
+      "aliases": [
+        "Musei Vaticani",
+        "Vatican Museums"
+      ],
+      "editorial_notes": "Významný muzeální komplex na území Vatikánu. Sedmijazyčná landing page představuje počátky papežských sbírek za Julia II., Pio-klementinské muzeum, Rafaelovy síně a Sixtinskou kapli; návštěvní informace a vstupenky odkazují výhradně na oficiální web.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ]
 }
