@@ -41,46 +41,55 @@ The spatial index may retain all eligible records for technical reuse, but the n
 
 ## 4. Local cluster rules
 
-Local clusters are independent of the global nearest-eight graph and are derived from registry relationships, not geographic distance.
+Local clusters are independent of the global nearest-eight graph and are scoped by the relationship to a city hub. They support two explicit local discovery modes; these modes must never be inferred from proximity or from parent_id alone.
 
-For a small cluster:
+**Mode A — all_members (existing city-area behavior):**
 
 - The global hub links to every eligible local-cluster member in a dedicated local-area section.
-- Each local-cluster member links back to its hub.
-- Each local-cluster member links to the other eligible members of the same cluster.
-- Local links are localized using the destination's supported languages and localized names.
-- Local links have no distance label and do not count toward the global eight.
-- A member never links to a member of another cluster through this local section.
+- Each local-cluster member links back to its hub and to the other eligible members of the same area cluster.
+- These links are not distance-ranked, have no distance label, and do not count toward either nearest-eight graph.
+- This preserves the current Rome visitor-area cluster behavior unless a separate migration explicitly changes it.
 
-The initial implementation should support a small number of members with full cross-linking. If a future cluster grows enough to make a full list unhelpful, introduce an explicit curated local adjacency model as a separate reviewed change; do not silently apply the global nearest-eight algorithm to local pages.
+**Mode B — nearest_eight (new landmark behavior):**
 
-If a hub has no local members, no local-cluster section is rendered. If a local member is not implemented in the requested language, it is omitted from that locale's rendered section.
+- The global hub links to **all** eligible landmark pages in a dedicated landmark index; the index is not capped at eight.
+- Each landmark page links to up to eight nearest other eligible landmark pages from the same parent hub and the same explicit local_discovery_group.
+- Candidate ranking uses exact Haversine distance from each landmark's own verified coordinates, with stable destination ID as the tie-break. Exclude self and duplicates; filter by real route availability in the requested locale.
+- If fewer than eight eligible peers exist, show all available peers. There is no artificial distance cutoff and no padded ninth-or-farther link.
+- Each landmark page computes its own list independently. Links are directed and need not be reciprocal.
+- A separate link back to the parent city is required and does not count among the eight landmark peers.
+- Area pages, ordinary city pages, surrounding towns, landmarks from other parent cities, and members of another local discovery group are never candidates.
+
+The registry uses discovery_scope: local_cluster to exclude both local modes from the global graph. local_discovery_mode distinguishes the behavior (all_members or nearest_eight); local_discovery_group partitions nearest-eight candidates under the same parent hub (for example, landmarks). Existing local-cluster records without these optional properties retain the existing all-members behavior during migration.
+
+If a hub has no local members, no corresponding local section is rendered. If a member is not implemented in the requested language, it is omitted from that locale's section and cannot be a locale candidate.
 
 ## 5. Runtime rendering
 
 Keep the existing global renderer responsible only for global nearest-eight relationships.
 
-Add a separate local-cluster renderer that uses the destination registry and the member's `parent_id`:
+The local renderer must support the two explicit local modes independently:
 
-- On a global hub page, render its eligible local-cluster members as a dedicated section such as “Explore Rome by area”.
-- On a local member page, render the hub link and its eligible sibling pages in a dedicated section such as “Explore other areas”.
-- Use the existing shared visual language, accessible HTML links, responsive layout, escaping, and server-rendered output.
-- Do not use client-side JavaScript to assemble these links.
-- Do not duplicate a page's own local links if the page already renders an equivalent custom section. Prefer a single shared renderer and remove/replace duplicate hand-maintained link lists as part of the relevant page migration.
-- Keep the global and local sections visually and semantically distinct.
+- For all_members, render the hub's complete area index and the member's hub/sibling navigation, preserving current behavior.
+- For nearest_eight, render the hub's complete landmark index (not capped at eight) and each landmark page's precomputed local nearest-eight peers from the same parent and local_discovery_group.
+- Keep the parent-city link separate from the eight peer links.
+- Use the shared visual language, localized accessible HTML anchors, responsive layout, escaping, and server-rendered output. Do not assemble links in client-side JavaScript.
+- Avoid duplicate custom and generated sections. Keep global nearest-eight, local area navigation, and local landmark nearest-eight visually and semantically distinct.
 
-The middleware must inject both sections independently. A page may legitimately render a global section, a local section, both, or neither depending on its scope and available relationships.
+Local nearest-eight must be precomputed or loaded from a deterministic generated artifact; page requests must not calculate Haversine distances or scan the full registry at runtime. The local generator must not read or write the global relation shards or change the global source-impact index.
+
+The middleware/rendering layer must inject each applicable section independently. A page may legitimately render a global section, an all-members area section, a landmark index, a local landmark nearest-eight section, or an applicable combination without duplicating any section.
 
 ## 6. Incremental and full generation
 
 Changing a destination's discovery scope changes graph membership and can alter many existing global top-eight lists. Therefore:
 
-- Any bulk assignment of `local_cluster`, scope change, or parent-cluster reassignment requires a full global relation rebuild.
-- Rebuild the spatial index and source-impact index from the current registry when their membership or source counts change.
-- Regenerate global relation shards and the static loader together.
-- The add-only incremental path may be used only for a newly added `global` destination when both indexes represent the immediately preceding registry version.
-- A newly added `local_cluster` member must not enter the global source-impact index or global relation shards. Its local links are resolved at runtime from the cluster registry.
-- Add tests proving that local members are excluded as global sources and candidates, that global top-eight lists remain exact, and that local links stay within one parent cluster.
+- Any bulk assignment of local_cluster, global/local scope change, or parent-cluster reassignment requires a full global relation rebuild because global eligibility may change.
+- Rebuild global spatial/source-impact indexes and global relation shards from global-scope records only; local landmark generation must use a separate index/artifact and must not contaminate the global indexes or shards.
+- The add-only global path may be used only for a newly added global destination when both global indexes represent the immediately preceding registry version.
+- A newly added local member must never enter global source-impact indexes or global relation shards.
+- Adding/removing/changing coordinates, locale availability, publication state, parent, or local discovery group for a landmark requires the local landmark relationship output to be updated for every potentially affected landmark in that same parent/group. If a complete incremental impact set cannot be proven, rebuild the affected local group (or all local groups as a safe fallback).
+- Add tests proving global exclusion, exact global parity, same-parent/same-group local candidate isolation, local Haversine ranking, locale filtering, self/duplicate exclusion, fewer-than-eight behavior, and independent directed lists.
 
 Do not hand-edit generated relation shards or the generated loader.
 
@@ -101,6 +110,20 @@ The Vatican remains a sovereign state with its correct `country_code: VA`. Its i
 The Rome hub should keep a dedicated area index linking to all five area pages. Area pages should link back to Rome and to their sibling areas. The local cluster must not include nearby independent destinations such as Tivoli, Civitavecchia, Frascati, or the Lido di Ostia / Ostia Antica destinations if and when those receive their own independent landing pages. Those belong in the global geographic network, not inside the Rome-area cluster.
 
 Do not conflate Lido di Ostia (the coastal district/resort area) with Ostia Antica (the archaeological site). If both become destinations, they require separate records and editorial scopes.
+
+### Rome landmark group — approved target behavior
+
+Rome's existing area pages keep Mode A (all_members) unless separately reviewed. Standalone landmark pages such as the Colosseum, Pantheon, Trevi Fountain, and Roman Forum belong to a distinct Mode B group under it-rome:
+
+- discovery_scope: local_cluster
+- parent_id: it-rome
+- local_discovery_mode: nearest_eight
+- local_discovery_group: landmarks
+
+The Rome hub renders a dedicated list of all eligible Rome landmark pages **above** its unchanged global nearest-eight section. Each Rome landmark page receives up to eight nearest landmark peers from the Rome landmarks group only. Existing area pages, the Vatican area page, Tivoli, Frascati, Civitavecchia, and other independent towns are not candidates in this landmark list.
+
+This is a documentation/architecture decision. It does not assert that the current production local-cluster renderer already generates this landmark nearest-eight graph. Implementation, generated output, tests, and deployment verification remain separate work and must be recorded truthfully.
+
 
 ## 8. SEO and publication safeguards
 
@@ -124,6 +147,11 @@ The implementation is complete only when all of the following hold:
 7. Full generation, incremental-add guards, generated shards, and loader agree on scope.
 8. The global nearest-eight oracle and spatial implementation produce identical results for the global-only registry.
 9. Local cluster rendering is separate from global rendering, localized, escaped, server-rendered, and cluster-contained.
+
+10. Existing all_members area clusters preserve their current complete local navigation behavior.
+11. nearest_eight landmark groups are isolated by both parent hub and local group ID, use exact Haversine ranking, and never leak into the global graph.
+12. City hubs render all eligible landmark links in a dedicated section above (not merged with) the global nearest-eight section.
+13. Each landmark page renders up to eight local peers plus a separate parent-city link; locale filtering, directed/non-reciprocal selection, and fewer-than-eight cases are tested.
 10. Middleware injects sections without duplicating existing custom sections.
 11. Rome hub and area pages render the intended local network in all seven supported languages.
 12. Sitemap, canonical/hreflang behavior, map deep links, and the interactive map remain unchanged.
