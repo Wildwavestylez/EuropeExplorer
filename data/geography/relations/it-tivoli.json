@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-tivoli",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-prato",
+        "name": "Prato",
+        "route": "/places/italy/prato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 254
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 605
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salcburk",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 649
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Zámek Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 745
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 747
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 748
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Stephansdom",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 749
+      }
+    ],
+    "de": [
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-prato",
+        "name": "Prato",
+        "route": "/places/italy/prato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 254
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 605
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 649
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Schloss Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 745
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 747
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 748
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Stephansdom",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 749
+      }
+    ],
+    "en": [
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-prato",
+        "name": "Prato",
+        "route": "/places/italy/prato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 254
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 605
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 649
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Schönbrunn Palace",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 745
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 747
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 748
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "St. Stephen’s Cathedral",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 749
+      }
+    ],
+    "es": [
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-prato",
+        "name": "Prato",
+        "route": "/places/italy/prato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 254
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 605
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 649
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Palacio de Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 745
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 747
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Palacio de Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 748
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Catedral de San Esteban",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 749
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-prato",
+        "name": "Prato",
+        "route": "/places/italy/prato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 254
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 605
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzbourg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 649
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Château de Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 745
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvédère",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 747
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 748
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Cathédrale Saint-Étienne",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 749
+      }
+    ],
+    "it": [
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-prato",
+        "name": "Prato",
+        "route": "/places/italy/prato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 254
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 605
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salisburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 649
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Palazzo di Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 745
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 747
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 748
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Duomo di Santo Stefano",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 749
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-prato",
+        "name": "Prato",
+        "route": "/places/italy/prato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 254
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 605
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 649
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Paleis Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 745
+      },
+      {
+        "id": "at-belvedere",
+        "name": "Belvedere",
+        "route": "/places/austria/belvedere",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 747
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 748
+      },
+      {
+        "id": "at-stephansdom",
+        "name": "Stephansdom",
+        "route": "/places/austria/stephansdom",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 749
+      }
+    ]
+  }
+}

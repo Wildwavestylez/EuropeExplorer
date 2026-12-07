@@ -29,6 +29,37 @@
       "localized_names": {},
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "it-tivoli",
+      "name": "Tivoli",
+      "route": "/places/italy/tivoli",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.96309,
+        "lon": 12.79972
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tivoli",
+        "de": "Tivoli",
+        "en": "Tivoli",
+        "es": "Tívoli",
+        "fr": "Tivoli",
+        "it": "Tivoli",
+        "nl": "Tivoli"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
