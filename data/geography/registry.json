@@ -1,5 +1,5 @@
 {
-  "registry_version": 168,
+  "registry_version": 169,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-07",
   "supported_languages": [
@@ -7268,6 +7268,47 @@
       ],
       "created_from": "new_city_landing_page",
       "editorial_notes": "Palestrina occupies ancient Praeneste on Monte Ginestro. Defining site: the terraced Sanctuary of Fortuna Primigenia, with the National Archaeological Museum in Palazzo Colonna Barberini and the late-Hellenistic Nile Mosaic. Piazza Regina Margherita marks the central historic forum area and is the representative city point. Also the birthplace of Renaissance composer Giovanni Pierluigi da Palestrina."
+    },
+    {
+      "id": "it-anzio",
+      "name": "Anzio",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/anzio",
+      "source_file": "functions/[lang]/places/italy/anzio.js",
+      "coordinates": {
+        "lat": 41.447333,
+        "lon": 12.6286
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Anzio",
+        "de": "Anzio",
+        "en": "Anzio",
+        "es": "Anzio",
+        "fr": "Anzio",
+        "it": "Anzio",
+        "nl": "Anzio"
+      },
+      "aliases": [
+        "Antium"
+      ],
+      "created_from": "new_city_landing_page",
+      "editorial_notes": "Anzio is the modern successor of ancient Antium, a Roman coastal port and birthplace of Nero. The coastal imperial residence known as Villa di Nerone preserves successive phases from aristocratic domus to imperial palace. The town is also associated with the Allied landing of 22 January 1944 and the Landing Museum in Villa Adele. Paradiso sul Mare, designed by Cesare Bazzani and completed in 1924, is the defining Art Nouveau landmark and the selected hero photograph. Representative city coordinates mark Piazza Pia."
     }
   ]
 }
