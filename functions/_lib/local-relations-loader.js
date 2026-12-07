@@ -2,6 +2,7 @@
 // These imports are separate from the global nearest-eight relation loader.
 const loaders = {
   "it-colosseum": () => import("../../data/geography/local-relations/it-colosseum.json", { assert: { type: "json" } }),
+  "it-trevi-fountain": () => import("../../data/geography/local-relations/it-trevi-fountain.json", { assert: { type: "json" } }),
 };
 
 export async function getLocalLandmarkRelations(id) {
