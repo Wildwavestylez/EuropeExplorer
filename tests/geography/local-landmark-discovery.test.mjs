@@ -1,0 +1,113 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {buildLocalLandmarkRelations,haversineKm} from "../../scripts/geography/generate-local-relations.mjs";
+import {validateRegistry} from "../../scripts/geography/validate-registry.mjs";
+import {localLandmarkDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
+
+const locales=["cs","en"];
+const place=(id,lat,lon,extra={})=>({
+ id,name:id,country_code:"IT",type:"landmark",significance_tier:"tier_3",
+ record_status:"active",publication_status:"published",route:"/places/italy/rome/"+id,
+ source_file:"functions/[lang]/places/italy/rome/"+id+".js",
+ coordinates:{lat,lon},parent_id:"it-rome",supported_languages:[...locales],
+ discovery_scope:"local_cluster",local_discovery_mode:"nearest_eight",local_discovery_group:"landmarks",
+ ...extra
+});
+const hub={id:"it-rome",name:"Rome",country_code:"IT",type:"city",significance_tier:"tier_1",record_status:"active",publication_status:"published",route:"/places/italy/rome",source_file:"functions/[lang]/places/italy/rome.js",coordinates:{lat:41.9,lon:12.5},parent_id:null,supported_languages:[...locales]};
+const otherHub={...hub,id:"other-city",name:"Other city",route:"/places/italy/other-city"};
+const registry=destinations=>({registry_version:1,destinations:[hub,otherHub,...destinations]});
+
+test("Haversine returns zero for identical points and positive distances",()=>{
+ assert.equal(haversineKm({lat:41.9,lon:12.5},{lat:41.9,lon:12.5}),0);
+ assert.ok(haversineKm({lat:41.9,lon:12.5},{lat:41.91,lon:12.5})>1);
+});
+
+test("local landmark generation is isolated by parent and group and ranks exact distances",()=>{
+ const items=[
+  place("landmark-c",41.903,12.5),
+  place("landmark-a",41.901,12.5),
+  place("landmark-b",41.902,12.5),
+  place("other-parent",41.9001,12.5,{parent_id:"other-city"}),
+  place("other-group",41.9002,12.5,{local_discovery_group:"museums"})
+ ];
+ const output=buildLocalLandmarkRelations(registry(items));
+ assert.equal(output.generation_mode,"local_landmark_nearest_eight");
+ assert.deepEqual(output.relations["landmark-a"].en.map(x=>x.id),["landmark-b","landmark-c"]);
+ assert.deepEqual(output.relations["landmark-b"].en.map(x=>x.id),["landmark-a","landmark-c"]);
+ assert.ok(!output.relations["landmark-a"].en.some(x=>x.id==="other-parent"||x.id==="other-group"));
+ assert.ok(output.relations["landmark-a"].en[0].distance_km>0);
+});
+
+test("local nearest-eight is directed, locale-aware, deterministic and capped at eight",()=>{
+ const peers=Array.from({length:11},(_,i)=>place("peer-"+String(i).padStart(2,"0"),41.9+(i+1)*0.001,12.5,{supported_languages:i===0?["cs"]:locales}));
+ const source=place("source",41.9,12.5);
+ const output=buildLocalLandmarkRelations(registry([source,...peers]));
+ assert.equal(output.relations.source.en.length,8);
+ assert.equal(output.relations.source.cs.length,8);
+ assert.ok(!output.relations.source.en.some(x=>x.id==="peer-00"));
+ assert.deepEqual(output.relations.source.en.map(x=>x.id),[...output.relations.source.en].map(x=>x.id).sort((a,b)=>{
+  const ai=Number(a.slice(5)),bi=Number(b.slice(5));return ai-bi;
+ }));
+ assert.equal(Object.hasOwn(output.relations["peer-00"],"en"),false);
+ assert.equal(output.relations["peer-00"].cs.length,8);
+});
+
+test("equal-distance candidates use stable destination ID as tie-break",()=>{
+ const output=buildLocalLandmarkRelations(registry([
+  place("source",41.9,12.5),place("tie-z",41.901,12.5),place("tie-a",41.899,12.5)
+ ]));
+ assert.deepEqual(output.relations.source.en.map(x=>x.id),["tie-a","tie-z"]);
+});
+
+test("local nearest-eight links are independently directed and need not be reciprocal",()=>{
+ const points=Array.from({length:10},(_,i)=>place("point-"+i,41.9+i*.001,12.5));
+ const output=buildLocalLandmarkRelations(registry(points));
+ assert.ok(output.relations["point-0"].en.some(x=>x.id==="point-8"));
+ assert.ok(!output.relations["point-8"].en.some(x=>x.id==="point-0"));
+});
+
+test("fewer than eight eligible landmarks returns all available peers",()=>{
+ const output=buildLocalLandmarkRelations(registry([
+  place("source",41.9,12.5),place("peer-a",41.901,12.5),place("peer-b",41.902,12.5)
+ ]));
+ assert.deepEqual(output.relations.source.en.map(x=>x.id),["peer-a","peer-b"]);
+});
+
+test("registry validation requires a local group for nearest_eight and forbids global mode metadata",()=>{
+ const valid=registry([place("landmark",41.9,12.5)]);
+ assert.equal(validateRegistry(valid),true);
+ const missingGroup=place("bad",41.9,12.5);delete missingGroup.local_discovery_group;
+ assert.throws(()=>validateRegistry(registry([missingGroup])),/requires local_discovery_group/);
+ assert.throws(()=>validateRegistry({registry_version:1,destinations:[{...hub,local_discovery_mode:"nearest_eight",local_discovery_group:"landmarks"}]}),/requires discovery_scope local_cluster/);
+ assert.throws(()=>validateRegistry(registry([place("bad-group",41.9,12.5,{local_discovery_group:"Bad Group"})])),/Invalid local_discovery_group/);
+});
+
+test("landmark hub lists every eligible landmark and member keeps parent separate from its eight peers",async()=>{
+ const landmarks=Array.from({length:10},(_,i)=>place("landmark-"+i,41.9+i*.001,12.5));
+ const data={en:landmarks.slice(1,9).map(d=>({id:d.id}))};
+ const testRegistry=registry(landmarks);
+ const hubHtml=await localLandmarkDiscoveryHtml("en","it-rome",{registry:testRegistry,loadRelations:async()=>null});
+ assert.match(hubHtml,/id="destination-local-landmarks"/);
+ for(const landmark of landmarks)assert.ok(hubHtml.includes(landmark.route),"hub index includes "+landmark.id);
+ const memberHtml=await localLandmarkDiscoveryHtml("en","landmark-0",{registry:testRegistry,loadRelations:async()=>data});
+ assert.match(memberHtml,/Nearby landmarks/);
+ assert.ok(memberHtml.includes('href="/en/places/italy/rome"'),"parent link is present separately");
+ for(const landmark of landmarks.slice(1,9))assert.ok(memberHtml.includes(landmark.route));
+ assert.ok(!memberHtml.includes(landmarks[9].route),"ninth peer is not rendered");
+ assert.ok(memberHtml.indexOf("Back to the city guide")<memberHtml.indexOf(landmarks[1].route));
+});
+
+test("landmark renderer ignores stale cross-parent, cross-group, duplicate, self and locale-missing relations",async()=>{
+ const source=place("source",41.9,12.5);
+ const same=place("same",41.901,12.5);
+ const foreign=place("foreign",41.902,12.5,{parent_id:"other-city"});
+ const otherGroup=place("other-group",41.903,12.5,{local_discovery_group:"museums"});
+ const localeMissing=place("locale-missing",41.904,12.5,{supported_languages:["cs"]});
+ const testRegistry=registry([source,same,foreign,otherGroup,localeMissing]);
+ const html=await localLandmarkDiscoveryHtml("en","source",{registry:testRegistry,loadRelations:async()=>({en:[{id:"source"},{id:"same"},{id:"same"},{id:"foreign"},{id:"other-group"},{id:"locale-missing"}]})});
+ assert.ok(html.includes(same.route));
+ assert.ok(!html.includes(foreign.route));
+ assert.ok(!html.includes(otherGroup.route));
+ assert.ok(!html.includes(localeMissing.route));
+ assert.equal((html.match(new RegExp(same.route.replaceAll("/","\\/"),"g"))||[]).length,1);
+});

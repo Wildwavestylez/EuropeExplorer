@@ -9,6 +9,11 @@ export function validateRegistry(registry) {
     if (!Number.isFinite(destination.coordinates?.lat) || destination.coordinates.lat < -90 || destination.coordinates.lat > 90 || !Number.isFinite(destination.coordinates?.lon) || destination.coordinates.lon < -180 || destination.coordinates.lon > 180) throw Error("Invalid representative coordinates for " + destination.id);
     if (!Array.isArray(destination.supported_languages) || !destination.supported_languages.length) throw Error("Missing supported languages for " + destination.id);
     if (destination.discovery_scope !== undefined && !["global","local_cluster"].includes(destination.discovery_scope)) throw Error("Invalid discovery_scope for " + destination.id + ": " + destination.discovery_scope);
+    if (destination.local_discovery_mode !== undefined && !["all_members","nearest_eight"].includes(destination.local_discovery_mode)) throw Error("Invalid local_discovery_mode for " + destination.id + ": " + destination.local_discovery_mode);
+    if (destination.local_discovery_group !== undefined && !/^[a-z0-9][a-z0-9-]*$/.test(destination.local_discovery_group)) throw Error("Invalid local_discovery_group for " + destination.id + ": " + destination.local_discovery_group);
+    if (destination.local_discovery_mode !== undefined && destination.discovery_scope !== "local_cluster") throw Error("local_discovery_mode requires discovery_scope local_cluster: " + destination.id);
+    if (destination.local_discovery_group !== undefined && destination.local_discovery_mode !== "nearest_eight") throw Error("local_discovery_group requires local_discovery_mode nearest_eight: " + destination.id);
+    if (destination.local_discovery_mode === "nearest_eight" && !destination.local_discovery_group) throw Error("nearest_eight requires local_discovery_group: " + destination.id);
   }
   for (const destination of registry.destinations) {
     if (destination.parent_id && !ids.has(destination.parent_id)) throw Error("Unknown parent_id for " + destination.id + ": " + destination.parent_id);

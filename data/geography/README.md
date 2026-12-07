@@ -74,6 +74,7 @@ The global nearest-eight implementation is now present in the repository:
 - The production runtime consumes only the per-destination relation shards through the generated static loader. The old global files are not part of the production import chain.
 - `functions/[lang]/places/_middleware.js` injects the localized generated discovery section into destination pages that do not already render the shared West Bohemia discovery section. The National Theatre's former manually maintained cards have been replaced by this generated section.
 - `npm run geography:generate` performs a full nearest-eight rebuild from the spatial-cell shards.
+- `npm run geography:local:generate` independently rebuilds local landmark nearest-eight shards from registry coordinates. It does not read or modify global relation shards, spatial cells, or the source-impact index.
 - `npm run geography:generate -- --add <destination-id>` incrementally adds one active destination using the spatial-cell manifest and source-impact index. It updates the new page plus only existing pages whose current top-eight may be displaced.
 - Incremental add is valid only when generated relations match the registry immediately before the new destination was added. If that baseline is missing or stale, use full generation.
 - The eight-link selection remains strict and global: no country restriction and no editorial or hierarchy weighting. Candidate discovery uses progressive spatial-grid annuli: each source page visits each grid cell at most once, retains discovered candidates, and calculates each source-to-destination Haversine distance once. Locale lists stop independently at eight; the source-page search stops when all of its locales are complete. A full-registry fallback preserves global correctness if a configured search radius is ever lower than the full geographic range. Only active records with implemented/published source files are eligible; locale matching is applied per source page.
@@ -214,7 +215,7 @@ The detailed editorial, accessibility, structured-data, and validation requireme
 
 The registry supports a planned separation between the Europe-wide nearest-eight network and local visitor-area clusters within major cities. The city hub remains global; explicitly assigned local-cluster members are excluded from the global graph as both sources and candidates. Local navigation is rendered separately from the precomputed global relation shards.
 
-The complete architecture, registry contract, generation requirements, first Rome application, and acceptance tests are documented in [Destination discovery scopes](../../docs/DESTINATION_DISCOVERY_SCOPES.md). This is an implementation specification; do not treat the feature as active until the schema, registry, generators, runtime renderer, middleware, generated artifacts, and tests have all been migrated together.
+The complete architecture, registry contract, generation requirements, first Rome application, and acceptance tests are documented in [Destination discovery scopes](../../docs/DESTINATION_DISCOVERY_SCOPES.md). The Rome area cluster is implemented. The local landmark nearest-eight source code and CI integration are implemented on the current feature branch; no registry records use that mode yet, so the real landmark network remains inactive until pages are registered and deployed.
 
 
 ### Global and local discovery scopes — 7 December 2026
@@ -223,7 +224,7 @@ The optional registry property `discovery_scope` preserves the established globa
 
 The first local cluster is Rome. `it-rome` remains global; `it-rome-ancient`, `it-rome-historic-centre`, `it-rome-north-villa-borghese`, `it-rome-trastevere`, and `it-vatican` are local members. Vatican City retains country code `VA`. The hub and member pages receive a separate localized server-rendered local-navigation section. The hub's former manually maintained area list is replaced by the shared renderer.
 
-### Local landmark nearest-eight — approved target contract (not yet implemented)
+### Local landmark nearest-eight — implementation status
 
 The current local_cluster behavior for city-area pages remains unchanged. A second local mode is approved for standalone landmark pages:
 
@@ -236,7 +237,7 @@ The current local_cluster behavior for city-area pages remains unchanged. A seco
 - No landmark may enter the global relation shards, global source-impact index, or any city's global nearest-eight candidate set. Local landmark relations require their own generated output and tests.
 - Existing area pages without the new mode keep their current all-members sibling navigation. Do not silently convert them to nearest-eight.
 
-The registry schema and documentation may define these optional fields before runtime support exists. Treat this as an approved target contract only. Do not mark the feature active or hand-author links as if they were generated nearest-eight results until the local generator, renderer, tests, and deployed pages are implemented and verified.
+The source implementation now provides `npm run geography:local:generate`, separate per-source shards under `data/geography/local-relations/`, a separate static loader, and localized server-rendered hub/member sections. CI regenerates and verifies these artifacts independently from the global graph. The current registry has no eligible records in `nearest_eight` mode, so no real Rome landmark relations are generated yet. Do not hand-author links or mark the feature active until landmark records are added, CI passes, and deployed pages are verified.
 
 
 Spatial shards, source-impact indexes, global relation shards, and the generated loader are rebuilt from global-scope eligible records only. Incremental `--add` remains available for one new global destination only; local-cluster additions and any scope/parent reassignment require a full spatial-index, source-index, and nearest-eight rebuild. Ordinary destinations without `discovery_scope` need no change to their normal creation workflow.

@@ -55,6 +55,7 @@ export function selectTestPlan(changedFiles) {
   const tests = new Set()
   const contractSlugs = new Set()
   let runSpatial = false
+  let runLocal = false
   let runFullGeography = false
   let runBuild = false
   let hasApplicationChange = false
@@ -120,6 +121,18 @@ export function selectTestPlan(changedFiles) {
       continue
     }
 
+    if (file === 'scripts/geography/generate-local-relations.mjs' || file === 'scripts/geography/validate-registry.mjs' || file.startsWith('data/geography/local-relations/')) {
+      add('local-landmark-discovery.test.mjs')
+      add('generator.test.mjs')
+      add('destination-discovery.test.mjs')
+      add('pages-functions-relations.test.mjs')
+      runLocal = true
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('local landmark relation generation, registry validation, or generated artifacts changed')
+      continue
+    }
+
     if (file.startsWith('scripts/geography/') || file.startsWith('data/geography/spatial/')) {
       runSpatial = true
       runBuild = true
@@ -135,6 +148,7 @@ export function selectTestPlan(changedFiles) {
       add('destination-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
       runSpatial = true
+      runLocal = true
       runBuild = true
       hasApplicationChange = true
       reasons.push('destination registry or generation rules changed')
@@ -166,7 +180,17 @@ export function selectTestPlan(changedFiles) {
       continue
     }
 
-    if (file === 'functions/_lib/local-cluster-discovery.js') {
+    if (file === 'functions/_lib/local-relations-loader.js') {
+      add('local-landmark-discovery.test.mjs')
+      add('pages-functions-relations.test.mjs')
+      add('destination-discovery.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
+      continue
+    }
+
+    if (file === 'functions/_lib/local-cluster-discovery.js' || file === 'functions/[lang]/places/_middleware.js') {
+      add('local-landmark-discovery.test.mjs')
       add('destination-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
       runBuild = true
@@ -255,6 +279,15 @@ export function selectTestPlan(changedFiles) {
       continue
     }
 
+    if (file === 'package.json') {
+      add('local-landmark-discovery.test.mjs')
+      add('destination-discovery.test.mjs')
+      add('pages-functions-relations.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
+      continue
+    }
+
     if (file.startsWith('functions/') || file.startsWith('src/') || file.startsWith('public/') || file === 'vite.config.js' || file === 'index.html' || file === 'package.json') {
       // Unknown application dependencies fail closed to the full suite.
       runFullGeography = true
@@ -279,6 +312,7 @@ export function selectTestPlan(changedFiles) {
     tests: [...tests].sort(),
     contractSlugs: [...contractSlugs].sort(),
     runSpatial,
+    runLocal,
     runFullGeography,
     runBuild: runBuild || hasApplicationChange,
     skipApplicationChecks: !hasNonDocumentationChange,
@@ -299,6 +333,7 @@ function writeGithubOutput(file, plan) {
     'test_files=' + plan.tests.map(name => 'tests/geography/' + name).join(' '),
     'contract_slugs=' + plan.contractSlugs.join(','),
     'run_spatial=' + String(plan.runSpatial),
+    'run_local=' + String(plan.runLocal),
     'run_full_geography=' + String(plan.runFullGeography),
     'run_build=' + String(plan.runBuild),
     'skip_application_checks=' + String(plan.skipApplicationChecks),
