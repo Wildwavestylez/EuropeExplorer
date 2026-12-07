@@ -1,5 +1,5 @@
 {
-  "registry_version": 158,
+  "registry_version": 159,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-07",
   "supported_languages": [
@@ -6944,6 +6944,44 @@
       "aliases": [],
       "editorial_notes": "Independent global city destination for Ladispoli; distinguish the modern seaside town founded in 1888 from the older Etruscan and Roman heritage of the surrounding coast.",
       "created_from": "city_landing_page_research"
+    },
+    {
+      "id": "it-bracciano",
+      "name": "Bracciano",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/bracciano",
+      "source_file": "functions/[lang]/places/italy/bracciano.js",
+      "coordinates": {
+        "lat": 42.10305,
+        "lon": 12.176
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bracciano",
+        "de": "Bracciano",
+        "en": "Bracciano",
+        "es": "Bracciano",
+        "fr": "Bracciano",
+        "it": "Bracciano",
+        "nl": "Bracciano"
+      },
+      "aliases": [],
+      "editorial_notes": "Independent global city destination for Bracciano; focus on the medieval hill town, the Renaissance Orsini-Odescalchi Castle and the volcanic Lake Bracciano. Keep its city identity distinct from the separate regional nature park."
     }
   ]
 }
