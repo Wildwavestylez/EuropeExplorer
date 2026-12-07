@@ -27,7 +27,7 @@ test("Roman Forum has seven localized SSR pages and valid Rome landmark membersh
   const html=await source.text();
   const failures=inspectDestinationHtml(html,{locale:lang,slug:destination.route,name:"Roman Forum",lat:"41.892461",lon:"12.483667",entityType:"TouristAttraction"});
   assert.deepEqual(failures,[],lang+" Roman Forum page contract: "+failures.join(", "));
-  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/)?.[1];
+  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/)?.[1];
   assert.ok(story,lang+" editorial story exists");
   assert.ok(story.length>=700&&story.length<=800,lang+" editorial story length is "+story.length);
   assert.ok(html.includes("Nhartmannphotos"),lang+" image attribution");
