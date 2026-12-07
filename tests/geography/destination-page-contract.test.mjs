@@ -202,6 +202,8 @@ test('Albano Laziale localized stories and Porta Pretoria photo attribution sati
     assert.ok(html.includes('Deblu68'), 'photo author attribution is present for ' + locale)
     assert.ok(html.includes('Public domain'), 'photo public-domain status is present for ' + locale)
     assert.ok(html.includes('country=IT'), 'map deep link targets Italy for ' + locale)
+    assert.ok(html.includes('lat=41.73105') && html.includes('lon=12.65813') && html.includes('zoom=17'), 'map deep link is centred on Albano historic centre for ' + locale)
+    assert.ok(html.includes('rel="canonical"') && html.includes('/' + locale + '/places/italy/albano-laziale'), 'localized canonical route is present for ' + locale)
     const story = extractStory(html, 'Albano Laziale', locale)
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
   }
