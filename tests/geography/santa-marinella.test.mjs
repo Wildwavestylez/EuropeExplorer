@@ -6,7 +6,7 @@ import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const slug = '/places/italy/santa-marinella'
-const mapCenter = { lat: '42.03474', lon: '11.87017', zoom: '16' }
+const mapCenter = { lat: '42.03474', lon: '11.87017', zoom: '17' }
 
 function decodeHtml(value) {
   return value.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
@@ -20,7 +20,7 @@ test('Santa Marinella is registered as an active global seven-language city dest
   assert.equal(item.record_status, 'active')
   assert.equal(item.publication_status, 'source_implemented')
   assert.equal(item.deployment_verified, false)
-  assert.equal(item.discovery_scope, undefined)
+  assert.equal(item.discovery_scope, 'global')
   assert.equal(item.parent_id, null)
   assert.equal(item.route, slug)
   assert.equal(item.source_file, 'functions/[lang]/places/italy/santa-marinella.js')
