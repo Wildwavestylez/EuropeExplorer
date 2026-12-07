@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-cerveteri",
+      "name": "Cerveteri",
+      "route": "/places/italy/cerveteri",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.998362,
+        "lon": 12.099153
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cerveteri",
+        "de": "Cerveteri",
+        "en": "Cerveteri",
+        "es": "Cerveteri",
+        "fr": "Cerveteri",
+        "it": "Cerveteri",
+        "nl": "Cerveteri"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-rome",
       "name": "Řím",
       "route": "/places/italy/rome",

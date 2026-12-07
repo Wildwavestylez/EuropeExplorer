@@ -139,6 +139,7 @@ const loaders = {
   "cz-zidlochovice": () => import("../../data/geography/relations/cz-zidlochovice.json", { assert: { type: "json" } }),
   "cz-zlin": () => import("../../data/geography/relations/cz-zlin.json", { assert: { type: "json" } }),
   "cz-znojmo": () => import("../../data/geography/relations/cz-znojmo.json", { assert: { type: "json" } }),
+  "it-cerveteri": () => import("../../data/geography/relations/it-cerveteri.json", { assert: { type: "json" } }),
   "it-prato": () => import("../../data/geography/relations/it-prato.json", { assert: { type: "json" } }),
   "it-rome": () => import("../../data/geography/relations/it-rome.json", { assert: { type: "json" } }),
   "it-tivoli": () => import("../../data/geography/relations/it-tivoli.json", { assert: { type: "json" } }),
