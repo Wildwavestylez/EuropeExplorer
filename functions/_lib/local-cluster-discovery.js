@@ -39,6 +39,7 @@ const LANDMARK_PHOTOS={
  "it-colosseum":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Exterior_of_the_Colosseum_%282%29.jpg/1280px-Exterior_of_the_Colosseum_%282%29.jpg",alt:"Colosseum in Rome"},
  "it-roman-forum":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Roman_Forum_east_end_panorama.jpg/1280px-Roman_Forum_east_end_panorama.jpg",alt:"Roman Forum in Rome"},
  "it-piazza-navona":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Piazza_Navona_Panorama.jpg/1280px-Piazza_Navona_Panorama.jpg",alt:"Piazza Navona in Rome"},
+ "it-vatican-museums":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Vatican_Museums_-_Entrance.jpg/1280px-Vatican_Museums_-_Entrance.jpg",alt:"Entrance of the Vatican Museums"},
 };
 const LANDMARK_COPY={
 cs:{hubTitle:"Objevujte římské památky",hubIntro:"Samostatní průvodci po významných památkách Říma.",memberTitle:"Další blízké římské památky",memberIntro:"Pokračujte k dalším památkám v okolí nebo se vraťte na hlavní průvodce Římem.",parent:"Zpět na průvodce městem",label:"Památka"},
