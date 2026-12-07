@@ -35,6 +35,7 @@ test("Rome SSR hub receives its localized local-cluster navigation from shared m
   const html=await response.text();
   assert.match(html,/id="destination-discovery"/,lang+" global discovery remains");
   assert.match(html,/id="destination-local-cluster"/,lang+" local cluster is injected");
+  assert.ok(html.indexOf('id="destination-local-cluster"') < html.indexOf('id="destination-discovery"'),lang+" local navigation precedes global Nearest 8");
   for(const member of local)assert.ok(html.includes('href="/'+lang+member.route+'"'),lang+" hub links to "+member.id);
  }
 });
