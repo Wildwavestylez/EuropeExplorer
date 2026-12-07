@@ -33,10 +33,10 @@ export function localClusterDiscoveryHtml(lang,id){
 }
 
 const LANDMARK_PHOTOS={
- "it-rome":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Rome_Colosseum_exterior_panorama.jpg/640px-Rome_Colosseum_exterior_panorama.jpg",alt:"Rome skyline"},
- "it-trevi-fountain":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Fontana_di_Trevi_-_panoramio_-_Vlad_Lesnov.jpg/640px-Fontana_di_Trevi_-_panoramio_-_Vlad_Lesnov.jpg",alt:"Trevi Fountain"},
- "it-pantheon":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Ext%C3%A9rieur_du_Panth%C3%A9on_%C3%A0_Rome.jpg/640px-Ext%C3%A9rieur_du_Panth%C3%A9on_%C3%A0_Rome.jpg",alt:"Pantheon in Rome"},
- "it-colosseum":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Exterior_of_the_Colosseum_%282%29.jpg/640px-Exterior_of_the_Colosseum_%282%29.jpg",alt:"Colosseum in Rome"}
+ "it-rome":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Rome_Colosseum_exterior_panorama.jpg/1280px-Rome_Colosseum_exterior_panorama.jpg",alt:"Rome skyline"},
+ "it-trevi-fountain":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Fontana_di_Trevi_-_panoramio_-_Vlad_Lesnov.jpg/1280px-Fontana_di_Trevi_-_panoramio_-_Vlad_Lesnov.jpg",alt:"Trevi Fountain"},
+ "it-pantheon":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Ext%C3%A9rieur_du_Panth%C3%A9on_%C3%A0_Rome.jpg/1280px-Ext%C3%A9rieur_du_Panth%C3%A9on_%C3%A0_Rome.jpg",alt:"Pantheon in Rome"},
+ "it-colosseum":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Exterior_of_the_Colosseum_%282%29.jpg/1280px-Exterior_of_the_Colosseum_%282%29.jpg",alt:"Colosseum in Rome"}
 };
 const LANDMARK_COPY={
 cs:{hubTitle:"Objevujte římské památky",hubIntro:"Samostatní průvodci po významných památkách Říma.",memberTitle:"Další blízké římské památky",memberIntro:"Pokračujte k dalším památkám v okolí nebo se vraťte na hlavní průvodce Římem.",parent:"Zpět na průvodce městem",label:"Památka"},
