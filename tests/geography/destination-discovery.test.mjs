@@ -9,11 +9,14 @@ import {onRequest} from "../../functions/[lang]/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 const locales=["cs","de","en","es","fr","it","nl"];
 const romeRoute=await import("../../functions/[lang]/places/italy/rome.js");
+const colosseumRoute=await import("../../functions/[lang]/places/italy/rome/colosseum.js");
 const tivoliRoute=await import("../../functions/[lang]/places/italy/tivoli.js");
 const cerveteriRoute=await import("../../functions/[lang]/places/italy/cerveteri.js");
 const eligible=d=>d.record_status==="active"&&["source_implemented","published"].includes(d.publication_status);
 const global=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope!=="local_cluster");
 const local=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope==="local_cluster");
+const localAreas=local.filter(d=>(d.local_discovery_mode||"all_members")==="all_members");
+const localLandmarks=local.filter(d=>d.local_discovery_mode==="nearest_eight");
 test("global nearest-eight fixture contains only global destinations",()=>{
  assert.equal(relations.generation_mode,"global_nearest_eight");assert.equal(relations.destination_count,global.length);
  assert.deepEqual(Object.keys(relations.relations).sort(),global.map(d=>d.id).sort());
@@ -21,7 +24,7 @@ test("global nearest-eight fixture contains only global destinations",()=>{
  for(const d of local)assert.equal(relations.relations[d.id],undefined,d.id+" has no global relation shard");
 });
 test("global and local renderers stay separate and local links remain inside one cluster",async()=>{
- for(const lang of locales){for(const d of global)assert.match(await destinationDiscoveryHtml(lang,d.id),/id="destination-discovery"/);assert.equal(await destinationDiscoveryHtml(lang,"it-rome-ancient"),"");assert.match(localClusterDiscoveryHtml(lang,"it-rome"),/id="destination-local-cluster"/);for(const d of local){const html=localClusterDiscoveryHtml(lang,d.id);assert.match(html,/id="destination-local-cluster"/,d.id+" "+lang);assert.ok(html.includes("/"+lang+"/places/italy/rome"));for(const sibling of local.filter(x=>x.id!==d.id))assert.ok(html.includes(sibling.route));assert.ok(!html.includes("distance"));}assert.equal(localClusterDiscoveryHtml(lang,"cz-vimperk"),"");}
+ for(const lang of locales){for(const d of global)assert.match(await destinationDiscoveryHtml(lang,d.id),/id="destination-discovery"/);assert.equal(await destinationDiscoveryHtml(lang,"it-rome-ancient"),"");assert.match(localClusterDiscoveryHtml(lang,"it-rome"),/id="destination-local-cluster"/);for(const d of localAreas){const html=localClusterDiscoveryHtml(lang,d.id);assert.match(html,/id="destination-local-cluster"/,d.id+" "+lang);assert.ok(html.includes("/"+lang+"/places/italy/rome"));for(const sibling of localAreas.filter(x=>x.id!==d.id))assert.ok(html.includes(sibling.route));assert.ok(!html.includes("distance"));}for(const d of localLandmarks)assert.equal(localClusterDiscoveryHtml(lang,d.id),"");assert.equal(localClusterDiscoveryHtml(lang,"cz-vimperk"),"");}
 });
 test("middleware independently injects global and local navigation for the Rome hub",async()=>{const d=registry.destinations.find(x=>x.id==="it-rome");const request=new Request("https://europe-explorer.org/en"+d.route);const response=await onRequest({request,next:async()=>new Response("<html><main><h1>Rome</h1></main></html>",{headers:{"content-type":"text/html"}})});const html=await response.text();assert.match(html,/id="destination-discovery"/);assert.match(html,/id="destination-local-cluster"/);});
 test("middleware inserts local city navigation before an already-rendered global Nearest 8 section",async()=>{
@@ -32,7 +35,7 @@ test("middleware inserts local city navigation before an already-rendered global
  assert.ok(html.indexOf('id="destination-local-cluster"')<html.indexOf('id="destination-discovery"'));
 });
 
-test("middleware injects only local navigation into Rome cluster members",async()=>{for(const d of local){const request=new Request("https://europe-explorer.org/en"+d.route);const response=await onRequest({request,next:async()=>new Response("<html><main><h1>Area</h1></main></html>",{headers:{"content-type":"text/html"}})});const html=await response.text();assert.match(html,/id="destination-local-cluster"/,d.id);assert.doesNotMatch(html,/id="destination-discovery"/,d.id);}});
+test("middleware keeps area pages and landmark pages in their separate local navigation modes",async()=>{for(const d of localAreas){const request=new Request("https://europe-explorer.org/en"+d.route);const response=await onRequest({request,next:async()=>new Response("<html><main><h1>Area</h1></main></html>",{headers:{"content-type":"text/html"}})});const html=await response.text();assert.match(html,/id="destination-local-cluster"/,d.id);assert.doesNotMatch(html,/id="destination-discovery"/,d.id);}for(const d of localLandmarks){const request=new Request("https://europe-explorer.org/en"+d.route);const response=await onRequest({request,next:async()=>new Response("<html><main><h1>Landmark</h1></main></html>",{headers:{"content-type":"text/html"}})});const html=await response.text();assert.match(html,/id="destination-local-landmarks"/,d.id);assert.doesNotMatch(html,/id="destination-local-cluster"/,d.id);assert.doesNotMatch(html,/id="destination-discovery"/,d.id);}});
 test("middleware preserves West Bohemia regional discovery",async()=>{const d=registry.destinations.find(x=>x.id==="cz-plzen");const request=new Request("https://europe-explorer.org/cs"+d.route);const response=await onRequest({request,next:async()=>new Response('<html><main><section id="west-bohemia-related"></section></main></html>',{headers:{"content-type":"text/html"}})});const html=await response.text();assert.equal((html.match(/destination-discovery/g)||[]).length,0);assert.match(html,/west-bohemia-related/);});
 test("middleware leaves unregistered routes unchanged",async()=>{const request=new Request("https://europe-explorer.org/cs/places/czechia/not-registered");const response=await onRequest({request,next:async()=>new Response("<html><main>Original</main></html>",{headers:{"content-type":"text/html"}})});assert.equal(await response.text(),"<html><main>Original</main></html>");});
 
@@ -131,4 +134,32 @@ test("Rome city and local-area navigation names are localized in every supported
       assert.ok(html.includes("<strong>" + area.localized_names[lang] + "</strong>"), area.id + " renders its localized name for " + lang);
     }
   }
+});
+
+
+test("Colosseum has seven valid localized SSR pages and joins only the Rome landmark cluster",async()=>{
+ const destination=registry.destinations.find(d=>d.id==="it-colosseum");
+ assert.ok(destination);
+ assert.equal(destination.parent_id,"it-rome");
+ assert.equal(destination.discovery_scope,"local_cluster");
+ assert.equal(destination.local_discovery_mode,"nearest_eight");
+ assert.equal(destination.local_discovery_group,"landmarks");
+ for(const lang of locales){
+  const source=await colosseumRoute.onRequestGet({params:{lang}});
+  assert.equal(source.status,200,lang);
+  const sourceHtml=await source.text();
+  const failures=inspectDestinationHtml(sourceHtml,{locale:lang,slug:destination.route,name:"Colosseum",lat:"41.8902",lon:"12.4922",entityType:"TouristAttraction"});
+  assert.deepEqual(failures,[],lang+" Colosseum page contract: "+failures.join(", "));
+  const response=await onRequest({request:new Request("https://europe-explorer.org/"+lang+destination.route),next:async()=>new Response(sourceHtml,{headers:{"content-type":"text/html; charset=utf-8"}})});
+  const html=await response.text();
+  assert.match(html,/id="destination-local-landmarks"/,lang+" local landmark navigation");
+  assert.ok(html.includes('href="/'+lang+'/places/italy/rome"'),lang+" separate parent-city link");
+  assert.doesNotMatch(html,/id="destination-discovery"/,lang+" no global city graph on landmark page");
+  assert.ok(html.includes("Nearby landmarks")||html.includes("Autres monuments")||html.includes("Altri monumenti")||html.includes("Weitere Sehenswürdigkeiten")||html.includes("Otros monumentos")||html.includes("Andere bezienswaardigheden")||html.includes("Další blízké římské památky"),lang+" localized landmark section");
+ }
+ const rome=await romeRoute.onRequestGet({params:{lang:"en"}});
+ const hubResponse=await onRequest({request:new Request("https://europe-explorer.org/en/places/italy/rome"),next:async()=>new Response(await rome.text(),{headers:{"content-type":"text/html; charset=utf-8"}})});
+ const hubHtml=await hubResponse.text();
+ assert.ok(hubHtml.includes(destination.route),"Rome hub links to the Colosseum");
+ assert.ok(hubHtml.indexOf('id="destination-local-landmarks"')<hubHtml.indexOf('id="destination-discovery"'),"landmark index precedes unchanged global Nearest 8");
 });
