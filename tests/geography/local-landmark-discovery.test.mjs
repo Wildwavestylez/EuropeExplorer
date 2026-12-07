@@ -62,8 +62,8 @@ test("equal-distance candidates use stable destination ID as tie-break",()=>{
 test("local nearest-eight links are independently directed and need not be reciprocal",()=>{
  const points=Array.from({length:10},(_,i)=>place("point-"+i,41.9+i*.001,12.5));
  const output=buildLocalLandmarkRelations(registry(points));
- assert.ok(!output.relations["point-9"].en.some(x=>x.id==="point-0"));
- assert.ok(output.relations["point-0"].en.some(x=>x.id==="point-1"));
+ assert.ok(output.relations["point-0"].en.some(x=>x.id==="point-8"));
+ assert.ok(!output.relations["point-8"].en.some(x=>x.id==="point-0"));
 });
 
 test("fewer than eight eligible landmarks returns all available peers",()=>{
