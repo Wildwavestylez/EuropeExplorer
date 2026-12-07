@@ -213,6 +213,7 @@ export function selectTestPlan(changedFiles) {
 
     if (file === 'functions/[lang]/places/italy/rome.js' || file.startsWith('functions/[lang]/places/italy/rome/')) {
       if (file === 'functions/[lang]/places/italy/rome/pantheon.js') add('pantheon.test.mjs')
+      if (file === 'functions/[lang]/places/italy/rome/trevi-fountain.js') add('trevi-fountain.test.mjs')
       add('destination-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
       runBuild = true
