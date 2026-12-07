@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-anzio",
+      "name": "Anzio",
+      "route": "/places/italy/anzio",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.447333,
+        "lon": 12.6286
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Anzio",
+        "de": "Anzio",
+        "en": "Anzio",
+        "es": "Anzio",
+        "fr": "Anzio",
+        "it": "Anzio",
+        "nl": "Anzio"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-castel-gandolfo",
       "name": "Castel Gandolfo",
       "route": "/places/italy/castel-gandolfo",
