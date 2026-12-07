@@ -7411,6 +7411,55 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "it-pantheon",
+      "name": "Pantheon",
+      "country_code": "IT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/pantheon",
+      "source_file": "functions/[lang]/places/italy/rome/pantheon.js",
+      "coordinates": {
+        "lat": 41.898996,
+        "lon": 12.476993
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pantheon",
+        "de": "Pantheon",
+        "en": "Pantheon",
+        "es": "Panteón de Roma",
+        "fr": "Panthéon de Rome",
+        "it": "Pantheon",
+        "nl": "Pantheon in Rome"
+      },
+      "aliases": [
+        "Pantheon",
+        "Pantheon of Rome",
+        "Pantheon Roma",
+        "Panteón de Roma",
+        "Panthéon de Rome",
+        "Pantheon in Rome"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro římský Pantheon. Reprezentativní souřadnice 41.898996, 12.476993 označují samotnou památku na Piazza della Rotonda. Původní chrám nechal vybudovat Marcus Vipsanius Agrippa v letech 27–25 př. n. l.; dochovaná stavba byla rekonstruována za Hadriána přibližně v letech 118–125 n. l. Kupole má průměr 43,3 m a její oculus měří téměř 9 m. Roku 609 byl objekt vysvěcen jako bazilika Santa Maria ad Martyres. Stránka patří do lokální římské památkové skupiny, nikoli do globální evropské sítě měst. Obsah a SEO jsou lokalizovány do cs, de, en, es, fr, it a nl.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ]
 }
