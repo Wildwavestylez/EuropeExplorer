@@ -1,5 +1,5 @@
 {
-  "registry_version": 159,
+  "registry_version": 160,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-07",
   "supported_languages": [
@@ -6982,6 +6982,44 @@
       },
       "aliases": [],
       "editorial_notes": "Independent global city destination for Bracciano; focus on the medieval hill town, the Renaissance Orsini-Odescalchi Castle and the volcanic Lake Bracciano. Keep its city identity distinct from the separate regional nature park."
+    },
+    {
+      "id": "it-civitavecchia",
+      "name": "Civitavecchia",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/civitavecchia",
+      "source_file": "functions/[lang]/places/italy/civitavecchia.js",
+      "coordinates": {
+        "lat": 42.0934,
+        "lon": 11.7921
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Civitavecchia",
+        "de": "Civitavecchia",
+        "en": "Civitavecchia",
+        "es": "Civitavecchia",
+        "fr": "Civitavecchia",
+        "it": "Civitavecchia",
+        "nl": "Civitavecchia"
+      },
+      "aliases": [],
+      "editorial_notes": "Independent global city destination for Civitavecchia; focus on Trajan's ancient harbour, Forte Michelangelo and the medieval historic centre. Distinguish the city from its modern cruise and ferry terminal role."
     }
   ]
 }
