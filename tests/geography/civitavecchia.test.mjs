@@ -6,7 +6,7 @@ import { inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const slug = '/places/italy/civitavecchia'
-const mapCenter = { lat: '42.0934', lon: '11.79210', zoom: '16' }
+const mapCenter = { lat: '42.09340', lon: '11.79210', zoom: '16' }
 
 function decodeHtml(value) {
   return value.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
@@ -26,7 +26,7 @@ test('Civitavecchia is registered as an active global seven-language city destin
   assert.equal(item.source_file, 'functions/[lang]/places/italy/civitavecchia.js')
   assert.deepEqual(item.supported_languages, locales)
   assert.deepEqual(item.localized_names, Object.fromEntries(locales.map(lang => [lang, 'Civitavecchia'])))
-  assert.deepEqual(item.coordinates, { lat: 42.0934, lon: 12.176 })
+  assert.deepEqual(item.coordinates, { lat: 42.0934, lon: 11.7921 })
 })
 
 test('Civitavecchia renders complete localized stories, licensed castle photography and map framing', async () => {
@@ -35,8 +35,8 @@ test('Civitavecchia renders complete localized stories, licensed castle photogra
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale)
     const html = await response.text()
-    assert.deepEqual(inspectDestinationHtml(html, { locale, slug, name: 'Civitavecchia', lat: '42.0934', lon: '11.79210', mapLat: '42.0934', mapLon: '11.79210' }), [], locale + ' shared page contract')
-    assert.ok(html.includes('Castello_di_Civitavecchia.jpg'), locale + ' castle photograph')
+    assert.deepEqual(inspectDestinationHtml(html, { locale, slug, name: 'Civitavecchia', lat: '42.09340', lon: '11.79210', mapLat: '42.09340', mapLon: '11.79210' }), [], locale + ' shared page contract')
+    assert.ok(html.includes('IT-civityvecchia-hafen-forte-michelangelo.jpg'), locale + ' castle photograph')
     assert.ok(html.includes('Balou46'), locale + ' photographer credit')
     assert.ok(html.includes('CC BY-SA 4.0'), locale + ' photo licence')
     assert.ok(html.includes('href="/' + locale + '/places/italy"'), locale + ' localized Italy breadcrumb')
