@@ -1,5 +1,5 @@
 {
-  "registry_version": 160,
+  "registry_version": 161,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-07",
   "supported_languages": [
@@ -7020,6 +7020,46 @@
       },
       "aliases": [],
       "editorial_notes": "Independent global city destination for Civitavecchia; focus on Trajan's ancient harbour (founded AD 106), Forte Michelangelo and the medieval historic centre. The representative coordinates point to Piazza Leandra; distinguish the city from its modern cruise and ferry terminal role."
+    },
+    {
+      "id": "it-santa-marinella",
+      "name": "Santa Marinella",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "discovery_scope": "global",
+      "route": "/places/italy/santa-marinella",
+      "source_file": "functions/[lang]/places/italy/santa-marinella.js",
+      "coordinates": {
+        "lat": 42.03474,
+        "lon": 11.87017
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Santa Marinella",
+        "de": "Santa Marinella",
+        "en": "Santa Marinella",
+        "es": "Santa Marinella",
+        "fr": "Santa Marinella",
+        "it": "Santa Marinella",
+        "nl": "Santa Marinella"
+      },
+      "aliases": [],
+      "editorial_notes": "Independent global city destination for Santa Marinella; focus on Castello Odescalchi, the medieval coastal defence tower, the 1887 transformation into an elegant seaside resort, and the wider municipal Etruscan and Roman heritage at Pyrgi (Santa Severa) and Castrum Novum. Representative coordinates identify the historic centre and castle above the harbour.",
+      "created_from": "city_landing_page_research"
     }
   ]
 }
