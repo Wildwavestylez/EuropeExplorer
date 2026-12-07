@@ -150,7 +150,7 @@ test("Colosseum has seven valid localized SSR pages and joins only the Rome land
   const sourceHtml=await source.text();
   const failures=inspectDestinationHtml(sourceHtml,{locale:lang,slug:destination.route,name:"Colosseum",lat:"41.8902",lon:"12.4922",entityType:"TouristAttraction"});
   assert.deepEqual(failures,[],lang+" Colosseum page contract: "+failures.join(", "));
-  const storyMatch=sourceHtml.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/);
+  const storyMatch=sourceHtml.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/);
   assert.ok(storyMatch,lang+" editorial story exists");
   assert.ok(storyMatch[1].length>=700&&storyMatch[1].length<=800,lang+" editorial story length is "+storyMatch[1].length);
   const response=await onRequest({request:new Request("https://europe-explorer.org/"+lang+destination.route),next:async()=>new Response(sourceHtml,{headers:{"content-type":"text/html; charset=utf-8"}})});
