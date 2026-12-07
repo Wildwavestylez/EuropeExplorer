@@ -78,7 +78,6 @@ jobs:
             execFileSync('npm', ['run', 'geography:spatial:build'], {stdio: 'inherit'})
             execFileSync('npm', ['run', 'geography:source-index:build'], {stdio: 'inherit'})
             execFileSync('npm', ['run', 'geography:generate'], {stdio: 'inherit'})
-            execFileSync('npm', ['run', 'geography:local:generate'], {stdio: 'inherit'})
             process.exit(0)
           }
 
