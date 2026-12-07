@@ -52,6 +52,20 @@ test("local nearest-eight is directed, locale-aware, deterministic and capped at
  assert.equal(output.relations["peer-00"].cs.length,8);
 });
 
+test("equal-distance candidates use stable destination ID as tie-break",()=>{
+ const output=buildLocalLandmarkRelations(registry([
+  place("source",41.9,12.5),place("tie-z",41.901,12.5),place("tie-a",41.899,12.5)
+ ]));
+ assert.deepEqual(output.relations.source.en.map(x=>x.id),["tie-a","tie-z"]);
+});
+
+test("local nearest-eight links are independently directed and need not be reciprocal",()=>{
+ const points=Array.from({length:10},(_,i)=>place("point-"+i,41.9+i*.001,12.5));
+ const output=buildLocalLandmarkRelations(registry(points));
+ assert.ok(!output.relations["point-9"].en.some(x=>x.id==="point-0"));
+ assert.ok(output.relations["point-0"].en.some(x=>x.id==="point-1"));
+});
+
 test("fewer than eight eligible landmarks returns all available peers",()=>{
  const output=buildLocalLandmarkRelations(registry([
   place("source",41.9,12.5),place("peer-a",41.901,12.5),place("peer-b",41.902,12.5)
