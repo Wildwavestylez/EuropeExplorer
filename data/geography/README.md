@@ -225,4 +225,4 @@ The first local cluster is Rome. `it-rome` remains global; `it-rome-ancient`, `i
 
 Spatial shards, source-impact indexes, global relation shards, and the generated loader are rebuilt from global-scope eligible records only. Incremental `--add` remains available for one new global destination only; local-cluster additions and any scope/parent reassignment require a full spatial-index, source-index, and nearest-eight rebuild. Ordinary destinations without `discovery_scope` need no change to their normal creation workflow.
 
-The current migration contains ${globals.length} eligible global destinations and five eligible Rome local-cluster members. Do not mark the feature production-verified until the migration commit passes CI/build and the deployed Rome hub/member pages have been checked. The interactive map and its deep-link contract are unchanged.
+The current migration contains 160 eligible global destinations and five eligible Rome local-cluster members. Do not mark the feature production-verified until the migration commit passes CI/build and the deployed Rome hub/member pages have been checked. The interactive map and its deep-link contract are unchanged.
