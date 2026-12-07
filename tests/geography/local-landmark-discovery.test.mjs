@@ -102,10 +102,12 @@ test("landmark renderer ignores stale cross-parent, cross-group, duplicate, self
  const same=place("same",41.901,12.5);
  const foreign=place("foreign",41.902,12.5,{parent_id:"other-city"});
  const otherGroup=place("other-group",41.903,12.5,{local_discovery_group:"museums"});
- const testRegistry=registry([source,same,foreign,otherGroup]);
- const html=await localLandmarkDiscoveryHtml("en","source",{registry:testRegistry,loadRelations:async()=>({en:[{id:"source"},{id:"same"},{id:"same"},{id:"foreign"},{id:"other-group"}]})});
+ const localeMissing=place("locale-missing",41.904,12.5,{supported_languages:["cs"]});
+ const testRegistry=registry([source,same,foreign,otherGroup,localeMissing]);
+ const html=await localLandmarkDiscoveryHtml("en","source",{registry:testRegistry,loadRelations:async()=>({en:[{id:"source"},{id:"same"},{id:"same"},{id:"foreign"},{id:"other-group"},{id:"locale-missing"}]})});
  assert.ok(html.includes(same.route));
  assert.ok(!html.includes(foreign.route));
  assert.ok(!html.includes(otherGroup.route));
+ assert.ok(!html.includes(localeMissing.route));
  assert.equal((html.match(new RegExp(same.route.replaceAll("/","\\/"),"g"))||[]).length,1);
 });
