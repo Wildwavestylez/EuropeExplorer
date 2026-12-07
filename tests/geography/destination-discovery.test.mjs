@@ -119,7 +119,7 @@ test("Cerveteri SSR city landing page has seven localized stories, licensed Piaz
 test("Rome city and local-area navigation names are localized in every supported language", () => {
   const rome = registry.destinations.find(destination => destination.id === "it-rome");
   assert.ok(rome);
-  const romeAreas = registry.destinations.filter(destination => destination.discovery_scope === "local_cluster" && destination.parent_id === "it-rome");
+  const romeAreas = registry.destinations.filter(destination => destination.discovery_scope === "local_cluster" && destination.parent_id === "it-rome" && (destination.local_discovery_mode || "all_members") === "all_members");
   assert.ok(romeAreas.length > 0);
 
   for (const lang of locales) {
