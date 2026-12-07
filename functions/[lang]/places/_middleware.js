@@ -10,9 +10,11 @@ export async function onRequest(context){
  if(!destination||!destination.supported_languages.includes(lang))return response;
  let html=await response.text();if(!html.includes("</main>"))return htmlResponse(html,response);
  const hasGlobal=html.includes('id="destination-discovery"')||html.includes('id="west-bohemia-related"');
- const hasLocal=html.includes('id="destination-local-cluster"')||html.includes('id="destination-local-landmarks"')||html.includes('aria-label="Rome areas"')||html.includes('class="area-list"');
+ const hasLocalCluster=html.includes('id="destination-local-cluster"')||html.includes('aria-label="Rome areas"')||html.includes('class="area-list"');
+ const hasLocalLandmarks=html.includes('id="destination-local-landmarks"');
  const sections=[];
- if(!hasLocal){const landmarkSection=await localLandmarkDiscoveryHtml(lang,destination.id);if(landmarkSection)sections.push(landmarkSection);const areaSection=localClusterDiscoveryHtml(lang,destination.id);if(areaSection)sections.push(areaSection);}
+ if(!hasLocalLandmarks){const landmarkSection=await localLandmarkDiscoveryHtml(lang,destination.id);if(landmarkSection)sections.push(landmarkSection);}
+ if(!hasLocalCluster){const areaSection=localClusterDiscoveryHtml(lang,destination.id);if(areaSection)sections.push(areaSection);}
  if(!hasGlobal){const section=await destinationDiscoveryHtml(lang,destination.id);if(section)sections.push(section);}
  if(!sections.length)return htmlResponse(html,response);
  html=html.replace("</main>",sections.join("")+"</main>");return htmlResponse(html,response);
