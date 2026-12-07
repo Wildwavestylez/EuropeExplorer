@@ -186,3 +186,15 @@ test("local-cluster renderer and Rome hub use targeted navigation tests", () => 
   assert.equal(rome.runFullGeography, false)
   assert.equal(rome.runBuild, true)
 })
+
+test('local landmark generation changes select isolated local checks without rebuilding global spatial indexes', () => {
+  const generator = selectTestPlan(['scripts/geography/generate-local-relations.mjs'])
+  assert.equal(generator.runLocal, true)
+  assert.equal(generator.runSpatial, false)
+  assert.equal(generator.runBuild, true)
+  assert.ok(generator.tests.includes('local-landmark-discovery.test.mjs'))
+
+  const registry = selectTestPlan(['data/geography/registry.json'])
+  assert.equal(registry.runLocal, true)
+  assert.equal(registry.runSpatial, true)
+})
