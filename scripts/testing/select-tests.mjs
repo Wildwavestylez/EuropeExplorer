@@ -160,6 +160,7 @@ export function selectTestPlan(changedFiles) {
       add('generator.test.mjs')
       add('destination-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
+      add('piazza-navona.test.mjs')
       runSpatial = true
       runLocal = true
       runBuild = true
