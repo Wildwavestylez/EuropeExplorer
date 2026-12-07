@@ -242,3 +242,12 @@ test("Roman Forum route selects its focused localized landing-page test", () => 
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, false)
 })
+
+test("Roman Forum local relation shard selects its focused page test", () => {
+  const plan = selectTestPlan(['data/geography/local-relations/it-roman-forum.json'])
+  assert.ok(plan.tests.includes('roman-forum.test.mjs'))
+  assert.ok(plan.tests.includes('local-landmark-discovery.test.mjs'))
+  assert.equal(plan.runLocal, true)
+  assert.equal(plan.runSpatial, false)
+  assert.equal(plan.runBuild, true)
+})
