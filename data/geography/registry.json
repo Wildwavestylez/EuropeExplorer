@@ -1,5 +1,5 @@
 {
-  "registry_version": 172,
+  "registry_version": 173,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-07",
   "supported_languages": [
@@ -6213,6 +6213,53 @@
         "Pantheon in Rome"
       ],
       "editorial_notes": "Samostatná památková landing page pro římský Pantheon. Reprezentativní souřadnice 41.898996, 12.476993 označují samotnou památku na Piazza della Rotonda. Původní chrám nechal vybudovat Marcus Vipsanius Agrippa v letech 27–25 př. n. l.; dochovaná stavba byla rekonstruována za Hadriána přibližně v letech 118–125 n. l. Kupole má průměr 43,3 m a její oculus měří téměř 9 m. Roku 609 byl objekt vysvěcen jako bazilika Santa Maria ad Martyres. Stránka patří do lokální římské památkové skupiny, nikoli do globální evropské sítě měst. Obsah a SEO jsou lokalizovány do cs, de, en, es, fr, it a nl.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "it-piazza-navona",
+      "name": "Piazza Navona",
+      "country_code": "IT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/piazza-navona",
+      "source_file": "functions/[lang]/places/italy/rome/piazza-navona.js",
+      "coordinates": {
+        "lat": 41.899004,
+        "lon": 12.473061
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Piazza Navona",
+        "de": "Piazza Navona",
+        "en": "Piazza Navona",
+        "es": "Piazza Navona",
+        "fr": "Piazza Navona",
+        "it": "Piazza Navona",
+        "nl": "Piazza Navona"
+      },
+      "aliases": [
+        "Piazza Navona",
+        "Navona Square",
+        "Piazza Navona Roma",
+        "Piazza Navona Rome"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro Piazza Navona. Souřadnice 41.899004, 12.473061 podle Turismo Roma. Náměstí kopíruje půdorys Domitianova stadionu, otevřeného roku 86 n. l.; zbytky leží přibližně 5–6 m pod dnešní úrovní. Barokní podobu získalo za Inocence X.; centrální Fontána čtyř řek od Berniniho představuje Nil, Gangu, Dunaj a Río de la Plata. Kostel Sant’Agnese in Agone je spojen s architektonickým dílem Borrominiho. Samostatná lokální landmark skupina Říma, nikoli globální síť měst. Obsah a SEO lokalizovány do cs, de, en, es, fr, it a nl.",
       "created_from": "landmark_landing_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
