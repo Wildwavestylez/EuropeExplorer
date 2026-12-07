@@ -104,5 +104,5 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
  const output=buildLocalLandmarkRelations(registry);
  writeLocalRelationShards(output);
  writeLocalRelationLoader(output);
- console.log("Generated isolated local landmark nearest-eight shards: "+output.destination_count+" pages; global relations and spatial/source indexes were not read or modified.");
+ console.log("Generated isolated local landmark nearest-eight shards: "+output.destination_count+" pages; sources: "+Object.keys(output.relations).sort().join(", ")+"; global relations and spatial/source indexes were not read or modified.");
 }
