@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {getLocalLandmarkRelations} from "../../functions/_lib/local-relations-loader.js";
 import {onRequest} from "../../functions/[lang]/places/_middleware.js";
+import {localLandmarkDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 
 const locales=["cs","de","en","es","fr","it","nl"];
@@ -63,4 +64,6 @@ test("Sistine Chapel middleware renders local landmark navigation and a separate
  for(const slug of ["vatican-museums","st-peters-basilica","piazza-navona","pantheon","trevi-fountain","roman-forum","colosseum"])assert.ok(rendered.includes("/en/places/italy/rome/"+slug),slug+" local landmark link");
  assert.ok(rendered.includes('href="/en/places/italy/rome"'),"separate parent Rome link");
  assert.doesNotMatch(rendered,/id="destination-discovery"/,"no global city graph on a landmark page");
+ const vaticanCards=await localLandmarkDiscoveryHtml("en","it-vatican-museums");
+ assert.match(vaticanCards,/destination-local-card-media[^>]*><img src="https:\/\/thumb\.wikimedia\.org\/wikipedia\/commons\/thumb\/c\/c4\/Vatican_Sistine_Chapel_2020_ceiling\.jpg/,"Sistine Chapel appears with its verified thumbnail in nearby landmark cards");
 });
