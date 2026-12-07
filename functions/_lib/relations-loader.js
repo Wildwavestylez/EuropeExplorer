@@ -140,6 +140,7 @@ const loaders = {
   "cz-zlin": () => import("../../data/geography/relations/cz-zlin.json", { assert: { type: "json" } }),
   "cz-znojmo": () => import("../../data/geography/relations/cz-znojmo.json", { assert: { type: "json" } }),
   "it-bracciano": () => import("../../data/geography/relations/it-bracciano.json", { assert: { type: "json" } }),
+  "it-castel-gandolfo": () => import("../../data/geography/relations/it-castel-gandolfo.json", { assert: { type: "json" } }),
   "it-cerveteri": () => import("../../data/geography/relations/it-cerveteri.json", { assert: { type: "json" } }),
   "it-civitavecchia": () => import("../../data/geography/relations/it-civitavecchia.json", { assert: { type: "json" } }),
   "it-fiumicino": () => import("../../data/geography/relations/it-fiumicino.json", { assert: { type: "json" } }),

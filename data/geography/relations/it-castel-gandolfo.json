@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-castel-gandolfo",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-fiumicino",
+        "name": "Fiumicino",
+        "route": "/places/italy/fiumicino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-ladispoli",
+        "name": "Ladispoli",
+        "route": "/places/italy/ladispoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-cerveteri",
+        "name": "Cerveteri",
+        "route": "/places/italy/cerveteri",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "it-bracciano",
+        "name": "Bracciano",
+        "route": "/places/italy/bracciano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-santa-marinella",
+        "name": "Santa Marinella",
+        "route": "/places/italy/santa-marinella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-civitavecchia",
+        "name": "Civitavecchia",
+        "route": "/places/italy/civitavecchia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "de": [
+      {
+        "id": "it-rome",
+        "name": "Rom",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-fiumicino",
+        "name": "Fiumicino",
+        "route": "/places/italy/fiumicino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-ladispoli",
+        "name": "Ladispoli",
+        "route": "/places/italy/ladispoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-cerveteri",
+        "name": "Cerveteri",
+        "route": "/places/italy/cerveteri",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "it-bracciano",
+        "name": "Bracciano",
+        "route": "/places/italy/bracciano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-santa-marinella",
+        "name": "Santa Marinella",
+        "route": "/places/italy/santa-marinella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-civitavecchia",
+        "name": "Civitavecchia",
+        "route": "/places/italy/civitavecchia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "en": [
+      {
+        "id": "it-rome",
+        "name": "Rome",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-fiumicino",
+        "name": "Fiumicino",
+        "route": "/places/italy/fiumicino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-ladispoli",
+        "name": "Ladispoli",
+        "route": "/places/italy/ladispoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-cerveteri",
+        "name": "Cerveteri",
+        "route": "/places/italy/cerveteri",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "it-bracciano",
+        "name": "Bracciano",
+        "route": "/places/italy/bracciano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-santa-marinella",
+        "name": "Santa Marinella",
+        "route": "/places/italy/santa-marinella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-civitavecchia",
+        "name": "Civitavecchia",
+        "route": "/places/italy/civitavecchia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "es": [
+      {
+        "id": "it-rome",
+        "name": "Roma",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tívoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-fiumicino",
+        "name": "Fiumicino",
+        "route": "/places/italy/fiumicino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-ladispoli",
+        "name": "Ladispoli",
+        "route": "/places/italy/ladispoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-cerveteri",
+        "name": "Cerveteri",
+        "route": "/places/italy/cerveteri",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "it-bracciano",
+        "name": "Bracciano",
+        "route": "/places/italy/bracciano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-santa-marinella",
+        "name": "Santa Marinella",
+        "route": "/places/italy/santa-marinella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-civitavecchia",
+        "name": "Civitavecchia",
+        "route": "/places/italy/civitavecchia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-rome",
+        "name": "Rome",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-fiumicino",
+        "name": "Fiumicino",
+        "route": "/places/italy/fiumicino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-ladispoli",
+        "name": "Ladispoli",
+        "route": "/places/italy/ladispoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-cerveteri",
+        "name": "Cerveteri",
+        "route": "/places/italy/cerveteri",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "it-bracciano",
+        "name": "Bracciano",
+        "route": "/places/italy/bracciano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-santa-marinella",
+        "name": "Santa Marinella",
+        "route": "/places/italy/santa-marinella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-civitavecchia",
+        "name": "Civitavecchia",
+        "route": "/places/italy/civitavecchia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "it": [
+      {
+        "id": "it-rome",
+        "name": "Roma",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-fiumicino",
+        "name": "Fiumicino",
+        "route": "/places/italy/fiumicino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-ladispoli",
+        "name": "Ladispoli",
+        "route": "/places/italy/ladispoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-cerveteri",
+        "name": "Cerveteri",
+        "route": "/places/italy/cerveteri",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "it-bracciano",
+        "name": "Bracciano",
+        "route": "/places/italy/bracciano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-santa-marinella",
+        "name": "Santa Marinella",
+        "route": "/places/italy/santa-marinella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-civitavecchia",
+        "name": "Civitavecchia",
+        "route": "/places/italy/civitavecchia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 81
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-rome",
+        "name": "Rome",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "it-fiumicino",
+        "name": "Fiumicino",
+        "route": "/places/italy/fiumicino",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "it-ladispoli",
+        "name": "Ladispoli",
+        "route": "/places/italy/ladispoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "it-cerveteri",
+        "name": "Cerveteri",
+        "route": "/places/italy/cerveteri",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 54
+      },
+      {
+        "id": "it-bracciano",
+        "name": "Bracciano",
+        "route": "/places/italy/bracciano",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "it-santa-marinella",
+        "name": "Santa Marinella",
+        "route": "/places/italy/santa-marinella",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 72
+      },
+      {
+        "id": "it-civitavecchia",
+        "name": "Civitavecchia",
+        "route": "/places/italy/civitavecchia",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 81
+      }
+    ]
+  }
+}

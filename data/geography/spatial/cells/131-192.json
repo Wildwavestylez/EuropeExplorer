@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-castel-gandolfo",
+      "name": "Castel Gandolfo",
+      "route": "/places/italy/castel-gandolfo",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.747147,
+        "lon": 12.650297
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Castel Gandolfo",
+        "de": "Castel Gandolfo",
+        "en": "Castel Gandolfo",
+        "es": "Castel Gandolfo",
+        "fr": "Castel Gandolfo",
+        "it": "Castel Gandolfo",
+        "nl": "Castel Gandolfo"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-cerveteri",
       "name": "Cerveteri",
       "route": "/places/italy/cerveteri",
