@@ -147,6 +147,7 @@ const loaders = {
   "it-fiumicino": () => import("../../data/geography/relations/it-fiumicino.json", { assert: { type: "json" } }),
   "it-frascati": () => import("../../data/geography/relations/it-frascati.json", { assert: { type: "json" } }),
   "it-ladispoli": () => import("../../data/geography/relations/it-ladispoli.json", { assert: { type: "json" } }),
+  "it-palestrina": () => import("../../data/geography/relations/it-palestrina.json", { assert: { type: "json" } }),
   "it-prato": () => import("../../data/geography/relations/it-prato.json", { assert: { type: "json" } }),
   "it-rome": () => import("../../data/geography/relations/it-rome.json", { assert: { type: "json" } }),
   "it-santa-marinella": () => import("../../data/geography/relations/it-santa-marinella.json", { assert: { type: "json" } }),
