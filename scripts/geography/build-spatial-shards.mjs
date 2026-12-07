@@ -12,7 +12,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..")
 const readJson = file => JSON.parse(fs.readFileSync(path.join(ROOT, file), "utf8"));
 const eligible = destination =>
   destination.record_status === "active"
-  && ["source_implemented", "published"].includes(destination.publication_status);
+  && ["source_implemented", "published"].includes(destination.publication_status)
+  && destination.discovery_scope !== "local_cluster";
 
 const stableJson = value => JSON.stringify(value, null, 2) + "\n";
 

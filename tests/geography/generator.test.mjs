@@ -48,3 +48,21 @@ test("retains a candidate first discovered by a radius bounding box until its ex
   });
   assert.deepEqual(out.relations.source.cs.map(x=>x.id),["edge"]);
 });
+
+test("explicit local clusters are excluded from the global graph and require a global parent",()=>{
+ const hub=destination("hub");
+ const member=destination("hub-area",{parent_id:"hub",discovery_scope:"local_cluster"});
+ const nearby=destination("nearby",{coordinates:{lat:50.01,lon:14}});
+ const scoped=registry([hub,member,nearby]);
+ assert.equal(validateRegistry(scoped),true);
+ const out=buildRelations(scoped,rules);
+ assert.deepEqual(Object.keys(out.relations).sort(),["hub","nearby"]);
+ assert.ok(out.relations.hub.cs.every(link=>link.id!=="hub-area"));
+ assert.equal(out.relations["hub-area"],undefined);
+ assert.throws(()=>validateRegistry(registry([destination("orphan",{discovery_scope:"local_cluster"})])),/requires parent_id/);
+ assert.throws(()=>validateRegistry(registry([
+  destination("local-parent",{parent_id:"local-child",discovery_scope:"local_cluster"}),
+  destination("local-child",{parent_id:"local-parent",discovery_scope:"local_cluster"})
+ ])),/global destination/);
+ assert.throws(()=>validateRegistry(registry([destination("invalid",{discovery_scope:"unknown"})])),/Invalid discovery_scope/);
+});

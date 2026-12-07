@@ -208,6 +208,14 @@
           },
           "created_from": {
             "type": "string"
+          },
+          "discovery_scope": {
+            "type": "string",
+            "enum": [
+              "global",
+              "local_cluster"
+            ],
+            "description": "Optional discovery graph scope. Missing means global."
           }
         }
       }

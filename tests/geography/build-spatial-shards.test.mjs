@@ -22,6 +22,7 @@ test("builder groups eligible destinations into deterministic spatial cells", ()
       destination("cz-b", 50.2, 16.3),
       destination("cz-a", 50.1, 16.2),
       destination("cz-far", 49.2, 14.2),
+      {...destination("cz-local", 41.9, 12.5), discovery_scope: "local_cluster"},
       {...destination("cz-paused", 50.3, 16.4), record_status: "paused"},
       {...destination("cz-draft", 50.4, 16.5), publication_status: "in_progress"}
     ]

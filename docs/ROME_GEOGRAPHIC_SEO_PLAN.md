@@ -1,6 +1,6 @@
 # Rome — geographic and SEO research plan
 
-**Status:** First implementation committed; live deployment and rendered map framing still require verification. A separate global/local discovery-scope architecture is specified in [Destination discovery scopes](./DESTINATION_DISCOVERY_SCOPES.md); implementation is pending.  
+**Status:** First implementation committed; live deployment and rendered map framing still require verification. A separate global/local discovery-scope architecture is specified in [Destination discovery scopes](./DESTINATION_DISCOVERY_SCOPES.md); implementation is implemented in source and generated artifacts on the feature branch; CI and production verification remain pending.  
 **Scope:** Public Rome hub plus five geographically coherent visitor areas.  
 **Locales:** cs, de, en, es, fr, it, nl.
 
