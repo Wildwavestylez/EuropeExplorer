@@ -248,6 +248,10 @@
               "properties": {
                 "discovery_scope": {
                   "const": "local_cluster"
+                },
+                "parent_id": {
+                  "type": "string",
+                  "minLength": 1
                 }
               },
               "required": [
