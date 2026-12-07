@@ -1,5 +1,5 @@
 {
-  "registry_version": 161,
+  "registry_version": 162,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-07",
   "supported_languages": [
@@ -49,6 +49,334 @@
     "retired"
   ],
   "destinations": [
+    {
+      "id": "at-belvedere",
+      "name": "Belvedere",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/belvedere",
+      "source_file": "functions/[lang]/places/austria/belvedere.js",
+      "coordinates": {
+        "lat": 48.1915,
+        "lon": 16.3808
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Belvedere",
+        "de": "Belvedere",
+        "en": "Belvedere",
+        "es": "Belvedere",
+        "fr": "Belvédère",
+        "it": "Belvedere",
+        "nl": "Belvedere"
+      },
+      "aliases": [
+        "Belvedere",
+        "Belvedere Palace",
+        "Upper Belvedere",
+        "Lower Belvedere",
+        "Schloss Belvedere",
+        "Palais du Belvédère",
+        "Palacio Belvedere",
+        "Palazzo del Belvedere"
+      ],
+      "editorial_notes": "Barokní palácový soubor prince Evžena Savojského ve Vídni, tvořený Horním a Dolním Belvederem a zahradami. Dolní palác vznikal od roku 1712, Horní od roku 1717 do 1723 podle návrhu Johanna Lukase von Hildebrandta; zahradu navrhl Dominique Girard. Veřejná obrazárna v Horním Belvederu byla otevřena roku 1777. V Mramorovém sále byl 15. května 1955 podepsán Rakouský státní traktát. Reprezentativní bod označuje Horní Belvedere; mapový výřez zahrnuje palácový areál a zahrady. Sedm jazykových verzí SSR je implementováno; stav publikace zůstává source_implemented do nezávislého ověření veřejné URL.",
+      "created_from": "landmark_landing_page"
+    },
+    {
+      "id": "at-graz",
+      "name": "Graz",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/graz",
+      "source_file": "functions/[lang]/places/austria/graz.js",
+      "coordinates": {
+        "lat": 47.0707,
+        "lon": 15.4395
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Graz",
+        "de": "Graz",
+        "en": "Graz",
+        "es": "Graz",
+        "fr": "Graz",
+        "it": "Graz",
+        "nl": "Graz"
+      },
+      "aliases": [
+        "Gradec",
+        "Grätz",
+        "Graetz",
+        "Graz, Styria",
+        "Graz, Steiermark"
+      ],
+      "editorial_notes": "Štýrské hlavní město poprvé písemně doložené roku 1128/29; název vychází ze slovanského Gradec („malý hrad“) a odkazuje na rané opevnění na Schlossbergu. Městská práva získalo roku 1230. V 15. století bylo rezidenčním městem císaře Fridricha III.; univerzita byla založena roku 1585 a Johannes Kepler zde působil v letech 1594–1599. Při demolici pevnosti roku 1809 obyvatelé vykoupili zachování Uhrturmu a zvonové věže. Historické centrum je na seznamu UNESCO od roku 1999; areál byl roku 2010 rozšířen o Schloss Eggenberg. Reprezentativní bod a mapový výřez míří na Hauptplatz a historické centrum; hlavní hero fotografie zachycuje Uhrturm na Schlossbergu."
+    },
+    {
+      "id": "at-hofburg",
+      "name": "Hofburg",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/hofburg",
+      "source_file": "functions/[lang]/places/austria/hofburg.js",
+      "coordinates": {
+        "lat": 48.2066,
+        "lon": 16.3665
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hofburg",
+        "de": "Hofburg",
+        "en": "Hofburg",
+        "es": "Palacio de Hofburg",
+        "fr": "Hofburg",
+        "it": "Hofburg",
+        "nl": "Hofburg"
+      },
+      "aliases": [
+        "Hofburg",
+        "Hofburg Wien",
+        "Vienna Hofburg",
+        "Imperial Palace Vienna",
+        "Palacio de Hofburg",
+        "Palais impérial de la Hofburg",
+        "Palazzo imperiale della Hofburg",
+        "Keizerlijke Hofburg",
+        "Die Hofburg"
+      ],
+      "editorial_notes": "Rozsáhlý palácový komplex s počátky ve 13. století, po staletí rezidence Habsburků a do roku 1918 politické centrum monarchie; dnes zde sídlí také rakouský spolkový prezident. Reprezentativní bod leží v areálu Hofburgu; mapový výřez míří na hlavní přístup u Michaelerplatz. Oficiální historický přehled uvádí 18 křídel, 19 nádvoří a přibližně 2 600 místností.",
+      "created_from": "landmark_landing_page"
+    },
+    {
+      "id": "at-salzburg",
+      "name": "Salzburg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/salzburg",
+      "source_file": "functions/[lang]/places/austria/salzburg.js",
+      "coordinates": {
+        "lat": 47.7984,
+        "lon": 13.0467
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Salcburk",
+        "de": "Salzburg",
+        "en": "Salzburg",
+        "es": "Salzburgo",
+        "fr": "Salzbourg",
+        "it": "Salisburgo",
+        "nl": "Salzburg"
+      },
+      "aliases": [
+        "Salzburg",
+        "Salzburgo",
+        "Salzbourg",
+        "Salisburgo",
+        "Salcburk",
+        "Juvavum"
+      ],
+      "editorial_notes": "Historické město na Salzachu, římské Iuvavum a sídlo knížecích arcibiskupů. Městský příběh propojuje založení kláštera sv. Petra kolem roku 696, vznik arcibiskupské provincie roku 798, pevnost Hohensalzburg (stavba od roku 1077), barokní centrum a Mozartovo rodiště v Getreidegasse. Historické centrum je na seznamu UNESCO od roku 1996. Reprezentativní bod je Residenzplatz; mapový výřez zahrnuje katedrálu, rezidenci, pevnostní kopec a okolní historické ulice.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "at-schoenbrunn",
+      "name": "Schönbrunn Palace",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schoenbrunn",
+      "source_file": "functions/[lang]/places/austria/schoenbrunn.js",
+      "coordinates": {
+        "lat": 48.18575,
+        "lon": 16.31275
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zámek Schönbrunn",
+        "de": "Schloss Schönbrunn",
+        "en": "Schönbrunn Palace",
+        "es": "Palacio de Schönbrunn",
+        "fr": "Château de Schönbrunn",
+        "it": "Palazzo di Schönbrunn",
+        "nl": "Paleis Schönbrunn"
+      },
+      "aliases": [
+        "Schönbrunn",
+        "Schloss Schönbrunn",
+        "Schönbrunn Palace",
+        "Palacio de Schönbrunn",
+        "Château de Schönbrunn",
+        "Palazzo di Schönbrunn",
+        "Paleis Schönbrunn"
+      ],
+      "editorial_notes": "Barokní letní rezidence Habsburků ve Vídni. Areál a zahrady tvoří jeden celek světového dědictví UNESCO (1996). Historický příběh zahrnuje středověký statek Katterburg, habsburské získání v 16. století, přestavbu po roce 1683 a zásadní podobu za Marie Terezie. Poloha mapy míří na hlavní průčelí paláce; parent_id at-vienna.",
+      "created_from": "landmark_landing_page"
+    },
+    {
+      "id": "at-stephansdom",
+      "name": "St. Stephen’s Cathedral",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stephansdom",
+      "source_file": "functions/[lang]/places/austria/stephansdom.js",
+      "coordinates": {
+        "lat": 48.208333,
+        "lon": 16.372778
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stephansdom",
+        "de": "Stephansdom",
+        "en": "St. Stephen’s Cathedral",
+        "es": "Catedral de San Esteban",
+        "fr": "Cathédrale Saint-Étienne",
+        "it": "Duomo di Santo Stefano",
+        "nl": "Stephansdom"
+      },
+      "aliases": [
+        "Stephansdom",
+        "Stephansdom Wien",
+        "Domkirche St. Stephan",
+        "St. Stephen's Cathedral",
+        "St Stephen's Cathedral",
+        "Vienna Cathedral",
+        "Catedral de San Esteban",
+        "Cathédrale Saint-Étienne de Vienne",
+        "Duomo di Santo Stefano"
+      ],
+      "editorial_notes": "Gotická katedrála v centru Vídně. První známé vysvěcení kostela se datuje do roku 1147; gotická přestavba začala položením základního kamene roku 1359 a jižní věž byla dokončena roku 1433. Jižní věž měří 136 m, na vyhlídkovou místnost vede 343 schodů; slavný zvon Pummerin visí v severní věži. Reprezentativní bod označuje vlastní polohu katedrály, mapový výřez je vystředěn na Stephansplatz.",
+      "created_from": "landmark_landing_page"
+    },
+    {
+      "id": "at-vienna",
+      "name": "Vienna",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/vienna",
+      "source_file": "functions/[lang]/places/austria/vienna.js",
+      "coordinates": {
+        "lat": 48.2083,
+        "lon": 16.3731
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vídeň",
+        "de": "Wien",
+        "en": "Vienna",
+        "es": "Viena",
+        "fr": "Vienne",
+        "it": "Vienna",
+        "nl": "Wenen"
+      },
+      "aliases": [
+        "Wien",
+        "Viena",
+        "Vienne",
+        "Wenen",
+        "Vindobona"
+      ],
+      "editorial_notes": "Evropská metropole s historickým centrem UNESCO. Městský příběh propojuje římskou Vindobonu, středověké opevněné město, habsburskou rezidenci a Ringstraße z druhé poloviny 19. století. Reprezentativní bod je v historickém centru u Stephansplatz; samostatné památkové stránky mohou později pokrýt Schönbrunn, Hofburg a Stephansdom.",
+      "created_from": "city_landing_page"
+    },
     {
       "id": "cz-benesov",
       "name": "Benešov",
@@ -134,6 +462,50 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-bitva-u-slavkova",
+      "name": "Bitva u Slavkova",
+      "country_code": "CZ",
+      "type": "historic_area",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/bitva-u-slavkova",
+      "source_file": "functions/[lang]/places/czechia/bitva-u-slavkova.js",
+      "coordinates": {
+        "lat": 49.12827,
+        "lon": 16.76233
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bitva u Slavkova",
+        "de": "Schlacht bei Austerlitz",
+        "en": "Battle of Austerlitz",
+        "es": "Batalla de Austerlitz",
+        "fr": "Bataille d’Austerlitz",
+        "it": "Battaglia di Austerlitz",
+        "nl": "Slag bij Austerlitz"
+      },
+      "aliases": [
+        "Bitva tří císařů",
+        "Austerlitz",
+        "Battle of the Three Emperors",
+        "Schlacht der drei Kaiser",
+        "Slavkovské bojiště"
+      ],
+      "editorial_notes": "Samostatná historická destinace pro krajinu bojiště z 2. prosince 1805. Reprezentativní bod je u Mohyly míru na Prateckém kopci; mapový výřez pokrývá širší bojiště, nikoli centrum města Slavkov u Brna. Městská stránka cz-slavkov-u-brna zůstává samostatná."
+    },
+    {
       "id": "cz-blansko",
       "name": "Blansko",
       "country_code": "CZ",
@@ -215,6 +587,88 @@
         "Bogumin"
       ],
       "editorial_notes": "Pohraniční slezské město na soutoku Odry a Olše, jehož novodobý růst zásadně ovlivnil železniční uzel otevřený roku 1847. Charakteristickým technickým dědictvím je 170 metrů dlouhá ocelová pěší lávka nad kolejištěm; okolní říční krajinu chrání přírodní památka Hraniční meandry Odry."
+    },
+    {
+      "id": "cz-boskovice",
+      "name": "Boskovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/boskovice",
+      "source_file": "functions/[lang]/places/czechia/boskovice.js",
+      "coordinates": {
+        "lat": 49.4875,
+        "lon": 16.6599
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Boskovice",
+        "de": "Boskovice",
+        "en": "Boskovice",
+        "es": "Boskovice",
+        "fr": "Boskovice",
+        "it": "Boskovice",
+        "nl": "Boskovice"
+      },
+      "aliases": [
+        "Boskowitz"
+      ],
+      "editorial_notes": "Historické město na severu jižní Moravy s mimořádně zachovalou židovskou čtvrtí, synagogou Maior z roku 1639, mikve a rozsáhlým židovským hřbitovem. Nad městem stojí goticko-renesanční hradní zřícenina a v centru empírový zámek spojený s rodem Mensdorff-Pouilly. Reprezentativní bod je u Synagogy Maior a historické židovské čtvrti.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-breclav",
+      "name": "Břeclav",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/breclav",
+      "source_file": "functions/[lang]/places/czechia/breclav.js",
+      "coordinates": {
+        "lat": 48.75895,
+        "lon": 16.880646
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Břeclav",
+        "de": "Lundenburg",
+        "en": "Břeclav",
+        "es": "Břeclav",
+        "fr": "Břeclav",
+        "it": "Břeclav",
+        "nl": "Břeclav"
+      },
+      "aliases": [
+        "Lundenburg"
+      ],
+      "editorial_notes": "Městská landing page pro Břeclav, zaměřená na historický zámek (romantická podoba umělé zříceniny), železniční uzel od roku 1839, synagogu, Lichtenštejnský dům a slovanské Pohansko. Lednicko-valtický areál je širší okolní kulturní krajina, nikoli náhrada vlastního městského obsahu.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-brno",
@@ -953,6 +1407,48 @@
       "created_from": "existing_page_inventory"
     },
     {
+      "id": "cz-hodonin",
+      "name": "Hodonín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/hodonin",
+      "source_file": "functions/[lang]/places/czechia/hodonin.js",
+      "coordinates": {
+        "lat": 48.848319,
+        "lon": 17.128369
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hodonín",
+        "de": "Göding",
+        "en": "Hodonín",
+        "es": "Hodonín",
+        "fr": "Hodonín",
+        "it": "Hodonín",
+        "nl": "Hodonín"
+      },
+      "aliases": [
+        "Göding",
+        "Godonin"
+      ],
+      "editorial_notes": "Historické město na řece Moravě, rodiště T. G. Masaryka (1850), s Masarykovým muzeem v barokním zámečku, radnicí na Masarykově náměstí a jodobromovou lázeňskou tradicí od roku 1979. Reprezentativní bod je historické centrum u radnice; lázně a říční krajina tvoří další vrstvy městského příběhu.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-holasovice",
       "name": "Holašovice",
       "country_code": "CZ",
@@ -1162,6 +1658,48 @@
         "Humpolec"
       ],
       "editorial_notes": "Historické město na staré zemské cestě mezi Čechami a Moravou. Reprezentativní bod je na Horním náměstí. První písemné zmínky pocházejí z 12. století; stříbrné doly ve 13. století vystřídalo soukenictví, které městu vyneslo přezdívku Český Manchester. Pivovar založený roku 1597 navazuje dnes Rodinný pivovar Bernard. Významné cíle: gotický kostel sv. Mikuláše s vyhlídkovou věží, čtvrť Zichpil s židovským dědictvím a tolerančním kostelem z roku 1785, Medova vila od Josefa Gočára, galerie 8smička a zřícenina hradu Orlík s rozhlednou. Město je známé také filmovou hláškou o Hliníkovi."
+    },
+    {
+      "id": "cz-hustopece",
+      "name": "Hustopeče",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/hustopece",
+      "source_file": "functions/[lang]/places/czechia/hustopece.js",
+      "coordinates": {
+        "lat": 48.94085,
+        "lon": 16.73762
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hustopeče",
+        "de": "Auspitz",
+        "en": "Hustopeče",
+        "es": "Hustopeče",
+        "fr": "Hustopeče",
+        "it": "Hustopeče",
+        "nl": "Hustopeče"
+      },
+      "aliases": [
+        "Auspitz",
+        "Hustopece"
+      ],
+      "editorial_notes": "Historické vinařské město jižní Moravy doložené roku 1247, povýšené na město roku 1572. Vinařskou tradici dokládá pečeť z roku 1322 a přísný horenský soud. Dukelské náměstí s renesančním domem U Synků (1579), kašnou (1595) a novorenesanční radnicí (1906). Nad městem se rozkládají mandloňové sady založené v roce 1949, v 60. letech s přibližně 50 000 stromy; u sadů stojí rozhledna otevřená roku 2012. Reprezentativní bod je u Dukelského náměstí; mapový výřez zahrnuje historické centrum.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-ivancice",
@@ -1900,6 +2438,89 @@
       "created_from": "destination_page_rework"
     },
     {
+      "id": "cz-kyjov",
+      "name": "Kyjov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kyjov",
+      "source_file": "functions/[lang]/places/czechia/kyjov.js",
+      "coordinates": {
+        "lat": 49.010278,
+        "lon": 17.1225
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kyjov",
+        "de": "Gaya",
+        "en": "Kyjov",
+        "es": "Kyjov",
+        "fr": "Kyjov",
+        "it": "Kyjov",
+        "nl": "Kyjov"
+      },
+      "aliases": [
+        "Kyjovské Dolňácko"
+      ],
+      "editorial_notes": "Městská landing page zaměřená na historické centrum, renesanční radnici, Vlastivědné muzeum a živou folklorní kulturu Slovácka. Moravské Toskánsko lze zmínit jako okolní krajinný region, nikoli zaměnit za polohu centra města."
+    },
+    {
+      "id": "cz-lednicko-valticky-areal",
+      "name": "Lednicko-valtický areál",
+      "country_code": "CZ",
+      "type": "destination_cluster",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/lednicko-valticky-areal",
+      "source_file": "functions/[lang]/places/czechia/lednicko-valticky-areal.js",
+      "coordinates": {
+        "lat": 48.799944,
+        "lon": 16.803386
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lednicko-valtický areál",
+        "de": "Kulturlandschaft Lednice-Valtice",
+        "en": "Lednice-Valtice Cultural Landscape",
+        "es": "Paisaje cultural de Lednice-Valtice",
+        "fr": "Paysage culturel de Lednice-Valtice",
+        "it": "Paesaggio culturale di Lednice-Valtice",
+        "nl": "Cultuurlandschap Lednice-Valtice"
+      },
+      "aliases": [
+        "Lednicko-valtická kulturní krajina",
+        "Lednice-Valtice Cultural Landscape",
+        "Lednice-Valtice UNESCO World Heritage Site"
+      ],
+      "editorial_notes": "Samostatná zastřešující landing page pro celou kulturní krajinu UNESCO Lednice-Valtice. Neduplikuje jednotlivé památky ani jejich mapové piny; představuje komponovanou krajinu mezi Lednicí, Valticemi a Břeclaví jako jeden celek. Reprezentativní bod vychází z oficiálních souřadnic statku UNESCO (48°47′59.8″ N, 16°48′12.19″ E).",
+      "created_from": "new_destination_page"
+    },
+    {
       "id": "cz-liberec",
       "name": "Liberec",
       "country_code": "CZ",
@@ -2266,6 +2887,47 @@
       "created_from": "new_central_bohemia_destination"
     },
     {
+      "id": "cz-mikulov",
+      "name": "Mikulov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/mikulov",
+      "source_file": "functions/[lang]/places/czechia/mikulov.js",
+      "coordinates": {
+        "lat": 48.80556,
+        "lon": 16.6373
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mikulov",
+        "de": "Nikolsburg",
+        "en": "Mikulov",
+        "es": "Mikulov",
+        "fr": "Mikulov",
+        "it": "Mikulov",
+        "nl": "Mikulov"
+      },
+      "aliases": [
+        "Nikolsburg"
+      ],
+      "editorial_notes": "Městská landing page pro Mikulov. Reprezentativní bod je historické centrum u náměstí; hlavní vizuální dominanta je zámek na vápencovém návrší. Obsah propojuje šlechtickou historii Lichtenštejnů a Dietrichsteinů, historické náměstí, židovské dědictví, Svatý kopeček a vinařskou krajinu Pálavy. Nezaměňovat město s širším Lednicko-valtickým areálem.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-mlada-boleslav",
       "name": "Mladá Boleslav",
       "country_code": "CZ",
@@ -2307,6 +2969,50 @@
       ],
       "editorial_notes": "Historické město nad Jizerou s hradem založeným ve druhé polovině 10. století, palácem Templ a Staroměstským náměstím; zároveň rodiště automobilové tradice Laurin & Klement, jejíž dílna zde začala v prosinci 1895.",
       "created_from": "new_central_bohemia_destination"
+    },
+    {
+      "id": "cz-moravian-karst",
+      "name": "Moravský kras",
+      "country_code": "CZ",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/moravsky-kras",
+      "source_file": "functions/[lang]/places/czechia/moravsky-kras.js",
+      "coordinates": {
+        "lat": 49.3636,
+        "lon": 16.7089
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moravský kras",
+        "de": "Mährischer Karst",
+        "en": "Moravian Karst",
+        "es": "Karst de Moravia",
+        "fr": "Karst morave",
+        "it": "Carso moravo",
+        "nl": "Moravische Karst"
+      },
+      "aliases": [
+        "Moravian Karst",
+        "Mährischer Karst",
+        "Karst de Moravie",
+        "Carso moravo"
+      ],
+      "editorial_notes": "Přírodní krasová oblast v devonských vápencích severně od Brna. Reprezentativní bod je u informačního centra Skalní mlýn; mapa záměrně otevírá širší okolí a podrobné přírodní cíle se zobrazují v existující mapové/PSČ vrstvě.",
+      "created_from": "new_destination_landing_page"
     },
     {
       "id": "cz-most",
@@ -3583,6 +4289,48 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-slavkov-u-brna",
+      "name": "Slavkov u Brna",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/slavkov-u-brna",
+      "source_file": "functions/[lang]/places/czechia/slavkov-u-brna.js",
+      "coordinates": {
+        "lat": 49.1539,
+        "lon": 16.8765
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Slavkov u Brna",
+        "de": "Slavkov u Brna",
+        "en": "Slavkov u Brna",
+        "es": "Slavkov u Brna",
+        "fr": "Slavkov u Brna",
+        "it": "Slavkov u Brna",
+        "nl": "Slavkov u Brna"
+      },
+      "aliases": [
+        "Austerlitz",
+        "Slavkov"
+      ],
+      "editorial_notes": "Historické město na jižní Moravě s barokním zámkem rodu Kouniců, zámeckým parkem, Palackého náměstím, radnicí, kostelem Vzkříšení Páně a synagogou. Samostatná landing page je zaměřena na město a zámecký areál; Bitva u Slavkova / bojiště není součástí této destinace a má mít vlastní stránku.",
+      "created_from": "new_destination_page"
+    },
+    {
       "id": "cz-slavonice",
       "name": "Slavonice",
       "country_code": "CZ",
@@ -4628,6 +5376,47 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "cz-vyskov",
+      "name": "Vyškov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/vyskov",
+      "source_file": "functions/[lang]/places/czechia/vyskov.js",
+      "coordinates": {
+        "lat": 49.2775,
+        "lon": 16.9989
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vyškov",
+        "de": "Wischau",
+        "en": "Vyškov",
+        "es": "Vyškov",
+        "fr": "Vyškov",
+        "it": "Vyškov",
+        "nl": "Vyškov"
+      },
+      "aliases": [
+        "Wischau"
+      ],
+      "editorial_notes": "Historické biskupské město na řece Hané. První písemná zmínka z roku 1141; více než šest století spojeno s olomouckými biskupy. Zámek přestavěný z gotického hradu, renesanční radnice s věží a prampouchy, kostel Nanebevzetí Panny Marie. Reprezentativní bod je historické centrum u Masarykova náměstí.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-zabreh",
       "name": "Zábřeh",
       "country_code": "CZ",
@@ -4795,6 +5584,48 @@
       "editorial_notes": "Samostatná kulturní a poutní památka UNESCO, nikoli součást stránky města Žďár nad Sázavou. Reprezentativní bod je u poutního kostela sv. Jana Nepomuckého na kopci Zelená hora (49.5802, 15.942058). Kostel postavil Jan Blažej Santini-Aichel v letech 1719–1727 z iniciativy opata Václava Vejmluvy. Pěticípý půdorys, kruhový ambit s pěti branami a pěti kaplemi odkazují k symbolice pěti hvězd sv. Jana Nepomuckého. Zapsán na Seznam světového dědictví UNESCO roku 1994; areál si zachovává duchovní funkci a je přístupný s průvodcem. Fotografie Karel od Žďáru, CC BY-SA 4.0."
     },
     {
+      "id": "cz-zidlochovice",
+      "name": "Židlochovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zidlochovice",
+      "source_file": "functions/[lang]/places/czechia/zidlochovice.js",
+      "coordinates": {
+        "lat": 49.03725,
+        "lon": 16.61793
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Židlochovice",
+        "de": "Seelowitz",
+        "en": "Židlochovice",
+        "es": "Židlochovice",
+        "fr": "Židlochovice",
+        "it": "Židlochovice",
+        "nl": "Židlochovice"
+      },
+      "aliases": [
+        "Seelowitz",
+        "Zidlochovice"
+      ],
+      "editorial_notes": "Historické město poprvé písemně doložené roku 1237. Na místě dnešního zámku stávala vodní tvrz, později přestavěná šlechtickými rody. Kostel Povýšení svatého Kříže vznikl v letech 1724–1730 podle plánů Johanna Lukase von Hildebrandta. Zámecký park založený na počátku 18. století byl upraven jako anglický krajinářský park, má 22 hektarů a je celoročně přístupný. Ve 20. a 30. letech zde opakovaně pobýval T. G. Masaryk. Reprezentativní bod je u náměstí Míru v historickém centru. Hlavní vizuální dominantou stránky je zámek Židlochovice.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-zlin",
       "name": "Zlín",
       "country_code": "CZ",
@@ -4876,6 +5707,206 @@
       ],
       "editorial_notes": "Historické královské město nad údolím Dyje. Přemyslovský hrad s románskou rotundou sv. Kateřiny, založenou před rokem 1100; město se v letech 1222–1226 proměnilo ve velké hrazené královské město za Přemysla Otakara I. a markraběte Vladislava Jindřicha. Výrazné dominanty: kostel sv. Mikuláše, radniční věž, středověké hradby a rozsáhlé podzemí. Reprezentativní bod je historické centrum v okolí Masarykova náměstí.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "it-bracciano",
+      "name": "Bracciano",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/bracciano",
+      "source_file": "functions/[lang]/places/italy/bracciano.js",
+      "coordinates": {
+        "lat": 42.10305,
+        "lon": 12.176
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bracciano",
+        "de": "Bracciano",
+        "en": "Bracciano",
+        "es": "Bracciano",
+        "fr": "Bracciano",
+        "it": "Bracciano",
+        "nl": "Bracciano"
+      },
+      "aliases": [],
+      "editorial_notes": "Independent global city destination for Bracciano; focus on the medieval hill town, the Renaissance Orsini-Odescalchi Castle and the volcanic Lake Bracciano. Keep its city identity distinct from the separate regional nature park."
+    },
+    {
+      "id": "it-cerveteri",
+      "name": "Cerveteri",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/cerveteri",
+      "source_file": "functions/[lang]/places/italy/cerveteri.js",
+      "coordinates": {
+        "lat": 41.998362,
+        "lon": 12.099153
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Cerveteri",
+        "de": "Cerveteri",
+        "en": "Cerveteri",
+        "es": "Cerveteri",
+        "fr": "Cerveteri",
+        "it": "Cerveteri",
+        "nl": "Cerveteri"
+      },
+      "aliases": [
+        "Caere",
+        "Caere Vetus",
+        "Caisra",
+        "Agylla"
+      ],
+      "editorial_notes": "Independent global city destination for Cerveteri; the Etruscan heritage informs the city story, while individual landmark details remain in the postal-area data layer.",
+      "created_from": "city_landing_page_research"
+    },
+    {
+      "id": "it-civitavecchia",
+      "name": "Civitavecchia",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/civitavecchia",
+      "source_file": "functions/[lang]/places/italy/civitavecchia.js",
+      "coordinates": {
+        "lat": 42.0934,
+        "lon": 11.7921
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Civitavecchia",
+        "de": "Civitavecchia",
+        "en": "Civitavecchia",
+        "es": "Civitavecchia",
+        "fr": "Civitavecchia",
+        "it": "Civitavecchia",
+        "nl": "Civitavecchia"
+      },
+      "aliases": [],
+      "editorial_notes": "Independent global city destination for Civitavecchia; focus on Trajan's ancient harbour (founded AD 106), Forte Michelangelo and the medieval historic centre. The representative coordinates point to Piazza Leandra; distinguish the city from its modern cruise and ferry terminal role."
+    },
+    {
+      "id": "it-fiumicino",
+      "name": "Fiumicino",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/fiumicino",
+      "source_file": "functions/[lang]/places/italy/fiumicino.js",
+      "coordinates": {
+        "lat": 41.7706,
+        "lon": 12.205
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Fiumicino",
+        "de": "Fiumicino",
+        "en": "Fiumicino",
+        "es": "Fiumicino",
+        "fr": "Fiumicino",
+        "it": "Fiumicino",
+        "nl": "Fiumicino"
+      },
+      "aliases": [
+        "Fiumicino-Isola Sacra"
+      ],
+      "editorial_notes": "Independent global city destination for Fiumicino; focus on the imperial harbours of Claudius and Trajan, Portus, the Isola Sacra necropolis, the Museum of Roman Ships and the fishing-town heritage of Borgo Valadier. The representative coordinates identify the historic waterfront, not the airport.",
+      "created_from": "city_landing_page_research"
+    },
+    {
+      "id": "it-ladispoli",
+      "name": "Ladispoli",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/ladispoli",
+      "source_file": "functions/[lang]/places/italy/ladispoli.js",
+      "coordinates": {
+        "lat": 41.95372,
+        "lon": 12.07346
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ladispoli",
+        "de": "Ladispoli",
+        "en": "Ladispoli",
+        "es": "Ladispoli",
+        "fr": "Ladispoli",
+        "it": "Ladispoli",
+        "nl": "Ladispoli"
+      },
+      "aliases": [],
+      "editorial_notes": "Independent global city destination for Ladispoli; distinguish the modern seaside town founded in 1888 from the older Etruscan and Roman heritage of the surrounding coast.",
+      "created_from": "city_landing_page_research"
     },
     {
       "id": "it-prato",
@@ -5108,6 +6139,87 @@
       "discovery_scope": "local_cluster"
     },
     {
+      "id": "it-santa-marinella",
+      "name": "Santa Marinella",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "discovery_scope": "global",
+      "route": "/places/italy/santa-marinella",
+      "source_file": "functions/[lang]/places/italy/santa-marinella.js",
+      "coordinates": {
+        "lat": 42.03474,
+        "lon": 11.87017
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Santa Marinella",
+        "de": "Santa Marinella",
+        "en": "Santa Marinella",
+        "es": "Santa Marinella",
+        "fr": "Santa Marinella",
+        "it": "Santa Marinella",
+        "nl": "Santa Marinella"
+      },
+      "aliases": [],
+      "editorial_notes": "Independent global city destination for Santa Marinella; focus on Castello Odescalchi and its 12th-century coastal defence tower, the papal coastal fortification system expanded in 1567, the 1887 transformation into an elegant seaside resort, and the wider municipal Etruscan and Roman heritage at Pyrgi (Santa Severa) and Castrum Novum. Representative coordinates identify the historic centre and castle above the harbour.",
+      "created_from": "city_landing_page_research"
+    },
+    {
+      "id": "it-tivoli",
+      "name": "Tivoli",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/tivoli",
+      "source_file": "functions/[lang]/places/italy/tivoli.js",
+      "coordinates": {
+        "lat": 41.96309,
+        "lon": 12.79972
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tivoli",
+        "de": "Tivoli",
+        "en": "Tivoli",
+        "es": "Tívoli",
+        "fr": "Tivoli",
+        "it": "Tivoli",
+        "nl": "Tivoli"
+      },
+      "aliases": [
+        "Tibur"
+      ],
+      "editorial_notes": "Independent global city destination for Tivoli; keep separate from the Rome local landmark and visitor-area clusters.",
+      "created_from": "city_landing_page_research"
+    },
+    {
       "id": "it-vatican",
       "name": "Vatikán",
       "country_code": "VA",
@@ -5192,6 +6304,49 @@
       "created_from": "city_landing_page"
     },
     {
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "parent_id": null,
+      "created_from": "city_landing_page",
+      "id": "sk-bojnice",
+      "name": "Bojnice",
+      "route": "/places/slovakia/bojnice",
+      "source_file": "functions/[lang]/places/slovakia/bojnice.js",
+      "coordinates": {
+        "lat": 48.781129,
+        "lon": 18.57772
+      },
+      "localized_names": {
+        "cs": "Bojnice",
+        "de": "Bojnice",
+        "en": "Bojnice",
+        "es": "Bojnice",
+        "fr": "Bojnice",
+        "it": "Bojnice",
+        "nl": "Bojnice"
+      },
+      "aliases": [
+        "Bajmóc",
+        "Bojnitz",
+        "Baimoz"
+      ],
+      "editorial_notes": "Historické městečko Horní Nitry, jehož hrad je písemně doložen v Zoborské listině roku 1113. Kamenný hrad se rozvíjel od 13. století; vystřídali se zde Matúš Čák, Korvínové, Turzové a Pálffyové. Hrabě Ján Pálffy nechal areál v letech 1889–1910 romanticky přestavět a přál si jeho zpřístupnění veřejnosti; návštěvníci přišli již roku 1907. Dnes je zámek součástí Slovenského národního muzea. Samostatná sedmijazyčná landing page představuje zámek, historické centrum a lázeňskou tradici Bojnic. Reprezentativní souřadnice odpovídají poloze zámku na travertinovém návrší; mapový výřez zahrnuje zámek i historické jádro Bojnic."
+    },
+    {
       "id": "sk-bojnice-prievidza",
       "name": "Bojnice a Prievidza",
       "country_code": "SK",
@@ -5254,607 +6409,6 @@
       "created_from": "existing_page_inventory"
     },
     {
-      "id": "sk-kosice",
-      "name": "Košice",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/kosice",
-      "source_file": "functions/[lang]/places/slovakia/kosice.js",
-      "coordinates": {
-        "lat": 48.7209,
-        "lon": 21.2577
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {},
-      "aliases": [],
-      "editorial_notes": "",
-      "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "sk-zilina",
-      "name": "Žilina",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/zilina",
-      "source_file": "functions/[lang]/places/slovakia/zilina.js",
-      "coordinates": {
-        "lat": 49.2231,
-        "lon": 18.7394
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {},
-      "aliases": [],
-      "editorial_notes": "",
-      "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "sk-bytca",
-      "name": "Bytča",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/bytca",
-      "source_file": "functions/[lang]/places/slovakia/bytca.js",
-      "coordinates": {
-        "lat": 49.2233,
-        "lon": 18.55883
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {},
-      "aliases": [
-        "Biccse",
-        "Nagybiccse",
-        "Bitcha",
-        "Veľká Bytča"
-      ],
-      "editorial_notes": "Město v Horním Pováží a okresní centrum Žilinského kraje. Reprezentativním jádrem příběhu je renesanční kaštieľ postavený v letech 1571–1574 na starších gotických základech a Sobášný palác, který nechal Juraj Thurzo vybudovat roku 1601 pro svatební hostiny svých sedmi dcer. Historické Námestie Slovenskej republiky je městskou památkovou zónou od roku 1991, zachovalo si původní půdorys a protéká jím upravený vodní tok; kostel Všech svatých je písemně doložen od roku 1392. Město je doloženo v pramenech roku 1234 a jako město se samosprávou roku 1378.",
-      "created_from": "city_landing_page_research"
-    },
-    {
-      "id": "cz-boskovice",
-      "name": "Boskovice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/boskovice",
-      "source_file": "functions/[lang]/places/czechia/boskovice.js",
-      "coordinates": {
-        "lat": 49.4875,
-        "lon": 16.6599
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Boskovice",
-        "de": "Boskovice",
-        "en": "Boskovice",
-        "es": "Boskovice",
-        "fr": "Boskovice",
-        "it": "Boskovice",
-        "nl": "Boskovice"
-      },
-      "aliases": [
-        "Boskowitz"
-      ],
-      "editorial_notes": "Historické město na severu jižní Moravy s mimořádně zachovalou židovskou čtvrtí, synagogou Maior z roku 1639, mikve a rozsáhlým židovským hřbitovem. Nad městem stojí goticko-renesanční hradní zřícenina a v centru empírový zámek spojený s rodem Mensdorff-Pouilly. Reprezentativní bod je u Synagogy Maior a historické židovské čtvrti.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-vyskov",
-      "name": "Vyškov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/vyskov",
-      "source_file": "functions/[lang]/places/czechia/vyskov.js",
-      "coordinates": {
-        "lat": 49.2775,
-        "lon": 16.9989
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Vyškov",
-        "de": "Wischau",
-        "en": "Vyškov",
-        "es": "Vyškov",
-        "fr": "Vyškov",
-        "it": "Vyškov",
-        "nl": "Vyškov"
-      },
-      "aliases": [
-        "Wischau"
-      ],
-      "editorial_notes": "Historické biskupské město na řece Hané. První písemná zmínka z roku 1141; více než šest století spojeno s olomouckými biskupy. Zámek přestavěný z gotického hradu, renesanční radnice s věží a prampouchy, kostel Nanebevzetí Panny Marie. Reprezentativní bod je historické centrum u Masarykova náměstí.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-moravian-karst",
-      "name": "Moravský kras",
-      "country_code": "CZ",
-      "type": "destination_cluster",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/moravsky-kras",
-      "source_file": "functions/[lang]/places/czechia/moravsky-kras.js",
-      "coordinates": {
-        "lat": 49.3636,
-        "lon": 16.7089
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Moravský kras",
-        "de": "Mährischer Karst",
-        "en": "Moravian Karst",
-        "es": "Karst de Moravia",
-        "fr": "Karst morave",
-        "it": "Carso moravo",
-        "nl": "Moravische Karst"
-      },
-      "aliases": [
-        "Moravian Karst",
-        "Mährischer Karst",
-        "Karst de Moravie",
-        "Carso moravo"
-      ],
-      "editorial_notes": "Přírodní krasová oblast v devonských vápencích severně od Brna. Reprezentativní bod je u informačního centra Skalní mlýn; mapa záměrně otevírá širší okolí a podrobné přírodní cíle se zobrazují v existující mapové/PSČ vrstvě.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-slavkov-u-brna",
-      "name": "Slavkov u Brna",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/slavkov-u-brna",
-      "source_file": "functions/[lang]/places/czechia/slavkov-u-brna.js",
-      "coordinates": {
-        "lat": 49.1539,
-        "lon": 16.8765
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Slavkov u Brna",
-        "de": "Slavkov u Brna",
-        "en": "Slavkov u Brna",
-        "es": "Slavkov u Brna",
-        "fr": "Slavkov u Brna",
-        "it": "Slavkov u Brna",
-        "nl": "Slavkov u Brna"
-      },
-      "aliases": [
-        "Austerlitz",
-        "Slavkov"
-      ],
-      "editorial_notes": "Historické město na jižní Moravě s barokním zámkem rodu Kouniců, zámeckým parkem, Palackého náměstím, radnicí, kostelem Vzkříšení Páně a synagogou. Samostatná landing page je zaměřena na město a zámecký areál; Bitva u Slavkova / bojiště není součástí této destinace a má mít vlastní stránku.",
-      "created_from": "new_destination_page"
-    },
-    {
-      "id": "cz-bitva-u-slavkova",
-      "name": "Bitva u Slavkova",
-      "country_code": "CZ",
-      "type": "historic_area",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/bitva-u-slavkova",
-      "source_file": "functions/[lang]/places/czechia/bitva-u-slavkova.js",
-      "coordinates": {
-        "lat": 49.12827,
-        "lon": 16.76233
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bitva u Slavkova",
-        "de": "Schlacht bei Austerlitz",
-        "en": "Battle of Austerlitz",
-        "es": "Batalla de Austerlitz",
-        "fr": "Bataille d’Austerlitz",
-        "it": "Battaglia di Austerlitz",
-        "nl": "Slag bij Austerlitz"
-      },
-      "aliases": [
-        "Bitva tří císařů",
-        "Austerlitz",
-        "Battle of the Three Emperors",
-        "Schlacht der drei Kaiser",
-        "Slavkovské bojiště"
-      ],
-      "editorial_notes": "Samostatná historická destinace pro krajinu bojiště z 2. prosince 1805. Reprezentativní bod je u Mohyly míru na Prateckém kopci; mapový výřez pokrývá širší bojiště, nikoli centrum města Slavkov u Brna. Městská stránka cz-slavkov-u-brna zůstává samostatná."
-    },
-    {
-      "id": "cz-kyjov",
-      "name": "Kyjov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/kyjov",
-      "source_file": "functions/[lang]/places/czechia/kyjov.js",
-      "coordinates": {
-        "lat": 49.010278,
-        "lon": 17.1225
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kyjov",
-        "de": "Gaya",
-        "en": "Kyjov",
-        "es": "Kyjov",
-        "fr": "Kyjov",
-        "it": "Kyjov",
-        "nl": "Kyjov"
-      },
-      "aliases": [
-        "Kyjovské Dolňácko"
-      ],
-      "editorial_notes": "Městská landing page zaměřená na historické centrum, renesanční radnici, Vlastivědné muzeum a živou folklorní kulturu Slovácka. Moravské Toskánsko lze zmínit jako okolní krajinný region, nikoli zaměnit za polohu centra města."
-    },
-    {
-      "id": "cz-hodonin",
-      "name": "Hodonín",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/hodonin",
-      "source_file": "functions/[lang]/places/czechia/hodonin.js",
-      "coordinates": {
-        "lat": 48.848319,
-        "lon": 17.128369
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hodonín",
-        "de": "Göding",
-        "en": "Hodonín",
-        "es": "Hodonín",
-        "fr": "Hodonín",
-        "it": "Hodonín",
-        "nl": "Hodonín"
-      },
-      "aliases": [
-        "Göding",
-        "Godonin"
-      ],
-      "editorial_notes": "Historické město na řece Moravě, rodiště T. G. Masaryka (1850), s Masarykovým muzeem v barokním zámečku, radnicí na Masarykově náměstí a jodobromovou lázeňskou tradicí od roku 1979. Reprezentativní bod je historické centrum u radnice; lázně a říční krajina tvoří další vrstvy městského příběhu.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-hustopece",
-      "name": "Hustopeče",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/hustopece",
-      "source_file": "functions/[lang]/places/czechia/hustopece.js",
-      "coordinates": {
-        "lat": 48.94085,
-        "lon": 16.73762
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hustopeče",
-        "de": "Auspitz",
-        "en": "Hustopeče",
-        "es": "Hustopeče",
-        "fr": "Hustopeče",
-        "it": "Hustopeče",
-        "nl": "Hustopeče"
-      },
-      "aliases": [
-        "Auspitz",
-        "Hustopece"
-      ],
-      "editorial_notes": "Historické vinařské město jižní Moravy doložené roku 1247, povýšené na město roku 1572. Vinařskou tradici dokládá pečeť z roku 1322 a přísný horenský soud. Dukelské náměstí s renesančním domem U Synků (1579), kašnou (1595) a novorenesanční radnicí (1906). Nad městem se rozkládají mandloňové sady založené v roce 1949, v 60. letech s přibližně 50 000 stromy; u sadů stojí rozhledna otevřená roku 2012. Reprezentativní bod je u Dukelského náměstí; mapový výřez zahrnuje historické centrum.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-breclav",
-      "name": "Břeclav",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/breclav",
-      "source_file": "functions/[lang]/places/czechia/breclav.js",
-      "coordinates": {
-        "lat": 48.75895,
-        "lon": 16.880646
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Břeclav",
-        "de": "Lundenburg",
-        "en": "Břeclav",
-        "es": "Břeclav",
-        "fr": "Břeclav",
-        "it": "Břeclav",
-        "nl": "Břeclav"
-      },
-      "aliases": [
-        "Lundenburg"
-      ],
-      "editorial_notes": "Městská landing page pro Břeclav, zaměřená na historický zámek (romantická podoba umělé zříceniny), železniční uzel od roku 1839, synagogu, Lichtenštejnský dům a slovanské Pohansko. Lednicko-valtický areál je širší okolní kulturní krajina, nikoli náhrada vlastního městského obsahu.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-lednicko-valticky-areal",
-      "name": "Lednicko-valtický areál",
-      "country_code": "CZ",
-      "type": "destination_cluster",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/lednicko-valticky-areal",
-      "source_file": "functions/[lang]/places/czechia/lednicko-valticky-areal.js",
-      "coordinates": {
-        "lat": 48.799944,
-        "lon": 16.803386
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lednicko-valtický areál",
-        "de": "Kulturlandschaft Lednice-Valtice",
-        "en": "Lednice-Valtice Cultural Landscape",
-        "es": "Paisaje cultural de Lednice-Valtice",
-        "fr": "Paysage culturel de Lednice-Valtice",
-        "it": "Paesaggio culturale di Lednice-Valtice",
-        "nl": "Cultuurlandschap Lednice-Valtice"
-      },
-      "aliases": [
-        "Lednicko-valtická kulturní krajina",
-        "Lednice-Valtice Cultural Landscape",
-        "Lednice-Valtice UNESCO World Heritage Site"
-      ],
-      "editorial_notes": "Samostatná zastřešující landing page pro celou kulturní krajinu UNESCO Lednice-Valtice. Neduplikuje jednotlivé památky ani jejich mapové piny; představuje komponovanou krajinu mezi Lednicí, Valticemi a Břeclaví jako jeden celek. Reprezentativní bod vychází z oficiálních souřadnic statku UNESCO (48°47′59.8″ N, 16°48′12.19″ E).",
-      "created_from": "new_destination_page"
-    },
-    {
-      "id": "cz-mikulov",
-      "name": "Mikulov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/mikulov",
-      "source_file": "functions/[lang]/places/czechia/mikulov.js",
-      "coordinates": {
-        "lat": 48.80556,
-        "lon": 16.6373
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mikulov",
-        "de": "Nikolsburg",
-        "en": "Mikulov",
-        "es": "Mikulov",
-        "fr": "Mikulov",
-        "it": "Mikulov",
-        "nl": "Mikulov"
-      },
-      "aliases": [
-        "Nikolsburg"
-      ],
-      "editorial_notes": "Městská landing page pro Mikulov. Reprezentativní bod je historické centrum u náměstí; hlavní vizuální dominanta je zámek na vápencovém návrší. Obsah propojuje šlechtickou historii Lichtenštejnů a Dietrichsteinů, historické náměstí, židovské dědictví, Svatý kopeček a vinařskou krajinu Pálavy. Nezaměňovat město s širším Lednicko-valtickým areálem.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-zidlochovice",
-      "name": "Židlochovice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/zidlochovice",
-      "source_file": "functions/[lang]/places/czechia/zidlochovice.js",
-      "coordinates": {
-        "lat": 49.03725,
-        "lon": 16.61793
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Židlochovice",
-        "de": "Seelowitz",
-        "en": "Židlochovice",
-        "es": "Židlochovice",
-        "fr": "Židlochovice",
-        "it": "Židlochovice",
-        "nl": "Židlochovice"
-      },
-      "aliases": [
-        "Seelowitz",
-        "Zidlochovice"
-      ],
-      "editorial_notes": "Historické město poprvé písemně doložené roku 1237. Na místě dnešního zámku stávala vodní tvrz, později přestavěná šlechtickými rody. Kostel Povýšení svatého Kříže vznikl v letech 1724–1730 podle plánů Johanna Lukase von Hildebrandta. Zámecký park založený na počátku 18. století byl upraven jako anglický krajinářský park, má 22 hektarů a je celoročně přístupný. Ve 20. a 30. letech zde opakovaně pobýval T. G. Masaryk. Reprezentativní bod je u náměstí Míru v historickém centru. Hlavní vizuální dominantou stránky je zámek Židlochovice.",
-      "created_from": "new_city_landing_page"
-    },
-    {
       "id": "sk-bratislava-castle",
       "name": "Bratislavský hrad",
       "country_code": "SK",
@@ -5897,6 +6451,118 @@
       "created_from": "landmark_landing_page"
     },
     {
+      "id": "sk-bytca",
+      "name": "Bytča",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/bytca",
+      "source_file": "functions/[lang]/places/slovakia/bytca.js",
+      "coordinates": {
+        "lat": 49.2233,
+        "lon": 18.55883
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [
+        "Biccse",
+        "Nagybiccse",
+        "Bitcha",
+        "Veľká Bytča"
+      ],
+      "editorial_notes": "Město v Horním Pováží a okresní centrum Žilinského kraje. Reprezentativním jádrem příběhu je renesanční kaštieľ postavený v letech 1571–1574 na starších gotických základech a Sobášný palác, který nechal Juraj Thurzo vybudovat roku 1601 pro svatební hostiny svých sedmi dcer. Historické Námestie Slovenskej republiky je městskou památkovou zónou od roku 1991, zachovalo si původní půdorys a protéká jím upravený vodní tok; kostel Všech svatých je písemně doložen od roku 1392. Město je doloženo v pramenech roku 1234 a jako město se samosprávou roku 1378.",
+      "created_from": "city_landing_page_research"
+    },
+    {
+      "id": "sk-ilava",
+      "name": "Ilava",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/ilava",
+      "source_file": "functions/[lang]/places/slovakia/ilava.js",
+      "coordinates": {
+        "lat": 48.997906,
+        "lon": 18.23223
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ilava",
+        "de": "Illau",
+        "en": "Ilava",
+        "es": "Ilava",
+        "fr": "Ilava",
+        "it": "Ilava",
+        "nl": "Ilava"
+      },
+      "aliases": [
+        "Illau",
+        "Illava",
+        "Lewa",
+        "Lewe",
+        "Lewa de circa fluvium Vag"
+      ],
+      "editorial_notes": "Historické okresní město v Ilavské kotlině na středním Pováží. První hodnověrná písemná zmínka pochází z roku 1339; roku 1405 získali měšťané osvobození od některých mýt a hrad je bezpečně doložen roku 1446. Roku 1694 vznikla zakládací listina kláštera trinitářů, řeholníci přišli roku 1695, barokní kostel byl vybudován v letech 1701–1722 a klášter s nemocnicí dokončen roku 1753. Klášter byl zrušen roku 1783; od roku 1856 slouží hradní komplex vězeňským účelům. Reprezentativní bod je u historického hradního a kostelního areálu.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-kosice",
+      "name": "Košice",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/kosice",
+      "source_file": "functions/[lang]/places/slovakia/kosice.js",
+      "coordinates": {
+        "lat": 48.7209,
+        "lon": 21.2577
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
       "id": "sk-malacky",
       "name": "Malacky",
       "country_code": "SK",
@@ -5935,6 +6601,92 @@
         "Malatzka"
       ],
       "editorial_notes": "Okresní město na jižním Záhoří; historickou identitu utvářelo panství Pálffyů, Pálffyovský kaštieľ s parkem, františkánský klášter s kaplí Svatých schodů a maurská synagoga. Samostatná sedmijazyčná městská landing page představuje Pálffyovský kaštieľ, františkánský klášter se Svatými schody a maurskou synagogu.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-myjava",
+      "name": "Myjava",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/myjava",
+      "source_file": "functions/[lang]/places/slovakia/myjava.js",
+      "coordinates": {
+        "lat": 48.75056,
+        "lon": 17.56528
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Myjava",
+        "de": "Myjava",
+        "en": "Myjava",
+        "es": "Myjava",
+        "fr": "Myjava",
+        "it": "Myjava",
+        "nl": "Myjava"
+      },
+      "aliases": [
+        "Miava",
+        "Mijava"
+      ],
+      "editorial_notes": "Město založené roku 1586, přirozené centrum kopaničiarského regionu v Myjavské pahorkatině. Dne 19. září 1848 zde byla na veřejném shromáždění vyhlášena Slovenská národní rada. Charakteristickou dominantou centra je evangelický toleranční kostel z roku 1785 s věží dokončenou roku 1856; regionální identitu doplňují rozptýlené kopanice a usedlost Gazdovský dvor v Turej Lúke. Reprezentativní bod a mapový výřez jsou zaměřeny na historické centrum Myjavy. Landing page obsahuje sedm jazykových verzí a používá automaticky generovanou evropskou sekci osmi nejbližších destinací.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-nove-mesto-nad-vahom",
+      "name": "Nové Mesto nad Váhom",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/nove-mesto-nad-vahom",
+      "source_file": "functions/[lang]/places/slovakia/nove-mesto-nad-vahom.js",
+      "coordinates": {
+        "lat": 48.75623,
+        "lon": 17.83283
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nové Mesto nad Váhom",
+        "de": "Neustadt an der Waag",
+        "en": "Nové Mesto nad Váhom",
+        "es": "Nové Mesto nad Váhom",
+        "fr": "Nové Mesto nad Váhom",
+        "it": "Nové Mesto nad Váhom",
+        "nl": "Nové Mesto nad Váhom"
+      },
+      "aliases": [
+        "Vágujhely",
+        "Wag Neustadt",
+        "Neustadt an der Waag",
+        "Nova Civitas"
+      ],
+      "editorial_notes": "Historické město na Pováží u staré obchodní cesty do Moravy. První autentický písemný doklad pochází z roku 1263; listina z roku 1253, dlouho považovaná za první zmínku, byla odborně vyhodnocena jako nepravá. U Mnešic jsou doloženy paleolitické stopy staré přibližně 240 000 let. Dominantou historického jádra je opevněný kostel Narození Panny Marie s románským jádrem, gotickou přestavbou a barokním trojlodím. Landing page používá fotografii kostela s ověřenou licencí CC BY-SA 3.0 a mapový výřez zaměřený na jeho polohu.",
       "created_from": "city_landing_page"
     },
     {
@@ -5981,6 +6733,133 @@
       "created_from": "city_landing_page"
     },
     {
+      "id": "sk-piestany",
+      "name": "Piešťany",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/piestany",
+      "source_file": "functions/[lang]/places/slovakia/piestany.js",
+      "coordinates": {
+        "lat": 48.5893,
+        "lon": 17.8351
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Piešťany",
+        "de": "Piestany",
+        "en": "Piešťany",
+        "es": "Piešťany",
+        "fr": "Piešťany",
+        "it": "Piešťany",
+        "nl": "Piešťany"
+      },
+      "aliases": [
+        "Pistyan",
+        "Pistian",
+        "Pescan"
+      ],
+      "editorial_notes": "Významné lázeňské město na řece Váh, poprvé písemně doložené roku 1113 jako Pescan. Lázeňská osada Teplice vznikla v 16. století; rod Erdődyů rozvíjel lázně na ostrově v 18. století a Napoleonské lázně fungují dodnes. Mezinárodní rozmach je spojen s rodinou Winterů po roce 1889. Symbolem města je Barlolámač, jehož motiv navrhl Arthur Heyer roku 1894 a bronzovou sochu vytvořil Robert Kühmayer. Kolonádový most od Emila Belluše spojuje lázeňský ostrov s historickým centrem; po zničení na konci druhé světové války byl obnoven. Reprezentativní bod leží u Náměstí Slobody v historickém centru; mapový výřez je samostatně zaměřen tak, aby spojoval centrum, Kolonádový most a lázeňský ostrov.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "sk-povazska-bystrica",
+      "name": "Považská Bystrica",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/povazska-bystrica",
+      "source_file": "functions/[lang]/places/slovakia/povazska-bystrica.js",
+      "coordinates": {
+        "lat": 49.116944,
+        "lon": 18.448333
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Považská Bystrica",
+        "de": "Waagbistritz",
+        "en": "Považská Bystrica",
+        "es": "Považská Bystrica",
+        "fr": "Považská Bystrica",
+        "it": "Považská Bystrica",
+        "nl": "Považská Bystrica"
+      },
+      "aliases": [
+        "Waagbistritz",
+        "Bystrica"
+      ],
+      "editorial_notes": "Okresní město na středním Pováží v údolí Váhu. První písemná zmínka o městě pochází z roku 1330, Bystrický hrad je doložen roku 1316. Hrad na skalním ostrohu souvisel s rodem Podmanických; Ján Podmanický nechal postavit gotický kostel Navštívení Panny Marie s renesančním epitafem Rafaela Podmanického. Hrad po požáru 1543 obnovili, císařské vojsko jej roku 1698 zničilo. Roku 1929 začala výstavba strojírenského závodu Zbrojovka a město se proměnilo v průmyslové centrum. Nedaleká Manínska tiesňava je významnou přírodní lokalitou.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "parent_id": null,
+      "created_from": "city_landing_page",
+      "id": "sk-prievidza",
+      "name": "Prievidza",
+      "route": "/places/slovakia/prievidza",
+      "source_file": "functions/[lang]/places/slovakia/prievidza.js",
+      "coordinates": {
+        "lat": 48.772653,
+        "lon": 18.621214
+      },
+      "localized_names": {
+        "cs": "Prievidza",
+        "de": "Prievidza",
+        "en": "Prievidza",
+        "es": "Prievidza",
+        "fr": "Prievidza",
+        "it": "Prievidza",
+        "nl": "Prievidza"
+      },
+      "aliases": [
+        "Preuigan",
+        "Privitz"
+      ],
+      "editorial_notes": "Historické město Horní Nitry, poprvé písemně doložené roku 1113 v Zoborské listině; královská městská privilegia získalo roku 1383. Piaristé zde působili od roku 1666 a jejich škola ovlivnila kulturní a vzdělávací život. Dominantou centra je barokní kostel Nejsvětější Trojice budovaný v letech 1740–1753. Výraznou událostí byla vzpoura prievidzských žen roku 1771 proti zásahům bojnického panství do městských práv. Samostatná sedmijazyčná landing page se zaměřuje na historické centrum, Mariánský vŕšok a piaristické dědictví. Reprezentativní souřadnice odpovídají poloze piaristického kostela Nejsvětější Trojice na Piaristickém náměstí; mapový výřez je zaměřen na Piaristické náměstí a zahrnuje také Mariánský vŕšok."
+    },
+    {
       "id": "sk-senec",
       "name": "Senec",
       "country_code": "SK",
@@ -6021,6 +6900,89 @@
         "Wartberg"
       ],
       "editorial_notes": "Okresní město v Podunajské nížině, poprvé písemně doložené roku 1252 jako Zemch. Středověké trhy od roku 1333 a mýtní stanice od roku 1412 připomínají jeho obchodní roli. Dominantou centra je renesanční opevněný Turecký dům z let 1556–1560; významný je také kostel svatého Mikuláše a synagoga. Slnečné jazerá vznikla těžbou štěrku pro železnici od roku 1845 a rekreační využití získala roku 1919. Samostatná sedmijazyčná landing page vypráví propojený příběh historického centra a jezer. Souřadnice mapového bodu odpovídají poloze Tureckého domu na Náměstí 1. mája.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-senica",
+      "name": "Senica",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/senica",
+      "source_file": "functions/[lang]/places/slovakia/senica.js",
+      "coordinates": {
+        "lat": 48.68,
+        "lon": 17.3675
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Senica",
+        "de": "Senica",
+        "en": "Senica",
+        "es": "Senica",
+        "fr": "Senica",
+        "it": "Senica",
+        "nl": "Senica"
+      },
+      "aliases": [
+        "Szenice"
+      ],
+      "editorial_notes": "Město na severu Záhoří, jehož první písemná zmínka pochází z roku 1256. Leželo na středověké České cestě mezi Budínem a Prahou. Stibor ze Stiboríc mu 24. června 1396 udělil městské výsady včetně práva volit richtáře a městskou radu; Zikmund Lucemburský roku 1419 potvrdil obchodní privilegia a výroční trhy. Nejstarší dochovaná písemnost Senice je listina z roku 1464 s přepisem původních výsad. Historické centrum připomíná kostel Panny Marie z roku 1631 a gotická kaple svaté Anny. Kaštieľ Machatka z 18. století dnes hostí Záhorskou galerii Jána Mudrocha.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-skalica",
+      "name": "Skalica",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/skalica",
+      "source_file": "functions/[lang]/places/slovakia/skalica.js",
+      "coordinates": {
+        "lat": 48.8428,
+        "lon": 17.2258
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Skalica",
+        "de": "Skalica",
+        "en": "Skalica",
+        "es": "Skalica",
+        "fr": "Skalica",
+        "it": "Skalica",
+        "nl": "Skalica"
+      },
+      "aliases": [
+        "Skalitza",
+        "Szenice"
+      ],
+      "editorial_notes": "Historické město na severu Záhoří při hranici s Moravou. Název Zakolcha se objevuje v listině z roku 1217, která však popisuje území, nikoli jednoznačně město. Král Ludvík I. udělil Skalici 6. října 1372 výsady svobodného královského města včetně práva opevnění a pořádání trhů. Dominantou je románská rotunda sv. Jiří, jedna z nejstarších dochovaných staveb na Slovensku, obvykle datovaná na přelom 12. a 13. století; její spodní část sloužila jako kaple a horní měla obrannou funkci. Město proslulo soukenictvím, vinohradnictvím, červeným vínem a Skalickým trdelníkem spojeným s františkánským klášterem. V listopadu 1918 zde několik dní sídlila Dočasná vláda pro Slovensko.",
       "created_from": "city_landing_page"
     },
     {
@@ -6110,8 +7072,8 @@
       "created_from": "city_landing_page"
     },
     {
-      "id": "sk-senica",
-      "name": "Senica",
+      "id": "sk-zilina",
+      "name": "Žilina",
       "country_code": "SK",
       "type": "city",
       "significance_tier": "tier_2",
@@ -6119,11 +7081,11 @@
       "publication_status": "source_implemented",
       "deployment_verified": false,
       "indexing_status": "unknown",
-      "route": "/places/slovakia/senica",
-      "source_file": "functions/[lang]/places/slovakia/senica.js",
+      "route": "/places/slovakia/zilina",
+      "source_file": "functions/[lang]/places/slovakia/zilina.js",
       "coordinates": {
-        "lat": 48.68,
-        "lon": 17.3675
+        "lat": 49.2231,
+        "lon": 18.7394
       },
       "parent_id": null,
       "supported_languages": [
@@ -6135,931 +7097,10 @@
         "it",
         "nl"
       ],
-      "localized_names": {
-        "cs": "Senica",
-        "de": "Senica",
-        "en": "Senica",
-        "es": "Senica",
-        "fr": "Senica",
-        "it": "Senica",
-        "nl": "Senica"
-      },
-      "aliases": [
-        "Szenice"
-      ],
-      "editorial_notes": "Město na severu Záhoří, jehož první písemná zmínka pochází z roku 1256. Leželo na středověké České cestě mezi Budínem a Prahou. Stibor ze Stiboríc mu 24. června 1396 udělil městské výsady včetně práva volit richtáře a městskou radu; Zikmund Lucemburský roku 1419 potvrdil obchodní privilegia a výroční trhy. Nejstarší dochovaná písemnost Senice je listina z roku 1464 s přepisem původních výsad. Historické centrum připomíná kostel Panny Marie z roku 1631 a gotická kaple svaté Anny. Kaštieľ Machatka z 18. století dnes hostí Záhorskou galerii Jána Mudrocha.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-skalica",
-      "name": "Skalica",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/skalica",
-      "source_file": "functions/[lang]/places/slovakia/skalica.js",
-      "coordinates": {
-        "lat": 48.8428,
-        "lon": 17.2258
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Skalica",
-        "de": "Skalica",
-        "en": "Skalica",
-        "es": "Skalica",
-        "fr": "Skalica",
-        "it": "Skalica",
-        "nl": "Skalica"
-      },
-      "aliases": [
-        "Skalitza",
-        "Szenice"
-      ],
-      "editorial_notes": "Historické město na severu Záhoří při hranici s Moravou. Název Zakolcha se objevuje v listině z roku 1217, která však popisuje území, nikoli jednoznačně město. Král Ludvík I. udělil Skalici 6. října 1372 výsady svobodného královského města včetně práva opevnění a pořádání trhů. Dominantou je románská rotunda sv. Jiří, jedna z nejstarších dochovaných staveb na Slovensku, obvykle datovaná na přelom 12. a 13. století; její spodní část sloužila jako kaple a horní měla obrannou funkci. Město proslulo soukenictvím, vinohradnictvím, červeným vínem a Skalickým trdelníkem spojeným s františkánským klášterem. V listopadu 1918 zde několik dní sídlila Dočasná vláda pro Slovensko.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-piestany",
-      "name": "Piešťany",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/piestany",
-      "source_file": "functions/[lang]/places/slovakia/piestany.js",
-      "coordinates": {
-        "lat": 48.5893,
-        "lon": 17.8351
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Piešťany",
-        "de": "Piestany",
-        "en": "Piešťany",
-        "es": "Piešťany",
-        "fr": "Piešťany",
-        "it": "Piešťany",
-        "nl": "Piešťany"
-      },
-      "aliases": [
-        "Pistyan",
-        "Pistian",
-        "Pescan"
-      ],
-      "editorial_notes": "Významné lázeňské město na řece Váh, poprvé písemně doložené roku 1113 jako Pescan. Lázeňská osada Teplice vznikla v 16. století; rod Erdődyů rozvíjel lázně na ostrově v 18. století a Napoleonské lázně fungují dodnes. Mezinárodní rozmach je spojen s rodinou Winterů po roce 1889. Symbolem města je Barlolámač, jehož motiv navrhl Arthur Heyer roku 1894 a bronzovou sochu vytvořil Robert Kühmayer. Kolonádový most od Emila Belluše spojuje lázeňský ostrov s historickým centrem; po zničení na konci druhé světové války byl obnoven. Reprezentativní bod leží u Náměstí Slobody v historickém centru; mapový výřez je samostatně zaměřen tak, aby spojoval centrum, Kolonádový most a lázeňský ostrov.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "parent_id": null,
-      "created_from": "city_landing_page",
-      "id": "sk-prievidza",
-      "name": "Prievidza",
-      "route": "/places/slovakia/prievidza",
-      "source_file": "functions/[lang]/places/slovakia/prievidza.js",
-      "coordinates": {
-        "lat": 48.772653,
-        "lon": 18.621214
-      },
-      "localized_names": {
-        "cs": "Prievidza",
-        "de": "Prievidza",
-        "en": "Prievidza",
-        "es": "Prievidza",
-        "fr": "Prievidza",
-        "it": "Prievidza",
-        "nl": "Prievidza"
-      },
-      "aliases": [
-        "Preuigan",
-        "Privitz"
-      ],
-      "editorial_notes": "Historické město Horní Nitry, poprvé písemně doložené roku 1113 v Zoborské listině; královská městská privilegia získalo roku 1383. Piaristé zde působili od roku 1666 a jejich škola ovlivnila kulturní a vzdělávací život. Dominantou centra je barokní kostel Nejsvětější Trojice budovaný v letech 1740–1753. Výraznou událostí byla vzpoura prievidzských žen roku 1771 proti zásahům bojnického panství do městských práv. Samostatná sedmijazyčná landing page se zaměřuje na historické centrum, Mariánský vŕšok a piaristické dědictví. Reprezentativní souřadnice odpovídají poloze piaristického kostela Nejsvětější Trojice na Piaristickém náměstí; mapový výřez je zaměřen na Piaristické náměstí a zahrnuje také Mariánský vŕšok."
-    },
-    {
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "parent_id": null,
-      "created_from": "city_landing_page",
-      "id": "sk-bojnice",
-      "name": "Bojnice",
-      "route": "/places/slovakia/bojnice",
-      "source_file": "functions/[lang]/places/slovakia/bojnice.js",
-      "coordinates": {
-        "lat": 48.781129,
-        "lon": 18.57772
-      },
-      "localized_names": {
-        "cs": "Bojnice",
-        "de": "Bojnice",
-        "en": "Bojnice",
-        "es": "Bojnice",
-        "fr": "Bojnice",
-        "it": "Bojnice",
-        "nl": "Bojnice"
-      },
-      "aliases": [
-        "Bajmóc",
-        "Bojnitz",
-        "Baimoz"
-      ],
-      "editorial_notes": "Historické městečko Horní Nitry, jehož hrad je písemně doložen v Zoborské listině roku 1113. Kamenný hrad se rozvíjel od 13. století; vystřídali se zde Matúš Čák, Korvínové, Turzové a Pálffyové. Hrabě Ján Pálffy nechal areál v letech 1889–1910 romanticky přestavět a přál si jeho zpřístupnění veřejnosti; návštěvníci přišli již roku 1907. Dnes je zámek součástí Slovenského národního muzea. Samostatná sedmijazyčná landing page představuje zámek, historické centrum a lázeňskou tradici Bojnic. Reprezentativní souřadnice odpovídají poloze zámku na travertinovém návrší; mapový výřez zahrnuje zámek i historické jádro Bojnic."
-    },
-    {
-      "id": "sk-myjava",
-      "name": "Myjava",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/myjava",
-      "source_file": "functions/[lang]/places/slovakia/myjava.js",
-      "coordinates": {
-        "lat": 48.75056,
-        "lon": 17.56528
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Myjava",
-        "de": "Myjava",
-        "en": "Myjava",
-        "es": "Myjava",
-        "fr": "Myjava",
-        "it": "Myjava",
-        "nl": "Myjava"
-      },
-      "aliases": [
-        "Miava",
-        "Mijava"
-      ],
-      "editorial_notes": "Město založené roku 1586, přirozené centrum kopaničiarského regionu v Myjavské pahorkatině. Dne 19. září 1848 zde byla na veřejném shromáždění vyhlášena Slovenská národní rada. Charakteristickou dominantou centra je evangelický toleranční kostel z roku 1785 s věží dokončenou roku 1856; regionální identitu doplňují rozptýlené kopanice a usedlost Gazdovský dvor v Turej Lúke. Reprezentativní bod a mapový výřez jsou zaměřeny na historické centrum Myjavy. Landing page obsahuje sedm jazykových verzí a používá automaticky generovanou evropskou sekci osmi nejbližších destinací.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-nove-mesto-nad-vahom",
-      "name": "Nové Mesto nad Váhom",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/nove-mesto-nad-vahom",
-      "source_file": "functions/[lang]/places/slovakia/nove-mesto-nad-vahom.js",
-      "coordinates": {
-        "lat": 48.75623,
-        "lon": 17.83283
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Nové Mesto nad Váhom",
-        "de": "Neustadt an der Waag",
-        "en": "Nové Mesto nad Váhom",
-        "es": "Nové Mesto nad Váhom",
-        "fr": "Nové Mesto nad Váhom",
-        "it": "Nové Mesto nad Váhom",
-        "nl": "Nové Mesto nad Váhom"
-      },
-      "aliases": [
-        "Vágujhely",
-        "Wag Neustadt",
-        "Neustadt an der Waag",
-        "Nova Civitas"
-      ],
-      "editorial_notes": "Historické město na Pováží u staré obchodní cesty do Moravy. První autentický písemný doklad pochází z roku 1263; listina z roku 1253, dlouho považovaná za první zmínku, byla odborně vyhodnocena jako nepravá. U Mnešic jsou doloženy paleolitické stopy staré přibližně 240 000 let. Dominantou historického jádra je opevněný kostel Narození Panny Marie s románským jádrem, gotickou přestavbou a barokním trojlodím. Landing page používá fotografii kostela s ověřenou licencí CC BY-SA 3.0 a mapový výřez zaměřený na jeho polohu.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-ilava",
-      "name": "Ilava",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/ilava",
-      "source_file": "functions/[lang]/places/slovakia/ilava.js",
-      "coordinates": {
-        "lat": 48.997906,
-        "lon": 18.23223
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ilava",
-        "de": "Illau",
-        "en": "Ilava",
-        "es": "Ilava",
-        "fr": "Ilava",
-        "it": "Ilava",
-        "nl": "Ilava"
-      },
-      "aliases": [
-        "Illau",
-        "Illava",
-        "Lewa",
-        "Lewe",
-        "Lewa de circa fluvium Vag"
-      ],
-      "editorial_notes": "Historické okresní město v Ilavské kotlině na středním Pováží. První hodnověrná písemná zmínka pochází z roku 1339; roku 1405 získali měšťané osvobození od některých mýt a hrad je bezpečně doložen roku 1446. Roku 1694 vznikla zakládací listina kláštera trinitářů, řeholníci přišli roku 1695, barokní kostel byl vybudován v letech 1701–1722 a klášter s nemocnicí dokončen roku 1753. Klášter byl zrušen roku 1783; od roku 1856 slouží hradní komplex vězeňským účelům. Reprezentativní bod je u historického hradního a kostelního areálu.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-povazska-bystrica",
-      "name": "Považská Bystrica",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/povazska-bystrica",
-      "source_file": "functions/[lang]/places/slovakia/povazska-bystrica.js",
-      "coordinates": {
-        "lat": 49.116944,
-        "lon": 18.448333
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Považská Bystrica",
-        "de": "Waagbistritz",
-        "en": "Považská Bystrica",
-        "es": "Považská Bystrica",
-        "fr": "Považská Bystrica",
-        "it": "Považská Bystrica",
-        "nl": "Považská Bystrica"
-      },
-      "aliases": [
-        "Waagbistritz",
-        "Bystrica"
-      ],
-      "editorial_notes": "Okresní město na středním Pováží v údolí Váhu. První písemná zmínka o městě pochází z roku 1330, Bystrický hrad je doložen roku 1316. Hrad na skalním ostrohu souvisel s rodem Podmanických; Ján Podmanický nechal postavit gotický kostel Navštívení Panny Marie s renesančním epitafem Rafaela Podmanického. Hrad po požáru 1543 obnovili, císařské vojsko jej roku 1698 zničilo. Roku 1929 začala výstavba strojírenského závodu Zbrojovka a město se proměnilo v průmyslové centrum. Nedaleká Manínska tiesňava je významnou přírodní lokalitou.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "at-vienna",
-      "name": "Vienna",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/vienna",
-      "source_file": "functions/[lang]/places/austria/vienna.js",
-      "coordinates": {
-        "lat": 48.2083,
-        "lon": 16.3731
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Vídeň",
-        "de": "Wien",
-        "en": "Vienna",
-        "es": "Viena",
-        "fr": "Vienne",
-        "it": "Vienna",
-        "nl": "Wenen"
-      },
-      "aliases": [
-        "Wien",
-        "Viena",
-        "Vienne",
-        "Wenen",
-        "Vindobona"
-      ],
-      "editorial_notes": "Evropská metropole s historickým centrem UNESCO. Městský příběh propojuje římskou Vindobonu, středověké opevněné město, habsburskou rezidenci a Ringstraße z druhé poloviny 19. století. Reprezentativní bod je v historickém centru u Stephansplatz; samostatné památkové stránky mohou později pokrýt Schönbrunn, Hofburg a Stephansdom.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "at-hofburg",
-      "name": "Hofburg",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/hofburg",
-      "source_file": "functions/[lang]/places/austria/hofburg.js",
-      "coordinates": {
-        "lat": 48.2066,
-        "lon": 16.3665
-      },
-      "parent_id": "at-vienna",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hofburg",
-        "de": "Hofburg",
-        "en": "Hofburg",
-        "es": "Palacio de Hofburg",
-        "fr": "Hofburg",
-        "it": "Hofburg",
-        "nl": "Hofburg"
-      },
-      "aliases": [
-        "Hofburg",
-        "Hofburg Wien",
-        "Vienna Hofburg",
-        "Imperial Palace Vienna",
-        "Palacio de Hofburg",
-        "Palais impérial de la Hofburg",
-        "Palazzo imperiale della Hofburg",
-        "Keizerlijke Hofburg",
-        "Die Hofburg"
-      ],
-      "editorial_notes": "Rozsáhlý palácový komplex s počátky ve 13. století, po staletí rezidence Habsburků a do roku 1918 politické centrum monarchie; dnes zde sídlí také rakouský spolkový prezident. Reprezentativní bod leží v areálu Hofburgu; mapový výřez míří na hlavní přístup u Michaelerplatz. Oficiální historický přehled uvádí 18 křídel, 19 nádvoří a přibližně 2 600 místností.",
-      "created_from": "landmark_landing_page"
-    },
-    {
-      "id": "at-schoenbrunn",
-      "name": "Schönbrunn Palace",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/schoenbrunn",
-      "source_file": "functions/[lang]/places/austria/schoenbrunn.js",
-      "coordinates": {
-        "lat": 48.18575,
-        "lon": 16.31275
-      },
-      "parent_id": "at-vienna",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Zámek Schönbrunn",
-        "de": "Schloss Schönbrunn",
-        "en": "Schönbrunn Palace",
-        "es": "Palacio de Schönbrunn",
-        "fr": "Château de Schönbrunn",
-        "it": "Palazzo di Schönbrunn",
-        "nl": "Paleis Schönbrunn"
-      },
-      "aliases": [
-        "Schönbrunn",
-        "Schloss Schönbrunn",
-        "Schönbrunn Palace",
-        "Palacio de Schönbrunn",
-        "Château de Schönbrunn",
-        "Palazzo di Schönbrunn",
-        "Paleis Schönbrunn"
-      ],
-      "editorial_notes": "Barokní letní rezidence Habsburků ve Vídni. Areál a zahrady tvoří jeden celek světového dědictví UNESCO (1996). Historický příběh zahrnuje středověký statek Katterburg, habsburské získání v 16. století, přestavbu po roce 1683 a zásadní podobu za Marie Terezie. Poloha mapy míří na hlavní průčelí paláce; parent_id at-vienna.",
-      "created_from": "landmark_landing_page"
-    },
-    {
-      "id": "at-stephansdom",
-      "name": "St. Stephen’s Cathedral",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/stephansdom",
-      "source_file": "functions/[lang]/places/austria/stephansdom.js",
-      "coordinates": {
-        "lat": 48.208333,
-        "lon": 16.372778
-      },
-      "parent_id": "at-vienna",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Stephansdom",
-        "de": "Stephansdom",
-        "en": "St. Stephen’s Cathedral",
-        "es": "Catedral de San Esteban",
-        "fr": "Cathédrale Saint-Étienne",
-        "it": "Duomo di Santo Stefano",
-        "nl": "Stephansdom"
-      },
-      "aliases": [
-        "Stephansdom",
-        "Stephansdom Wien",
-        "Domkirche St. Stephan",
-        "St. Stephen's Cathedral",
-        "St Stephen's Cathedral",
-        "Vienna Cathedral",
-        "Catedral de San Esteban",
-        "Cathédrale Saint-Étienne de Vienne",
-        "Duomo di Santo Stefano"
-      ],
-      "editorial_notes": "Gotická katedrála v centru Vídně. První známé vysvěcení kostela se datuje do roku 1147; gotická přestavba začala položením základního kamene roku 1359 a jižní věž byla dokončena roku 1433. Jižní věž měří 136 m, na vyhlídkovou místnost vede 343 schodů; slavný zvon Pummerin visí v severní věži. Reprezentativní bod označuje vlastní polohu katedrály, mapový výřez je vystředěn na Stephansplatz.",
-      "created_from": "landmark_landing_page"
-    },
-    {
-      "id": "at-belvedere",
-      "name": "Belvedere",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/belvedere",
-      "source_file": "functions/[lang]/places/austria/belvedere.js",
-      "coordinates": {
-        "lat": 48.1915,
-        "lon": 16.3808
-      },
-      "parent_id": "at-vienna",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Belvedere",
-        "de": "Belvedere",
-        "en": "Belvedere",
-        "es": "Belvedere",
-        "fr": "Belvédère",
-        "it": "Belvedere",
-        "nl": "Belvedere"
-      },
-      "aliases": [
-        "Belvedere",
-        "Belvedere Palace",
-        "Upper Belvedere",
-        "Lower Belvedere",
-        "Schloss Belvedere",
-        "Palais du Belvédère",
-        "Palacio Belvedere",
-        "Palazzo del Belvedere"
-      ],
-      "editorial_notes": "Barokní palácový soubor prince Evžena Savojského ve Vídni, tvořený Horním a Dolním Belvederem a zahradami. Dolní palác vznikal od roku 1712, Horní od roku 1717 do 1723 podle návrhu Johanna Lukase von Hildebrandta; zahradu navrhl Dominique Girard. Veřejná obrazárna v Horním Belvederu byla otevřena roku 1777. V Mramorovém sále byl 15. května 1955 podepsán Rakouský státní traktát. Reprezentativní bod označuje Horní Belvedere; mapový výřez zahrnuje palácový areál a zahrady. Sedm jazykových verzí SSR je implementováno; stav publikace zůstává source_implemented do nezávislého ověření veřejné URL.",
-      "created_from": "landmark_landing_page"
-    },
-    {
-      "id": "at-graz",
-      "name": "Graz",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/graz",
-      "source_file": "functions/[lang]/places/austria/graz.js",
-      "coordinates": {
-        "lat": 47.0707,
-        "lon": 15.4395
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Graz",
-        "de": "Graz",
-        "en": "Graz",
-        "es": "Graz",
-        "fr": "Graz",
-        "it": "Graz",
-        "nl": "Graz"
-      },
-      "aliases": [
-        "Gradec",
-        "Grätz",
-        "Graetz",
-        "Graz, Styria",
-        "Graz, Steiermark"
-      ],
-      "editorial_notes": "Štýrské hlavní město poprvé písemně doložené roku 1128/29; název vychází ze slovanského Gradec („malý hrad“) a odkazuje na rané opevnění na Schlossbergu. Městská práva získalo roku 1230. V 15. století bylo rezidenčním městem císaře Fridricha III.; univerzita byla založena roku 1585 a Johannes Kepler zde působil v letech 1594–1599. Při demolici pevnosti roku 1809 obyvatelé vykoupili zachování Uhrturmu a zvonové věže. Historické centrum je na seznamu UNESCO od roku 1999; areál byl roku 2010 rozšířen o Schloss Eggenberg. Reprezentativní bod a mapový výřez míří na Hauptplatz a historické centrum; hlavní hero fotografie zachycuje Uhrturm na Schlossbergu."
-    },
-    {
-      "id": "at-salzburg",
-      "name": "Salzburg",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/salzburg",
-      "source_file": "functions/[lang]/places/austria/salzburg.js",
-      "coordinates": {
-        "lat": 47.7984,
-        "lon": 13.0467
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Salcburk",
-        "de": "Salzburg",
-        "en": "Salzburg",
-        "es": "Salzburgo",
-        "fr": "Salzbourg",
-        "it": "Salisburgo",
-        "nl": "Salzburg"
-      },
-      "aliases": [
-        "Salzburg",
-        "Salzburgo",
-        "Salzbourg",
-        "Salisburgo",
-        "Salcburk",
-        "Juvavum"
-      ],
-      "editorial_notes": "Historické město na Salzachu, římské Iuvavum a sídlo knížecích arcibiskupů. Městský příběh propojuje založení kláštera sv. Petra kolem roku 696, vznik arcibiskupské provincie roku 798, pevnost Hohensalzburg (stavba od roku 1077), barokní centrum a Mozartovo rodiště v Getreidegasse. Historické centrum je na seznamu UNESCO od roku 1996. Reprezentativní bod je Residenzplatz; mapový výřez zahrnuje katedrálu, rezidenci, pevnostní kopec a okolní historické ulice.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "it-tivoli",
-      "name": "Tivoli",
-      "country_code": "IT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/tivoli",
-      "source_file": "functions/[lang]/places/italy/tivoli.js",
-      "coordinates": {
-        "lat": 41.96309,
-        "lon": 12.79972
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Tivoli",
-        "de": "Tivoli",
-        "en": "Tivoli",
-        "es": "Tívoli",
-        "fr": "Tivoli",
-        "it": "Tivoli",
-        "nl": "Tivoli"
-      },
-      "aliases": [
-        "Tibur"
-      ],
-      "editorial_notes": "Independent global city destination for Tivoli; keep separate from the Rome local landmark and visitor-area clusters.",
-      "created_from": "city_landing_page_research"
-    },
-    {
-      "id": "it-cerveteri",
-      "name": "Cerveteri",
-      "country_code": "IT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/cerveteri",
-      "source_file": "functions/[lang]/places/italy/cerveteri.js",
-      "coordinates": {
-        "lat": 41.998362,
-        "lon": 12.099153
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Cerveteri",
-        "de": "Cerveteri",
-        "en": "Cerveteri",
-        "es": "Cerveteri",
-        "fr": "Cerveteri",
-        "it": "Cerveteri",
-        "nl": "Cerveteri"
-      },
-      "aliases": [
-        "Caere",
-        "Caere Vetus",
-        "Caisra",
-        "Agylla"
-      ],
-      "editorial_notes": "Independent global city destination for Cerveteri; the Etruscan heritage informs the city story, while individual landmark details remain in the postal-area data layer.",
-      "created_from": "city_landing_page_research"
-    },
-    {
-      "id": "it-ladispoli",
-      "name": "Ladispoli",
-      "country_code": "IT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/ladispoli",
-      "source_file": "functions/[lang]/places/italy/ladispoli.js",
-      "coordinates": {
-        "lat": 41.95372,
-        "lon": 12.07346
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ladispoli",
-        "de": "Ladispoli",
-        "en": "Ladispoli",
-        "es": "Ladispoli",
-        "fr": "Ladispoli",
-        "it": "Ladispoli",
-        "nl": "Ladispoli"
-      },
+      "localized_names": {},
       "aliases": [],
-      "editorial_notes": "Independent global city destination for Ladispoli; distinguish the modern seaside town founded in 1888 from the older Etruscan and Roman heritage of the surrounding coast.",
-      "created_from": "city_landing_page_research"
-    },
-    {
-      "id": "it-bracciano",
-      "name": "Bracciano",
-      "country_code": "IT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/bracciano",
-      "source_file": "functions/[lang]/places/italy/bracciano.js",
-      "coordinates": {
-        "lat": 42.10305,
-        "lon": 12.176
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bracciano",
-        "de": "Bracciano",
-        "en": "Bracciano",
-        "es": "Bracciano",
-        "fr": "Bracciano",
-        "it": "Bracciano",
-        "nl": "Bracciano"
-      },
-      "aliases": [],
-      "editorial_notes": "Independent global city destination for Bracciano; focus on the medieval hill town, the Renaissance Orsini-Odescalchi Castle and the volcanic Lake Bracciano. Keep its city identity distinct from the separate regional nature park."
-    },
-    {
-      "id": "it-civitavecchia",
-      "name": "Civitavecchia",
-      "country_code": "IT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/civitavecchia",
-      "source_file": "functions/[lang]/places/italy/civitavecchia.js",
-      "coordinates": {
-        "lat": 42.0934,
-        "lon": 11.7921
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Civitavecchia",
-        "de": "Civitavecchia",
-        "en": "Civitavecchia",
-        "es": "Civitavecchia",
-        "fr": "Civitavecchia",
-        "it": "Civitavecchia",
-        "nl": "Civitavecchia"
-      },
-      "aliases": [],
-      "editorial_notes": "Independent global city destination for Civitavecchia; focus on Trajan's ancient harbour (founded AD 106), Forte Michelangelo and the medieval historic centre. The representative coordinates point to Piazza Leandra; distinguish the city from its modern cruise and ferry terminal role."
-    },
-    {
-      "id": "it-santa-marinella",
-      "name": "Santa Marinella",
-      "country_code": "IT",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "discovery_scope": "global",
-      "route": "/places/italy/santa-marinella",
-      "source_file": "functions/[lang]/places/italy/santa-marinella.js",
-      "coordinates": {
-        "lat": 42.03474,
-        "lon": 11.87017
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Santa Marinella",
-        "de": "Santa Marinella",
-        "en": "Santa Marinella",
-        "es": "Santa Marinella",
-        "fr": "Santa Marinella",
-        "it": "Santa Marinella",
-        "nl": "Santa Marinella"
-      },
-      "aliases": [],
-      "editorial_notes": "Independent global city destination for Santa Marinella; focus on Castello Odescalchi and its 12th-century coastal defence tower, the papal coastal fortification system expanded in 1567, the 1887 transformation into an elegant seaside resort, and the wider municipal Etruscan and Roman heritage at Pyrgi (Santa Severa) and Castrum Novum. Representative coordinates identify the historic centre and castle above the harbour.",
-      "created_from": "city_landing_page_research"
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
     }
   ]
 }
