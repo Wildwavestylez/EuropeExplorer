@@ -68,15 +68,18 @@ function writeLocalRelationShards(output){
 }
 function writeLocalRelationLoader(output){
  const ids=Object.keys(output.relations).sort();
- const lines=[
-  "// Generated local landmark relation-shard loader. Do not edit by hand.",
-  "// These imports are separate from the global nearest-eight relation loader.",
+ const loaderLines=ids.length?[
   "const loaders = {",
   ...ids.map(id=>{
    if(!/^[a-z0-9-]+$/.test(id))throw Error("Unsafe local relation loader ID: "+id);
    return "  "+JSON.stringify(id)+": () => import(\"../../data/geography/local-relations/"+id+".json\", { assert: { type: \"json\" } }),";
   }),
-  "};",
+  "};"
+ ]:["const loaders = {};"];
+ const lines=[
+  "// Generated local landmark relation-shard loader. Do not edit by hand.",
+  "// These imports are separate from the global nearest-eight relation loader.",
+  ...loaderLines,
   "",
   "export async function getLocalLandmarkRelations(id) {",
   "  const load = loaders[id];",
@@ -88,6 +91,7 @@ function writeLocalRelationLoader(output){
  ];
  fs.writeFileSync(path.join(ROOT,"functions/_lib/local-relations-loader.js"),lines.join("\n"));
 }
+
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
  const registry=readJson("data/geography/registry.json");
  validateRegistry(registry);
