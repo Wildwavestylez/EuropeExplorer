@@ -5,6 +5,7 @@ const loaders = {
   "it-pantheon": () => import("../../data/geography/local-relations/it-pantheon.json", { assert: { type: "json" } }),
   "it-piazza-navona": () => import("../../data/geography/local-relations/it-piazza-navona.json", { assert: { type: "json" } }),
   "it-roman-forum": () => import("../../data/geography/local-relations/it-roman-forum.json", { assert: { type: "json" } }),
+  "it-st-peters-basilica": () => import("../../data/geography/local-relations/it-st-peters-basilica.json", { assert: { type: "json" } }),
   "it-trevi-fountain": () => import("../../data/geography/local-relations/it-trevi-fountain.json", { assert: { type: "json" } }),
   "it-vatican-museums": () => import("../../data/geography/local-relations/it-vatican-museums.json", { assert: { type: "json" } }),
 };
