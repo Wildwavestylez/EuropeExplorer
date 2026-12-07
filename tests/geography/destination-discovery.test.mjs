@@ -8,6 +8,7 @@ import {onRequest} from "../../functions/[lang]/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 const locales=["cs","de","en","es","fr","it","nl"];
 const romeRoute=await import("../../functions/[lang]/places/italy/rome.js");
+const tivoliRoute=await import("../../functions/[lang]/places/italy/tivoli.js");
 const eligible=d=>d.record_status==="active"&&["source_implemented","published"].includes(d.publication_status);
 const global=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope!=="local_cluster");
 const local=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope==="local_cluster");
@@ -60,6 +61,26 @@ test("Rome city landing page has a credited Colosseum hero and localized editori
     assert.ok(html.includes("Rome_Colosseum_exterior_panorama.jpg"), lang + " Colosseum image");
     assert.ok(html.includes("Nicholas Hartmann"), lang + " image author attribution");
     assert.ok(html.includes("CC BY-SA 4.0"), lang + " image licence");
+    assert.ok(html.includes("BreadcrumbList"), lang + " breadcrumb structured data");
+    assert.ok(html.includes('href="/' + lang + '/places/italy"'), lang + " localized Italy breadcrumb");
+    const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/);
+    assert.ok(match, lang + " editorial story exists");
+    const story = match[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+    assert.ok(story.length >= 700 && story.length <= 800, lang + " story length is " + story.length);
+  }
+});
+
+
+test("Tivoli SSR city landing page has localized editorial stories, verified historic-centre photography and map framing", async () => {
+  for (const lang of locales) {
+    const response = await tivoliRoute.onRequestGet({ params: { lang } });
+    assert.equal(response.status, 200, lang);
+    const html = await response.text();
+    const contractFailures = inspectDestinationHtml(html, { locale: lang, slug: "/places/italy/tivoli", name: "Tivoli", lat: "41.96309", lon: "12.79972", mapLat: "41.96309", mapLon: "12.79972" });
+    assert.deepEqual(contractFailures, [], lang + " Tivoli city landing contract: " + contractFailures.join(", "));
+    assert.ok(html.includes("Tivoli_Historic_center.jpg"), lang + " historic centre image");
+    assert.ok(html.includes("Oursana"), lang + " image author attribution");
+    assert.ok(html.includes("CC0 1.0 Universal Public Domain Dedication"), lang + " image licence");
     assert.ok(html.includes("BreadcrumbList"), lang + " breadcrumb structured data");
     assert.ok(html.includes('href="/' + lang + '/places/italy"'), lang + " localized Italy breadcrumb");
     const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/);
