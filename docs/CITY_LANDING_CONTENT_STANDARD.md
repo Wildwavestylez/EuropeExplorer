@@ -843,6 +843,6 @@ The existing global city network and local city navigation remain separate. This
 - Keep discovery_scope: global for the city hub and discovery_scope: local_cluster for each landmark page.
 - Keep parent_id pointing to the city hub. Add local_discovery_mode: nearest_eight and a stable local_discovery_group value to landmark members. Existing area-cluster members retain their current all-members local navigation behavior; do not silently convert them to nearest-eight pages.
 - The local group is scoped by both parent city and group ID. A landmark from another city or another local group is never a candidate.
-- This is an approved target contract, not a claim that the current local renderer/generator already implements landmark nearest-eight. Do not mark it active until schema validation, local relationship generation/rendering, tests, and deployed pages are verified.
+- The source implementation includes an isolated local generator, per-source relation shards and loader, localized server-rendered hub/member sections, and independent CI generation. The current registry has no eligible `nearest_eight` landmark records, so the real landmark graph is not yet populated. Do not mark it active until records are added, CI passes, and deployed pages are verified.
 
 The detailed data and generation contract is defined in [Destination discovery scopes](DESTINATION_DISCOVERY_SCOPES.md).
