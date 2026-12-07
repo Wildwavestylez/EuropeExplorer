@@ -55,6 +55,7 @@ export function selectTestPlan(changedFiles) {
   const tests = new Set()
   const contractSlugs = new Set()
   let runSpatial = false
+  let runLocal = false
   let runFullGeography = false
   let runBuild = false
   let hasApplicationChange = false
@@ -124,6 +125,7 @@ export function selectTestPlan(changedFiles) {
       add('local-landmark-discovery.test.mjs')
       add('destination-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
+      runLocal = true
       runBuild = true
       hasApplicationChange = true
       reasons.push('local landmark relation generation or generated artifacts changed')
@@ -145,6 +147,7 @@ export function selectTestPlan(changedFiles) {
       add('destination-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
       runSpatial = true
+      runLocal = true
       runBuild = true
       hasApplicationChange = true
       reasons.push('destination registry or generation rules changed')
@@ -298,6 +301,7 @@ export function selectTestPlan(changedFiles) {
     tests: [...tests].sort(),
     contractSlugs: [...contractSlugs].sort(),
     runSpatial,
+    runLocal,
     runFullGeography,
     runBuild: runBuild || hasApplicationChange,
     skipApplicationChecks: !hasNonDocumentationChange,
@@ -318,6 +322,7 @@ function writeGithubOutput(file, plan) {
     'test_files=' + plan.tests.map(name => 'tests/geography/' + name).join(' '),
     'contract_slugs=' + plan.contractSlugs.join(','),
     'run_spatial=' + String(plan.runSpatial),
+    'run_local=' + String(plan.runLocal),
     'run_full_geography=' + String(plan.runFullGeography),
     'run_build=' + String(plan.runBuild),
     'skip_application_checks=' + String(plan.skipApplicationChecks),
