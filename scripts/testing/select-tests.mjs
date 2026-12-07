@@ -188,7 +188,8 @@ export function selectTestPlan(changedFiles) {
       continue
     }
 
-    if (file === 'functions/_lib/local-cluster-discovery.js') {
+    if (file === 'functions/_lib/local-cluster-discovery.js' || file === 'functions/[lang]/places/_middleware.js') {
+      add('local-landmark-discovery.test.mjs')
       add('destination-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
       runBuild = true
