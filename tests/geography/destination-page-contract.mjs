@@ -12,6 +12,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'italy/prato.js', slug: '/places/italy/prato', name: 'Prato', lat: '43.8808', lon: '11.0967', mapLat: '43.88209', mapLon: '11.097585' },
   { file: 'italy/rome.js', slug: '/places/italy/rome', name: 'Rome', lat: '41.9009', lon: '12.4833', mapLat: '41.9009', mapLon: '12.4833' },
   { file: 'italy/rome/colosseum.js', slug: '/places/italy/rome/colosseum', name: 'Colosseum', lat: '41.8902', lon: '12.4922', entityType: 'TouristAttraction' },
+  { file: 'italy/rome/pantheon.js', slug: '/places/italy/rome/pantheon', name: 'Pantheon', lat: '41.898996', lon: '12.476993', entityType: 'TouristAttraction' },
   { file: 'italy/tivoli.js', slug: '/places/italy/tivoli', name: 'Tivoli', lat: '41.96309', lon: '12.79972', mapLat: '41.96309', mapLon: '12.79972' },
   { file: 'italy/cerveteri.js', slug: '/places/italy/cerveteri', name: 'Cerveteri', lat: '41.998362', lon: '12.099153', mapLat: '41.998362', mapLon: '12.099153' },
   { file: 'italy/ladispoli.js', slug: '/places/italy/ladispoli', name: 'Ladispoli', lat: '41.95372', lon: '12.07346', mapLat: '41.95372', mapLon: '12.07346' },
