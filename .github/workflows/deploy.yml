@@ -53,7 +53,7 @@ jobs:
           fi
 
       - name: Install dependencies
-        if: steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.test_files != '' || steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_build == 'true'
+        if: steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.test_files != '' || steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_local == 'true' || steps.plan.outputs.run_build == 'true'
         run: npm install
 
       - name: Synchronize spatial shards with destination registry
@@ -78,6 +78,7 @@ jobs:
             execFileSync('npm', ['run', 'geography:spatial:build'], {stdio: 'inherit'})
             execFileSync('npm', ['run', 'geography:source-index:build'], {stdio: 'inherit'})
             execFileSync('npm', ['run', 'geography:generate'], {stdio: 'inherit'})
+            execFileSync('npm', ['run', 'geography:local:generate'], {stdio: 'inherit'})
             process.exit(0)
           }
 
@@ -127,6 +128,10 @@ jobs:
         if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
         run: npm run geography:generate
 
+      - name: Generate isolated local landmark nearest-eight graph
+        if: steps.plan.outputs.run_local == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        run: npm run geography:local:generate
+
       - name: Test spatial-shard migration and incremental updates
         if: steps.plan.outputs.run_spatial == 'true' && steps.plan.outputs.run_full_geography != 'true'
         run: >
@@ -159,17 +164,21 @@ jobs:
         run: npm run build
 
       - name: Commit generated geography shards
-        if: ((steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true') && github.event_name != 'pull_request') || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        if: ((steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_local == 'true' || steps.plan.outputs.run_full_geography == 'true') && github.event_name != 'pull_request') || (github.event_name == 'push' && github.ref != 'refs/heads/main')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/geography/relations/ data/geography/spatial/ functions/_lib/relations-loader.js
+          git add data/geography/relations/ data/geography/spatial/ data/geography/local-relations/ functions/_lib/relations-loader.js functions/_lib/local-relations-loader.js
           if git diff --cached --quiet; then
             echo "Generated geography shards already match the committed files."
           else
             git commit -m "Regenerate generated geography discovery shards"
             git push origin HEAD:${GITHUB_REF_NAME}
           fi
+
+      - name: Verify local landmark relation artifacts are committed
+        if: steps.plan.outputs.run_local == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        run: git diff --exit-code -- data/geography/local-relations functions/_lib/local-relations-loader.js
 
       - name: Verify generated network is committed
         if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
