@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "it-albano-laziale",
+      "name": "Albano Laziale",
+      "route": "/places/italy/albano-laziale",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.73105,
+        "lon": 12.65813
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Albano Laziale",
+        "de": "Albano Laziale",
+        "en": "Albano Laziale",
+        "es": "Albano Laziale",
+        "fr": "Albano Laziale",
+        "it": "Albano Laziale",
+        "nl": "Albano Laziale"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-castel-gandolfo",
       "name": "Castel Gandolfo",
       "route": "/places/italy/castel-gandolfo",
