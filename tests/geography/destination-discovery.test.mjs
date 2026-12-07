@@ -4,6 +4,7 @@ import registry from "../../data/geography/registry.json" with { type: "json" };
 import relations from "./relation-shard-fixture.mjs";
 import {destinationDiscoveryHtml} from "../../functions/_lib/destination-discovery.js";
 import {localClusterDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
+import ladispoliRelations from "../../data/geography/relations/it-ladispoli.json" with { type: "json" };
 import {onRequest} from "../../functions/[lang]/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 const locales=["cs","de","en","es","fr","it","nl"];
@@ -108,5 +109,26 @@ test("Cerveteri SSR city landing page has seven localized stories, licensed Piaz
     assert.ok(match, lang + " editorial story exists");
     const story = match[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
     assert.ok(story.length >= 700 && story.length <= 800, lang + " story length is " + story.length);
+  }
+});
+
+
+test("Rome city and local-area navigation names are localized in every supported language", () => {
+  const rome = registry.destinations.find(destination => destination.id === "it-rome");
+  assert.ok(rome);
+  const romeAreas = registry.destinations.filter(destination => destination.discovery_scope === "local_cluster" && destination.parent_id === "it-rome");
+  assert.ok(romeAreas.length > 0);
+
+  for (const lang of locales) {
+    assert.ok(rome.localized_names?.[lang], "Rome has a localized name for " + lang);
+    const nearest = ladispoliRelations.locales[lang].find(destination => destination.id === "it-rome");
+    assert.ok(nearest, "Ladispoli nearest-eight includes Rome for " + lang);
+    assert.equal(nearest.name, rome.localized_names[lang], "Ladispoli nearest-eight uses the localized Rome name for " + lang);
+
+    const html = localClusterDiscoveryHtml(lang, "it-rome");
+    for (const area of romeAreas) {
+      assert.ok(area.localized_names?.[lang], area.id + " has a localized name for " + lang);
+      assert.ok(html.includes("<strong>" + area.localized_names[lang] + "</strong>"), area.id + " renders its localized name for " + lang);
+    }
   }
 });
