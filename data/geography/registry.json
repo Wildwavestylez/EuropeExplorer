@@ -1,5 +1,5 @@
 {
-  "registry_version": 156,
+  "registry_version": 157,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-07",
   "supported_languages": [
@@ -6856,6 +6856,45 @@
         "Agylla"
       ],
       "editorial_notes": "Independent global city destination for Cerveteri; the Etruscan heritage informs the city story, while individual landmark details remain in the postal-area data layer.",
+      "created_from": "city_landing_page_research"
+    },
+    {
+      "id": "it-ladispoli",
+      "name": "Ladispoli",
+      "country_code": "IT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/ladispoli",
+      "source_file": "functions/[lang]/places/italy/ladispoli.js",
+      "coordinates": {
+        "lat": 41.95372,
+        "lon": 12.07346
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ladispoli",
+        "de": "Ladispoli",
+        "en": "Ladispoli",
+        "es": "Ladispoli",
+        "fr": "Ladispoli",
+        "it": "Ladispoli",
+        "nl": "Ladispoli"
+      },
+      "aliases": [],
+      "editorial_notes": "Independent global city destination for Ladispoli; distinguish the modern seaside town founded in 1888 from the older Etruscan and Roman heritage of the surrounding coast.",
       "created_from": "city_landing_page_research"
     }
   ]
