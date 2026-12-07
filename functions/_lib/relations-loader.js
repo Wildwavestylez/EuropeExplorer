@@ -145,6 +145,7 @@ const loaders = {
   "it-cerveteri": () => import("../../data/geography/relations/it-cerveteri.json", { assert: { type: "json" } }),
   "it-civitavecchia": () => import("../../data/geography/relations/it-civitavecchia.json", { assert: { type: "json" } }),
   "it-fiumicino": () => import("../../data/geography/relations/it-fiumicino.json", { assert: { type: "json" } }),
+  "it-frascati": () => import("../../data/geography/relations/it-frascati.json", { assert: { type: "json" } }),
   "it-ladispoli": () => import("../../data/geography/relations/it-ladispoli.json", { assert: { type: "json" } }),
   "it-prato": () => import("../../data/geography/relations/it-prato.json", { assert: { type: "json" } }),
   "it-rome": () => import("../../data/geography/relations/it-rome.json", { assert: { type: "json" } }),

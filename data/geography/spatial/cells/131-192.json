@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "it-frascati",
+      "name": "Frascati",
+      "route": "/places/italy/frascati",
+      "country_code": "IT",
+      "type": "city",
+      "coordinates": {
+        "lat": 41.80766,
+        "lon": 12.68034
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frascati",
+        "de": "Frascati",
+        "en": "Frascati",
+        "es": "Frascati",
+        "fr": "Frascati",
+        "it": "Frascati",
+        "nl": "Frascati"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "it-ladispoli",
       "name": "Ladispoli",
       "route": "/places/italy/ladispoli",
