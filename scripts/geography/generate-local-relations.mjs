@@ -90,6 +90,13 @@ function writeLocalRelationLoader(output){
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
  const registry=readJson("data/geography/registry.json");
+ validateRegistry(registry);
+ for(const destination of registry.destinations.filter(d=>d.record_status==="active"&&["source_implemented","published"].includes(d.publication_status)&&d.discovery_scope==="local_cluster"&&d.local_discovery_mode==="nearest_eight")){
+  const sourceFile=path.resolve(ROOT,destination.source_file||"");
+  if(!destination.source_file||!sourceFile.startsWith(ROOT+path.sep)||!fs.existsSync(sourceFile)){
+   throw Error("Missing implemented source file for local landmark "+destination.id+": "+(destination.source_file||"(none)"));
+  }
+ }
  const output=buildLocalLandmarkRelations(registry);
  writeLocalRelationShards(output);
  writeLocalRelationLoader(output);
