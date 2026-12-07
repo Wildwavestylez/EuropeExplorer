@@ -166,6 +166,24 @@ export function selectTestPlan(changedFiles) {
       continue
     }
 
+    if (file === 'functions/_lib/local-cluster-discovery.js') {
+      add('destination-discovery.test.mjs')
+      add('pages-functions-relations.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('local city-cluster renderer changed; validating global/local navigation and production build')
+      continue
+    }
+
+    if (file === 'functions/[lang]/places/italy/rome.js' || file.startsWith('functions/[lang]/places/italy/rome/')) {
+      add('destination-discovery.test.mjs')
+      add('pages-functions-relations.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('Rome hub or area route changed; validating its localized navigation and production build')
+      continue
+    }
+
     if (file === 'functions/_lib/prague-navigation.js') {
       add('prague-navigation.test.mjs')
       runBuild = true

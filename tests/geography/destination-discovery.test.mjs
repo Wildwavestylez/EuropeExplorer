@@ -6,6 +6,7 @@ import {destinationDiscoveryHtml} from "../../functions/_lib/destination-discove
 import {localClusterDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
 import {onRequest} from "../../functions/[lang]/places/_middleware.js";
 const locales=["cs","de","en","es","fr","it","nl"];
+const romeRoute=await import("../../functions/[lang]/places/italy/rome.js");
 const eligible=d=>d.record_status==="active"&&["source_implemented","published"].includes(d.publication_status);
 const global=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope!=="local_cluster");
 const local=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope==="local_cluster");
@@ -22,3 +23,18 @@ test("middleware independently injects global and local navigation for the Rome 
 test("middleware injects only local navigation into Rome cluster members",async()=>{for(const d of local){const request=new Request("https://europe-explorer.org/en"+d.route);const response=await onRequest({request,next:async()=>new Response("<html><main><h1>Area</h1></main></html>",{headers:{"content-type":"text/html"}})});const html=await response.text();assert.match(html,/id="destination-local-cluster"/,d.id);assert.doesNotMatch(html,/id="destination-discovery"/,d.id);}});
 test("middleware preserves West Bohemia regional discovery",async()=>{const d=registry.destinations.find(x=>x.id==="cz-plzen");const request=new Request("https://europe-explorer.org/cs"+d.route);const response=await onRequest({request,next:async()=>new Response('<html><main><section id="west-bohemia-related"></section></main></html>',{headers:{"content-type":"text/html"}})});const html=await response.text();assert.equal((html.match(/destination-discovery/g)||[]).length,0);assert.match(html,/west-bohemia-related/);});
 test("middleware leaves unregistered routes unchanged",async()=>{const request=new Request("https://europe-explorer.org/cs/places/czechia/not-registered");const response=await onRequest({request,next:async()=>new Response("<html><main>Original</main></html>",{headers:{"content-type":"text/html"}})});assert.equal(await response.text(),"<html><main>Original</main></html>");});
+
+test("Rome SSR hub receives its localized local-cluster navigation from shared middleware",async()=>{
+ const destination=registry.destinations.find(d=>d.id==="it-rome");
+ for(const lang of locales){
+  const sourceResponse=await romeRoute.onRequestGet({params:{lang}});
+  assert.equal(sourceResponse.status,200,lang);
+  const sourceHtml=await sourceResponse.text();
+  assert.ok(!sourceHtml.includes('class="area-link"'),lang+" legacy hard-coded area cards are removed");
+  const response=await onRequest({request:new Request("https://europe-explorer.org/"+lang+destination.route),next:async()=>new Response(sourceHtml,{headers:{"content-type":"text/html; charset=utf-8"}})});
+  const html=await response.text();
+  assert.match(html,/id="destination-discovery"/,lang+" global discovery remains");
+  assert.match(html,/id="destination-local-cluster"/,lang+" local cluster is injected");
+  for(const member of local)assert.ok(html.includes('href="/'+lang+member.route+'"'),lang+" hub links to "+member.id);
+ }
+});
