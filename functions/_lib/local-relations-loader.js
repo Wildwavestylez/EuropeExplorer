@@ -1,6 +1,8 @@
 // Generated local landmark relation-shard loader. Do not edit by hand.
 // These imports are separate from the global nearest-eight relation loader.
-const loaders = {};
+const loaders = {
+  "it-colosseum": () => import("../../data/geography/local-relations/it-colosseum.json", { assert: { type: "json" } }),
+};
 
 export async function getLocalLandmarkRelations(id) {
   const load = loaders[id];
