@@ -15,7 +15,8 @@
     "geography:spatial:build": "node scripts/geography/build-spatial-shards.mjs",
     "geography:spatial:check": "node scripts/geography/build-spatial-shards.mjs --check",
     "geography:source-index:build": "node scripts/geography/generate-source-index.mjs",
-    "geography:source-index:check": "node scripts/geography/generate-source-index.mjs --check"
+    "geography:source-index:check": "node scripts/geography/generate-source-index.mjs --check",
+    "geography:local:generate": "node scripts/geography/generate-local-relations.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
