@@ -198,3 +198,11 @@ test('local landmark generation changes select isolated local checks without reb
   assert.equal(registry.runLocal, true)
   assert.equal(registry.runSpatial, true)
 })
+
+test('local discovery validator changes do not rebuild global spatial shards', () => {
+  const plan = selectTestPlan(['scripts/geography/validate-registry.mjs'])
+  assert.equal(plan.runLocal, true)
+  assert.equal(plan.runSpatial, false)
+  assert.ok(plan.tests.includes('generator.test.mjs'))
+  assert.ok(plan.tests.includes('local-landmark-discovery.test.mjs'))
+})
