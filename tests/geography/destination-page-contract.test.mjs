@@ -208,3 +208,21 @@ test('Albano Laziale localized stories and Porta Pretoria photo attribution sati
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
   }
 })
+
+
+test('Frascati localized stories and Villa Aldobrandini photo attribution satisfy the destination contract', async () => {
+  const route = await import(new URL('../../functions/[lang]/places/italy/frascati.js', import.meta.url))
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const response = await route.onRequestGet({ params: { lang: locale } })
+    assert.equal(response.status, 200, 'Frascati page returns HTTP 200 for ' + locale)
+    const html = await response.text()
+    assert.ok(html.includes('Villa_Aldobrandini_Frascati.jpg'), 'Villa Aldobrandini photo is present for ' + locale)
+    assert.ok(html.includes('RobMan69'), 'photo author attribution is present for ' + locale)
+    assert.ok(html.includes('CC BY-SA 4.0'), 'photo license is present for ' + locale)
+    assert.ok(html.includes('country=IT'), 'map deep link targets Italy for ' + locale)
+    assert.ok(html.includes('lat=41.80766') && html.includes('lon=12.68034') && html.includes('zoom=17'), 'map deep link is centred on Piazza San Pietro for ' + locale)
+    assert.ok(html.includes('rel="canonical"') && html.includes('/' + locale + '/places/italy/frascati'), 'localized canonical route is present for ' + locale)
+    const story = extractStory(html, 'Frascati', locale)
+    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+  }
+})
