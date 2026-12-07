@@ -7,7 +7,7 @@ const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 const PAGE = { slug:'/places/italy/rome/trevi-fountain', name:'Trevi Fountain', lat:'41.900765', lon:'12.483238', mapLat:'41.900765', mapLon:'12.483238', entityType:'TouristAttraction' }
 function story(html) {
- const match=html.match(/<section class="story"[^>]*><article><h2[^>]*>[\\s\\S]*?<\\/h2><p>([\\s\\S]*?)<\\/p>/)
+ const match=html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
  assert.ok(match,'Trevi editorial story must be rendered')
  return match[1].replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>')
 }
