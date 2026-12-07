@@ -1,0 +1,467 @@
+{
+  "destination_id": "it-ladispoli",
+  "locales": {
+    "cs": [
+      {
+        "id": "it-cerveteri",
+        "name": "Cerveteri",
+        "route": "/places/italy/cerveteri",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "it-prato",
+        "name": "Prato",
+        "route": "/places/italy/prato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 229
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 628
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salcburk",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 654
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Zámek Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 768
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipensko",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 771
+      }
+    ],
+    "de": [
+      {
+        "id": "it-cerveteri",
+        "name": "Cerveteri",
+        "route": "/places/italy/cerveteri",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "it-prato",
+        "name": "Prato",
+        "route": "/places/italy/prato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 229
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 628
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 654
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Schloss Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 768
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-Gebiet",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 771
+      }
+    ],
+    "en": [
+      {
+        "id": "it-cerveteri",
+        "name": "Cerveteri",
+        "route": "/places/italy/cerveteri",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "it-prato",
+        "name": "Prato",
+        "route": "/places/italy/prato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 229
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 628
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 654
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Schönbrunn Palace",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 768
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno Region",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 771
+      }
+    ],
+    "es": [
+      {
+        "id": "it-cerveteri",
+        "name": "Cerveteri",
+        "route": "/places/italy/cerveteri",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tívoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "it-prato",
+        "name": "Prato",
+        "route": "/places/italy/prato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 229
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 628
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 654
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Palacio de Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 768
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Región de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 771
+      }
+    ],
+    "fr": [
+      {
+        "id": "it-cerveteri",
+        "name": "Cerveteri",
+        "route": "/places/italy/cerveteri",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "it-prato",
+        "name": "Prato",
+        "route": "/places/italy/prato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 229
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 628
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzbourg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 654
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Château de Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 768
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Région de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 771
+      }
+    ],
+    "it": [
+      {
+        "id": "it-cerveteri",
+        "name": "Cerveteri",
+        "route": "/places/italy/cerveteri",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "it-prato",
+        "name": "Prato",
+        "route": "/places/italy/prato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 229
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 628
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salisburgo",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 654
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Palazzo di Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 768
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Regione di Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 771
+      }
+    ],
+    "nl": [
+      {
+        "id": "it-cerveteri",
+        "name": "Cerveteri",
+        "route": "/places/italy/cerveteri",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "it-rome",
+        "name": "Řím",
+        "route": "/places/italy/rome",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "it-tivoli",
+        "name": "Tivoli",
+        "route": "/places/italy/tivoli",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "it-prato",
+        "name": "Prato",
+        "route": "/places/italy/prato",
+        "country_code": "IT",
+        "type": "city",
+        "distance_km": 229
+      },
+      {
+        "id": "at-graz",
+        "name": "Graz",
+        "route": "/places/austria/graz",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 628
+      },
+      {
+        "id": "at-salzburg",
+        "name": "Salzburg",
+        "route": "/places/austria/salzburg",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 654
+      },
+      {
+        "id": "at-schoenbrunn",
+        "name": "Paleis Schönbrunn",
+        "route": "/places/austria/schoenbrunn",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 768
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-regio",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 771
+      }
+    ]
+  }
+}

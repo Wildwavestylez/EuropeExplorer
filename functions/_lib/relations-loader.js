@@ -140,6 +140,7 @@ const loaders = {
   "cz-zlin": () => import("../../data/geography/relations/cz-zlin.json", { assert: { type: "json" } }),
   "cz-znojmo": () => import("../../data/geography/relations/cz-znojmo.json", { assert: { type: "json" } }),
   "it-cerveteri": () => import("../../data/geography/relations/it-cerveteri.json", { assert: { type: "json" } }),
+  "it-ladispoli": () => import("../../data/geography/relations/it-ladispoli.json", { assert: { type: "json" } }),
   "it-prato": () => import("../../data/geography/relations/it-prato.json", { assert: { type: "json" } }),
   "it-rome": () => import("../../data/geography/relations/it-rome.json", { assert: { type: "json" } }),
   "it-tivoli": () => import("../../data/geography/relations/it-tivoli.json", { assert: { type: "json" } }),
