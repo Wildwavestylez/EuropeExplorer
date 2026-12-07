@@ -15,6 +15,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'italy/rome/pantheon.js', slug: '/places/italy/rome/pantheon', name: 'Pantheon', lat: '41.898996', lon: '12.476993', entityType: 'TouristAttraction' },
   { file: 'italy/rome/roman-forum.js', slug: '/places/italy/rome/roman-forum', name: 'Roman Forum', lat: '41.892461', lon: '12.483667', entityType: 'TouristAttraction' },
   { file: 'italy/rome/piazza-navona.js', slug: '/places/italy/rome/piazza-navona', name: 'Piazza Navona', lat: '41.899004', lon: '12.473061', entityType: 'TouristAttraction' },
+  { file: 'italy/rome/vatican-museums.js', slug: '/places/italy/rome/vatican-museums', name: 'Vatican Museums', lat: '41.906994', lon: '12.453481', entityType: 'TouristAttraction' },
   { file: 'italy/tivoli.js', slug: '/places/italy/tivoli', name: 'Tivoli', lat: '41.96309', lon: '12.79972', mapLat: '41.96309', mapLon: '12.79972' },
   { file: 'italy/cerveteri.js', slug: '/places/italy/cerveteri', name: 'Cerveteri', lat: '41.998362', lon: '12.099153', mapLat: '41.998362', mapLon: '12.099153' },
   { file: 'italy/ladispoli.js', slug: '/places/italy/ladispoli', name: 'Ladispoli', lat: '41.95372', lon: '12.07346', mapLat: '41.95372', mapLon: '12.07346' },
