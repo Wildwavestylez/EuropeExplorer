@@ -31,7 +31,7 @@ export function buildLocalLandmarkRelations(registry,{limit=8}={}){
       &&candidate.local_discovery_group===source.local_discovery_group
       &&candidate.supported_languages.includes(locale))
     .map(candidate=>({destination:candidate,distance:haversineKm(source.coordinates,candidate.coordinates)}))
-    .sort((a,b)=>a.distance-b.distance||a.destination.id.localeCompare(b.destination.id))
+    .sort((a,b)=>a.distance-b.distance||(a.destination.id<b.destination.id?-1:a.destination.id>b.destination.id?1:0))
     .slice(0,limit)
     .map(({destination,distance})=>({
       id:destination.id,
