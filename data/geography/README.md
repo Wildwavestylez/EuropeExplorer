@@ -215,3 +215,14 @@ The detailed editorial, accessibility, structured-data, and validation requireme
 The registry supports a planned separation between the Europe-wide nearest-eight network and local visitor-area clusters within major cities. The city hub remains global; explicitly assigned local-cluster members are excluded from the global graph as both sources and candidates. Local navigation is rendered separately from the precomputed global relation shards.
 
 The complete architecture, registry contract, generation requirements, first Rome application, and acceptance tests are documented in [Destination discovery scopes](../../docs/DESTINATION_DISCOVERY_SCOPES.md). This is an implementation specification; do not treat the feature as active until the schema, registry, generators, runtime renderer, middleware, generated artifacts, and tests have all been migrated together.
+
+
+### Global and local discovery scopes — 7 December 2026
+
+The optional registry property `discovery_scope` preserves the established global behaviour by default: omitted or `global` records participate in the Europe-wide nearest-eight network. Explicit `local_cluster` records are excluded as both global sources and candidates and require a `parent_id` pointing to a global hub. Parent-child metadata alone never changes scope.
+
+The first local cluster is Rome. `it-rome` remains global; `it-rome-ancient`, `it-rome-historic-centre`, `it-rome-north-villa-borghese`, `it-rome-trastevere`, and `it-vatican` are local members. Vatican City retains country code `VA`. The hub and member pages receive a separate localized server-rendered local-navigation section. The hub's former manually maintained area list is replaced by the shared renderer.
+
+Spatial shards, source-impact indexes, global relation shards, and the generated loader are rebuilt from global-scope eligible records only. Incremental `--add` remains available for one new global destination only; local-cluster additions and any scope/parent reassignment require a full spatial-index, source-index, and nearest-eight rebuild. Ordinary destinations without `discovery_scope` need no change to their normal creation workflow.
+
+The current migration contains ${globals.length} eligible global destinations and five eligible Rome local-cluster members. Do not mark the feature production-verified until the migration commit passes CI/build and the deployed Rome hub/member pages have been checked. The interactive map and its deep-link contract are unchanged.

@@ -1,6 +1,6 @@
 # Destination discovery scopes — global network and local city clusters
 
-**Status:** Approved architecture proposal for implementation.  
+**Status:** Implemented in source and generated geography artifacts on the feature branch; CI and production verification pending.  
 **First application:** Rome (IT), including its five visitor-area pages and the Vatican area page.  
 **Scope:** Destination landing-page discovery only. The interactive map and its data remain out of scope.
 
