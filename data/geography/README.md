@@ -223,6 +223,22 @@ The optional registry property `discovery_scope` preserves the established globa
 
 The first local cluster is Rome. `it-rome` remains global; `it-rome-ancient`, `it-rome-historic-centre`, `it-rome-north-villa-borghese`, `it-rome-trastevere`, and `it-vatican` are local members. Vatican City retains country code `VA`. The hub and member pages receive a separate localized server-rendered local-navigation section. The hub's former manually maintained area list is replaced by the shared renderer.
 
+### Local landmark nearest-eight — approved target contract (not yet implemented)
+
+The current local_cluster behavior for city-area pages remains unchanged. A second local mode is approved for standalone landmark pages:
+
+- City hubs remain global and retain their unchanged global nearest-eight relations.
+- Landmark pages use discovery_scope: local_cluster, parent_id equal to the city hub, local_discovery_mode: nearest_eight, and a stable local_discovery_group such as landmarks.
+- The city hub lists every eligible landmark page in a dedicated index section placed above its global nearest-eight section. The index is not limited to eight.
+- Each landmark page receives up to eight nearest other eligible landmarks from the same parent hub and same local group, ranked by exact Haversine distance from each landmark's own coordinates, with stable-ID tie-breaking. Self-links and duplicates are excluded; candidates are filtered by implemented locale routes.
+- If fewer than eight candidates exist, show all available candidates. Each page calculates its list independently; links are not required to be reciprocal.
+- The landmark page links separately to its parent city. That parent link does not count toward the eight local landmark peers.
+- No landmark may enter the global relation shards, global source-impact index, or any city's global nearest-eight candidate set. Local landmark relations require their own generated output and tests.
+- Existing area pages without the new mode keep their current all-members sibling navigation. Do not silently convert them to nearest-eight.
+
+The registry schema and documentation may define these optional fields before runtime support exists. Treat this as an approved target contract only. Do not mark the feature active or hand-author links as if they were generated nearest-eight results until the local generator, renderer, tests, and deployed pages are implemented and verified.
+
+
 Spatial shards, source-impact indexes, global relation shards, and the generated loader are rebuilt from global-scope eligible records only. Incremental `--add` remains available for one new global destination only; local-cluster additions and any scope/parent reassignment require a full spatial-index, source-index, and nearest-eight rebuild. Ordinary destinations without `discovery_scope` need no change to their normal creation workflow.
 
 The current migration contains 160 eligible global destinations and five eligible Rome local-cluster members. Do not mark the feature production-verified until the migration commit passes CI/build and the deployed Rome hub/member pages have been checked. The interactive map and its deep-link contract are unchanged.
