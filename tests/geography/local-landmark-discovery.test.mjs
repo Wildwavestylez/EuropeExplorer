@@ -3,6 +3,10 @@ import assert from "node:assert/strict";
 import {buildLocalLandmarkRelations,haversineKm} from "../../scripts/geography/generate-local-relations.mjs";
 import {validateRegistry} from "../../scripts/geography/validate-registry.mjs";
 import {localLandmarkDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
+import Ajv2020 from "ajv/dist/2020.js";
+import addFormats from "ajv-formats";
+import geographySchema from "../../data/geography/registry.schema.json" assert {type:"json"};
+import realRegistry from "../../data/geography/registry.json" assert {type:"json"};
 
 const locales=["cs","en"];
 const place=(id,lat,lon,extra={})=>({
@@ -16,6 +20,32 @@ const place=(id,lat,lon,extra={})=>({
 const hub={id:"it-rome",name:"Rome",country_code:"IT",type:"city",significance_tier:"tier_1",record_status:"active",publication_status:"published",route:"/places/italy/rome",source_file:"functions/[lang]/places/italy/rome.js",coordinates:{lat:41.9,lon:12.5},parent_id:null,supported_languages:[...locales]};
 const otherHub={...hub,id:"other-city",name:"Other city",route:"/places/italy/other-city"};
 const registry=destinations=>({registry_version:1,destinations:[hub,otherHub,...destinations]});
+
+test("geography JSON Schema accepts valid local landmarks and rejects inconsistent local metadata",()=>{
+ const ajv=new Ajv2020({allErrors:true});
+ addFormats(ajv);
+ const validate=ajv.compile(geographySchema);
+ assert.equal(validate(realRegistry),true,JSON.stringify(validate.errors));
+ const localRecord={
+  id:"it-rome-schema-test",name:"Schema test landmark",country_code:"IT",type:"landmark",
+  significance_tier:"tier_3",record_status:"active",publication_status:"source_implemented",
+  route:"/places/italy/rome/schema-test-landmark",
+  source_file:"functions/[lang]/places/italy/rome/schema-test-landmark.js",
+  coordinates:{lat:41.9,lon:12.5},parent_id:"it-rome",supported_languages:["cs","en"],
+  discovery_scope:"local_cluster",local_discovery_mode:"nearest_eight",local_discovery_group:"landmarks"
+ };
+ const valid=structuredClone(realRegistry);
+ valid.destinations.push(localRecord);
+ assert.equal(validate(valid),true,JSON.stringify(validate.errors));
+ const globalMode=structuredClone(valid);
+ globalMode.destinations.at(-1).discovery_scope="global";
+ globalMode.destinations.at(-1).local_discovery_mode="all_members";
+ delete globalMode.destinations.at(-1).local_discovery_group;
+ assert.equal(validate(globalMode),false,"local mode must never be attached to a global destination");
+ const orphanGroup=structuredClone(valid);
+ delete orphanGroup.destinations.at(-1).local_discovery_mode;
+ assert.equal(validate(orphanGroup),false,"local group requires nearest_eight mode");
+});
 
 test("Haversine returns zero for identical points and positive distances",()=>{
  assert.equal(haversineKm({lat:41.9,lon:12.5},{lat:41.9,lon:12.5}),0);
