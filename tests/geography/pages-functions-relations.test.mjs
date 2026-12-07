@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" assert {type: "json"};
 import {getDestinationRelations} from "../../functions/_lib/relations-loader.js";
 import {destinationDiscoveryHtml} from "../../functions/_lib/destination-discovery.js";
+import {localClusterDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
 import {onRequest} from "../../functions/[lang]/places/_middleware.js";
 
 
@@ -32,6 +33,7 @@ test("Belvedere SSR landing page renders its researched story and photo credit i
 const eligible = registry.destinations.filter(destination =>
   destination.record_status === "active"
   && ["source_implemented", "published"].includes(destination.publication_status)
+  && destination.discovery_scope !== "local_cluster"
 );
 
 test("Pages Functions relation loader resolves every eligible destination shard and locale", async () => {
@@ -102,4 +104,23 @@ test("Cloudflare Pages destination middleware injects the generated discovery se
   const html = await response.text();
   assert.match(html, /id="destination-discovery"/);
   assert.ok(html.indexOf('id="destination-discovery"') < html.indexOf("</main>"));
+});
+
+const localMembers = registry.destinations.filter(destination =>
+  destination.record_status === "active"
+  && ["source_implemented", "published"].includes(destination.publication_status)
+  && destination.discovery_scope === "local_cluster"
+);
+
+test("local-cluster destinations are excluded from global relation shards and use local navigation", async () => {
+  assert.equal(localMembers.length, 5);
+  for (const member of localMembers) {
+    assert.equal(await getDestinationRelations(member.id), null, member.id + " has no global relation shard");
+    for (const locale of member.supported_languages) {
+      assert.equal(await destinationDiscoveryHtml(locale, member.id), "", member.id + "/" + locale + " has no global section");
+      const html = localClusterDiscoveryHtml(locale, member.id);
+      assert.match(html, /id="destination-local-cluster"/, member.id + "/" + locale);
+      assert.ok(html.includes("/" + locale + "/places/italy/rome"), member.id + " links to its global parent");
+    }
+  }
 });
