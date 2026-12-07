@@ -194,6 +194,16 @@ Pravidla evropské globální sítě v části 6 platí pro běžné městské a
 
 ### Památkové stránky
 
+### Obrázky v kartách památek — povinné pravidlo
+
+- Každá karta památky v lokálním seznamu i v sekci nejbližších památek musí mít reprezentativní fotografii cílové památky v pravé části karty, stejně jako ostatní destination navigation cards podle standardu v `docs/CITY_LANDING_CONTENT_STANDARD.md`.
+- Použij stejný ověřený obrazový asset, který je evidovaný u vlastní landing page dané památky (přednostně její kanonickou `PHOTO.src` nebo centrální metadata obrázku). Nevybírej náhodnou fotografii ani obrázek jiné památky.
+- Před nasazením ověř, že každý použitý obrázek skutečně existuje, zobrazuje správné místo a má doloženého autora, zdroj a licenci. URL nikdy neupravuj odhadem.
+- Karta bez ověřené fotografie může zůstat textová pouze tehdy, když se vhodný licencovaný obrázek nepodaří doložit. Nesmí zobrazit prázdný rámeček, rozbitý obrázek ani text alternativního popisku.
+- Fotografie v kartě je náhled: použij stabilní rozměr, `object-fit: cover`, lazy loading a `alt=""`, pokud je název památky již uveden v textu karty. Celá karta včetně fotografie musí zůstat jediným odkazem.
+- Při kontrole stránky ověř nejen hlavní fotografii landing page, ale také fotografie všech vykreslených karet lokálního clusteru. Chybějící fotografie u konkrétní destinace je chyba implementace, nikoli důvod k trvalému vynechání obrázku, pokud má cílová stránka ověřený asset.
+
+
 - Každá památka s vlastní landing page má vlastní stabilní ID, route, ověřené reprezentativní souřadnice, obsah a lokalizované SEO.
 - Památková stránka je členem lokálního clusteru svého mateřského města a **nesmí být zdrojem ani kandidátem globální evropské sítě měst**.
 - Každá památková stránka dostává vlastní seznam až osmi nejbližších způsobilých památek ze stejného mateřského města a stejné lokální skupiny (například landmarks). Nepoužívej jako kandidáty běžné městské stránky, okolní města, oblasti ani památky z jiného města či skupiny.
