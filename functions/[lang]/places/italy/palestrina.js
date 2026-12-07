@@ -149,7 +149,7 @@ export async function onRequestGet({ params }) {
   const frame = renderDestinationFrame({ lang, languageLinks, countryHref, countryLabel: COUNTRY[lang], footerHref: countryHref, footerLabel: t.back })
   const discovery = await destinationDiscoveryHtml(lang, 'it-palestrina')
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'City', name: 'Palestrina', alternateName: ['Tusculum Novum'], containedInPlace: { '@type': 'AdministrativeArea', name: 'Lazio' }, description: t.description, url: canonical, geo: { '@type': 'GeoCoordinates', latitude: 41.8389, longitude: 12.8925 } },
+    { '@context': 'https://schema.org', '@type': 'City', name: 'Palestrina', alternateName: ['Tusculum Novum'], containedInPlace: { '@type': 'AdministrativeArea', name: 'Lazio' }, description: t.description, url: canonical, geo: { '@type': 'GeoCoordinates', latitude: 41.8390, longitude: 12.8912 } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: COUNTRY[lang], item: SITE + '/' + lang + '/places/italy' },
       { '@type': 'ListItem', position: 2, name: 'Palestrina', item: canonical }
