@@ -33,7 +33,7 @@ export function localClusterDiscoveryHtml(lang,id){
 }
 
 const LANDMARK_PHOTOS={
- "it-rome":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Rome_skyline_panorama.jpg/640px-Rome_skyline_panorama.jpg",alt:"Rome skyline"},
+ "it-rome":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Rome_Colosseum_exterior_panorama.jpg/640px-Rome_Colosseum_exterior_panorama.jpg",alt:"Rome skyline"},
  "it-trevi-fountain":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Fontana_di_Trevi_-_panoramio_-_Vlad_Lesnov.jpg/640px-Fontana_di_Trevi_-_panoramio_-_Vlad_Lesnov.jpg",alt:"Trevi Fountain"},
  "it-pantheon":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Ext%C3%A9rieur_du_Panth%C3%A9on_%C3%A0_Rome.jpg/640px-Ext%C3%A9rieur_du_Panth%C3%A9on_%C3%A0_Rome.jpg",alt:"Pantheon in Rome"},
  "it-colosseum":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Exterior_of_the_Colosseum_%282%29.jpg/640px-Exterior_of_the_Colosseum_%282%29.jpg",alt:"Colosseum in Rome"}
