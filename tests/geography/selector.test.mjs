@@ -206,3 +206,12 @@ test('local discovery validator changes do not rebuild global spatial shards', (
   assert.ok(plan.tests.includes('generator.test.mjs'))
   assert.ok(plan.tests.includes('local-landmark-discovery.test.mjs'))
 })
+
+test('registry schema changes validate local discovery contracts without global spatial regeneration', () => {
+  const plan = selectTestPlan(['data/geography/registry.schema.json'])
+  assert.equal(plan.runLocal, true)
+  assert.equal(plan.runSpatial, false)
+  assert.equal(plan.runBuild, true)
+  assert.ok(plan.tests.includes('local-landmark-discovery.test.mjs'))
+  assert.ok(plan.tests.includes('generator.test.mjs'))
+})

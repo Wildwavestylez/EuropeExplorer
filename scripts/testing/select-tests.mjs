@@ -142,7 +142,19 @@ export function selectTestPlan(changedFiles) {
       continue
     }
 
-    if (file === 'data/geography/registry.json' || file === 'data/geography/registry.schema.json' || file === 'data/geography/rules.json') {
+    if (file === 'data/geography/registry.schema.json') {
+      add('generator.test.mjs')
+      add('local-landmark-discovery.test.mjs')
+      add('destination-discovery.test.mjs')
+      add('pages-functions-relations.test.mjs')
+      runLocal = true
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('destination registry schema changed; validating local discovery metadata without rebuilding global spatial indexes')
+      continue
+    }
+
+    if (file === 'data/geography/registry.json' || file === 'data/geography/rules.json') {
       add('countries.test.mjs')
       add('generator.test.mjs')
       add('destination-discovery.test.mjs')
