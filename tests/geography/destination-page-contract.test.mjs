@@ -222,6 +222,11 @@ test('Frascati localized stories and Villa Aldobrandini photo attribution satisf
     assert.ok(html.includes('country=IT'), 'map deep link targets Italy for ' + locale)
     assert.ok(html.includes('lat=41.80766') && html.includes('lon=12.68034') && html.includes('zoom=17'), 'map deep link is centred on Piazza San Pietro for ' + locale)
     assert.ok(html.includes('rel="canonical"') && html.includes('/' + locale + '/places/italy/frascati'), 'localized canonical route is present for ' + locale)
+    assert.ok(html.includes('id="destination-discovery"'), 'Europe-wide discovery section is rendered for ' + locale)
+    assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, 'Frascati shows exactly eight generated nearest destinations for ' + locale)
+    const hero = html.slice(html.indexOf('<section class="hero"'), html.indexOf('</section>'))
+    assert.ok(hero.indexOf('class="cta"') >= 0 && hero.indexOf('class="cta"') < hero.indexOf('class="photo-wrap"'), 'mobile-first hero places the map CTA before the photograph for ' + locale)
+    assert.ok(html.includes('og:image:alt') && html.includes('twitter:image:alt'), 'social image accessibility text is present for ' + locale)
     const story = extractStory(html, 'Frascati', locale)
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
   }
