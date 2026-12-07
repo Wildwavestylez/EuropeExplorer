@@ -120,6 +120,16 @@ export function selectTestPlan(changedFiles) {
       continue
     }
 
+    if (file === 'scripts/geography/generate-local-relations.mjs' || file.startsWith('data/geography/local-relations/')) {
+      add('local-landmark-discovery.test.mjs')
+      add('destination-discovery.test.mjs')
+      add('pages-functions-relations.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('local landmark relation generation or generated artifacts changed')
+      continue
+    }
+
     if (file.startsWith('scripts/geography/') || file.startsWith('data/geography/spatial/')) {
       runSpatial = true
       runBuild = true
@@ -163,6 +173,15 @@ export function selectTestPlan(changedFiles) {
       runBuild = true
       hasApplicationChange = true
       reasons.push('shared discovery integration tests cover all registered destinations and locales')
+      continue
+    }
+
+    if (file === 'functions/_lib/local-relations-loader.js') {
+      add('local-landmark-discovery.test.mjs')
+      add('pages-functions-relations.test.mjs')
+      add('destination-discovery.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
       continue
     }
 
