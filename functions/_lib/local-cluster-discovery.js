@@ -74,7 +74,7 @@ export async function localLandmarkDiscoveryHtml(lang,id,options={}){
  }
  const card=(d,label,extra="")=>{
   const photo=LANDMARK_PHOTOS[d.id];
-  const image=photo?'<span class="destination-local-card-media"><img src="'+esc(photo.src)+'" alt="'+esc(name(d,lang)+' — '+photo.alt)+'" loading="lazy" decoding="async"></span>':"";
+  const image=photo?'<span class="destination-local-card-media"><img src="'+esc(photo.src)+'" alt="" loading="lazy" decoding="async"></span>':"";
   return '<a class="destination-local-card destination-local-landmark-card '+extra+'" href="/'+lang+esc(d.route)+'"><span class="destination-local-card-copy"><strong>'+esc(name(d,lang))+'</strong><span>'+esc(label)+'</span></span>'+image+'</a>';
  };
  const cards=items.map(d=>card(d,copy.label)).join("");
