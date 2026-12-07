@@ -30,7 +30,8 @@ const LANGS = {
     "fact": "Římský odtokový tunel jezera Albano byl vytesán do skály už roku 398 př. n. l. a měří přibližně 1,5 kilometru.",
     "imageAlt": "Apoštolský palác na náměstí Piazza della Libertà v Castel Gandolfo",
     "photoCredit": "Foto: Marco Velliscig · licence CC BY-SA 4.0",
-    "back": "Zpět na Itálii"
+    "back": "Zpět na Itálii",
+    "story": "Na svahu nad jezerem Albano se dějiny Castel Gandolfa vrství od antického Říma. Císař Domitianus tu v letech 81–96 n. l. vybudoval rozsáhlou rezidenci; její terasy, vodní stavby a ruiny dnes leží v areálu papežských vil. Jméno města připomíná rodinu Gandolfi, která zde kolem roku 1200 postavila hrad. Později panství drželi Savelliové, než je roku 1596 převzala Apoštolská komora a roku 1604 připadlo Svatému stolci. Urban VIII. nechal palác upravit a v roce 1626 zde poprvé pobýval jako papež. Piazza della Libertà dodnes dominuje palác a Berniniho kostel sv. Tomáše z Villanovy. Bývalá letní rezidence je dnes muzeem; pod městem navíc Římané už roku 398 př. n. l. vytesali odtokový tunel jezera, který funguje dodnes."
   },
   "de": {
     "locale": "de_IT",
@@ -45,7 +46,8 @@ const LANGS = {
     "fact": "Der römische Abflussstollen des Albaner Sees wurde bereits 398 v. Chr. in den Fels gehauen und ist etwa 1,5 Kilometer lang.",
     "imageAlt": "Der Apostolische Palast an der Piazza della Libertà in Castel Gandolfo",
     "photoCredit": "Foto: Marco Velliscig · Lizenz CC BY-SA 4.0",
-    "back": "Zurück nach Italien"
+    "back": "Zurück nach Italien",
+    "story": "Über dem Albano-See treffen antike und päpstliche Geschichte aufeinander. Kaiser Domitian ließ hier 81–96 n. Chr. eine Landresidenz errichten; ihre Terrassen und Ruinen liegen heute in den Päpstlichen Villen. Der Ortsname erinnert an die Familie Gandolfi, die um 1200 eine Burg baute. Später gehörte der Besitz den Savelli, bevor ihn 1596 die Apostolische Kammer übernahm und er 1604 an den Heiligen Stuhl fiel. Urban VIII. ließ den Palast ausbauen und verbrachte 1626 erstmals als Papst Zeit dort. Die Piazza della Libertà prägen der Apostolische Palast und Berninis Kirche San Tommaso da Villanova. Die frühere Sommerresidenz ist heute ein Museum. Unterhalb des Ortes leitet ein 398 v. Chr. in den Fels gehauener römischer Tunnel noch immer Wasser aus dem See ab."
   },
   "en": {
     "locale": "en_IT",
@@ -60,7 +62,8 @@ const LANGS = {
     "fact": "The Roman emissary draining Lake Albano was cut through the rock in 398 BC and is about 1.5 kilometres long.",
     "imageAlt": "The Apostolic Palace on Piazza della Libertà in Castel Gandolfo",
     "photoCredit": "Photo: Marco Velliscig · CC BY-SA 4.0 licence",
-    "back": "Back to Italy"
+    "back": "Back to Italy",
+    "story": "Above Lake Albano, Castel Gandolfo brings together the histories of imperial Rome and the papacy. Emperor Domitian built a vast country residence here between AD 81 and 96; its terraces and ruins now lie within the Pontifical Villas. The town takes its name from the Gandolfi family, who built a castle on the hill around 1200. The estate later passed to the Savelli, before the Apostolic Chamber seized it in 1596 and the Holy See incorporated it in 1604. Pope Urban VIII enlarged the palace and first stayed there as pontiff in 1626. Piazza della Libertà is still framed by the Apostolic Palace and Bernini’s church of San Tommaso da Villanova. The former papal summer residence is now a museum. Below the town, a Roman tunnel cut through rock in 398 BC still drains Lake Albano."
   },
   "es": {
     "locale": "es_IT",
@@ -75,7 +78,8 @@ const LANGS = {
     "fact": "El emisario romano que desagua el lago Albano fue excavado en la roca en el año 398 a. C. y mide unos 1,5 kilómetros.",
     "imageAlt": "El Palacio Apostólico en la Piazza della Libertà de Castel Gandolfo",
     "photoCredit": "Foto: Marco Velliscig · licencia CC BY-SA 4.0",
-    "back": "Volver a Italia"
+    "back": "Volver a Italia",
+    "story": "Sobre el lago Albano, Castel Gandolfo une la historia de la Roma imperial y la del papado. Entre los años 81 y 96 d. C., el emperador Domiciano construyó aquí una gran residencia; sus terrazas y ruinas forman hoy parte de las Villas Pontificias. El nombre del pueblo recuerda a la familia Gandolfi, que levantó un castillo hacia 1200. Los Savelli la perdieron en 1596 y en 1604 pasó a la Santa Sede. Urbano VIII amplió el palacio y se alojó allí por primera vez como papa en 1626. La Piazza della Libertà está presidida por el Palacio Apostólico y la iglesia de San Tommaso da Villanova, obra de Bernini. La antigua residencia estival papal es hoy un museo. Bajo el pueblo, un túnel romano excavado en 398 a. C. sigue evacuando el agua del lago."
   },
   "fr": {
     "locale": "fr_IT",
@@ -90,7 +94,8 @@ const LANGS = {
     "fact": "L’émissaire romain qui régule le niveau du lac Albano fut creusé dans la roche en 398 av. J.-C. et mesure environ 1,5 kilomètre.",
     "imageAlt": "Le palais apostolique sur la Piazza della Libertà à Castel Gandolfo",
     "photoCredit": "Photo : Marco Velliscig · licence CC BY-SA 4.0",
-    "back": "Retour à l’Italie"
+    "back": "Retour à l’Italie",
+    "story": "Au-dessus du lac Albano, Castel Gandolfo mêle l’histoire de Rome impériale à celle de la papauté. Entre 81 et 96 apr. J.-C., l’empereur Domitien y bâtit une villa, dont les vestiges subsistent dans les Villas pontificales. Le nom de la ville rappelle la famille Gandolfi, qui construisit un château vers 1200. Le domaine passa ensuite aux Savelli, avant d’être saisi en 1596 par la Chambre apostolique et intégré au Saint-Siège en 1604. Urbain VIII agrandit le palais et y séjourna pour la première fois comme pape en 1626. La Piazza della Libertà est dominée par le palais apostolique et l’église San Tommaso da Villanova, œuvre du Bernin. L’ancienne résidence d’été pontificale est aujourd’hui un musée. Sous la ville, un tunnel romain creusé en 398 av. J.-C. régule toujours l’écoulement du lac."
   },
   "it": {
     "locale": "it_IT",
@@ -105,7 +110,8 @@ const LANGS = {
     "fact": "L’emissario romano che regola il livello del lago Albano fu scavato nella roccia nel 398 a.C. e misura circa 1,5 chilometri.",
     "imageAlt": "Il Palazzo Apostolico in Piazza della Libertà a Castel Gandolfo",
     "photoCredit": "Foto: Marco Velliscig · licenza CC BY-SA 4.0",
-    "back": "Torna all’Italia"
+    "back": "Torna all’Italia",
+    "story": "Sopra il lago Albano, Castel Gandolfo intreccia la storia della Roma imperiale con quella del papato. Tra l’81 e il 96 d.C. l’imperatore Domiziano vi fece costruire una grande residenza; terrazze e rovine si trovano oggi nelle Ville Pontificie. Il nome del borgo ricorda la famiglia Gandolfi, che costruì un castello intorno al 1200. La proprietà passò poi ai Savelli e alla Santa Sede nel 1604. Urbano VIII ampliò il palazzo e vi soggiornò per la prima volta da papa nel 1626. Piazza della Libertà è dominata dal Palazzo Apostolico e dalla chiesa di San Tommaso da Villanova, opera del Bernini. L’antica residenza estiva papale è oggi un museo. Sotto il paese, un emissario romano scavato nel 398 a.C. continua a regolare il livello del lago."
   },
   "nl": {
     "locale": "nl_IT",
@@ -120,7 +126,8 @@ const LANGS = {
     "fact": "De Romeinse afvoertunnel van het Albano-meer werd in 398 v.Chr. door de rots gehakt en is ongeveer 1,5 kilometer lang.",
     "imageAlt": "Het Apostolisch Paleis aan Piazza della Libertà in Castel Gandolfo",
     "photoCredit": "Foto: Marco Velliscig · CC BY-SA 4.0-licentie",
-    "back": "Terug naar Italië"
+    "back": "Terug naar Italië",
+    "story": "Boven het Albano-meer komen in Castel Gandolfo de geschiedenis van keizerlijk Rome en die van het pausdom samen. Keizer Domitianus liet hier tussen 81 en 96 na Chr. een grote buitenresidentie bouwen; de terrassen en ruïnes liggen nu in de Pauselijke Villa’s. De plaatsnaam verwijst naar de familie Gandolfi, die rond 1200 een kasteel bouwde. Later kwam het bezit bij de Savelli; in 1604 ging het over naar de Heilige Stoel. Paus Urbanus VIII liet het paleis uitbreiden en verbleef er in 1626 voor het eerst als paus. Piazza della Libertà wordt nog altijd beheerst door het Apostolisch Paleis en Bernini’s kerk San Tommaso da Villanova. De voormalige pauselijke zomerresidentie is nu een museum. Onder het stadje voert een Romeinse tunnel uit 398 v.Chr. nog steeds water uit het meer af."
   }
 };
 
