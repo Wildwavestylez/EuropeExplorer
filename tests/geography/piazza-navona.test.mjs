@@ -29,8 +29,8 @@ test("Piazza Navona joins the isolated Rome landmark nearest-eight group",async(
  const relations=await getLocalLandmarkRelations("it-piazza-navona");
  assert.ok(relations,"generated local landmark shard is loaded");
  for(const lang of locales){
-  assert.deepEqual(relations[lang].map(x=>x.id),["it-pantheon","it-trevi-fountain","it-roman-forum","it-colosseum"],lang+" nearest Rome landmarks");
-  assert.deepEqual(relations[lang].map(x=>x.distance_km),[0.33,0.86,1.14,1.86],lang+" rounded Haversine distances");
+  assert.deepEqual(relations[lang].map(x=>x.id),["it-pantheon","it-trevi-fountain","it-roman-forum","it-vatican-museums","it-colosseum"],lang+" nearest Rome landmarks");
+  assert.deepEqual(relations[lang].map(x=>x.distance_km),[0.33,0.86,1.14,1.85,1.86],lang+" rounded Haversine distances");
  }
 });
 
