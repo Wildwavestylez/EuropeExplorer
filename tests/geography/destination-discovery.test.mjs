@@ -5,6 +5,7 @@ import relations from "./relation-shard-fixture.mjs";
 import {destinationDiscoveryHtml} from "../../functions/_lib/destination-discovery.js";
 import {localClusterDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
 import {onRequest} from "../../functions/[lang]/places/_middleware.js";
+import {inspectDestinationHtml} from "./destination-page-contract.mjs";
 const locales=["cs","de","en","es","fr","it","nl"];
 const romeRoute=await import("../../functions/[lang]/places/italy/rome.js");
 const eligible=d=>d.record_status==="active"&&["source_implemented","published"].includes(d.publication_status);
@@ -54,6 +55,8 @@ test("Rome city landing page has a credited Colosseum hero and localized editori
     const response = await romeRoute.onRequestGet({ params: { lang } });
     assert.equal(response.status, 200, lang);
     const html = await response.text();
+    const contractFailures = inspectDestinationHtml(html, { locale: lang, slug: "/places/italy/rome", name: "Rome", lat: "41.9009", lon: "12.4833", mapLat: "41.9009", mapLon: "12.4833", entityType: "City" });
+    assert.deepEqual(contractFailures, [], lang + " current city landing contract: " + contractFailures.join(", "));
     assert.ok(html.includes("Rome_Colosseum_exterior_panorama.jpg"), lang + " Colosseum image");
     assert.ok(html.includes("Nicholas Hartmann"), lang + " image author attribution");
     assert.ok(html.includes("CC BY-SA 4.0"), lang + " image licence");
