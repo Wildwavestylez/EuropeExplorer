@@ -17,7 +17,7 @@ export async function onRequest(context){
  if(!hasLocalLandmarks){const landmarkSection=await localLandmarkDiscoveryHtml(lang,destination.id);if(landmarkSection)localSections.push(landmarkSection);}
  if(!hasLocalCluster){const areaSection=localClusterDiscoveryHtml(lang,destination.id);if(areaSection)localSections.push(areaSection);}
  if(localSections.length){
-  const globalSectionIndex=html.search(/<section\\b[^>]*\\bid="destination-discovery"/);
+  const globalSectionIndex=html.search(/<section\b[^>]*\bid="destination-discovery"/);
   if(globalSectionIndex>=0)html=html.slice(0,globalSectionIndex)+localSections.join("")+html.slice(globalSectionIndex);
   else sections.push(...localSections);
  }
