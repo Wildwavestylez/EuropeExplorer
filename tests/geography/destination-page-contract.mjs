@@ -17,6 +17,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'italy/bracciano.js', slug: '/places/italy/bracciano', name: 'Bracciano', lat: '42.10305', lon: '12.17600', mapLat: '42.10305', mapLon: '12.17600' },
   { file: 'italy/civitavecchia.js', slug: '/places/italy/civitavecchia', name: 'Civitavecchia', lat: '42.0934', lon: '11.7921', mapLat: '42.09340', mapLon: '11.79210' },
   { file: 'italy/santa-marinella.js', slug: '/places/italy/santa-marinella', name: 'Santa Marinella', lat: '42.03474', lon: '11.87017', mapLat: '42.03474', mapLon: '11.87017' },
+  { file: 'italy/fiumicino.js', slug: '/places/italy/fiumicino', name: 'Fiumicino', lat: '41.7706', lon: '12.2050', mapLat: '41.7706', mapLon: '12.2050' },
   { file: 'slovakia/kosice.js', slug: '/places/slovakia/kosice', name: 'Košice', lat: '48.7209', lon: '21.2577', mapLat: '48.7209', mapLon: '21.2577' },
   { file: 'slovakia/trnava.js', slug: '/places/slovakia/trnava', name: 'Trnava', lat: '48.3779', lon: '17.5855' },
   { file: 'slovakia/nove-mesto-nad-vahom.js', slug: '/places/slovakia/nove-mesto-nad-vahom', name: 'Nové Mesto nad Váhom', lat: '48.75623', lon: '17.83283' },
