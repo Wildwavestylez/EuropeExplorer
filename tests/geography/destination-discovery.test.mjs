@@ -47,3 +47,21 @@ test("Rome SSR hub receives its localized local-cluster navigation from shared m
   for(const member of local)assert.ok(html.includes('href="/'+lang+member.route+'"'),lang+" hub links to "+member.id);
  }
 });
+
+
+test("Rome city landing page has a credited Colosseum hero and localized editorial stories", async () => {
+  for (const lang of locales) {
+    const response = await romeRoute.onRequestGet({ params: { lang } });
+    assert.equal(response.status, 200, lang);
+    const html = await response.text();
+    assert.ok(html.includes("Rome_Colosseum_exterior_panorama.jpg"), lang + " Colosseum image");
+    assert.ok(html.includes("Nicholas Hartmann"), lang + " image author attribution");
+    assert.ok(html.includes("CC BY-SA 4.0"), lang + " image licence");
+    assert.ok(html.includes("BreadcrumbList"), lang + " breadcrumb structured data");
+    assert.ok(html.includes('href="/' + lang + '/places/italy"'), lang + " localized Italy breadcrumb");
+    const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\\s\\S]*?<\\/h2><p>([\\s\\S]*?)<\\/p>/);
+    assert.ok(match, lang + " editorial story exists");
+    const story = match[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+    assert.ok(story.length >= 700 && story.length <= 800, lang + " story length is " + story.length);
+  }
+});
