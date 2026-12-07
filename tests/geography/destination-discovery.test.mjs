@@ -92,15 +92,15 @@ test("Tivoli SSR city landing page has localized editorial stories, verified his
 });
 
 
-test("Cerveteri SSR city landing page has seven localized stories, licensed aerial photography and correct map framing", async () => {
+test("Cerveteri SSR city landing page has seven localized stories, licensed Piazza Aldo Moro photography and correct map framing", async () => {
   for (const lang of locales) {
     const response = await cerveteriRoute.onRequestGet({ params: { lang } });
     assert.equal(response.status, 200, lang);
     const html = await response.text();
     const contractFailures = inspectDestinationHtml(html, { locale: lang, slug: "/places/italy/cerveteri", name: "Cerveteri", lat: "41.998362", lon: "12.099153", mapLat: "41.998362", mapLon: "12.099153" });
     assert.deepEqual(contractFailures, [], lang + " Cerveteri city landing contract: " + contractFailures.join(", "));
-    assert.ok(html.includes("Cerveteri.jpg"), lang + " city aerial image");
-    assert.ok(html.includes("MrPanyGoff"), lang + " image author attribution");
+    assert.ok(html.includes("Piazza_Aldo_Moro_-_Cerveteri_02.jpg"), lang + " Piazza Aldo Moro image");
+    assert.ok(html.includes("Davide Mauro"), lang + " image author attribution");
     assert.ok(html.includes("CC BY-SA 4.0"), lang + " image licence");
     assert.ok(html.includes("BreadcrumbList"), lang + " breadcrumb structured data");
     assert.ok(html.includes('href="/' + lang + '/places/italy"'), lang + " localized Italy breadcrumb");
