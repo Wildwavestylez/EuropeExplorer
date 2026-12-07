@@ -110,6 +110,7 @@ const localMembers = registry.destinations.filter(destination =>
   destination.record_status === "active"
   && ["source_implemented", "published"].includes(destination.publication_status)
   && destination.discovery_scope === "local_cluster"
+  && destination.local_discovery_mode !== "nearest_eight"
 );
 
 test("local-cluster destinations are excluded from global relation shards and use local navigation", async () => {
