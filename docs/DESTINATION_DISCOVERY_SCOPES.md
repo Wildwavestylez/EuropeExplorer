@@ -1,6 +1,6 @@
 # Destination discovery scopes — global network and local city clusters
 
-**Status:** Implemented in source and generated geography artifacts on the feature branch; CI and production verification pending.  
+**Status:** Existing Rome area cluster is implemented. The isolated local landmark generator, renderer, loader, tests, and CI integration are implemented on the current feature branch; CI and production verification are pending. The current registry does not yet contain eligible `nearest_eight` landmark records.  
 **First application:** Rome (IT), including its five visitor-area pages and the Vatican area page.  
 **Scope:** Destination landing-page discovery only. The interactive map and its data remain out of scope.
 
@@ -122,7 +122,7 @@ Rome's existing area pages keep Mode A (all_members) unless separately reviewed.
 
 The Rome hub renders a dedicated list of all eligible Rome landmark pages **above** its unchanged global nearest-eight section. Each Rome landmark page receives up to eight nearest landmark peers from the Rome landmarks group only. Existing area pages, the Vatican area page, Tivoli, Frascati, Civitavecchia, and other independent towns are not candidates in this landmark list.
 
-This is a documentation/architecture decision. It does not assert that the current production local-cluster renderer already generates this landmark nearest-eight graph. Implementation, generated output, tests, and deployment verification remain separate work and must be recorded truthfully.
+The source implementation now includes a separate local relation generator (`npm run geography:local:generate`), per-source local relation shards and loader, localized server-rendered landmark sections, and independent CI generation/verification. The current registry has no records assigned to `local_discovery_mode: nearest_eight`, so no real Rome landmark graph is generated yet. CI and production deployment verification remain pending; do not mark the feature active until eligible landmark records are added and the deployed pages are verified.
 
 
 ## 8. SEO and publication safeguards
