@@ -122,6 +122,7 @@ export function selectTestPlan(changedFiles) {
     }
 
     if (file === 'scripts/geography/generate-local-relations.mjs' || file === 'scripts/geography/validate-registry.mjs' || file.startsWith('data/geography/local-relations/')) {
+      if (file === 'data/geography/local-relations/it-roman-forum.json') add('roman-forum.test.mjs')
       add('local-landmark-discovery.test.mjs')
       add('generator.test.mjs')
       add('destination-discovery.test.mjs')
