@@ -59,7 +59,7 @@ test("Rome city landing page has a credited Colosseum hero and localized editori
     assert.ok(html.includes("CC BY-SA 4.0"), lang + " image licence");
     assert.ok(html.includes("BreadcrumbList"), lang + " breadcrumb structured data");
     assert.ok(html.includes('href="/' + lang + '/places/italy"'), lang + " localized Italy breadcrumb");
-    const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\\s\\S]*?<\\/h2><p>([\\s\\S]*?)<\\/p>/);
+    const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/);
     assert.ok(match, lang + " editorial story exists");
     const story = match[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
     assert.ok(story.length >= 700 && story.length <= 800, lang + " story length is " + story.length);
