@@ -121,14 +121,15 @@ export function selectTestPlan(changedFiles) {
       continue
     }
 
-    if (file === 'scripts/geography/generate-local-relations.mjs' || file.startsWith('data/geography/local-relations/')) {
+    if (file === 'scripts/geography/generate-local-relations.mjs' || file === 'scripts/geography/validate-registry.mjs' || file.startsWith('data/geography/local-relations/')) {
       add('local-landmark-discovery.test.mjs')
+      add('generator.test.mjs')
       add('destination-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
       runLocal = true
       runBuild = true
       hasApplicationChange = true
-      reasons.push('local landmark relation generation or generated artifacts changed')
+      reasons.push('local landmark relation generation, registry validation, or generated artifacts changed')
       continue
     }
 
