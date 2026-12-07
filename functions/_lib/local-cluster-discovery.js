@@ -36,7 +36,7 @@ const LANDMARK_PHOTOS={
  "it-rome":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Rome_Colosseum_exterior_panorama.jpg/1280px-Rome_Colosseum_exterior_panorama.jpg",alt:"Rome skyline"},
  "it-trevi-fountain":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Fontana_di_Trevi_-_panoramio_-_Vlad_Lesnov.jpg/1280px-Fontana_di_Trevi_-_panoramio_-_Vlad_Lesnov.jpg",alt:"Trevi Fountain"},
  "it-pantheon":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Ext%C3%A9rieur_du_Panth%C3%A9on_%C3%A0_Rome.jpg/1280px-Ext%C3%A9rieur_du_Panth%C3%A9on_%C3%A0_Rome.jpg",alt:"Pantheon in Rome"},
- "it-colosseum":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Exterior_of_the_Colosseum_%282%29.jpg/1280px-Exterior_of_the_Colosseum_%282%29.jpg",alt:"Colosseum in Rome"}
+ "it-colosseum":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Exterior_of_the_Colosseum_%282%29.jpg/1280px-Exterior_of_the_Colosseum_%282%29.jpg",alt:"Colosseum in Rome"},
  "it-roman-forum":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Roman_Forum_east_end_panorama.jpg/1280px-Roman_Forum_east_end_panorama.jpg",alt:"Roman Forum in Rome"},
 };
 const LANDMARK_COPY={
