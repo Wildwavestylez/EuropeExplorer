@@ -7233,7 +7233,7 @@
       "name": "Palestrina",
       "country_code": "IT",
       "type": "city",
-      "significance_tier": "tier_3",
+      "significance_tier": "tier_2",
       "record_status": "active",
       "publication_status": "source_implemented",
       "deployment_verified": false,
@@ -7241,8 +7241,8 @@
       "route": "/places/italy/palestrina",
       "source_file": "functions/[lang]/places/italy/palestrina.js",
       "coordinates": {
-        "lat": 41.839,
-        "lon": 12.8912
+        "lat": 41.8389,
+        "lon": 12.8925
       },
       "parent_id": null,
       "supported_languages": [
@@ -7266,8 +7266,8 @@
       "aliases": [
         "Praeneste"
       ],
-      "created_from": "city_landing_page",
-      "editorial_notes": "Independent Lazio city destination; global nearest-eight network."
+      "created_from": "new_city_landing_page",
+      "editorial_notes": "Palestrina occupies ancient Praeneste on Monte Ginestro. Defining site: the terraced Sanctuary of Fortuna Primigenia, with the National Archaeological Museum in Palazzo Colonna Barberini and the late-Hellenistic Nile Mosaic. Piazza Regina Margherita marks the central historic forum area and is the representative city point. Also the birthplace of Renaissance composer Giovanni Pierluigi da Palestrina."
     }
   ]
 }

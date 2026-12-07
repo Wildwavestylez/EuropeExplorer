@@ -21,14 +21,14 @@ const LANGS = {
     "description": "Objevte Palestrinu v Laziu: starověkou Praeneste, monumentální svatyni Fortuna Primigenia, Nilskou mozaiku a historické centrum.",
     "kicker": "Město, kde se římská historie zvedá v kamenných terasách",
     "lead": "Na svahu nad údolím východně od Říma leží Palestrina, dnešní pokračovatelka starověké Praeneste. Její terasovitá svatyně bohyně Fortuny patří k nejvýraznějším památkám helénistické architektury v Itálii.",
-    "support": "Mapa se otevře u historického centra a svatyně Fortuna Primigenia; dostupné body a podrobnosti závisí na aktuálním mapovém pokrytí.",
-    "cta": "Prozkoumat Palestrinu na mapě",
+    "support": "Na mapě Europe Exploreru můžete prozkoumat historické centrum, jeho památky i další místa v okolí.",
+    "cta": "Prozkoumat na mapě",
     "storyTitle": "Po stopách starověké Praeneste",
     "story": "Palestrina stojí na místě starověké Praeneste, významného města předřímského Latia. Její siluetu utváří svatyně Fortuna Primigenia, monumentální soustava teras na svahu Monte Ginestro. Rozvíjela se především na konci 2. století př. n. l.; schodiště, rampy a sloupové síně vedly poutníky k věštírně bohyně Fortuny. Na nejvyšší terase stojí renesanční Palazzo Colonna Barberini, dnes sídlo Národního archeologického muzea. Jeho nejslavnějším exponátem je barevná Nilská mozaika s egyptskou krajinou během každoročního rozvodnění řeky. Níže se někdejší římské fórum proměnilo v dnešní centrum kolem Piazza Regina Margherita a katedrály svatého Agapita. Palestrina je také rodištěm skladatele Giovanniho Pierluigiho, jehož hudba ovlivnila evropskou renesanční duchovní tradici.",
     "factLabel": "Věděli jste?",
     "fact": "Slavná Nilská mozaika pochází z pozdního 2. století př. n. l. a patří k nejvýznamnějším dochovaným helénistickým mozaikám.",
     "imageAlt": "Kamenné niky a terasovité ruiny svatyně Fortuna Primigenia v Palestrině",
-    "photoCredit": "Fotografie: Zanner · Wikimedia Commons",
+    "photoCredit": "Fotografie: Zanner",
     "back": "Zpět na Itálii"
   },
   "de": {
@@ -44,7 +44,7 @@ const LANGS = {
     "factLabel": "Schon gewusst?",
     "fact": "Das berühmte Nil-Mosaik stammt aus dem späten 2. Jahrhundert v. Chr. und zählt zu den bedeutendsten erhaltenen hellenistischen Mosaiken.",
     "imageAlt": "Steinerne Nischen und terrassenförmige Ruinen des Heiligtums der Fortuna Primigenia in Palestrina",
-    "photoCredit": "Foto: Zanner · Wikimedia Commons",
+    "photoCredit": "Foto: Zanner",
     "back": "Zurück nach Italien"
   },
   "en": {
@@ -60,7 +60,7 @@ const LANGS = {
     "factLabel": "Did you know?",
     "fact": "The celebrated Nile Mosaic dates from the late second century BC and is one of the most important surviving Hellenistic mosaics.",
     "imageAlt": "Stone niches and terraced ruins of the Sanctuary of Fortuna Primigenia in Palestrina",
-    "photoCredit": "Photo: Zanner · Wikimedia Commons",
+    "photoCredit": "Photo: Zanner",
     "back": "Back to Italy"
   },
   "es": {
@@ -76,7 +76,7 @@ const LANGS = {
     "factLabel": "¿Sabías que…?",
     "fact": "El célebre Mosaico del Nilo data de finales del siglo II a. C. y es uno de los mosaicos helenísticos conservados más importantes.",
     "imageAlt": "Nichos de piedra y ruinas aterrazadas del santuario de la Fortuna Primigenia en Palestrina",
-    "photoCredit": "Fotografía: Zanner · Wikimedia Commons",
+    "photoCredit": "Fotografía: Zanner",
     "back": "Volver a Italia"
   },
   "fr": {
@@ -92,7 +92,7 @@ const LANGS = {
     "factLabel": "Le saviez-vous ?",
     "fact": "La célèbre mosaïque du Nil date de la fin du IIe siècle av. J.-C. et compte parmi les mosaïques hellénistiques conservées les plus importantes.",
     "imageAlt": "Niches de pierre et ruines en terrasses du sanctuaire de Fortuna Primigenia à Palestrina",
-    "photoCredit": "Photo : Zanner · Wikimedia Commons",
+    "photoCredit": "Photo : Zanner",
     "back": "Retour en Italie"
   },
   "it": {
@@ -149,7 +149,7 @@ export async function onRequestGet({ params }) {
   const frame = renderDestinationFrame({ lang, languageLinks, countryHref, countryLabel: COUNTRY[lang], footerHref: countryHref, footerLabel: t.back })
   const discovery = await destinationDiscoveryHtml(lang, 'it-palestrina')
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'City', name: 'Palestrina', alternateName: ['Tusculum Novum'], containedInPlace: { '@type': 'AdministrativeArea', name: 'Lazio' }, description: t.description, url: canonical, geo: { '@type': 'GeoCoordinates', latitude: 41.8390, longitude: 12.8912 } },
+    { '@context': 'https://schema.org', '@type': 'City', name: 'Palestrina', alternateName: ['Tusculum Novum'], containedInPlace: { '@type': 'AdministrativeArea', name: 'Lazio' }, description: t.description, url: canonical, geo: { '@type': 'GeoCoordinates', latitude: 41.8389, longitude: 12.8925 } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: COUNTRY[lang], item: SITE + '/' + lang + '/places/italy' },
       { '@type': 'ListItem', position: 2, name: 'Palestrina', item: canonical }
