@@ -181,15 +181,7 @@ Zachovej konzistentní URL strukturu:
 
 `/{lang}/places/{country-slug}/{city-slug}`
 
-## 7. INTERNÍ DATA — PŘÍSNÝ ZÁKAZ ZVEŘEJNĚNÍ
-
-PSČ, poštovní oblasti, databázové identifikátory a interní datové struktury jsou výhradně interní infrastruktura.
-
-Nikdy je nezobrazuj návštěvníkům landing pages.
-
-Neseskupuj turistický obsah podle poštovních oblastí.
-
-## 7.1 GLOBÁLNÍ MĚSTSKÁ SÍŤ A LOKÁLNÍ PAMÁTKOVÝ NEAREST 8
+## 6.1 GLOBÁLNÍ MĚSTSKÁ SÍŤ A LOKÁLNÍ PAMÁTKOVÝ NEAREST 8
 
 Pravidla evropské globální sítě v části 6 platí pro běžné městské a samostatné destinace se scope global. Neaplikuj je na stránky památek, které jsou výslovně zařazeny do lokálního památkového clusteru.
 
@@ -219,6 +211,14 @@ Pravidla evropské globální sítě v části 6 platí pro běžné městské a
 - Tivoli, Frascati, Civitavecchia a další samostatná města zůstávají standardními globálními městskými destinacemi. Toto pravidlo nijak nemění jejich tvorbu ani globální vazby.
 
 Tato pravidla jsou cílovým redakčním a datovým kontraktem. Pokud aktuální generátor nebo renderer lokální památkový Nearest 8 ještě nepodporuje, neobcházej omezení ručními odkazy vydávanými za automatický výpočet. Uveď potřebnou technickou implementaci jako samostatný navazující úkol.
+
+## 7. INTERNÍ DATA — PŘÍSNÝ ZÁKAZ ZVEŘEJNĚNÍ
+
+PSČ, poštovní oblasti, databázové identifikátory a interní datové struktury jsou výhradně interní infrastruktura.
+
+Nikdy je nezobrazuj návštěvníkům landing pages.
+
+Neseskupuj turistický obsah podle poštovních oblastí.
 
 ## 8. IMPLEMENTACE
 
