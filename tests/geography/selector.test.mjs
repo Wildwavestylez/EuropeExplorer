@@ -290,6 +290,8 @@ test('one destination addition regenerates the network without testing unrelated
   assert.ok(plan.tests.includes('blatna.test.mjs'))
   assert.ok(plan.tests.includes('south-bohemia-region-page.test.mjs'))
   assert.equal(plan.tests.includes('regions.test.mjs'), false)
+  assert.equal(plan.tests.includes('generator.test.mjs'), false)
+  assert.equal(plan.tests.includes('countries.test.mjs'), false)
   assert.equal(plan.tests.includes('piazza-navona.test.mjs'), false)
   assert.equal(plan.tests.includes('vatican-museums.test.mjs'), false)
   assert.equal(plan.tests.includes('destination-discovery.test.mjs'), false)
