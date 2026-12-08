@@ -1,5 +1,5 @@
 {
-  "registry_version": 208,
+  "registry_version": 209,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -8629,6 +8629,48 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-tyn-nad-vltavou",
+      "name": "Týn nad Vltavou",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/tyn-nad-vltavou",
+      "source_file": "functions/[lang]/places/czechia/tyn-nad-vltavou.js",
+      "coordinates": {
+        "lat": 49.2231932,
+        "lon": 14.4212106
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Týn nad Vltavou",
+        "de": "Týn nad Vltavou",
+        "en": "Týn nad Vltavou",
+        "es": "Týn nad Vltavou",
+        "fr": "Týn nad Vltavou",
+        "it": "Týn nad Vltavou",
+        "nl": "Týn nad Vltavou"
+      },
+      "aliases": [
+        "Moldauthein",
+        "Týn Vltavský"
+      ],
+      "editorial_notes": "Historické město na obou březích Vltavy s počátky osídlení v 11. století a první písemnou zmínkou z roku 1229. Od 16. století významné překladiště soli z gmundenské oblasti; vorařství a říční obchod formovaly region až do počátku 20. století. Dominantou náměstí Míru je kostel sv. Jakuba z druhé poloviny 13. století. Městské muzeum představuje vltavíny a loutkářskou tradici spojenou s Matějem Kopeckým. V Bedřichových sadech funguje od roku 1983 otáčivé hlediště. Reprezentativní souřadnice odpovídají náměstí Míru.",
+      "created_from": "city_landing_page"
     }
   ]
 }
