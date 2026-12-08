@@ -9,7 +9,7 @@ const registry=JSON.parse(fs.readFileSync(REGISTRY_PATH,"utf8"));
 const photos={};
 
 function photoObject(source){
- const marker=/(?:const|let)\\s+PHOTO\\s*=\\s*\\{/m.exec(source);
+ const marker=/(?:const|let)\s+PHOTO\s*=\s*\{/m.exec(source);
  if(!marker)return null;
  const start=marker.index+marker[0].lastIndexOf("{");
  let depth=0,quote=null,escaped=false,end=-1;
@@ -17,19 +17,19 @@ function photoObject(source){
   const char=source[i];
   if(quote){
    if(escaped)escaped=false;
-   else if(char==="\\\\")escaped=true;
+   else if(char==="\\")escaped=true;
    else if(char===quote)quote=null;
    continue;
   }
-  if(char==='"'||char==="'"||char==="\\x60")quote=char;
+  if(char==='"'||char==="'")quote=char;
   else if(char==="{")depth++;
   else if(char==="}"&&--depth===0){end=i+1;break;}
  }
  if(end<0)throw new Error("Unclosed PHOTO object");
  const block=source.slice(start,end);
  const field=name=>{
-  const match=new RegExp("\\\\b"+name+"\\\\s*:\\\\s*(['\\\"\\x60])([\\\\s\\\\S]*?)\\\\1").exec(block);
-  return match?.[2]?.replace(/\\\\(['\\\"\\\\])/g,"$1")||"";
+  const match=new RegExp("\\b"+name+"\\s*:\\s*(['\"])([\\s\\S]*?)\\1").exec(block);
+  return match?.[2]?.replace(/\\(['"\\])/g,"$1")||"";
  };
  return {src:field("src"),filePage:field("filePage"),author:field("author"),license:field("license"),licenseUrl:field("licenseUrl")};
 }
@@ -41,7 +41,7 @@ function isReusablePhoto(photo){
   const imageHost=["commons.wikimedia.org","upload.wikimedia.org","thumb.wikimedia.org"].includes(src.hostname);
   const commonsFile=file.hostname==="commons.wikimedia.org";
   const licenseHost=["creativecommons.org","commons.wikimedia.org"].includes(license.hostname);
-  const knownLicense=/^(CC BY(?:-SA)?(?: \\d+(?:\\.\\d+)?(?: [A-Z]+)?)?|CC0(?: \\d+(?:\\.\\d+)?)?|Public domain(?: dedication)?|GFDL(?: .*)?)$/i.test(photo.license);
+  const knownLicense=/^(CC BY(?:-SA)?(?: \d+(?:\.\d+)?(?: [A-Z]+)?)?|CC0(?: \d+(?:\.\d+)?)?|Public domain(?: dedication)?|GFDL(?: .*)?)$/i.test(photo.license);
   return src.protocol==="https:"&&file.protocol==="https:"&&license.protocol==="https:"&&imageHost&&commonsFile&&licenseHost&&knownLicense;
  }catch{return false;}
 }
@@ -54,7 +54,7 @@ for(const destination of registry.destinations||[]){
  if(isReusablePhoto(photo))photos[destination.id]=photo;
 }
 const ordered=Object.fromEntries(Object.entries(photos).sort(([a],[b])=>a.localeCompare(b)));
-const output=JSON.stringify({photos:ordered},null,2)+"\\n";
+const output=JSON.stringify({photos:ordered},null,2)+"\n";
 if(process.argv.includes("--check")){
  const current=fs.existsSync(OUTPUT_PATH)?fs.readFileSync(OUTPUT_PATH,"utf8"):"";
  if(current!==output)throw new Error("Destination photo index is stale. Run npm run geography:photos:generate.");
