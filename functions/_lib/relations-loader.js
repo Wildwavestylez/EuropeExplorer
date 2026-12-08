@@ -121,6 +121,7 @@ const loaders = {
   "cz-strakonice": () => import("../../data/geography/relations/cz-strakonice.json", { assert: { type: "json" } }),
   "cz-stribro": () => import("../../data/geography/relations/cz-stribro.json", { assert: { type: "json" } }),
   "cz-sumperk": () => import("../../data/geography/relations/cz-sumperk.json", { assert: { type: "json" } }),
+  "cz-susice": () => import("../../data/geography/relations/cz-susice.json", { assert: { type: "json" } }),
   "cz-svitavy": () => import("../../data/geography/relations/cz-svitavy.json", { assert: { type: "json" } }),
   "cz-tabor": () => import("../../data/geography/relations/cz-tabor.json", { assert: { type: "json" } }),
   "cz-tachov": () => import("../../data/geography/relations/cz-tachov.json", { assert: { type: "json" } }),

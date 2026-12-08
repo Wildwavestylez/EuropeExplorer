@@ -428,6 +428,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-susice",
+      "name": "Sušice",
+      "route": "/places/czechia/susice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.23127,
+        "lon": 13.51978
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sušice",
+        "de": "Schüttenhofen",
+        "en": "Sušice",
+        "es": "Sušice",
+        "fr": "Sušice",
+        "it": "Sušice",
+        "nl": "Sušice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
