@@ -4,7 +4,7 @@ import { onRequestGet } from '../../functions/[lang]/places/czechia/kasperske-ho
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
-test('Kašperské Hory renders complete localized SSR pages with verified town-square photography', async () => {
+test('Kašperské Hory renders complete localized SSR pages with verified Liščí vrch panorama photography', async () => {
   for (const locale of locales) {
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'HTTP 200 for ' + locale)
@@ -13,9 +13,9 @@ test('Kašperské Hory renders complete localized SSR pages with verified town-s
     assert.ok(html.includes('https://europe-explorer.org/' + locale + '/places/czechia/kasperske-hory'), 'canonical route for ' + locale)
     assert.ok(html.includes('hreflang="x-default"'), 'x-default alternate for ' + locale)
     assert.ok(html.includes('name="robots" content="index,follow,max-image-preview:large"'), 'indexable robots metadata for ' + locale)
-    assert.ok(html.includes('Ka%C5%A1persk%C3%A9_hory%2C_n%C3%A1m%C4%9Bst%C3%AD.jpg'), 'Commons town-square image for ' + locale)
+    assert.ok(html.includes('Ka%C5%A1persk%C3%A9_Hory_od_Li%C5%A1%C4%8D%C3%ADho_vrchu.jpg'), 'Commons town-square image for ' + locale)
     assert.ok(html.includes('og:image:secure_url'), 'secure Open Graph image URL for ' + locale)
-    assert.ok(html.includes('Aktron'), 'photographer attribution for ' + locale)
+    assert.ok(html.includes('Adam Hauner'), 'photographer attribution for ' + locale)
     assert.ok(html.includes('CC BY 3.0'), 'photo license for ' + locale)
     assert.ok(html.includes('https://creativecommons.org/licenses/by/3.0/'), 'license URL for ' + locale)
     assert.match(html, /<img[^>]+alt="[^"]+"/, 'localized landmark image alt for ' + locale)
