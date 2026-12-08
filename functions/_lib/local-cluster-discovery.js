@@ -45,6 +45,7 @@ const LANDMARK_PHOTOS={
  "it-st-peters-square":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/St_Peter_Square.jpg/1280px-St_Peter_Square.jpg",alt:"Panoramic view of St Peter’s Square from the dome of St Peter’s Basilica"},
  "it-spanish-steps":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Spanish_steps_Rome_Italy.jpg/1280px-Spanish_steps_Rome_Italy.jpg",alt:"The Spanish Steps and Fontana della Barcaccia in Piazza di Spagna"},
  "it-st-peters-basilica":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/01_St_Peter%27s_Basilica_Facade.jpg/1280px-01_St_Peter%27s_Basilica_Facade.jpg",alt:"Facade of St Peter’s Basilica"},
+ "it-santa-maria-maggiore":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Santa_Maria_Maggiore_in_Rome.jpg/1280px-Santa_Maria_Maggiore_in_Rome.jpg",alt:"Facade of Santa Maria Maggiore in Rome"},
 };
 const LANDMARK_COPY={
 cs:{hubTitle:"Objevujte římské památky",hubIntro:"Samostatní průvodci po významných památkách Říma.",memberTitle:"Další blízké římské památky",memberIntro:"Pokračujte k dalším památkám v okolí nebo se vraťte na hlavní průvodce Římem.",parent:"Zpět na průvodce městem",label:"Památka"},
