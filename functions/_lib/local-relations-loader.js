@@ -1,6 +1,7 @@
 // Generated local landmark relation-shard loader. Do not edit by hand.
 // These imports are separate from the global nearest-eight relation loader.
 const loaders = {
+  "it-castel-sant-angelo": () => import("../../data/geography/local-relations/it-castel-sant-angelo.json", { assert: { type: "json" } }),
   "it-colosseum": () => import("../../data/geography/local-relations/it-colosseum.json", { assert: { type: "json" } }),
   "it-pantheon": () => import("../../data/geography/local-relations/it-pantheon.json", { assert: { type: "json" } }),
   "it-piazza-navona": () => import("../../data/geography/local-relations/it-piazza-navona.json", { assert: { type: "json" } }),
