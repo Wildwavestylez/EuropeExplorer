@@ -1,5 +1,5 @@
 {
-  "registry_version": 201,
+  "registry_version": 202,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -8369,6 +8369,48 @@
         "Železnorudsko"
       ],
       "editorial_notes": "Horské město na horním toku Řezné, založené na počátku 16. století u ložisek železné rudy a obchodní stezky přes Šumavu. Roku 1569 doložen hamr a důl pronajatý podnikatelům z Pasova. Od roku 1676 rozvoj sklářství za hraběte Jindřicha Nothaft; místní hutě vyráběly tabulové a zrcadlové sklo. Dominantou je barokní kostel Panny Marie Pomocné z Hvězdy (1727–1732), jehož půdorys má podobu šesticípé hvězdy. Železnice z Plzně do Bavorska byla vybudována v letech 1874–1877; Špičácký tunel měří 1 747 m a dlouho byl nejdelším v Čechách. Reprezentativní bod je historické centrum u kostela; globální nearest-eight destinace.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-blatna",
+      "name": "Blatná",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/blatna",
+      "source_file": "functions/[lang]/places/czechia/blatna.js",
+      "coordinates": {
+        "lat": 49.42472,
+        "lon": 13.88194
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Blatná",
+        "de": "Blatná",
+        "en": "Blatná",
+        "es": "Blatná",
+        "fr": "Blatná",
+        "it": "Blatná",
+        "nl": "Blatná"
+      },
+      "aliases": [
+        "Blatná",
+        "Blatna"
+      ],
+      "editorial_notes": "Jihočeské historické město s vodním zámkem a městskou památkovou zónou. První písemná zmínka 1235; v 15. století sídlo pánů z Rožmitálu. Dne 25. 11. 1465 odtud vyrazilo poselstvo Jaroslava Lva z Rožmitálu na evropskou diplomatickou cestu podporující mírový projekt Jiřího z Poděbrad. Johanka z Rožmitálu se stala českou královnou. Dominantou je vodní zámek s goticko-renesančními prvky a 42ha anglickým parkem s daňky a pávy; v centru kostel Nanebevzetí Panny Marie vysvěcený roku 1515. Reprezentativní bod označuje historické centrum Blatné; mapový výřez zahrnuje náměstí Míru a vodní zámek.",
       "created_from": "city_landing_page"
     }
   ]
