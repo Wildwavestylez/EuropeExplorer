@@ -34,8 +34,9 @@ const LANGS = {
       ['Tachov', 'Královské město s dochovanými středověkými hradbami a jízdárnou ve Světcích.', '/places/czechia/tachov'],
       ['Sokolov', 'Zámek, hornická historie a kašna se sokolníkem.', '/places/czechia/sokolov'],
       ['Kraslice', 'Hudební nástroje, hornická minulost a kostel Božího Těla.', '/places/czechia/kraslice'],
-      ['Ostrov', 'Barokní zámek, zámecký park a piaristický klášter.', '/places/czechia/ostrov']
+      ['Ostrov', 'Barokní zámek, zámecký park a piaristický klášter.', '/places/czechia/ostrov'],
       ['Kralovice', 'Renesanční kostel sv. Petra a Pavla a odkaz rodu Gryspeků.', '/places/czechia/kralovice'],
+      ['Stříbro', 'Renesanční most s mostní branou a hornická historie nad Mží.', '/places/czechia/stribro'],
     ]
   },
   de: {
@@ -65,8 +66,9 @@ const LANGS = {
       ['Tachau', 'Königsstadt mit mittelalterlicher Stadtmauer und der Reithalle in Světce.', '/places/czechia/tachov'],
       ['Sokolov', 'Schloss, Bergbaugeschichte und der Brunnen mit dem Falkner.', '/places/czechia/sokolov'],
       ['Kraslice (Graslitz)', 'Instrumentenbau, Bergbaugeschichte und Fronleichnamskirche.', '/places/czechia/kraslice'],
-      ['Ostrov (Schlackenwerth)', 'Barockschloss, Schlosspark und Piaristenkloster.', '/places/czechia/ostrov']
+      ['Ostrov (Schlackenwerth)', 'Barockschloss, Schlosspark und Piaristenkloster.', '/places/czechia/ostrov'],
       ['Kralowitz', 'Renaissancekirche St. Peter und Paul und das Erbe der Gryspeks.', '/places/czechia/kralovice'],
+      ['Mies', 'Renaissancebrücke mit Torturm und Bergbaugeschichte an der Mže.', '/places/czechia/stribro'],
     ]
   },
   en: {
@@ -96,8 +98,9 @@ const LANGS = {
       ['Tachov', 'A royal town with medieval walls and the Světce riding hall.', '/places/czechia/tachov'],
       ['Sokolov', 'A château, mining heritage and the falconer fountain.', '/places/czechia/sokolov'],
       ['Kraslice', 'Musical instruments, mining heritage and the Church of Corpus Christi.', '/places/czechia/kraslice'],
-      ['Ostrov', 'Baroque château, historic gardens and Piarist monastery.', '/places/czechia/ostrov']
+      ['Ostrov', 'Baroque château, historic gardens and Piarist monastery.', '/places/czechia/ostrov'],
       ['Kralovice', 'Renaissance church of St Peter and St Paul and the Gryspek legacy.', '/places/czechia/kralovice'],
+      ['Stříbro', 'Renaissance bridge, gate tower and mining heritage above the Mže.', '/places/czechia/stribro'],
     ]
   },
   es: {
@@ -127,8 +130,9 @@ const LANGS = {
       ['Tachov', 'Ciudad real con murallas medievales y la escuela ecuestre de Světce.', '/places/czechia/tachov'],
       ['Sokolov', 'Castillo, patrimonio minero y la fuente del halconero.', '/places/czechia/sokolov'],
       ['Kraslice', 'Instrumentos musicales, pasado minero e iglesia del Corpus Christi.', '/places/czechia/kraslice'],
-      ['Ostrov', 'Castillo barroco, jardines históricos y monasterio escolapio.', '/places/czechia/ostrov']
+      ['Ostrov', 'Castillo barroco, jardines históricos y monasterio escolapio.', '/places/czechia/ostrov'],
       ['Kralovice', 'Iglesia renacentista de San Pedro y San Pablo y legado de los Gryspek.', '/places/czechia/kralovice'],
+      ['Stříbro', 'Puente renacentista con torre y pasado minero junto al Mže.', '/places/czechia/stribro'],
     ]
   },
   fr: {
@@ -158,8 +162,9 @@ const LANGS = {
       ['Tachov', 'Cité royale aux remparts médiévaux et au manège de Světce.', '/places/czechia/tachov'],
       ['Sokolov', 'Château, patrimoine minier et fontaine du fauconnier.', '/places/czechia/sokolov'],
       ['Kraslice', 'Instruments de musique, passé minier et église du Corpus Christi.', '/places/czechia/kraslice'],
-      ['Ostrov', 'Château baroque, jardins historiques et monastère des piaristes.', '/places/czechia/ostrov']
+      ['Ostrov', 'Château baroque, jardins historiques et monastère des piaristes.', '/places/czechia/ostrov'],
       ['Kralovice', 'Église Renaissance Saints-Pierre-et-Paul et héritage des Gryspek.', '/places/czechia/kralovice'],
+      ['Stříbro', 'Pont Renaissance, tour-porte et héritage minier au bord de la Mže.', '/places/czechia/stribro'],
     ]
   },
   it: {
@@ -189,8 +194,9 @@ const LANGS = {
       ['Tachov', 'Città reale con mura medievali e il maneggio di Světce.', '/places/czechia/tachov'],
       ['Sokolov', 'Castello, storia mineraria e fontana del falconiere.', '/places/czechia/sokolov'],
       ['Kraslice', 'Strumenti musicali, storia mineraria e chiesa del Corpus Domini.', '/places/czechia/kraslice'],
-      ['Ostrov', 'Castello barocco, giardini storici e monastero dei piaristi.', '/places/czechia/ostrov']
+      ['Ostrov', 'Castello barocco, giardini storici e monastero dei piaristi.', '/places/czechia/ostrov'],
       ['Kralovice', 'Chiesa rinascimentale dei Santi Pietro e Paolo e storia dei Gryspek.', '/places/czechia/kralovice'],
+      ['Stříbro', 'Ponte rinascimentale con torre-porta e storia mineraria sulla Mže.', '/places/czechia/stribro'],
     ]
   },
   nl: {
@@ -220,8 +226,9 @@ const LANGS = {
       ['Tachov', 'Koningsstad met middeleeuwse stadsmuren en de manege van Světce.', '/places/czechia/tachov'],
       ['Sokolov', 'Kasteel, mijnbouwverleden en de valkeniersfontein.', '/places/czechia/sokolov'],
       ['Kraslice', 'Muziekinstrumenten, mijnbouwverleden en de Corpus-Christikerk.', '/places/czechia/kraslice'],
-      ['Ostrov', 'Barok kasteel, historische tuinen en piaristenklooster.', '/places/czechia/ostrov']
+      ['Ostrov', 'Barok kasteel, historische tuinen en piaristenklooster.', '/places/czechia/ostrov'],
       ['Kralovice', 'Renaissancekerk van Petrus en Paulus en het erfgoed van de familie Gryspek.', '/places/czechia/kralovice'],
+      ['Stříbro', 'Renaissancebrug met poorttoren en mijnbouwverleden aan de Mže.', '/places/czechia/stribro'],
     ]
   }
 }
