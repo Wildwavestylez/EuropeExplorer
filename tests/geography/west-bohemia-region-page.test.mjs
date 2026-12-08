@@ -11,6 +11,7 @@ const routes = [
   '/places/czechia/cheb',
   '/places/czechia/domazlice',
   '/places/czechia/klatovy',
+  '/places/czechia/susice',
   '/places/czechia/prestice',
   '/places/czechia/plasy',
   '/places/czechia/rokycany',
