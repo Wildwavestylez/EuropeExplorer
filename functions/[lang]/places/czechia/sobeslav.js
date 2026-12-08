@@ -4,8 +4,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/sobeslav'
 const NAME = 'Soběslav'
-// The map frame is centred on Náměstí Edvarda Beneše, the historic town square.
-// The map frame keeps the historic square, church and old millrace in one visitor-friendly view.
+// The map frame is centred on Náměstí Republiky and keeps the principal historic landmarks in view.
 const CENTER = { lat: '49.2599', lon: '14.7194', zoom: '16' }
 const DESTINATION = { lat: 49.2599, lon: 14.7194 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
