@@ -1,5 +1,5 @@
 {
-  "registry_version": 188,
+  "registry_version": 189,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -7915,6 +7915,48 @@
         "Kralowitz"
       ],
       "editorial_notes": "Historické město na severním Plzeňsku poprvé doložené roku 1183. Roku 1547 získalo městská privilegia zásluhou Floriána Gryspeka; ten nechal v letech 1575–1581 přestavět kostel sv. Petra a Pavla. Renesanční chrám se sgrafity uchovává rodinnou hrobku a epitaf Floriána Gryspeka z roku 1593. Město historicky souviselo s cisterciáckým klášterem v Plasích."
+    },
+    {
+      "id": "cz-nyrany",
+      "name": "Nýřany",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_4",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/nyrany",
+      "source_file": "functions/[lang]/places/czechia/nyrany.js",
+      "coordinates": {
+        "lat": 49.7112,
+        "lon": 13.211
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nýřany",
+        "de": "Nýřany",
+        "en": "Nýřany",
+        "es": "Nýřany",
+        "fr": "Nýřany",
+        "it": "Nýřany",
+        "nl": "Nýřany"
+      },
+      "aliases": [
+        "Nyrany",
+        "Nýřany u Plzně"
+      ],
+      "editorial_notes": "Město severozápadně od Plzně s identitou utvářenou těžbou černého uhlí v plzeňské pánvi, průmyslovým růstem a železnicí. První písemná zmínka pochází ze 13. století; městský status získalo roku 1892. Reprezentativní mapový bod je v centru Nýřan. Samostatná městská destinace, globální nearest-eight scope.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
