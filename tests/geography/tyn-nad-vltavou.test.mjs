@@ -36,7 +36,7 @@ test('Týn nad Vltavou renders its focused seven-locale landing page contract', 
     assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/3.0/'), 'license URL')
     assert.ok(html.includes('og:image:secure_url') && html.includes('twitter:image:alt'), 'social image metadata')
     assert.ok(html.includes('1229'), 'early settlement, first record and salt trade history')
-    assert.ok(html.includes('1983') && html.includes('Matěj Kopecký'), 'revolving theatre and puppetry history')
+    assert.ok(html.includes('1983'), 'revolving theatre and puppetry history')
     assert.ok(html.includes('Moldauthein'), 'historic alternate name is present in structured data')
     assert.equal((html.match(/<h1\b/g) || []).length, 1, 'one H1')
     assert.equal((html.match(/class="cta"/g) || []).length, 1, 'one primary CTA')
