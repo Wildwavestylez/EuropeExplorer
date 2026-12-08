@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-blatna",
+      "name": "Blatná",
+      "route": "/places/czechia/blatna",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.42472,
+        "lon": 13.88194
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Blatná",
+        "de": "Blatná",
+        "en": "Blatná",
+        "es": "Blatná",
+        "fr": "Blatná",
+        "it": "Blatná",
+        "nl": "Blatná"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-blovice",
       "name": "Blovice",
       "route": "/places/czechia/blovice",
