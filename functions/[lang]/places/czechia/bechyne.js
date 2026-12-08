@@ -4,7 +4,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/bechyne'
 const NAME = 'Bechyně'
-// The map frame centres on T. G. Masaryk Square and keeps the castle and historic core in view.
+// The map frame targets the historic square, with the château and river valley within the surrounding view.
 const CENTER = { lat: '49.2953', lon: '14.4687', zoom: '16' }
 const DESTINATION = { lat: 49.2953, lon: 14.4687 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
