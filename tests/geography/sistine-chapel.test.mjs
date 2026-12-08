@@ -47,7 +47,7 @@ test("Sistine Chapel is integrated into the Rome landmark nearest-eight network"
  assert.ok(relations,"generated Sistine Chapel relation shard is loaded");
  for(const lang of locales){
   const items=relations[lang];
-  assert.equal(items.length,7,lang+" has all seven other Rome landmark pages");
+  assert.equal(items.length,8,lang+" has all eight other Rome landmark pages");
   assert.ok(items.every(item=>item.id!=="it-sistine-chapel"),lang+" excludes itself");
   assert.equal(new Set(items.map(item=>item.id)).size,items.length,lang+" has no duplicate destinations");
   assert.deepEqual(items.map(item=>item.distance_km),[...items.map(item=>item.distance_km)].sort((a,b)=>a-b),lang+" is ordered nearest first");
@@ -61,7 +61,7 @@ test("Sistine Chapel middleware renders local landmark navigation and a separate
  const response=await onRequest({request:new Request("https://europe-explorer.org/en/places/italy/rome/sistine-chapel"),next:async()=>new Response(html,{headers:{"content-type":"text/html; charset=utf-8"}})});
  const rendered=await response.text();
  assert.match(rendered,/id="destination-local-landmarks"/);
- for(const slug of ["vatican-museums","st-peters-basilica","piazza-navona","pantheon","trevi-fountain","roman-forum","colosseum"])assert.ok(rendered.includes("/en/places/italy/rome/"+slug),slug+" local landmark link");
+ for(const slug of ["vatican-museums","st-peters-basilica","st-peters-square","piazza-navona","pantheon","trevi-fountain","roman-forum","colosseum"])assert.ok(rendered.includes("/en/places/italy/rome/"+slug),slug+" local landmark link");
  assert.ok(rendered.includes('href="/en/places/italy/rome"'),"separate parent Rome link");
  assert.doesNotMatch(rendered,/id="destination-discovery"/,"no global city graph on a landmark page");
  const vaticanCards=await localLandmarkDiscoveryHtml("en","it-vatican-museums");
