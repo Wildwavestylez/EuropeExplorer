@@ -42,20 +42,16 @@ test('shared destination discovery changes select comprehensive registry-wide in
   assert.equal(plan.runBuild, true)
 })
 
-test('test-selection logic changes validate runtime integration and production build', () => {
+test('test-selection logic changes validate the selector and production build only', () => {
   const plan = selectTestPlan(['scripts/testing/select-tests.mjs'])
-  assert.ok(plan.tests.includes('selector.test.mjs'))
-  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
-  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.deepEqual(plan.tests, ['selector.test.mjs'])
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, false)
 })
 
-test('selector test changes validate runtime integration and production build', () => {
+test('selector test changes validate only the selector and production build', () => {
   const plan = selectTestPlan(['tests/geography/selector.test.mjs'])
-  assert.ok(plan.tests.includes('selector.test.mjs'))
-  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
-  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.deepEqual(plan.tests, ['selector.test.mjs'])
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, false)
 })
@@ -95,12 +91,11 @@ test('Železná Ruda route does not trigger unrelated city audits when it has no
   assert.equal(plan.tests.length < 10, true)
 })
 
-test('workflow changes validate the selector, runtime smoke test and build without legacy editorial failures', () => {
+test('workflow changes validate the selector and production build without unrelated city smoke tests', () => {
   const plan = selectTestPlan(['.github/workflows/deploy.yml'])
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
-  assert.ok(plan.tests.includes('selector.test.mjs'))
-  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
+  assert.deepEqual(plan.tests, ['selector.test.mjs'])
 })
 
 test('a real destination change runs its focused test and only its shared SSR contract', () => {
@@ -135,13 +130,12 @@ test('the isolated spatial validation group and source-index checks pass without
   assert.equal(tests.status, 0, tests.stdout + tests.stderr)
 })
 
-test('destination registry changes select shared data, generator and spatial dependencies only', () => {
+test('destination registry changes regenerate geography without re-testing unrelated city pages', () => {
   const plan = selectTestPlan(['data/geography/registry.json'])
-  assert.ok(plan.tests.includes('countries.test.mjs'))
-  assert.ok(plan.tests.includes('generator.test.mjs'))
-  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
-  assert.equal(plan.tests.includes('chrudim.test.mjs'), false)
+  assert.deepEqual(plan.tests, ['south-bohemia-region-page.test.mjs'])
   assert.equal(plan.runSpatial, true)
+  assert.equal(plan.runSpatialTests, false)
+  assert.equal(plan.runLocal, false)
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, false)
 })
@@ -225,8 +219,9 @@ test('local landmark generation changes select isolated local checks without reb
   assert.ok(generator.tests.includes('local-landmark-discovery.test.mjs'))
 
   const registry = selectTestPlan(['data/geography/registry.json'])
-  assert.equal(registry.runLocal, true)
+  assert.equal(registry.runLocal, false)
   assert.equal(registry.runSpatial, true)
+  assert.equal(registry.runSpatialTests, false)
 })
 
 test('local discovery validator changes do not rebuild global spatial shards', () => {
