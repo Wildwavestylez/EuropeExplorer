@@ -163,3 +163,17 @@ test("West Bohemia includes Sušice as an implemented regional destination", () 
   assert.equal(destination.publication_status, "source_implemented");
   assert.equal(pageSource.split("/places/czechia/susice").length - 1, 7);
 });
+
+test("South Bohemia includes Vimperk as an implemented regional destination", async () => {
+  const region = regions.regions.find(entry => entry.id === "cz-south-bohemia");
+  const destination = destinations.destinations.find(entry => entry.id === "cz-vimperk");
+  const pageSource = readFileSync(new URL("../../functions/[lang]/places/czechia/south-bohemia.js", import.meta.url), "utf8");
+  const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
+  assert.ok(region.destination_ids.includes("cz-vimperk"));
+  assert.equal(destination.route, "/places/czechia/vimperk");
+  assert.equal(destination.publication_status, "source_implemented");
+  assert.equal(pageSource.split("/places/czechia/vimperk").length - 1, 7);
+  for (const language of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
+    assert.ok(sitemap.includes("https://europe-explorer.org/" + language + "/places/czechia/vimperk"));
+  }
+});
