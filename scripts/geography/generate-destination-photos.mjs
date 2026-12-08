@@ -53,12 +53,11 @@ for(const destination of registry.destinations||[]){
  const photo=photoObject(fs.readFileSync(sourcePath,"utf8"));
  if(isReusablePhoto(photo))photos[destination.id]=photo;
 }
-const ordered=Object.fromEntries(Object.entries(photos).sort(([a],[b])=>a.localeCompare(b)));
-const output=JSON.stringify({photos:ordered},null,2)+"\n";
+const output=JSON.stringify({photos},null,2)+"\n";
 if(process.argv.includes("--check")){
  const current=fs.existsSync(OUTPUT_PATH)?fs.readFileSync(OUTPUT_PATH,"utf8"):"";
  if(current!==output)throw new Error("Destination photo index is stale. Run npm run geography:photos:generate.");
 }else if(!fs.existsSync(OUTPUT_PATH)||fs.readFileSync(OUTPUT_PATH,"utf8")!==output){
  fs.writeFileSync(OUTPUT_PATH,output);
 }
-console.log("Destination photo index: "+Object.keys(ordered).length+" reusable photos");
+console.log("Destination photo index: "+Object.keys(photos).length+" reusable photos");
