@@ -53,6 +53,7 @@ test('Jihlava uses the verified Masaryk Square photograph and complete attributi
   assert.match(html, /\.hero-photo\{display:block;width:100%;height:auto;object-fit:contain/)
 })
 
+// The shared card class remains stable while photo media is optional.
 test('Jihlava has eight localized Europe-wide discovery destinations and seven sitemap routes', async () => {
   for (const locale of locales) {
     assert.equal(relations.relations['cz-jihlava'][locale].length, 8, locale)
