@@ -7,11 +7,11 @@ const NAME = 'Kaplice'
 const DESTINATION = { lat: '48.73836', lon: '14.49628', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kaplice%2C_v%C4%9B%C5%BE_kostela_svat%C3%A9ho_Petra_a_Pavla.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Kaplice,_věž_kostela_svatého_Petra_a_Pavla.jpg',
-  author: 'Aktron / Wikimedia Commons',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kaplitz-2011-07-25-Radnice.jpg?width=1280',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Kaplitz-2011-07-25-Radnice.jpg',
+  author: 'Miloš Hlávka / Wikimedia Commons',
+  license: 'CC BY-SA 3.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
 }
 const COUNTRY = { cs:'Česká republika', de:'Tschechien', en:'Czechia', es:'Chequia', fr:'Tchéquie', it:'Cechia', nl:'Tsjechië' }
 const REGION = { cs:'Jižní Čechy', de:'Südböhmen', en:'South Bohemia', es:'Bohemia del Sur', fr:'Bohême du Sud', it:'Boemia meridionale', nl:'Zuid-Bohemen' }
@@ -28,7 +28,7 @@ const LANGS = {
     "story": "Kaplice ležela na cestě, která spojovala jižní Čechy s Horním Rakouskem. Po kaplické, někdy také cáhlovské stezce putovala především sůl a další zboží. První písemná zmínka pochází z roku 1257: papež Alexandr IV. tehdy udělil mariánskému kostelu právo vydávat odpustky. Městská práva získala Kaplice roku 1382 a její význam posiloval obchod i řemesla. Historické centrum dodnes připomíná několik období. Na náměstí stojí renesanční radnice s věží, kamenná kašna z roku 1646 a měšťanské domy s dochovanými architektonickými detaily. Nedaleko se vedle sebe zvedají kostely svatých Petra a Pavla a svatého Floriána. Tato neobvyklá dvojice patří k nejvýraznějším znakům města. Kaplice si přes požáry a přestavby uchovala kompaktní historické jádro i polohu na staré cestě k rakouské hranici.",
     "factLabel": "Věděli jste?",
     "fact": "Kaplice má dva historické kostely stojící jen několik metrů od sebe: sv. Petra a Pavla a sv. Floriána.",
-    "imageAlt": "Věž kostela svatých Petra a Pavla v Kaplici",
+    "imageAlt": "Renesanční radnice na náměstí v Kaplici",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -43,7 +43,7 @@ const LANGS = {
     "story": "Kaplice lag an einer Handelsstraße, die Südböhmen mit Oberösterreich verband. Über den Kaplitzer oder Freistädter Steig wurden vor allem Salz und andere Waren transportiert. Die erste schriftliche Erwähnung stammt aus dem Jahr 1257: Papst Alexander IV. verlieh damals der Marienkirche das Recht, Ablässe auszustellen. Stadtrechte erhielt Kaplice 1382; Handel und Handwerk stärkten seine Bedeutung. Das historische Zentrum bewahrt Spuren verschiedener Epochen. Am Marktplatz stehen das Renaissance-Rathaus mit Turm, ein steinerner Brunnen von 1646 und Bürgerhäuser mit alten Baudetails. In der Nähe erheben sich fast nebeneinander die Kirchen St. Peter und Paul sowie St. Florian. Diese ungewöhnliche Nachbarschaft prägt das Stadtbild.",
     "factLabel": "Schon gewusst?",
     "fact": "Die beiden historischen Kirchen St. Peter und Paul sowie St. Florian stehen in Kaplice nur wenige Meter voneinander entfernt.",
-    "imageAlt": "Turm der Kirche St. Peter und Paul in Kaplice",
+    "imageAlt": "Renaissance-Rathaus am Marktplatz von Kaplice",
     "back": "Zurück zu Europe Explorer"
   },
   "en": {
@@ -58,7 +58,7 @@ const LANGS = {
     "story": "Kaplice stood on a trade route linking South Bohemia with Upper Austria. Known as the Kaplice or Freistadt route, it carried salt and other goods between the regions. The town’s first written record dates to 1257, when Pope Alexander IV granted the Marian church the right to issue indulgences. Kaplice received town rights in 1382, and trade and crafts helped it grow. Several periods remain visible in the historic centre. The square is marked by a Renaissance town hall and tower, a stone fountain dating from 1646, and burgher houses with surviving architectural details. Nearby stand two churches almost side by side: Saints Peter and Paul and Saint Florian. Their unusual proximity is one of the town’s most distinctive features.",
     "factLabel": "Did you know?",
     "fact": "The historic churches of Saints Peter and Paul and Saint Florian stand just a few metres apart in Kaplice.",
-    "imageAlt": "Tower of the Church of Saints Peter and Paul in Kaplice",
+    "imageAlt": "Renaissance town hall on the square in Kaplice",
     "back": "Back to Europe Explorer"
   },
   "es": {
@@ -73,7 +73,7 @@ const LANGS = {
     "story": "Kaplice se encontraba en una ruta comercial que unía Bohemia del Sur con la Alta Austria. Por el camino de Kaplice o de Freistadt circulaban sobre todo sal y otras mercancías. La primera mención escrita data de 1257, cuando el papa Alejandro IV concedió a la iglesia mariana el derecho a otorgar indulgencias. Kaplice obtuvo los derechos de ciudad en 1382 y el comercio impulsó su desarrollo. El centro histórico conserva huellas de distintas épocas. En la plaza se encuentran el ayuntamiento renacentista con su torre, una fuente de piedra de 1646 y casas burguesas con detalles arquitectónicos conservados. Cerca se alzan casi juntas dos iglesias: la de San Pedro y San Pablo y la de San Florián. Su proximidad poco habitual es uno de los rasgos más característicos de la ciudad.",
     "factLabel": "¿Sabías que…?",
     "fact": "Las iglesias históricas de San Pedro y San Pablo y de San Florián están separadas por apenas unos metros.",
-    "imageAlt": "Torre de la iglesia de San Pedro y San Pablo en Kaplice",
+    "imageAlt": "Ayuntamiento renacentista en la plaza de Kaplice",
     "back": "Volver a Europe Explorer"
   },
   "fr": {
@@ -88,7 +88,7 @@ const LANGS = {
     "story": "Kaplice se trouvait sur une route commerciale reliant la Bohême du Sud à la Haute-Autriche. Connue comme la route de Kaplice ou de Freistadt, elle servait surtout au transport du sel et d’autres marchandises. La première mention écrite date de 1257, lorsque le pape Alexandre IV accorda à l’église mariale le droit de délivrer des indulgences. Kaplice obtint ses franchises en 1382 et le commerce favorisa son développement. Le centre historique conserve des traces de plusieurs époques. Sur la place se trouvent l’hôtel de ville Renaissance et sa tour, une fontaine de pierre de 1646 et des maisons bourgeoises aux détails préservés. À proximité se dressent presque côte à côte deux églises : Saints-Pierre-et-Paul et Saint-Florian.",
     "factLabel": "Le saviez-vous ?",
     "fact": "Les églises historiques Saints-Pierre-et-Paul et Saint-Florian ne sont séparées que de quelques mètres.",
-    "imageAlt": "Tour de l’église Saints-Pierre-et-Paul à Kaplice",
+    "imageAlt": "Hôtel de ville Renaissance sur la place de Kaplice",
     "back": "Retour à Europe Explorer"
   },
   "it": {
@@ -103,7 +103,7 @@ const LANGS = {
     "story": "Kaplice sorgeva lungo una via commerciale che collegava la Boemia meridionale all’Alta Austria. Lungo la strada di Kaplice o di Freistadt viaggiavano soprattutto il sale e altre merci. La prima menzione scritta risale al 1257, quando papa Alessandro IV concesse alla chiesa mariana il diritto di rilasciare indulgenze. Kaplice ottenne i diritti di città nel 1382 e il commercio ne favorì lo sviluppo. Il centro storico conserva testimonianze di epoche diverse. Sulla piazza si trovano il municipio rinascimentale con la torre, una fontana in pietra del 1646 e case borghesi con dettagli architettonici conservati. Poco lontano sorgono quasi una accanto all’altra due chiese: quella dei Santi Pietro e Paolo e quella di San Floriano.",
     "factLabel": "Lo sapevi?",
     "fact": "Le chiese storiche dei Santi Pietro e Paolo e di San Floriano distano tra loro soltanto pochi metri.",
-    "imageAlt": "Torre della chiesa dei Santi Pietro e Paolo a Kaplice",
+    "imageAlt": "Municipio rinascimentale nella piazza di Kaplice",
     "back": "Torna a Europe Explorer"
   },
   "nl": {
@@ -118,7 +118,7 @@ const LANGS = {
     "story": "Kaplice lag aan een handelsroute die Zuid-Bohemen met Opper-Oostenrijk verbond. Over de route van Kaplice of Freistadt werden vooral zout en andere goederen vervoerd. De eerste schriftelijke vermelding dateert uit 1257, toen paus Alexander IV de Mariakerk het recht verleende aflaten uit te geven. In 1382 kreeg Kaplice stadsrechten en handel versterkte haar betekenis. Het historische centrum bewaart sporen uit verschillende perioden. Aan het plein staan het renaissance-stadhuis met toren, een stenen fontein uit 1646 en burgerhuizen met oude architectonische details. Vlakbij staan twee kerken bijna naast elkaar: die van Sint-Petrus en Paulus en die van Sint-Florianus. Deze bijzondere nabijheid is een herkenbaar kenmerk van de stad.",
     "factLabel": "Wist je dat?",
     "fact": "De historische kerken van Sint-Petrus en Paulus en Sint-Florianus staan in Kaplice slechts enkele meters uit elkaar.",
-    "imageAlt": "Toren van de kerk van Sint-Petrus en Paulus in Kaplice",
+    "imageAlt": "Renaissance-stadhuis aan het plein van Kaplice",
     "back": "Terug naar Europe Explorer"
   }
 }
