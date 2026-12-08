@@ -1,5 +1,5 @@
 {
-  "registry_version": 200,
+  "registry_version": 201,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -8327,6 +8327,49 @@
         "Reichenstein"
       ],
       "editorial_notes": "Královské horní město v centrální Šumavě, poprvé písemně doložené roku 1338. Zlato a hlubinná těžba formovaly město; v 15. století zde fungovalo téměř 40 větších zlatodolů. Hrad Kašperk založil Karel IV. v letech 1356–1361 k ochraně hranice, zlatých dolů a větve Zlaté stezky do Pasova. Historické centrum: náměstí s kostelem sv. Markéty a renesančně-barokní radnicí; další zásadní body: raně gotický kostel sv. Mikuláše, Amálino údolí a hornické pozůstatky. Mapový bod je náměstí v historickém centru."
+    },
+    {
+      "id": "cz-zelezna-ruda",
+      "name": "Železná Ruda",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zelezna-ruda",
+      "source_file": "functions/[lang]/places/czechia/zelezna-ruda.js",
+      "coordinates": {
+        "lat": 49.1375,
+        "lon": 13.2337
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Železná Ruda",
+        "de": "Markt Eisenstein",
+        "en": "Železná Ruda",
+        "es": "Železná Ruda",
+        "fr": "Železná Ruda",
+        "it": "Železná Ruda",
+        "nl": "Železná Ruda"
+      },
+      "aliases": [
+        "Markt Eisenstein",
+        "Eisenstein",
+        "Železnorudsko"
+      ],
+      "editorial_notes": "Horské město na horním toku Řezné, založené na počátku 16. století u ložisek železné rudy a obchodní stezky přes Šumavu. Roku 1569 doložen hamr a důl pronajatý podnikatelům z Pasova. Od roku 1676 rozvoj sklářství za hraběte Jindřicha Nothaftа; místní hutě vyráběly tabulové a zrcadlové sklo. Dominantou je barokní kostel Panny Marie Pomocné z Hvězdy (1727–1732), jehož půdorys má podobu šesticípé hvězdy. Železnice z Plzně do Bavorska byla vybudována v letech 1874–1877; Špičácký tunel měří 1 747 m a dlouho byl nejdelším v Čechách. Reprezentativní bod je historické centrum u kostela; globální nearest-eight destinace.",
+      "created_from": "city_landing_page"
     }
   ]
 }
