@@ -170,6 +170,15 @@ export function selectTestPlan(changedFiles) {
       continue
     }
 
+    if (file === 'data/geography/destination-photos.json') {
+      add('destination-discovery.test.mjs')
+      add('pages-functions-relations.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('generated destination photo metadata changed')
+      continue
+    }
+
     if (file.startsWith('data/geography/relations/')) {
       add('pages-functions-relations.test.mjs')
       add('destination-discovery.test.mjs')
