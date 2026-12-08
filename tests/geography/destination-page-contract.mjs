@@ -121,6 +121,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'benesov.js', slug: '/places/czechia/benesov', name: 'Benešov', lat: '49.7831', lon: '14.68976', entityType: 'TouristDestination' },
   { file: 'prestice.js', slug: '/places/czechia/prestice', name: 'Přeštice', lat: '49.570022', lon: '13.328608' },
   { file: 'horazdovice.js', slug: '/places/czechia/horazdovice', name: 'Horažďovice', lat: '49.320687', lon: '13.701002', mapLat: '49.32124', mapLon: '13.70044', entityType: 'City' },
+  { file: 'susice.js', slug: '/places/czechia/susice', name: 'Sušice', lat: '49.23127', lon: '13.51978', mapLat: '49.23127', mapLon: '13.51978', entityType: 'City' },
   { file: 'plasy.js', slug: '/places/czechia/plasy', name: 'Plasy', lat: '49.934548', lon: '13.390104', entityType: 'TouristDestination' },
   { file: 'rokycany.js', slug: '/places/czechia/rokycany', name: 'Rokycany', lat: '49.742278', lon: '13.596000' },
   { file: 'tachov.js', slug: '/places/czechia/tachov', name: 'Tachov', lat: '49.7950', lon: '12.6335' },
