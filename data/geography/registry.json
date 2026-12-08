@@ -1,5 +1,5 @@
 {
-  "registry_version": 203,
+  "registry_version": 204,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -8457,6 +8457,51 @@
         "Venice of Bohemia"
       ],
       "editorial_notes": "Historické jihočeské město na řece Blanici, někdy označované jako Aquileia Bohemorum neboli České Benátky, jehož počátky spadají do druhé poloviny 13. století. Král Jan Lucemburský udělil městu privilegia roku 1336; kolem roku 1400 bylo královským městem. Rybníkářství bylo zásadní součástí jeho hospodářství: od druhé poloviny 15. do 16. století město spravovalo až 30 rybníků; muzeum uchovává knihy o násadách, výlovech a prodeji ryb z let 1589–1615. Historické jádro si zachovalo pravidelný půdorys, části hradeb a bašty z 15. století. Dominantou náměstí je kostel Narození Panny Marie; u mlýnského náhonu stojí kamenný most se sochou sv. Jana Nepomuckého, místo známé jako Vodňanské Benátky. Mapový bod leží na náměstí Svobody a mapový výřez v zoomu 16 zahrnuje historické jádro i okolní vodní kanály.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-milevsko",
+      "name": "Milevsko",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/milevsko",
+      "source_file": "functions/[lang]/places/czechia/milevsko.js",
+      "coordinates": {
+        "lat": 49.4503,
+        "lon": 14.359322
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Milevsko",
+        "de": "Milevsko",
+        "en": "Milevsko",
+        "es": "Milevsko",
+        "fr": "Milevsko",
+        "it": "Milevsko",
+        "nl": "Milevsko"
+      },
+      "aliases": [
+        "Milevsko",
+        "Milevsko Monastery",
+        "Milevský klášter",
+        "Jarlochovo Milevsko",
+        "Milevské maškary"
+      ],
+      "editorial_notes": "Město na severu Písecka s premonstrátskou kanonií založenou Jiřím z Milevska roku 1187. První opat Jarloch (Gerlachus) sepsal letopis navazující na Kosmovu kronikářskou tradici, dochovaný v originále. Klášterní areál zahrnuje románskou trojlodní baziliku Navštívení Panny Marie, kostel sv. Jiljí s kořeny před založením kláštera, Latinskou školu a muzeum. Klášter byl těžce zasažen husity roku 1420. V roce 2020 byl v areálu objeven fragment hřebu spojovaný s relikvií Svatého kříže. Milevské maškary mají podobu organizovaného průvodu od roku 1862; v roce 2026 se průvodu účastnilo rekordních 1 287 masek. Mapový bod je na náměstí Edvarda Beneše, 49.450300, 14.359322.",
       "created_from": "city_landing_page"
     }
   ]
