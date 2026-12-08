@@ -5,7 +5,7 @@ const SLUG = '/places/czechia/nepomuk'
 const CENTER = { lat: '49.48639', lon: '13.58222', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Nepomuk%2C_Szent_Jakab-templom_2023_05.jpg/800px-Nepomuk%2C_Szent_Jakab-templom_2023_05.jpg',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Nepomuk%2C_Szent_Jakab-templom_2023_05.jpg/800px-Nepomuk%2C_Szent_Jakab-templom_2023_05.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Nepomuk,_Szent_Jakab-templom_2023_05.jpg',
   author: 'Pasztilla aka Attila Terbócs',
   license: 'CC BY-SA 4.0',
