@@ -144,6 +144,7 @@ const loaders = {
   "cz-varnsdorf": () => import("../../data/geography/relations/cz-varnsdorf.json", { assert: { type: "json" } }),
   "cz-vimperk": () => import("../../data/geography/relations/cz-vimperk.json", { assert: { type: "json" } }),
   "cz-vizovice": () => import("../../data/geography/relations/cz-vizovice.json", { assert: { type: "json" } }),
+  "cz-vodnany": () => import("../../data/geography/relations/cz-vodnany.json", { assert: { type: "json" } }),
   "cz-vrchlabi": () => import("../../data/geography/relations/cz-vrchlabi.json", { assert: { type: "json" } }),
   "cz-vsetin": () => import("../../data/geography/relations/cz-vsetin.json", { assert: { type: "json" } }),
   "cz-vyskov": () => import("../../data/geography/relations/cz-vyskov.json", { assert: { type: "json" } }),
