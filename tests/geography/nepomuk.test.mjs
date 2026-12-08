@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import destinationPhotos from '../../data/geography/destination-photos.json' assert { type: 'json' }
+import destinationPhotos from '../../data/geography/destination-photos.json' with { type: 'json' }
 import { onRequestGet } from '../../functions/[lang]/places/czechia/nepomuk.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
