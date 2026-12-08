@@ -8,14 +8,14 @@ const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.js
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
-test('Aš renders a localized city page with a verified lookout-tower photograph in all seven locales', async () => {
+test('Aš renders a localized city page with a verified city-centre photograph in all seven locales', async () => {
   for (const locale of locales) {
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale)
     const html = await response.text()
-    assert.ok(html.includes('Rozhledna_H%C3%A1j_u_A%C5%A1e_%281%29.jpg'), locale + ': representative Háj tower photograph')
-    assert.ok(html.includes('Photo: Lubor Ferenc'), locale + ': image attribution')
-    assert.ok(html.includes('CC BY-SA 4.0'), locale + ': image license')
+    assert.ok(html.includes('A%C5%A1_city_centrum_2008-02-10.jpg'), locale + ': representative Háj tower photograph')
+    assert.ok(html.includes('Photo: Zdeněk Sedláček'), locale + ': image attribution')
+    assert.ok(html.includes('CC BY 3.0'), locale + ': image license')
     assert.ok(html.includes('class="story"'), locale + ': editorial story')
     assert.ok(html.includes('class="cta"'), locale + ': map CTA')
     assert.ok(html.includes('Goethe') || html.includes('Goethovo') || html.includes('Goetheplatz') || html.includes('Goethe Square') || html.includes('plaza de Goethe') || html.includes('place Goethe') || html.includes('piazza Goethe') || html.includes('Goetheplein'), locale + ': localized historic identity')
