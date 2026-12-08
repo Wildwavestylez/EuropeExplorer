@@ -42,5 +42,7 @@ test("Trastevere hero photo is reused in Rome area navigation cards",()=>{
  const html=localClusterDiscoveryHtml("en","it-rome");
  assert.ok(html.includes("it-rome-trastevere"),"Trastevere area link");
  assert.ok(html.includes("Trastevere_Roma_Via_Garibaldi_2013_03.jpg"),"verified Trastevere area card image");
+ assert.ok(html.includes('class="destination-local-card-media"'),"area card uses image-led layout");
+ assert.ok(html.includes('<img src="'+ "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Trastevere_Roma_Via_Garibaldi_2013_03.jpg/1280px-Trastevere_Roma_Via_Garibaldi_2013_03.jpg" + '" alt=""'),"area card thumbnail is decorative");
  assert.ok(html.includes('alt=""'),"decorative image alt");
 });
