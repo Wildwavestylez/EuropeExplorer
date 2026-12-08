@@ -1,7 +1,7 @@
 {
-  "registry_version": 179,
+  "registry_version": 180,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "supported_languages": [
     "cs",
     "de",
@@ -7796,6 +7796,53 @@
         "Château Saint-Ange"
       ],
       "editorial_notes": "Monument na pravém břehu Tibery, vybudovaný ve 2. století jako mauzoleum císaře Hadriána a jeho rodiny. Později byl začleněn do římského opevnění, proměněn v pevnost a papežskou rezidenci; s Vatikánem jej spojoval Passetto di Borgo. Název připomíná legendu o vidění archanděla Michaela papežem Řehořem Velikým roku 590. Stavba sloužila také jako vězení a kasárna; dnes je národním muzeem. Samostatná sedmijazyčná landing page v římské lokální skupině landmarks.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "it-spanish-steps",
+      "name": "Španělské schody",
+      "country_code": "IT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/spanish-steps",
+      "source_file": "functions/[lang]/places/italy/rome/spanish-steps.js",
+      "coordinates": {
+        "lat": 41.9061,
+        "lon": 12.4828
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Španělské schody",
+        "de": "Spanische Treppe",
+        "en": "Spanish Steps",
+        "es": "Escalinata Española",
+        "fr": "Escalier de la Trinité-des-Monts",
+        "it": "Scalinata di Trinità dei Monti",
+        "nl": "Spaanse Trappen"
+      },
+      "aliases": [
+        "Scalinata di Trinità dei Monti",
+        "Spanish Steps",
+        "Scalinata di Piazza di Spagna",
+        "Spanische Treppe"
+      ],
+      "editorial_notes": "Barokní schodiště spojující Piazza di Spagna s kostelem Trinità dei Monti na pahorku Pincio. V letech 1723–1726 je podle návrhu Francesca De Sanctise vybudovali jako monumentální městské propojení; myšlenka schodiště je doložena již roku 1559 a realizaci zdržel spor mezi papežským státem a Francií. Projekt podpořil odkaz Étienna Gueffiera z roku 1660 a soutěž vypsaná roku 1717. Schodiště bylo dokončeno za Benedikta XIII. a slavnostně otevřeno během jubilea 1725. Samostatná sedmijazyčná landing page v římské lokální skupině landmarks.",
       "created_from": "landmark_landing_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
