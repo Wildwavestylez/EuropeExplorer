@@ -1,5 +1,5 @@
 {
-  "registry_version": 183,
+  "registry_version": 184,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -376,6 +376,50 @@
       ],
       "editorial_notes": "Evropská metropole s historickým centrem UNESCO. Městský příběh propojuje římskou Vindobonu, středověké opevněné město, habsburskou rezidenci a Ringstraße z druhé poloviny 19. století. Reprezentativní bod je v historickém centru u Stephansplatz; samostatné památkové stránky mohou později pokrýt Schönbrunn, Hofburg a Stephansdom.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-as",
+      "name": "Aš",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/as",
+      "source_file": "functions/[lang]/places/czechia/as.js",
+      "coordinates": {
+        "lat": 50.2239,
+        "lon": 12.1949
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aš",
+        "de": "Asch",
+        "en": "Aš",
+        "es": "Aš",
+        "fr": "Aš",
+        "it": "Aš",
+        "nl": "Aš"
+      },
+      "aliases": [
+        "Asch",
+        "Aš",
+        "Asch in Böhmen",
+        "Ašsko"
+      ],
+      "editorial_notes": "Pohraniční město v Ašském výběžku s dlouhou textilní tradicí. První písemná zmínka se uvádí roku 1270; roku 1331 se oblast za Jana Lucemburského trvale začlenila do českých zemí. Aš získala městská práva 2. srpna 1872. Textilní průmysl posílil žakárský stav vyrobený roku 1834 a mechanická tkalcovna otevřená roku 1864. Výraznou dominantou okolní krajiny je kamenná rozhledna na vrchu Háj, postavená na počátku 20. století. Mapa je vystředěna na Goethovo náměstí; hero fotografie zobrazuje rozhlednu na Háji.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-benesov",
@@ -5872,6 +5916,55 @@
       "created_from": "city_landing_page_research"
     },
     {
+      "id": "it-castel-sant-angelo",
+      "name": "Andělský hrad",
+      "country_code": "IT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/castel-sant-angelo",
+      "source_file": "functions/[lang]/places/italy/rome/castel-sant-angelo.js",
+      "coordinates": {
+        "lat": 41.9031,
+        "lon": 12.4663
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Andělský hrad",
+        "de": "Engelsburg",
+        "en": "Castel Sant’Angelo",
+        "es": "Castillo de Sant’Angelo",
+        "fr": "Château Saint-Ange",
+        "it": "Castel Sant’Angelo",
+        "nl": "Engelenburcht"
+      },
+      "aliases": [
+        "Castel Sant'Angelo",
+        "Mausoleum of Hadrian",
+        "Hadrian's Mausoleum",
+        "Castello Sant'Angelo",
+        "Engelsburg",
+        "Château Saint-Ange"
+      ],
+      "editorial_notes": "Monument na pravém břehu Tibery, vybudovaný ve 2. století jako mauzoleum císaře Hadriána a jeho rodiny. Později byl začleněn do římského opevnění, proměněn v pevnost a papežskou rezidenci; s Vatikánem jej spojoval Passetto di Borgo. Název připomíná legendu o vidění archanděla Michaela papežem Řehořem Velikým roku 590. Stavba sloužila také jako vězení a kasárna; dnes je národním muzeem. Samostatná sedmijazyčná landing page v římské lokální skupině landmarks.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
       "id": "it-cerveteri",
       "name": "Cerveteri",
       "country_code": "IT",
@@ -6433,6 +6526,58 @@
       "discovery_scope": "local_cluster"
     },
     {
+      "id": "it-santa-maria-maggiore",
+      "name": "Santa Maria Maggiore",
+      "country_code": "VA",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/santa-maria-maggiore",
+      "source_file": "functions/[lang]/places/italy/rome/santa-maria-maggiore.js",
+      "coordinates": {
+        "lat": 41.897515,
+        "lon": 12.499443
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Santa Maria Maggiore",
+        "de": "Santa Maria Maggiore",
+        "en": "Santa Maria Maggiore",
+        "es": "Basílica de Santa María la Mayor",
+        "fr": "Basilique Sainte-Marie-Majeure",
+        "it": "Basilica di Santa Maria Maggiore",
+        "nl": "Basiliek van Santa Maria Maggiore"
+      },
+      "aliases": [
+        "Basilica Papale di Santa Maria Maggiore",
+        "Basilica of Saint Mary Major",
+        "St Mary Major",
+        "Basilica Liberiana",
+        "Santa María la Mayor",
+        "Sainte-Marie-Majeure",
+        "Santa Maria Maggiore Rome",
+        "Papal Basilica of Saint Mary Major",
+        "Basilica of Saint Mary Major Rome"
+      ],
+      "editorial_notes": "Papežská bazilika na Eskvilinu, jejíž dnešní raně křesťanská stavba vznikla za Sixta III. v 5. století po koncilu v Efezu (431). Zachovala mozaiky 5. století v hlavní lodi a na vítězném oblouku; apsidální mozaiku vytvořil Jacopo Torriti na konci 13. století. Barokní průčelí navrhl Ferdinando Fuga. Souřadnice 41.897515, 12.499443 odpovídají poloze baziliky podle oficiálního turistického portálu Říma. Jde o extraterritoriální majetek Svatého stolce v Římě; country_code VA zachovává právní a geografické rozlišení. Sedmijazyčná landing page je členem lokální římské skupiny landmarks. Oficiální návštěvní informace uvádějí bezplatný vstup do baziliky a denní provoz 7:00–18:30 s posledním vstupem v 18:00; muzejní prostory mají samostatný režim.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
       "id": "it-santa-marinella",
       "name": "Santa Marinella",
       "country_code": "IT",
@@ -6471,6 +6616,202 @@
       "aliases": [],
       "editorial_notes": "Independent global city destination for Santa Marinella; focus on Castello Odescalchi and its 12th-century coastal defence tower, the papal coastal fortification system expanded in 1567, the 1887 transformation into an elegant seaside resort, and the wider municipal Etruscan and Roman heritage at Pyrgi (Santa Severa) and Castrum Novum. Representative coordinates identify the historic centre and castle above the harbour.",
       "created_from": "city_landing_page_research"
+    },
+    {
+      "id": "it-sistine-chapel",
+      "name": "Sixtinská kaple",
+      "country_code": "VA",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/sistine-chapel",
+      "source_file": "functions/[lang]/places/italy/rome/sistine-chapel.js",
+      "coordinates": {
+        "lat": 41.903056,
+        "lon": 12.454444
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sixtinská kaple",
+        "de": "Sixtinische Kapelle",
+        "en": "Sistine Chapel",
+        "es": "Capilla Sixtina",
+        "fr": "Chapelle Sixtine",
+        "it": "Cappella Sistina",
+        "nl": "Sixtijnse Kapel"
+      },
+      "aliases": [
+        "Sistine Chapel",
+        "Cappella Sistina",
+        "Sixtinische Kapelle",
+        "Capilla Sixtina",
+        "Chapelle Sixtine",
+        "Sixtijnse Kapel",
+        "Sistine Chapel Vatican"
+      ],
+      "editorial_notes": "Renesanční kaple v Apoštolském paláci ve Vatikánu, postavená za Sixta IV. v letech 1473–1481. Proslavila se Michelangelovou výzdobou klenby (1508–1512) a freskou Posledního soudu (1536–1541); zůstává místem papežských liturgií a konkláve. Návštěva je součástí trasy Vatikánských muzeí. Sedmijazyčná landing page s oficiálními návštěvními informacemi; vlastní souřadnice odpovídají poloze kaple a lokální skupině římských památek.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "it-spanish-steps",
+      "name": "Španělské schody",
+      "country_code": "IT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/spanish-steps",
+      "source_file": "functions/[lang]/places/italy/rome/spanish-steps.js",
+      "coordinates": {
+        "lat": 41.9061,
+        "lon": 12.4828
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Španělské schody",
+        "de": "Spanische Treppe",
+        "en": "Spanish Steps",
+        "es": "Escalinata Española",
+        "fr": "Escalier de la Trinité-des-Monts",
+        "it": "Scalinata di Trinità dei Monti",
+        "nl": "Spaanse Trappen"
+      },
+      "aliases": [
+        "Scalinata di Trinità dei Monti",
+        "Spanish Steps",
+        "Scalinata di Piazza di Spagna",
+        "Spanische Treppe"
+      ],
+      "editorial_notes": "Barokní schodiště spojující Piazza di Spagna s kostelem Trinità dei Monti na pahorku Pincio. V letech 1723–1726 je podle návrhu Francesca De Sanctise vybudovali jako monumentální městské propojení; myšlenka schodiště je doložena již roku 1559 a realizaci zdržel spor mezi papežským státem a Francií. Projekt podpořil odkaz Étienna Gueffiera z roku 1660 a soutěž vypsaná roku 1717. Schodiště bylo dokončeno za Benedikta XIII. a slavnostně otevřeno během jubilea 1725. Samostatná sedmijazyčná landing page v římské lokální skupině landmarks.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "it-st-peters-basilica",
+      "name": "Bazilika svatého Petra",
+      "country_code": "VA",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/st-peters-basilica",
+      "source_file": "functions/[lang]/places/italy/rome/st-peters-basilica.js",
+      "coordinates": {
+        "lat": 41.902236,
+        "lon": 12.456911
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bazilika svatého Petra",
+        "de": "Petersdom",
+        "en": "St Peter’s Basilica",
+        "es": "Basílica de San Pedro",
+        "fr": "Basilique Saint-Pierre",
+        "it": "Basilica di San Pietro",
+        "nl": "Sint-Pietersbasiliek"
+      },
+      "aliases": [
+        "St Peter's Basilica",
+        "Saint Peter's Basilica",
+        "Basilica di San Pietro",
+        "Petersdom",
+        "Basílica de San Pedro",
+        "Basilique Saint-Pierre",
+        "Sint-Pietersbasiliek"
+      ],
+      "editorial_notes": "Papežská bazilika ve Vatikánu, jejíž tradice je spojena s hrobem apoštola Petra. Současná stavba vznikala od roku 1506 za účasti Bramanteho, Michelangela, Carla Maderna a Gian Lorenza Berniniho; významnými díly jsou Michelangelova Pieta a Berniniho baldachýn. Sedmijazyčná landing page odkazuje na oficiální návštěvní informace a rezervace. Souřadnice odpovídají průčelí baziliky; samostatná lokální landmark skupina Říma.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "it-st-peters-square",
+      "name": "Svatopetrské náměstí",
+      "country_code": "VA",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/st-peters-square",
+      "source_file": "functions/[lang]/places/italy/rome/st-peters-square.js",
+      "coordinates": {
+        "lat": 41.9022,
+        "lon": 12.4565
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Svatopetrské náměstí",
+        "de": "Petersplatz",
+        "en": "St Peter’s Square",
+        "es": "Plaza de San Pedro",
+        "fr": "Place Saint-Pierre",
+        "it": "Piazza San Pietro",
+        "nl": "Sint-Pietersplein"
+      },
+      "aliases": [
+        "Piazza San Pietro",
+        "Saint Peter's Square",
+        "Petersplatz",
+        "Plaza de San Pedro",
+        "Place Saint-Pierre",
+        "Sint-Pietersplein"
+      ],
+      "editorial_notes": "Barokní náměstí před bazilikou svatého Petra, navržené Gianem Lorenzem Berninim za pontifikátu Alexandra VII. Hlavní kolonády vznikaly v letech 1656–1667; tvoří je 284 sloupů a 88 pilířů, balustrádu zdobí 140 soch světců. Uprostřed stojí starověký egyptský obelisk přemístěný na dnešní místo roku 1586. Samostatná sedmijazyčná landing page se zaměřuje na architekturu a návštěvnický kontext veřejného náměstí a samostatného návštěvnického prostoru; vlastní lokální vztahy se generují stejným nearest-eight postupem jako u ostatních římských památek.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "it-tivoli",
@@ -6557,6 +6898,51 @@
         "Trevifontein"
       ],
       "editorial_notes": "Samostatná památková landing page pro barokní Fontánu di Trevi v Římě. Reprezentativní souřadnice 41.900765, 12.483238 označují samotnou fontánu. Současná monumentální stavba vznikala od roku 1732 podle návrhu Nicoly Salviho a byla dokončena Giuseppem Panninim; otevřena byla roku 1762. Fontána je koncovým bodem antického akvaduktu Aqua Virgo z roku 19 př. n. l., který je dodnes v provozu. Od 2. února 2026 stojí přístup do vnitřního prostoru u nádrže pro turisty a nerezidenty 2 €, pohled zvenčí zůstává zdarma. Stránka patří do lokální římské skupiny památek, nikoli do globální evropské sítě měst. Obsah a SEO jsou lokalizovány do cs, de, en, es, fr a nl.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "it-vatican-museums",
+      "name": "Vatikánská muzea",
+      "country_code": "VA",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/vatican-museums",
+      "source_file": "functions/[lang]/places/italy/rome/vatican-museums.js",
+      "coordinates": {
+        "lat": 41.906994,
+        "lon": 12.453481
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vatikánská muzea",
+        "de": "Vatikanische Museen",
+        "en": "Vatican Museums",
+        "es": "Museos Vaticanos",
+        "fr": "Musées du Vatican",
+        "it": "Musei Vaticani",
+        "nl": "Vaticaanse Musea"
+      },
+      "aliases": [
+        "Musei Vaticani",
+        "Vatican Museums"
+      ],
+      "editorial_notes": "Významný muzeální komplex na území Vatikánu. Sedmijazyčná landing page představuje počátky papežských sbírek za Julia II., Pio-klementinské muzeum, Rafaelovy síně a Sixtinskou kapli; návštěvní informace a vstupenky odkazují výhradně na oficiální web.",
       "created_from": "landmark_landing_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
@@ -7404,348 +7790,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "it-vatican-museums",
-      "name": "Vatikánská muzea",
-      "country_code": "VA",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/rome/vatican-museums",
-      "source_file": "functions/[lang]/places/italy/rome/vatican-museums.js",
-      "coordinates": {
-        "lat": 41.906994,
-        "lon": 12.453481
-      },
-      "parent_id": "it-rome",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Vatikánská muzea",
-        "de": "Vatikanische Museen",
-        "en": "Vatican Museums",
-        "es": "Museos Vaticanos",
-        "fr": "Musées du Vatican",
-        "it": "Musei Vaticani",
-        "nl": "Vaticaanse Musea"
-      },
-      "aliases": [
-        "Musei Vaticani",
-        "Vatican Museums"
-      ],
-      "editorial_notes": "Významný muzeální komplex na území Vatikánu. Sedmijazyčná landing page představuje počátky papežských sbírek za Julia II., Pio-klementinské muzeum, Rafaelovy síně a Sixtinskou kapli; návštěvní informace a vstupenky odkazují výhradně na oficiální web.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "it-st-peters-basilica",
-      "name": "Bazilika svatého Petra",
-      "country_code": "VA",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/rome/st-peters-basilica",
-      "source_file": "functions/[lang]/places/italy/rome/st-peters-basilica.js",
-      "coordinates": {
-        "lat": 41.902236,
-        "lon": 12.456911
-      },
-      "parent_id": "it-rome",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bazilika svatého Petra",
-        "de": "Petersdom",
-        "en": "St Peter’s Basilica",
-        "es": "Basílica de San Pedro",
-        "fr": "Basilique Saint-Pierre",
-        "it": "Basilica di San Pietro",
-        "nl": "Sint-Pietersbasiliek"
-      },
-      "aliases": [
-        "St Peter's Basilica",
-        "Saint Peter's Basilica",
-        "Basilica di San Pietro",
-        "Petersdom",
-        "Basílica de San Pedro",
-        "Basilique Saint-Pierre",
-        "Sint-Pietersbasiliek"
-      ],
-      "editorial_notes": "Papežská bazilika ve Vatikánu, jejíž tradice je spojena s hrobem apoštola Petra. Současná stavba vznikala od roku 1506 za účasti Bramanteho, Michelangela, Carla Maderna a Gian Lorenza Berniniho; významnými díly jsou Michelangelova Pieta a Berniniho baldachýn. Sedmijazyčná landing page odkazuje na oficiální návštěvní informace a rezervace. Souřadnice odpovídají průčelí baziliky; samostatná lokální landmark skupina Říma.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "it-st-peters-square",
-      "name": "Svatopetrské náměstí",
-      "country_code": "VA",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/rome/st-peters-square",
-      "source_file": "functions/[lang]/places/italy/rome/st-peters-square.js",
-      "coordinates": {
-        "lat": 41.9022,
-        "lon": 12.4565
-      },
-      "parent_id": "it-rome",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Svatopetrské náměstí",
-        "de": "Petersplatz",
-        "en": "St Peter’s Square",
-        "es": "Plaza de San Pedro",
-        "fr": "Place Saint-Pierre",
-        "it": "Piazza San Pietro",
-        "nl": "Sint-Pietersplein"
-      },
-      "aliases": [
-        "Piazza San Pietro",
-        "Saint Peter's Square",
-        "Petersplatz",
-        "Plaza de San Pedro",
-        "Place Saint-Pierre",
-        "Sint-Pietersplein"
-      ],
-      "editorial_notes": "Barokní náměstí před bazilikou svatého Petra, navržené Gianem Lorenzem Berninim za pontifikátu Alexandra VII. Hlavní kolonády vznikaly v letech 1656–1667; tvoří je 284 sloupů a 88 pilířů, balustrádu zdobí 140 soch světců. Uprostřed stojí starověký egyptský obelisk přemístěný na dnešní místo roku 1586. Samostatná sedmijazyčná landing page se zaměřuje na architekturu a návštěvnický kontext veřejného náměstí a samostatného návštěvnického prostoru; vlastní lokální vztahy se generují stejným nearest-eight postupem jako u ostatních římských památek.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "it-sistine-chapel",
-      "name": "Sixtinská kaple",
-      "country_code": "VA",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/rome/sistine-chapel",
-      "source_file": "functions/[lang]/places/italy/rome/sistine-chapel.js",
-      "coordinates": {
-        "lat": 41.903056,
-        "lon": 12.454444
-      },
-      "parent_id": "it-rome",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Sixtinská kaple",
-        "de": "Sixtinische Kapelle",
-        "en": "Sistine Chapel",
-        "es": "Capilla Sixtina",
-        "fr": "Chapelle Sixtine",
-        "it": "Cappella Sistina",
-        "nl": "Sixtijnse Kapel"
-      },
-      "aliases": [
-        "Sistine Chapel",
-        "Cappella Sistina",
-        "Sixtinische Kapelle",
-        "Capilla Sixtina",
-        "Chapelle Sixtine",
-        "Sixtijnse Kapel",
-        "Sistine Chapel Vatican"
-      ],
-      "editorial_notes": "Renesanční kaple v Apoštolském paláci ve Vatikánu, postavená za Sixta IV. v letech 1473–1481. Proslavila se Michelangelovou výzdobou klenby (1508–1512) a freskou Posledního soudu (1536–1541); zůstává místem papežských liturgií a konkláve. Návštěva je součástí trasy Vatikánských muzeí. Sedmijazyčná landing page s oficiálními návštěvními informacemi; vlastní souřadnice odpovídají poloze kaple a lokální skupině římských památek.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "it-castel-sant-angelo",
-      "name": "Andělský hrad",
-      "country_code": "IT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/rome/castel-sant-angelo",
-      "source_file": "functions/[lang]/places/italy/rome/castel-sant-angelo.js",
-      "coordinates": {
-        "lat": 41.9031,
-        "lon": 12.4663
-      },
-      "parent_id": "it-rome",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Andělský hrad",
-        "de": "Engelsburg",
-        "en": "Castel Sant’Angelo",
-        "es": "Castillo de Sant’Angelo",
-        "fr": "Château Saint-Ange",
-        "it": "Castel Sant’Angelo",
-        "nl": "Engelenburcht"
-      },
-      "aliases": [
-        "Castel Sant'Angelo",
-        "Mausoleum of Hadrian",
-        "Hadrian's Mausoleum",
-        "Castello Sant'Angelo",
-        "Engelsburg",
-        "Château Saint-Ange"
-      ],
-      "editorial_notes": "Monument na pravém břehu Tibery, vybudovaný ve 2. století jako mauzoleum císaře Hadriána a jeho rodiny. Později byl začleněn do římského opevnění, proměněn v pevnost a papežskou rezidenci; s Vatikánem jej spojoval Passetto di Borgo. Název připomíná legendu o vidění archanděla Michaela papežem Řehořem Velikým roku 590. Stavba sloužila také jako vězení a kasárna; dnes je národním muzeem. Samostatná sedmijazyčná landing page v římské lokální skupině landmarks.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "it-spanish-steps",
-      "name": "Španělské schody",
-      "country_code": "IT",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/rome/spanish-steps",
-      "source_file": "functions/[lang]/places/italy/rome/spanish-steps.js",
-      "coordinates": {
-        "lat": 41.9061,
-        "lon": 12.4828
-      },
-      "parent_id": "it-rome",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Španělské schody",
-        "de": "Spanische Treppe",
-        "en": "Spanish Steps",
-        "es": "Escalinata Española",
-        "fr": "Escalier de la Trinité-des-Monts",
-        "it": "Scalinata di Trinità dei Monti",
-        "nl": "Spaanse Trappen"
-      },
-      "aliases": [
-        "Scalinata di Trinità dei Monti",
-        "Spanish Steps",
-        "Scalinata di Piazza di Spagna",
-        "Spanische Treppe"
-      ],
-      "editorial_notes": "Barokní schodiště spojující Piazza di Spagna s kostelem Trinità dei Monti na pahorku Pincio. V letech 1723–1726 je podle návrhu Francesca De Sanctise vybudovali jako monumentální městské propojení; myšlenka schodiště je doložena již roku 1559 a realizaci zdržel spor mezi papežským státem a Francií. Projekt podpořil odkaz Étienna Gueffiera z roku 1660 a soutěž vypsaná roku 1717. Schodiště bylo dokončeno za Benedikta XIII. a slavnostně otevřeno během jubilea 1725. Samostatná sedmijazyčná landing page v římské lokální skupině landmarks.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "it-santa-maria-maggiore",
-      "name": "Santa Maria Maggiore",
-      "country_code": "VA",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/rome/santa-maria-maggiore",
-      "source_file": "functions/[lang]/places/italy/rome/santa-maria-maggiore.js",
-      "coordinates": {
-        "lat": 41.897515,
-        "lon": 12.499443
-      },
-      "parent_id": "it-rome",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Santa Maria Maggiore",
-        "de": "Santa Maria Maggiore",
-        "en": "Santa Maria Maggiore",
-        "es": "Basílica de Santa María la Mayor",
-        "fr": "Basilique Sainte-Marie-Majeure",
-        "it": "Basilica di Santa Maria Maggiore",
-        "nl": "Basiliek van Santa Maria Maggiore"
-      },
-      "aliases": [
-        "Basilica Papale di Santa Maria Maggiore",
-        "Basilica of Saint Mary Major",
-        "St Mary Major",
-        "Basilica Liberiana",
-        "Santa María la Mayor",
-        "Sainte-Marie-Majeure",
-        "Santa Maria Maggiore Rome",
-        "Papal Basilica of Saint Mary Major",
-        "Basilica of Saint Mary Major Rome"
-      ],
-      "editorial_notes": "Papežská bazilika na Eskvilinu, jejíž dnešní raně křesťanská stavba vznikla za Sixta III. v 5. století po koncilu v Efezu (431). Zachovala mozaiky 5. století v hlavní lodi a na vítězném oblouku; apsidální mozaiku vytvořil Jacopo Torriti na konci 13. století. Barokní průčelí navrhl Ferdinando Fuga. Souřadnice 41.897515, 12.499443 odpovídají poloze baziliky podle oficiálního turistického portálu Říma. Jde o extraterritoriální majetek Svatého stolce v Římě; country_code VA zachovává právní a geografické rozlišení. Sedmijazyčná landing page je členem lokální římské skupiny landmarks. Oficiální návštěvní informace uvádějí bezplatný vstup do baziliky a denní provoz 7:00–18:30 s posledním vstupem v 18:00; muzejní prostory mají samostatný režim.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
     }
   ]
 }
