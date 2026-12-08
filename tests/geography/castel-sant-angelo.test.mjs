@@ -25,7 +25,7 @@ test("Castel Sant’Angelo renders seven localized landmark pages",async()=>{
   assert.ok(html.includes("direzionemuseiroma.cultura.gov.it"),lang+" official museum source");
   assert.ok(html.replace(/&amp;/g,"&").includes("country=IT&lat=41.9031&lon=12.4663&zoom=17"),lang+" map framing");
   assert.ok(html.includes('href="/'+lang+'/places/italy/rome"'),lang+" parent Rome link");
-  assert.ok(storyText(html,lang).length>=700&&storyText(html,lang).length<=1100,lang+" story length");
+  assert.ok(storyText(html,lang).length>=700&&storyText(html,lang).length<=800,lang+" story length");
  }
 });
 test("Castel Sant’Angelo rejects unsupported locales",async()=>{
