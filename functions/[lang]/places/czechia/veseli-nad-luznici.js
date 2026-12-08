@@ -7,7 +7,7 @@ const NAME = 'Veselí nad Lužnicí'
 const CENTER = { lat: '49.1874', lon: '14.6990', zoom: '16' }
 const DESTINATION = { lat: 49.1874, lon: 14.6990 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
-const PHOTO = { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Veseli_nad_Luznici_%281%29.JPG?width=960', filePage: 'https://commons.wikimedia.org/wiki/File:Veseli_nad_Luznici_(1).JPG', author: 'Chmee2 (Wikimedia Commons)', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/' }
+const PHOTO = { src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vesel%C3%AD_nad_Lu%C5%BEnic%C3%AD%2C_T._G._Masaryka_Square_No110%2B111_%2801%29.jpg?width=1280', filePage: 'https://commons.wikimedia.org/wiki/File:Vesel%C3%AD_nad_Lu%C5%BEnic%C3%AD,_T._G._Masaryka_Square_No110%2B111_(01).jpg', author: 'Czeva', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' }
 const COUNTRY = { cs: 'Česká republika', de: 'Tschechien', en: 'Czechia', es: 'Chequia', fr: 'Tchéquie', it: 'Cechia', nl: 'Tsjechië' }
 const region = regionRegistry.regions.find(item => item.id === 'cz-south-bohemia')
 const LANGS = {
