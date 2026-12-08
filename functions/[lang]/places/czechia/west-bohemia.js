@@ -35,6 +35,7 @@ const LANGS = {
       ['Sokolov', 'Zámek, hornická historie a kašna se sokolníkem.', '/places/czechia/sokolov'],
       ['Kraslice', 'Hudební nástroje, hornická minulost a kostel Božího Těla.', '/places/czechia/kraslice'],
       ['Ostrov', 'Barokní zámek, zámecký park a piaristický klášter.', '/places/czechia/ostrov']
+      ['Kralovice', 'Renesanční kostel sv. Petra a Pavla a odkaz rodu Gryspeků.', '/places/czechia/kralovice'],
     ]
   },
   de: {
@@ -65,6 +66,7 @@ const LANGS = {
       ['Sokolov', 'Schloss, Bergbaugeschichte und der Brunnen mit dem Falkner.', '/places/czechia/sokolov'],
       ['Kraslice (Graslitz)', 'Instrumentenbau, Bergbaugeschichte und Fronleichnamskirche.', '/places/czechia/kraslice'],
       ['Ostrov (Schlackenwerth)', 'Barockschloss, Schlosspark und Piaristenkloster.', '/places/czechia/ostrov']
+      ['Kralowitz', 'Renaissancekirche St. Peter und Paul und das Erbe der Gryspeks.', '/places/czechia/kralovice'],
     ]
   },
   en: {
@@ -95,6 +97,7 @@ const LANGS = {
       ['Sokolov', 'A château, mining heritage and the falconer fountain.', '/places/czechia/sokolov'],
       ['Kraslice', 'Musical instruments, mining heritage and the Church of Corpus Christi.', '/places/czechia/kraslice'],
       ['Ostrov', 'Baroque château, historic gardens and Piarist monastery.', '/places/czechia/ostrov']
+      ['Kralovice', 'Renaissance church of St Peter and St Paul and the Gryspek legacy.', '/places/czechia/kralovice'],
     ]
   },
   es: {
@@ -125,6 +128,7 @@ const LANGS = {
       ['Sokolov', 'Castillo, patrimonio minero y la fuente del halconero.', '/places/czechia/sokolov'],
       ['Kraslice', 'Instrumentos musicales, pasado minero e iglesia del Corpus Christi.', '/places/czechia/kraslice'],
       ['Ostrov', 'Castillo barroco, jardines históricos y monasterio escolapio.', '/places/czechia/ostrov']
+      ['Kralovice', 'Iglesia renacentista de San Pedro y San Pablo y legado de los Gryspek.', '/places/czechia/kralovice'],
     ]
   },
   fr: {
@@ -155,6 +159,7 @@ const LANGS = {
       ['Sokolov', 'Château, patrimoine minier et fontaine du fauconnier.', '/places/czechia/sokolov'],
       ['Kraslice', 'Instruments de musique, passé minier et église du Corpus Christi.', '/places/czechia/kraslice'],
       ['Ostrov', 'Château baroque, jardins historiques et monastère des piaristes.', '/places/czechia/ostrov']
+      ['Kralovice', 'Église Renaissance Saints-Pierre-et-Paul et héritage des Gryspek.', '/places/czechia/kralovice'],
     ]
   },
   it: {
@@ -185,6 +190,7 @@ const LANGS = {
       ['Sokolov', 'Castello, storia mineraria e fontana del falconiere.', '/places/czechia/sokolov'],
       ['Kraslice', 'Strumenti musicali, storia mineraria e chiesa del Corpus Domini.', '/places/czechia/kraslice'],
       ['Ostrov', 'Castello barocco, giardini storici e monastero dei piaristi.', '/places/czechia/ostrov']
+      ['Kralovice', 'Chiesa rinascimentale dei Santi Pietro e Paolo e storia dei Gryspek.', '/places/czechia/kralovice'],
     ]
   },
   nl: {
@@ -215,6 +221,7 @@ const LANGS = {
       ['Sokolov', 'Kasteel, mijnbouwverleden en de valkeniersfontein.', '/places/czechia/sokolov'],
       ['Kraslice', 'Muziekinstrumenten, mijnbouwverleden en de Corpus-Christikerk.', '/places/czechia/kraslice'],
       ['Ostrov', 'Barok kasteel, historische tuinen en piaristenklooster.', '/places/czechia/ostrov']
+      ['Kralovice', 'Renaissancekerk van Petrus en Paulus en het erfgoed van de familie Gryspek.', '/places/czechia/kralovice'],
     ]
   }
 }

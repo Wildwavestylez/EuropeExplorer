@@ -1,5 +1,5 @@
 {
-  "registry_version": 186,
+  "registry_version": 187,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -7875,6 +7875,46 @@
       ],
       "editorial_notes": "Město na úpatí Krušných hor. Historie od 13. století, románsko-raně gotický kostel sv. Jakuba, šlikovské období, sasko-lauenburská barokní rezidence s parkem a piaristickým klášterem; po roce 1945 výrazná nová výstavba spojená s těžbou uranu v Jáchymově.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-kralovice",
+      "name": "Kralovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kralovice",
+      "source_file": "functions/[lang]/places/czechia/kralovice.js",
+      "coordinates": {
+        "lat": 49.9795966,
+        "lon": 13.4839299
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kralovice",
+        "de": "Kralowitz",
+        "en": "Kralovice",
+        "es": "Kralovice",
+        "fr": "Kralovice",
+        "it": "Kralovice",
+        "nl": "Kralovice"
+      },
+      "aliases": [
+        "Kralowitz"
+      ],
+      "editorial_notes": "Historické město na severním Plzeňsku poprvé doložené roku 1183. Roku 1547 získalo městská privilegia zásluhou Floriána Gryspeka; výraznou památkou je renesanční kostel sv. Petra a Pavla s rodinnou hrobkou Gryspeků. Město historicky souviselo s cisterciáckým klášterem v Plasích."
     }
   ]
 }
