@@ -68,3 +68,12 @@ test('Jihlava passes the shared SSR destination contract in all seven locales', 
     assert.deepEqual(inspectDestinationHtml(html, { locale, slug, name: 'Jihlava', lat, lon }), [], locale)
   }
 })
+
+test('global nearest-eight cards use verified destination photos and show reuse attribution', async () => {
+  const html = await destinationDiscoveryHtml('cs', 'cz-jihlava')
+  assert.equal((html.match(/class="destination-discovery-card-media"/g) || []).length, 8)
+  assert.equal((html.match(/class="destination-discovery-attribution"/g) || []).length, 8)
+  assert.ok(html.includes('Photo: ŠJů'))
+  assert.ok(html.includes('CC BY 4.0'))
+  assert.ok(html.includes('loading="lazy"'))
+})
