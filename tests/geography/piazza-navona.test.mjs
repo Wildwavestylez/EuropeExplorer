@@ -29,8 +29,8 @@ test("Piazza Navona joins the isolated Rome landmark nearest-eight group",async(
  const relations=await getLocalLandmarkRelations("it-piazza-navona");
  assert.ok(relations,"generated local landmark shard is loaded");
  for(const lang of locales){
-  assert.deepEqual(relations[lang].map(x=>x.id),["it-pantheon","it-trevi-fountain","it-roman-forum","it-st-peters-basilica","it-st-peters-square","it-sistine-chapel","it-vatican-museums","it-colosseum"],lang+" nearest Rome landmarks");
-  assert.deepEqual(relations[lang].map(x=>x.distance_km),[0.33,0.86,1.14,1.38,1.42,1.61,1.85,1.86],lang+" rounded Haversine distances");
+  assert.deepEqual(relations[lang].map(x=>x.id),["it-pantheon","it-castel-sant-angelo","it-trevi-fountain","it-spanish-steps","it-roman-forum","it-st-peters-basilica","it-st-peters-square","it-sistine-chapel"],lang+" nearest Rome landmarks");
+  assert.deepEqual(relations[lang].map(x=>x.distance_km),[0.33,0.72,0.86,1.13,1.14,1.38,1.42,1.61],lang+" rounded Haversine distances");
  }
 });
 
@@ -39,7 +39,7 @@ test("Piazza Navona middleware shows local landmark links and a separate Rome re
  const response=await onRequest({request:new Request("https://europe-explorer.org/en/places/italy/rome/piazza-navona"),next:async()=>new Response(html,{headers:{"content-type":"text/html; charset=utf-8"}})});
  const rendered=await response.text();
  assert.match(rendered,/id="destination-local-landmarks"/);
- for(const slug of ["pantheon","trevi-fountain","roman-forum","st-peters-basilica","st-peters-square","sistine-chapel","vatican-museums","colosseum"])assert.ok(rendered.includes('/en/places/italy/rome/'+slug),slug+" link");
+ for(const slug of ["pantheon","castel-sant-angelo","trevi-fountain","spanish-steps","roman-forum","st-peters-basilica","st-peters-square","sistine-chapel"])assert.ok(rendered.includes('/en/places/italy/rome/'+slug),slug+" link");
  assert.ok(rendered.includes('href="/en/places/italy/rome"'),"separate parent link");
  assert.doesNotMatch(rendered,/id="destination-discovery"/,"no global city graph");
 });
