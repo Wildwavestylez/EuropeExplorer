@@ -151,7 +151,8 @@ jobs:
         run: npm run geography:photos:generate
 
       - name: Run complete geography audit
-        if: steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        # Full editorial audit is reserved for scheduled/manual runs or explicit selector decisions.
+        if: steps.plan.outputs.run_full_geography == 'true'
         run: npm run test:geography
 
       - name: Run only tests selected by changed dependencies
