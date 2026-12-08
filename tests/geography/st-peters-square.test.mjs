@@ -57,4 +57,6 @@ test("landmark cards render the square with its verified thumbnail",async()=>{
  assert.match(rendered,/id="destination-local-landmarks"/);
  assert.ok(rendered.includes("st-peters-basilica"),"nearby landmark navigation is rendered");
  assert.doesNotMatch(rendered,/id="destination-discovery"/,"no global city graph on a landmark page");
+ const basilicaCards=await import("../../functions/_lib/local-cluster-discovery.js").then(m=>m.localLandmarkDiscoveryHtml("en","it-st-peters-basilica"));
+ assert.match(basilicaCards,/01_Bernini_St_Peter%27s_Colonnade\.jpg/,"square thumbnail appears in nearby basilica cards");
 });
