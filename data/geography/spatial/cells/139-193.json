@@ -244,6 +244,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-stod",
+      "name": "Stod",
+      "route": "/places/czechia/stod",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.6389,
+        "lon": 13.1661
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stod",
+        "de": "Stod",
+        "en": "Stod",
+        "es": "Stod",
+        "fr": "Stod",
+        "it": "Stod",
+        "nl": "Stod"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-strakonice",
       "name": "Strakonice",
       "route": "/places/czechia/strakonice",

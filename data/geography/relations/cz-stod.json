@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-stod",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-nyrany",
+        "name": "Nýřany",
+        "route": "/places/czechia/nyrany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-prestice",
+        "name": "Přeštice",
+        "route": "/places/czechia/prestice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-stribro",
+        "name": "Stříbro",
+        "route": "/places/czechia/stribro",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-plzen",
+        "name": "Plzeň",
+        "route": "/places/czechia/plzen",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-rokycany",
+        "name": "Rokycany",
+        "route": "/places/czechia/rokycany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-nyrany",
+        "name": "Nýřany",
+        "route": "/places/czechia/nyrany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-prestice",
+        "name": "Přeštice",
+        "route": "/places/czechia/prestice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-stribro",
+        "name": "Mies",
+        "route": "/places/czechia/stribro",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-plzen",
+        "name": "Plzeň",
+        "route": "/places/czechia/plzen",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Bischofteinitz",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-domazlice",
+        "name": "Taus",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klattau",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-rokycany",
+        "name": "Rokycany",
+        "route": "/places/czechia/rokycany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-nyrany",
+        "name": "Nýřany",
+        "route": "/places/czechia/nyrany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-prestice",
+        "name": "Přeštice",
+        "route": "/places/czechia/prestice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-stribro",
+        "name": "Stříbro",
+        "route": "/places/czechia/stribro",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-plzen",
+        "name": "Plzeň",
+        "route": "/places/czechia/plzen",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-rokycany",
+        "name": "Rokycany",
+        "route": "/places/czechia/rokycany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-nyrany",
+        "name": "Nýřany",
+        "route": "/places/czechia/nyrany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-prestice",
+        "name": "Přeštice",
+        "route": "/places/czechia/prestice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-stribro",
+        "name": "Stříbro",
+        "route": "/places/czechia/stribro",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-plzen",
+        "name": "Plzeň",
+        "route": "/places/czechia/plzen",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-rokycany",
+        "name": "Rokycany",
+        "route": "/places/czechia/rokycany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-nyrany",
+        "name": "Nýřany",
+        "route": "/places/czechia/nyrany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-prestice",
+        "name": "Přeštice",
+        "route": "/places/czechia/prestice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-stribro",
+        "name": "Stříbro",
+        "route": "/places/czechia/stribro",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-plzen",
+        "name": "Plzeň",
+        "route": "/places/czechia/plzen",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-rokycany",
+        "name": "Rokycany",
+        "route": "/places/czechia/rokycany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-nyrany",
+        "name": "Nýřany",
+        "route": "/places/czechia/nyrany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-prestice",
+        "name": "Přeštice",
+        "route": "/places/czechia/prestice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-stribro",
+        "name": "Stříbro",
+        "route": "/places/czechia/stribro",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-plzen",
+        "name": "Plzeň",
+        "route": "/places/czechia/plzen",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-rokycany",
+        "name": "Rokycany",
+        "route": "/places/czechia/rokycany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-nyrany",
+        "name": "Nýřany",
+        "route": "/places/czechia/nyrany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-prestice",
+        "name": "Přeštice",
+        "route": "/places/czechia/prestice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-stribro",
+        "name": "Stříbro",
+        "route": "/places/czechia/stribro",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-plzen",
+        "name": "Plzeň",
+        "route": "/places/czechia/plzen",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-rokycany",
+        "name": "Rokycany",
+        "route": "/places/czechia/rokycany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ]
+  }
+}
