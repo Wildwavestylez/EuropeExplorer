@@ -222,7 +222,7 @@ The complete architecture, registry contract, generation requirements, first Rom
 
 The optional registry property `discovery_scope` preserves the established global behaviour by default: omitted or `global` records participate in the Europe-wide nearest-eight network. Explicit `local_cluster` records are excluded as both global sources and candidates and require a `parent_id` pointing to a global hub. Parent-child metadata alone never changes scope.
 
-The first local cluster is Rome. `it-rome` remains global; `it-rome-ancient`, `it-rome-historic-centre`, `it-rome-north-villa-borghese`, `it-rome-trastevere`, and `it-vatican` are local members. Vatican City retains country code `VA`. The hub and member pages receive a separate localized server-rendered local-navigation section. The hub's former manually maintained area list is replaced by the shared renderer.
+The Rome local area cluster now contains only `it-rome-trastevere`; the four older general-area pages (`it-rome-ancient`, `it-vatican`, `it-rome-historic-centre`, and `it-rome-north-villa-borghese`) have been retired and removed from the destination registry. `it-rome` remains global. The hub and remaining Trastevere page receive a separate localized server-rendered local-navigation section. The hub's former manually maintained area list is replaced by the shared renderer.
 
 ### Local landmark nearest-eight — implementation status
 
@@ -242,4 +242,4 @@ The source implementation now provides `npm run geography:local:generate`, separ
 
 Spatial shards, source-impact indexes, global relation shards, and the generated loader are rebuilt from global-scope eligible records only. Incremental `--add` remains available for one new global destination only; local-cluster additions and any scope/parent reassignment require a full spatial-index, source-index, and nearest-eight rebuild. Ordinary destinations without `discovery_scope` need no change to their normal creation workflow.
 
-The current migration contains 160 eligible global destinations and five eligible Rome local-cluster members. Do not mark the feature production-verified until the migration commit passes CI/build and the deployed Rome hub/member pages have been checked. The interactive map and its deep-link contract are unchanged.
+The current registry keeps the Rome city hub global, Trastevere as its remaining all-members area page, and the separately registered Rome landmark nearest-eight group. Do not mark the feature production-verified until the migration commit passes CI/build and the deployed Rome hub/member pages have been checked. The interactive map and its deep-link contract are unchanged.
