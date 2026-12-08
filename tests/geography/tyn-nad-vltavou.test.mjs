@@ -34,6 +34,7 @@ test('Týn nad Vltavou renders its focused seven-locale landing page contract', 
     assert.ok(html.includes('T%C3%BDn_nad_Vltavou_-_kostel_p%C5%99es_%C5%99eku.jpg'), 'Týn nad Vltavou historic-centre and castle hero photo')
     assert.ok(html.includes('Jitka Erbenová (Czeva)') && html.includes('CC BY-SA 3.0'), 'photo attribution and license')
     assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/3.0/'), 'license URL')
+    assert.ok(html.includes('width="1280" height="960"') && html.includes('og:image:height" content="960"'), 'hero dimensions match the verified source image')
     assert.ok(html.includes('og:image:secure_url') && html.includes('twitter:image:alt'), 'social image metadata')
     assert.ok(html.includes('1229'), 'early settlement, first record and salt trade history')
     assert.ok(html.includes('1983'), 'revolving theatre and puppetry history')
