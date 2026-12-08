@@ -1,5 +1,5 @@
 {
-  "registry_version": 182,
+  "registry_version": 183,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -6386,126 +6386,6 @@
       "created_from": "existing_page_inventory"
     },
     {
-      "id": "it-rome-ancient",
-      "name": "Antický Řím",
-      "country_code": "IT",
-      "type": "historic_area",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/rome/ancient-rome",
-      "source_file": "functions/[lang]/places/italy/rome/ancient-rome.js",
-      "coordinates": {
-        "lat": 41.8902,
-        "lon": 12.4922
-      },
-      "parent_id": "it-rome",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Antický Řím",
-        "de": "Antikes Rom",
-        "en": "Ancient Rome",
-        "es": "Roma antigua",
-        "fr": "Rome antique",
-        "it": "Roma antica",
-        "nl": "Het oude Rome"
-      },
-      "aliases": [],
-      "editorial_notes": "",
-      "created_from": "existing_page_inventory",
-      "discovery_scope": "local_cluster"
-    },
-    {
-      "id": "it-rome-historic-centre",
-      "name": "Historické centrum Říma",
-      "country_code": "IT",
-      "type": "historic_area",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/rome/centro-storico",
-      "source_file": "functions/[lang]/places/italy/rome/centro-storico.js",
-      "coordinates": {
-        "lat": 41.8986,
-        "lon": 12.4769
-      },
-      "parent_id": "it-rome",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Historické centrum Říma",
-        "de": "Historisches Zentrum von Rom",
-        "en": "Historic Centre of Rome",
-        "es": "Centro histórico de Roma",
-        "fr": "Centre historique de Rome",
-        "it": "Centro storico di Roma",
-        "nl": "Historisch centrum van Rome"
-      },
-      "aliases": [],
-      "editorial_notes": "",
-      "created_from": "existing_page_inventory",
-      "discovery_scope": "local_cluster"
-    },
-    {
-      "id": "it-rome-north-villa-borghese",
-      "name": "Severní Řím a Villa Borghese",
-      "country_code": "IT",
-      "type": "historic_area",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/rome/tridente-borghese",
-      "source_file": "functions/[lang]/places/italy/rome/tridente-borghese.js",
-      "coordinates": {
-        "lat": 41.909,
-        "lon": 12.4795
-      },
-      "parent_id": "it-rome",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Severní Řím a Villa Borghese",
-        "de": "Nördliches Rom und Villa Borghese",
-        "en": "Northern Rome and Villa Borghese",
-        "es": "Roma norte y Villa Borghese",
-        "fr": "Rome du Nord et Villa Borghese",
-        "it": "Roma nord e Villa Borghese",
-        "nl": "Noord-Rome en Villa Borghese"
-      },
-      "aliases": [],
-      "editorial_notes": "",
-      "created_from": "existing_page_inventory",
-      "discovery_scope": "local_cluster"
-    },
-    {
       "id": "it-rome-trastevere",
       "name": "Trastevere",
       "country_code": "IT",
@@ -6681,46 +6561,6 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "it-vatican",
-      "name": "Vatikán",
-      "country_code": "VA",
-      "type": "landmark",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/italy/rome/vatican",
-      "source_file": "functions/[lang]/places/italy/rome/vatican.js",
-      "coordinates": {
-        "lat": 41.9022,
-        "lon": 12.4539
-      },
-      "parent_id": "it-rome",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Vatikán",
-        "de": "Vatikanstadt",
-        "en": "Vatican City",
-        "es": "Ciudad del Vaticano",
-        "fr": "Cité du Vatican",
-        "it": "Città del Vaticano",
-        "nl": "Vaticaanstad"
-      },
-      "aliases": [],
-      "editorial_notes": "",
-      "created_from": "existing_page_inventory",
-      "discovery_scope": "local_cluster"
     },
     {
       "id": "sk-banska-bystrica",
