@@ -1,4 +1,4 @@
-import { getDestinationRelations } from '../../../_lib/relations-loader.js'
+import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/nyrany'
@@ -136,14 +136,6 @@ function mapUrl(lang) {
   return '/?' + new URLSearchParams({ view: 'map', country: 'CZ', lat: CENTER.lat, lon: CENTER.lon, zoom: CENTER.zoom, lang }).toString()
 }
 
-async function relatedHtml(lang) {
-  const t = await getDestinationRelations('cz-nyrany')
-  const items = t?.[lang] ?? []
-  if (!items.length) return ''
-  const heading = { cs: 'Pokračujte v objevování Evropy', de: 'Europa weiter entdecken', en: 'Keep exploring Europe', es: 'Sigue descubriendo Europa', fr: 'Continuez à découvrir l’Europe', it: 'Continua a scoprire l’Europa', nl: 'Ontdek verder in Europa' }[lang]
-  const intro = { cs: 'Osm nejbližších dalších destinací podle přímé vzdálenosti.', de: 'Die acht nächstgelegenen weiteren Ziele nach Luftlinie.', en: 'The eight closest other destinations by straight-line distance.', es: 'Los otros ocho destinos más cercanos en línea recta.', fr: 'Les huit autres destinations les plus proches à vol d’oiseau.', it: 'Le altre otto destinazioni più vicine in linea d’aria.', nl: 'De acht dichtstbijzijnde andere bestemmingen in vogelvlucht.' }[lang]
-  return '<section class="related"><h2>' + escapeHtml(heading) + '</h2><p>' + escapeHtml(intro) + '</p><div class="cards">' + items.map(item => '<a class="destination-card" href="/' + lang + escapeHtml(item.route) + '"><strong>' + escapeHtml(item.name) + '</strong><span>' + escapeHtml(item.type.replace(/_/g, ' ')) + ' · ' + item.distance_km + ' km</span></a>').join('') + '</div></section>'
-}
 
 export async function onRequestGet({ params }) {
   const lang = String(params.lang || '').toLowerCase()
@@ -161,7 +153,7 @@ export async function onRequestGet({ params }) {
       { '@type': 'ListItem', position: 3, name: 'Nýřany', item: canonical }
     ]}
   ]
-  const related = await relatedHtml(lang)
+  const discovery = await destinationDiscoveryHtml(lang, 'cz-nyrany')
   const html = `<!doctype html>
 <html lang="${lang}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -178,7 +170,7 @@ export async function onRequestGet({ params }) {
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER</span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
 <main><section class="hero">${breadcrumb}<div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Nýřany</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div><figure class="hero-media"><img class="hero-photo" src="${PHOTO.src}" width="5184" height="3888" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Foto: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${escapeHtml(PHOTO.license)}</a></figcaption></figure></div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
-${related}
+${discovery}
 </main><footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`
   return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300, s-maxage=1800', 'x-content-type-options': 'nosniff' } })
