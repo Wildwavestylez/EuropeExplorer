@@ -243,3 +243,17 @@ The source implementation now provides `npm run geography:local:generate`, separ
 Spatial shards, source-impact indexes, global relation shards, and the generated loader are rebuilt from global-scope eligible records only. Incremental `--add` remains available for one new global destination only; local-cluster additions and any scope/parent reassignment require a full spatial-index, source-index, and nearest-eight rebuild. Ordinary destinations without `discovery_scope` need no change to their normal creation workflow.
 
 The current registry keeps the Rome city hub global, Trastevere as its remaining all-members area page, and the separately registered Rome landmark nearest-eight group. Do not mark the feature production-verified until the migration commit passes CI/build and the deployed Rome hub/member pages have been checked. The interactive map and its deep-link contract are unchanged.
+
+
+## Global nearest-eight destination photography
+
+The global nearest-eight cards reuse the representative hero photography already declared by destination landing pages:
+
+- `data/geography/destination-photos.json` is a generated index keyed by stable destination ID. It contains only images with a Wikimedia Commons file page, author, explicit reuse license and license URL.
+- `scripts/geography/generate-destination-photos.mjs` reads each eligible global destination's source file and extracts its existing `PHOTO` metadata. It does not choose, download, modify or invent images.
+- `npm run geography:photos:generate` refreshes the index. The normal `npm run build` runs this generator automatically before Vite builds.
+- `npm run geography:photos:check` verifies that the committed index matches current landing-page photo metadata. `npm run test:geography` runs this check before the geography tests.
+- The shared `functions/_lib/destination-discovery.js` renderer uses the indexed image and displays a separate Wikimedia file-page and license attribution beneath each photo card. A destination without complete reusable photo metadata keeps its text-only card.
+- New destination pages should continue to define a complete `PHOTO` object with `src`, `filePage`, `author`, `license`, and `licenseUrl`. The generator automatically adds eligible photos; no manual nearest-eight list or relationship data is changed.
+
+This is strictly a presentation enhancement. It does not modify global/local discovery scope, nearest-eight eligibility, Haversine ranking, locale filtering, relation shards, spatial indexes, destination coordinates, or map data.
