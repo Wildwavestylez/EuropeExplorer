@@ -1,5 +1,5 @@
 {
-  "registry_version": 184,
+  "registry_version": 185,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -7790,6 +7790,48 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-kraslice",
+      "name": "Kraslice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kraslice",
+      "source_file": "functions/[lang]/places/czechia/kraslice.js",
+      "coordinates": {
+        "lat": 50.323722,
+        "lon": 12.517469
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kraslice",
+        "de": "Graslitz",
+        "en": "Kraslice",
+        "es": "Kraslice",
+        "fr": "Kraslice",
+        "it": "Kraslice",
+        "nl": "Kraslice"
+      },
+      "aliases": [
+        "Graslitz",
+        "Kraslice (Graslitz)"
+      ],
+      "editorial_notes": "Město v údolí Svatavy na úpatí západních Krušných hor. Reprezentativním bodem je městské centrum; historické motivy zahrnují strážní hrad Neuhaus doložený roku 1272, povýšení na město roku 1370, svobodné horní město od roku 1541 a dlouhou tradici výroby hudebních nástrojů. Dominantou města je novorománský kostel Božího Těla z let 1892–1896.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
