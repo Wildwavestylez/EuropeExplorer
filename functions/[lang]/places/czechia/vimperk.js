@@ -37,7 +37,7 @@ const LANGS = {
     story: 'Vimperk vyrostl na svahu nad Volyňkou v místě, kde se z Pasova do Čech stáčela jedna z větví Zlaté stezky. Hrad, založený před rokem 1263, střežil obchodní cestu i vstup do šumavského pohraničí. Soumaři tudy přiváželi především sůl a obchod přinášel obživu městu i okolním osadám. Roku 1479 byla tržní osada povýšena na město a získala kamenné opevnění. V 16. století si Vimperk oblíbili Rožmberkové; Vilém z Rožmberka proměnil starý hrad v pohodlnější renesanční sídlo. Pozdější přestavby, požár roku 1857 i dlouhé období zanedbání zanechaly v areálu další vrstvy. Zámek byl roku 2010 prohlášen národní kulturní památkou a od roku 2015 jej obnovuje Národní památkový ústav. Příběh města doplňují tiskárenská a sklářská tradice i dochované hradby.',
     factLabel: 'Věděli jste?',
     fact: 'Vimperská větev Zlaté stezky přiváděla od přelomu 13. a 14. století soumarské karavany z Pasova. Obchod se solí patřil k hlavním zdrojům prosperity města.',
-    imageAlt: 'Zámek Vimperk při pohledu z Pivovarských teras',
+    imageAlt: 'Renesanční zámek Vimperk při pohledu z Pivovarských teras',
     back: 'Zpět na Europe Explorer'
   },
   de: {
