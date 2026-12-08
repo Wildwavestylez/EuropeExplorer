@@ -1,7 +1,7 @@
 # Destination discovery scopes — global network and local city clusters
 
 **Status:** Existing Rome area cluster is implemented. The isolated local landmark generator, renderer, loader, tests, and CI integration are implemented on the current feature branch; CI and production verification are pending. The current registry does not yet contain eligible `nearest_eight` landmark records.  
-**First application:** Rome (IT), including its five visitor-area pages and the Vatican area page.  
+**First application:** Rome (IT), with Trastevere as the remaining visitor-area page and a separate landmark nearest-eight group.  
 **Scope:** Destination landing-page discovery only. The interactive map and its data remain out of scope.
 
 ## 1. Why two discovery scopes are needed
@@ -97,17 +97,7 @@ Do not hand-edit generated relation shards or the generated loader.
 
 Keep `it-rome` as a global destination. Its European discovery list should be based on genuinely nearby independent destinations in Lazio and elsewhere in Europe as the registry grows.
 
-Assign `local_cluster` to the Rome-area pages (all five already have `parent_id: "it-rome"`):
-
-- `it-rome-ancient` — Ancient Rome
-- `it-rome-historic-centre` — Historic Centre
-- `it-rome-north-villa-borghese` — Northern Rome & Villa Borghese
-- `it-rome-trastevere` — Trastevere
-- `it-vatican` — the Vatican area page
-
-The Vatican remains a sovereign state with its correct `country_code: VA`. Its inclusion in the Rome visitor-area cluster is a deliberate navigation relationship, not a claim that Vatican City is part of Italy or an Italian administrative district.
-
-The Rome hub should keep a dedicated area index linking to all five area pages. Area pages should link back to Rome and to their sibling areas. The local cluster must not include nearby independent destinations such as Tivoli, Civitavecchia, Frascati, or the Lido di Ostia / Ostia Antica destinations if and when those receive their own independent landing pages. Those belong in the global geographic network, not inside the Rome-area cluster.
+Keep `it-rome-trastevere` as the remaining `all_members` Rome-area page with `parent_id: "it-rome"`. The four older general-area pages (`it-rome-ancient`, `it-vatican`, `it-rome-historic-centre`, and `it-rome-north-villa-borghese`) have been retired and removed from the registry and sitemap. The Rome hub's area index therefore links to Trastevere only; Trastevere links back to Rome. The separate Vatican Museums, Sistine Chapel, St Peter's Basilica, and St Peter's Square pages remain standalone landmarks in the landmark group. The local cluster must not include nearby independent destinations such as Tivoli, Civitavecchia, Frascati, or the Lido di Ostia / Ostia Antica destinations if and when those receive their own independent landing pages. Those belong in the global geographic network, not inside the Rome-area cluster.
 
 Do not conflate Lido di Ostia (the coastal district/resort area) with Ostia Antica (the archaeological site). If both become destinations, they require separate records and editorial scopes.
 
@@ -120,7 +110,7 @@ Rome's existing area pages keep Mode A (all_members) unless separately reviewed.
 - local_discovery_mode: nearest_eight
 - local_discovery_group: landmarks
 
-The Rome hub renders a dedicated list of all eligible Rome landmark pages **above** its unchanged global nearest-eight section. Each Rome landmark page receives up to eight nearest landmark peers from the Rome landmarks group only. Existing area pages, the Vatican area page, Tivoli, Frascati, Civitavecchia, and other independent towns are not candidates in this landmark list.
+The Rome hub renders a dedicated list of all eligible Rome landmark pages **above** its unchanged global nearest-eight section. Each Rome landmark page receives up to eight nearest landmark peers from the Rome landmarks group only. Trastevere, Tivoli, Frascati, Civitavecchia, and other independent towns are not candidates in this landmark list.
 
 The source implementation now includes a separate local relation generator (`npm run geography:local:generate`), per-source local relation shards and loader, localized server-rendered landmark sections, and independent CI generation/verification. The current registry has no records assigned to `local_discovery_mode: nearest_eight`, so no real Rome landmark graph is generated yet. CI and production deployment verification remain pending; do not mark the feature active until eligible landmark records are added and the deployed pages are verified.
 
