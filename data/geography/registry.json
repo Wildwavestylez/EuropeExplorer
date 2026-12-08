@@ -1,5 +1,5 @@
 {
-  "registry_version": 194,
+  "registry_version": 195,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -8124,6 +8124,46 @@
       ],
       "editorial_notes": "Město v údolí Úslavy jižně od Plzně; první písemná zmínka 1284 jako trhová ves cisterciáckého kláštera v Pomuku. Zámek Hradiště vznikl roku 1704 na místě starší tvrze a novogotickou podobu získal 1873; zámecký park založen kolem 1775. Od roku 2000 sídlo Muzea jižního Plzeňska, jehož muzejní tradice začala roku 1913. Od roku 2003 centrum ORP zahrnující 19 obcí. Mapa zaměřena mezi historické centrum a zámek. Samostatná městská destinace, globální nearest-eight scope.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-nepomuk",
+      "name": "Nepomuk",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/nepomuk",
+      "source_file": "functions/[lang]/places/czechia/nepomuk.js",
+      "coordinates": {
+        "lat": 49.48639,
+        "lon": 13.58222
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nepomuk",
+        "de": "Nepomuk",
+        "en": "Nepomuk",
+        "es": "Nepomuk",
+        "fr": "Nepomuk",
+        "it": "Nepomuk",
+        "nl": "Nepomuk"
+      },
+      "aliases": [
+        "Pomuk"
+      ],
+      "editorial_notes": "Historické poutní město v jižním Plzeňsku, jehož počátky souvisejí s cisterciáckým klášterem založeným roku 1144 v nedalekém Pomuku. Tržní a správní centrum klášterní domény, rozvoj spojený také se stříbrným hornictvím a rýžováním zlata; městská práva nejpozději roku 1413. Rodiště Jana z Pomuku (kolem 1340–1393), svatořečeného roku 1729. Dominantou historického centra je barokní poutní chrám sv. Jana Nepomuckého přestavěný v letech 1734–1737 podle návrhu připisovaného Kiliánu Ignáci Dientzenhoferovi; nad městem se zvedá Zelená Hora se zámkem. Reprezentativní souřadnice odpovídají historickému centru Nepomuku."
     }
   ]
 }
