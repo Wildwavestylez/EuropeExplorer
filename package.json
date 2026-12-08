@@ -17,7 +17,9 @@
     "geography:source-index:build": "node scripts/geography/generate-source-index.mjs",
     "geography:source-index:check": "node scripts/geography/generate-source-index.mjs --check",
     "geography:local:generate": "node scripts/geography/generate-local-relations.mjs",
-    "prebuild": "node scripts/geography/generate-destination-photos.mjs"
+    "prebuild": "node scripts/geography/generate-destination-photos.mjs",
+    "geography:photos:generate": "node scripts/geography/generate-destination-photos.mjs",
+    "geography:photos:check": "node scripts/geography/generate-destination-photos.mjs --check"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
