@@ -76,4 +76,7 @@ test('global nearest-eight cards use verified destination photos and show reuse 
   assert.ok(html.includes('Photo: ŠJů'))
   assert.ok(html.includes('CC BY 4.0'))
   assert.ok(html.includes('loading="lazy"'))
+  const imageSources = [...html.matchAll(/<img src="([^"]+)"/g)].map(match => match[1])
+  assert.equal(imageSources.length, 8)
+  assert.ok(imageSources.every(src => /^https:\/\/(?:upload|thumb)\.wikimedia\.org|^https:\/\/commons\.wikimedia\.org/.test(src)))
 })
