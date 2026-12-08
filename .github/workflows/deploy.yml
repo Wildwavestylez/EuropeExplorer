@@ -167,7 +167,7 @@ jobs:
         run: npm run geography:photos:check
 
       - name: Commit generated geography shards
-        if: ((steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_local == 'true' || steps.plan.outputs.run_full_geography == 'true') && github.event_name != 'pull_request') || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        if: ((steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_local == 'true' || steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.run_build == 'true') && github.event_name != 'pull_request') || (github.event_name == 'push' && github.ref != 'refs/heads/main')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
