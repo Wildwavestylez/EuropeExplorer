@@ -13,6 +13,7 @@ const loaders = {
   "cz-beroun": () => import("../../data/geography/relations/cz-beroun.json", { assert: { type: "json" } }),
   "cz-bitva-u-slavkova": () => import("../../data/geography/relations/cz-bitva-u-slavkova.json", { assert: { type: "json" } }),
   "cz-blansko": () => import("../../data/geography/relations/cz-blansko.json", { assert: { type: "json" } }),
+  "cz-blovice": () => import("../../data/geography/relations/cz-blovice.json", { assert: { type: "json" } }),
   "cz-bohumin": () => import("../../data/geography/relations/cz-bohumin.json", { assert: { type: "json" } }),
   "cz-boskovice": () => import("../../data/geography/relations/cz-boskovice.json", { assert: { type: "json" } }),
   "cz-breclav": () => import("../../data/geography/relations/cz-breclav.json", { assert: { type: "json" } }),

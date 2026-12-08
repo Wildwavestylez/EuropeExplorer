@@ -19,6 +19,14 @@
         "distance_km": 27
       },
       {
+        "id": "cz-blovice",
+        "name": "Blovice",
+        "route": "/places/czechia/blovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "cz-stod",
         "name": "Stod",
         "route": "/places/czechia/stod",
@@ -57,14 +65,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 44
-      },
-      {
-        "id": "cz-stribro",
-        "name": "Stříbro",
-        "route": "/places/czechia/stribro",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 45
       }
     ],
     "de": [
@@ -80,6 +80,14 @@
         "id": "cz-domazlice",
         "name": "Taus",
         "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-blovice",
+        "name": "Blovice",
+        "route": "/places/czechia/blovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 27
@@ -123,14 +131,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 44
-      },
-      {
-        "id": "cz-stribro",
-        "name": "Mies",
-        "route": "/places/czechia/stribro",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 45
       }
     ],
     "en": [
@@ -151,6 +151,14 @@
         "distance_km": 27
       },
       {
+        "id": "cz-blovice",
+        "name": "Blovice",
+        "route": "/places/czechia/blovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "cz-stod",
         "name": "Stod",
         "route": "/places/czechia/stod",
@@ -189,14 +197,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 44
-      },
-      {
-        "id": "cz-stribro",
-        "name": "Stříbro",
-        "route": "/places/czechia/stribro",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 45
       }
     ],
     "es": [
@@ -217,6 +217,14 @@
         "distance_km": 27
       },
       {
+        "id": "cz-blovice",
+        "name": "Blovice",
+        "route": "/places/czechia/blovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "cz-stod",
         "name": "Stod",
         "route": "/places/czechia/stod",
@@ -255,14 +263,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 44
-      },
-      {
-        "id": "cz-stribro",
-        "name": "Stříbro",
-        "route": "/places/czechia/stribro",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 45
       }
     ],
     "fr": [
@@ -283,6 +283,14 @@
         "distance_km": 27
       },
       {
+        "id": "cz-blovice",
+        "name": "Blovice",
+        "route": "/places/czechia/blovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "cz-stod",
         "name": "Stod",
         "route": "/places/czechia/stod",
@@ -321,14 +329,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 44
-      },
-      {
-        "id": "cz-stribro",
-        "name": "Stříbro",
-        "route": "/places/czechia/stribro",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 45
       }
     ],
     "it": [
@@ -349,67 +349,9 @@
         "distance_km": 27
       },
       {
-        "id": "cz-stod",
-        "name": "Stod",
-        "route": "/places/czechia/stod",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
-        "id": "cz-horsovsky-tyn",
-        "name": "Horšovský Týn",
-        "route": "/places/czechia/horsovsky-tyn",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
-        "id": "cz-nyrany",
-        "name": "Nýřany",
-        "route": "/places/czechia/nyrany",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "cz-plzen",
-        "name": "Plzeň",
-        "route": "/places/czechia/plzen",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-rokycany",
-        "name": "Rokycany",
-        "route": "/places/czechia/rokycany",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "cz-stribro",
-        "name": "Stříbro",
-        "route": "/places/czechia/stribro",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 45
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-prestice",
-        "name": "Přeštice",
-        "route": "/places/czechia/prestice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "cz-domazlice",
-        "name": "Domažlice",
-        "route": "/places/czechia/domazlice",
+        "id": "cz-blovice",
+        "name": "Blovice",
+        "route": "/places/czechia/blovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 27
@@ -453,14 +395,72 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 44
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "cz-stribro",
-        "name": "Stříbro",
-        "route": "/places/czechia/stribro",
+        "id": "cz-prestice",
+        "name": "Přeštice",
+        "route": "/places/czechia/prestice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 45
+        "distance_km": 20
+      },
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-blovice",
+        "name": "Blovice",
+        "route": "/places/czechia/blovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-stod",
+        "name": "Stod",
+        "route": "/places/czechia/stod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-nyrany",
+        "name": "Nýřany",
+        "route": "/places/czechia/nyrany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-plzen",
+        "name": "Plzeň",
+        "route": "/places/czechia/plzen",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-rokycany",
+        "name": "Rokycany",
+        "route": "/places/czechia/rokycany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 44
       }
     ]
   }
