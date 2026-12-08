@@ -146,6 +146,10 @@ jobs:
           tests/geography/write-incremental-plan.test.mjs
           tests/geography/spatial-full-generation.test.mjs
 
+      - name: Generate destination photo index before geography audit
+        if: steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        run: npm run geography:photos:generate
+
       - name: Run complete geography audit
         if: steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
         run: npm run test:geography
