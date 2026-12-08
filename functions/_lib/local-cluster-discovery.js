@@ -43,6 +43,7 @@ const LANDMARK_PHOTOS={
  "it-sistine-chapel":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Vatican_Sistine_Chapel_2020_ceiling.jpg/1280px-Vatican_Sistine_Chapel_2020_ceiling.jpg",alt:"Sistine Chapel ceiling frescoes"},
  "it-castel-sant-angelo":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Castel_Sant%27Angelo_%28Rome%29_-_Exterior.jpg/1280px-Castel_Sant%27Angelo_%28Rome%29_-_Exterior.jpg",alt:"Castel Sant’Angelo beside the Tiber in Rome"},
  "it-st-peters-square":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/St_Peter_Square.jpg/1280px-St_Peter_Square.jpg",alt:"Panoramic view of St Peter’s Square from the dome of St Peter’s Basilica"},
+ "it-spanish-steps":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Spanish_steps_Rome_Italy.jpg/1280px-Spanish_steps_Rome_Italy.jpg",alt:"The Spanish Steps and Fontana della Barcaccia in Piazza di Spagna"},
  "it-st-peters-basilica":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/01_St_Peter%27s_Basilica_Facade.jpg/1280px-01_St_Peter%27s_Basilica_Facade.jpg",alt:"Facade of St Peter’s Basilica"},
 };
 const LANDMARK_COPY={
