@@ -280,6 +280,17 @@ Každá nová landing page je samostatná destinace. Musí být správně zapsan
 - Úplný audit všech destinací ani úplná regenerace sítě nejsou součástí běžného CITY MODE.
 - Nezobrazuj interní PSČ, ID ani datové struktury návštěvníkům.
 
+## NEPŘEKROČITELNÉ PRAVIDLO — PRODUKČNÍ RYCHLOST A AUDITY
+
+- Ruční obsahový audit celé databáze a napříč městy provádí uživatel. Agent jej nikdy nespouští automaticky, nenavrhuje jako povinný mezikrok a nerozšiřuje běžnou práci na nesouvisející města.
+- Pokud uživatel při ručním auditu najde problém, zadá konkrétní opravu. Agent řeší pouze zadaný problém a jeho skutečné technické závislosti.
+- Běžná tvorba nebo úprava jedné landing page nesmí spouštět, vyžadovat ani čekat na plošný obsahový audit, globální geografický audit ani testy nesouvisejících měst.
+- CI má být co nejrychlejší: pouze relevantní test změněné stránky, nezbytné sdílené smoke/contract testy a produkční build. Žádné automatické opakování stejných kontrol.
+- Testy jiného města nesmějí blokovat nasazení aktuální stránky, pokud změna prokazatelně nezasahuje sdílený kód nebo data, na kterých toto město závisí. Samotná existence testu v celé geografické sadě takovou závislost nedokazuje.
+- Úplné geografické testy, plošné audity a hromadné kontroly se nespouštějí automaticky ani jako „preventivní jistota“. Pouze na výslovný pokyn uživatele. Výjimkou je úzce vymezená technická změna, u níž je globální ověření objektivně nezbytné; i tehdy nejprve vysvětli konkrétní důvod a zvol nejmenší možný rozsah.
+- Produkční nasazení nesmí být blokováno nesouvisejícím historickým selháním testu. Takové selhání se eviduje a řeší samostatně, ne připojením dalších měst k aktuálnímu deploy gate.
+- Priorita projektu je rychlá, stabilní produkce a průběžné přidávání destinací. CI chrání před regresí změněné části; není náhradou uživatelova ručního auditu celé databáze.
+
 ## 9. KONTROLA A DOKONČENÍ
 
 Kontrolu rozděl na dvě části. Každou věc ověř pouze jednou; neopakuj ručně test, který už pro stejný commit úspěšně provedlo CI.
