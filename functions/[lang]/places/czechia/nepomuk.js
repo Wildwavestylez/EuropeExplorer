@@ -5,11 +5,11 @@ const SLUG = '/places/czechia/nepomuk'
 const CENTER = { lat: '49.48639', lon: '13.58222', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/4/4d/Nepomuk%2C_Szent_Jakab-templom_2023_05.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Nepomuk,_Szent_Jakab-templom_2023_05.jpg',
-  author: 'Pasztilla aka Attila Terbócs',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Nepomuk_446.jpg/1280px-Nepomuk_446.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Nepomuk_446.jpg',
+  author: 'Matěj Baťa',
+  license: 'CC BY-SA 3.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
 }
 const REGION = { cs:'Západní Čechy', de:'Westböhmen', en:'West Bohemia', es:'Bohemia Occidental', fr:'Bohême occidentale', it:'Boemia occidentale', nl:'West-Bohemen' }
 const COUNTRY = { cs:'Česko', de:'Tschechien', en:'Czechia', es:'Chequia', fr:'Tchéquie', it:'Cechia', nl:'Tsjechië' }
@@ -28,7 +28,7 @@ const LANGS = {
     "factLabel": "Věděli jste?",
     "fact": "Nepomuk získal městská práva nejpozději roku 1413 a jeho barokní poutní chrám stojí na místě tradičně spojovaném s rodištěm sv. Jana Nepomuckého.",
     "photoLabel": "Foto",
-    "imageAlt": "Kostel sv. Jakuba Většího na Přesanickém náměstí v Nepomuku",
+    "imageAlt": "Kostel sv. Jakuba Většího v Nepomuku",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -44,7 +44,7 @@ const LANGS = {
     "factLabel": "Schon gewusst?",
     "fact": "Nepomuk erhielt spätestens 1413 Stadtrechte; seine barocke Wallfahrtskirche steht an dem traditionell als Geburtsort des Heiligen geltenden Platz.",
     "photoLabel": "Foto",
-    "imageAlt": "Die gotische St.-Jakobus-Kirche in Nepomuk",
+    "imageAlt": "Die St.-Jakobus-Kirche in Nepomuk",
     "back": "Zurück zu Europe Explorer"
   },
   "en": {
