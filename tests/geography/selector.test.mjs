@@ -271,3 +271,14 @@ test('Stříbro route selects only its focused shared destination contract', () 
   assert.equal(plan.runSpatial, false)
   assert.equal(plan.runBuild, true)
 })
+
+
+test('Horšovský Týn route selects its focused test and shared destination contract', () => {
+  const plan = selectTestPlan(['functions/[lang]/places/czechia/horsovsky-tyn.js'])
+  assert.deepEqual(plan.contractSlugs, ['/places/czechia/horsovsky-tyn'])
+  assert.ok(plan.tests.includes('horsovsky-tyn.test.mjs'))
+  assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runSpatial, false)
+  assert.equal(plan.runBuild, true)
+})

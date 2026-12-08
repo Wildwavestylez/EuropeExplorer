@@ -44,7 +44,9 @@ test("St Peter’s Basilica middleware renders local landmark links and a separa
  const response=await onRequest({request:new Request("https://europe-explorer.org/en/places/italy/rome/st-peters-basilica"),next:async()=>new Response(html,{headers:{"content-type":"text/html; charset=utf-8"}})});
  const rendered=await response.text();
  assert.match(rendered,/id="destination-local-landmarks"/);
- for(const slug of ["vatican-museums","pantheon","trevi-fountain","roman-forum","colosseum","piazza-navona"])assert.ok(rendered.includes("/en/places/italy/rome/"+slug),slug+" link");
+ const relations=await getLocalLandmarkRelations("it-st-peters-basilica");
+ for(const item of relations.en)assert.ok(rendered.includes(item.route),item.id+" local landmark link");
+ assert.equal((rendered.match(/class="destination-local-card destination-local-landmark-card/g)||[]).length,relations.en.length+1,"nearest landmark cards plus the separate parent-city card");
  assert.ok(rendered.includes('href="/en/places/italy/rome"'),"separate parent link");
  assert.doesNotMatch(rendered,/id="destination-discovery"/,"no global city graph");
 });

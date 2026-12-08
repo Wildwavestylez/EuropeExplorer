@@ -37,6 +37,10 @@ test("Pantheon relation shard is isolated to the Rome landmarks group and correc
  const relations=await getLocalLandmarkRelations("it-pantheon");
  assert.deepEqual(relations,pantheonRelations.locales);
  for(const lang of locales){
-  assert.deepEqual(pantheonRelations.locales[lang].map(x=>x.id),["it-trevi-fountain","it-colosseum"],lang+" nearest Rome landmarks");
+  const items=pantheonRelations.locales[lang];
+  assert.equal(items.length,8,lang+" has eight nearest Rome landmarks");
+  assert.ok(items.every(item=>item.id!=="it-pantheon"),lang+" excludes itself");
+  assert.equal(new Set(items.map(item=>item.id)).size,8,lang+" has no duplicate landmarks");
+  assert.deepEqual(items.map(item=>item.distance_km),[...items.map(item=>item.distance_km)].sort((a,b)=>a-b),lang+" is nearest-first");
  }
 });
