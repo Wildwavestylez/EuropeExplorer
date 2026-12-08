@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-as",
+      "name": "Aš",
+      "route": "/places/czechia/as",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.2239,
+        "lon": 12.1949
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Aš",
+        "de": "Asch",
+        "en": "Aš",
+        "es": "Aš",
+        "fr": "Aš",
+        "it": "Aš",
+        "nl": "Aš"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-cheb",
       "name": "Cheb",
       "route": "/places/czechia/cheb",
