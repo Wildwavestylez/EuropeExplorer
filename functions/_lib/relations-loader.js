@@ -56,6 +56,7 @@ const loaders = {
   "cz-karlovy-vary": () => import("../../data/geography/relations/cz-karlovy-vary.json", { assert: { type: "json" } }),
   "cz-karlstejn": () => import("../../data/geography/relations/cz-karlstejn.json", { assert: { type: "json" } }),
   "cz-karvina": () => import("../../data/geography/relations/cz-karvina.json", { assert: { type: "json" } }),
+  "cz-kasperske-hory": () => import("../../data/geography/relations/cz-kasperske-hory.json", { assert: { type: "json" } }),
   "cz-kladno": () => import("../../data/geography/relations/cz-kladno.json", { assert: { type: "json" } }),
   "cz-klatovy": () => import("../../data/geography/relations/cz-klatovy.json", { assert: { type: "json" } }),
   "cz-kolin": () => import("../../data/geography/relations/cz-kolin.json", { assert: { type: "json" } }),
