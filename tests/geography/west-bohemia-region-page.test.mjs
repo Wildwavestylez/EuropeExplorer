@@ -16,7 +16,8 @@ const routes = [
   '/places/czechia/rokycany',
   '/places/czechia/tachov',
   '/places/czechia/sokolov',
-  '/places/czechia/kraslice'
+  '/places/czechia/kraslice',
+  '/places/czechia/ostrov'
 ]
 
 test('West Bohemia regional page keeps all seven localized variants and existing destination links', () => {
