@@ -1,5 +1,5 @@
 {
-  "registry_version": 209,
+  "registry_version": 210,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -8670,6 +8670,49 @@
         "Týn Vltavský"
       ],
       "editorial_notes": "Historické město na obou březích Vltavy s počátky osídlení v 11. století a první písemnou zmínkou z roku 1229. Od 16. století významné překladiště soli z gmundenské oblasti; vorařství a říční obchod formovaly region až do počátku 20. století. Dominantou náměstí Míru je kostel sv. Jakuba z druhé poloviny 13. století. Městské muzeum představuje vltavíny a loutkářskou tradici spojenou s Matějem Kopeckým. V Bedřichových sadech funguje od roku 1983 otáčivé hlediště. Reprezentativní souřadnice odpovídají náměstí Míru. Titulní fotografie zachycuje kostel sv. Jakuba z Malé Strany přes Vltavu; atribuce a licence jsou převzaty z Wikimedia Commons. Obrazový soubor má přirozený poměr stran 4:3; SSR a Open Graph používají rozměry 1280 × 960. Samostatný SSR test pokrývá všech sedm jazykových variant a nepodporované locale.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-kaplice",
+      "name": "Kaplice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kaplice",
+      "source_file": "functions/[lang]/places/czechia/kaplice.js",
+      "coordinates": {
+        "lat": 48.73836,
+        "lon": 14.49628
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kaplice",
+        "de": "Kaplice",
+        "en": "Kaplice",
+        "es": "Kaplice",
+        "fr": "Kaplice",
+        "it": "Kaplice",
+        "nl": "Kaplice"
+      },
+      "aliases": [
+        "Kaplitz",
+        "Capliz",
+        "Caplicze"
+      ],
+      "editorial_notes": "Historické město na staré obchodní cestě spojující jižní Čechy s Horním Rakouskem; první písemná zmínka z roku 1257, městská práva od roku 1382. Význam trasy spočíval zejména v přepravě soli. Historické centrum zahrnuje renesanční radnici, kamennou kašnu s pranýřem z roku 1646 a měšťanské domy s renesančními detaily. Výraznou zvláštností jsou dva kostely stojící těsně vedle sebe: gotický kostel sv. Petra a Pavla a kostel sv. Floriána. Kaplice byla roku 1990 vyhlášena městskou památkovou zónou. Reprezentativní mapový bod je v prostoru historického centra u kostela sv. Petra a Pavla; hero fotografie zobrazuje věž tohoto kostela. Souřadnice mapového deep linku 48.73836, 14.49628, zoom 16.",
       "created_from": "city_landing_page"
     }
   ]
