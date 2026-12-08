@@ -28,7 +28,7 @@ function photoObject(source){
  if(end<0)throw new Error("Unclosed PHOTO object");
  const block=source.slice(start,end);
  const field=name=>{
-  const match=new RegExp("\\b"+name+"\\s*:\\s*(['\"])([\\s\\S]*?)\\1").exec(block);
+  const match=new RegExp("['\"]?\\b"+name+"\\b['\"]?\\s*:\\s*(['\"])([\\s\\S]*?)\\1").exec(block);
   return match?.[2]?.replace(/\\(['"\\])/g,"$1")||"";
  };
  return {src:field("src"),filePage:field("filePage"),author:field("author"),license:field("license"),licenseUrl:field("licenseUrl")};
