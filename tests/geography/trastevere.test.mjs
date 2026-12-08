@@ -32,8 +32,7 @@ test("Trastevere remains an all-members Rome area page, not a landmark nearest-e
  const rendered=await response.text();
  assert.match(rendered,/id="destination-local-cluster"/);
  assert.ok(rendered.includes('/en/places/italy/rome'),"parent Rome link");
- assert.ok(rendered.includes('/en/places/italy/rome/ancient-rome'),"sibling Ancient Rome link");
- assert.ok(rendered.includes('/en/places/italy/rome/centro-storico'),"sibling Historic Centre link");
+ for(const retired of ["ancient-rome","vatican","centro-storico","tridente-borghese"]) assert.ok(!rendered.includes("/en/places/italy/rome/"+retired),"retired area link is absent: "+retired);
  assert.doesNotMatch(rendered,/id="destination-local-landmarks"/,"not in landmark nearest-eight group");
  assert.doesNotMatch(rendered,/id="destination-discovery"/,"not in global nearest-eight graph");
 });
