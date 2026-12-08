@@ -114,7 +114,8 @@ const localMembers = registry.destinations.filter(destination =>
 );
 
 test("local-cluster destinations are excluded from global relation shards and use local navigation", async () => {
-  assert.equal(localMembers.length, 5);
+  assert.equal(localMembers.length, 1);
+  assert.equal(localMembers[0]?.id, "it-rome-trastevere");
   for (const member of localMembers) {
     assert.equal(await getDestinationRelations(member.id), null, member.id + " has no global relation shard");
     for (const locale of member.supported_languages) {
