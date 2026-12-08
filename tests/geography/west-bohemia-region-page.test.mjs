@@ -42,3 +42,10 @@ test('West Bohemia destination cards use the compact responsive regional layout'
   assert.ok(page.includes('const cards = t.cards.map(([name, description, route]) =>'))
   assert.ok(!page.includes('<span class="place-description">'))
 })
+
+test('Kralovice is included as a localized destination card with its Renaissance church focus', () => {
+  assert.equal(page.split('/places/czechia/kralovice').length - 1, 7)
+  assert.ok(page.includes('Renesanční kostel sv. Petra a Pavla'))
+  assert.ok(page.includes('Renaissancekirche St. Peter und Paul'))
+  assert.ok(page.includes('Renaissance church of St Peter and St Paul'))
+})
