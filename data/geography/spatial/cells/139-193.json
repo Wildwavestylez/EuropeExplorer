@@ -66,6 +66,37 @@
       "publication_status": "published"
     },
     {
+      "id": "cz-nyrany",
+      "name": "Nýřany",
+      "route": "/places/czechia/nyrany",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7112,
+        "lon": 13.211
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nýřany",
+        "de": "Nýřany",
+        "en": "Nýřany",
+        "es": "Nýřany",
+        "fr": "Nýřany",
+        "it": "Nýřany",
+        "nl": "Nýřany"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-plasy",
       "name": "Plasy",
       "route": "/places/czechia/plasy",
