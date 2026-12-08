@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import registry from '../../data/geography/registry.json' assert { type: 'json' }
 import regions from '../../data/geography/regions.json' assert { type: 'json' }
 import destinationPhotos from '../../data/geography/destination-photos.json' assert { type: 'json' }
+import relations from '../../data/geography/relations/cz-kralovice.json' assert { type: 'json' }
 import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
 import { onRequestGet } from '../../functions/[lang]/places/czechia/kralovice.js'
 import { inspectDestinationHtml } from './destination-page-contract.mjs'
@@ -32,6 +33,9 @@ test('Kralovice uses the verified Church of St Peter and St Paul photograph and 
  assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'))
  assert.match(html,/class="hero-photo"[^>]+width="960" height="1280" alt=/)
  assert.deepEqual(destinationPhotos.photos['cz-kralovice'],{"src":"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Kostel_kralovice.jpg/960px-Kostel_kralovice.jpg","filePage":"https://commons.wikimedia.org/wiki/File:Kostel_kralovice.jpg","author":"Lucie Voříšková","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"})
+})
+test('Kralovice has exactly eight generated global neighbours in all seven locales',()=>{
+ for(const locale of locales) assert.equal(relations.locales[locale].length,8,locale)
 })
 test('Kralovice receives eight global nearest-eight cards',async()=>{
  for(const locale of locales){
