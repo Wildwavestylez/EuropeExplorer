@@ -153,6 +153,7 @@ export function selectTestPlan(changedFiles) {
 
     if (file === 'data/geography/registry.json') {
       // A single destination addition updates the generated network, but does not re-test unrelated city pages.
+      add('south-bohemia-region-page.test.mjs')
       runSpatial = true
       runSpatialTests = false
       runBuild = true
