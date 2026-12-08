@@ -1,5 +1,5 @@
 {
-  "registry_version": 204,
+  "registry_version": 205,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -8503,6 +8503,48 @@
       ],
       "editorial_notes": "Město na severu Písecka s premonstrátskou kanonií založenou Jiřím z Milevska roku 1187. První opat Jarloch (Gerlachus) sepsal letopis navazující na Kosmovu kronikářskou tradici, dochovaný v originále. Klášterní areál zahrnuje románskou trojlodní baziliku Navštívení Panny Marie, kostel sv. Jiljí s kořeny před založením kláštera, Latinskou školu a muzeum. Klášter byl těžce zasažen husity roku 1420. V roce 2020 byl v areálu objeven fragment hřebu spojovaný s relikvií Svatého kříže. Milevské maškary mají podobu organizovaného průvodu od roku 1862; v roce 2026 se průvodu účastnilo rekordních 1 287 masek. Mapový bod je na náměstí Edvarda Beneše, 49.450300, 14.359322.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-sobeslav",
+      "name": "Soběslav",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/sobeslav",
+      "source_file": "functions/[lang]/places/czechia/sobeslav.js",
+      "coordinates": {
+        "lat": 49.2599,
+        "lon": 14.7194
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Soběslav",
+        "de": "Sobieslau",
+        "en": "Soběslav",
+        "es": "Soběslav",
+        "fr": "Soběslav",
+        "it": "Soběslav",
+        "nl": "Soběslav"
+      },
+      "aliases": [
+        "Soběslav",
+        "Sobieslau"
+      ],
+      "editorial_notes": "Rožmberské město na soutoku Lužnice a Černovického potoka. První nepřímá písemná zmínka 1293; privilegium k opevnění podle vzoru královských měst udělil Jindřich III. z Rožmberka roku 1390. Rožmberský hrad založen ve druhé polovině 14. století, dochována věž Hláska, část paláce, hradeb a příkopu; obnovený palác slouží od roku 2010 jako městská knihovna. Podle pozdějšího podání Václava Březana zde byl roku 1394 vězněn Václav IV. Dominantou náměstí je kostel sv. Petra a Pavla s věží vysokou 68 m; poblíž gotický kostel sv. Víta, renesanční Smrčkův dům (1564) a Rožmberský dům spojený s Petrem Vokem a Zuzanou Vojířovou. Reprezentativní mapový bod je náměstí Republiky; hero fotografie zobrazuje kostel sv. Petra a Pavla.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
