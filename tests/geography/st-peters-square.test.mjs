@@ -24,9 +24,9 @@ test("St Peter's Square renders seven complete localized destination pages",asyn
   for(const alternate of locales)assert.ok(html.includes('hreflang="'+alternate+'"'),lang+" hreflang "+alternate);
   const story=storyText(html,lang);
   assert.ok(story.length>=700&&story.length<=800,lang+" story length "+story.length);
-  assert.ok(html.includes("01_Bernini_St_Peter%27s_Colonnade.jpg"),lang+" verified square photo");
-  assert.ok(html.includes("NateBergin"),lang+" photo author");
-  assert.ok(html.includes("CC BY 4.0"),lang+" photo license");
+  assert.ok(html.includes("St_Peter_Square.jpg"),lang+" verified square photo");
+  assert.ok(html.includes("Staselnik"),lang+" photo author");
+  assert.ok(html.includes("CC BY-SA 3.0"),lang+" photo license");
   assert.ok(html.includes("basilicasanpietro.va/en/san-pietro/the-square"),lang+" official square source");
   assert.ok(html.replace(/&amp;/g,"&").includes("country=VA&lat=41.9022&lon=12.4565&zoom=17"),lang+" Vatican map framing");
   assert.ok(html.includes('href="/'+lang+'/places/italy/rome"'),lang+" parent Rome link");
@@ -58,5 +58,5 @@ test("landmark cards render the square with its verified thumbnail",async()=>{
  assert.ok(rendered.includes("st-peters-basilica"),"nearby landmark navigation is rendered");
  assert.doesNotMatch(rendered,/id="destination-discovery"/,"no global city graph on a landmark page");
  const basilicaCards=await import("../../functions/_lib/local-cluster-discovery.js").then(m=>m.localLandmarkDiscoveryHtml("en","it-st-peters-basilica"));
- assert.match(basilicaCards,/01_Bernini_St_Peter%27s_Colonnade\.jpg/,"square thumbnail appears in nearby basilica cards");
+ assert.match(basilicaCards,/St_Peter_Square\.jpg/,"square thumbnail appears in nearby basilica cards");
 });
