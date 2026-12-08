@@ -38,7 +38,8 @@ const LANGS = {
       ['Ostrov', 'Barokní zámek, zámecký park a piaristický klášter.', '/places/czechia/ostrov'],
       ['Kralovice', 'Renesanční kostel sv. Petra a Pavla a odkaz rodu Gryspeků.', '/places/czechia/kralovice'],
       ['Stříbro', 'Renesanční most s mostní branou a hornická historie nad Mží.', '/places/czechia/stribro'],
-      ['Horšovský Týn', 'Renesanční zámek, bývalý biskupský hrad a rozlehlý zámecký park.', '/places/czechia/horsovsky-tyn'],
+      ['Horšovský Týn', 'Renesanční zámek, bývalý biskupský hrad a rozlehlý zámecký park.', '/places/czechia/horsovsky-tyn'],,
+      ['Kašperské Hory', 'Královské horní město, zlaté doly a hrad Kašperk.', '/places/czechia/kasperske-hory']
     ]
   },
   de: {
@@ -72,7 +73,8 @@ const LANGS = {
       ['Ostrov (Schlackenwerth)', 'Barockschloss, Schlosspark und Piaristenkloster.', '/places/czechia/ostrov'],
       ['Kralowitz', 'Renaissancekirche St. Peter und Paul und das Erbe der Gryspeks.', '/places/czechia/kralovice'],
       ['Mies', 'Renaissancebrücke mit Torturm und Bergbaugeschichte an der Mže.', '/places/czechia/stribro'],
-      ['Bischofteinitz', 'Renaissanceschloss, ehemalige Bischofsburg und weitläufiger Schlosspark.', '/places/czechia/horsovsky-tyn'],
+      ['Bischofteinitz', 'Renaissanceschloss, ehemalige Bischofsburg und weitläufiger Schlosspark.', '/places/czechia/horsovsky-tyn'],,
+      ['Bergreichenstein', 'Königliche Bergstadt, Goldgruben und Burg Kašperk.', '/places/czechia/kasperske-hory']
     ]
   },
   en: {
@@ -106,7 +108,8 @@ const LANGS = {
       ['Ostrov', 'Baroque château, historic gardens and Piarist monastery.', '/places/czechia/ostrov'],
       ['Kralovice', 'Renaissance church of St Peter and St Paul and the Gryspek legacy.', '/places/czechia/kralovice'],
       ['Stříbro', 'Renaissance bridge, gate tower and mining heritage above the Mže.', '/places/czechia/stribro'],
-      ['Horšovský Týn', 'Renaissance castle, former bishops’ seat and an extensive castle park.', '/places/czechia/horsovsky-tyn'],
+      ['Horšovský Týn', 'Renaissance castle, former bishops’ seat and an extensive castle park.', '/places/czechia/horsovsky-tyn'],,
+      ['Kašperské Hory', 'Royal mining town, gold mines and Kašperk Castle.', '/places/czechia/kasperske-hory']
     ]
   },
   es: {
@@ -140,7 +143,8 @@ const LANGS = {
       ['Ostrov', 'Castillo barroco, jardines históricos y monasterio escolapio.', '/places/czechia/ostrov'],
       ['Kralovice', 'Iglesia renacentista de San Pedro y San Pablo y legado de los Gryspek.', '/places/czechia/kralovice'],
       ['Stříbro', 'Puente renacentista con torre y pasado minero junto al Mže.', '/places/czechia/stribro'],
-      ['Horšovský Týn', 'Castillo renacentista, antigua sede episcopal y amplio parque histórico.', '/places/czechia/horsovsky-tyn'],
+      ['Horšovský Týn', 'Castillo renacentista, antigua sede episcopal y amplio parque histórico.', '/places/czechia/horsovsky-tyn'],,
+      ['Kašperské Hory', 'Ciudad minera real, minas de oro y castillo de Kašperk.', '/places/czechia/kasperske-hory']
     ]
   },
   fr: {
@@ -174,7 +178,8 @@ const LANGS = {
       ['Ostrov', 'Château baroque, jardins historiques et monastère des piaristes.', '/places/czechia/ostrov'],
       ['Kralovice', 'Église Renaissance Saints-Pierre-et-Paul et héritage des Gryspek.', '/places/czechia/kralovice'],
       ['Stříbro', 'Pont Renaissance, tour-porte et héritage minier au bord de la Mže.', '/places/czechia/stribro'],
-      ['Horšovský Týn', 'Château Renaissance, ancien siège épiscopal et vaste parc historique.', '/places/czechia/horsovsky-tyn'],
+      ['Horšovský Týn', 'Château Renaissance, ancien siège épiscopal et vaste parc historique.', '/places/czechia/horsovsky-tyn'],,
+      ['Kašperské Hory', 'Ville minière royale, mines d’or et château de Kašperk.', '/places/czechia/kasperske-hory']
     ]
   },
   it: {
@@ -208,7 +213,8 @@ const LANGS = {
       ['Ostrov', 'Castello barocco, giardini storici e monastero dei piaristi.', '/places/czechia/ostrov'],
       ['Kralovice', 'Chiesa rinascimentale dei Santi Pietro e Paolo e storia dei Gryspek.', '/places/czechia/kralovice'],
       ['Stříbro', 'Ponte rinascimentale con torre-porta e storia mineraria sulla Mže.', '/places/czechia/stribro'],
-      ['Horšovský Týn', 'Castello rinascimentale, antica sede vescovile e ampio parco storico.', '/places/czechia/horsovsky-tyn'],
+      ['Horšovský Týn', 'Castello rinascimentale, antica sede vescovile e ampio parco storico.', '/places/czechia/horsovsky-tyn'],,
+      ['Kašperské Hory', 'Città mineraria reale, miniere d’oro e castello di Kašperk.', '/places/czechia/kasperske-hory']
     ]
   },
   nl: {
@@ -242,7 +248,8 @@ const LANGS = {
       ['Ostrov', 'Barok kasteel, historische tuinen en piaristenklooster.', '/places/czechia/ostrov'],
       ['Kralovice', 'Renaissancekerk van Petrus en Paulus en het erfgoed van de familie Gryspek.', '/places/czechia/kralovice'],
       ['Stříbro', 'Renaissancebrug met poorttoren en mijnbouwverleden aan de Mže.', '/places/czechia/stribro'],
-      ['Horšovský Týn', 'Renaissancekasteel, voormalige bisschoppelijke zetel en uitgestrekt kasteelpark.', '/places/czechia/horsovsky-tyn'],
+      ['Horšovský Týn', 'Renaissancekasteel, voormalige bisschoppelijke zetel en uitgestrekt kasteelpark.', '/places/czechia/horsovsky-tyn'],,
+      ['Kašperské Hory', 'Koninklijke mijnstad, goudmijnen en kasteel Kašperk.', '/places/czechia/kasperske-hory']
     ]
   }
 }
