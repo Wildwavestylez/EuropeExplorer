@@ -51,6 +51,6 @@ test("Santa Maria Maggiore image appears in nearby landmark cards",async()=>{
  const rendered=await response.text();
  assert.match(rendered,/id="destination-local-landmarks"/);
  assert.doesNotMatch(rendered,/id="destination-discovery"/);
- const cards=await import("../../functions/_lib/local-cluster-discovery.js").then(m=>m.localLandmarkDiscoveryHtml("en","it-st-peters-square"));
+ const cards=await import("../../functions/_lib/local-cluster-discovery.js").then(m=>m.localLandmarkDiscoveryHtml("en","it-colosseum"));
  assert.match(cards,/Santa_Maria_Maggiore_in_Rome/);
 });
