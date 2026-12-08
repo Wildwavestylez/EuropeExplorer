@@ -174,6 +174,17 @@ Fotografie musí návštěvníkovi pomoci poznat, čím je právě toto město j
 - Vzdálenost zobrazená na kartě může být zaokrouhlena na celé kilometry; samotné pořadí musí vycházet z přesné vypočtené hodnoty.
 - Pokud síť není souvislá, nahlas to jako samostatný problém pokrytí. Nepřidávej vzdálený devátý odkaz a neporušuj pravidlo osmi nejbližších.
 
+### FOTOGRAFIE V KARTÁCH GLOBÁLNÍHO NEAREST 8 — POVINNÉ PRAVIDLO
+
+- Každá karta v globální sekci „Pokračujte v objevování Evropy“ používá stejný obrazový standard jako ostatní destination navigation cards podle `docs/CITY_LANDING_CONTENT_STANDARD.md`.
+- Fotografie cílové destinace se znovu ručně nevyhledává ani nekopíruje do vztahových shardů. Renderer ji načítá z centrálního indexu `data/geography/destination-photos.json`, kde je záznam navázaný na stabilní ID cílové destinace.
+- Index je generovaný skriptem `scripts/geography/generate-destination-photos.mjs` z existujících `PHOTO` metadat v souborech landing pages. Zahrne pouze úplné a ověřitelné údaje: `src`, `filePage`, `author`, `license` a `licenseUrl`. Nevymýšlej metadata, neupravuj URL odhadem a needituj generovaný index ručně.
+- Fotografie je v pravé části karty; pod kartou se zobrazí atribuce s odkazem na původní stránku souboru a licenci. Obrázek používá lazy loading a asynchronní dekódování; karta zůstává jediným odkazem na lokalizovanou landing page.
+- Pokud cílová destinace nemá kompletní ověřená a znovupoužitelná fotografická metadata, zobraz textovou kartu bez obrázku. Nevkládej náhradní, obecnou ani cizí fotografii a nezobrazuj prázdný rámeček.
+- Při vytvoření nebo úpravě landing page doplň její vlastní `PHOTO` metadata podle fotografického standardu. Poté ověř index příkazem `npm run geography:photos:check`; při záměrné změně zdrojových fotografických metadat jej aktualizuj přes `npm run geography:photos:generate`. Běžný `npm run build` index automaticky generuje před buildem a `npm run test:geography` kontroluje jeho shodu.
+- Tato změna se týká pouze prezentace karet. Nesmí měnit globální ani lokální scope, způsobilost kandidátů, pořadí podle Haversinovy vzdálenosti, jazykové filtrování, geografické shardy, souřadnice ani mapová data.
+
+
 
 
 
@@ -259,6 +270,7 @@ Každá nová landing page je samostatná destinace. Musí být správně zapsan
 6. Při přidání jediné nové destinace spusť `npm run geography:generate -- --add <destination-id>`. Inkrementální režim používej jen tehdy, pokud relation shardy a spatial/source-index manifesty odpovídají registru před přidáním. Při změně souřadnic, odebrání či pozastavení destinace, více ne-additivních změnách nebo neověřeném výchozím stavu použij bezpečnou úplnou regeneraci podle pravidel v geografické dokumentaci.
 7. Dodrž algoritmus osmi nejbližších destinací popsaný v části 6. Nepřipravuj ruční seznam sousedů a neupravuj loader ručně.
 8. Ověř, že veřejné stránky používají aktuální vygenerovaný výstup a že každý jazyk zobrazuje pouze cíle se skutečně implementovanou route v témže jazyce.
+9. Ověř fotografická metadata landing page a shodu centrálního indexu `data/geography/destination-photos.json` příkazem `npm run geography:photos:check`. Při změně `PHOTO` metadat index znovu vygeneruj; nikdy jej neupravuj ručně.
 
 ### Úsporný režim geografické práce
 
