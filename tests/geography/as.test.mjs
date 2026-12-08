@@ -18,7 +18,7 @@ test('Aš renders a localized city page with a verified lookout-tower photograph
     assert.ok(html.includes('CC BY-SA 4.0'), locale + ': image license')
     assert.ok(html.includes('class="story"'), locale + ': editorial story')
     assert.ok(html.includes('class="cta"'), locale + ': map CTA')
-    assert.ok(html.includes('Goethe') || html.includes('Goetheplatz') || html.includes('Goethe Square') || html.includes('plaza de Goethe') || html.includes('place Goethe') || html.includes('piazza Goethe') || html.includes('Goetheplein'), locale + ': localized historic identity')
+    assert.ok(html.includes('Goethe') || html.includes('Goethovo') || html.includes('Goetheplatz') || html.includes('Goethe Square') || html.includes('plaza de Goethe') || html.includes('place Goethe') || html.includes('piazza Goethe') || html.includes('Goetheplein'), locale + ': localized historic identity')
     const story = html.match(/<section class="story"[^>]*>[\s\S]*?<p>([\s\S]*?)<\/p>/)
     assert.ok(story, locale + ': editorial story')
     assert.ok(story[1].length >= 700 && story[1].length <= 800, locale + ': story length')
