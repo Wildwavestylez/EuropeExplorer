@@ -7,9 +7,9 @@ const NAME = 'Vimperk'
 const CENTER = { lat: '49.05232', lon: '13.77316', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Vimperk%2C_z%C3%A1mek_z_Pivovarsk%C3%BDch_teras.jpg/1280px-Vimperk%2C_z%C3%A1mek_z_Pivovarsk%C3%BDch_teras.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Vimperk,_z%C3%A1mek_z_Pivovarsk%C3%BDch_teras.jpg',
-  author: 'Palickap',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vimperk-Markt-1.jpg?width=1280',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Vimperk-Markt-1.jpg',
+  author: 'SchiDD',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
@@ -37,7 +37,7 @@ const LANGS = {
     story: 'Vimperk vyrostl na svahu nad Volyňkou v místě, kde se z Pasova do Čech stáčela jedna z větví Zlaté stezky. Hrad, založený před rokem 1263, střežil obchodní cestu i vstup do šumavského pohraničí. Soumaři tudy přiváželi především sůl a obchod přinášel obživu městu i okolním osadám. Roku 1479 byla tržní osada povýšena na město a získala kamenné opevnění. V 16. století si Vimperk oblíbili Rožmberkové; Vilém z Rožmberka proměnil starý hrad v pohodlnější renesanční sídlo. Pozdější přestavby, požár roku 1857 i dlouhé období zanedbání zanechaly v areálu další vrstvy. Zámek byl roku 2010 prohlášen národní kulturní památkou a od roku 2015 jej obnovuje Národní památkový ústav. Příběh města doplňují tiskárenská a sklářská tradice i dochované hradby.',
     factLabel: 'Věděli jste?',
     fact: 'Vimperská větev Zlaté stezky přiváděla od přelomu 13. a 14. století soumarské karavany z Pasova. Obchod se solí patřil k hlavním zdrojům prosperity města.',
-    imageAlt: 'Renesanční zámek Vimperk při pohledu z Pivovarských teras',
+    imageAlt: 'Vimperk: měšťanské domy na náměstí Svobody',
     back: 'Zpět na Europe Explorer'
   },
   de: {
@@ -52,7 +52,7 @@ const LANGS = {
     story: 'Vimperk entstand am Hang über der Volyňka, nahe dem Goldenen Steig von Passau nach Böhmen. Die vor 1263 gegründete Burg bewachte den Handelsweg und den Böhmerwald. Säumer brachten vor allem Salz; der Handel prägte die Stadt. 1479 wurde der Marktort zur Stadt erhoben und befestigt. Im 16. Jahrhundert schätzten die Rosenberger Vimperk besonders; Wilhelm von Rosenberg ließ die alte Burg zu einem Renaissanceschloss umbauen. Spätere Umbauten, ein Brand 1857 und lange Phasen mangelnder Pflege prägten das Schloss. 2010 wurde es zum Nationalen Kulturdenkmal erklärt; seit 2015 restauriert es das Nationale Denkmalinstitut. Zur Stadtgeschichte gehören auch Buchdruck, Glasherstellung und erhaltene Teile der Stadtmauer.',
     factLabel: 'Schon gewusst?',
     fact: 'Der Goldene Steig brachte seit dem späten 13. Jahrhundert Säumer aus Passau nach Vimperk. Salzhandel war eine wichtige Einnahmequelle der Stadt.',
-    imageAlt: 'Schloss Vimperk von den Brauereiterrassen aus gesehen',
+    imageAlt: 'Winterberg: Bürgerhäuser am Marktplatz',
     back: 'Zurück zu Europe Explorer'
   },
   en: {
@@ -67,7 +67,7 @@ const LANGS = {
     story: 'Vimperk grew on a slope above the Volyňka, on the Golden Path between Passau and Bohemia. Founded before 1263, its castle guarded the trading route and the Šumava borderlands. Mule trains carried mainly salt, and trade sustained the town. In 1479 the market settlement was granted town status and stone walls. The Rosenbergs were important owners in the sixteenth century; William of Rosenberg transformed the old castle into a Renaissance residence. Later alterations, a fire in 1857 and long periods of neglect shaped the complex. The castle became a National Cultural Monument in 2010, and the National Heritage Institute began its restoration in 2015. Vimperk’s story also includes printing, glassmaking and surviving sections of its town walls.',
     factLabel: 'Did you know?',
     fact: 'The Vimperk branch of the Golden Path brought pack trains from Passau from the turn of the fourteenth century. Salt trade helped sustain the town.',
-    imageAlt: 'Vimperk Castle viewed from the Brewery Terraces',
+    imageAlt: 'Vimperk: historic burgher houses on the town square',
     back: 'Back to Europe Explorer'
   },
   es: {
@@ -82,7 +82,7 @@ const LANGS = {
     story: 'Vimperk creció en una ladera sobre el río Volyňka, junto al Camino Dorado entre Passau y Bohemia. Fundado antes de 1263, su castillo protegía la ruta comercial y Šumava. Las caravanas transportaban sobre todo sal, que daba vida a la ciudad. En 1479 el asentamiento obtuvo el rango de ciudad y recibió murallas. En el siglo XVI los Rožmberk fueron importantes propietarios; Vilém de Rožmberk transformó el antiguo castillo en una residencia renacentista. Las reformas posteriores, un incendio en 1857 y largos periodos de abandono marcaron el conjunto. El castillo fue declarado monumento cultural nacional en 2010 y el Instituto Nacional del Patrimonio inició su restauración en 2015. La historia local también está ligada a la imprenta, el vidrio y los restos de las murallas.',
     factLabel: '¿Sabías que…?',
     fact: 'La rama de Vimperk del Camino Dorado recibió caravanas de Passau desde finales del siglo XIII. El comercio de sal fue una fuente importante de riqueza.',
-    imageAlt: 'El castillo de Vimperk visto desde las terrazas de la antigua cervecería',
+    imageAlt: 'Vimperk: casas burguesas históricas en la plaza del mercado',
     back: 'Volver a Europe Explorer'
   },
   fr: {
@@ -97,7 +97,7 @@ const LANGS = {
     story: 'Vimperk s’est développé sur un versant dominant la Volyňka, sur le Chemin d’Or entre Passau et la Bohême. Fondé avant 1263, son château protégeait cette route commerciale et la Šumava. Les caravanes transportaient surtout du sel, un commerce vital. En 1479, le bourg obtint le statut de ville et fut fortifié. Au XVIe siècle, les Rosenberg devinrent propriétaires ; Guillaume de Rosenberg transforma l’ancien château en résidence Renaissance. Des remaniements, un incendie en 1857 et de longues périodes de négligence ont marqué l’ensemble. Le château fut classé monument culturel national en 2010, puis l’Institut national du patrimoine en entreprit la restauration en 2015. L’histoire locale est aussi marquée par l’imprimerie, la verrerie et les vestiges des remparts.',
     factLabel: 'Le saviez-vous ?',
     fact: 'La branche de Vimperk du Chemin d’Or accueillait des caravanes venues de Passau dès la fin du XIIIe siècle. Le commerce du sel fit la prospérité de la ville.',
-    imageAlt: 'Le château de Vimperk vu depuis les terrasses de la brasserie',
+    imageAlt: 'Vimperk : maisons bourgeoises historiques sur la place du marché',
     back: 'Retour à Europe Explorer'
   },
   it: {
@@ -112,7 +112,7 @@ const LANGS = {
     story: 'Vimperk si sviluppò sul pendio sopra il fiume Volyňka, sul Sentiero d’Oro tra Passau e la Boemia. Fondato prima del 1263, il castello proteggeva la via commerciale e la Šumava. Le carovane trasportavano soprattutto sale, commercio vitale. Nel 1479 il borgo ottenne lo status di città e fortificazioni. Nel XVI secolo i Rosenberg ne furono proprietari; Vilém di Rosenberg trasformò l’antico castello in una residenza rinascimentale. Modifiche successive, un incendio nel 1857 e lunghi periodi di abbandono hanno segnato il complesso. Il castello fu dichiarato monumento culturale nazionale nel 2010 e l’Istituto nazionale per i beni culturali ne avviò il restauro nel 2015. La storia locale comprende anche stampa, vetro e tratti delle antiche mura.',
     factLabel: 'Lo sapevi?',
     fact: 'La diramazione di Vimperk del Sentiero d’Oro accoglieva carovane da Passau dalla fine del XIII secolo. Il commercio del sale sostenne la città.',
-    imageAlt: 'Il castello di Vimperk visto dalle terrazze dell’antico birrificio',
+    imageAlt: 'Vimperk: storiche case borghesi nella piazza del mercato',
     back: 'Torna a Europe Explorer'
   },
   nl: {
@@ -127,7 +127,7 @@ const LANGS = {
     story: 'Vimperk groeide op de helling boven de Volyňka, aan het Gouden Pad tussen Passau en Bohemen. Het kasteel, gesticht vóór 1263, bewaakte de handelsroute en Šumava. Karavanen vervoerden vooral zout; de handel voedde de stad. In 1479 kreeg de marktplaats stadsrechten en stenen muren. In de zestiende eeuw waren de Rožmberks belangrijke eigenaars; Vilém van Rožmberk liet het oude kasteel verbouwen tot een renaissanceverblijf. Latere verbouwingen, een brand in 1857 en lange perioden van achterstallig onderhoud vormden het complex. In 2010 werd het kasteel nationaal cultureel monument; sinds 2015 werkt het Nationaal Erfgoedinstituut aan de restauratie. Ook de drukkerijtraditie, glasproductie en delen van de stadsmuren horen bij het verhaal.',
     factLabel: 'Wist je dat?',
     fact: 'De Vimperkse tak van het Gouden Pad ontving vanaf het einde van de dertiende eeuw karavanen uit Passau. De zouthandel was belangrijk voor de stad.',
-    imageAlt: 'Kasteel Vimperk gezien vanaf de terrassen van de voormalige brouwerij',
+    imageAlt: 'Vimperk: historische burgerhuizen aan het marktplein',
     back: 'Terug naar Europe Explorer'
   }
 }
