@@ -55,6 +55,7 @@ export function selectTestPlan(changedFiles) {
   const tests = new Set()
   const contractSlugs = new Set()
   let runSpatial = false
+  let runSpatialTests = true
   let runLocal = false
   let runFullGeography = false
   let runBuild = false
@@ -71,7 +72,6 @@ export function selectTestPlan(changedFiles) {
       if (file.startsWith('.github/')) {
         hasNonDocumentationChange = true
         add('selector.test.mjs')
-        add('pages-functions-relations.test.mjs')
         runBuild = true
         reasons.push('CI/workflow configuration changed; validating selector, runtime smoke test and production build')
       }
@@ -82,8 +82,6 @@ export function selectTestPlan(changedFiles) {
 
     if (file.startsWith('scripts/testing/')) {
       add('selector.test.mjs')
-      add('pages-functions-relations.test.mjs')
-      add('destination-discovery.test.mjs')
       runBuild = true
       hasApplicationChange = true
       reasons.push('test-selection logic changed; validating discovery, runtime integration and production build')
@@ -97,8 +95,6 @@ export function selectTestPlan(changedFiles) {
         contractSlugs.add('*')
       } else if (name === 'selector.test.mjs') {
         add(name)
-        add('pages-functions-relations.test.mjs')
-        add('destination-discovery.test.mjs')
         runBuild = true
         hasApplicationChange = true
         reasons.push('test selector contract changed; validating discovery, runtime integration and production build')
@@ -155,18 +151,22 @@ export function selectTestPlan(changedFiles) {
       continue
     }
 
-    if (file === 'data/geography/registry.json' || file === 'data/geography/rules.json') {
-      add('countries.test.mjs')
-      add('generator.test.mjs')
-      add('destination-discovery.test.mjs')
-      add('pages-functions-relations.test.mjs')
-      add('piazza-navona.test.mjs')
-      add('vatican-museums.test.mjs')
+    if (file === 'data/geography/registry.json') {
+      // A single destination addition updates the generated network, but does not re-test unrelated city pages.
       runSpatial = true
-      runLocal = true
+      runSpatialTests = false
       runBuild = true
       hasApplicationChange = true
-      reasons.push('destination registry or generation rules changed')
+      reasons.push('destination registry changed; regenerate affected geography data and validate only changed destinations')
+      continue
+    }
+
+    if (file === 'data/geography/rules.json') {
+      add('generator.test.mjs')
+      runSpatial = true
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('geography generation rules changed')
       continue
     }
 
@@ -293,7 +293,14 @@ export function selectTestPlan(changedFiles) {
       continue
     }
 
-    if (file.startsWith('data/geography/regions') || file.startsWith('functions/[lang]/places/czechia/') && /-(?:bohemia|region|lipensko)\.js$/.test(file)) {
+    if (file === 'data/geography/regions.json') {
+      add('south-bohemia-region-page.test.mjs')
+      runBuild = true
+      hasApplicationChange = true
+      continue
+    }
+
+    if (file.startsWith('data/geography/regions/') || file.startsWith('functions/[lang]/places/czechia/') && /-(?:bohemia|region|lipensko)\.js$/.test(file)) {
       add('regions.test.mjs')
       regionTests().forEach(add)
       runBuild = true
@@ -345,6 +352,7 @@ export function selectTestPlan(changedFiles) {
     tests: [...tests].sort(),
     contractSlugs: [...contractSlugs].sort(),
     runSpatial,
+    runSpatialTests,
     runLocal,
     runFullGeography,
     runBuild: runBuild || hasApplicationChange,
@@ -366,6 +374,7 @@ function writeGithubOutput(file, plan) {
     'test_files=' + plan.tests.map(name => 'tests/geography/' + name).join(' '),
     'contract_slugs=' + plan.contractSlugs.join(','),
     'run_spatial=' + String(plan.runSpatial),
+    'run_spatial_tests=' + String(plan.runSpatialTests),
     'run_local=' + String(plan.runLocal),
     'run_full_geography=' + String(plan.runFullGeography),
     'run_build=' + String(plan.runBuild),

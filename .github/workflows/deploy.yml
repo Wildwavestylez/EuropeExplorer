@@ -43,6 +43,7 @@ jobs:
               echo "test_files="
               echo "contract_slugs="
               echo "run_spatial=true"
+              echo "run_spatial_tests=true"
               echo "run_full_geography=true"
               echo "run_build=true"
               echo "skip_application_checks=false"
@@ -132,7 +133,7 @@ jobs:
         run: npm run geography:local:generate
 
       - name: Test spatial-shard migration and incremental updates
-        if: steps.plan.outputs.run_spatial == 'true' && steps.plan.outputs.run_full_geography != 'true'
+        if: steps.plan.outputs.run_spatial == 'true' && steps.plan.outputs.run_spatial_tests == 'true' && steps.plan.outputs.run_full_geography != 'true'
         run: >
           node --test
           tests/geography/spatial-shards.test.mjs

@@ -294,3 +294,24 @@ test('Horšovský Týn route selects its focused test and shared destination con
   assert.equal(plan.runSpatial, false)
   assert.equal(plan.runBuild, true)
 })
+
+
+test('one destination addition regenerates the network without testing unrelated city pages', () => {
+  const plan = selectTestPlan([
+    'data/geography/registry.json',
+    'data/geography/regions.json',
+    'functions/[lang]/places/czechia/blatna.js',
+    'tests/geography/blatna.test.mjs'
+  ])
+  assert.ok(plan.tests.includes('blatna.test.mjs'))
+  assert.ok(plan.tests.includes('south-bohemia-region-page.test.mjs'))
+  assert.equal(plan.tests.includes('piazza-navona.test.mjs'), false)
+  assert.equal(plan.tests.includes('vatican-museums.test.mjs'), false)
+  assert.equal(plan.tests.includes('destination-discovery.test.mjs'), false)
+  assert.equal(plan.tests.includes('pages-functions-relations.test.mjs'), false)
+  assert.equal(plan.runSpatial, true)
+  assert.equal(plan.runSpatialTests, false)
+  assert.equal(plan.runLocal, false)
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runBuild, true)
+})
