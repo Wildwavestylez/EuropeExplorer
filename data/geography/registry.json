@@ -1,5 +1,5 @@
 {
-  "registry_version": 196,
+  "registry_version": 197,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -8206,6 +8206,46 @@
         "Pomuk"
       ],
       "editorial_notes": "Historické poutní město v jižním Plzeňsku, jehož počátky souvisejí s cisterciáckým klášterem založeným roku 1144 v nedalekém Pomuku. Tržní a správní centrum klášterní domény, rozvoj spojený také se stříbrným hornictvím a rýžováním zlata; městská práva nejpozději roku 1413. Rodiště Jana z Pomuku (kolem 1340–1393), svatořečeného roku 1729. Dominantou historického centra je barokní poutní chrám sv. Jana Nepomuckého přestavěný v letech 1734–1737 podle návrhu připisovaného Kiliánu Ignáci Dientzenhoferovi; nad městem se zvedá Zelená Hora se zámkem. Reprezentativní souřadnice odpovídají historickému centru Nepomuku."
+    },
+    {
+      "id": "cz-susice",
+      "name": "Sušice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/susice",
+      "source_file": "functions/[lang]/places/czechia/susice.js",
+      "coordinates": {
+        "lat": 49.23127,
+        "lon": 13.51978
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sušice",
+        "de": "Schüttenhofen",
+        "en": "Sušice",
+        "es": "Sušice",
+        "fr": "Sušice",
+        "it": "Sušice",
+        "nl": "Sušice"
+      },
+      "aliases": [
+        "Schüttenhofen"
+      ],
+      "editorial_notes": "Královské město na zlatonosné Otavě a tradiční brána Šumavy. Historie sahá k privilegím doloženým roku 1273; výraznou dominantou je raně barokní poutní kaple svatých Andělů Strážných na vrchu Stráž (1682–1683). Město proslavila výroba zápalek od roku 1839 a Muzeum Šumavy uchovává příběh sirkařství, šumavského skla i mechanického betlému. Reprezentativní bod je historické centrum u náměstí Svobody."
     }
   ]
 }
