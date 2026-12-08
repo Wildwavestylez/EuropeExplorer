@@ -30,7 +30,7 @@ const LANGS = {
     "story": "Týn nad Vltavou patří k nejstarším sídlům jižních Čech. Osada vznikala už v 11. století na území pražského biskupství, kde stávalo opevněné sídlo správce a později hrad. První písemná zpráva z roku 1229 připomíná dřevěný most přes Vltavu, tehdy jediný na dlouhém úseku mezi Prahou a Českými Budějovicemi. Řeka přinesla městu obchodní význam: od 16. století se zde skladovala a překládala sůl z gmundenské oblasti a zboží putovalo dál na lodích i vorech. Vorařství zůstalo součástí života regionu až do počátku 20. století. Nad řekou stojí kostel sv. Jakuba z druhé poloviny 13. století. Městské muzeum vypráví o vltavínech i loutkářství spojeném s Matějem Kopeckým. V Bedřichových sadech se od roku 1983 otáčí hlediště, které proměňuje letní večery v divadlo pod širým nebem.",
     "factLabel": "Věděli jste?",
     "fact": "Týnské otáčivé hlediště vzniklo v roce 1983 v Bedřichových sadech na místě někdejšího hradu. Diváci se při představení otáčejí za dějem v přírodním prostoru.",
-    "imageAlt": "Kostel svatého Jakuba v Týně nad Vltavou přes hladinu řeky Vltavy",
+    "imageAlt": "Radnice a kostel svatého Jakuba na náměstí v Týně nad Vltavou",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -45,7 +45,7 @@ const LANGS = {
     "story": "Týn nad Vltavou zählt zu den ältesten Siedlungen Südböhmens. Der Ort entstand im 11. Jahrhundert auf Besitz des Prager Bistums; zunächst gab es einen befestigten Verwaltungssitz, später eine Burg. Die erste schriftliche Erwähnung von 1229 berichtet von einer hölzernen Moldaubrücke, damals der einzigen auf dem langen Abschnitt zwischen Prag und České Budějovice. Der Fluss brachte der Stadt eine wichtige Handelsrolle: Seit dem 16. Jahrhundert wurde hier Salz aus dem Raum Gmunden gelagert und umgeschlagen; Waren reisten auf Schiffen und Flößen weiter. Die Flößerei prägte die Region bis zum Beginn des 20. Jahrhunderts. Über dem Fluss steht die St.-Jakobus-Kirche aus der zweiten Hälfte des 13. Jahrhunderts. Das Stadtmuseum erzählt von Moldaviten und der Puppenspieltradition um Matěj Kopecký.",
     "factLabel": "Schon gewusst?",
     "fact": "Die Drehbühne von Týn entstand 1983 in den Bedřich-Gärten auf dem Gelände der ehemaligen Burg. Das Publikum dreht sich während der Aufführung mit dem Spielgeschehen.",
-    "imageAlt": "Die St.-Jakobus-Kirche in Týn nad Vltavou über der Moldau gesehen",
+    "imageAlt": "Rathaus und St.-Jakobus-Kirche am Platz in Týn nad Vltavou",
     "back": "Zurück zu Europe Explorer"
   },
   "en": {
@@ -60,7 +60,7 @@ const LANGS = {
     "story": "Týn nad Vltavou is one of South Bohemia’s oldest settlements. It began in the eleventh century on land belonging to the Diocese of Prague, first as a fortified administrative seat and later with a castle. A written record from 1229 mentions a wooden bridge over the Vltava, then the only crossing on the long stretch between Prague and České Budějovice. The river gave the town a commercial role. From the sixteenth century, salt from the Gmunden area was stored and transferred here, while goods travelled onward by boat and raft. Timber rafting remained important until the early twentieth century. Above the river stands St James’s Church, dating from the second half of the thirteenth century. The town museum explores local moldavites and the puppetry heritage linked to Matěj Kopecký.",
     "factLabel": "Did you know?",
     "fact": "Týn’s revolving theatre opened in 1983 in the Bedřich Gardens, on the site of the former castle. During performances, the audience turns to follow the action through the outdoor setting.",
-    "imageAlt": "St James’s Church in Týn nad Vltavou seen across the Vltava River",
+    "imageAlt": "Town hall and St James’s Church in the square of Týn nad Vltavou",
     "back": "Back to Europe Explorer"
   },
   "es": {
@@ -75,7 +75,7 @@ const LANGS = {
     "story": "Týn nad Vltavou es uno de los asentamientos más antiguos de Bohemia del Sur. Sus orígenes se remontan al siglo XI, cuando el territorio pertenecía al obispado de Praga. Allí se levantó una residencia fortificada y más tarde un castillo. El primer documento escrito, de 1229, menciona un puente de madera sobre el Moldava, entonces el único en el largo tramo entre Praga y České Budějovice. El río dio a la ciudad un importante papel comercial. Desde el siglo XVI se almacenaba y transbordaba aquí sal de la zona de Gmunden, mientras las mercancías seguían su camino en barcos y balsas. El transporte de madera por el río continuó hasta comienzos del siglo XX. Sobre la corriente se alza la iglesia de Santiago, originaria de la segunda mitad del siglo XIII.",
     "factLabel": "¿Sabías que…?",
     "fact": "El teatro giratorio de Týn se inauguró en 1983 en los jardines Bedřich, en el lugar del antiguo castillo. Durante la función, el público gira para seguir la acción en el parque.",
-    "imageAlt": "Iglesia de Santiago en Týn nad Vltavou vista desde la otra orilla del Moldava",
+    "imageAlt": "Ayuntamiento e iglesia de Santiago en la plaza de Týn nad Vltavou",
     "back": "Volver a Europe Explorer"
   },
   "fr": {
@@ -90,7 +90,7 @@ const LANGS = {
     "story": "Týn nad Vltavou compte parmi les plus anciennes localités de Bohême du Sud. Ses origines remontent au XIe siècle, lorsque le territoire appartenait à l’évêché de Prague. Une résidence fortifiée y fut établie, puis un château. La première mention écrite, en 1229, évoque un pont de bois sur la Vltava, alors le seul sur le long tronçon entre Prague et České Budějovice. La rivière donna à la ville un rôle commercial important. Dès le XVIe siècle, le sel venu de la région de Gmunden y était entreposé et transbordé, tandis que les marchandises poursuivaient leur route par bateau ou radeau. Le flottage du bois marqua la région jusqu’au début du XXe siècle. Au-dessus du fleuve se dresse l’église Saint-Jacques, datant de la seconde moitié du XIIIe siècle.",
     "factLabel": "Le saviez-vous ?",
     "fact": "Le théâtre tournant de Týn a été créé en 1983 dans les jardins Bedřich, à l’emplacement de l’ancien château. Le public pivote pour suivre le spectacle dans le parc.",
-    "imageAlt": "L’église Saint-Jacques de Týn nad Vltavou vue depuis l’autre rive de la Vltava",
+    "imageAlt": "Hôtel de ville et église Saint-Jacques sur la place de Týn nad Vltavou",
     "back": "Retour à Europe Explorer"
   },
   "it": {
@@ -105,7 +105,7 @@ const LANGS = {
     "story": "Týn nad Vltavou è uno degli insediamenti più antichi della Boemia meridionale. Le sue origini risalgono all’XI secolo, quando il territorio apparteneva alla diocesi di Praga. Vi fu costruita una sede fortificata e in seguito sorse un castello. La prima testimonianza scritta, del 1229, menziona un ponte di legno sulla Moldava, allora l’unico lungo il tratto tra Praga e České Budějovice. Il fiume diede alla città un ruolo commerciale. Dal XVI secolo vi si depositava e trasferiva il sale proveniente dalla zona di Gmunden, mentre le merci proseguivano in barca e su zattere. Il trasporto fluviale del legname rimase importante fino all’inizio del Novecento. Sopra il fiume si erge la chiesa di San Giacomo, della seconda metà del XIII secolo.",
     "factLabel": "Lo sapevi?",
     "fact": "Il teatro rotante di Týn fu creato nel 1983 nei giardini Bedřich, sul sito dell’antico castello. Durante lo spettacolo il pubblico ruota per seguire l’azione nel parco.",
-    "imageAlt": "La chiesa di San Giacomo a Týn nad Vltavou vista dall’altra riva della Moldava",
+    "imageAlt": "Municipio e chiesa di San Giacomo nella piazza di Týn nad Vltavou",
     "back": "Torna a Europe Explorer"
   },
   "nl": {
@@ -120,7 +120,7 @@ const LANGS = {
     "story": "Týn nad Vltavou behoort tot de oudste nederzettingen van Zuid-Bohemen. De oorsprong gaat terug tot de elfde eeuw, toen het gebied bezit was van het bisdom Praag. Er werd een versterkte bestuurszetel gebouwd en later verrees een kasteel. De eerste schriftelijke vermelding uit 1229 noemt een houten brug over de Moldau, destijds de enige op het lange traject tussen Praag en České Budějovice. De rivier gaf de stad een belangrijke handelsfunctie. Vanaf de zestiende eeuw werd hier zout uit de omgeving van Gmunden opgeslagen en overgeladen; goederen reisden verder per schip en vlot. Het houtvlotten bleef tot het begin van de twintigste eeuw belangrijk. Boven de rivier staat de Sint-Jacobskerk uit de tweede helft van de dertiende eeuw.",
     "factLabel": "Wist je dat?",
     "fact": "Het draaitheater van Týn werd in 1983 aangelegd in de Bedřich-tuinen, op de plek van het voormalige kasteel. Het publiek draait mee om de voorstelling in het park te volgen.",
-    "imageAlt": "De Sint-Jacobskerk in Týn nad Vltavou gezien vanaf de overkant van de Moldau",
+    "imageAlt": "Het stadhuis en de Sint-Jacobskerk aan het plein van Týn nad Vltavou",
     "back": "Terug naar Europe Explorer"
   }
 }
