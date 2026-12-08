@@ -1,5 +1,5 @@
 {
-  "registry_version": 202,
+  "registry_version": 203,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -8411,6 +8411,52 @@
         "Blatna"
       ],
       "editorial_notes": "Jihočeské historické město s vodním zámkem a městskou památkovou zónou. První písemná zmínka 1235; v 15. století sídlo pánů z Rožmitálu. Dne 25. 11. 1465 odtud vyrazilo poselstvo Jaroslava Lva z Rožmitálu na evropskou diplomatickou cestu podporující mírový projekt Jiřího z Poděbrad. Johanka z Rožmitálu se stala českou královnou. Dominantou je vodní zámek s goticko-renesančními prvky a 42ha anglickým parkem s daňky a pávy; v centru kostel Nanebevzetí Panny Marie vysvěcený roku 1515. Mapový bod města leží na náměstí Míru; záběr mapy v zoomu 16 propojuje náměstí, zámek a zámecký park.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-vodnany",
+      "name": "Vodňany",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/vodnany",
+      "source_file": "functions/[lang]/places/czechia/vodnany.js",
+      "coordinates": {
+        "lat": 49.148164,
+        "lon": 14.175874
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vodňany",
+        "de": "Vodňany",
+        "en": "Vodňany",
+        "es": "Vodňany",
+        "fr": "Vodňany",
+        "it": "Vodňany",
+        "nl": "Vodňany"
+      },
+      "aliases": [
+        "Vodňany",
+        "Vodnany",
+        "Wodnian",
+        "Aquileia Bohemorum",
+        "České Benátky",
+        "Venice of Bohemia"
+      ],
+      "editorial_notes": "Historické jihočeské město na řece Blanici, jehož počátky spadají do druhé poloviny 13. století. Král Jan Lucemburský udělil městu privilegia roku 1336; kolem roku 1400 bylo královským městem. Rybníkářství bylo zásadní součástí jeho hospodářství: od druhé poloviny 15. do 16. století město spravovalo až 30 rybníků; muzeum uchovává knihy o násadách, výlovech a prodeji ryb z let 1589–1615. Historické jádro si zachovalo pravidelný půdorys, části hradeb a bašty z 15. století. Dominantou náměstí je kostel Narození Panny Marie; u mlýnského náhonu stojí kamenný most se sochou sv. Jana Nepomuckého, místo známé jako Vodňanské Benátky. Mapový bod leží na náměstí Svobody a mapový výřez v zoomu 16 zahrnuje historické jádro i okolní vodní kanály.",
       "created_from": "city_landing_page"
     }
   ]
