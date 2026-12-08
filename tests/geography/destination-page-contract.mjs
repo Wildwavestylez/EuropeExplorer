@@ -150,7 +150,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/salzburg.js', slug: '/places/austria/salzburg', name: 'Salzburg', lat: '47.7984', lon: '13.0467', mapLat: '47.7984', mapLon: '13.0467' },
   { file: 'austria/schoenbrunn.js', slug: '/places/austria/schoenbrunn', name: 'Schönbrunn Palace', lat: '48.18575', lon: '16.31275', mapLat: '48.18575', mapLon: '16.31275', entityType: 'TouristAttraction' },
   { file: 'czechia/ostrov.js', slug: '/places/czechia/ostrov', name: 'Ostrov', lat: '50.305926', lon: '12.939067', mapLat: '50.3046564', mapLon: '12.9398539', entityType: 'City' },
-  { file: 'czechia/stribro.js', slug: '/places/czechia/stribro', name: 'Stříbro', lat: '49.75295', lon: '13.00392', mapLat: '49.75295', mapLon: '13.00392', entityType: 'City' }
+  { file: 'stribro.js', slug: '/places/czechia/stribro', name: 'Stříbro', lat: '49.75295', lon: '13.00392', mapLat: '49.75295', mapLon: '13.00392', entityType: 'City' }
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
