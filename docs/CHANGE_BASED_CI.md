@@ -14,7 +14,7 @@ The production validation workflow on `main` selects checks from the files chang
 | Region registry or a regional landing page | Region validation and regional-page tests, production build |
 | Shared country-guide renderer/data | Country-guide tests and production build |
 | Documentation only | No application tests or build |
-| Unknown application paths | Full geography suite plus production build (fail-closed) |
+| Unknown application paths | Shared destination/runtime smoke tests plus production build; never all city editorial tests by default |
 
 The selector is implemented in `scripts/testing/select-tests.mjs`. Its rules are tested in `tests/geography/selector.test.mjs`.
 
@@ -29,7 +29,10 @@ The full geography suite remains available through `workflow_dispatch` and runs 
 ## Safety rules
 
 - Changes are committed directly to `main`; no branch or pull-request workflow is used.
-- An unknown application dependency change falls back to the full geography suite rather than silently skipping coverage.
+- An unknown application dependency change runs shared destination/runtime smoke tests and the production build; it must not fan out into every city's editorial tests.
+- A missing city-specific test is not a reason to run the full geography suite. Use the shared destination contract when registered, otherwise shared runtime smoke tests plus the build.
+- The full geography suite is reserved for explicit manual/scheduled audits and changes to genuinely global geography fixtures or logic that cannot be covered by narrower checks.
+- Apply this policy to every destination and every country, not only the city that exposed the original selector bug.
 - Application code changes run the production build.
 - Spatial regeneration is followed by a generated-output diff check so generated files cannot be left uncommitted.
 - Documentation-only commits skip application checks.
