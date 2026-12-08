@@ -282,6 +282,16 @@ Každá nová landing page je samostatná destinace. Musí být správně zapsan
 
 ## NEPŘEKROČITELNÉ PRAVIDLO — PRODUKČNÍ RYCHLOST A AUDITY
 
+### Dokončené město se znovu neotevírá
+
+- V CITY MODE se testuje pouze právě zpracovávané město a nezbytné sdílené části, kterých se jeho změna skutečně dotýká.
+- Jakmile aktuální město projde cíleným technickým testem/buildem a uživatel si stránku prohlédne a schválí její obsah i vizuální podobu, považuje se za hotové a uzavřené.
+- Uzavřené město znovu neprocházej, nepřetestovávej, neupravuj ani znovu neaudituj při práci na dalších městech. Nepřidávej ho do testovacího rozsahu jen proto, že existuje v databázi nebo geografické síti.
+- K uzavřenému městu se vrať pouze tehdy, když uživatel výslovně nahlásí problém, požádá o změnu, nebo když konkrétní pozdější změna prokazatelně zasahuje sdílenou komponentu či data, na kterých dané město závisí. I v takovém případě kontroluj pouze dotčenou část.
+- Nové město se zpracovává jako samostatná jednotka: vytvořit → cíleně otestovat → uživatelsky zkontrolovat → uzavřít → pokračovat dalším městem.
+- Nepoužívej pozdější práci na jiném městě jako důvod k preventivní regresní kontrole již uzavřených měst.
+
+
 - Ruční obsahový audit celé databáze a napříč městy provádí uživatel. Agent jej nikdy nespouští automaticky, nenavrhuje jako povinný mezikrok a nerozšiřuje běžnou práci na nesouvisející města.
 - Pokud uživatel při ručním auditu najde problém, zadá konkrétní opravu. Agent řeší pouze zadaný problém a jeho skutečné technické závislosti.
 - Běžná tvorba nebo úprava jedné landing page nesmí spouštět, vyžadovat ani čekat na plošný obsahový audit, globální geografický audit ani testy nesouvisejících měst.
