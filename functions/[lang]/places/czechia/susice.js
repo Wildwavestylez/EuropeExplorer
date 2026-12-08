@@ -155,7 +155,7 @@ export async function onRequestGet({ params }) {
     { '@type': 'ListItem', position: 3, name: 'Sušice', item: canonical }
   ]
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'City', name: 'Sušice', alternateName: ['Schüttenhofen'], description: t.description, url: canonical, geo: { '@type': 'GeoCoordinates', latitude: 49.23127, longitude: 13.51978 } },
+    { '@context': 'https://schema.org', '@type': 'City', name: 'Sušice', alternateName: ['Schüttenhofen'], description: t.description, url: canonical, image: PHOTO.src, geo: { '@type': 'GeoCoordinates', latitude: 49.23127, longitude: 13.51978 } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: breadcrumbItems }
   ]
   const discoveryHtml = await destinationDiscoveryHtml(lang, 'cz-susice')
@@ -166,7 +166,7 @@ export async function onRequestGet({ params }) {
 <title>${esc(t.title)}</title><meta name="description" content="${esc(t.description)}">
 <link rel="canonical" href="${canonical}"><link rel="alternate" hreflang="x-default" href="${SITE}/en${SLUG}">${alternates}
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${esc(t.title)}"><meta property="og:description" content="${esc(t.description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${PHOTO.src}"><meta property="og:image:alt" content="${esc(t.imageAlt)}"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="960">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="${t.locale}"><meta property="og:title" content="${esc(t.title)}"><meta property="og:description" content="${esc(t.description)}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="${PHOTO.src}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="${esc(t.imageAlt)}"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="960">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${PHOTO.src}"><meta name="twitter:image:alt" content="${esc(t.imageAlt)}">
 <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>
 <style>
