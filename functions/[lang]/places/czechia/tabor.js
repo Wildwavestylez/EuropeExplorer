@@ -6,11 +6,11 @@ const NAME = 'Tábor'
 const CENTER = { lat: '49.4141', lon: '14.6587', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/T%C3%A1bor%2C_%C5%BDi%C5%BEkovo_n%C3%A1m%C4%9Bst%C3%AD_jihoz%C3%A1pad_%282%29.jpg/1280px-T%C3%A1bor%2C_%C5%BDi%C5%BEkovo_n%C3%A1m%C4%9Bst%C3%AD_jihoz%C3%A1pad_%282%29.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Tábor,_Žižkovo_náměstí_jihozápad_(2).jpg',
-  author: 'Palickap',
-  license: 'CC BY 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by/4.0/'
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/T%C3%A1bor%2C_centrum_p%C5%99es_Jord%C3%A1n.jpg/1280px-T%C3%A1bor%2C_centrum_p%C5%99es_Jord%C3%A1n.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Tábor,_centrum_přes_Jordán.jpg',
+  author: 'ŠJů',
+  license: 'CC BY-SA 3.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
 }
 const REGION = {
   cs: 'Jižní Čechy', de: 'Südböhmen', en: 'South Bohemia',
