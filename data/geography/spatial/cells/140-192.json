@@ -116,6 +116,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-kraslice",
+      "name": "Kraslice",
+      "route": "/places/czechia/kraslice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.323722,
+        "lon": 12.517469
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kraslice",
+        "de": "Graslitz",
+        "en": "Kraslice",
+        "es": "Kraslice",
+        "fr": "Kraslice",
+        "it": "Kraslice",
+        "nl": "Kraslice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-sokolov",
       "name": "Sokolov",
       "route": "/places/czechia/sokolov",
