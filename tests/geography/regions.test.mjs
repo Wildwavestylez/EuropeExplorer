@@ -153,3 +153,13 @@ test("Central Moravia destination breadcrumbs include the regional ancestor in H
   }
 });
 
+
+test("West Bohemia includes Sušice as an implemented regional destination", () => {
+  const region = regions.regions.find(entry => entry.id === "cz-west-bohemia");
+  const destination = destinations.destinations.find(entry => entry.id === "cz-susice");
+  const pageSource = readFileSync(new URL("../../functions/[lang]/places/czechia/west-bohemia.js", import.meta.url), "utf8");
+  assert.ok(region.destination_ids.includes("cz-susice"));
+  assert.equal(destination.route, "/places/czechia/susice");
+  assert.equal(destination.publication_status, "source_implemented");
+  assert.equal(pageSource.split("/places/czechia/susice").length - 1, 7);
+});
