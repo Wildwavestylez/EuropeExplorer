@@ -217,6 +217,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-sobeslav",
+      "name": "Soběslav",
+      "route": "/places/czechia/sobeslav",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2599,
+        "lon": 14.7194
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Soběslav",
+        "de": "Sobieslau",
+        "en": "Soběslav",
+        "es": "Soběslav",
+        "fr": "Soběslav",
+        "it": "Soběslav",
+        "nl": "Soběslav"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-tabor",
       "name": "Tábor",
       "route": "/places/czechia/tabor",
