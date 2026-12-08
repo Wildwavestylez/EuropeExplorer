@@ -136,6 +136,7 @@ const loaders = {
   "cz-tisnov": () => import("../../data/geography/relations/cz-tisnov.json", { assert: { type: "json" } }),
   "cz-trebic": () => import("../../data/geography/relations/cz-trebic.json", { assert: { type: "json" } }),
   "cz-trebon": () => import("../../data/geography/relations/cz-trebon.json", { assert: { type: "json" } }),
+  "cz-trhove-sviny": () => import("../../data/geography/relations/cz-trhove-sviny.json", { assert: { type: "json" } }),
   "cz-trinec": () => import("../../data/geography/relations/cz-trinec.json", { assert: { type: "json" } }),
   "cz-trutnov": () => import("../../data/geography/relations/cz-trutnov.json", { assert: { type: "json" } }),
   "cz-turnov": () => import("../../data/geography/relations/cz-turnov.json", { assert: { type: "json" } }),
