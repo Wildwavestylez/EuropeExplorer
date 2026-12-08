@@ -35,6 +35,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-kralovice",
+      "name": "Kralovice",
+      "route": "/places/czechia/kralovice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9795966,
+        "lon": 13.4839299
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kralovice",
+        "de": "Kralowitz",
+        "en": "Kralovice",
+        "es": "Kralovice",
+        "fr": "Kralovice",
+        "it": "Kralovice",
+        "nl": "Kralovice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-plasy",
       "name": "Plasy",
       "route": "/places/czechia/plasy",
