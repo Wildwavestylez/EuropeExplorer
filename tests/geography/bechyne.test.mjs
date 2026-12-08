@@ -64,6 +64,7 @@ test('Bechyně renders its focused seven-locale landing page contract', async ()
   }
 })
 
+// The focused test is intentionally scoped to Bechyně; approved city pages are not re-tested here.
 test('Bechyně rejects unsupported locales', async () => {
   const response = await onRequestGet({ params: { lang: 'pl' } })
   assert.equal(response.status, 404)
