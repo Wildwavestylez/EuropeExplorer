@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-vimperk",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-horazdovice",
+        "name": "Horažďovice",
+        "route": "/places/czechia/horazdovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipensko",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatitz",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-susice",
+        "name": "Schüttenhofen",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-horazdovice",
+        "name": "Horaschdowitz",
+        "route": "/places/czechia/horazdovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-Gebiet",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-horazdovice",
+        "name": "Horažďovice",
+        "route": "/places/czechia/horazdovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno Region",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-horazdovice",
+        "name": "Horažďovice",
+        "route": "/places/czechia/horazdovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Región de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-horazdovice",
+        "name": "Horažďovice",
+        "route": "/places/czechia/horazdovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Région de Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-horazdovice",
+        "name": "Horažďovice",
+        "route": "/places/czechia/horazdovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Regione di Lipno",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-prachatice",
+        "name": "Prachatice",
+        "route": "/places/czechia/prachatice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-strakonice",
+        "name": "Strakonice",
+        "route": "/places/czechia/strakonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-horazdovice",
+        "name": "Horažďovice",
+        "route": "/places/czechia/horazdovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-holasovice",
+        "name": "Holašovice",
+        "route": "/places/czechia/holasovice",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-lipensko",
+        "name": "Lipno-regio",
+        "route": "/places/czechia/lipensko",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-cesky-krumlov",
+        "name": "Český Krumlov",
+        "route": "/places/czechia/cesky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ]
+  }
+}

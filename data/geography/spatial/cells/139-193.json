@@ -459,6 +459,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-vimperk",
+      "name": "Vimperk",
+      "route": "/places/czechia/vimperk",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.05232,
+        "lon": 13.77316
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vimperk",
+        "de": "Winterberg",
+        "en": "Vimperk",
+        "es": "Vimperk",
+        "fr": "Vimperk",
+        "it": "Vimperk",
+        "nl": "Vimperk"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
