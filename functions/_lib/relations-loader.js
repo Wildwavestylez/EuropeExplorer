@@ -38,6 +38,7 @@ const loaders = {
   "cz-hodonin": () => import("../../data/geography/relations/cz-hodonin.json", { assert: { type: "json" } }),
   "cz-holasovice": () => import("../../data/geography/relations/cz-holasovice.json", { assert: { type: "json" } }),
   "cz-holesov": () => import("../../data/geography/relations/cz-holesov.json", { assert: { type: "json" } }),
+  "cz-horsovsky-tyn": () => import("../../data/geography/relations/cz-horsovsky-tyn.json", { assert: { type: "json" } }),
   "cz-hradec-kralove": () => import("../../data/geography/relations/cz-hradec-kralove.json", { assert: { type: "json" } }),
   "cz-hranice": () => import("../../data/geography/relations/cz-hranice.json", { assert: { type: "json" } }),
   "cz-humpolec": () => import("../../data/geography/relations/cz-humpolec.json", { assert: { type: "json" } }),
