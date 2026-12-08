@@ -1,5 +1,5 @@
 {
-  "registry_version": 206,
+  "registry_version": 207,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -8544,6 +8544,48 @@
         "Sobieslau"
       ],
       "editorial_notes": "Rožmberské město na soutoku Lužnice a Černovického potoka. První nepřímá písemná zmínka 1293; privilegium k opevnění podle vzoru královských měst udělil Jindřich III. z Rožmberka roku 1390. Rožmberský hrad založen ve druhé polovině 14. století, dochována věž Hláska, část paláce, hradeb a příkopu; obnovený palác slouží od roku 2010 jako městská knihovna. Podle pozdějšího podání Václava Březana zde byl roku 1394 vězněn Václav IV. Dominantou náměstí je kostel sv. Petra a Pavla s věží vysokou 68 m; poblíž gotický kostel sv. Víta, renesanční Smrčkův dům (1564) a Rožmberský dům spojený s Petrem Vokem a Zuzanou Vojířovou. Reprezentativní mapový bod je náměstí Republiky; hero fotografie zobrazuje kostel sv. Petra a Pavla. Mapový deep link je vystředěn na náměstí Republiky (49.2599, 14.7194), zoom 16.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-veseli-nad-luznici",
+      "name": "Veselí nad Lužnicí",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/veseli-nad-luznici",
+      "source_file": "functions/[lang]/places/czechia/veseli-nad-luznici.js",
+      "coordinates": {
+        "lat": 49.1874,
+        "lon": 14.699
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Veselí nad Lužnicí",
+        "de": "Veselí nad Lužnicí",
+        "en": "Veselí nad Lužnicí",
+        "es": "Veselí nad Lužnicí",
+        "fr": "Veselí nad Lužnicí",
+        "it": "Veselí nad Lužnicí",
+        "nl": "Veselí nad Lužnicí"
+      },
+      "aliases": [
+        "Veselí nad Lužnicí",
+        "Veseli nad Luznici"
+      ],
+      "editorial_notes": "Město na soutoku Lužnice a Nežárky. První písemná zmínka o osadě Wessele pochází z roku 1259; Veselí a Mezimostí byly správně spojeny roku 1943. Významná obchodní křižovatka a od roku 1871 železniční uzel. Historické centrum: renesanční Stará radnice postavená roku 1616 po požáru, Weisův dům se sgrafity (1616–1617, dnes součást Blatského muzea), kostel Povýšení sv. Kříže doložený roku 1259 s gotickým presbytářem a středověkými malbami; historické zvony z let 1493, 1503, 1597 a 1662. Mapový bod je náměstí T. G. Masaryka (49.1874, 14.6990), hero fotografie zobrazuje kostel Povýšení sv. Kříže.",
       "created_from": "new_city_landing_page"
     }
   ]
