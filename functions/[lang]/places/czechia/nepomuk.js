@@ -5,7 +5,7 @@ const SLUG = '/places/czechia/nepomuk'
 const CENTER = { lat: '49.48639', lon: '13.58222', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Nepomuk_446.jpg/1280px-Nepomuk_446.jpg',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Nepomuk_446.jpg/1280px-Nepomuk_446.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Nepomuk_446.jpg',
   author: 'Matěj Baťha',
   license: 'CC BY-SA 3.0',
