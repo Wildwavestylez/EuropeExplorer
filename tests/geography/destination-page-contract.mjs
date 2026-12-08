@@ -20,6 +20,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'italy/rome/st-peters-square.js', slug: '/places/italy/rome/st-peters-square', name: 'St Peter’s Square', lat: '41.9022', lon: '12.4565', entityType: 'TouristAttraction' },
   { file: 'italy/rome/spanish-steps.js', slug: '/places/italy/rome/spanish-steps', name: 'Spanish Steps', lat: '41.9061', lon: '12.4828', entityType: 'TouristAttraction' },
   { file: 'italy/rome/santa-maria-maggiore.js', slug: '/places/italy/rome/santa-maria-maggiore', name: 'Santa Maria Maggiore', lat: '41.897515', lon: '12.499443', entityType: 'TouristAttraction' },
+  { file: 'italy/rome/trastevere.js', slug: '/places/italy/rome/trastevere', name: 'Trastevere', lat: '41.8897', lon: '12.4692', entityType: 'Place' },
   { file: 'italy/rome/sistine-chapel.js', slug: '/places/italy/rome/sistine-chapel', name: 'Sistine Chapel', lat: '41.903056', lon: '12.454444', entityType: 'TouristAttraction' },
   { file: 'italy/tivoli.js', slug: '/places/italy/tivoli', name: 'Tivoli', lat: '41.96309', lon: '12.79972', mapLat: '41.96309', mapLon: '12.79972' },
   { file: 'italy/cerveteri.js', slug: '/places/italy/cerveteri', name: 'Cerveteri', lat: '41.998362', lon: '12.099153', mapLat: '41.998362', mapLon: '12.099153' },
