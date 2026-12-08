@@ -273,6 +273,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-stribro",
+      "name": "Stříbro",
+      "route": "/places/czechia/stribro",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.75295,
+        "lon": 13.00392
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stříbro",
+        "de": "Mies",
+        "en": "Stříbro",
+        "es": "Stříbro",
+        "fr": "Stříbro",
+        "it": "Stříbro",
+        "nl": "Stříbro"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
