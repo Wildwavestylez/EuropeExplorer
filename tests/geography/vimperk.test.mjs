@@ -14,6 +14,7 @@ test('Vimperk renders complete localized SSR pages with verified castle photogra
     assert.ok(html.includes('hreflang="x-default"'), 'x-default alternate for ' + locale)
     assert.ok(html.includes('name="robots" content="index,follow,max-image-preview:large"'), 'indexable robots metadata for ' + locale)
     assert.ok(html.includes('1280px-Vimperk%2C_z%C3%A1mek_z_Pivovarsk%C3%BDch_teras.jpg'), 'Commons castle image for ' + locale)
+    assert.ok(html.includes('og:image:secure_url'), 'secure Open Graph image URL for ' + locale)
     assert.ok(html.includes('Palickap'), 'photographer attribution for ' + locale)
     assert.ok(html.includes('CC BY-SA 4.0'), 'photo license for ' + locale)
     assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'), 'license URL for ' + locale)
