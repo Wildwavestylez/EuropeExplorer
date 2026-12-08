@@ -83,6 +83,7 @@ const loaders = {
   "cz-olomouc": () => import("../../data/geography/relations/cz-olomouc.json", { assert: { type: "json" } }),
   "cz-opava": () => import("../../data/geography/relations/cz-opava.json", { assert: { type: "json" } }),
   "cz-ostrava": () => import("../../data/geography/relations/cz-ostrava.json", { assert: { type: "json" } }),
+  "cz-ostrov": () => import("../../data/geography/relations/cz-ostrov.json", { assert: { type: "json" } }),
   "cz-pardubice": () => import("../../data/geography/relations/cz-pardubice.json", { assert: { type: "json" } }),
   "cz-pelhrimov": () => import("../../data/geography/relations/cz-pelhrimov.json", { assert: { type: "json" } }),
   "cz-pisek": () => import("../../data/geography/relations/cz-pisek.json", { assert: { type: "json" } }),

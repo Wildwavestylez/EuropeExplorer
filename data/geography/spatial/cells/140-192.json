@@ -147,6 +147,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-ostrov",
+      "name": "Ostrov",
+      "route": "/places/czechia/ostrov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.305926,
+        "lon": 12.939067
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ostrov",
+        "de": "Schlackenwerth",
+        "en": "Ostrov",
+        "es": "Ostrov",
+        "fr": "Ostrov",
+        "it": "Ostrov",
+        "nl": "Ostrov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-sokolov",
       "name": "Sokolov",
       "route": "/places/czechia/sokolov",

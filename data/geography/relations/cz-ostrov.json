@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-ostrov",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-chomutov",
+        "name": "Chomutov",
+        "route": "/places/czechia/chomutov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-zatec",
+        "name": "Žatec",
+        "route": "/places/czechia/zatec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kaaden",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Graslitz",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-chomutov",
+        "name": "Komotau",
+        "route": "/places/czechia/chomutov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-zatec",
+        "name": "Saaz",
+        "route": "/places/czechia/zatec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Franzensbad",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-chomutov",
+        "name": "Chomutov",
+        "route": "/places/czechia/chomutov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-zatec",
+        "name": "Žatec",
+        "route": "/places/czechia/zatec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-chomutov",
+        "name": "Chomutov",
+        "route": "/places/czechia/chomutov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-zatec",
+        "name": "Žatec",
+        "route": "/places/czechia/zatec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-chomutov",
+        "name": "Chomutov",
+        "route": "/places/czechia/chomutov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-zatec",
+        "name": "Žatec",
+        "route": "/places/czechia/zatec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-chomutov",
+        "name": "Chomutov",
+        "route": "/places/czechia/chomutov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-zatec",
+        "name": "Žatec",
+        "route": "/places/czechia/zatec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-karlovy-vary",
+        "name": "Karlovy Vary",
+        "route": "/places/czechia/karlovy-vary",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-kadan",
+        "name": "Kadaň",
+        "route": "/places/czechia/kadan",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-sokolov",
+        "name": "Sokolov",
+        "route": "/places/czechia/sokolov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-kraslice",
+        "name": "Kraslice",
+        "route": "/places/czechia/kraslice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-chomutov",
+        "name": "Chomutov",
+        "route": "/places/czechia/chomutov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-marianske-lazne",
+        "name": "Mariánské Lázně",
+        "route": "/places/czechia/marianske-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-zatec",
+        "name": "Žatec",
+        "route": "/places/czechia/zatec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "cz-frantiskovy-lazne",
+        "name": "Františkovy Lázně",
+        "route": "/places/czechia/frantiskovy-lazne",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 47
+      }
+    ]
+  }
+}
