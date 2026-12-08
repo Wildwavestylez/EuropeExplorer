@@ -7,7 +7,7 @@ const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
   src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Nepomuk_446.jpg/1280px-Nepomuk_446.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Nepomuk_446.jpg',
-  author: 'Matěj Baťa',
+  author: 'Matěj Baťha',
   license: 'CC BY-SA 3.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
 }
