@@ -33,7 +33,8 @@ const LANGS = {
       ['Rokycany', 'Gotický chrám, středověké hradby a Muchův obraz na radnici.', '/places/czechia/rokycany'],
       ['Tachov', 'Královské město s dochovanými středověkými hradbami a jízdárnou ve Světcích.', '/places/czechia/tachov'],
       ['Sokolov', 'Zámek, hornická historie a kašna se sokolníkem.', '/places/czechia/sokolov'],
-      ['Kraslice', 'Hudební nástroje, hornická minulost a kostel Božího Těla.', '/places/czechia/kraslice']
+      ['Kraslice', 'Hudební nástroje, hornická minulost a kostel Božího Těla.', '/places/czechia/kraslice'],
+      ['Ostrov', 'Barokní zámek, zámecký park a piaristický klášter.', '/places/czechia/ostrov']
     ]
   },
   de: {
@@ -62,7 +63,8 @@ const LANGS = {
       ['Rokycany', 'Gotische Kirche, mittelalterliche Befestigung und ein Mucha-Gemälde im Rathaus.', '/places/czechia/rokycany'],
       ['Tachau', 'Königsstadt mit mittelalterlicher Stadtmauer und der Reithalle in Světce.', '/places/czechia/tachov'],
       ['Sokolov', 'Schloss, Bergbaugeschichte und der Brunnen mit dem Falkner.', '/places/czechia/sokolov'],
-      ['Kraslice (Graslitz)', 'Instrumentenbau, Bergbaugeschichte und Fronleichnamskirche.', '/places/czechia/kraslice']
+      ['Kraslice (Graslitz)', 'Instrumentenbau, Bergbaugeschichte und Fronleichnamskirche.', '/places/czechia/kraslice'],
+      ['Ostrov (Schlackenwerth)', 'Barockschloss, Schlosspark und Piaristenkloster.', '/places/czechia/ostrov']
     ]
   },
   en: {
@@ -91,7 +93,8 @@ const LANGS = {
       ['Rokycany', 'A Gothic church, medieval fortifications and a Mucha painting in the town hall.', '/places/czechia/rokycany'],
       ['Tachov', 'A royal town with medieval walls and the Světce riding hall.', '/places/czechia/tachov'],
       ['Sokolov', 'A château, mining heritage and the falconer fountain.', '/places/czechia/sokolov'],
-      ['Kraslice', 'Musical instruments, mining heritage and the Church of Corpus Christi.', '/places/czechia/kraslice']
+      ['Kraslice', 'Musical instruments, mining heritage and the Church of Corpus Christi.', '/places/czechia/kraslice'],
+      ['Ostrov', 'Baroque château, historic gardens and Piarist monastery.', '/places/czechia/ostrov']
     ]
   },
   es: {
@@ -120,7 +123,8 @@ const LANGS = {
       ['Rokycany', 'Una iglesia gótica, fortificaciones medievales y un cuadro de Mucha en el ayuntamiento.', '/places/czechia/rokycany'],
       ['Tachov', 'Ciudad real con murallas medievales y la escuela ecuestre de Světce.', '/places/czechia/tachov'],
       ['Sokolov', 'Castillo, patrimonio minero y la fuente del halconero.', '/places/czechia/sokolov'],
-      ['Kraslice', 'Instrumentos musicales, pasado minero e iglesia del Corpus Christi.', '/places/czechia/kraslice']
+      ['Kraslice', 'Instrumentos musicales, pasado minero e iglesia del Corpus Christi.', '/places/czechia/kraslice'],
+      ['Ostrov', 'Castillo barroco, jardines históricos y monasterio escolapio.', '/places/czechia/ostrov']
     ]
   },
   fr: {
@@ -149,7 +153,8 @@ const LANGS = {
       ['Rokycany', 'Église gothique, fortifications médiévales et tableau de Mucha à l’hôtel de ville.', '/places/czechia/rokycany'],
       ['Tachov', 'Cité royale aux remparts médiévaux et au manège de Světce.', '/places/czechia/tachov'],
       ['Sokolov', 'Château, patrimoine minier et fontaine du fauconnier.', '/places/czechia/sokolov'],
-      ['Kraslice', 'Instruments de musique, passé minier et église du Corpus Christi.', '/places/czechia/kraslice']
+      ['Kraslice', 'Instruments de musique, passé minier et église du Corpus Christi.', '/places/czechia/kraslice'],
+      ['Ostrov', 'Château baroque, jardins historiques et monastère des piaristes.', '/places/czechia/ostrov']
     ]
   },
   it: {
@@ -178,7 +183,8 @@ const LANGS = {
       ['Rokycany', 'Chiesa gotica, fortificazioni medievali e un dipinto di Mucha nel municipio.', '/places/czechia/rokycany'],
       ['Tachov', 'Città reale con mura medievali e il maneggio di Světce.', '/places/czechia/tachov'],
       ['Sokolov', 'Castello, storia mineraria e fontana del falconiere.', '/places/czechia/sokolov'],
-      ['Kraslice', 'Strumenti musicali, storia mineraria e chiesa del Corpus Domini.', '/places/czechia/kraslice']
+      ['Kraslice', 'Strumenti musicali, storia mineraria e chiesa del Corpus Domini.', '/places/czechia/kraslice'],
+      ['Ostrov', 'Castello barocco, giardini storici e monastero dei piaristi.', '/places/czechia/ostrov']
     ]
   },
   nl: {
@@ -207,7 +213,8 @@ const LANGS = {
       ['Rokycany', 'Een gotische kerk, middeleeuwse verdedigingswerken en een Mucha-schilderij in het stadhuis.', '/places/czechia/rokycany'],
       ['Tachov', 'Koningsstad met middeleeuwse stadsmuren en de manege van Světce.', '/places/czechia/tachov'],
       ['Sokolov', 'Kasteel, mijnbouwverleden en de valkeniersfontein.', '/places/czechia/sokolov'],
-      ['Kraslice', 'Muziekinstrumenten, mijnbouwverleden en de Corpus-Christikerk.', '/places/czechia/kraslice']
+      ['Kraslice', 'Muziekinstrumenten, mijnbouwverleden en de Corpus-Christikerk.', '/places/czechia/kraslice'],
+      ['Ostrov', 'Barok kasteel, historische tuinen en piaristenklooster.', '/places/czechia/ostrov']
     ]
   }
 }

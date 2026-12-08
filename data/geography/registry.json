@@ -1,5 +1,5 @@
 {
-  "registry_version": 185,
+  "registry_version": 186,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -7831,6 +7831,49 @@
         "Kraslice (Graslitz)"
       ],
       "editorial_notes": "Město v údolí Svatavy na úpatí západních Krušných hor. Reprezentativním bodem je městské centrum; historické motivy zahrnují strážní hrad Neuhaus doložený roku 1272, povýšení na město roku 1370, svobodné horní město od roku 1541 a dlouhou tradici výroby hudebních nástrojů. Dominantou města je novorománský kostel Božího Těla z let 1892–1896.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-ostrov",
+      "name": "Ostrov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/ostrov",
+      "source_file": "functions/[lang]/places/czechia/ostrov.js",
+      "coordinates": {
+        "lat": 50.305926,
+        "lon": 12.939067
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ostrov",
+        "de": "Schlackenwerth",
+        "en": "Ostrov",
+        "es": "Ostrov",
+        "fr": "Ostrov",
+        "it": "Ostrov",
+        "nl": "Ostrov"
+      },
+      "aliases": [
+        "Ostrov nad Ohří",
+        "Schlackenwerth",
+        "Zlaukowerde"
+      ],
+      "editorial_notes": "Město na úpatí Krušných hor. Historie od 13. století, románsko-raně gotický kostel sv. Jakuba, šlikovské období, sasko-lauenburská barokní rezidence s parkem a piaristickým klášterem; po roce 1945 výrazná nová výstavba spojená s těžbou uranu v Jáchymově.",
       "created_from": "new_city_landing_page"
     }
   ]
