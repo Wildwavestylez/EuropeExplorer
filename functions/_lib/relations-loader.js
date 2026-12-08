@@ -79,6 +79,7 @@ const loaders = {
   "cz-marianske-lazne": () => import("../../data/geography/relations/cz-marianske-lazne.json", { assert: { type: "json" } }),
   "cz-melnik": () => import("../../data/geography/relations/cz-melnik.json", { assert: { type: "json" } }),
   "cz-mikulov": () => import("../../data/geography/relations/cz-mikulov.json", { assert: { type: "json" } }),
+  "cz-milevsko": () => import("../../data/geography/relations/cz-milevsko.json", { assert: { type: "json" } }),
   "cz-mlada-boleslav": () => import("../../data/geography/relations/cz-mlada-boleslav.json", { assert: { type: "json" } }),
   "cz-moravian-karst": () => import("../../data/geography/relations/cz-moravian-karst.json", { assert: { type: "json" } }),
   "cz-most": () => import("../../data/geography/relations/cz-most.json", { assert: { type: "json" } }),
