@@ -6,6 +6,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  * contract. Legacy pages remain publishable while they are migrated.
  */
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'czechia/veseli-nad-luznici.js', slug: '/places/czechia/veseli-nad-luznici', name: 'Veselí nad Lužnicí', lat: '49.1874', lon: '14.6990' },
   { file: 'austria/belvedere.js', slug: '/places/austria/belvedere', name: 'Belvedere', lat: '48.1915', lon: '16.3808', mapLat: '48.1915', mapLon: '16.3808', entityType: 'TouristAttraction' },
   { file: 'austria/stephansdom.js', slug: '/places/austria/stephansdom', name: 'St. Stephen’s Cathedral', lat: '48.208333', lon: '16.372778', mapLat: '48.2084', mapLon: '16.3730', entityType: 'TouristAttraction' },
   { file: 'austria/hofburg.js', slug: '/places/austria/hofburg', name: 'Hofburg', lat: '48.2066', lon: '16.3665', entityType: 'TouristAttraction' },
