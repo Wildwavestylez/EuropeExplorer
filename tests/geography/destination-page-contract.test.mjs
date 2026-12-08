@@ -255,3 +255,22 @@ test('Anzio localized stories and Paradiso sul Mare photo attribution satisfy th
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
   }
 })
+
+
+if (shouldRunCitySpecific('stribro')) {
+  test('Stříbro localized stories and Renaissance bridge photo attribution satisfy the destination contract', async () => {
+    const route = await import(new URL('../../functions/[lang]/places/czechia/stribro.js', import.meta.url))
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+      const response = await route.onRequestGet({ params: { lang: locale } })
+      assert.equal(response.status, 200, 'Stříbro page returns HTTP 200 for ' + locale)
+      const html = await response.text()
+      assert.ok(html.includes('St%C5%99%C3%ADbro_%281%29.jpg'), 'Renaissance bridge photo is present for ' + locale)
+      assert.ok(html.includes('Vlach Pavel'), 'photo author attribution is present for ' + locale)
+      assert.ok(html.includes('CC BY-SA 4.0'), 'photo license is present for ' + locale)
+      assert.ok(html.includes('country=CZ'), 'map deep link targets Czechia for ' + locale)
+      assert.ok(html.includes('lat=49.75295') && html.includes('lon=13.00392') && html.includes('zoom=16'), 'map deep link is centred on Stříbro for ' + locale)
+      const story = extractStory(html, 'Stříbro', locale)
+      assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+    }
+  })
+}
