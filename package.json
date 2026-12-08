@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "geography:generate": "node scripts/geography/generate-relations.mjs",
     "geography:generate:spatial": "node scripts/geography/generate-relations.mjs --spatial",
-    "test:geography": "node --test tests/geography/*.test.mjs",
+    "test:geography": "npm run geography:photos:check && node --test tests/geography/*.test.mjs",
     "test:city": "node scripts/geography/test-city.mjs",
     "test:changed-cities": "node scripts/geography/test-city.mjs --changed",
     "geography:spatial:build": "node scripts/geography/build-spatial-shards.mjs",
