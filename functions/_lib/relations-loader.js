@@ -138,6 +138,7 @@ const loaders = {
   "cz-trinec": () => import("../../data/geography/relations/cz-trinec.json", { assert: { type: "json" } }),
   "cz-trutnov": () => import("../../data/geography/relations/cz-trutnov.json", { assert: { type: "json" } }),
   "cz-turnov": () => import("../../data/geography/relations/cz-turnov.json", { assert: { type: "json" } }),
+  "cz-tyn-nad-vltavou": () => import("../../data/geography/relations/cz-tyn-nad-vltavou.json", { assert: { type: "json" } }),
   "cz-uherske-hradiste": () => import("../../data/geography/relations/cz-uherske-hradiste.json", { assert: { type: "json" } }),
   "cz-uhersky-brod": () => import("../../data/geography/relations/cz-uhersky-brod.json", { assert: { type: "json" } }),
   "cz-unicov": () => import("../../data/geography/relations/cz-unicov.json", { assert: { type: "json" } }),
