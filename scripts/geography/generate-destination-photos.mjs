@@ -41,7 +41,7 @@ function isReusablePhoto(photo){
   const imageHost=["commons.wikimedia.org","upload.wikimedia.org","thumb.wikimedia.org"].includes(src.hostname);
   const commonsFile=file.hostname==="commons.wikimedia.org";
   const licenseHost=["creativecommons.org","commons.wikimedia.org"].includes(license.hostname);
-  const knownLicense=/^(CC BY(?:-SA)?(?: \d+(?:\.\d+)?(?: [A-Z]+)?)?|CC0(?: \d+(?:\.\d+)?)?|Public domain(?: dedication)?|GFDL(?: .*)?)$/i.test(photo.license);
+  const knownLicense=/^(CC BY(?:-SA)?(?: \d+(?:\.\d+)?(?: .*?)?)?|CC0(?: \d+(?:\.\d+)?(?: .*?)?)?|Public domain(?: dedication)?|GFDL(?: .*)?)$/i.test(photo.license);
   return src.protocol==="https:"&&file.protocol==="https:"&&license.protocol==="https:"&&imageHost&&commonsFile&&licenseHost&&knownLicense;
  }catch{return false;}
 }
