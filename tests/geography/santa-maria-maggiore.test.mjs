@@ -41,7 +41,8 @@ test("Santa Maria Maggiore joins Rome’s local landmark nearest-eight graph",as
   assert.ok(items.every(item=>item.id!=="it-santa-maria-maggiore"),lang+" excludes itself");
   assert.equal(new Set(items.map(item=>item.id)).size,items.length,lang+" has no duplicates");
   assert.deepEqual(items.map(item=>item.distance_km),[...items.map(item=>item.distance_km)].sort((a,b)=>a-b),lang+" is ordered nearest first");
-  assert.ok(items.some(item=>item.id==="it-colosseum"),lang+" includes the nearby Colosseum");
+  assert.deepEqual(items.map(item=>item.id),["it-colosseum","it-trevi-fountain","it-roman-forum","it-spanish-steps","it-pantheon","it-piazza-navona","it-castel-sant-angelo","it-st-peters-basilica"],lang+" exact nearest-eight ordering");
+  assert.deepEqual(items.map(item=>item.distance_km),[1.01,1.39,1.42,1.68,1.87,2.19,2.81,3.56],lang+" rounded Haversine distances");
  }
 });
 
