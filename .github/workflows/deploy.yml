@@ -162,12 +162,16 @@ jobs:
         if: steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
         run: npm run build
 
+      - name: Verify generated destination photo index
+        if: steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        run: npm run geography:photos:check
+
       - name: Commit generated geography shards
         if: ((steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_local == 'true' || steps.plan.outputs.run_full_geography == 'true') && github.event_name != 'pull_request') || (github.event_name == 'push' && github.ref != 'refs/heads/main')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/geography/relations/ data/geography/spatial/ data/geography/local-relations/ functions/_lib/relations-loader.js functions/_lib/local-relations-loader.js
+          git add data/geography/relations/ data/geography/spatial/ data/geography/local-relations/ data/geography/destination-photos.json functions/_lib/relations-loader.js functions/_lib/local-relations-loader.js
           if git diff --cached --quiet; then
             echo "Generated geography shards already match the committed files."
           else
