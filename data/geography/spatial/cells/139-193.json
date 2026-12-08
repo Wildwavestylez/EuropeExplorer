@@ -521,6 +521,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-zelezna-ruda",
+      "name": "Železná Ruda",
+      "route": "/places/czechia/zelezna-ruda",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1375,
+        "lon": 13.2337
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Železná Ruda",
+        "de": "Markt Eisenstein",
+        "en": "Železná Ruda",
+        "es": "Železná Ruda",
+        "fr": "Železná Ruda",
+        "it": "Železná Ruda",
+        "nl": "Železná Ruda"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

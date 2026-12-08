@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-zelezna-ruda",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-horazdovice",
+        "name": "Horažďovice",
+        "route": "/places/czechia/horazdovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-nepomuk",
+        "name": "Nepomuk",
+        "route": "/places/czechia/nepomuk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-susice",
+        "name": "Schüttenhofen",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Bergreichenstein",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klattau",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-horazdovice",
+        "name": "Horaschdowitz",
+        "route": "/places/czechia/horazdovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-domazlice",
+        "name": "Taus",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Winterberg",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-nepomuk",
+        "name": "Nepomuk",
+        "route": "/places/czechia/nepomuk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Bischofteinitz",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-horazdovice",
+        "name": "Horažďovice",
+        "route": "/places/czechia/horazdovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-nepomuk",
+        "name": "Nepomuk",
+        "route": "/places/czechia/nepomuk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-horazdovice",
+        "name": "Horažďovice",
+        "route": "/places/czechia/horazdovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-nepomuk",
+        "name": "Nepomuk",
+        "route": "/places/czechia/nepomuk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-horazdovice",
+        "name": "Horažďovice",
+        "route": "/places/czechia/horazdovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-nepomuk",
+        "name": "Nepomuk",
+        "route": "/places/czechia/nepomuk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-horazdovice",
+        "name": "Horažďovice",
+        "route": "/places/czechia/horazdovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-nepomuk",
+        "name": "Nepomuk",
+        "route": "/places/czechia/nepomuk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-susice",
+        "name": "Sušice",
+        "route": "/places/czechia/susice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-kasperske-hory",
+        "name": "Kašperské Hory",
+        "route": "/places/czechia/kasperske-hory",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-klatovy",
+        "name": "Klatovy",
+        "route": "/places/czechia/klatovy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-horazdovice",
+        "name": "Horažďovice",
+        "route": "/places/czechia/horazdovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-domazlice",
+        "name": "Domažlice",
+        "route": "/places/czechia/domazlice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-vimperk",
+        "name": "Vimperk",
+        "route": "/places/czechia/vimperk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 40
+      },
+      {
+        "id": "cz-nepomuk",
+        "name": "Nepomuk",
+        "route": "/places/czechia/nepomuk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 46
+      },
+      {
+        "id": "cz-horsovsky-tyn",
+        "name": "Horšovský Týn",
+        "route": "/places/czechia/horsovsky-tyn",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 48
+      }
+    ]
+  }
+}
