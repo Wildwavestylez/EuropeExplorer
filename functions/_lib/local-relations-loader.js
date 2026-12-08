@@ -7,6 +7,7 @@ const loaders = {
   "it-piazza-navona": () => import("../../data/geography/local-relations/it-piazza-navona.json", { assert: { type: "json" } }),
   "it-roman-forum": () => import("../../data/geography/local-relations/it-roman-forum.json", { assert: { type: "json" } }),
   "it-sistine-chapel": () => import("../../data/geography/local-relations/it-sistine-chapel.json", { assert: { type: "json" } }),
+  "it-spanish-steps": () => import("../../data/geography/local-relations/it-spanish-steps.json", { assert: { type: "json" } }),
   "it-st-peters-basilica": () => import("../../data/geography/local-relations/it-st-peters-basilica.json", { assert: { type: "json" } }),
   "it-st-peters-square": () => import("../../data/geography/local-relations/it-st-peters-square.json", { assert: { type: "json" } }),
   "it-trevi-fountain": () => import("../../data/geography/local-relations/it-trevi-fountain.json", { assert: { type: "json" } }),
