@@ -1,5 +1,5 @@
 {
-  "registry_version": 180,
+  "registry_version": 181,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -7843,6 +7843,55 @@
         "Spanische Treppe"
       ],
       "editorial_notes": "Barokní schodiště spojující Piazza di Spagna s kostelem Trinità dei Monti na pahorku Pincio. V letech 1723–1726 je podle návrhu Francesca De Sanctise vybudovali jako monumentální městské propojení; myšlenka schodiště je doložena již roku 1559 a realizaci zdržel spor mezi papežským státem a Francií. Projekt podpořil odkaz Étienna Gueffiera z roku 1660 a soutěž vypsaná roku 1717. Schodiště bylo dokončeno za Benedikta XIII. a slavnostně otevřeno během jubilea 1725. Samostatná sedmijazyčná landing page v římské lokální skupině landmarks.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "it-santa-maria-maggiore",
+      "name": "Santa Maria Maggiore",
+      "country_code": "VA",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/santa-maria-maggiore",
+      "source_file": "functions/[lang]/places/italy/rome/santa-maria-maggiore.js",
+      "coordinates": {
+        "lat": 41.897515,
+        "lon": 12.499443
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Santa Maria Maggiore",
+        "de": "Santa Maria Maggiore",
+        "en": "Santa Maria Maggiore",
+        "es": "Basílica de Santa María la Mayor",
+        "fr": "Basilique Sainte-Marie-Majeure",
+        "it": "Basilica di Santa Maria Maggiore",
+        "nl": "Basiliek van Santa Maria Maggiore"
+      },
+      "aliases": [
+        "Basilica Papale di Santa Maria Maggiore",
+        "Basilica of Saint Mary Major",
+        "St Mary Major",
+        "Basilica Liberiana",
+        "Santa María la Mayor",
+        "Sainte-Marie-Majeure"
+      ],
+      "editorial_notes": "Papežská bazilika na Eskvilinu, jejíž dnešní raně křesťanská stavba vznikla za Sixta III. v 5. století po koncilu v Efezu (431). Zachovala mozaiky 5. století v hlavní lodi a na vítězném oblouku; apsidální mozaiku vytvořil Jacopo Torriti na konci 13. století. Barokní průčelí navrhl Ferdinando Fuga. Souřadnice 41.897515, 12.499443 odpovídají poloze baziliky podle oficiálního turistického portálu Říma. Jde o extraterritoriální majetek Svatého stolce v Římě; country_code VA zachovává právní a geografické rozlišení. Sedmijazyčná landing page je členem lokální římské skupiny landmarks.",
       "created_from": "landmark_landing_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
