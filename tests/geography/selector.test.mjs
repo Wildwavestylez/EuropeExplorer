@@ -76,11 +76,23 @@ test('documentation-only changes skip application checks', () => {
   assert.equal(plan.runBuild, false)
 })
 
-test('unknown application dependencies fail closed to the complete suite', () => {
+test('unknown application dependencies use shared smoke tests instead of the full city suite', () => {
   const plan = selectTestPlan(['src/components/NewMapWidget.jsx'])
-  assert.equal(plan.runFullGeography, true)
+  assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
-  assert.ok(plan.tests.length > 30)
+  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
+  assert.equal(plan.tests.length < 10, true)
+})
+
+test('Železná Ruda route does not trigger unrelated city audits when it has no dedicated test yet', () => {
+  const plan = selectTestPlan(['functions/[lang]/places/czechia/zelezna-ruda.js'])
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runBuild, true)
+  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
+  assert.equal(plan.tests.includes('nepomuk.test.mjs'), false)
+  assert.equal(plan.tests.length < 10, true)
 })
 
 test('workflow changes validate the selector, runtime smoke test and build without legacy editorial failures', () => {
