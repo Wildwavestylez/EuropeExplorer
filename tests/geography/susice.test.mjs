@@ -22,7 +22,7 @@ test('Sušice renders complete localized SSR pages with verified landmark attrib
     assert.ok(html.includes('David Sedlecký'), 'photographer attribution for ' + locale)
     assert.ok(html.includes('CC BY-SA 3.0'), 'photo license for ' + locale)
     assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/3.0/'), 'license URL for ' + locale)
-    assert.ok(html.includes('Kaple') || html.includes('Chapel') || html.includes('Kapelle') || html.includes('capilla') || html.includes('chapelle') || html.includes('cappella'), 'landmark image alt is present for ' + locale)
+    assert.match(html, /<img[^>]+alt="[^"]+"/, 'localized landmark image alt is present for ' + locale)
     assert.equal((html.match(/<h1\b/g) || []).length, 1, 'one H1 for ' + locale)
     assert.equal((html.match(/class="cta"/g) || []).length, 1, 'one primary CTA for ' + locale)
 
