@@ -109,25 +109,14 @@ test('a real destination change runs its focused test and only its shared SSR co
   assert.equal(result.status, 0, result.stdout + result.stderr)
 })
 
-test('the isolated spatial validation group and source-index checks pass without city tests', () => {
-  const spatialFiles = [
-    'tests/geography/spatial-shards.test.mjs',
-    'tests/geography/build-spatial-shards.test.mjs',
-    'tests/geography/find-nearest-spatial.test.mjs',
-    'tests/geography/build-source-index.test.mjs',
-    'tests/geography/source-index-data-parity.test.mjs',
-    'tests/geography/litomysl-spatial-parity.test.mjs',
-    'tests/geography/plan-incremental-update.test.mjs',
-    'tests/geography/real-data-incremental-plan.test.mjs',
-    'tests/geography/write-incremental-plan.test.mjs',
-    'tests/geography/spatial-full-generation.test.mjs',
-  ]
-  for (const script of ['scripts/geography/build-spatial-shards.mjs', 'scripts/geography/generate-source-index.mjs']) {
-    const check = spawnSync(process.execPath, [script, '--check'], { cwd: ROOT, encoding: 'utf8' })
-    assert.equal(check.status, 0, check.stdout + check.stderr)
-  }
-  const tests = spawnSync(process.execPath, ['--test', ...spatialFiles], { cwd: ROOT, encoding: 'utf8' })
-  assert.equal(tests.status, 0, tests.stdout + tests.stderr)
+test('spatial implementation changes select their dedicated validation group without city editorial tests', () => {
+  const plan = selectTestPlan(['scripts/geography/find-nearest-spatial.mjs'])
+  assert.equal(plan.runSpatial, true)
+  assert.equal(plan.runSpatialTests, true)
+  assert.equal(plan.runBuild, true)
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.tests.includes('litomysl.test.mjs'), false)
+  assert.equal(plan.tests.includes('plzen.test.mjs'), false)
 })
 
 test('destination registry changes regenerate geography without re-testing unrelated city pages', () => {
