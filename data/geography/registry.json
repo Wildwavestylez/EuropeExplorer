@@ -1,5 +1,5 @@
 {
-  "registry_version": 178,
+  "registry_version": 179,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-07",
   "supported_languages": [
@@ -7648,6 +7648,55 @@
         "Sint-Pietersbasiliek"
       ],
       "editorial_notes": "Papežská bazilika ve Vatikánu, jejíž tradice je spojena s hrobem apoštola Petra. Současná stavba vznikala od roku 1506 za účasti Bramanteho, Michelangela, Carla Maderna a Gian Lorenza Berniniho; významnými díly jsou Michelangelova Pieta a Berniniho baldachýn. Sedmijazyčná landing page odkazuje na oficiální návštěvní informace a rezervace. Souřadnice odpovídají průčelí baziliky; samostatná lokální landmark skupina Říma.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "it-st-peters-square",
+      "name": "Svatopetrské náměstí",
+      "country_code": "VA",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/st-peters-square",
+      "source_file": "functions/[lang]/places/italy/rome/st-peters-square.js",
+      "coordinates": {
+        "lat": 41.9022,
+        "lon": 12.4565
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Svatopetrské náměstí",
+        "de": "Petersplatz",
+        "en": "St Peter’s Square",
+        "es": "Plaza de San Pedro",
+        "fr": "Place Saint-Pierre",
+        "it": "Piazza San Pietro",
+        "nl": "Sint-Pietersplein"
+      },
+      "aliases": [
+        "Piazza San Pietro",
+        "Saint Peter's Square",
+        "Petersplatz",
+        "Plaza de San Pedro",
+        "Place Saint-Pierre",
+        "Sint-Pietersplein"
+      ],
+      "editorial_notes": "Barokní náměstí před bazilikou svatého Petra, navržené Gianem Lorenzem Berninim za pontifikátu Alexandra VII. Hlavní kolonády vznikaly v letech 1656–1667; tvoří je 284 sloupů a 88 pilířů, balustrádu zdobí 140 soch světců. Uprostřed stojí starověký egyptský obelisk přemístěný na dnešní místo roku 1586. Samostatná sedmijazyčná landing page se zaměřuje na architekturu a návštěvnický kontext veřejného náměstí.",
       "created_from": "landmark_landing_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
