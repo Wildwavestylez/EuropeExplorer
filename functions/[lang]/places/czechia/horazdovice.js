@@ -5,11 +5,11 @@ const SLUG = '/places/czechia/horazdovice'
 const CENTER = { lat: '49.32124', lon: '13.70044', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Hora%C5%BE%C4%8Fovice_-_okres_Klatovy_%28110%29.jpg/1280px-Hora%C5%BE%C4%8Fovice_-_okres_Klatovy_%28110%29.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Hora%C5%BE%C4%8Fovice_-_okres_Klatovy_(110).jpg',
-  author: 'Richenza',
-  license: 'CC BY-SA 3.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Hora%C5%BE%C4%8Fovice%2C_2024_%2815%29.jpg/1280px-Hora%C5%BE%C4%8Fovice%2C_2024_%2815%29.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Hora%C5%BE%C4%8Fovice,_2024_(15).jpg',
+  author: 'Draceane',
+  license: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
 const REGION = { cs:'Západní Čechy', de:'Westböhmen', en:'West Bohemia', es:'Bohemia Occidental', fr:'Bohême occidentale', it:'Boemia occidentale', nl:'West-Bohemen' }
 const COUNTRY = { cs:'Česko', de:'Tschechien', en:'Czechia', es:'Chequia', fr:'Tchéquie', it:'Cechia', nl:'Tsjechië' }
@@ -27,7 +27,7 @@ const LANGS = {
     "story": "Horažďovice leží na staré obchodní cestě pod hradem Prácheň, jehož opevněné hradiště vzniklo už v 10. století. Osada na břehu Otavy získala roku 1292 městská práva od krále Václava II. a stala se významným sídlem Prácheňska. Roku 1478 převzal město Půta Švihovský z Rýzmberka, který se podílel na rozvoji zdejšího panství. Třicetiletá válka přinesla požáry a drancování; v 17. století pak Šternberkové obnovili poničený zámek. Dnes v něm sídlí městské muzeum s expozicemi o regionálních dějinách, řemeslech, minerálech a zlatu. Neobvyklou kapitolu vypráví Otava: v 19. století zde Rummerskirchové založili umělý chov perlorodek, který připomíná někdejší pověst řeky jako místa říčních perel. Historické centrum doplňuje gotický kostel sv. Petra a Pavla, zbytky hradeb a Červená brána.",
     "factLabel": "Věděli jste?",
     "fact": "Podle městské historie se umělého chovu perlorodek na Otavě účastnil i císař František I.",
-    "imageAlt": "Zámek Horažďovice na Mírovém náměstí",
+    "imageAlt": "Kostel sv. Petra a Pavla na Mírovém náměstí v Horažďovicích",
     "photoCreditLabel": "Foto:",
     "back": "Zpět na Europe Explorer"
   },
@@ -43,7 +43,7 @@ const LANGS = {
     "story": "Horažďovice entstand an einer Straße unterhalb der Burg Prácheň, deren Siedlung im 10. Jahrhundert belegt ist. Der Ort an der Otava erhielt 1292 von König Wenzel II. Stadtrechte und wurde zu einem wichtigen Zentrum in Prácheňsko. 1478 wurde Půta Švihovský von Rýzmberk Besitzer der Stadt. Der Dreißigjährige Krieg brachte Zerstörung; im 17. Jahrhundert erneuerten die Sternbergs das Schloss. Heute beherbergt es das Stadtmuseum mit Ausstellungen zu Geschichte, Handwerk, Mineralien und Gold. Eine besondere Geschichte erzählt die Otava: Im 19. Jahrhundert gründete die Familie Rummerskirch hier eine Zucht von Flussperlmuscheln. Sie erinnert an den einstigen Ruf des Flusses für seine Perlen. Zum historischen Zentrum gehören die gotische Peter-und-Paul-Kirche, Reste der Stadtmauer und das Rote Tor.",
     "factLabel": "Schon gewusst?",
     "fact": "Laut Stadtgeschichte beteiligte sich sogar Kaiser Franz I. an der künstlichen Flussperlmuschelzucht an der Otava.",
-    "imageAlt": "Schloss Horažďovice am Mírové-Platz",
+    "imageAlt": "Die Kirche St. Peter und Paul am Mírové-Platz in Horažďovice",
     "photoCreditLabel": "Foto:",
     "back": "Zurück zu Europe Explorer"
   },
@@ -59,7 +59,7 @@ const LANGS = {
     "story": "Horažďovice grew along a trade route beneath Prácheň Castle, whose settlement dates to the tenth century. The riverside town received privileges from King Wenceslas II in 1292 and became an important town in the historic region of Prácheňsko. In 1478, Půta Švihovský of Rýzmberk became its owner. The Thirty Years’ War brought fires and looting; in the seventeenth century, the Sternbergs rebuilt the château. Today it houses the town museum, with exhibitions on history, crafts, minerals and gold. The Otava adds an unusual chapter: in the nineteenth century, the Rummerskirch family established a freshwater pearl mussel farm here, recalling the river’s former reputation for pearls. The centre also features the Gothic Church of Saints Peter and Paul, remnants of the town walls and the Red Gate.",
     "factLabel": "Did you know?",
     "fact": "According to the town’s history, Emperor Francis I even took part in the artificial pearl mussel farm on the Otava.",
-    "imageAlt": "Horažďovice Château on Mírové Square",
+    "imageAlt": "The Church of Saints Peter and Paul on Mírové Square in Horažďovice",
     "photoCreditLabel": "Photo:",
     "back": "Back to Europe Explorer"
   },
@@ -75,7 +75,7 @@ const LANGS = {
     "story": "Horažďovice creció junto a una ruta comercial, bajo el castillo de Prácheň, cuyo asentamiento fortificado se remonta al siglo X. La población junto al Otava recibió derechos de ciudad del rey Wenceslao II en 1292 y se convirtió en centro de la región de Prácheň. En 1478, Půta Švihovský de Rýzmberk pasó a ser su señor. La guerra de los Treinta Años trajo incendios y saqueos; en el siglo XVII, los Šternberk reconstruyeron el castillo. Hoy alberga el museo municipal, con exposiciones sobre historia regional, artesanía, minerales y oro. En el siglo XIX, la familia Rummerskirch creó junto al Otava un criadero de náyades perlíferas, recuerdo de la antigua fama del río por sus perlas. El centro conserva la iglesia gótica de San Pedro y San Pablo, restos de las murallas y la Puerta Roja.",
     "factLabel": "¿Sabías que…?",
     "fact": "Según la historia municipal, el emperador Francisco I también participó en la cría artificial de náyades perlíferas en el Otava.",
-    "imageAlt": "Castillo de Horažďovice en la plaza Mírové",
+    "imageAlt": "La iglesia de San Pedro y San Pablo en la plaza Mírové de Horažďovice",
     "photoCreditLabel": "Foto:",
     "back": "Volver a Europe Explorer"
   },
@@ -91,7 +91,7 @@ const LANGS = {
     "story": "Horažďovice s’est développée sur une route commerciale, au pied du château de Prácheň, dont l’habitat fortifié remonte au Xe siècle. Le bourg sur l’Otava reçut ses privilèges du roi Venceslas II en 1292 et devint un centre de la région de Prácheň. En 1478, Půta Švihovský de Rýzmberk en devint propriétaire. La guerre de Trente Ans apporta incendies et pillages ; au XVIIe siècle, les Šternberk restaurèrent le château. Il accueille aujourd’hui le musée municipal, consacré à l’histoire régionale, aux métiers, aux minéraux et à l’or. Au XIXe siècle, la famille Rummerskirch créa sur l’Otava un élevage de moules perlières, rappelant la réputation de la rivière pour ses perles. Le centre conserve l’église gothique Saints-Pierre-et-Paul, des vestiges des remparts et la Porte Rouge.",
     "factLabel": "Le saviez-vous ?",
     "fact": "Selon l’histoire municipale, l’empereur François Ier participa lui aussi à l’élevage artificiel de moules perlières sur l’Otava.",
-    "imageAlt": "Le château de Horažďovice sur la place Mírové",
+    "imageAlt": "L’église Saints-Pierre-et-Paul sur la place Mírové à Horažďovice",
     "photoCreditLabel": "Photo :",
     "back": "Retour à Europe Explorer"
   },
@@ -107,7 +107,7 @@ const LANGS = {
     "story": "Horažďovice nacque lungo una via commerciale, ai piedi del castello di Prácheň, il cui insediamento fortificato risale al X secolo. Il borgo sull’Otava ottenne i privilegi cittadini dal re Venceslao II nel 1292 e divenne un centro della regione di Prácheň. Nel 1478 Půta Švihovský di Rýzmberk ne divenne proprietario. La guerra dei Trent’anni portò incendi e saccheggi; nel XVII secolo gli Šternberk ricostruirono il castello. Oggi ospita il museo civico, con mostre sulla storia locale, i mestieri, i minerali e l’oro. Nel XIX secolo la famiglia Rummerskirch fondò sull’Otava un allevamento di mitili perliferi, memoria dell’antica fama del fiume per le sue perle. Il centro conserva la chiesa gotica dei Santi Pietro e Paolo, tratti delle mura e la Porta Rossa.",
     "factLabel": "Lo sapevi?",
     "fact": "Secondo la storia cittadina, anche l’imperatore Francesco I partecipò all’allevamento artificiale di mitili perliferi sull’Otava.",
-    "imageAlt": "Il castello di Horažďovice sulla piazza Mírové",
+    "imageAlt": "La chiesa dei Santi Pietro e Paolo sulla piazza Mírové a Horažďovice",
     "photoCreditLabel": "Foto:",
     "back": "Torna a Europe Explorer"
   },
@@ -123,7 +123,7 @@ const LANGS = {
     "story": "Horažďovice groeide aan een handelsroute onder het kasteel van Prácheň, waarvan de nederzetting teruggaat tot de tiende eeuw. De plaats aan de Otava kreeg in 1292 stadsrechten van koning Wenceslaus II en werd een streekcentrum. In 1478 werd Půta Švihovský van Rýzmberk eigenaar. De Dertigjarige Oorlog bracht branden en plunderingen; in de zeventiende eeuw liet de familie Šternberk het kasteel herbouwen. Nu is er het stadsmuseum gevestigd, met tentoonstellingen over geschiedenis, ambachten, mineralen en goud. In de negentiende eeuw begon de familie Rummerskirch aan de Otava een kweek van zoetwaterparelmosselen, als herinnering aan de vroegere faam van de rivier om haar parels. Het centrum heeft de gotische kerk van Petrus en Paulus, resten van de stadsmuur en de Rode Poort.",
     "factLabel": "Wist je dat?",
     "fact": "Volgens de stadsgeschiedenis nam zelfs keizer Frans I deel aan de kunstmatige kweek van zoetwaterparelmosselen in de Otava.",
-    "imageAlt": "Kasteel Horažďovice aan het Mírovéplein",
+    "imageAlt": "De kerk van Petrus en Paulus aan het Mírovéplein in Horažďovice",
     "photoCreditLabel": "Foto:",
     "back": "Terug naar Europe Explorer"
   }
