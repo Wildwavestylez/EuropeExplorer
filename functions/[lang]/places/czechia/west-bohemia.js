@@ -32,7 +32,8 @@ const LANGS = {
       ['Plasy', 'Santiniho klášter na dubových pilotech ve vodě.', '/places/czechia/plasy'],
       ['Rokycany', 'Gotický chrám, středověké hradby a Muchův obraz na radnici.', '/places/czechia/rokycany'],
       ['Tachov', 'Královské město s dochovanými středověkými hradbami a jízdárnou ve Světcích.', '/places/czechia/tachov'],
-      ['Sokolov', 'Zámek, hornická historie a kašna se sokolníkem.', '/places/czechia/sokolov']
+      ['Sokolov', 'Zámek, hornická historie a kašna se sokolníkem.', '/places/czechia/sokolov'],
+      ['Kraslice', 'Hudební nástroje, hornická minulost a kostel Božího Těla.', '/places/czechia/kraslice']
     ]
   },
   de: {
@@ -60,7 +61,8 @@ const LANGS = {
       ['Plass', 'Santinis Kloster auf Eichenpfählen im Wasser.', '/places/czechia/plasy'],
       ['Rokycany', 'Gotische Kirche, mittelalterliche Befestigung und ein Mucha-Gemälde im Rathaus.', '/places/czechia/rokycany'],
       ['Tachau', 'Königsstadt mit mittelalterlicher Stadtmauer und der Reithalle in Světce.', '/places/czechia/tachov'],
-      ['Sokolov', 'Schloss, Bergbaugeschichte und der Brunnen mit dem Falkner.', '/places/czechia/sokolov']
+      ['Sokolov', 'Schloss, Bergbaugeschichte und der Brunnen mit dem Falkner.', '/places/czechia/sokolov'],
+      ['Kraslice (Graslitz)', 'Instrumentenbau, Bergbaugeschichte und Fronleichnamskirche.', '/places/czechia/kraslice']
     ]
   },
   en: {
@@ -88,7 +90,8 @@ const LANGS = {
       ['Plasy', 'Santini’s monastery on oak piles in water.', '/places/czechia/plasy'],
       ['Rokycany', 'A Gothic church, medieval fortifications and a Mucha painting in the town hall.', '/places/czechia/rokycany'],
       ['Tachov', 'A royal town with medieval walls and the Světce riding hall.', '/places/czechia/tachov'],
-      ['Sokolov', 'A château, mining heritage and the falconer fountain.', '/places/czechia/sokolov']
+      ['Sokolov', 'A château, mining heritage and the falconer fountain.', '/places/czechia/sokolov'],
+      ['Kraslice', 'Musical instruments, mining heritage and the Church of Corpus Christi.', '/places/czechia/kraslice']
     ]
   },
   es: {
@@ -116,7 +119,8 @@ const LANGS = {
       ['Plasy', 'El monasterio de Santini sobre pilotes de roble bajo el agua.', '/places/czechia/plasy'],
       ['Rokycany', 'Una iglesia gótica, fortificaciones medievales y un cuadro de Mucha en el ayuntamiento.', '/places/czechia/rokycany'],
       ['Tachov', 'Ciudad real con murallas medievales y la escuela ecuestre de Světce.', '/places/czechia/tachov'],
-      ['Sokolov', 'Castillo, patrimonio minero y la fuente del halconero.', '/places/czechia/sokolov']
+      ['Sokolov', 'Castillo, patrimonio minero y la fuente del halconero.', '/places/czechia/sokolov'],
+      ['Kraslice', 'Instrumentos musicales, pasado minero e iglesia del Corpus Christi.', '/places/czechia/kraslice']
     ]
   },
   fr: {
@@ -144,7 +148,8 @@ const LANGS = {
       ['Plasy', 'Le monastère de Santini sur des pilotis de chêne immergés.', '/places/czechia/plasy'],
       ['Rokycany', 'Église gothique, fortifications médiévales et tableau de Mucha à l’hôtel de ville.', '/places/czechia/rokycany'],
       ['Tachov', 'Cité royale aux remparts médiévaux et au manège de Světce.', '/places/czechia/tachov'],
-      ['Sokolov', 'Château, patrimoine minier et fontaine du fauconnier.', '/places/czechia/sokolov']
+      ['Sokolov', 'Château, patrimoine minier et fontaine du fauconnier.', '/places/czechia/sokolov'],
+      ['Kraslice', 'Instruments de musique, passé minier et église du Corpus Christi.', '/places/czechia/kraslice']
     ]
   },
   it: {
@@ -172,7 +177,8 @@ const LANGS = {
       ['Plasy', 'Il monastero di Santini su pali di quercia immersi nell’acqua.', '/places/czechia/plasy'],
       ['Rokycany', 'Chiesa gotica, fortificazioni medievali e un dipinto di Mucha nel municipio.', '/places/czechia/rokycany'],
       ['Tachov', 'Città reale con mura medievali e il maneggio di Světce.', '/places/czechia/tachov'],
-      ['Sokolov', 'Castello, storia mineraria e fontana del falconiere.', '/places/czechia/sokolov']
+      ['Sokolov', 'Castello, storia mineraria e fontana del falconiere.', '/places/czechia/sokolov'],
+      ['Kraslice', 'Strumenti musicali, storia mineraria e chiesa del Corpus Domini.', '/places/czechia/kraslice']
     ]
   },
   nl: {
@@ -200,7 +206,8 @@ const LANGS = {
       ['Plasy', 'Santini’s klooster op eiken palen onder water.', '/places/czechia/plasy'],
       ['Rokycany', 'Een gotische kerk, middeleeuwse verdedigingswerken en een Mucha-schilderij in het stadhuis.', '/places/czechia/rokycany'],
       ['Tachov', 'Koningsstad met middeleeuwse stadsmuren en de manege van Světce.', '/places/czechia/tachov'],
-      ['Sokolov', 'Kasteel, mijnbouwverleden en de valkeniersfontein.', '/places/czechia/sokolov']
+      ['Sokolov', 'Kasteel, mijnbouwverleden en de valkeniersfontein.', '/places/czechia/sokolov'],
+      ['Kraslice', 'Muziekinstrumenten, mijnbouwverleden en de Corpus-Christikerk.', '/places/czechia/kraslice']
     ]
   }
 }
