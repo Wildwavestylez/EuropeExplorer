@@ -41,6 +41,7 @@ const LANDMARK_PHOTOS={
  "it-piazza-navona":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Piazza_Navona_Panorama.jpg/1280px-Piazza_Navona_Panorama.jpg",alt:"Piazza Navona in Rome"},
  "it-vatican-museums":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Vatican_Museums_-_Entrance.jpg/1280px-Vatican_Museums_-_Entrance.jpg",alt:"Entrance of the Vatican Museums"},
  "it-sistine-chapel":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Vatican_Sistine_Chapel_2020_ceiling.jpg/1280px-Vatican_Sistine_Chapel_2020_ceiling.jpg",alt:"Sistine Chapel ceiling frescoes"},
+ "it-st-peters-square":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/01_Bernini_St_Peter%27s_Colonnade.jpg/1280px-01_Bernini_St_Peter%27s_Colonnade.jpg",alt:"Bernini’s colonnade on St Peter’s Square"},
  "it-st-peters-basilica":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/01_St_Peter%27s_Basilica_Facade.jpg/1280px-01_St_Peter%27s_Basilica_Facade.jpg",alt:"Facade of St Peter’s Basilica"},
 };
 const LANDMARK_COPY={
