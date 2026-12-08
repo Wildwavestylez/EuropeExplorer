@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-bechyne",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-milevsko",
+        "name": "Milevsko",
+        "route": "/places/czechia/milevsko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vodnany",
+        "name": "Vodňany",
+        "route": "/places/czechia/vodnany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-sobeslav",
+        "name": "Sobieslau",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-milevsko",
+        "name": "Milevsko",
+        "route": "/places/czechia/milevsko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vodnany",
+        "name": "Vodňany",
+        "route": "/places/czechia/vodnany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-milevsko",
+        "name": "Milevsko",
+        "route": "/places/czechia/milevsko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vodnany",
+        "name": "Vodňany",
+        "route": "/places/czechia/vodnany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-milevsko",
+        "name": "Milevsko",
+        "route": "/places/czechia/milevsko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vodnany",
+        "name": "Vodňany",
+        "route": "/places/czechia/vodnany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-milevsko",
+        "name": "Milevsko",
+        "route": "/places/czechia/milevsko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vodnany",
+        "name": "Vodňany",
+        "route": "/places/czechia/vodnany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-milevsko",
+        "name": "Milevsko",
+        "route": "/places/czechia/milevsko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vodnany",
+        "name": "Vodňany",
+        "route": "/places/czechia/vodnany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-sobeslav",
+        "name": "Soběslav",
+        "route": "/places/czechia/sobeslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-milevsko",
+        "name": "Milevsko",
+        "route": "/places/czechia/milevsko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-tabor",
+        "name": "Tábor",
+        "route": "/places/czechia/tabor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-veseli-nad-luznici",
+        "name": "Veselí nad Lužnicí",
+        "route": "/places/czechia/veseli-nad-luznici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-pisek",
+        "name": "Písek",
+        "route": "/places/czechia/pisek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vodnany",
+        "name": "Vodňany",
+        "route": "/places/czechia/vodnany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-hluboka-nad-vltavou",
+        "name": "Hluboká nad Vltavou",
+        "route": "/places/czechia/hluboka-nad-vltavou",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-ceske-budejovice",
+        "name": "České Budějovice",
+        "route": "/places/czechia/ceske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      }
+    ]
+  }
+}

@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-bechyne",
+      "name": "Bechyně",
+      "route": "/places/czechia/bechyne",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2953,
+        "lon": 14.4687
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bechyně",
+        "de": "Bechin",
+        "en": "Bechyně",
+        "es": "Bechyně",
+        "fr": "Bechyně",
+        "it": "Bechyně",
+        "nl": "Bechyně"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-benesov",
       "name": "Benešov",
       "route": "/places/czechia/benesov",
