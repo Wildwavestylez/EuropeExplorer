@@ -5,7 +5,7 @@ const SLUG = '/places/czechia/horazdovice'
 const CENTER = { lat: '49.32124', lon: '13.70044', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Hora%C5%BE%C4%8Fovice%2C_2024_%2815%29.jpg/1280px-Hora%C5%BE%C4%8Fovice%2C_2024_%2815%29.jpg',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Hora%C5%BE%C4%8Fovice%2C_2024_%2815%29.jpg/1280px-Hora%C5%BE%C4%8Fovice%2C_2024_%2815%29.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Hora%C5%BE%C4%8Fovice,_2024_(15).jpg',
   author: 'Draceane',
   license: 'CC BY-SA 4.0',
