@@ -261,3 +261,13 @@ test('generated destination photo index changes select focused card checks witho
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runSpatial, false)
 })
+
+
+test('Stříbro route selects only its focused shared destination contract', () => {
+  const plan = selectTestPlan(['functions/[lang]/places/czechia/stribro.js'])
+  assert.deepEqual(plan.contractSlugs, ['/places/czechia/stribro'])
+  assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runSpatial, false)
+  assert.equal(plan.runBuild, true)
+})
