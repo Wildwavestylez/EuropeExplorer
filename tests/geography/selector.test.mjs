@@ -251,3 +251,13 @@ test("Roman Forum local relation shard selects its focused page test", () => {
   assert.equal(plan.runSpatial, false)
   assert.equal(plan.runBuild, true)
 })
+
+
+test('generated destination photo index changes select focused card checks without full geography audit', () => {
+  const plan = selectTestPlan(['data/geography/destination-photos.json'])
+  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
+  assert.equal(plan.runBuild, true)
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runSpatial, false)
+})
