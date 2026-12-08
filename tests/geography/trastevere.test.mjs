@@ -22,7 +22,7 @@ test("Trastevere renders seven complete localized neighbourhood pages",async()=>
   assert.ok(html.includes("CC BY-SA 3.0 AT"),lang+" photo license");
   assert.ok(html.includes("Trastevere_Roma_Via_Garibaldi_2013_03.jpg"),lang+" verified hero image");
   assert.ok(html.includes("turismoroma.it/en/node/49974"),lang+" official district source");
-  assert.ok(html.includes("country=IT&lat=41.8897&lon=12.4692&zoom=16"),lang+" map framing");
+  assert.ok(html.replace(/&amp;/g,"&").includes("country=IT&lat=41.8897&lon=12.4692&zoom=16"),lang+" map framing");
  }
 });
 
@@ -40,7 +40,7 @@ test("Trastevere remains an all-members Rome area page, not a landmark nearest-e
 
 test("Trastevere hero photo is reused in Rome area navigation cards",()=>{
  const html=localClusterDiscoveryHtml("en","it-rome");
- assert.ok(html.includes("it-rome-trastevere"),"Trastevere area link");
+ assert.ok(html.includes('href="/en/places/italy/rome/trastevere"'),"Trastevere area link");
  assert.ok(html.includes("Trastevere_Roma_Via_Garibaldi_2013_03.jpg"),"verified Trastevere area card image");
  assert.ok(html.includes('class="destination-local-card-media"'),"area card uses image-led layout");
  assert.ok(html.includes('<img src="'+ "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Trastevere_Roma_Via_Garibaldi_2013_03.jpg/1280px-Trastevere_Roma_Via_Garibaldi_2013_03.jpg" + '" alt=""'),"area card thumbnail is decorative");
