@@ -3,13 +3,7 @@ const SLUG='/places/czechia/kraslice'
 const CENTER={lat:'50.32946',lon:'12.508842',zoom:'16'}
 const COORDINATES={lat:50.323722,lon:12.517469}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Kraslice_%281%29.jpg/960px-Kraslice_%281%29.jpg",
-  "filePage": "https://commons.wikimedia.org/wiki/File:Kraslice_(1).jpg",
-  "author": "Vlach Pavel",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-}
+const PHOTO={src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Kraslice_%281%29.jpg/960px-Kraslice_%281%29.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Kraslice_(1).jpg',author:'Vlach Pavel',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
 const COUNTRY={
   "cs": "Česko",
   "de": "Tschechien",
