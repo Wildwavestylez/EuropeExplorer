@@ -4,6 +4,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/milevsko'
 const NAME = 'Milevsko'
+// The map frame is centred on Náměstí Edvarda Beneše, the historic town square.
 // The map frame keeps the historic square, church and old millrace in one visitor-friendly view.
 const CENTER = { lat: '49.450300', lon: '14.359322', zoom: '16' }
 const DESTINATION = { lat: 49.450300, lon: 14.359322 }
@@ -147,7 +148,7 @@ export async function onRequestGet({ params }) {
     { '@type': 'ListItem', position: 3, name: NAME, item: canonical }
   ]
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'City', name: NAME, alternateName: ['Milevsko', 'Milevsko Monastery'], description: t.description, url: canonical, image: PHOTO.src, geo: { '@type': 'GeoCoordinates', latitude: DESTINATION.lat, longitude: DESTINATION.lon } },
+    { '@context': 'https://schema.org', '@type': 'City', name: NAME, alternateName: ['Milevsko Monastery', 'Jarlochovo Milevsko'], description: t.description, url: canonical, image: PHOTO.src, geo: { '@type': 'GeoCoordinates', latitude: DESTINATION.lat, longitude: DESTINATION.lon } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: breadcrumbItems }
   ]
   const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\n')
