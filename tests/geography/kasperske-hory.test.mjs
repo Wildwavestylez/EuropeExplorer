@@ -13,7 +13,7 @@ test('Kašperské Hory renders complete localized SSR pages with verified town-s
     assert.ok(html.includes('https://europe-explorer.org/' + locale + '/places/czechia/kasperske-hory'), 'canonical route for ' + locale)
     assert.ok(html.includes('hreflang="x-default"'), 'x-default alternate for ' + locale)
     assert.ok(html.includes('name="robots" content="index,follow,max-image-preview:large"'), 'indexable robots metadata for ' + locale)
-    assert.ok(html.includes('Kašperské Hory-Markt-1.jpg'), 'Commons town-square image for ' + locale)
+    assert.ok(html.includes('Ka%C5%A1persk%C3%A9_hory%2C_n%C3%A1m%C4%9Bst%C3%AD.jpg'), 'Commons town-square image for ' + locale)
     assert.ok(html.includes('og:image:secure_url'), 'secure Open Graph image URL for ' + locale)
     assert.ok(html.includes('Aktron'), 'photographer attribution for ' + locale)
     assert.ok(html.includes('CC BY 3.0'), 'photo license for ' + locale)
@@ -25,7 +25,7 @@ test('Kašperské Hory renders complete localized SSR pages with verified town-s
     const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
     assert.ok(match, 'editorial story for ' + locale)
     const story = match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
-    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+    assert.ok(story.length >= 1100 && story.length <= 1400, locale + ' story length is ' + story.length)
 
     const mapLink = html.match(/<a class="cta" href="([^"]+)"/)
     assert.ok(mapLink, 'map CTA link for ' + locale)
@@ -43,7 +43,7 @@ test('Kašperské Hory renders complete localized SSR pages with verified town-s
     const structured = JSON.parse(jsonMatch[1])
     const breadcrumb = structured.find(item => item['@type'] === 'BreadcrumbList')
     assert.ok(breadcrumb, 'BreadcrumbList for ' + locale)
-    assert.equal(breadcrumb.itemListElement[1].name, locale === 'cs' ? 'Jižní Čechy' : locale === 'de' ? 'Südböhmen' : locale === 'en' ? 'South Bohemia' : locale === 'es' ? 'Bohemia del Sur' : locale === 'fr' ? 'Bohême du Sud' : locale === 'it' ? 'Boemia meridionale' : 'Zuid-Bohemen')
+    assert.equal(breadcrumb.itemListElement[1].name, locale === 'cs' ? 'Západní Čechy' : locale === 'de' ? 'Westböhmen' : locale === 'en' ? 'West Bohemia' : locale === 'es' ? 'Bohemia Occidental' : locale === 'fr' ? 'Bohême occidentale' : locale === 'it' ? 'Boemia occidentale' : 'West-Bohemen')
   }
 })
 
