@@ -37,7 +37,7 @@ test('Kašperské Hory renders complete localized SSR pages with verified town-s
     assert.equal(mapUrl.searchParams.get('zoom'), '15')
     assert.equal(mapUrl.searchParams.get('lang'), locale)
 
-    assert.ok(html.includes('href="/' + locale + '/places/czechia/south-bohemia"'), 'localized regional breadcrumb for ' + locale)
+    assert.ok(html.includes('href="/' + locale + '/places/czechia/west-bohemia"'), 'localized regional breadcrumb for ' + locale)
     const jsonMatch = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)
     assert.ok(jsonMatch, 'JSON-LD for ' + locale)
     const structured = JSON.parse(jsonMatch[1])
