@@ -55,6 +55,7 @@ const loaders = {
   "cz-jihlava": () => import("../../data/geography/relations/cz-jihlava.json", { assert: { type: "json" } }),
   "cz-jindrichuv-hradec": () => import("../../data/geography/relations/cz-jindrichuv-hradec.json", { assert: { type: "json" } }),
   "cz-kadan": () => import("../../data/geography/relations/cz-kadan.json", { assert: { type: "json" } }),
+  "cz-kaplice": () => import("../../data/geography/relations/cz-kaplice.json", { assert: { type: "json" } }),
   "cz-karlovy-vary": () => import("../../data/geography/relations/cz-karlovy-vary.json", { assert: { type: "json" } }),
   "cz-karlstejn": () => import("../../data/geography/relations/cz-karlstejn.json", { assert: { type: "json" } }),
   "cz-karvina": () => import("../../data/geography/relations/cz-karvina.json", { assert: { type: "json" } }),

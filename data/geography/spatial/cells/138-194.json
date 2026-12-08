@@ -85,6 +85,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-kaplice",
+      "name": "Kaplice",
+      "route": "/places/czechia/kaplice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.73836,
+        "lon": 14.49628
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kaplice",
+        "de": "Kaplice",
+        "en": "Kaplice",
+        "es": "Kaplice",
+        "fr": "Kaplice",
+        "it": "Kaplice",
+        "nl": "Kaplice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-lipensko",
       "name": "Lipensko",
       "route": "/places/czechia/lipensko",
