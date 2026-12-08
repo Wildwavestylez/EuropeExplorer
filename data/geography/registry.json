@@ -7751,6 +7751,55 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "it-castel-sant-angelo",
+      "name": "Andělský hrad",
+      "country_code": "IT",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/italy/rome/castel-sant-angelo",
+      "source_file": "functions/[lang]/places/italy/rome/castel-sant-angelo.js",
+      "coordinates": {
+        "lat": 41.9031,
+        "lon": 12.4663
+      },
+      "parent_id": "it-rome",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Andělský hrad",
+        "de": "Engelsburg",
+        "en": "Castel Sant’Angelo",
+        "es": "Castillo de Sant’Angelo",
+        "fr": "Château Saint-Ange",
+        "it": "Castel Sant’Angelo",
+        "nl": "Engelenburcht"
+      },
+      "aliases": [
+        "Castel Sant'Angelo",
+        "Mausoleum of Hadrian",
+        "Hadrian's Mausoleum",
+        "Castello Sant'Angelo",
+        "Engelsburg",
+        "Château Saint-Ange"
+      ],
+      "editorial_notes": "Monument na pravém břehu Tibery, vybudovaný ve 2. století jako mauzoleum císaře Hadriána a jeho rodiny. Později byl začleněn do římského opevnění, proměněn v pevnost a papežskou rezidenci; s Vatikánem jej spojoval Passetto di Borgo. Název připomíná legendu o vidění archanděla Michaela papežem Řehořem Velikým roku 590. Stavba sloužila také jako vězení a kasárna; dnes je národním muzeem. Samostatná sedmijazyčná landing page v římské lokální skupině landmarks.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ]
 }
