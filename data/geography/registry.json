@@ -1,5 +1,5 @@
 {
-  "registry_version": 191,
+  "registry_version": 192,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-08",
   "supported_languages": [
@@ -8041,6 +8041,47 @@
         "Stribro"
       ],
       "editorial_notes": "Historické královské město nad údolím Mže, písemně doložené roku 1183. Vývoj spojoval obchodní cestu Praha–Plzeň–západ a rudné hornictví, zejména těžbu olova. Reprezentativním bodem je historické centrum u Masarykova náměstí; výraznou dominantou je renesanční kamenný most s mostní branou z let 1555–1560. Samostatná městská destinace v globálním nearest-eight systému. Hlavní fotografií landing page je renesanční kamenný most s mostní branou přes Mži; mapový výřez míří na historické centrum u Masarykova náměstí.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-stod",
+      "name": "Stod",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_4",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/stod",
+      "source_file": "functions/[lang]/places/czechia/stod.js",
+      "coordinates": {
+        "lat": 49.6389,
+        "lon": 13.1661
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stod",
+        "de": "Stod",
+        "en": "Stod",
+        "es": "Stod",
+        "fr": "Stod",
+        "it": "Stod",
+        "nl": "Stod"
+      },
+      "aliases": [
+        "Staab"
+      ],
+      "editorial_notes": "Město v údolí Radbuzy jihozápadně od Plzně; první písemná zmínka 1235, historicky spojené s premonstrátským klášterem v Chotěšově, roku 1315 povýšeno na městečko s týdenním trhem. Výrazné památky: kostel sv. Maří Magdalény, špitální kaple sv. Jana Nepomuckého a barokní Stará pošta z roku 1747. Od roku 2003 sídlo správního obvodu ORP Stod zahrnujícího 24 obcí. Reprezentativní mapový bod v historickém centru. Samostatná městská destinace, globální nearest-eight scope.",
       "created_from": "new_city_landing_page"
     }
   ]
