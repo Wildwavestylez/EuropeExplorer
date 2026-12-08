@@ -422,6 +422,48 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-bechyne",
+      "name": "Bechyně",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/bechyne",
+      "source_file": "functions/[lang]/places/czechia/bechyne.js",
+      "coordinates": {
+        "lat": 49.2953,
+        "lon": 14.4687
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bechyně",
+        "de": "Bechin",
+        "en": "Bechyně",
+        "es": "Bechyně",
+        "fr": "Bechyně",
+        "it": "Bechyně",
+        "nl": "Bechyně"
+      },
+      "aliases": [
+        "Bechin",
+        "Bechyn"
+      ],
+      "editorial_notes": "Historické město na skalním ostrohu nad soutokem Lužnice a Smutné. První písemná zmínka o bechyňském arcidiakonovi pochází z roku 1167; král Přemysl Otakar II. získal zdejší hrad roku 1268 a Jan Lucemburský založil opevněné město roku 1323. Petr Vok z Rožmberka přestavěl hrad na renesanční zámek v letech 1561–1587. Hrnčířství se rozvíjelo od 15. století; odborná keramická škola byla otevřena roku 1884. Křižíkova elektrická železnice Tábor–Bechyně zahájila pravidelný provoz 21. června 1903 a do města byla prodloužena přes železobetonový most otevřený roku 1928, známý jako Bechyňská duha. Významnou památkou je františkánský klášter s diamantovými klenbami; město má také dlouhou lázeňskou tradici. Reprezentativní mapový bod je v historickém centru u náměstí T. G. Masaryka (49.2953, 14.4687); mapový výřez v zoomu 16 zahrnuje centrum, zámek a údolí Lužnice.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-benesov",
       "name": "Benešov",
       "country_code": "CZ",
@@ -589,6 +631,89 @@
       ],
       "editorial_notes": "Historické město v údolí Svitavy, poprvé písemně doložené roku 1136 a povýšené na město roku 1905. Železářská výroba zde začala roku 1698; v 19. století proslula umělecká litina. Renesanční zámek hostí Muzeum Blanenska. Dřevěný kostelík sv. Paraskivy z obce Nižné Seliště, stavěný v letech 1601–1641 a přenesený do Blanska roku 1936, patří k nejstarším stavbám svého druhu v Česku. Blansko je přirozeným výchozím bodem do Moravského krasu.",
       "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-blatna",
+      "name": "Blatná",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/blatna",
+      "source_file": "functions/[lang]/places/czechia/blatna.js",
+      "coordinates": {
+        "lat": 49.42472,
+        "lon": 13.88194
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Blatná",
+        "de": "Blatná",
+        "en": "Blatná",
+        "es": "Blatná",
+        "fr": "Blatná",
+        "it": "Blatná",
+        "nl": "Blatná"
+      },
+      "aliases": [
+        "Blatná",
+        "Blatna"
+      ],
+      "editorial_notes": "Jihočeské historické město s vodním zámkem a městskou památkovou zónou. První písemná zmínka 1235; v 15. století sídlo pánů z Rožmitálu. Dne 25. 11. 1465 odtud vyrazilo poselstvo Jaroslava Lva z Rožmitálu na evropskou diplomatickou cestu podporující mírový projekt Jiřího z Poděbrad. Johanka z Rožmitálu se stala českou královnou. Dominantou je vodní zámek s goticko-renesančními prvky a 42ha anglickým parkem s daňky a pávy; v centru kostel Nanebevzetí Panny Marie vysvěcený roku 1515. Mapový bod města leží na náměstí Míru; záběr mapy v zoomu 16 propojuje náměstí, zámek a zámecký park.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-blovice",
+      "name": "Blovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_4",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/blovice",
+      "source_file": "functions/[lang]/places/czechia/blovice.js",
+      "coordinates": {
+        "lat": 49.5802,
+        "lon": 13.5422
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Blovice",
+        "de": "Blovice",
+        "en": "Blovice",
+        "es": "Blovice",
+        "fr": "Blovice",
+        "it": "Blovice",
+        "nl": "Blovice"
+      },
+      "aliases": [
+        "Blowitz"
+      ],
+      "editorial_notes": "Město v údolí Úslavy jižně od Plzně; první písemná zmínka 1284 jako trhová ves cisterciáckého kláštera v Pomuku. Zámek Hradiště vznikl roku 1704 na místě starší tvrze a novogotickou podobu získal 1873; zámecký park založen kolem 1775. Od roku 2000 sídlo Muzea jižního Plzeňska, jehož muzejní tradice začala roku 1913. Od roku 2003 centrum ORP zahrnující 19 obcí. Mapa zaměřena mezi historické centrum a zámek. Samostatná městská destinace, globální nearest-eight scope.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-bohumin",
@@ -2276,6 +2401,47 @@
       "editorial_notes": "Historické centrum Fryštát se zámkem Larischů a kostelem Povýšení svatého Kříže, hornická minulost a šikmý kostel sv. Petra z Alkantary v části Doly; lázeňská tradice Darkova založená na jodobromové vodě."
     },
     {
+      "id": "cz-kasperske-hory",
+      "name": "Kašperské Hory",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kasperske-hory",
+      "source_file": "functions/[lang]/places/czechia/kasperske-hory.js",
+      "coordinates": {
+        "lat": 49.1438,
+        "lon": 13.5555
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kašperské Hory",
+        "de": "Bergreichenstein",
+        "en": "Kašperské Hory",
+        "es": "Kašperské Hory",
+        "fr": "Kašperské Hory",
+        "it": "Kašperské Hory",
+        "nl": "Kašperské Hory"
+      },
+      "aliases": [
+        "Bergreichenstein",
+        "Reichenstein"
+      ],
+      "editorial_notes": "Královské horní město v centrální Šumavě, poprvé písemně doložené roku 1338. Zlato a hlubinná těžba formovaly město; v 15. století zde fungovalo téměř 40 větších zlatodolů. Hrad Kašperk založil Karel IV. v letech 1356–1361 k ochraně hranice, zlatých dolů a větve Zlaté stezky do Pasova. Historické centrum: náměstí s kostelem sv. Markéty a renesančně-barokní radnicí; další zásadní body: raně gotický kostel sv. Mikuláše, Amálino údolí a hornické pozůstatky. Mapový bod je náměstí v historickém centru."
+    },
+    {
       "id": "cz-kladno",
       "name": "Kladno",
       "country_code": "CZ",
@@ -2438,6 +2604,88 @@
       ],
       "editorial_notes": "Město v Podbeskydí spojené s automobilkou Tatra. Roku 1850 zde Ignác Šustala zahájil výrobu kočárů; roku 1897 vznikl automobil Präsident. Významné motivy: Technické muzeum Tatra, Muzeum nákladních automobilů Tatra, Slovenská strela (motorový vůz z roku 1936), Muzeum Fojtství, hrad Šostýn, Bílá hora; rodáci Emil Zátopek a Zdeněk Burian. Reprezentativní bod je Masarykovo náměstí.",
       "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-kralovice",
+      "name": "Kralovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kralovice",
+      "source_file": "functions/[lang]/places/czechia/kralovice.js",
+      "coordinates": {
+        "lat": 49.9795966,
+        "lon": 13.4839299
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kralovice",
+        "de": "Kralowitz",
+        "en": "Kralovice",
+        "es": "Kralovice",
+        "fr": "Kralovice",
+        "it": "Kralovice",
+        "nl": "Kralovice"
+      },
+      "aliases": [
+        "Kralowitz"
+      ],
+      "editorial_notes": "Historické město na severním Plzeňsku poprvé doložené roku 1183. Roku 1547 získalo městská privilegia zásluhou Floriána Gryspeka; ten nechal v letech 1575–1581 přestavět kostel sv. Petra a Pavla. Renesanční chrám se sgrafity uchovává rodinnou hrobku a epitaf Floriána Gryspeka z roku 1593. Město historicky souviselo s cisterciáckým klášterem v Plasích."
+    },
+    {
+      "id": "cz-kraslice",
+      "name": "Kraslice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kraslice",
+      "source_file": "functions/[lang]/places/czechia/kraslice.js",
+      "coordinates": {
+        "lat": 50.323722,
+        "lon": 12.517469
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kraslice",
+        "de": "Graslitz",
+        "en": "Kraslice",
+        "es": "Kraslice",
+        "fr": "Kraslice",
+        "it": "Kraslice",
+        "nl": "Kraslice"
+      },
+      "aliases": [
+        "Graslitz",
+        "Kraslice (Graslitz)"
+      ],
+      "editorial_notes": "Město v údolí Svatavy na úpatí západních Krušných hor. Reprezentativním bodem je městské centrum; historické motivy zahrnují strážní hrad Neuhaus doložený roku 1272, povýšení na město roku 1370, svobodné horní město od roku 1541 a dlouhou tradici výroby hudebních nástrojů. Dominantou města je novorománský kostel Božího Těla z let 1892–1896.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-krnov",
@@ -3057,6 +3305,51 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-milevsko",
+      "name": "Milevsko",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/milevsko",
+      "source_file": "functions/[lang]/places/czechia/milevsko.js",
+      "coordinates": {
+        "lat": 49.4503,
+        "lon": 14.359322
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Milevsko",
+        "de": "Milevsko",
+        "en": "Milevsko",
+        "es": "Milevsko",
+        "fr": "Milevsko",
+        "it": "Milevsko",
+        "nl": "Milevsko"
+      },
+      "aliases": [
+        "Milevsko",
+        "Milevsko Monastery",
+        "Milevský klášter",
+        "Jarlochovo Milevsko",
+        "Milevské maškary"
+      ],
+      "editorial_notes": "Město na severu Písecka s premonstrátskou kanonií založenou Jiřím z Milevska roku 1187. První opat Jarloch (Gerlachus) sepsal letopis navazující na Kosmovu kronikářskou tradici, dochovaný v originále. Klášterní areál zahrnuje románskou trojlodní baziliku Navštívení Panny Marie, kostel sv. Jiljí s kořeny před založením kláštera, Latinskou školu a muzeum. Klášter byl těžce zasažen husity roku 1420. V roce 2020 byl v areálu objeven fragment hřebu spojovaný s relikvií Svatého kříže. Milevské maškary mají podobu organizovaného průvodu od roku 1862; v roce 2026 se průvodu účastnilo rekordních 1 287 masek. Mapový bod je na náměstí Edvarda Beneše, 49.450300, 14.359322.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "cz-mlada-boleslav",
       "name": "Mladá Boleslav",
       "country_code": "CZ",
@@ -3227,6 +3520,46 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-nepomuk",
+      "name": "Nepomuk",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/nepomuk",
+      "source_file": "functions/[lang]/places/czechia/nepomuk.js",
+      "coordinates": {
+        "lat": 49.48639,
+        "lon": 13.58222
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nepomuk",
+        "de": "Nepomuk",
+        "en": "Nepomuk",
+        "es": "Nepomuk",
+        "fr": "Nepomuk",
+        "it": "Nepomuk",
+        "nl": "Nepomuk"
+      },
+      "aliases": [
+        "Pomuk"
+      ],
+      "editorial_notes": "Historické poutní město v jižním Plzeňsku, jehož počátky souvisejí s cisterciáckým klášterem založeným roku 1144 v nedalekém Pomuku. Tržní a správní centrum klášterní domény, rozvoj spojený také se stříbrným hornictvím a rýžováním zlata; městská práva nejpozději roku 1413. Rodiště Jana z Pomuku (kolem 1340–1393), svatořečeného roku 1729. Dominantou historického centra je barokní poutní chrám sv. Jana Nepomuckého přestavěný v letech 1734–1737 podle návrhu připisovaného Kiliánu Ignáci Dientzenhoferovi; nad městem se zvedá Zelená Hora se zámkem. Reprezentativní souřadnice odpovídají historickému centru Nepomuku."
+    },
+    {
       "id": "cz-nove-mesto-na-morave",
       "name": "Nové Město na Moravě",
       "country_code": "CZ",
@@ -3355,6 +3688,48 @@
       "created_from": "new_central_bohemia_destination"
     },
     {
+      "id": "cz-nyrany",
+      "name": "Nýřany",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_4",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/nyrany",
+      "source_file": "functions/[lang]/places/czechia/nyrany.js",
+      "coordinates": {
+        "lat": 49.7112,
+        "lon": 13.211
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nýřany",
+        "de": "Nýřany",
+        "en": "Nýřany",
+        "es": "Nýřany",
+        "fr": "Nýřany",
+        "it": "Nýřany",
+        "nl": "Nýřany"
+      },
+      "aliases": [
+        "Nyrany",
+        "Nýřany u Plzně"
+      ],
+      "editorial_notes": "Město severozápadně od Plzně s identitou utvářenou těžbou černého uhlí v plzeňské pánvi, průmyslovým růstem a železnicí. První písemná zmínka pochází ze 13. století; městský status získalo roku 1892. Reprezentativní mapový bod je v centru Nýřan. Samostatná městská destinace, globální nearest-eight scope.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-olomouc",
       "name": "Olomouc",
       "country_code": "CZ",
@@ -3460,6 +3835,49 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-ostrov",
+      "name": "Ostrov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/ostrov",
+      "source_file": "functions/[lang]/places/czechia/ostrov.js",
+      "coordinates": {
+        "lat": 50.305926,
+        "lon": 12.939067
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ostrov",
+        "de": "Schlackenwerth",
+        "en": "Ostrov",
+        "es": "Ostrov",
+        "fr": "Ostrov",
+        "it": "Ostrov",
+        "nl": "Ostrov"
+      },
+      "aliases": [
+        "Ostrov nad Ohří",
+        "Schlackenwerth",
+        "Zlaukowerde"
+      ],
+      "editorial_notes": "Město na úpatí Krušných hor. Historie od 13. století, románsko-raně gotický kostel sv. Jakuba, šlikovské období, sasko-lauenburská barokní rezidence s parkem a piaristickým klášterem; po roce 1945 výrazná nová výstavba spojená s těžbou uranu v Jáchymově.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-pardubice",
@@ -4499,6 +4917,48 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "cz-sobeslav",
+      "name": "Soběslav",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/sobeslav",
+      "source_file": "functions/[lang]/places/czechia/sobeslav.js",
+      "coordinates": {
+        "lat": 49.2599,
+        "lon": 14.7194
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Soběslav",
+        "de": "Sobieslau",
+        "en": "Soběslav",
+        "es": "Soběslav",
+        "fr": "Soběslav",
+        "it": "Soběslav",
+        "nl": "Soběslav"
+      },
+      "aliases": [
+        "Soběslav",
+        "Sobieslau"
+      ],
+      "editorial_notes": "Rožmberské město na soutoku Lužnice a Černovického potoka. První nepřímá písemná zmínka 1293; privilegium k opevnění podle vzoru královských měst udělil Jindřich III. z Rožmberka roku 1390. Rožmberský hrad založen ve druhé polovině 14. století, dochována věž Hláska, část paláce, hradeb a příkopu; obnovený palác slouží od roku 2010 jako městská knihovna. Podle pozdějšího podání Václava Březana zde byl roku 1394 vězněn Václav IV. Dominantou náměstí je kostel sv. Petra a Pavla s věží vysokou 68 m; poblíž gotický kostel sv. Víta, renesanční Smrčkův dům (1564) a Rožmberský dům spojený s Petrem Vokem a Zuzanou Vojířovou. Reprezentativní mapový bod je náměstí Republiky; hero fotografie zobrazuje kostel sv. Petra a Pavla. Mapový deep link je vystředěn na náměstí Republiky (49.2599, 14.7194), zoom 16.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-sokolov",
       "name": "Sokolov",
       "country_code": "CZ",
@@ -4572,6 +5032,47 @@
       "created_from": "existing_page_inventory"
     },
     {
+      "id": "cz-stod",
+      "name": "Stod",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_4",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/stod",
+      "source_file": "functions/[lang]/places/czechia/stod.js",
+      "coordinates": {
+        "lat": 49.6389,
+        "lon": 13.1661
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stod",
+        "de": "Stod",
+        "en": "Stod",
+        "es": "Stod",
+        "fr": "Stod",
+        "it": "Stod",
+        "nl": "Stod"
+      },
+      "aliases": [
+        "Staab"
+      ],
+      "editorial_notes": "Město v údolí Radbuzy jihozápadně od Plzně; první písemná zmínka 1235, historicky spojené s premonstrátským klášterem v Chotěšově, roku 1315 povýšeno na městečko s týdenním trhem. Výrazné památky: kostel sv. Maří Magdalény, špitální kaple sv. Jana Nepomuckého a barokní Stará pošta z roku 1747. Od roku 2003 sídlo správního obvodu ORP Stod zahrnujícího 24 obcí. Reprezentativní mapový bod v historickém centru. Samostatná městská destinace, globální nearest-eight scope.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-strakonice",
       "name": "Strakonice",
       "country_code": "CZ",
@@ -4611,6 +5112,48 @@
       ],
       "editorial_notes": "Historické město na soutoku Otavy a Volyňky; hrad spojený s johanity a maltézskými rytíři a dlouhá dudácká tradice.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-stribro",
+      "name": "Stříbro",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/stribro",
+      "source_file": "functions/[lang]/places/czechia/stribro.js",
+      "coordinates": {
+        "lat": 49.75295,
+        "lon": 13.00392
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stříbro",
+        "de": "Mies",
+        "en": "Stříbro",
+        "es": "Stříbro",
+        "fr": "Stříbro",
+        "it": "Stříbro",
+        "nl": "Stříbro"
+      },
+      "aliases": [
+        "Mies",
+        "Stribro"
+      ],
+      "editorial_notes": "Historické královské město nad údolím Mže, písemně doložené roku 1183. Vývoj spojoval obchodní cestu Praha–Plzeň–západ a rudné hornictví, zejména těžbu olova. Reprezentativním bodem je historické centrum u Masarykova náměstí; výraznou dominantou je renesanční kamenný most s mostní branou z let 1555–1560. Samostatná městská destinace v globálním nearest-eight systému. Hlavní fotografií landing page je renesanční kamenný most s mostní branou přes Mži; mapový výřez míří na historické centrum u Masarykova náměstí.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-sumperk",
@@ -4653,6 +5196,46 @@
       ],
       "editorial_notes": "Historické město v podhůří Jeseníků s první písemnou zmínkou z roku 1278. V letech 1496–1504 Žerotínové přestavěli původní hrad na renesanční zámek; po požáru roku 1513 vzniklo městské opevnění. Roku 1562 se Šumperk vykoupil z poddanství a stal svobodným královským městem. Později se proslavil textilní výrobou; region poznamenaly čarodějnické procesy v letech 1678–1693. Reprezentativní bod je radnice a mariánský sloup na náměstí Míru. Mapový výřez je soustředěn na radnici a mariánský sloup na náměstí Míru.",
       "created_from": "city_landing_page_2026"
+    },
+    {
+      "id": "cz-susice",
+      "name": "Sušice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/susice",
+      "source_file": "functions/[lang]/places/czechia/susice.js",
+      "coordinates": {
+        "lat": 49.23127,
+        "lon": 13.51978
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sušice",
+        "de": "Schüttenhofen",
+        "en": "Sušice",
+        "es": "Sušice",
+        "fr": "Sušice",
+        "it": "Sušice",
+        "nl": "Sušice"
+      },
+      "aliases": [
+        "Schüttenhofen"
+      ],
+      "editorial_notes": "Královské město na zlatonosné Otavě a tradiční brána Šumavy. Historie sahá k privilegím doloženým roku 1273; výraznou dominantou je raně barokní poutní kaple svatých Andělů Strážných na vrchu Stráž (1682–1683). Město proslavila výroba zápalek od roku 1839 a Muzeum Šumavy uchovává příběh sirkařství, šumavského skla i mechanického betlému. Reprezentativní bod je historické centrum u náměstí Svobody. Mapový výřez je zaměřen na náměstí Svobody a bezprostřední historické centrum."
     },
     {
       "id": "cz-svitavy",
@@ -5380,6 +5963,88 @@
       "created_from": "new_destination_page"
     },
     {
+      "id": "cz-veseli-nad-luznici",
+      "name": "Veselí nad Lužnicí",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/veseli-nad-luznici",
+      "source_file": "functions/[lang]/places/czechia/veseli-nad-luznici.js",
+      "coordinates": {
+        "lat": 49.1874,
+        "lon": 14.699
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Veselí nad Lužnicí",
+        "de": "Veselí nad Lužnicí",
+        "en": "Veselí nad Lužnicí",
+        "es": "Veselí nad Lužnicí",
+        "fr": "Veselí nad Lužnicí",
+        "it": "Veselí nad Lužnicí",
+        "nl": "Veselí nad Lužnicí"
+      },
+      "aliases": [
+        "Veselí nad Lužnicí",
+        "Veseli nad Luznici"
+      ],
+      "editorial_notes": "Město na soutoku Lužnice a Nežárky. První písemná zmínka o osadě Wessele pochází z roku 1259; Veselí a Mezimostí byly správně spojeny roku 1943. Významná obchodní křižovatka a od roku 1871 železniční uzel. Historické centrum: renesanční Stará radnice postavená roku 1616 po požáru, Weisův dům se sgrafity (1616–1617, dnes součást Blatského muzea), kostel Povýšení sv. Kříže doložený roku 1259 s gotickým presbytářem a středověkými malbami; historické zvony z let 1493, 1503, 1597 a 1662. Reprezentativní mapový bod je umístěn na náměstí T. G. Masaryka (49.1874, 14.6990), hero fotografie zobrazuje kostel Povýšení sv. Kříže.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-vimperk",
+      "name": "Vimperk",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/vimperk",
+      "source_file": "functions/[lang]/places/czechia/vimperk.js",
+      "coordinates": {
+        "lat": 49.05232,
+        "lon": 13.77316
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vimperk",
+        "de": "Winterberg",
+        "en": "Vimperk",
+        "es": "Vimperk",
+        "fr": "Vimperk",
+        "it": "Vimperk",
+        "nl": "Vimperk"
+      },
+      "aliases": [
+        "Winterberg"
+      ],
+      "editorial_notes": "Historické město na Zlaté stezce v podhůří Šumavy. Hrad založený před rokem 1263 střežil obchodní cestu z Pasova; tržní osada byla roku 1479 povýšena na město a opevněna. Výraznou dominantou je státní zámek, renesančně přestavěný za Rožmberků, a nedaleká předsunutá bašta Haselburg z roku 1479. Město má také tradici knihtisku a sklářství. Reprezentativní mapový bod je náměstí Svobody v historickém centru. Samostatná městská destinace, globální nearest-eight scope. Hlavní fotografií landing page je pohled na renesanční zámek z Pivovarských teras; souřadnice mapového výřezu míří na náměstí Svobody."
+    },
+    {
       "id": "cz-vizovice",
       "name": "Vizovice",
       "country_code": "CZ",
@@ -5419,6 +6084,52 @@
       ],
       "editorial_notes": "Historické město ve Vizovických vrších s barokním zámkem F. A. Grimma, někdejším klášterem Smilheim a více než čtyřsetletou tradicí ovocných destilátů; historické jádro je městskou památkovou zónou od roku 1995. Reprezentativní bod je u zámku.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-vodnany",
+      "name": "Vodňany",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/vodnany",
+      "source_file": "functions/[lang]/places/czechia/vodnany.js",
+      "coordinates": {
+        "lat": 49.148164,
+        "lon": 14.175874
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vodňany",
+        "de": "Vodňany",
+        "en": "Vodňany",
+        "es": "Vodňany",
+        "fr": "Vodňany",
+        "it": "Vodňany",
+        "nl": "Vodňany"
+      },
+      "aliases": [
+        "Vodňany",
+        "Vodnany",
+        "Wodnian",
+        "Aquileia Bohemorum",
+        "České Benátky",
+        "Venice of Bohemia"
+      ],
+      "editorial_notes": "Historické jihočeské město na řece Blanici, někdy označované jako Aquileia Bohemorum neboli České Benátky, jehož počátky spadají do druhé poloviny 13. století. Král Jan Lucemburský udělil městu privilegia roku 1336; kolem roku 1400 bylo královským městem. Rybníkářství bylo zásadní součástí jeho hospodářství: od druhé poloviny 15. do 16. století město spravovalo až 30 rybníků; muzeum uchovává knihy o násadách, výlovech a prodeji ryb z let 1589–1615. Historické jádro si zachovalo pravidelný půdorys, části hradeb a bašty z 15. století. Dominantou náměstí je kostel Narození Panny Marie; u mlýnského náhonu stojí kamenný most se sochou sv. Jana Nepomuckého, místo známé jako Vodňanské Benátky. Mapový bod leží na náměstí Svobody a mapový výřez v zoomu 16 zahrnuje historické jádro i okolní vodní kanály.",
+      "created_from": "city_landing_page"
     },
     {
       "id": "cz-vrchlabi",
@@ -5711,6 +6422,49 @@
         "Grüneberg"
       ],
       "editorial_notes": "Samostatná kulturní a poutní památka UNESCO, nikoli součást stránky města Žďár nad Sázavou. Reprezentativní bod je u poutního kostela sv. Jana Nepomuckého na kopci Zelená hora (49.5802, 15.942058). Kostel postavil Jan Blažej Santini-Aichel v letech 1719–1727 z iniciativy opata Václava Vejmluvy. Pěticípý půdorys, kruhový ambit s pěti branami a pěti kaplemi odkazují k symbolice pěti hvězd sv. Jana Nepomuckého. Zapsán na Seznam světového dědictví UNESCO roku 1994; areál si zachovává duchovní funkci a je přístupný s průvodcem. Fotografie Karel od Žďáru, CC BY-SA 4.0."
+    },
+    {
+      "id": "cz-zelezna-ruda",
+      "name": "Železná Ruda",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zelezna-ruda",
+      "source_file": "functions/[lang]/places/czechia/zelezna-ruda.js",
+      "coordinates": {
+        "lat": 49.1375,
+        "lon": 13.2337
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Železná Ruda",
+        "de": "Markt Eisenstein",
+        "en": "Železná Ruda",
+        "es": "Železná Ruda",
+        "fr": "Železná Ruda",
+        "it": "Železná Ruda",
+        "nl": "Železná Ruda"
+      },
+      "aliases": [
+        "Markt Eisenstein",
+        "Eisenstein",
+        "Železnorudsko"
+      ],
+      "editorial_notes": "Horské město na horním toku Řezné, založené na počátku 16. století u ložisek železné rudy a obchodní stezky přes Šumavu. Roku 1569 doložen hamr a důl pronajatý podnikatelům z Pasova. Od roku 1676 rozvoj sklářství za hraběte Jindřicha Nothaft; místní hutě vyráběly tabulové a zrcadlové sklo. Dominantou je barokní kostel Panny Marie Pomocné z Hvězdy (1727–1732), jehož půdorys má podobu šesticípé hvězdy. Železnice z Plzně do Bavorska byla vybudována v letech 1874–1877; Špičácký tunel měří 1 747 m a dlouho byl nejdelším v Čechách. Reprezentativní bod je historické centrum u kostela; globální nearest-eight destinace.",
+      "created_from": "city_landing_page"
     },
     {
       "id": "cz-zidlochovice",
@@ -7875,718 +8629,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-kraslice",
-      "name": "Kraslice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/kraslice",
-      "source_file": "functions/[lang]/places/czechia/kraslice.js",
-      "coordinates": {
-        "lat": 50.323722,
-        "lon": 12.517469
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kraslice",
-        "de": "Graslitz",
-        "en": "Kraslice",
-        "es": "Kraslice",
-        "fr": "Kraslice",
-        "it": "Kraslice",
-        "nl": "Kraslice"
-      },
-      "aliases": [
-        "Graslitz",
-        "Kraslice (Graslitz)"
-      ],
-      "editorial_notes": "Město v údolí Svatavy na úpatí západních Krušných hor. Reprezentativním bodem je městské centrum; historické motivy zahrnují strážní hrad Neuhaus doložený roku 1272, povýšení na město roku 1370, svobodné horní město od roku 1541 a dlouhou tradici výroby hudebních nástrojů. Dominantou města je novorománský kostel Božího Těla z let 1892–1896.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-ostrov",
-      "name": "Ostrov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/ostrov",
-      "source_file": "functions/[lang]/places/czechia/ostrov.js",
-      "coordinates": {
-        "lat": 50.305926,
-        "lon": 12.939067
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ostrov",
-        "de": "Schlackenwerth",
-        "en": "Ostrov",
-        "es": "Ostrov",
-        "fr": "Ostrov",
-        "it": "Ostrov",
-        "nl": "Ostrov"
-      },
-      "aliases": [
-        "Ostrov nad Ohří",
-        "Schlackenwerth",
-        "Zlaukowerde"
-      ],
-      "editorial_notes": "Město na úpatí Krušných hor. Historie od 13. století, románsko-raně gotický kostel sv. Jakuba, šlikovské období, sasko-lauenburská barokní rezidence s parkem a piaristickým klášterem; po roce 1945 výrazná nová výstavba spojená s těžbou uranu v Jáchymově.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-kralovice",
-      "name": "Kralovice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/kralovice",
-      "source_file": "functions/[lang]/places/czechia/kralovice.js",
-      "coordinates": {
-        "lat": 49.9795966,
-        "lon": 13.4839299
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kralovice",
-        "de": "Kralowitz",
-        "en": "Kralovice",
-        "es": "Kralovice",
-        "fr": "Kralovice",
-        "it": "Kralovice",
-        "nl": "Kralovice"
-      },
-      "aliases": [
-        "Kralowitz"
-      ],
-      "editorial_notes": "Historické město na severním Plzeňsku poprvé doložené roku 1183. Roku 1547 získalo městská privilegia zásluhou Floriána Gryspeka; ten nechal v letech 1575–1581 přestavět kostel sv. Petra a Pavla. Renesanční chrám se sgrafity uchovává rodinnou hrobku a epitaf Floriána Gryspeka z roku 1593. Město historicky souviselo s cisterciáckým klášterem v Plasích."
-    },
-    {
-      "id": "cz-nyrany",
-      "name": "Nýřany",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_4",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/nyrany",
-      "source_file": "functions/[lang]/places/czechia/nyrany.js",
-      "coordinates": {
-        "lat": 49.7112,
-        "lon": 13.211
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Nýřany",
-        "de": "Nýřany",
-        "en": "Nýřany",
-        "es": "Nýřany",
-        "fr": "Nýřany",
-        "it": "Nýřany",
-        "nl": "Nýřany"
-      },
-      "aliases": [
-        "Nyrany",
-        "Nýřany u Plzně"
-      ],
-      "editorial_notes": "Město severozápadně od Plzně s identitou utvářenou těžbou černého uhlí v plzeňské pánvi, průmyslovým růstem a železnicí. První písemná zmínka pochází ze 13. století; městský status získalo roku 1892. Reprezentativní mapový bod je v centru Nýřan. Samostatná městská destinace, globální nearest-eight scope.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-stribro",
-      "name": "Stříbro",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/stribro",
-      "source_file": "functions/[lang]/places/czechia/stribro.js",
-      "coordinates": {
-        "lat": 49.75295,
-        "lon": 13.00392
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Stříbro",
-        "de": "Mies",
-        "en": "Stříbro",
-        "es": "Stříbro",
-        "fr": "Stříbro",
-        "it": "Stříbro",
-        "nl": "Stříbro"
-      },
-      "aliases": [
-        "Mies",
-        "Stribro"
-      ],
-      "editorial_notes": "Historické královské město nad údolím Mže, písemně doložené roku 1183. Vývoj spojoval obchodní cestu Praha–Plzeň–západ a rudné hornictví, zejména těžbu olova. Reprezentativním bodem je historické centrum u Masarykova náměstí; výraznou dominantou je renesanční kamenný most s mostní branou z let 1555–1560. Samostatná městská destinace v globálním nearest-eight systému. Hlavní fotografií landing page je renesanční kamenný most s mostní branou přes Mži; mapový výřez míří na historické centrum u Masarykova náměstí.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-stod",
-      "name": "Stod",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_4",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/stod",
-      "source_file": "functions/[lang]/places/czechia/stod.js",
-      "coordinates": {
-        "lat": 49.6389,
-        "lon": 13.1661
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Stod",
-        "de": "Stod",
-        "en": "Stod",
-        "es": "Stod",
-        "fr": "Stod",
-        "it": "Stod",
-        "nl": "Stod"
-      },
-      "aliases": [
-        "Staab"
-      ],
-      "editorial_notes": "Město v údolí Radbuzy jihozápadně od Plzně; první písemná zmínka 1235, historicky spojené s premonstrátským klášterem v Chotěšově, roku 1315 povýšeno na městečko s týdenním trhem. Výrazné památky: kostel sv. Maří Magdalény, špitální kaple sv. Jana Nepomuckého a barokní Stará pošta z roku 1747. Od roku 2003 sídlo správního obvodu ORP Stod zahrnujícího 24 obcí. Reprezentativní mapový bod v historickém centru. Samostatná městská destinace, globální nearest-eight scope.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-blovice",
-      "name": "Blovice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_4",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/blovice",
-      "source_file": "functions/[lang]/places/czechia/blovice.js",
-      "coordinates": {
-        "lat": 49.5802,
-        "lon": 13.5422
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Blovice",
-        "de": "Blovice",
-        "en": "Blovice",
-        "es": "Blovice",
-        "fr": "Blovice",
-        "it": "Blovice",
-        "nl": "Blovice"
-      },
-      "aliases": [
-        "Blowitz"
-      ],
-      "editorial_notes": "Město v údolí Úslavy jižně od Plzně; první písemná zmínka 1284 jako trhová ves cisterciáckého kláštera v Pomuku. Zámek Hradiště vznikl roku 1704 na místě starší tvrze a novogotickou podobu získal 1873; zámecký park založen kolem 1775. Od roku 2000 sídlo Muzea jižního Plzeňska, jehož muzejní tradice začala roku 1913. Od roku 2003 centrum ORP zahrnující 19 obcí. Mapa zaměřena mezi historické centrum a zámek. Samostatná městská destinace, globální nearest-eight scope.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-nepomuk",
-      "name": "Nepomuk",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/nepomuk",
-      "source_file": "functions/[lang]/places/czechia/nepomuk.js",
-      "coordinates": {
-        "lat": 49.48639,
-        "lon": 13.58222
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Nepomuk",
-        "de": "Nepomuk",
-        "en": "Nepomuk",
-        "es": "Nepomuk",
-        "fr": "Nepomuk",
-        "it": "Nepomuk",
-        "nl": "Nepomuk"
-      },
-      "aliases": [
-        "Pomuk"
-      ],
-      "editorial_notes": "Historické poutní město v jižním Plzeňsku, jehož počátky souvisejí s cisterciáckým klášterem založeným roku 1144 v nedalekém Pomuku. Tržní a správní centrum klášterní domény, rozvoj spojený také se stříbrným hornictvím a rýžováním zlata; městská práva nejpozději roku 1413. Rodiště Jana z Pomuku (kolem 1340–1393), svatořečeného roku 1729. Dominantou historického centra je barokní poutní chrám sv. Jana Nepomuckého přestavěný v letech 1734–1737 podle návrhu připisovaného Kiliánu Ignáci Dientzenhoferovi; nad městem se zvedá Zelená Hora se zámkem. Reprezentativní souřadnice odpovídají historickému centru Nepomuku."
-    },
-    {
-      "id": "cz-susice",
-      "name": "Sušice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/susice",
-      "source_file": "functions/[lang]/places/czechia/susice.js",
-      "coordinates": {
-        "lat": 49.23127,
-        "lon": 13.51978
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Sušice",
-        "de": "Schüttenhofen",
-        "en": "Sušice",
-        "es": "Sušice",
-        "fr": "Sušice",
-        "it": "Sušice",
-        "nl": "Sušice"
-      },
-      "aliases": [
-        "Schüttenhofen"
-      ],
-      "editorial_notes": "Královské město na zlatonosné Otavě a tradiční brána Šumavy. Historie sahá k privilegím doloženým roku 1273; výraznou dominantou je raně barokní poutní kaple svatých Andělů Strážných na vrchu Stráž (1682–1683). Město proslavila výroba zápalek od roku 1839 a Muzeum Šumavy uchovává příběh sirkařství, šumavského skla i mechanického betlému. Reprezentativní bod je historické centrum u náměstí Svobody. Mapový výřez je zaměřen na náměstí Svobody a bezprostřední historické centrum."
-    },
-    {
-      "id": "cz-vimperk",
-      "name": "Vimperk",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/vimperk",
-      "source_file": "functions/[lang]/places/czechia/vimperk.js",
-      "coordinates": {
-        "lat": 49.05232,
-        "lon": 13.77316
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Vimperk",
-        "de": "Winterberg",
-        "en": "Vimperk",
-        "es": "Vimperk",
-        "fr": "Vimperk",
-        "it": "Vimperk",
-        "nl": "Vimperk"
-      },
-      "aliases": [
-        "Winterberg"
-      ],
-      "editorial_notes": "Historické město na Zlaté stezce v podhůří Šumavy. Hrad založený před rokem 1263 střežil obchodní cestu z Pasova; tržní osada byla roku 1479 povýšena na město a opevněna. Výraznou dominantou je státní zámek, renesančně přestavěný za Rožmberků, a nedaleká předsunutá bašta Haselburg z roku 1479. Město má také tradici knihtisku a sklářství. Reprezentativní mapový bod je náměstí Svobody v historickém centru. Samostatná městská destinace, globální nearest-eight scope. Hlavní fotografií landing page je pohled na renesanční zámek z Pivovarských teras; souřadnice mapového výřezu míří na náměstí Svobody."
-    },
-    {
-      "id": "cz-kasperske-hory",
-      "name": "Kašperské Hory",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/kasperske-hory",
-      "source_file": "functions/[lang]/places/czechia/kasperske-hory.js",
-      "coordinates": {
-        "lat": 49.1438,
-        "lon": 13.5555
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kašperské Hory",
-        "de": "Bergreichenstein",
-        "en": "Kašperské Hory",
-        "es": "Kašperské Hory",
-        "fr": "Kašperské Hory",
-        "it": "Kašperské Hory",
-        "nl": "Kašperské Hory"
-      },
-      "aliases": [
-        "Bergreichenstein",
-        "Reichenstein"
-      ],
-      "editorial_notes": "Královské horní město v centrální Šumavě, poprvé písemně doložené roku 1338. Zlato a hlubinná těžba formovaly město; v 15. století zde fungovalo téměř 40 větších zlatodolů. Hrad Kašperk založil Karel IV. v letech 1356–1361 k ochraně hranice, zlatých dolů a větve Zlaté stezky do Pasova. Historické centrum: náměstí s kostelem sv. Markéty a renesančně-barokní radnicí; další zásadní body: raně gotický kostel sv. Mikuláše, Amálino údolí a hornické pozůstatky. Mapový bod je náměstí v historickém centru."
-    },
-    {
-      "id": "cz-zelezna-ruda",
-      "name": "Železná Ruda",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/zelezna-ruda",
-      "source_file": "functions/[lang]/places/czechia/zelezna-ruda.js",
-      "coordinates": {
-        "lat": 49.1375,
-        "lon": 13.2337
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Železná Ruda",
-        "de": "Markt Eisenstein",
-        "en": "Železná Ruda",
-        "es": "Železná Ruda",
-        "fr": "Železná Ruda",
-        "it": "Železná Ruda",
-        "nl": "Železná Ruda"
-      },
-      "aliases": [
-        "Markt Eisenstein",
-        "Eisenstein",
-        "Železnorudsko"
-      ],
-      "editorial_notes": "Horské město na horním toku Řezné, založené na počátku 16. století u ložisek železné rudy a obchodní stezky přes Šumavu. Roku 1569 doložen hamr a důl pronajatý podnikatelům z Pasova. Od roku 1676 rozvoj sklářství za hraběte Jindřicha Nothaft; místní hutě vyráběly tabulové a zrcadlové sklo. Dominantou je barokní kostel Panny Marie Pomocné z Hvězdy (1727–1732), jehož půdorys má podobu šesticípé hvězdy. Železnice z Plzně do Bavorska byla vybudována v letech 1874–1877; Špičácký tunel měří 1 747 m a dlouho byl nejdelším v Čechách. Reprezentativní bod je historické centrum u kostela; globální nearest-eight destinace.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "cz-blatna",
-      "name": "Blatná",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/blatna",
-      "source_file": "functions/[lang]/places/czechia/blatna.js",
-      "coordinates": {
-        "lat": 49.42472,
-        "lon": 13.88194
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Blatná",
-        "de": "Blatná",
-        "en": "Blatná",
-        "es": "Blatná",
-        "fr": "Blatná",
-        "it": "Blatná",
-        "nl": "Blatná"
-      },
-      "aliases": [
-        "Blatná",
-        "Blatna"
-      ],
-      "editorial_notes": "Jihočeské historické město s vodním zámkem a městskou památkovou zónou. První písemná zmínka 1235; v 15. století sídlo pánů z Rožmitálu. Dne 25. 11. 1465 odtud vyrazilo poselstvo Jaroslava Lva z Rožmitálu na evropskou diplomatickou cestu podporující mírový projekt Jiřího z Poděbrad. Johanka z Rožmitálu se stala českou královnou. Dominantou je vodní zámek s goticko-renesančními prvky a 42ha anglickým parkem s daňky a pávy; v centru kostel Nanebevzetí Panny Marie vysvěcený roku 1515. Mapový bod města leží na náměstí Míru; záběr mapy v zoomu 16 propojuje náměstí, zámek a zámecký park.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "cz-vodnany",
-      "name": "Vodňany",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/vodnany",
-      "source_file": "functions/[lang]/places/czechia/vodnany.js",
-      "coordinates": {
-        "lat": 49.148164,
-        "lon": 14.175874
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Vodňany",
-        "de": "Vodňany",
-        "en": "Vodňany",
-        "es": "Vodňany",
-        "fr": "Vodňany",
-        "it": "Vodňany",
-        "nl": "Vodňany"
-      },
-      "aliases": [
-        "Vodňany",
-        "Vodnany",
-        "Wodnian",
-        "Aquileia Bohemorum",
-        "České Benátky",
-        "Venice of Bohemia"
-      ],
-      "editorial_notes": "Historické jihočeské město na řece Blanici, někdy označované jako Aquileia Bohemorum neboli České Benátky, jehož počátky spadají do druhé poloviny 13. století. Král Jan Lucemburský udělil městu privilegia roku 1336; kolem roku 1400 bylo královským městem. Rybníkářství bylo zásadní součástí jeho hospodářství: od druhé poloviny 15. do 16. století město spravovalo až 30 rybníků; muzeum uchovává knihy o násadách, výlovech a prodeji ryb z let 1589–1615. Historické jádro si zachovalo pravidelný půdorys, části hradeb a bašty z 15. století. Dominantou náměstí je kostel Narození Panny Marie; u mlýnského náhonu stojí kamenný most se sochou sv. Jana Nepomuckého, místo známé jako Vodňanské Benátky. Mapový bod leží na náměstí Svobody a mapový výřez v zoomu 16 zahrnuje historické jádro i okolní vodní kanály.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "cz-milevsko",
-      "name": "Milevsko",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/milevsko",
-      "source_file": "functions/[lang]/places/czechia/milevsko.js",
-      "coordinates": {
-        "lat": 49.4503,
-        "lon": 14.359322
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Milevsko",
-        "de": "Milevsko",
-        "en": "Milevsko",
-        "es": "Milevsko",
-        "fr": "Milevsko",
-        "it": "Milevsko",
-        "nl": "Milevsko"
-      },
-      "aliases": [
-        "Milevsko",
-        "Milevsko Monastery",
-        "Milevský klášter",
-        "Jarlochovo Milevsko",
-        "Milevské maškary"
-      ],
-      "editorial_notes": "Město na severu Písecka s premonstrátskou kanonií založenou Jiřím z Milevska roku 1187. První opat Jarloch (Gerlachus) sepsal letopis navazující na Kosmovu kronikářskou tradici, dochovaný v originále. Klášterní areál zahrnuje románskou trojlodní baziliku Navštívení Panny Marie, kostel sv. Jiljí s kořeny před založením kláštera, Latinskou školu a muzeum. Klášter byl těžce zasažen husity roku 1420. V roce 2020 byl v areálu objeven fragment hřebu spojovaný s relikvií Svatého kříže. Milevské maškary mají podobu organizovaného průvodu od roku 1862; v roce 2026 se průvodu účastnilo rekordních 1 287 masek. Mapový bod je na náměstí Edvarda Beneše, 49.450300, 14.359322.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "cz-sobeslav",
-      "name": "Soběslav",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/sobeslav",
-      "source_file": "functions/[lang]/places/czechia/sobeslav.js",
-      "coordinates": {
-        "lat": 49.2599,
-        "lon": 14.7194
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Soběslav",
-        "de": "Sobieslau",
-        "en": "Soběslav",
-        "es": "Soběslav",
-        "fr": "Soběslav",
-        "it": "Soběslav",
-        "nl": "Soběslav"
-      },
-      "aliases": [
-        "Soběslav",
-        "Sobieslau"
-      ],
-      "editorial_notes": "Rožmberské město na soutoku Lužnice a Černovického potoka. První nepřímá písemná zmínka 1293; privilegium k opevnění podle vzoru královských měst udělil Jindřich III. z Rožmberka roku 1390. Rožmberský hrad založen ve druhé polovině 14. století, dochována věž Hláska, část paláce, hradeb a příkopu; obnovený palác slouží od roku 2010 jako městská knihovna. Podle pozdějšího podání Václava Březana zde byl roku 1394 vězněn Václav IV. Dominantou náměstí je kostel sv. Petra a Pavla s věží vysokou 68 m; poblíž gotický kostel sv. Víta, renesanční Smrčkův dům (1564) a Rožmberský dům spojený s Petrem Vokem a Zuzanou Vojířovou. Reprezentativní mapový bod je náměstí Republiky; hero fotografie zobrazuje kostel sv. Petra a Pavla. Mapový deep link je vystředěn na náměstí Republiky (49.2599, 14.7194), zoom 16.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-veseli-nad-luznici",
-      "name": "Veselí nad Lužnicí",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/veseli-nad-luznici",
-      "source_file": "functions/[lang]/places/czechia/veseli-nad-luznici.js",
-      "coordinates": {
-        "lat": 49.1874,
-        "lon": 14.699
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Veselí nad Lužnicí",
-        "de": "Veselí nad Lužnicí",
-        "en": "Veselí nad Lužnicí",
-        "es": "Veselí nad Lužnicí",
-        "fr": "Veselí nad Lužnicí",
-        "it": "Veselí nad Lužnicí",
-        "nl": "Veselí nad Lužnicí"
-      },
-      "aliases": [
-        "Veselí nad Lužnicí",
-        "Veseli nad Luznici"
-      ],
-      "editorial_notes": "Město na soutoku Lužnice a Nežárky. První písemná zmínka o osadě Wessele pochází z roku 1259; Veselí a Mezimostí byly správně spojeny roku 1943. Významná obchodní křižovatka a od roku 1871 železniční uzel. Historické centrum: renesanční Stará radnice postavená roku 1616 po požáru, Weisův dům se sgrafity (1616–1617, dnes součást Blatského muzea), kostel Povýšení sv. Kříže doložený roku 1259 s gotickým presbytářem a středověkými malbami; historické zvony z let 1493, 1503, 1597 a 1662. Reprezentativní mapový bod je umístěn na náměstí T. G. Masaryka (49.1874, 14.6990), hero fotografie zobrazuje kostel Povýšení sv. Kříže.",
-      "created_from": "new_city_landing_page"
     }
   ]
 }
