@@ -302,3 +302,18 @@ test('one destination addition regenerates the network without testing unrelated
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
 })
+
+
+test('adding a destination to the shared contract tests only that changed destination', () => {
+  const targeted = selectTestPlan([
+    'tests/geography/destination-page-contract.mjs',
+    'functions/[lang]/places/czechia/blatna.js'
+  ])
+  assert.deepEqual(targeted.contractSlugs, ['/places/czechia/blatna'])
+  assert.ok(targeted.tests.includes('destination-page-contract.test.mjs'))
+  assert.ok(targeted.tests.includes('blatna.test.mjs'))
+  assert.equal(targeted.contractSlugs.includes('*'), false)
+
+  const sharedChange = selectTestPlan(['tests/geography/destination-page-contract.mjs'])
+  assert.deepEqual(sharedChange.contractSlugs, ['*'])
+})

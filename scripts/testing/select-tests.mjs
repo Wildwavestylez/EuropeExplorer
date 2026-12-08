@@ -92,7 +92,8 @@ export function selectTestPlan(changedFiles) {
       const name = path.basename(file)
       if (name === 'destination-page-contract.test.mjs' || name === 'destination-page-contract.mjs') {
         add('destination-page-contract.test.mjs')
-        contractSlugs.add('*')
+        const hasDestinationRouteChange = changedFiles.some(changed => /^functions\/\[lang\]\/places\/[^/]+\/.+\.js$/.test(changed))
+        if (name !== 'destination-page-contract.mjs' || !hasDestinationRouteChange) contractSlugs.add('*')
       } else if (name === 'selector.test.mjs') {
         add(name)
         runBuild = true

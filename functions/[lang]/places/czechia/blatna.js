@@ -4,6 +4,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/blatna'
 const NAME = 'Blatná'
+// The map frame deliberately keeps the central square and water castle in one view.
 const CENTER = { lat: '49.42472', lon: '13.88194', zoom: '16' }
 const DESTINATION = { lat: 49.42472, lon: 13.88194 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
