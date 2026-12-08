@@ -282,8 +282,11 @@ export function selectTestPlan(changedFiles) {
         add('destination-page-contract.test.mjs')
       }
       if (candidates.every(name => !existsTest(name)) && !hasSharedContract) {
-        runFullGeography = true
-        reasons.push('destination route has no focused test mapping: ' + file)
+        // An untested single page must not fan out into every city's editorial test.
+        // Cover shared destination rendering/discovery and require the production build.
+        add('destination-discovery.test.mjs')
+        add('pages-functions-relations.test.mjs')
+        reasons.push('destination route has no dedicated test; using shared destination smoke tests: ' + file)
       }
       runBuild = true
       hasApplicationChange = true
@@ -316,18 +319,21 @@ export function selectTestPlan(changedFiles) {
     }
 
     if (file.startsWith('functions/') || file.startsWith('src/') || file.startsWith('public/') || file === 'vite.config.js' || file === 'index.html' || file === 'package.json') {
-      // Unknown application dependencies fail closed to the full suite.
-      runFullGeography = true
+      // Unknown application files get the shared runtime smoke tests, not every city's editorial suite.
+      add('destination-discovery.test.mjs')
+      add('pages-functions-relations.test.mjs')
       runBuild = true
       hasApplicationChange = true
-      reasons.push('unclassified application dependency: ' + file)
+      reasons.push('unclassified application dependency; using shared runtime smoke tests: ' + file)
       continue
     }
 
-    // Unknown non-documentation paths are treated conservatively.
-    runFullGeography = true
+    // Unknown paths still get a production build; a full geography audit is reserved
+    // for explicit full-audit runs and changes to shared geography test fixtures.
+    add('destination-discovery.test.mjs')
+    add('pages-functions-relations.test.mjs')
     runBuild = true
-    reasons.push('unclassified changed path: ' + file)
+    reasons.push('unclassified changed path; using shared runtime smoke tests: ' + file)
   }
 
   if (runFullGeography) {
