@@ -55,8 +55,13 @@ for(const destination of registry.destinations||[]){
 }
 const output=JSON.stringify({photos},null,2)+"\n";
 if(process.argv.includes("--check")){
- const current=fs.existsSync(OUTPUT_PATH)?fs.readFileSync(OUTPUT_PATH,"utf8"):"";
- if(current!==output)throw new Error("Destination photo index is stale. Run npm run geography:photos:generate.");
+ const current=fs.existsSync(OUTPUT_PATH)?JSON.parse(fs.readFileSync(OUTPUT_PATH,"utf8")):{photos:{}};
+ const actual=current.photos||{};
+ const expectedIds=Object.keys(photos),actualIds=Object.keys(actual);
+ const missing=expectedIds.filter(id=>!actual[id]);
+ const extra=actualIds.filter(id=>!photos[id]);
+ const changed=expectedIds.filter(id=>actual[id]&&JSON.stringify(actual[id])!==JSON.stringify(photos[id]));
+ if(missing.length||extra.length||changed.length)throw new Error("Destination photo index is stale. Missing: "+missing.join(", ")+"; extra: "+extra.join(", ")+"; changed: "+changed.join(", ")+". Run npm run geography:photos:generate.");
 }else if(!fs.existsSync(OUTPUT_PATH)||fs.readFileSync(OUTPUT_PATH,"utf8")!==output){
  fs.writeFileSync(OUTPUT_PATH,output);
 }
