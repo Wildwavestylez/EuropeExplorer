@@ -44,7 +44,7 @@ const LANDMARK_PHOTOS={
  "cz-prague-wenceslas-square":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Statue_of_St_Wenceslas.jpg/960px-Statue_of_St_Wenceslas.jpg",alt:"Saint Wenceslas statue at Wenceslas Square in Prague"},
  "cz-prague-orloj":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Astronomical_clock_Prague.jpg/1280px-Astronomical_clock_Prague.jpg",alt:"Prague Astronomical Clock on the south wall of the Old Town Hall"},
  "cz-prague-st-vitus-cathedral":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/West_facade_of_St._Vitus_Cathedral%2C_Prague%2C_Czechia%2C_January_2026.jpg?width=1600",alt:"West façade of St Vitus Cathedral in Prague"},
- "cz-prague-vysehrad":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_from_walls_of_Vysehrad_towards.jpg?width=1280",alt:"Panoramic view of Prague from the walls of Vyšehrad"},
+ "cz-prague-vysehrad":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Praha%2C_Vy%C5%A1ehrad%2C_Chr%C3%A1m_sv._Petra_a_Pavla.jpg?width=1280",alt:"Basilica of Saints Peter and Paul at Vyšehrad, Prague"},
  "it-rome":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Rome_Colosseum_exterior_panorama.jpg/1280px-Rome_Colosseum_exterior_panorama.jpg",alt:"Rome skyline"},
  "it-rome-trastevere":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Trastevere_Roma_Via_Garibaldi_2013_03.jpg/1280px-Trastevere_Roma_Via_Garibaldi_2013_03.jpg",alt:"Historic rooftops of Trastevere from Via Garibaldi"},
  "it-trevi-fountain":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Fontana_di_Trevi_-_panoramio_-_Vlad_Lesnov.jpg/1280px-Fontana_di_Trevi_-_panoramio_-_Vlad_Lesnov.jpg",alt:"Trevi Fountain"},
