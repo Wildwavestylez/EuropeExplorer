@@ -1,5 +1,5 @@
 {
-  "registry_version": 225,
+  "registry_version": 226,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -840,6 +840,47 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-breznice",
+      "name": "Březnice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/breznice",
+      "source_file": "functions/[lang]/places/czechia/breznice.js",
+      "coordinates": {
+        "lat": 49.5574331,
+        "lon": 13.9504147
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Březnice",
+        "de": "Březnice",
+        "en": "Březnice",
+        "es": "Březnice",
+        "fr": "Březnice",
+        "it": "Březnice",
+        "nl": "Březnice"
+      },
+      "aliases": [
+        "Bresnitz",
+        "Breznice"
+      ],
+      "editorial_notes": "Historické město na pomezí středních a jižních Čech, jehož tržní osada je doložena roku 1327. Renesanční zámek vznikl přestavbou gotické tvrze rodu Buziců; v 16. století se zde tajně vzali Filipína Welserová a arcivévoda Ferdinand Tyrolský. Zámecká Lokšanská knihovna z roku 1558 se dochovala v původní podobě. Dalšími výraznými místy jsou jezuitský kostel, židovská čtvrť Lokšany se synagogou, kamenný most přes Vlčavu a barokní pivovar s tradicí od roku 1506. Reprezentativní bod je na náměstí; hero fotografie zobrazuje přední část renesančního zámku, autor Stanislav Dusík, licence CC BY-SA 4.0."
+    },
+    {
       "id": "cz-brno",
       "name": "Brno",
       "country_code": "CZ",
@@ -904,6 +945,49 @@
       ],
       "editorial_notes": "Historické hornické město s městskými právy doloženými roku 1223, renesančně-barokním zámkem s vějířovitým půdorysem a sopečným Uhlířským vrchem s poutním kostelem.",
       "created_from": "city_landing_page_2026"
+    },
+    {
+      "id": "cz-caslav",
+      "name": "Čáslav",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/caslav",
+      "source_file": "functions/[lang]/places/czechia/caslav.js",
+      "coordinates": {
+        "lat": 49.91096,
+        "lon": 15.39057
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Čáslav",
+        "de": "Tschaslau",
+        "en": "Čáslav",
+        "es": "Čáslav",
+        "fr": "Čáslav",
+        "it": "Čáslav",
+        "nl": "Čáslav"
+      },
+      "aliases": [
+        "Tschaslau",
+        "Caslav"
+      ],
+      "editorial_notes": "Královské město vzniklé kolem poloviny 13. století za Přemysla Otakara II. na jedné z hlavních cest mezi Čechami a Moravou. Zachoval se gotický půdorys, asi třetina hradeb se čtyřmi branami a válcová Otakarova věž u bývalé Brodské brány. Chrám sv. Petra a Pavla byl založen na konci 13. století a začlenil starší románský kostel sv. Michala. V červnu 1421 zde zasedal čáslavský zemský sněm, ustanovil dvacetičlennou zemskou vládu a zvolil Jana Žižku. Kosterní pozůstatky nalezené v chrámu roku 1910 jsou s vojevůdcem tradičně spojovány. Město poškodily požáry v letech 1452 a 1522. Hero fotografie: panorama Čáslavi od Filipova, autor VitVit, licence CC BY-SA 4.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     },
     {
       "id": "cz-ceska-lipa",
@@ -1020,6 +1104,50 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-cesky-brod",
+      "name": "Český Brod",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/cesky-brod",
+      "source_file": "functions/[lang]/places/czechia/cesky-brod.js",
+      "coordinates": {
+        "lat": 50.07376,
+        "lon": 14.86074
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Český Brod",
+        "de": "Böhmisch Brod",
+        "en": "Český Brod",
+        "es": "Český Brod",
+        "fr": "Český Brod",
+        "it": "Český Brod",
+        "nl": "Český Brod"
+      },
+      "aliases": [
+        "Böhmisch Brod",
+        "Bohemian Brod",
+        "Cesky Brod"
+      ],
+      "editorial_notes": "Historické gotické město na Trstenické stezce, jehož počátky sahají do 12. století. Podle městských historických materiálů založil tržní osadu pražský biskup Jan I.; kolem roku 1268 ji biskup Jan III. z Dražic povýšil na město Biskupský Brod a název Český Brod je doložen od roku 1315. Král Zikmund povýšil město roku 1437 na královské. Historické jádro tvoří kostel sv. Gotharda s areálem, samostatná zvonice, stará radnice, městské opevnění a dochované sklepy a podzemní prostory. Podlipanské muzeum představuje také bitvu u Lipan z roku 1434. Reprezentativní bod i mapový výřez míří na kostel sv. Gotharda (50.07376, 14.86074); hero fotografie zachycuje kostel sv. Gotharda, autor Prazak, licence CC BY-SA 3.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     },
     {
       "id": "cz-cesky-krumlov",
@@ -1209,6 +1337,48 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-dacice",
+      "name": "Dačice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/dacice",
+      "source_file": "functions/[lang]/places/czechia/dacice.js",
+      "coordinates": {
+        "lat": 49.07965,
+        "lon": 15.43653
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dačice",
+        "de": "Datschitz",
+        "en": "Dačice",
+        "es": "Dačice",
+        "fr": "Dačice",
+        "it": "Dačice",
+        "nl": "Dačice"
+      },
+      "aliases": [
+        "Datschitz",
+        "Dacice"
+      ],
+      "editorial_notes": "Historické město jihozápadní Moravy, poprvé písemně doložené roku 1183; městská práva doložena roku 1377. Rozkvět za Krajířů z Krajku po roce 1459 přinesl renesanční přestavbu, Starý zámek, radnici z roku 1559 a renesanční věž kostela sv. Vavřince z let 1586–1592. Město proslavil vynález kostkového cukru: první kostky vyrobil Jakub Kryštof Rad na podzim 1841 a privilegium získal 23. ledna 1843. Nový zámek je původně renesanční sídlo přestavěné v empírovém stylu. Reprezentativní souřadnice míří na Palackého náměstí; hero fotografie zobrazuje věž a kostel sv. Vavřince, autor ŠJů, CC BY-SA 3.0.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "cz-decin",
       "name": "Děčín",
       "country_code": "CZ",
@@ -1249,6 +1419,49 @@
       ],
       "editorial_notes": "Statutární město na Labi u soutoku s Ploučnicí; přemyslovské hradiště a první písemná zmínka roku 993, královské město založené Přemyslem Otakarem II., zámek spojený s rodem Thun-Hohensteinů do roku 1932, Tyršův most z roku 1933, spojení Děčína a Podmokel roku 1942 a via ferrata na Pastýřské stěně otevřená roku 2014.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-dobris",
+      "name": "Dobříš",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/dobris",
+      "source_file": "functions/[lang]/places/czechia/dobris.js",
+      "coordinates": {
+        "lat": 49.78135,
+        "lon": 14.17875
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dobříš",
+        "de": "Dobříš",
+        "en": "Dobříš",
+        "es": "Dobříš",
+        "fr": "Dobříš",
+        "it": "Dobříš",
+        "nl": "Dobříš"
+      },
+      "aliases": [
+        "Dobrisch",
+        "Dobris"
+      ],
+      "editorial_notes": "Historické město na staré cestě z Prahy k Příbrami, poprvé písemně doložené roku 1252. Středověký hrad Vargač, po požáru roku 1720 přestavěný na sýpku, stojí nad Huťským rybníkem. Zámek získala rodina Mansfeldů roku 1630; po požáru byl v letech 1745–1765 přestavěn do rokokové podoby. Významný areál tvoří francouzská zahrada s oranžerií a anglický park. Dalšími památkami jsou kostel Nejsvětější Trojice z let 1791–1797, kostel Povýšení sv. Kříže a židovský hřbitov založený před polovinou 17. století. Nedaleká Strž ve Staré Huti je spojena s pobytem Karla Čapka a Olgy Scheinpflugové. Reprezentativní bod je v historickém centru mezi Mírovým náměstím a zámkem; hero fotografie zobrazuje zámek Dobříš, autor P.matel, public domain.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     },
     {
       "id": "cz-domazlice",
@@ -2283,6 +2496,49 @@
       ],
       "editorial_notes": "Historické královské město na Ohři s hradem, městským opevněním, Katovou uličkou a františkánským klášterem Čtrnácti svatých pomocníků.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-kaplice",
+      "name": "Kaplice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kaplice",
+      "source_file": "functions/[lang]/places/czechia/kaplice.js",
+      "coordinates": {
+        "lat": 48.73836,
+        "lon": 14.49628
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kaplice",
+        "de": "Kaplice",
+        "en": "Kaplice",
+        "es": "Kaplice",
+        "fr": "Kaplice",
+        "it": "Kaplice",
+        "nl": "Kaplice"
+      },
+      "aliases": [
+        "Kaplitz",
+        "Capliz",
+        "Caplicze"
+      ],
+      "editorial_notes": "Historické město na staré obchodní cestě spojující jižní Čechy s Horním Rakouskem; první písemná zmínka z roku 1257, městská práva od roku 1382. Význam trasy spočíval zejména v přepravě soli. Historické centrum zahrnuje renesanční radnici, kamennou kašnu s pranýřem z roku 1646 a měšťanské domy s renesančními detaily. Výraznou zvláštností jsou dva kostely stojící těsně vedle sebe: gotický kostel sv. Petra a Pavla a kostel sv. Floriána. Kaplice byla roku 1990 vyhlášena městskou památkovou zónou. Reprezentativní mapový bod je v prostoru historického centra u kostela sv. Petra a Pavla; hero fotografie zobrazuje renesanční radnici na náměstí; autorem snímku z roku 2011 je Miloš Hlávka a licence je CC BY-SA 3.0. Souřadnice mapového deep linku 48.73836, 14.49628, zoom 16.",
+      "created_from": "city_landing_page"
     },
     {
       "id": "cz-karlovy-vary",
@@ -4667,6 +4923,50 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-rozmital-pod-tremsinem",
+      "name": "Rožmitál pod Třemšínem",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/rozmital-pod-tremsinem",
+      "source_file": "functions/[lang]/places/czechia/rozmital-pod-tremsinem.js",
+      "coordinates": {
+        "lat": 49.6018,
+        "lon": 13.8648
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rožmitál pod Třemšínem",
+        "de": "Rožmitál pod Třemšínem",
+        "en": "Rožmitál pod Třemšínem",
+        "es": "Rožmitál pod Třemšínem",
+        "fr": "Rožmitál pod Třemšínem",
+        "it": "Rožmitál pod Třemšínem",
+        "nl": "Rožmitál pod Třemšínem"
+      },
+      "aliases": [
+        "Rožmitál",
+        "Rosenthal",
+        "Rozmital pod Tremsinem",
+        "Rožmitál pod Třemšínem"
+      ],
+      "editorial_notes": "Město v kotlině pod Brdy. Reprezentativní bod je historické jádro mezi náměstím a zámkem; mapový výřez zahrnuje renesanční zámek, Podbrdské muzeum a přilehlé ulice. Hlavní příběh propojuje hrad a renesanční zámek pánů z Rožmitála, Johanku z Rožmitálu a hudební odkaz Jakuba Jana Ryby ve Starém Rožmitále. Hero fotografie zachycuje kostel svatého Jana Nepomuckého na náměstí; metadata a licence jsou uvedeny v PHOTO v route souboru.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-roznov-pod-radhostem",
       "name": "Rožnov pod Radhoštěm",
       "country_code": "CZ",
@@ -4791,6 +5091,48 @@
       ],
       "editorial_notes": "Barokní zámek Kolowratů budovaný od roku 1676; Santiniho úpravy a kostel Nejsvětější Trojice, renesanční zvonice se zvonem Kryštof odlitým roku 1602; rodiště Karla Poláčka a synagoga s jeho památníkem. Reprezentativní bod je u zámeckého areálu.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-sedlcany",
+      "name": "Sedlčany",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/sedlcany",
+      "source_file": "functions/[lang]/places/czechia/sedlcany.js",
+      "coordinates": {
+        "lat": 49.66065,
+        "lon": 14.426686
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sedlčany",
+        "de": "Seltschan",
+        "en": "Sedlčany",
+        "es": "Sedlčany",
+        "fr": "Sedlčany",
+        "it": "Sedlčany",
+        "nl": "Sedlčany"
+      },
+      "aliases": [
+        "Seltschan"
+      ],
+      "editorial_notes": "Historické město ve středním Povltaví, poprvé písemně doložené roku 1294 jako trhová ves pánů z Hradce. Roku 1352 získali panství Rožmberkové a roku 1418 městečko obdrželo městská práva a pětilistou růži do znaku. Nejstarší památkou je gotický kostel sv. Martina, vystavěný roku 1374 na místě staršího románského chrámu; opevněný areál s kamennou hradbou, branou a příkopem sloužil jako útočiště. Na náměstí stojí barokní morový sloup z roku 1713, novorenesanční radnice z roku 1903 a bývalá stará radnice se šatlavou, dnes městské muzeum. V letech 1580–1604 patřily Sedlčany Jakubu Krčínovi. Roku 1943 město zasáhlo nucené vystěhování kvůli zřízení cvičiště SS. Hero fotografie zachycuje kostel sv. Martina a zvonici; autor ŠJů, licence CC BY 4.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     },
     {
       "id": "cz-semily",
@@ -5556,6 +5898,48 @@
       "created_from": "new_destination_page"
     },
     {
+      "id": "cz-trhove-sviny",
+      "name": "Trhové Sviny",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/trhove-sviny",
+      "source_file": "functions/[lang]/places/czechia/trhove-sviny.js",
+      "coordinates": {
+        "lat": 48.84185,
+        "lon": 14.63912
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trhové Sviny",
+        "de": "Trhové Sviny",
+        "en": "Trhové Sviny",
+        "es": "Trhové Sviny",
+        "fr": "Trhové Sviny",
+        "it": "Trhové Sviny",
+        "nl": "Trhové Sviny"
+      },
+      "aliases": [
+        "Schweinitz in Böhmen",
+        "Trhove Sviny",
+        "Schweinitz"
+      ],
+      "editorial_notes": "Historické město založené na staré obchodní cestě z Vitorazska do Čech u soutoku Svinenského a Farského potoka; historie od poloviny 13. století. Tržní právo uděleno roku 1481 Vladislavem Jagellonským; obchod se solí, privilegium Karla IV. z roku 1378 a jeho pozdější rozšíření. Žižkovo náměstí má výrazný sklon, historickou radnici s podloubím a šestiúhelníkovou kamennou kašnu z roku 1864. Kostel Nanebevzetí Panny Marie uchovává pozdně gotickou Madonu z roku 1520. Poutní kostel Nejsvětější Trojice jižně od města je významným barokním areálem s motivem čísla tři. Reprezentativní souřadnice směřují do historického centra; hero fotografie zobrazuje kostel Nanebevzetí Panny Marie z Komenského ulice, autorem snímku z prosince 2024 je MartinVeselka, licence CC BY-SA 4.0."
+    },
+    {
       "id": "cz-trinec",
       "name": "Třinec",
       "country_code": "CZ",
@@ -5678,6 +6062,48 @@
         "Turnov"
       ],
       "editorial_notes": "Historické město na Jizeře a přirozená brána do Českého ráje; světové centrum broušení drahokamů a výroby šperků s českými granáty, kamenářské bratrstvo (1715), odborná šperkařská škola (1884), Muzeum Českého ráje (1886), synagoga a Dlaskův statek v Dolánkách."
+    },
+    {
+      "id": "cz-tyn-nad-vltavou",
+      "name": "Týn nad Vltavou",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/tyn-nad-vltavou",
+      "source_file": "functions/[lang]/places/czechia/tyn-nad-vltavou.js",
+      "coordinates": {
+        "lat": 49.2231932,
+        "lon": 14.4212106
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Týn nad Vltavou",
+        "de": "Týn nad Vltavou",
+        "en": "Týn nad Vltavou",
+        "es": "Týn nad Vltavou",
+        "fr": "Týn nad Vltavou",
+        "it": "Týn nad Vltavou",
+        "nl": "Týn nad Vltavou"
+      },
+      "aliases": [
+        "Moldauthein",
+        "Týn Vltavský"
+      ],
+      "editorial_notes": "Historické město na obou březích Vltavy s počátky osídlení v 11. století a první písemnou zmínkou z roku 1229. Od 16. století významné překladiště soli z gmundenské oblasti; vorařství a říční obchod formovaly region až do počátku 20. století. Dominantou náměstí Míru je kostel sv. Jakuba z druhé poloviny 13. století. Městské muzeum představuje vltavíny a loutkářskou tradici spojenou s Matějem Kopeckým. V Bedřichových sadech funguje od roku 1983 otáčivé hlediště. Reprezentativní souřadnice odpovídají náměstí Míru. Titulní fotografie zachycuje kostel sv. Jakuba z Malé Strany přes Vltavu; atribuce a licence jsou převzaty z Wikimedia Commons. Obrazový soubor má přirozený poměr stran 4:3; SSR a Open Graph používají rozměry 1280 × 960. Samostatný SSR test pokrývá všech sedm jazykových variant a nepodporované locale.",
+      "created_from": "city_landing_page"
     },
     {
       "id": "cz-uherske-hradiste",
@@ -6086,6 +6512,49 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-vlasim",
+      "name": "Vlašim",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/vlasim",
+      "source_file": "functions/[lang]/places/czechia/vlasim.js",
+      "coordinates": {
+        "lat": 49.7063,
+        "lon": 14.8975
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vlašim",
+        "de": "Wlaschim",
+        "en": "Vlašim",
+        "es": "Vlašim",
+        "fr": "Vlašim",
+        "it": "Vlašim",
+        "nl": "Vlašim"
+      },
+      "aliases": [
+        "Wlaschim",
+        "Vlasim"
+      ],
+      "editorial_notes": "Historické město na Podblanicku. Dominantou je zámek nad řekou Blanicí, jehož gotické počátky sahají na počátek 14. století; za Trčků z Lípy byl přestavěn v renesančním duchu a Auerspergové mu vtiskli dnešní podobu v 19. století. Auerspergové v poslední čtvrtině 18. století založili v údolí Blanice romantický krajinářský park s pavilony, mosty a třemi novogotickými branami. V zámku sídlí Muzeum Podblanicka. Hero fotografie: Vlašimský zámek, autor VitVit, licence CC BY-SA 4.0. Stav published; produkční nasazení ověřeno 2026-12-09. Indexace ve vyhledávačích zatím neověřena.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
       "id": "cz-vodnany",
       "name": "Vodňany",
       "country_code": "CZ",
@@ -6130,6 +6599,47 @@
       ],
       "editorial_notes": "Historické jihočeské město na řece Blanici, někdy označované jako Aquileia Bohemorum neboli České Benátky, jehož počátky spadají do druhé poloviny 13. století. Král Jan Lucemburský udělil městu privilegia roku 1336; kolem roku 1400 bylo královským městem. Rybníkářství bylo zásadní součástí jeho hospodářství: od druhé poloviny 15. do 16. století město spravovalo až 30 rybníků; muzeum uchovává knihy o násadách, výlovech a prodeji ryb z let 1589–1615. Historické jádro si zachovalo pravidelný půdorys, části hradeb a bašty z 15. století. Dominantou náměstí je kostel Narození Panny Marie; u mlýnského náhonu stojí kamenný most se sochou sv. Jana Nepomuckého, místo známé jako Vodňanské Benátky. Mapový bod leží na náměstí Svobody a mapový výřez v zoomu 16 zahrnuje historické jádro i okolní vodní kanály.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-votice",
+      "name": "Votice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_4",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/votice",
+      "source_file": "functions/[lang]/places/czechia/votice.js",
+      "coordinates": {
+        "lat": 49.639014,
+        "lon": 14.641851
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Votice",
+        "de": "Wotitz",
+        "en": "Votice",
+        "es": "Votice",
+        "fr": "Votice",
+        "it": "Votice",
+        "nl": "Votice"
+      },
+      "aliases": [
+        "Wotitz"
+      ],
+      "editorial_notes": "Historické město na prahu České Sibiře. Komenského náměstí je reprezentativním bodem; hlavní příběh propojuje středověký kostel sv. Václava (zdivo kolem roku 1200; přestavba po požáru 1731), františkánský klášter založený z podnětu Sezimů z Vrtby (stavba od 1627, kostel vysvěcen 1631) a židovský hřbitov s dochovanými náhrobky od roku 1705. Mapa je vystředěna na Komenského náměstí. Stav published; produkční nasazení ověřeno 2026-12-09. Indexace ve vyhledávačích zatím neověřena. Hero fotografie: Wikimedia Commons, autor Standa Sojka, licence CC BY-SA 3.0.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-vrchlabi",
@@ -8629,472 +9139,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-tyn-nad-vltavou",
-      "name": "Týn nad Vltavou",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/tyn-nad-vltavou",
-      "source_file": "functions/[lang]/places/czechia/tyn-nad-vltavou.js",
-      "coordinates": {
-        "lat": 49.2231932,
-        "lon": 14.4212106
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Týn nad Vltavou",
-        "de": "Týn nad Vltavou",
-        "en": "Týn nad Vltavou",
-        "es": "Týn nad Vltavou",
-        "fr": "Týn nad Vltavou",
-        "it": "Týn nad Vltavou",
-        "nl": "Týn nad Vltavou"
-      },
-      "aliases": [
-        "Moldauthein",
-        "Týn Vltavský"
-      ],
-      "editorial_notes": "Historické město na obou březích Vltavy s počátky osídlení v 11. století a první písemnou zmínkou z roku 1229. Od 16. století významné překladiště soli z gmundenské oblasti; vorařství a říční obchod formovaly region až do počátku 20. století. Dominantou náměstí Míru je kostel sv. Jakuba z druhé poloviny 13. století. Městské muzeum představuje vltavíny a loutkářskou tradici spojenou s Matějem Kopeckým. V Bedřichových sadech funguje od roku 1983 otáčivé hlediště. Reprezentativní souřadnice odpovídají náměstí Míru. Titulní fotografie zachycuje kostel sv. Jakuba z Malé Strany přes Vltavu; atribuce a licence jsou převzaty z Wikimedia Commons. Obrazový soubor má přirozený poměr stran 4:3; SSR a Open Graph používají rozměry 1280 × 960. Samostatný SSR test pokrývá všech sedm jazykových variant a nepodporované locale.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "cz-kaplice",
-      "name": "Kaplice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/kaplice",
-      "source_file": "functions/[lang]/places/czechia/kaplice.js",
-      "coordinates": {
-        "lat": 48.73836,
-        "lon": 14.49628
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kaplice",
-        "de": "Kaplice",
-        "en": "Kaplice",
-        "es": "Kaplice",
-        "fr": "Kaplice",
-        "it": "Kaplice",
-        "nl": "Kaplice"
-      },
-      "aliases": [
-        "Kaplitz",
-        "Capliz",
-        "Caplicze"
-      ],
-      "editorial_notes": "Historické město na staré obchodní cestě spojující jižní Čechy s Horním Rakouskem; první písemná zmínka z roku 1257, městská práva od roku 1382. Význam trasy spočíval zejména v přepravě soli. Historické centrum zahrnuje renesanční radnici, kamennou kašnu s pranýřem z roku 1646 a měšťanské domy s renesančními detaily. Výraznou zvláštností jsou dva kostely stojící těsně vedle sebe: gotický kostel sv. Petra a Pavla a kostel sv. Floriána. Kaplice byla roku 1990 vyhlášena městskou památkovou zónou. Reprezentativní mapový bod je v prostoru historického centra u kostela sv. Petra a Pavla; hero fotografie zobrazuje renesanční radnici na náměstí; autorem snímku z roku 2011 je Miloš Hlávka a licence je CC BY-SA 3.0. Souřadnice mapového deep linku 48.73836, 14.49628, zoom 16.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "cz-trhove-sviny",
-      "name": "Trhové Sviny",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/trhove-sviny",
-      "source_file": "functions/[lang]/places/czechia/trhove-sviny.js",
-      "coordinates": {
-        "lat": 48.84185,
-        "lon": 14.63912
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Trhové Sviny",
-        "de": "Trhové Sviny",
-        "en": "Trhové Sviny",
-        "es": "Trhové Sviny",
-        "fr": "Trhové Sviny",
-        "it": "Trhové Sviny",
-        "nl": "Trhové Sviny"
-      },
-      "aliases": [
-        "Schweinitz in Böhmen",
-        "Trhove Sviny",
-        "Schweinitz"
-      ],
-      "editorial_notes": "Historické město založené na staré obchodní cestě z Vitorazska do Čech u soutoku Svinenského a Farského potoka; historie od poloviny 13. století. Tržní právo uděleno roku 1481 Vladislavem Jagellonským; obchod se solí, privilegium Karla IV. z roku 1378 a jeho pozdější rozšíření. Žižkovo náměstí má výrazný sklon, historickou radnici s podloubím a šestiúhelníkovou kamennou kašnu z roku 1864. Kostel Nanebevzetí Panny Marie uchovává pozdně gotickou Madonu z roku 1520. Poutní kostel Nejsvětější Trojice jižně od města je významným barokním areálem s motivem čísla tři. Reprezentativní souřadnice směřují do historického centra; hero fotografie zobrazuje kostel Nanebevzetí Panny Marie z Komenského ulice, autorem snímku z prosince 2024 je MartinVeselka, licence CC BY-SA 4.0."
-    },
-    {
-      "id": "cz-dacice",
-      "name": "Dačice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/dacice",
-      "source_file": "functions/[lang]/places/czechia/dacice.js",
-      "coordinates": {
-        "lat": 49.07965,
-        "lon": 15.43653
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dačice",
-        "de": "Datschitz",
-        "en": "Dačice",
-        "es": "Dačice",
-        "fr": "Dačice",
-        "it": "Dačice",
-        "nl": "Dačice"
-      },
-      "aliases": [
-        "Datschitz",
-        "Dacice"
-      ],
-      "editorial_notes": "Historické město jihozápadní Moravy, poprvé písemně doložené roku 1183; městská práva doložena roku 1377. Rozkvět za Krajířů z Krajku po roce 1459 přinesl renesanční přestavbu, Starý zámek, radnici z roku 1559 a renesanční věž kostela sv. Vavřince z let 1586–1592. Město proslavil vynález kostkového cukru: první kostky vyrobil Jakub Kryštof Rad na podzim 1841 a privilegium získal 23. ledna 1843. Nový zámek je původně renesanční sídlo přestavěné v empírovém stylu. Reprezentativní souřadnice míří na Palackého náměstí; hero fotografie zobrazuje věž a kostel sv. Vavřince, autor ŠJů, CC BY-SA 3.0.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "cz-rozmital-pod-tremsinem",
-      "name": "Rožmitál pod Třemšínem",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/rozmital-pod-tremsinem",
-      "source_file": "functions/[lang]/places/czechia/rozmital-pod-tremsinem.js",
-      "coordinates": {
-        "lat": 49.6018,
-        "lon": 13.8648
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rožmitál pod Třemšínem",
-        "de": "Rožmitál pod Třemšínem",
-        "en": "Rožmitál pod Třemšínem",
-        "es": "Rožmitál pod Třemšínem",
-        "fr": "Rožmitál pod Třemšínem",
-        "it": "Rožmitál pod Třemšínem",
-        "nl": "Rožmitál pod Třemšínem"
-      },
-      "aliases": [
-        "Rožmitál",
-        "Rosenthal",
-        "Rozmital pod Tremsinem",
-        "Rožmitál pod Třemšínem"
-      ],
-      "editorial_notes": "Město v kotlině pod Brdy. Reprezentativní bod je historické jádro mezi náměstím a zámkem; mapový výřez zahrnuje renesanční zámek, Podbrdské muzeum a přilehlé ulice. Hlavní příběh propojuje hrad a renesanční zámek pánů z Rožmitála, Johanku z Rožmitálu a hudební odkaz Jakuba Jana Ryby ve Starém Rožmitále. Hero fotografie zachycuje kostel svatého Jana Nepomuckého na náměstí; metadata a licence jsou uvedeny v PHOTO v route souboru.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-breznice",
-      "name": "Březnice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/breznice",
-      "source_file": "functions/[lang]/places/czechia/breznice.js",
-      "coordinates": {
-        "lat": 49.5574331,
-        "lon": 13.9504147
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Březnice",
-        "de": "Březnice",
-        "en": "Březnice",
-        "es": "Březnice",
-        "fr": "Březnice",
-        "it": "Březnice",
-        "nl": "Březnice"
-      },
-      "aliases": [
-        "Bresnitz",
-        "Breznice"
-      ],
-      "editorial_notes": "Historické město na pomezí středních a jižních Čech, jehož tržní osada je doložena roku 1327. Renesanční zámek vznikl přestavbou gotické tvrze rodu Buziců; v 16. století se zde tajně vzali Filipína Welserová a arcivévoda Ferdinand Tyrolský. Zámecká Lokšanská knihovna z roku 1558 se dochovala v původní podobě. Dalšími výraznými místy jsou jezuitský kostel, židovská čtvrť Lokšany se synagogou, kamenný most přes Vlčavu a barokní pivovar s tradicí od roku 1506. Reprezentativní bod je na náměstí; hero fotografie zobrazuje přední část renesančního zámku, autor Stanislav Dusík, licence CC BY-SA 4.0."
-    },
-    {
-      "id": "cz-dobris",
-      "name": "Dobříš",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/dobris",
-      "source_file": "functions/[lang]/places/czechia/dobris.js",
-      "coordinates": {
-        "lat": 49.78135,
-        "lon": 14.17875
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dobříš",
-        "de": "Dobříš",
-        "en": "Dobříš",
-        "es": "Dobříš",
-        "fr": "Dobříš",
-        "it": "Dobříš",
-        "nl": "Dobříš"
-      },
-      "aliases": [
-        "Dobrisch",
-        "Dobris"
-      ],
-      "editorial_notes": "Historické město na staré cestě z Prahy k Příbrami, poprvé písemně doložené roku 1252. Středověký hrad Vargač, po požáru roku 1720 přestavěný na sýpku, stojí nad Huťským rybníkem. Zámek získala rodina Mansfeldů roku 1630; po požáru byl v letech 1745–1765 přestavěn do rokokové podoby. Významný areál tvoří francouzská zahrada s oranžerií a anglický park. Dalšími památkami jsou kostel Nejsvětější Trojice z let 1791–1797, kostel Povýšení sv. Kříže a židovský hřbitov založený před polovinou 17. století. Nedaleká Strž ve Staré Huti je spojena s pobytem Karla Čapka a Olgy Scheinpflugové. Reprezentativní bod je v historickém centru mezi Mírovým náměstím a zámkem; hero fotografie zobrazuje zámek Dobříš, autor P.matel, public domain.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "cz-sedlcany",
-      "name": "Sedlčany",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/sedlcany",
-      "source_file": "functions/[lang]/places/czechia/sedlcany.js",
-      "coordinates": {
-        "lat": 49.66065,
-        "lon": 14.426686
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Sedlčany",
-        "de": "Seltschan",
-        "en": "Sedlčany",
-        "es": "Sedlčany",
-        "fr": "Sedlčany",
-        "it": "Sedlčany",
-        "nl": "Sedlčany"
-      },
-      "aliases": [
-        "Seltschan"
-      ],
-      "editorial_notes": "Historické město ve středním Povltaví, poprvé písemně doložené roku 1294 jako trhová ves pánů z Hradce. Roku 1352 získali panství Rožmberkové a roku 1418 městečko obdrželo městská práva a pětilistou růži do znaku. Nejstarší památkou je gotický kostel sv. Martina, vystavěný roku 1374 na místě staršího románského chrámu; opevněný areál s kamennou hradbou, branou a příkopem sloužil jako útočiště. Na náměstí stojí barokní morový sloup z roku 1713, novorenesanční radnice z roku 1903 a bývalá stará radnice se šatlavou, dnes městské muzeum. V letech 1580–1604 patřily Sedlčany Jakubu Krčínovi. Roku 1943 město zasáhlo nucené vystěhování kvůli zřízení cvičiště SS. Hero fotografie zachycuje kostel sv. Martina a zvonici; autor ŠJů, licence CC BY 4.0.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "cz-votice",
-      "name": "Votice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_4",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/votice",
-      "source_file": "functions/[lang]/places/czechia/votice.js",
-      "coordinates": {
-        "lat": 49.639014,
-        "lon": 14.641851
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Votice",
-        "de": "Wotitz",
-        "en": "Votice",
-        "es": "Votice",
-        "fr": "Votice",
-        "it": "Votice",
-        "nl": "Votice"
-      },
-      "aliases": [
-        "Wotitz"
-      ],
-      "editorial_notes": "Historické město na prahu České Sibiře. Komenského náměstí je reprezentativním bodem; hlavní příběh propojuje středověký kostel sv. Václava (zdivo kolem roku 1200; přestavba po požáru 1731), františkánský klášter založený z podnětu Sezimů z Vrtby (stavba od 1627, kostel vysvěcen 1631) a židovský hřbitov s dochovanými náhrobky od roku 1705. Mapa je vystředěna na Komenského náměstí. Stav published; produkční nasazení ověřeno 2026-12-09. Indexace ve vyhledávačích zatím neověřena. Hero fotografie: Wikimedia Commons, autor Standa Sojka, licence CC BY-SA 3.0.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-vlasim",
-      "name": "Vlašim",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/vlasim",
-      "source_file": "functions/[lang]/places/czechia/vlasim.js",
-      "coordinates": {
-        "lat": 49.7063,
-        "lon": 14.8975
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Vlašim",
-        "de": "Wlaschim",
-        "en": "Vlašim",
-        "es": "Vlašim",
-        "fr": "Vlašim",
-        "it": "Vlašim",
-        "nl": "Vlašim"
-      },
-      "aliases": [
-        "Wlaschim",
-        "Vlasim"
-      ],
-      "editorial_notes": "Historické město na Podblanicku. Dominantou je zámek nad řekou Blanicí, jehož gotické počátky sahají na počátek 14. století; za Trčků z Lípy byl přestavěn v renesančním duchu a Auerspergové mu vtiskli dnešní podobu v 19. století. Auerspergové v poslední čtvrtině 18. století založili v údolí Blanice romantický krajinářský park s pavilony, mosty a třemi novogotickými branami. V zámku sídlí Muzeum Podblanicka. Hero fotografie: Vlašimský zámek, autor VitVit, licence CC BY-SA 4.0. Stav published; produkční nasazení ověřeno 2026-12-09. Indexace ve vyhledávačích zatím neověřena.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "cz-caslav",
-      "name": "Čáslav",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/caslav",
-      "source_file": "functions/[lang]/places/czechia/caslav.js",
-      "coordinates": {
-        "lat": 49.91096,
-        "lon": 15.39057
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Čáslav",
-        "de": "Tschaslau",
-        "en": "Čáslav",
-        "es": "Čáslav",
-        "fr": "Čáslav",
-        "it": "Čáslav",
-        "nl": "Čáslav"
-      },
-      "aliases": [
-        "Tschaslau",
-        "Caslav"
-      ],
-      "editorial_notes": "Královské město vzniklé kolem poloviny 13. století za Přemysla Otakara II. na jedné z hlavních cest mezi Čechami a Moravou. Zachoval se gotický půdorys, asi třetina hradeb se čtyřmi branami a válcová Otakarova věž u bývalé Brodské brány. Chrám sv. Petra a Pavla byl založen na konci 13. století a začlenil starší románský kostel sv. Michala. V červnu 1421 zde zasedal čáslavský zemský sněm, ustanovil dvacetičlennou zemskou vládu a zvolil Jana Žižku. Kosterní pozůstatky nalezené v chrámu roku 1910 jsou s vojevůdcem tradičně spojovány. Město poškodily požáry v letech 1452 a 1522. Hero fotografie: panorama Čáslavi od Filipova, autor VitVit, licence CC BY-SA 4.0.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
     }
   ]
 }
