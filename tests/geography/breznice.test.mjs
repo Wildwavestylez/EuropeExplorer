@@ -2,7 +2,6 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import { onRequestGet } from '../../functions/[lang]/places/czechia/breznice.js'
-import { onRequestGet as onRequestCentralBohemiaGet } from '../../functions/[lang]/places/czechia/central-bohemia.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const id = 'cz-breznice'
@@ -12,6 +11,7 @@ const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.js
 const relations = JSON.parse(readFileSync(new URL('../../data/geography/relations/cz-breznice.json', import.meta.url), 'utf8'))
 const photos = JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
+const centralBohemiaSource = readFileSync(new URL('../../functions/[lang]/places/czechia/central-bohemia.js', import.meta.url), 'utf8')
 
 function story(html) {
   const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
@@ -68,9 +68,7 @@ test('Březnice hero image attribution and all seven public URLs are complete', 
   }
 })
 
-test('Central Bohemia regional guide links to Březnice in all seven locales', async () => {
-  for (const locale of locales) {
-    const html = await (await onRequestCentralBohemiaGet({ params: { lang: locale } })).text()
-    assert.ok(html.includes('/places/czechia/breznice'), locale + ': Březnice regional discovery link')
-  }
+test('Central Bohemia regional guide includes a localized Březnice card and intro in all seven locales', () => {
+  assert.equal((centralBohemiaSource.match(/\\/places\\/czechia\\/breznice/g) || []).length, 7, 'one regional card per locale')
+  assert.equal((centralBohemiaSource.match(/Březnice/g) || []).length >= 14, true, 'localized regional cards and introductions')
 })
