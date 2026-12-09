@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {buildLocalLandmarkRelations,haversineKm} from "../../scripts/geography/generate-local-relations.mjs";
 import {validateRegistry} from "../../scripts/geography/validate-registry.mjs";
 import {localLandmarkDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
+import {onRequestGet as orlojGet} from "../../functions/[lang]/places/czechia/prague/orloj.js";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import geographySchema from "../../data/geography/registry.schema.json" assert {type:"json"};
@@ -149,10 +150,23 @@ test("Prague landmark hub cards include their dedicated Wikimedia photos",async(
   ["cz-prague-charles-bridge","Charles_Bridge_in_Old_Prague"],
   ["cz-prague-national-theatre","National_Theatre_Prague_2026"],
   ["cz-prague-old-town","Prague_old_town_square_panorama"],
-  ["cz-prague-wenceslas-square","Statue_of_St_Wenceslas"]
+  ["cz-prague-wenceslas-square","Statue_of_St_Wenceslas"],
+  ["cz-prague-orloj","Astronomical_clock_Prague"]
  ]){
   assert.ok(html.includes(id)===false || html.includes(file),"expected Prague landmark image "+id);
   assert.ok(html.includes(file),"image URL missing for "+id);
  }
- assert.equal((html.match(/class="destination-local-card-media"/g)||[]).length,5);
+ assert.equal((html.match(/class="destination-local-card-media"/g)||[]).length,6);
+});
+
+test("Prague Astronomical Clock renders seven localized landmark pages with map and parent navigation",async()=>{
+ for(const lang of ["cs","de","en","es","fr","it","nl"]){
+  const response=await orlojGet({params:{lang}});
+  assert.equal(response.status,200,lang);
+  const html=await response.text();
+  assert.ok(html.includes("Astronomical_clock_Prague.jpg"),lang+": hero photo");
+  assert.ok(html.includes("/"+lang+"/places/czechia/prague"),lang+": parent city navigation");
+  assert.ok(html.includes("view=map"),lang+": map CTA");
+  assert.ok(html.includes("hreflang"),lang+": localized alternates");
+ }
 });

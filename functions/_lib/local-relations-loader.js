@@ -5,6 +5,7 @@ const loaders = {
   "cz-prague-charles-bridge": () => import("../../data/geography/local-relations/cz-prague-charles-bridge.json", { assert: { type: "json" } }),
   "cz-prague-national-theatre": () => import("../../data/geography/local-relations/cz-prague-national-theatre.json", { assert: { type: "json" } }),
   "cz-prague-old-town": () => import("../../data/geography/local-relations/cz-prague-old-town.json", { assert: { type: "json" } }),
+  "cz-prague-orloj": () => import("../../data/geography/local-relations/cz-prague-orloj.json", { assert: { type: "json" } }),
   "cz-prague-wenceslas-square": () => import("../../data/geography/local-relations/cz-prague-wenceslas-square.json", { assert: { type: "json" } }),
   "it-castel-sant-angelo": () => import("../../data/geography/local-relations/it-castel-sant-angelo.json", { assert: { type: "json" } }),
   "it-colosseum": () => import("../../data/geography/local-relations/it-colosseum.json", { assert: { type: "json" } }),

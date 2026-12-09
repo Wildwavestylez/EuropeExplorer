@@ -9684,6 +9684,53 @@
       "editorial_notes": "Samostatná památková stránka věnovaná vyhlazení Lidic 10. června 1942 a paměti obětí. Nacistická odveta následovala po atentátu na Reinharda Heydricha; podezření vůči obci nebylo podloženo důkazy. Oficiální Památník Lidice uvádí 173 zastřelených mužů a 340 zavražděných obyvatel; 82 dětí bylo zavražděno v Chełmnu. Nová obec vznikla nedaleko původního místa. Zdroje: https://www.lidice-memorial.cz/en/memorial/memorial-and-reverent-area/history-of-the-village-lidice/ ; https://encyclopedia.ushmm.org/content/en/article/lidice. Reprezentativní bod označuje pietní území; fotografie Miaow Miaow, public domain: https://commons.wikimedia.org/wiki/File:Lidice_CZ_overall_view_from_south.JPG. Nasazení na Cloudflare Pages ověřeno 2026-12-09; production deployment 95092a6e-769b-4408-b02d-d0c8c69aae85.",
       "created_from": "landmark_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "cz-prague-orloj",
+      "name": "Pražský orloj",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/orloj",
+      "source_file": "functions/[lang]/places/czechia/prague/orloj.js",
+      "coordinates": {
+        "lat": 50.087,
+        "lon": 14.4209
+      },
+      "parent_id": "cz-prague",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pražský orloj",
+        "de": "Prager astronomische Uhr",
+        "en": "Prague Astronomical Clock",
+        "es": "Reloj astronómico de Praga",
+        "fr": "Horloge astronomique de Prague",
+        "it": "Orologio astronomico di Praga",
+        "nl": "Astronomische klok van Praag"
+      },
+      "aliases": [
+        "Staroměstský orloj",
+        "Prague Orloj",
+        "Prague Astronomical Clock",
+        "Old Town Astronomical Clock"
+      ],
+      "editorial_notes": "Samostatná stránka věnovaná samotnému orloji: jeho mechanismu, astronomickému ciferníku, kalendářní desce a apoštolům; nepokrývá celé Staroměstské náměstí ani Staroměstskou radnici.",
+      "created_from": "new_destination_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 248
