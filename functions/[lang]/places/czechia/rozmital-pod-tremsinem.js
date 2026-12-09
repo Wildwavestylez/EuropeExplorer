@@ -4,6 +4,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/rozmital-pod-tremsinem'
 const NAME = 'Rožmitál pod Třemšínem'
+// Editorial facts checked against the municipal information centre and Brdy-Podbrdsko tourism portal.
 const CENTER = { lat: '49.6018', lon: '13.8648', zoom: '16' }
 const DESTINATION = { lat: 49.6018, lon: 13.8648 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
