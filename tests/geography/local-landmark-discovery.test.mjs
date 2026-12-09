@@ -141,3 +141,18 @@ test("landmark renderer ignores stale cross-parent, cross-group, duplicate, self
  assert.ok(!html.includes(localeMissing.route));
  assert.equal((html.match(new RegExp(same.route.replaceAll("/","\\/"),"g"))||[]).length,1);
 });
+
+test("Prague landmark hub cards include their dedicated Wikimedia photos",async()=>{
+ const html=await localLandmarkDiscoveryHtml("cs","cz-prague");
+ for(const [id,file] of [
+  ["cz-prague-castle","Night_view_of_the_Castle_and_Charles_Bridge"],
+  ["cz-prague-charles-bridge","Charles_Bridge_in_Old_Prague"],
+  ["cz-prague-national-theatre","National_Theatre_Prague_2026"],
+  ["cz-prague-old-town","Prague_old_town_square_panorama"],
+  ["cz-prague-wenceslas-square","Statue_of_St_Wenceslas"]
+ ]){
+  assert.ok(html.includes(id)===false || html.includes(file),"expected Prague landmark image "+id);
+  assert.ok(html.includes(file),"image URL missing for "+id);
+ }
+ assert.equal((html.match(/class="destination-local-card-media"/g)||[]).length,5);
+});
