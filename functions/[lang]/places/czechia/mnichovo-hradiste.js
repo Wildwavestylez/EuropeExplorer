@@ -4,8 +4,8 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/mnichovo-hradiste'
 const NAME = 'Mnichovo Hradiště'
-const CENTER = { lat: '50.5272056', lon: '14.9713361', zoom: '16' }
-const DESTINATION = { lat: 50.5272056, lon: 14.9713361 }
+const CENTER = { lat: '50.52517', lon: '14.972595', zoom: '16' }
+const DESTINATION = { lat: 50.5227606, lon: 14.9742328 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
   src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Z%C3%A1mek_Mnichovo_Hradi%C5%A1t%C4%9B_%284%29.jpg?width=1600',
