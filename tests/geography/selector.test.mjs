@@ -124,6 +124,7 @@ test('spatial implementation changes select their dedicated validation group wit
 test('destination registry changes regenerate geography without re-testing unrelated city pages', () => {
   const plan = selectTestPlan(['data/geography/registry.json'])
   assert.deepEqual(plan.tests, ['destination-discovery.test.mjs', 'local-landmark-discovery.test.mjs'])
+  assert.equal(plan.tests.length,2,"registry changes select only the two focused discovery suites")
   assert.equal(plan.runSpatial, true)
   assert.equal(plan.runSpatialTests, false)
   assert.equal(plan.runLocal, true)

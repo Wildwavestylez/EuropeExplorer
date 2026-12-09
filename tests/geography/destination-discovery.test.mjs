@@ -70,6 +70,8 @@ test("Prague is a global city hub with seven isolated local landmark guides",asy
  assert.equal(cathedral.significance_tier,"tier_1");
  assert.equal(cathedral.parent_id,"cz-prague");
  assert.equal(cathedral.discovery_scope,"local_cluster");
+ assert.equal(cathedral.local_discovery_mode,"nearest_eight");
+ assert.equal(cathedral.local_discovery_group,"landmarks");
  for(const lang of locales){
   const source=await pragueRoute.onRequestGet({params:{lang}});
   assert.equal(source.status,200,lang);
