@@ -1,7 +1,7 @@
 {
-  "registry_version": 211,
+  "registry_version": 212,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "supported_languages": [
     "cs",
     "de",
@@ -8798,6 +8798,50 @@
       ],
       "editorial_notes": "Historické město jihozápadní Moravy, poprvé písemně doložené roku 1183; městská práva doložena roku 1377. Rozkvět za Krajířů z Krajku po roce 1459 přinesl renesanční přestavbu, Starý zámek, radnici z roku 1559 a renesanční věž kostela sv. Vavřince z let 1586–1592. Město proslavil vynález kostkového cukru: první kostky vyrobil Jakub Kryštof Rad na podzim 1841 a privilegium získal 23. ledna 1843. Nový zámek je původně renesanční sídlo přestavěné v empírovém stylu. Reprezentativní souřadnice míří na Palackého náměstí; hero fotografie zobrazuje věž a kostel sv. Vavřince, autor ŠJů, CC BY-SA 3.0.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-rozmital-pod-tremsinem",
+      "name": "Rožmitál pod Třemšínem",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/rozmital-pod-tremsinem",
+      "source_file": "functions/[lang]/places/czechia/rozmital-pod-tremsinem.js",
+      "coordinates": {
+        "lat": 49.6018,
+        "lon": 13.8648
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rožmitál pod Třemšínem",
+        "de": "Rožmitál pod Třemšínem",
+        "en": "Rožmitál pod Třemšínem",
+        "es": "Rožmitál pod Třemšínem",
+        "fr": "Rožmitál pod Třemšínem",
+        "it": "Rožmitál pod Třemšínem",
+        "nl": "Rožmitál pod Třemšínem"
+      },
+      "aliases": [
+        "Rožmitál",
+        "Rosenthal",
+        "Rozmital pod Tremsinem",
+        "Rožmitál pod Třemšínem"
+      ],
+      "editorial_notes": "Město v kotlině pod Brdy. Reprezentativní bod je historické jádro v okolí náměstí a zámku; mapa je vystředěna na centrum. Hlavní příběh propojuje hrad a renesanční zámek pánů z Rožmitála, Johanku z Rožmitálu a hudební odkaz Jakuba Jana Ryby ve Starém Rožmitále. Hero fotografie zachycuje zámek; metadata a licence jsou uvedeny v PHOTO v route souboru.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
