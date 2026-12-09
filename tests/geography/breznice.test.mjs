@@ -13,7 +13,7 @@ const photos = JSON.parse(readFileSync(new URL('../../data/geography/destination
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 
 function story(html) {
-  const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\\S]*?<\/h2><p>([\s\\S]*?)<\/p>/)
+  const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
   assert.ok(match, 'editorial story must be rendered')
   return match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
 }
