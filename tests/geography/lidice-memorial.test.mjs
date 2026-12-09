@@ -30,6 +30,6 @@ test('Lidice Memorial renders seven localized pages with verified history and ph
   assert.ok(!html.includes('postalCode'),locale+': no postal data in public schema')
   const a=html.indexOf('<section class="story"'),b=html.indexOf('<p>',a)+3,c=html.indexOf('</p>',b)
   assert.ok(c-b>=700&&c-b<=800,locale+': story length '+(c-b))
-  assert.deepEqual(inspectDestinationHtml(html,{locale,slug,name:'Památník Lidice',lat,lon}),[],locale)
+  assert.deepEqual(inspectDestinationHtml(html,{locale,slug,name:'Památník Lidice',lat,lon,entityType:'TouristAttraction'}),[],locale)
  }
 })
