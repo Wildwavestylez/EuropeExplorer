@@ -9,11 +9,11 @@ const CENTER = { lat: '49.5574331', lon: '13.9504147', zoom: '16' }
 const DESTINATION = { lat: 49.5574331, lon: 13.9504147 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/B%C5%99eznice_%2C_renesan%C4%8Dn%C3%AD_z%C3%A1mek.jpg/1280px-B%C5%99eznice_%2C_renesan%C4%8Dn%C3%AD_z%C3%A1mek.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:B%C5%99eznice_,_renesan%C4%8Dn%C3%AD_z%C3%A1mek.jpg',
-  author: 'Stanislav Dusík',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/B%C5%99eznice%2C_ka%C5%A1na.jpg?width=1280',
+  filePage: 'https://commons.wikimedia.org/wiki/File:B%C5%99eznice,_ka%C5%A1na.jpg',
+  author: 'Juandev',
+  license: 'CC BY-SA 3.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
 }
 const COUNTRY = { cs: 'Česká republika', de: 'Tschechien', en: 'Czechia', es: 'Chequia', fr: 'Tchéquie', it: 'Cechia', nl: 'Tsjechië' }
 // The regional breadcrumb is contextual; Central Bohemia keeps its own curated hub-card selection.
@@ -31,7 +31,7 @@ const LANGS = {
     "story": "Březnice vyrostla u obchodní cesty mezi středními a jižními Čechami. Ve 13. století zde stála tvrz rodu Buziců a tržní městečko je písemně doloženo roku 1327. Hrad později zažil husitské války; v 16. století jej Lokšanové přestavěli na renesanční zámek. Právě zde se tajně vzali Filipína Welserová a arcivévoda Ferdinand Tyrolský. V zámecké věži se dochovala Lokšanská knihovna z roku 1558, nejstarší zámecký knihovní sál v Čechách zachovaný v původní podobě. Historické centrum doplňuje jezuitský kostel a židovská čtvrť Lokšany se synagogou z 18. století. Kamenný most přes Vlčavu a barokní pivovar připomínají řemeslnou minulost; pivo se tu vařilo už roku 1506. Březnice tak propojuje šlechtické příběhy s dějinami židovské komunity i každodenním životem města.",
     "factLabel": "Věděli jste?",
     "fact": "V zámecké věži se dochovala Lokšanská knihovna z roku 1558, považovaná za nejstarší zámecký knihovní sál v Čechách zachovaný v původní podobě.",
-    "imageAlt": "Renesanční zámek Březnice s výraznou věží a sgrafitovou fasádou",
+    "imageAlt": "Kamenná kašna na náměstí v historickém centru Březnice",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -46,7 +46,7 @@ const LANGS = {
     "story": "Březnice entstand an einer Handelsstraße zwischen Mittel- und Südböhmen. Eine Burg der Familie Buzic ist im 13. Jahrhundert belegt; 1327 erscheint der Marktort in den Quellen. Im 16. Jahrhundert bauten die Lokšans die Burg zum Renaissance-Schloss um. Hier heirateten Philippine Welser und Erzherzog Ferdinand von Tirol heimlich. Die Lokšanská-Bibliothek von 1558 blieb im Schlossturm in ihrer ursprünglichen Form erhalten und gilt als ältester Schlossbibliothekssaal Böhmens. Zur Altstadt zählen die Jesuitenkirche und das jüdische Viertel Lokšany mit seiner Synagoge aus dem 18. Jahrhundert. Die steinerne Brücke über die Vlčava und die barocke Brauerei ergänzen das Bild; Bier wurde in Březnice bereits 1506 gebraut. So treffen hier Adelsgeschichte, jüdisches Erbe und Handwerk aufeinander.",
     "factLabel": "Schon gewusst?",
     "fact": "Die Lokšanská-Bibliothek im Schlossturm stammt aus dem Jahr 1558 und ist in ihrer ursprünglichen Gestalt erhalten.",
-    "imageAlt": "Renaissance-Schloss Březnice mit seinem markanten Turm und der Sgraffitofassade",
+    "imageAlt": "Historischer Brunnen auf dem Marktplatz von Březnice",
     "back": "Zurück zu Europe Explorer"
   },
   "en": {
@@ -61,7 +61,7 @@ const LANGS = {
     "story": "Březnice grew along a trade route between Central and South Bohemia. A stronghold of the Buzic family stood here in the 13th century, and the market town is documented in 1327. In the 16th century, the Lokšans rebuilt the castle as a Renaissance residence. It was here that Philippine Welser and Archduke Ferdinand of Tyrol secretly married. The tower preserves the Lokšanská Library of 1558, the oldest chateau library hall in Bohemia to survive in its original form. The historic centre also includes the Jesuit church and the Jewish quarter of Lokšany with its 18th-century synagogue. A stone bridge across the Vlčava and a Baroque brewery recall the town’s craft heritage; beer was brewed here as early as 1506. Březnice brings together aristocratic stories, Jewish heritage and craft traditions.",
     "factLabel": "Did you know?",
     "fact": "The Lokšanská Library in the castle tower dates from 1558 and has survived in its original form.",
-    "imageAlt": "Renaissance Březnice Castle with its distinctive tower and sgraffito façade",
+    "imageAlt": "Historic fountain in the main square of Březnice",
     "back": "Back to Europe Explorer"
   },
   "es": {
@@ -76,7 +76,7 @@ const LANGS = {
     "story": "Březnice creció junto a una ruta comercial entre Bohemia Central y Bohemia del Sur. En el siglo XIII existía aquí una fortaleza de la familia Buzic y el mercado aparece documentado en 1327. En el siglo XVI, los Lokšan transformaron el castillo en una residencia renacentista. Aquí se casaron en secreto Filipina Welser y el archiduque Fernando del Tirol. En la torre se conserva la biblioteca Lokšanská de 1558, la sala bibliotecaria más antigua de Bohemia conservada en su forma original. El centro histórico reúne la iglesia jesuita y el barrio judío de Lokšany con su sinagoga del siglo XVIII. Un puente de piedra sobre el río Vlčava y una cervecería barroca recuerdan la tradición artesanal; aquí se elaboraba cerveza ya en 1506. Březnice conserva un patrimonio diverso.",
     "factLabel": "¿Sabías que…?",
     "fact": "La biblioteca Lokšanská, situada en la torre del castillo, data de 1558 y conserva su forma original.",
-    "imageAlt": "Castillo renacentista de Březnice con su torre y fachada esgrafiada",
+    "imageAlt": "Fuente histórica en la plaza principal de Březnice",
     "back": "Volver a Europe Explorer"
   },
   "fr": {
@@ -91,7 +91,7 @@ const LANGS = {
     "story": "Březnice s’est développée le long d’une route commerciale entre la Bohême centrale et la Bohême du Sud. Une forteresse de la famille Buzic existait ici au XIIIe siècle ; le bourg marchand est attesté en 1327. Au XVIe siècle, les Lokšan transformèrent le château en résidence Renaissance. C’est ici que Philippine Welser et l’archiduc Ferdinand de Tyrol se marièrent secrètement. La bibliothèque Lokšanská de 1558 subsiste dans la tour, dans son état d’origine. Le centre historique comprend l’église des Jésuites et le quartier juif de Lokšany avec sa synagogue du XVIIIe siècle. Le pont de pierre et la brasserie baroque rappellent l’ancien artisanat. Březnice mêle histoire aristocratique, mémoire juive et artisanat.",
     "factLabel": "Le saviez-vous ?",
     "fact": "La bibliothèque Lokšanská, dans la tour du château, date de 1558 et a conservé son aménagement d’origine.",
-    "imageAlt": "Château Renaissance de Březnice, sa tour caractéristique et sa façade à sgraffites",
+    "imageAlt": "Fontaine historique sur la place principale de Březnice",
     "back": "Retour à Europe Explorer"
   },
   "it": {
@@ -106,7 +106,7 @@ const LANGS = {
     "story": "Březnice nacque lungo una via commerciale tra la Boemia centrale e quella meridionale. Nel XIII secolo qui sorgeva una fortezza della famiglia Buzic; il borgo di mercato è documentato dal 1327. Nel XVI secolo i Lokšan trasformarono il castello in una residenza rinascimentale. Qui si sposarono in segreto Filipina Welser e l’arciduca Ferdinando del Tirolo. Nella torre si conserva la biblioteca Lokšanská del 1558, la più antica biblioteca di castello boema conservata nella forma originaria. Il centro storico comprende la chiesa dei Gesuiti e il quartiere ebraico di Lokšany con la sinagoga del XVIII secolo. Un ponte in pietra sulla Vlčava e un birrificio barocco ricordano le tradizioni artigiane; qui si produceva birra già nel 1506. Březnice conserva un patrimonio ricco.",
     "factLabel": "Lo sapevi?",
     "fact": "La biblioteca Lokšanská, nella torre del castello, risale al 1558 e conserva la sua struttura originaria.",
-    "imageAlt": "Castello rinascimentale di Březnice con la sua torre e la facciata a sgraffito",
+    "imageAlt": "Fontana storica nella piazza principale di Březnice",
     "back": "Torna a Europe Explorer"
   },
   "nl": {
@@ -121,11 +121,10 @@ const LANGS = {
     "story": "Březnice ontstond langs een handelsroute tussen Midden- en Zuid-Bohemen. In de 13e eeuw stond hier een burcht van de familie Buzic; de marktplaats wordt vanaf 1327 schriftelijk vermeld. In de 16e eeuw verbouwde de familie Lokšan het kasteel tot een renaissanceverblijf. Hier trouwden Philippine Welser en aartshertog Ferdinand van Tirol in het geheim. In de kasteeltoren bleef de Lokšanská-bibliotheek uit 1558 bewaard, de oudste bewaard gebleven kasteelbibliotheekzaal van Bohemen. Het historische centrum omvat de jezuïetenkerk en de Joodse wijk Lokšany met haar synagoge uit de 18e eeuw. Een stenen brug over de Vlčava en een barokke brouwerij herinneren aan het ambachtelijke verleden; hier werd al in 1506 bier gebrouwen. Březnice verbindt adel, Joods erfgoed en ambacht.",
     "factLabel": "Wist je dat?",
     "fact": "De Lokšanská-bibliotheek in de kasteeltoren dateert uit 1558 en is in haar oorspronkelijke vorm bewaard gebleven.",
-    "imageAlt": "Renaissancekasteel Březnice met de karakteristieke toren en sgrafitto-gevel",
+    "imageAlt": "Historische fontein op het marktplein van Březnice",
     "back": "Terug naar Europe Explorer"
   }
 }
-
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
 }
@@ -157,7 +156,7 @@ export async function onRequestGet({ params }) {
     '<title>' + escapeHtml(t.title) + '</title><meta name="description" content="' + escapeHtml(t.description) + '">',
     '<link rel="canonical" href="' + canonical + '"><link rel="alternate" hreflang="x-default" href="' + SITE + '/en' + SLUG + '">' + alternates,
     '<meta name="robots" content="index,follow,max-image-preview:large">',
-    '<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="' + t.locale + '"><meta property="og:title" content="' + escapeHtml(t.title) + '"><meta property="og:description" content="' + escapeHtml(t.description) + '"><meta property="og:url" content="' + canonical + '"><meta property="og:image" content="' + PHOTO.src + '"><meta property="og:image:secure_url" content="' + PHOTO.src + '"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="' + escapeHtml(t.imageAlt) + '"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="853">',
+    '<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="' + t.locale + '"><meta property="og:title" content="' + escapeHtml(t.title) + '"><meta property="og:description" content="' + escapeHtml(t.description) + '"><meta property="og:url" content="' + canonical + '"><meta property="og:image" content="' + PHOTO.src + '"><meta property="og:image:secure_url" content="' + PHOTO.src + '"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="' + escapeHtml(t.imageAlt) + '"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="960">',
     '<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="' + PHOTO.src + '"><meta name="twitter:image:alt" content="' + escapeHtml(t.imageAlt) + '">',
     '<script type="application/ld+json">' + JSON.stringify(jsonLd).replace(/</g, '\\u003c') + '</script>',
     '<style>',
