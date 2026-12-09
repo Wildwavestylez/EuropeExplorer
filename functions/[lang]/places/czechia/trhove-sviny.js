@@ -7,11 +7,11 @@ const NAME = 'Trhové Sviny'
 const DESTINATION = { lat: '48.84185', lon: '14.63912', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Trhov%C3%A9_Sviny_-_v%C3%BDchodn%C3%AD_konec_Komensk%C3%A9ho_ulice%2C_v_pozad%C3%AD_kostel_Nanebevzet%C3%AD_Panny_Marie_%28stav_prosinec_2024%29.jpg?width=1280',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Trhov%C3%A9_Sviny_-_v%C3%BDchodn%C3%AD_konec_Komensk%C3%A9ho_ulice%2C_v_pozad%C3%AD_kostel_Nanebevzet%C3%AD_Panny_Marie_%28stav_prosinec_2024%29.jpg',
-  author: 'MartinVeselka / Wikimedia Commons',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Trhov%C3%A9-Sviny-Nanebevzet%C3%AD-Panny-Marie.jpg?width=1280',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Trhov%C3%A9-Sviny-Nanebevzet%C3%AD-Panny-Marie.jpg',
+  author: 'Mgr. Zdeněk Kubeš',
+  license: 'CC BY-SA 3.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
 }
 const COUNTRY = { cs:'Česká republika', de:'Tschechien', en:'Czechia', es:'Chequia', fr:'Tchéquie', it:'Cechia', nl:'Tsjechië' }
 const REGION = { cs:'Jižní Čechy', de:'Südböhmen', en:'South Bohemia', es:'Bohemia del Sur', fr:'Bohême du Sud', it:'Boemia meridionale', nl:'Zuid-Bohemen' }
