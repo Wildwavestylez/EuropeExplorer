@@ -21,7 +21,7 @@ test('Lidice Memorial renders seven localized pages with verified history and ph
   assert.ok(html.includes('view=map&country=CZ&lat='+lat+'&lon='+lon+'&zoom=16&lang='+locale),locale+': map deep link')
   assert.ok(html.includes('Photo: Michal Ritter'),locale+': photo author')
   assert.ok(html.includes('CC BY-SA 3.0'),locale+': public-domain notice')
-  assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Pam%C3%A1tn%C3%ADk_Lidice_,_památník_věnovaný_obětovným_dětem.jpg'),locale+': source file')
+  assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Pam%C3%A1tn%C3%ADk_Lidice_,_pam%C3%A1tn%C3%ADk_v%C4%9Bnovan%C3%BD_ob%C4%9Btovn%C3%BDm_d%C4%9Btem.jpg'),locale+': source file')
   assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/3.0/'),locale+': license information')
   assert.match(html,/class="hero-photo"[^>]+width="1280" height="960" alt=/,locale+': natural image dimensions')
   assert.ok(html.includes('"latitude":50.1443444,"longitude":14.1997444'),locale+': structured coordinates')
