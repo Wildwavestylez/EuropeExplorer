@@ -37,6 +37,11 @@ export function localClusterDiscoveryHtml(lang,id){
 }
 
 const LANDMARK_PHOTOS={
+ "cz-prague-castle":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg/1280px-Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg",alt:"Prague Castle at night above the Vltava"},
+ "cz-prague-charles-bridge":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Charles_Bridge_in_Old_Prague.jpg/1280px-Charles_Bridge_in_Old_Prague.jpg",alt:"Charles Bridge in Prague"},
+ "cz-prague-national-theatre":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/National_Theatre_Prague_2026.JPG?width=1280",alt:"National Theatre in Prague"},
+ "cz-prague-old-town":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Prague_old_town_square_panorama.jpg/1280px-Prague_old_town_square_panorama.jpg",alt:"Old Town Square in Prague"},
+ "cz-prague-wenceslas-square":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Statue_of_St_Wenceslas.jpg/960px-Statue_of_St_Wenceslas.jpg",alt:"Saint Wenceslas statue at Wenceslas Square in Prague"},
  "it-rome":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Rome_Colosseum_exterior_panorama.jpg/1280px-Rome_Colosseum_exterior_panorama.jpg",alt:"Rome skyline"},
  "it-rome-trastevere":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Trastevere_Roma_Via_Garibaldi_2013_03.jpg/1280px-Trastevere_Roma_Via_Garibaldi_2013_03.jpg",alt:"Historic rooftops of Trastevere from Via Garibaldi"},
  "it-trevi-fountain":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Fontana_di_Trevi_-_panoramio_-_Vlad_Lesnov.jpg/1280px-Fontana_di_Trevi_-_panoramio_-_Vlad_Lesnov.jpg",alt:"Trevi Fountain"},
