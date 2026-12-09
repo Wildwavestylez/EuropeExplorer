@@ -9,9 +9,9 @@ const CENTER = { lat: '49.9635262', lon: '14.3226802', zoom: '15' }
 const DESTINATION = { lat: 49.9635262, lon: 14.3226802 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/%C4%8Cerno%C5%A1ice%2C_Zde%C5%88ka_Lhoty%2C_vila_And%C4%9Bla.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:%C4%8Cerno%C5%A1ice,_Zde%C5%88ka_Lhoty,_vila_And%C4%9Bla.jpg',
-  author: 'ŠJů',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/V%C3%BDhled_z_Hladk%C3%A9_sk%C3%A1ly_panoramic.jpg?width=2400',
+  filePage: 'https://commons.wikimedia.org/wiki/File:V%C3%BDhled_z_Hladk%C3%A9_sk%C3%A1ly_panoramic.jpg',
+  author: 'Justass (panorama from photographs by ŠJů)',
   license: 'CC BY-SA 3.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
 }
@@ -30,7 +30,7 @@ const LANGS = {
     "story": "Černošice mají starší kořeny, než napovídá jejich dnešní podoba vilového města. První písemná zmínka pochází z roku 1115, kdy ves patřila klášteru v Kladrubech; roku 1292 připadla cisterciákům ze Zbraslavi. Dnešní město spojuje Černošice, Dolní Mokropsy a Vráž. Zásadní obrat přinesla železnice otevřená roku 1862. Snadná cesta z Prahy proměnila údolí Berounky v oblíbené letovisko a podél trati i řeky začaly vyrůstat letní vily pražských podnikatelů a umělců. Některé navrhli Jan Kotěra a František Roith. Vilovou čtvrť v zelených svazích doplňuje kostel Nanebevzetí Panny Marie, připomínaný už roku 1352. Skalní ostrožna nad Berounkou nese jméno Kazín. Romantická legenda ji spojovala s kněžnou Libuší, archeologický výzkum však tuto představu vyvrátil.",
     "factLabel": "Věděli jste?",
     "fact": "Železnice otevřená roku 1862 proměnila Černošice v oblíbené letovisko Pražanů. Některé zdejší vily navrhl architekt Jan Kotěra.",
-    "imageAlt": "Vila Anděla čp. 462 v ulici Zdeňka Lhoty, postavená roku 1910",
+    "imageAlt": "Panoramatický pohled na Černošice z Hladké skály u Jíloviště",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -45,7 +45,7 @@ const LANGS = {
     "story": "Černošice hat ältere Wurzeln, als das Villenbild vermuten lässt. Die erste schriftliche Erwähnung stammt aus dem Jahr 1115; 1292 kam der Ort an die Zisterzienser von Zbraslav. Heute vereint die Stadt Horní Černošice, Dolní Mokropsy und Vráž. Einen Wandel brachte die 1862 eröffnete Eisenbahn. Die Verbindung nach Prag machte das Berounka-Tal zum beliebten Sommerfrischeort. Entlang der Bahn und des Flusses entstanden Villen für Prager Unternehmer und Künstler, darunter Entwürfe von Jan Kotěra und František Roith. Die Villenlandschaft liegt in grünen Hängen über dem Fluss. Die Mariä-Himmelfahrts-Kirche wird bereits 1352 erwähnt. Ein Felsvorsprung über der Berounka trägt den Namen Kazín. Eine Legende verband ihn mit Fürstin Libuše, doch archäologische Forschung widerlegte diese Vorstellung.",
     "factLabel": "Schon gewusst?",
     "fact": "Die 1862 eröffnete Eisenbahn machte Černošice zu einem beliebten Sommerfrischeort der Prager Gesellschaft.",
-    "imageAlt": "Villa Anděla aus dem Jahr 1910 in Černošice, ein Beispiel der örtlichen Villenarchitektur",
+    "imageAlt": "Panoramablick auf Černošice von der Hladká skála bei Jíloviště",
     "back": "Zurück zu Europe Explorer"
   },
   "en": {
@@ -60,7 +60,7 @@ const LANGS = {
     "story": "Černošice has deeper roots than its image as a villa town suggests. Its first written record dates to 1115; in 1292 the settlement passed to the Cistercians of Zbraslav. The town grew from Horní Černošice, Dolní Mokropsy and Vráž. The railway, opened in 1862, brought change. Easy access from Prague turned the Berounka valley into a summer retreat. Along the railway and river, Prague entrepreneurs and artists built elegant holiday villas, some designed by Jan Kotěra and František Roith. Their work created a distinctive quarter among green slopes. The Church of the Assumption of the Virgin Mary is recorded as early as 1352. A rocky headland above the Berounka is known as Kazín. A romantic legend linked it to Princess Libuše, but archaeology later disproved that identification.",
     "factLabel": "Did you know?",
     "fact": "The railway opened in 1862 and helped turn Černošice into a popular summer escape for Prague residents.",
-    "imageAlt": "Villa Anděla, built in 1910 in Černošice, representing the town’s distinctive villa architecture",
+    "imageAlt": "Panoramic view of Černošice from Hladká skála near Jíloviště",
     "back": "Back to Europe Explorer"
   },
   "es": {
@@ -75,7 +75,7 @@ const LANGS = {
     "story": "Černošice tiene raíces más antiguas de lo que su imagen de ciudad de villas sugiere. La primera mención escrita data de 1115; en 1292 pasó a los cistercienses de Zbraslav. La ciudad reúne Horní Černošice, Dolní Mokropsy y Vráž. El ferrocarril, inaugurado en 1862, marcó un cambio. La conexión con Praga convirtió el valle del Berounka en lugar de veraneo. Junto a la vía y al río surgieron villas para empresarios y artistas praguenses, algunas diseñadas por Jan Kotěra y František Roith. Así nació un conjunto singular entre laderas verdes. La iglesia de la Asunción de la Virgen María ya se menciona en 1352. Un promontorio rocoso sobre el Berounka recibe el nombre de Kazín. Una leyenda lo vinculaba con la princesa Libuše, pero la arqueología desmintió esa identificación.",
     "factLabel": "¿Sabías que…?",
     "fact": "La línea ferroviaria, inaugurada en 1862, convirtió Černošice en un apreciado lugar de veraneo para los habitantes de Praga.",
-    "imageAlt": "Villa Anděla, construida en 1910 en Černošice, ejemplo de la arquitectura residencial local",
+    "imageAlt": "Vista panorámica de Černošice desde Hladká skála, cerca de Jíloviště",
     "back": "Volver a Europe Explorer"
   },
   "fr": {
@@ -90,7 +90,7 @@ const LANGS = {
     "story": "Černošice possède des racines plus anciennes que son image de ville de villas ne le laisse penser. La première mention écrite date de 1115 ; en 1292, le lieu passa aux cisterciens de Zbraslav. La ville réunit Horní Černošice, Dolní Mokropsy et Vráž. Le chemin de fer, ouvert en 1862, marqua un tournant. La liaison avec Prague transforma la vallée de la Berounka en lieu de villégiature. Le long de la voie et de la rivière, des entrepreneurs pragois firent construire des villas, dont certaines furent dessinées par Jan Kotěra et František Roith. Cet ensemble s’inscrit dans les pentes. L’église de l’Assomption de la Vierge Marie est mentionnée dès 1352. Un promontoire rocheux porte le nom de Kazín. Une légende le reliait à la princesse Libuše, mais l’archéologie a réfuté cette identification.",
     "factLabel": "Le saviez-vous ?",
     "fact": "L’ouverture du chemin de fer en 1862 fit de Černošice un lieu de villégiature apprécié des habitants de Prague.",
-    "imageAlt": "Villa Anděla, construite en 1910 à Černošice, exemple de l’architecture locale des villas",
+    "imageAlt": "Vue panoramique de Černošice depuis Hladká skála, près de Jíloviště",
     "back": "Retour à Europe Explorer"
   },
   "it": {
@@ -105,7 +105,7 @@ const LANGS = {
     "story": "Černošice ha radici più antiche di quanto suggerisca l’immagine di città di ville. La prima menzione scritta risale al 1115; nel 1292 il villaggio passò ai cistercensi di Zbraslav. La città riunisce Horní Černošice, Dolní Mokropsy e Vráž. La ferrovia, inaugurata nel 1862, segnò una svolta. Il collegamento con Praga trasformò la valle della Berounka in una località estiva. Lungo i binari e il fiume sorsero ville per imprenditori e artisti praghesi, alcune progettate da Jan Kotěra e František Roith. Nacque così un quartiere tra i pendii verdi. La chiesa dell’Assunzione della Vergine Maria è ricordata già nel 1352. Un promontorio roccioso sulla Berounka è chiamato Kazín. Una leggenda lo collegava alla principessa Libuše, ma le ricerche archeologiche hanno smentito questa identificazione.",
     "factLabel": "Lo sapevi?",
     "fact": "La ferrovia, inaugurata nel 1862, rese Černošice una rinomata meta estiva per gli abitanti di Praga.",
-    "imageAlt": "Villa Anděla, costruita nel 1910 a Černošice, esempio dell’architettura residenziale locale",
+    "imageAlt": "Veduta panoramica di Černošice da Hladká skála, vicino a Jíloviště",
     "back": "Torna a Europe Explorer"
   },
   "nl": {
@@ -120,7 +120,7 @@ const LANGS = {
     "story": "Černošice heeft oudere wortels dan het huidige beeld van een villastad doet vermoeden. De eerste schriftelijke vermelding dateert uit 1115; in 1292 kwam de plaats bij de cisterciënzers van Zbraslav. De stad groeide uit Horní Černošice, Dolní Mokropsy en Vráž. De spoorlijn, geopend in 1862, bracht verandering. De verbinding met Praag maakte het Berounkadal tot een geliefde zomerbestemming. Langs het spoor en de rivier bouwden ondernemers en kunstenaars uit Praag elegante villa’s, waaronder ontwerpen van Jan Kotěra en František Roith. Zo ontstond villalandschap op hellingen. De Maria-Tenhemelopnemingskerk wordt al in 1352 vermeld. Een rots boven de Berounka heet Kazín. Een romantische legende verbond deze plek met prinses Libuše, maar archeologisch onderzoek heeft die voorstelling weerlegd.",
     "factLabel": "Wist je dat?",
     "fact": "De spoorlijn werd in 1862 geopend en maakte Černošice tot een geliefde zomerbestemming voor inwoners van Praag.",
-    "imageAlt": "Villa Anděla uit 1910 in Černošice, een voorbeeld van de plaatselijke villa-architectuur",
+    "imageAlt": "Panoramisch uitzicht op Černošice vanaf Hladká skála bij Jíloviště",
     "back": "Terug naar Europe Explorer"
   }
 }
@@ -180,7 +180,7 @@ export async function onRequestGet({ params }) {
     '<main>',
     '<section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/' + lang + '/places/czechia">' + escapeHtml(COUNTRY[lang]) + '</a><span aria-hidden="true">›</span><a href="/' + lang + (region?.route || '/places/czechia/south-bohemia') + '">' + escapeHtml(regionName) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + NAME + '</span></nav>',
     '<div class="hero-grid"><div class="copy"><div class="kicker">' + escapeHtml(t.kicker) + '</div><h1>' + NAME + '</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div>',
-    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="2397" height="2825" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
+    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="11874" height="3067" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section>',
     discoveryHtml,
     '</main>',
