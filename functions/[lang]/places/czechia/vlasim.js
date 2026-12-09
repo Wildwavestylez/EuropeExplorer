@@ -8,9 +8,9 @@ const CENTER = { lat: '49.7068', lon: '14.8960', zoom: '16' }
 const DESTINATION = { lat: 49.7063, lon: 14.8975 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vla%C5%A1im_z%C3%A1mek_celek_2_panorama.jpg?width=1280',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Vla%C5%A1im_z%C3%A1mek_celek_2_panorama.jpg',
-  author: 'VitVit',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Vlasim_Zizkovo_od_SV_DSCN2283.JPG?width=1280',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Vlasim_Zizkovo_od_SV_DSCN2283.JPG',
+  author: 'Sokoljan',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
@@ -29,7 +29,7 @@ const LANGS = {
     story: 'Vlašimský příběh se začal psát nad řekou Blanicí, kde páni z Vlašimi vybudovali na počátku 14. století gotický hrad. Jeho původní podobu dodnes připomíná část severního zámeckého křídla s věží. Za Trčků z Lípy se sídlo proměnilo v reprezentativní renesanční zámek a v 19. století mu Auerspergové vtiskli klasicistní podobu. Právě s tímto rodem je spojena také zdejší romantická krajina. V poslední čtvrtině 18. století začal v údolí Blanice vznikat zámecký park na místě někdejší obory a zahrady. Postupně jej doplnily pavilony, mosty, vyhlídky a tři novogotické vstupní brány. Park dnes propojuje přírodní zákoutí s architekturou a patří k nejvýraznějším památkám města. V zámku sídlí Muzeum Podblanicka, které představuje dějiny i přírodu okolního kraje.',
     factLabel: 'Věděli jste?',
     fact: 'Vlašimský zámecký park zachycuje také album 24 kolorovaných rytin vydané roku 1805 podle kreseb Antonína Pucherny.',
-    imageAlt: 'Panoramatický pohled na zámek Vlašim, historické šlechtické sídlo nad údolím Blanice',
+    imageAlt: 'Vlašim, Žižkovo náměstí photographed from the northeast',
     back: 'Zpět na Europe Explorer'
   },
   de: {
@@ -44,7 +44,7 @@ const LANGS = {
     story: 'Die Geschichte von Vlašim begann über der Blanice, wo die Herren von Vlašim zu Beginn des 14. Jahrhunderts eine gotische Burg errichteten. Reste sind im Nordflügel erhalten. Unter den Trčka von Lípa wurde die Anlage zu einem Renaissance-Schloss; im 19. Jahrhundert prägten die Auersperg ihr klassizistisches Erscheinungsbild. Mit ihnen ist auch der romantische Schlosspark verbunden. Im letzten Viertel des 18. Jahrhunderts entstand im Tal der Blanice anstelle eines Wildgeheges und Gartens eine Landschaftsanlage. Pavillons, Brücken und drei neugotische Eingangstore ergänzten sie nach und nach. Heute verbindet der Park Natur und Architektur. Im Schloss befindet sich das Museum der Region Podblanicko, dessen Ausstellungen die Geschichte und Natur der Umgebung vorstellen.',
     factLabel: 'Schon gewusst?',
     fact: 'Ein 1805 veröffentlichtes Album mit 24 kolorierten Stichen nach Zeichnungen von Antonín Pucherňa dokumentiert die frühe Gestalt des Schlossparks.',
-    imageAlt: 'Panoramablick auf das Schloss Vlašim, den historischen Adelssitz über dem Tal der Blanice',
+    imageAlt: 'Žižkovo náměstí in Vlašim, Ansicht von Nordosten',
     back: 'Zurück zu Europe Explorer'
   },
   en: {
@@ -59,7 +59,7 @@ const LANGS = {
     story: 'Vlašim’s story began above the Blanice River, where the Lords of Vlašim built a Gothic castle in the early fourteenth century. Traces survive in the north wing. Under the Trčka family of Lípa, the stronghold became a Renaissance residence; in the nineteenth century the Auerspergs gave it much of its present classical appearance. They also shaped the town’s landscape. In the late eighteenth century, a romantic park was created in the Blanice valley, replacing an old deer enclosure and garden. Pavilions, bridges and three Neo-Gothic entrance gates gradually enriched the grounds. Today the park brings together architecture and nature and remains one of Vlašim’s defining places. The château houses the Museum of the Podblanicko Region, introducing the area’s history and natural heritage.',
     factLabel: 'Did you know?',
     fact: 'An album of 24 hand-coloured prints, published in 1805 after drawings by Antonín Pucherna, records the park’s early appearance.',
-    imageAlt: 'Panoramic view of Vlašim Château, the historic aristocratic residence above the Blanice valley',
+    imageAlt: 'Žižkovo Square in Vlašim, viewed from the northeast',
     back: 'Back to Europe Explorer'
   },
   es: {
@@ -74,7 +74,7 @@ const LANGS = {
     story: 'La historia de Vlašim comenzó sobre el río Blanice, donde sus señores levantaron un castillo gótico a principios del siglo XIV. Parte de aquella construcción aún se reconoce en el ala norte y su torre. Bajo la familia Trčka de Lípa, la fortaleza se convirtió en una residencia renacentista; en el siglo XIX, los Auersperg le dieron su aspecto clásico actual. Esta familia también creó el paisaje de la ciudad. A finales del siglo XVIII comenzó un parque romántico en el valle del Blanice, en el lugar de un cercado de caza y jardín. Después aparecieron pabellones, puentes y tres puertas neogóticas. El parque combina naturaleza y arquitectura y es uno de los lugares emblemáticos de Vlašim. El castillo alberga el Museo de Podblanicko, dedicado a la historia y al patrimonio natural de la región.',
     factLabel: '¿Sabías que…?',
     fact: 'Un álbum publicado en 1805 con 24 grabados coloreados, basados en dibujos de Antonín Pucherna, conserva la imagen temprana del parque.',
-    imageAlt: 'Vista panorámica del castillo de Vlašim, antigua residencia nobiliaria sobre el valle del río Blanice',
+    imageAlt: 'Plaza Žižkovo de Vlašim, vista desde el noreste',
     back: 'Volver a Europe Explorer'
   },
   fr: {
@@ -89,7 +89,7 @@ const LANGS = {
     story: 'L’histoire de Vlašim commence au-dessus de la Blanice, où les seigneurs de Vlašim firent bâtir un château gothique au début du XIVe siècle. Des vestiges subsistent dans l’aile nord. Sous la famille Trčka de Lípa, la forteresse devint une résidence Renaissance ; au XIXe siècle, les Auersperg lui donnèrent son apparence classique. Cette famille transforma aussi le paysage. À la fin du XVIIIe siècle, un parc romantique fut aménagé dans la vallée de la Blanice, à l’emplacement d’un ancien enclos de chasse et d’un jardin. Des pavillons, des ponts et trois portes néogothiques vinrent enrichir le domaine. Aujourd’hui, le parc associe nature et architecture et demeure un lieu de Vlašim. Le château accueille le musée de Podblanicko, consacré à l’histoire et au patrimoine naturel de la région.',
     factLabel: 'Le saviez-vous ?',
     fact: 'Un album publié en 1805 rassemble 24 gravures coloriées d’après les dessins d’Antonín Pucherna et témoigne de l’aspect ancien du parc.',
-    imageAlt: 'Vue panoramique du château de Vlašim, ancienne résidence aristocratique au-dessus de la vallée de la Blanice',
+    imageAlt: 'Place Žižkovo à Vlašim, vue depuis le nord-est',
     back: 'Retour à Europe Explorer'
   },
   it: {
@@ -104,7 +104,7 @@ const LANGS = {
     story: 'La storia di Vlašim iniziò sopra il fiume Blanice, dove i signori di Vlašim costruirono un castello gotico all’inizio del XIV secolo. Tracce restano nell’ala settentrionale e nella torre. Sotto la famiglia Trčka di Lípa la fortezza divenne una residenza rinascimentale; nel XIX secolo gli Auersperg le diedero l’attuale aspetto classico. La stessa famiglia trasformò il paesaggio locale. Alla fine del Settecento nacque un parco romantico nella valle della Blanice, al posto di un’antica riserva di caccia e di un giardino. In seguito si aggiunsero padiglioni, ponti e tre ingressi neogotici. Oggi il parco unisce natura e architettura ed è uno dei luoghi più caratteristici della città. Nel castello ha sede il Museo di Podblanicko, dedicato alla storia e alla natura della regione.',
     factLabel: 'Lo sapevi?',
     fact: 'Un album pubblicato nel 1805 raccoglie 24 incisioni acquerellate tratte dai disegni di Antonín Pucherna e documenta l’aspetto originario del parco.',
-    imageAlt: 'Veduta panoramica del castello di Vlašim, storica residenza nobiliare sopra la valle della Blanice',
+    imageAlt: 'Piazza Žižkovo a Vlašim, vista da nord-est',
     back: 'Torna a Europe Explorer'
   },
   nl: {
@@ -119,7 +119,7 @@ const LANGS = {
     story: 'De geschiedenis van Vlašim begon boven de Blanice, waar de heren van Vlašim aan het begin van de veertiende eeuw een gotische burcht bouwden. Sporen zijn zichtbaar in de noordvleugel. Onder de familie Trčka uit Lípa werd de burcht een renaissanceverblijf; in de negentiende eeuw gaven de Auerspergs het kasteel zijn classicistische vorm. Zij veranderden ook het landschap. Aan het einde van de achttiende eeuw legden zij in het dal van de Blanice een romantisch park aan op de plek van een voormalig wildpark en een tuin. Later kwamen er paviljoens, bruggen en drie neogotische toegangspoorten bij. Natuur en architectuur vormen hier een herkenbaar geheel. In het kasteel is het Museum van Podblanicko gevestigd, met aandacht voor de geschiedenis en natuur van de streek.',
     factLabel: 'Wist je dat?',
     fact: 'Een album uit 1805 met 24 ingekleurde prenten naar tekeningen van Antonín Pucherna laat zien hoe het park er in zijn vroege jaren uitzag.',
-    imageAlt: 'Panoramisch uitzicht op kasteel Vlašim, de historische adellijke residentie boven het dal van de Blanice',
+    imageAlt: 'Žižkovo-plein in Vlašim, gezien vanuit het noordoosten',
     back: 'Terug naar Europe Explorer'
   }
 }
@@ -154,7 +154,7 @@ export async function onRequestGet({ params }) {
     '<title>' + escapeHtml(t.title) + '</title><meta name="description" content="' + escapeHtml(t.description) + '">',
     '<link rel="canonical" href="' + canonical + '"><link rel="alternate" hreflang="x-default" href="' + SITE + '/en' + SLUG + '">' + alternates,
     '<meta name="robots" content="index,follow,max-image-preview:large">',
-    '<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="' + t.locale + '"><meta property="og:title" content="' + escapeHtml(t.title) + '"><meta property="og:description" content="' + escapeHtml(t.description) + '"><meta property="og:url" content="' + canonical + '"><meta property="og:image" content="' + PHOTO.src + '"><meta property="og:image:secure_url" content="' + PHOTO.src + '"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="' + escapeHtml(t.imageAlt) + '"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="699">',
+    '<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="' + t.locale + '"><meta property="og:title" content="' + escapeHtml(t.title) + '"><meta property="og:description" content="' + escapeHtml(t.description) + '"><meta property="og:url" content="' + canonical + '"><meta property="og:image" content="' + PHOTO.src + '"><meta property="og:image:secure_url" content="' + PHOTO.src + '"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="' + escapeHtml(t.imageAlt) + '"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="837">',
     '<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="' + PHOTO.src + '"><meta name="twitter:image:alt" content="' + escapeHtml(t.imageAlt) + '">',
     '<script type="application/ld+json">' + JSON.stringify(jsonLd).replace(/</g, '\\u003c') + '</script>',
     '<style>',
@@ -170,7 +170,7 @@ export async function onRequestGet({ params }) {
     '<header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER / DISCOVER</span></a><nav class="languages" aria-label="Language">' + languageLinks + '</nav></header>',
     '<main><section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/' + lang + '/places/czechia">' + escapeHtml(COUNTRY[lang]) + '</a><span aria-hidden="true">›</span><a href="/' + lang + (region?.route || '/places/czechia/central-bohemia') + '">' + escapeHtml(regionName) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + NAME + '</span></nav>',
     '<div class="hero-grid"><div class="copy"><div class="kicker">' + escapeHtml(t.kicker) + '</div><h1>' + NAME + '</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div>',
-    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="1280" height="699" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
+    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="1280" height="837" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section>',
     discoveryHtml, '</main>', '<footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/' + lang + '/places/czechia">' + escapeHtml(t.back) + ' ↗</a></footer>',
     '</div></body></html>'
