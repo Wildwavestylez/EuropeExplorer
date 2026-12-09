@@ -1,5 +1,5 @@
 {
-  "registry_version": 232,
+  "registry_version": 233,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -1997,6 +1997,50 @@
       ],
       "editorial_notes": "Historické město na Otavě v okrese Klatovy. Roku 1292 získalo městská práva; jeho příběh spojuje Prácheň, zámek přestavěný za Šternberků a umělý chov říčních perlorodek založený Rummerskirchy v 19. století, kterého se podle městské historie účastnil i císař František I. Reprezentativní bod je v městském centru. Samostatná městská destinace, globální nearest-eight scope.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-horovice",
+      "name": "Hořovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/horovice",
+      "source_file": "functions/[lang]/places/czechia/horovice.js",
+      "coordinates": {
+        "lat": 49.8363153,
+        "lon": 13.9027975
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hořovice",
+        "de": "Horschowitz",
+        "en": "Hořovice",
+        "es": "Hořovice",
+        "fr": "Hořovice",
+        "it": "Hořovice",
+        "nl": "Hořovice"
+      },
+      "aliases": [
+        "Horovice",
+        "Horschowitz",
+        "Horschowitz in Böhmen"
+      ],
+      "editorial_notes": "Město na severním úpatí Brd se dvěma historickými sídly. Starý zámek navazuje na panský dvorec Žirotínů doložený roku 1233; Plichta ze Žirotína a syn Ješek založili nové město na počátku 14. století (zakládací listina se nedochovala, obsah známe z pozdějšího opisu). Nový zámek vznikal v letech 1680–1709 za Vrbnů a Friedrich Wilhelm z Hanau jej v letech 1856–1868 upravil v pozdně klasicistním stylu. Palackého náměstí uchovává barokní kostel Nejsvětější Trojice, Loretu a mariánský sloup. Hořovicko proslulo cvočkařstvím, železářstvím a litinou; Jan Neruda zde roku 1866 popsal bídu domácích výrobců hřebíků. Reprezentativní bod: Palackého náměstí, GPS 49.8363153, 13.9027975. Hero fotografie: Nový zámek z parku, Nefronus, CC BY-SA 3.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     },
     {
       "id": "cz-horsovsky-tyn",
@@ -9226,4 +9270,4 @@
       "created_from": "existing_page_inventory"
     }
   ]
-}
+}\n
