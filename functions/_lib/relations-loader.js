@@ -26,6 +26,7 @@ const loaders = {
   "cz-ceska-lipa": () => import("../../data/geography/relations/cz-ceska-lipa.json", { assert: { type: "json" } }),
   "cz-ceska-trebova": () => import("../../data/geography/relations/cz-ceska-trebova.json", { assert: { type: "json" } }),
   "cz-ceske-budejovice": () => import("../../data/geography/relations/cz-ceske-budejovice.json", { assert: { type: "json" } }),
+  "cz-cesky-brod": () => import("../../data/geography/relations/cz-cesky-brod.json", { assert: { type: "json" } }),
   "cz-cesky-krumlov": () => import("../../data/geography/relations/cz-cesky-krumlov.json", { assert: { type: "json" } }),
   "cz-cesky-tesin": () => import("../../data/geography/relations/cz-cesky-tesin.json", { assert: { type: "json" } }),
   "cz-cheb": () => import("../../data/geography/relations/cz-cheb.json", { assert: { type: "json" } }),
