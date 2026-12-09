@@ -5,11 +5,11 @@ const CENTER = { lat: '50.0375869', lon: '13.8726981', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const REGION = {"cs":"Středočeský kraj","de":"Mittelböhmische Region","en":"Central Bohemian Region","es":"Región de Bohemia Central","fr":"Région de Bohême centrale","it":"Regione della Boemia centrale","nl":"Midden-Boheemse Regio"}
 const PHOTO = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Overview_of_K%C5%99ivokl%C3%A1t_castle%2C_Rakovn%C3%ADk_District.jpg/1280px-Overview_of_K%C5%99ivokl%C3%A1t_castle%2C_Rakovn%C3%ADk_District.jpg",
-  "filePage": "https://commons.wikimedia.org/wiki/File:Overview_of_K%C5%99ivokl%C3%A1t_castle,_Rakovn%C3%ADk_District.jpg",
-  "author": "Jiří Sedláček",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/K%C5%99ivokl%C3%A1t%2C_v%C3%BDhled_na_hrad_%282018-05-08%3B_01%29.jpg/1280px-K%C5%99ivokl%C3%A1t%2C_v%C3%BDhled_na_hrad_%282018-05-08%3B_01%29.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File:K%C5%99ivokl%C3%A1t,_v%C3%BDhled_na_hrad_(2018-05-08;_01).jpg",
+  "author": "Harold",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
 }
 const T = {
   "cs": {
@@ -161,7 +161,7 @@ export async function onRequestGet({ params }) {
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
 <main><section class="hero"><div class="crumb"><div class="eyebrow"><a href="/${lang}/places/czechia">${esc(lang==='cs'?'ČESKO':lang==='de'?'TSCHECHIEN':lang==='fr'?'TCHÉQUIE':lang==='it'?'CECHIA':lang==='nl'?'TSJECHIË':lang==='es'?'CHEQUIA':'CZECHIA')}</a><span aria-hidden="true">/</span><a href="/${lang}/places/czechia/central-bohemia">${esc(REGION[lang])}</a><span aria-hidden="true">/</span><span>${esc(t.name)}</span></div></div><div class="hero-grid">
 <div class="copy"><div class="kicker">${esc(t.kicker)}</div><h1>${esc(t.name)}</h1><p class="lead">${esc(t.lead)}</p><p class="map-support">${esc(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${esc(t.cta)} <span aria-hidden="true">↗</span></a></div>
-<figure><img class="hero-photo" src="${PHOTO.src}" width="1280" height="852" alt="${esc(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
+<figure><img class="hero-photo" src="${PHOTO.src}" width="1280" height="840" alt="${esc(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${esc(t.storyTitle)}</h2><p>${esc(t.story)}</p><div class="fact"><strong>${esc(t.factLabel)}</strong> ${esc(t.fact)}</div></article></section></main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia/central-bohemia">${esc(t.back)} ↗</a></footer>
