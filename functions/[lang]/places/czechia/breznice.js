@@ -9,11 +9,11 @@ const CENTER = { lat: '49.5574331', lon: '13.9504147', zoom: '16' }
 const DESTINATION = { lat: 49.5574331, lon: 13.9504147 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/B%C5%99eznice%2C_z%C3%A1mek.jpg?width=1280',
-  filePage: 'https://commons.wikimedia.org/wiki/File:B%C5%99eznice,_z%C3%A1mek.jpg',
-  author: 'Aktron',
-  license: 'CC BY 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by/4.0/'
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/B%C5%99eznice_%2C_renesan%C4%8Dn%C3%AD_z%C3%A1mek.jpg/1280px-B%C5%99eznice_%2C_renesan%C4%8Dn%C3%AD_z%C3%A1mek.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:B%C5%99eznice_,_renesan%C4%8Dn%C3%AD_z%C3%A1mek.jpg',
+  author: 'Stanislav Dusík',
+  license: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
 const COUNTRY = { cs: 'Česká republika', de: 'Tschechien', en: 'Czechia', es: 'Chequia', fr: 'Tchéquie', it: 'Cechia', nl: 'Tsjechië' }
 // The regional breadcrumb is contextual; Central Bohemia keeps its own curated hub-card selection.
