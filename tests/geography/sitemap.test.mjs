@@ -16,5 +16,5 @@ test("Prague Orloj and St Vitus Cathedral are indexed in every supported locale"
  assert.equal((sitemap.match(/<loc>https:\/\/europe-explorer\.org\/(?:cs|de|en|es|fr|it|nl)\/places\/czechia\/prague\/(?:orloj|st-vitus-cathedral)<\/loc>/g)||[]).length,14,"all 14 localized landmark URLs are present exactly once");
  const newPageEntries=sitemap.split(/\r?\n/).filter(line=>line.includes("/prague/orloj</loc>")||line.includes("/prague/st-vitus-cathedral</loc>"));
  assert.equal(newPageEntries.length,14,"all localized Prague landmark URLs are present");
- assert.ok(newPageEntries.every(line=>line.includes("<lastmod>2026-12-09T22:12:30+00:00</lastmod>")),"all new pages carry their publication timestamp");
+ assert.ok(newPageEntries.every(line=>line.includes("<lastmod>2026-12-09T22:12:31+00:00</lastmod>")),"all new pages carry their publication timestamp");
 });

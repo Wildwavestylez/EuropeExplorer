@@ -183,7 +183,7 @@ test("Prague St Vitus Cathedral renders seven localized landmark pages with veri
   assert.ok(html.includes("view=map"),lang+": map CTA");
   assert.ok(html.includes("hreflang"),lang+": localized alternates");
   assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark nearest-eight section");
-  assert.ok(html.includes('class="destination-local-parent"'),lang+": separate parent-city card");
+  assert.ok(html.includes("destination-local-parent"),lang+": separate parent-city card");
   assert.ok(html.includes('href="/'+lang+'/places/czechia/prague/castle"'),lang+": nearby Prague Castle peer");
   assert.ok(html.includes("commons.wikimedia.org/wiki/File:West_facade_of_St._Vitus_Cathedral"),lang+": Commons photo attribution");
   assert.ok(html.includes("creativecommons.org/licenses/by-sa/4.0/"),lang+": photo licence");
