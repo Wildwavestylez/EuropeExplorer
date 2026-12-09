@@ -57,13 +57,21 @@ test("Rome SSR hub receives its localized local-cluster navigation from shared m
 });
 
 
-test("Prague is a global city hub with seven isolated local landmark guides",async()=>{
+test("Prague is a global city hub with eight isolated local landmark guides",async()=>{
  const city=registry.destinations.find(d=>d.id==="cz-prague");
  const landmarks=registry.destinations.filter(d=>d.parent_id==="cz-prague"&&d.discovery_scope==="local_cluster"&&d.local_discovery_mode==="nearest_eight"&&d.local_discovery_group==="landmarks");
  assert.ok(city,"Prague city destination exists");
  assert.equal(city.type,"city");
  assert.equal(city.discovery_scope,undefined,"city remains in the default global scope");
- assert.equal(landmarks.length,7);
+ assert.equal(landmarks.length,8);
+ const vysehrad=landmarks.find(d=>d.id==="cz-prague-vysehrad");
+ assert.ok(vysehrad,"Vysehrad is registered as a separate Prague landmark");
+ assert.deepEqual(vysehrad.coordinates,{lat:50.0647,lon:14.4172});
+ assert.equal(vysehrad.significance_tier,"tier_1");
+ assert.equal(vysehrad.parent_id,"cz-prague");
+ assert.equal(vysehrad.discovery_scope,"local_cluster");
+ assert.equal(vysehrad.local_discovery_mode,"nearest_eight");
+ assert.equal(vysehrad.local_discovery_group,"landmarks");
  const cathedral=landmarks.find(d=>d.id==="cz-prague-st-vitus-cathedral");
  assert.ok(cathedral,"St Vitus Cathedral is registered as a separate Prague landmark");
  assert.deepEqual(cathedral.coordinates,{lat:50.090572,lon:14.399684});
