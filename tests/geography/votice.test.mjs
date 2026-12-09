@@ -50,12 +50,12 @@ test('Votice renders complete localized SSR pages and 700–800 character storie
 
 test('Votice hero photo has verified attribution and all seven URLs are in sitemap', async () => {
   const html = await (await onRequestGet({ params: { lang: 'cs' } })).text()
-  assert.ok(source.includes('Standa Sojka'))
-  assert.ok(source.includes('CC BY-SA 3.0'))
-  assert.ok(html.includes('Franti%C5%A1k%C3%A1nsk%C3%BD_kl%C3%A1%C5%A1ter_ve_Votic%C3%ADch'))
-  assert.ok(html.includes('width="1280" height="583"'))
+  assert.ok(source.includes('VitVit'))
+  assert.ok(source.includes('CC BY-SA 4.0'))
+  assert.ok(html.includes('Votice_n%C3%A1m%C4%9Bst%C3%AD_celek_2.jpg'))
+  assert.ok(html.includes('width="1280" height="683"'))
   assert.ok(html.includes('og:image:width" content="1280"'))
-  assert.ok(html.includes('og:image:height" content="583"'))
+  assert.ok(html.includes('og:image:height" content="683"'))
   for (const locale of locales) {
     assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + slug), locale + ': sitemap entry')
   }
@@ -74,11 +74,11 @@ test('Votice belongs to the generated global nearest-eight network in all locale
 
 test('Votice photo is present in the generated destination photo index', () => {
   assert.deepEqual(photos.photos['cz-votice'], {
-    src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Franti%C5%A1k%C3%A1nsk%C3%BD_kl%C3%A1%C5%A1ter_ve_Votic%C3%ADch.JPG?width=1280',
-    filePage: 'https://commons.wikimedia.org/wiki/File:Franti%C5%A1k%C3%A1nsk%C3%BD_kl%C3%A1%C5%A1ter_ve_Votic%C3%ADch.JPG',
-    author: 'Standa Sojka',
-    license: 'CC BY-SA 3.0',
-    licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
+    src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Votice_n%C3%A1m%C4%9Bst%C3%AD_celek_2.jpg?width=1280',
+    filePage: 'https://commons.wikimedia.org/wiki/File:Votice_n%C3%A1m%C4%9Bst%C3%AD_celek_2.jpg',
+    author: 'VitVit',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
   })
 })
 
@@ -88,7 +88,7 @@ test('Votice publication state is backed by the production deployment', () => {
   assert.equal(destination.publication_status, 'published')
   assert.equal(destination.deployment_verified, true)
   assert.equal(destination.indexing_status, 'unknown')
-  assert.equal(registry.registry_version, 221)
+  assert.equal(registry.registry_version, 222)
 })
 
 test('unsupported locales return 404', async () => {
