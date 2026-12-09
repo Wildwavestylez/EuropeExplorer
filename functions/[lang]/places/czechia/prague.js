@@ -1,4 +1,4 @@
-import {localLandmarkDiscoveryHtml} from '../../../../_lib/local-cluster-discovery.js'
+import {localLandmarkDiscoveryHtml} from '../../../_lib/local-cluster-discovery.js'
 import destinationRegistry from '../../../../data/geography/registry.json' assert { type: 'json' }
 
 const SITE = 'https://europe-explorer.org'
