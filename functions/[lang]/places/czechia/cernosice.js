@@ -30,7 +30,7 @@ const LANGS = {
     "story": "Černošice mají starší kořeny, než napovídá jejich dnešní podoba vilového města. První písemná zmínka pochází z roku 1115, kdy ves patřila klášteru v Kladrubech; roku 1292 připadla cisterciákům ze Zbraslavi. Dnešní město spojuje Černošice, Dolní Mokropsy a Vráž. Zásadní obrat přinesla železnice otevřená roku 1862. Snadná cesta z Prahy proměnila údolí Berounky v oblíbené letovisko a podél trati i řeky začaly vyrůstat letní vily pražských podnikatelů a umělců. Některé navrhli Jan Kotěra a František Roith. Vilovou čtvrť v zelených svazích doplňuje kostel Nanebevzetí Panny Marie, připomínaný už roku 1352. Skalní ostrožna nad Berounkou nese jméno Kazín. Romantická legenda ji spojovala s kněžnou Libuší, archeologický výzkum však tuto představu vyvrátil.",
     "factLabel": "Věděli jste?",
     "fact": "Železnice otevřená roku 1862 proměnila Černošice v oblíbené letovisko Pražanů. Některé zdejší vily navrhl architekt Jan Kotěra.",
-    "imageAlt": "Vila Anděla z roku 1910 v ulici Zdeňka Lhoty, příklad místní vilové architektury",
+    "imageAlt": "Vila Anděla z roku 1910 v ulici Zdeňka Lhoty, jedna z černošických letních vil",
     "back": "Zpět na Europe Explorer"
   },
   "de": {

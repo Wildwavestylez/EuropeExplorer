@@ -81,13 +81,14 @@ test('unknown application dependencies use shared smoke tests instead of the ful
   assert.equal(plan.tests.length < 10, true)
 })
 
-test('Železná Ruda route does not trigger unrelated city audits when it has no dedicated test yet', () => {
+test('Železná Ruda route selects its focused shared destination contract without unrelated city audits', () => {
   const plan = selectTestPlan(['functions/[lang]/places/czechia/zelezna-ruda.js'])
+  assert.deepEqual(plan.contractSlugs, ['/places/czechia/zelezna-ruda'])
+  assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
-  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
-  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
   assert.equal(plan.tests.includes('nepomuk.test.mjs'), false)
+  assert.equal(plan.tests.includes('litomysl.test.mjs'), false)
   assert.equal(plan.tests.length < 10, true)
 })
 
