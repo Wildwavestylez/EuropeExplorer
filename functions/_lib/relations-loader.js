@@ -48,6 +48,7 @@ const loaders = {
   "cz-holasovice": () => import("../../data/geography/relations/cz-holasovice.json", { assert: { type: "json" } }),
   "cz-holesov": () => import("../../data/geography/relations/cz-holesov.json", { assert: { type: "json" } }),
   "cz-horazdovice": () => import("../../data/geography/relations/cz-horazdovice.json", { assert: { type: "json" } }),
+  "cz-horovice": () => import("../../data/geography/relations/cz-horovice.json", { assert: { type: "json" } }),
   "cz-horsovsky-tyn": () => import("../../data/geography/relations/cz-horsovsky-tyn.json", { assert: { type: "json" } }),
   "cz-hradec-kralove": () => import("../../data/geography/relations/cz-hradec-kralove.json", { assert: { type: "json" } }),
   "cz-hranice": () => import("../../data/geography/relations/cz-hranice.json", { assert: { type: "json" } }),
