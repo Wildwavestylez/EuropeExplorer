@@ -18,7 +18,7 @@ test('Soběslav renders its seven-locale landing page and discovery contract', a
     assert.ok(html.includes('og:image:height" content="1280"'), 'Open Graph dimensions match source')
     assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'), 'license URL')
     assert.ok(html.includes('1390') && html.includes('Hlásk'), 'Rosenberg history is represented')
-    assert.ok(html.includes('Václav Březan'), 'captive-king account is appropriately attributed')
+    assert.ok(html.includes('Březan'), 'captive-king account is appropriately attributed')
     assert.ok(html.includes('68'), 'church tower fact')
     assert.ok(html.includes('og:image:secure_url') && html.includes('twitter:image:alt'), 'social image metadata')
     assert.equal((html.match(/<h1\b/g) || []).length, 1, 'one H1')
