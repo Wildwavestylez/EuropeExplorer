@@ -4,7 +4,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/votice'
 const NAME = 'Votice'
-// Historical details checked against the municipal heritage documents, NPÚ and the chateau's official history.
+// Historical details checked against municipal, church, heritage and regional tourism sources.
 const CENTER = { lat: '49.639014', lon: '14.641851', zoom: '16' }
 const DESTINATION = { lat: 49.639014, lon: 14.641851 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
@@ -143,7 +143,7 @@ export async function onRequestGet({ params }) {
     { '@type': 'ListItem', position: 3, name: NAME, item: canonical }
   ]
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'City', name: NAME, alternateName: ['Dobrisch', 'Dobris'], description: t.description, url: canonical, image: PHOTO.src, geo: { '@type': 'GeoCoordinates', latitude: DESTINATION.lat, longitude: DESTINATION.lon } },
+    { '@context': 'https://schema.org', '@type': 'City', name: NAME, alternateName: ['Wotitz'], description: t.description, url: canonical, image: PHOTO.src, geo: { '@type': 'GeoCoordinates', latitude: DESTINATION.lat, longitude: DESTINATION.lon } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: breadcrumbItems }
   ]
   const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\n')
