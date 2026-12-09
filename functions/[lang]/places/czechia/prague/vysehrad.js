@@ -8,7 +8,7 @@ const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const COUNTRY={cs:'Česko',de:'Tschechien',en:'Czechia',es:'Chequia',fr:'Tchéquie',it:'Cechia',nl:'Tsjechië'}
 const CITY={cs:'Praha',de:'Prag',en:'Prague',es:'Praga',fr:'Prague',it:'Praga',nl:'Praag'}
 const NAME={"cs":"Vyšehrad","de":"Vyšehrad","en":"Vyšehrad","es":"Vyšehrad","fr":"Vyšehrad","it":"Vyšehrad","nl":"Vyšehrad"}
-const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_from_walls_of_Vysehrad_towards.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Panorama_from_walls_of_Vysehrad_towards.jpg","author":"Luu","license":"Public domain","licenseUrl":"https://commons.wikimedia.org/wiki/File:Panorama_from_walls_of_Vysehrad_towards.jpg"}
+const PHOTO={"src":"https://commons.wikimedia.org/wiki/Special:FilePath/Praha%2C_Vy%C5%A1ehrad%2C_Chr%C3%A1m_sv._Petra_a_Pavla.jpg?width=1600","filePage":"https://commons.wikimedia.org/wiki/File:Praha,_Vyšehrad,_Chrám_sv._Petra_a_Pavla.jpg","author":"Stanislav Dusík","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"}
 const T={
   "cs": {
     "locale": "cs_CZ",
