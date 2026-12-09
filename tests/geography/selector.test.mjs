@@ -22,6 +22,7 @@ test('a current-contract destination without a unique test still gets its target
   assert.deepEqual(plan.contractSlugs, ['/places/czechia/plzen'])
   assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
   assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.tests.includes('pages-functions-relations.test.mjs'), false)
 })
 
 test('spatial implementation changes select spatial work without unrelated city tests', () => {
