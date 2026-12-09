@@ -18,7 +18,7 @@ const PHOTO = {
 const COUNTRY = { cs: 'Česká republika', de: 'Tschechien', en: 'Czechia', es: 'Chequia', fr: 'Tchéquie', it: 'Cechia', nl: 'Tsjechië' }
 // The regional breadcrumb is contextual; Central Bohemia keeps its own curated hub-card selection.
 const region = regionRegistry.regions.find(item => item.id === 'cz-central-bohemia')
-const LANGS =const LANGS =const LANGS = {
+const LANGS =const LANGS =const LANGS =const LANGS = {
   "cs": {
     "locale": "cs_CZ",
     "title": "Březnice – renesanční zámek, tajná svatba a Lokšanská knihovna | Europe Explorer",
