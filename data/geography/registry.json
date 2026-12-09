@@ -1,5 +1,5 @@
 {
-  "registry_version": 236,
+  "registry_version": 237,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -4030,6 +4030,50 @@
         "Neu Titschein"
       ],
       "editorial_notes": "Historické město na křižovatce obchodních cest s pravidelným čtvercovým Masarykovým náměstím a podloubím po celém obvodu. První písemná zmínka 1313; po požáru 1503 se rozšířila kamenná zástavba a arkády. Žerotínský zámek hostí Muzeum Novojičínska s významnou sbírkou klobouků; město je spojeno s více než čtyřsetletou tradicí kloboučnictví. V Laudonově domě zemřel 14. července 1790 rakouský polní maršál Ernst Gideon von Laudon."
+    },
+    {
+      "id": "cz-neratovice",
+      "name": "Neratovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/neratovice",
+      "source_file": "functions/[lang]/places/czechia/neratovice.js",
+      "coordinates": {
+        "lat": 50.25944,
+        "lon": 14.51778
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neratovice",
+        "de": "Neratowitz",
+        "en": "Neratovice",
+        "es": "Neratovice",
+        "fr": "Neratovice",
+        "it": "Neratovice",
+        "nl": "Neratovice"
+      },
+      "aliases": [
+        "Neratovice",
+        "Neradice",
+        "Neratowitz"
+      ],
+      "editorial_notes": "Město na Labi s první písemnou zmínkou z roku 1227, kdy se uvádí ves Neradice. Historicky náleželo k panství Lobkovice; zdejší gotická tvrz byla na přelomu 16. a 17. století přestavěna na renesanční zámek a obnovena roku 1679. V 19. století zde pobýval František Palacký, jehož tchán Jan Měchura zámek koupil. Průmyslový rozvoj urychlila železnice a továrny na konci 19. století; podnik Spolana vznikl jako samostatný národní podnik roku 1950. Neratovice získaly status města v roce 1957. Významná místa: zámek Lobkovice, kostel Nanebevzetí Panny Marie, hrobka rodiny Palackých a Riegrovy a labská krajina. Reprezentativní bod města: 50.25944, 14.51778. Hero fotografie: zámek Lobkovice, autor Czeva, CC BY-SA 4.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     },
     {
       "id": "cz-nymburk",
