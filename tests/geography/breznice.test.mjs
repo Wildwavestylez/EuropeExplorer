@@ -69,6 +69,6 @@ test('Březnice hero image attribution and all seven public URLs are complete', 
 })
 
 test('Central Bohemia regional guide includes a localized Březnice card and intro in all seven locales', () => {
-  assert.equal((centralBohemiaSource.match(/\\/places\\/czechia\\/breznice/g) || []).length, 7, 'one regional card per locale')
+  assert.equal((centralBohemiaSource.match(/\/places\/czechia\/breznice/g) || []).length, 7, 'one regional card per locale')
   assert.equal((centralBohemiaSource.match(/Březnice/g) || []).length >= 14, true, 'localized regional cards and introductions')
 })
