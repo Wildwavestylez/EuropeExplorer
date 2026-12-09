@@ -3,6 +3,14 @@
   "locales": {
     "cs": [
       {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
         "id": "cz-sedlcany",
         "name": "Sedlčany",
         "route": "/places/czechia/sedlcany",
@@ -57,17 +65,17 @@
         "country_code": "CZ",
         "type": "landmark",
         "distance_km": 40
-      },
-      {
-        "id": "cz-prague-castle",
-        "name": "Pražský hrad",
-        "route": "/places/czechia/prague/castle",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 40
       }
     ],
     "de": [
+      {
+        "id": "cz-votice",
+        "name": "Wotitz",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
       {
         "id": "cz-sedlcany",
         "name": "Seltschan",
@@ -123,17 +131,17 @@
         "country_code": "CZ",
         "type": "landmark",
         "distance_km": 40
-      },
-      {
-        "id": "cz-prague-castle",
-        "name": "Prager Burg",
-        "route": "/places/czechia/prague/castle",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 40
       }
     ],
     "en": [
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
       {
         "id": "cz-sedlcany",
         "name": "Sedlčany",
@@ -189,17 +197,17 @@
         "country_code": "CZ",
         "type": "landmark",
         "distance_km": 40
-      },
-      {
-        "id": "cz-prague-castle",
-        "name": "Prague Castle",
-        "route": "/places/czechia/prague/castle",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 40
       }
     ],
     "es": [
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
       {
         "id": "cz-sedlcany",
         "name": "Sedlčany",
@@ -255,17 +263,17 @@
         "country_code": "CZ",
         "type": "landmark",
         "distance_km": 40
-      },
-      {
-        "id": "cz-prague-castle",
-        "name": "Castillo de Praga",
-        "route": "/places/czechia/prague/castle",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 40
       }
     ],
     "fr": [
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
       {
         "id": "cz-sedlcany",
         "name": "Sedlčany",
@@ -321,17 +329,17 @@
         "country_code": "CZ",
         "type": "landmark",
         "distance_km": 40
-      },
-      {
-        "id": "cz-prague-castle",
-        "name": "Château de Prague",
-        "route": "/places/czechia/prague/castle",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 40
       }
     ],
     "it": [
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
       {
         "id": "cz-sedlcany",
         "name": "Sedlčany",
@@ -387,17 +395,17 @@
         "country_code": "CZ",
         "type": "landmark",
         "distance_km": 40
-      },
-      {
-        "id": "cz-prague-castle",
-        "name": "Castello di Praga",
-        "route": "/places/czechia/prague/castle",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 40
       }
     ],
     "nl": [
+      {
+        "id": "cz-votice",
+        "name": "Votice",
+        "route": "/places/czechia/votice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
       {
         "id": "cz-sedlcany",
         "name": "Sedlčany",
@@ -450,14 +458,6 @@
         "id": "cz-karlstejn",
         "name": "Burcht Karlštejn",
         "route": "/places/czechia/karlstejn",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-prague-castle",
-        "name": "Praagse Burcht",
-        "route": "/places/czechia/prague/castle",
         "country_code": "CZ",
         "type": "landmark",
         "distance_km": 40
