@@ -155,7 +155,7 @@ test("Prague landmark hub cards include their dedicated Wikimedia photos",async(
   ["cz-prague-wenceslas-square","Statue_of_St_Wenceslas"],
   ["cz-prague-orloj","Astronomical_clock_Prague"],
   ["cz-prague-st-vitus-cathedral","West_facade_of_St._Vitus_Cathedral"],
-  ["cz-prague-vysehrad","Panorama_from_walls_of_Vysehrad_towards"]
+  ["cz-prague-vysehrad","Praha%2C_Vy%C5%A1ehrad%2C_Chr%C3%A1m_sv._Petra_a_Pavla"]
  ]){
   assert.ok(html.includes(id)===false || html.includes(file),"expected Prague landmark image "+id);
   assert.ok(html.includes(file),"image URL missing for "+id);
@@ -200,7 +200,7 @@ test("Prague Vysehrad renders seven localized pages with the Horymir and Semik l
   const response=await vysehradGet({params:{lang}});
   assert.equal(response.status,200,lang);
   const html=await response.text();
-  assert.ok(html.includes("Panorama_from_walls_of_Vysehrad_towards"),lang+": hero photo");
+  assert.ok(html.includes("Praha%2C_Vy%C5%A1ehrad%2C_Chr%C3%A1m_sv._Petra_a_Pavla"),lang+": hero photo");
   assert.ok(html.includes('href="/'+lang+'/places/czechia/prague"'),lang+": parent city navigation");
   assert.ok(html.includes("view=map"),lang+": map CTA");
   assert.ok(html.includes("hreflang"),lang+": localized alternates");
@@ -208,7 +208,8 @@ test("Prague Vysehrad renders seven localized pages with the Horymir and Semik l
   assert.ok(html.includes("Šemík")||html.includes("Semik"),lang+": Semik legend");
   assert.ok(html.includes("Václav Hájek")||html.includes("Vaclav Hajek"),lang+": historical caveat");
   assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark nearest-eight section");
-  assert.ok(html.includes("Luu"),lang+": photo author attribution");
-  assert.ok(html.includes("Public domain"),lang+": photo licence");
+  assert.ok(html.includes("Stanislav Dusík"),lang+": photo author attribution");
+  assert.ok(html.includes("CC BY-SA 4.0"),lang+": photo licence");
+  assert.ok(html.includes("creativecommons.org/licenses/by-sa/4.0/"),lang+": licence URL");
  }
 });
