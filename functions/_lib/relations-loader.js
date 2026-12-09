@@ -32,6 +32,7 @@ const loaders = {
   "cz-chrudim": () => import("../../data/geography/relations/cz-chrudim.json", { assert: { type: "json" } }),
   "cz-dacice": () => import("../../data/geography/relations/cz-dacice.json", { assert: { type: "json" } }),
   "cz-decin": () => import("../../data/geography/relations/cz-decin.json", { assert: { type: "json" } }),
+  "cz-dobris": () => import("../../data/geography/relations/cz-dobris.json", { assert: { type: "json" } }),
   "cz-domazlice": () => import("../../data/geography/relations/cz-domazlice.json", { assert: { type: "json" } }),
   "cz-dvur-kralove-nad-labem": () => import("../../data/geography/relations/cz-dvur-kralove-nad-labem.json", { assert: { type: "json" } }),
   "cz-frantiskovy-lazne": () => import("../../data/geography/relations/cz-frantiskovy-lazne.json", { assert: { type: "json" } }),

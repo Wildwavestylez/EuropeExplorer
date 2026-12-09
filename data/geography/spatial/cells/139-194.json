@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-dobris",
+      "name": "Dobříš",
+      "route": "/places/czechia/dobris",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.78135,
+        "lon": 14.17875
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dobříš",
+        "de": "Dobříš",
+        "en": "Dobříš",
+        "es": "Dobříš",
+        "fr": "Dobříš",
+        "it": "Dobříš",
+        "nl": "Dobříš"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-hluboka-nad-vltavou",
       "name": "Hluboká nad Vltavou",
       "route": "/places/czechia/hluboka-nad-vltavou",
