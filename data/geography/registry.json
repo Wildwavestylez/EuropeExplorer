@@ -1,5 +1,5 @@
 {
-  "registry_version": 214,
+  "registry_version": 215,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -8850,8 +8850,8 @@
       "type": "city",
       "significance_tier": "tier_3",
       "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
+      "publication_status": "published",
+      "deployment_verified": true,
       "indexing_status": "unknown",
       "route": "/places/czechia/breznice",
       "source_file": "functions/[lang]/places/czechia/breznice.js",
