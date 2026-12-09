@@ -5,7 +5,7 @@ const CENTER = { lat: '50.1443444', lon: '14.1997444', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const REGION = {"cs":"Středočeský kraj","de":"Mittelböhmische Region","en":"Central Bohemian Region","es":"Región de Bohemia Central","fr":"Région de Bohême centrale","it":"Regione della Boemia centrale","nl":"Midden-Boheemse Regio"}
 const PHOTO = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Lidice_CZ_overall_view_from_south.JPG/1280px-Lidice_CZ_overall_view_from_south.JPG",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lidice_CZ_overall_view_from_south.JPG/1280px-Lidice_CZ_overall_view_from_south.JPG",
   "filePage": "https://commons.wikimedia.org/wiki/File:Lidice_CZ_overall_view_from_south.JPG",
   "author": "Miaow Miaow",
   "license": "Public domain",
