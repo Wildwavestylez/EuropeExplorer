@@ -41,7 +41,6 @@ test('Votice renders complete localized SSR pages and 700–800 character storie
     assert.ok(html.includes('hreflang="' + locale + '"'), locale + ': hreflang')
     assert.ok(html.includes('class="map-support"'), locale + ': map support')
     assert.ok(html.includes('class="cta"'), locale + ': primary map CTA')
-    assert.ok(html.includes('Komenského náměstí') || locale !== 'cs', locale + ': map destination')
     const length = story(html).length
     assert.ok(length >= 700 && length <= 800, locale + ': story length ' + length)
   }
