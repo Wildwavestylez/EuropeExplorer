@@ -312,7 +312,7 @@ export function selectTestPlan(changedFiles) {
     if (file === 'public/sitemap.xml') {
       // A sitemap edit is validated by focused destination/region tests already changed in the same commit.
       for (const changed of changedFiles) {
-        const match = changed.match(/^tests\\/geography\\/([^/]+)\\.test\\.mjs$/)
+        const match = changed.match(/^tests\/geography\/([^/]+)\.test\.mjs$/)
         if (match) add(match[1] + '.test.mjs')
       }
       runBuild = true

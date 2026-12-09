@@ -120,7 +120,7 @@ const LANGS = {
     "story": "Černošice heeft oudere wortels dan het huidige beeld van een villastad doet vermoeden. De eerste schriftelijke vermelding dateert uit 1115; in 1292 kwam de plaats bij de cisterciënzers van Zbraslav. De stad groeide uit Horní Černošice, Dolní Mokropsy en Vráž. De spoorlijn, geopend in 1862, bracht verandering. De verbinding met Praag maakte het Berounkadal tot een geliefde zomerbestemming. Langs het spoor en de rivier bouwden ondernemers en kunstenaars uit Praag elegante villa’s, waaronder ontwerpen van Jan Kotěra en František Roith. Zo ontstond villalandschap op hellingen. De Maria-Tenhemelopnemingskerk wordt al in 1352 vermeld. Een rots boven de Berounka heet Kazín. Een romantische legende verbond deze plek met prinses Libuše, maar archeologisch onderzoek heeft die voorstelling weerlegd.",
     "factLabel": "Wist je dat?",
     "fact": "De spoorlijn werd in 1862 geopend en maakte Černošice tot een geliefde zomerbestemming voor inwoners van Praag.",
-    "imageAlt": "Villa Anděla uit 1910 in Černošice, een voorbeeld van de plaatselijke villarchitectuur",
+    "imageAlt": "Villa Anděla uit 1910 in Černošice, een voorbeeld van de plaatselijke villa-architectuur",
     "back": "Terug naar Europe Explorer"
   }
 }
