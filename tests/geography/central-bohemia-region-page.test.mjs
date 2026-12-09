@@ -182,3 +182,14 @@ test("all seven localized Černošice routes are present in the sitemap", () => 
     assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/czechia/cernosice"));
   }
 });
+
+test("Kralupy nad Vltavou is linked from Central Bohemia in all seven localized variants", () => {
+  const route = "/places/czechia/kralupy-nad-vltavou";
+  assert.ok(page.includes(route));
+  assert.ok(destinations.destinations.some(item => item.id === "cz-kralupy-nad-vltavou" && item.route === route));
+  assert.equal(page.split(route).length - 1, 7);
+  const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
+  for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
+    assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + route));
+  }
+});
