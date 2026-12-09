@@ -8,7 +8,7 @@ const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const COUNTRY={cs:'Česko',de:'Tschechien',en:'Czechia',es:'Chequia',fr:'Tchéquie',it:'Cechia',nl:'Tsjechië'}
 const CITY={cs:'Praha',de:'Prag',en:'Prague',es:'Praga',fr:'Prague',it:'Praga',nl:'Praag'}
 const NAME={"cs":"Prašná brána","de":"Pulverturm","en":"Powder Gate Tower","es":"Torre de la Pólvora","fr":"Tour de la Poudrière","it":"Torre delle Polveri","nl":"Kruittoren"}
-const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/The_Powder_Tower%2C_Pra%C5%A1n%C3%A1_br%C3%A1na%2C_Prague_%2849459362278%29.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:The_Powder_Tower,_Prašná_br%C3%A1na,_Prague_(49459362278).jpg',author:'Andrew Milligan sumo',license:'CC BY 2.0',licenseUrl:'https://creativecommons.org/licenses/by/2.0/'}
+const PHOTO={src:'https://commons.wikimedia.org/wiki/Special:FilePath/The_Powder_Tower%2C_Pra%C5%A1n%C3%A1_br%C3%A1na%2C_Prague_%2849459362278%29.jpg?width=1600',filePage:'https://commons.wikimedia.org/wiki/File:The_Powder_Tower%2C_Pra%C5%A1n%C3%A1_br%C3%A1na%2C_Prague_%2849459362278%29.jpg',author:'Andrew Milligan sumo',license:'CC BY 2.0',licenseUrl:'https://creativecommons.org/licenses/by/2.0/'}
 const T={
   "cs": {
     "locale": "cs_CZ",
