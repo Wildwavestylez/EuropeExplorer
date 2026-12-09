@@ -57,13 +57,13 @@ test("Rome SSR hub receives its localized local-cluster navigation from shared m
 });
 
 
-test("Prague is a global city hub with nine isolated local landmark guides",async()=>{
+test("Prague is a global city hub with ten isolated local landmark guides",async()=>{
  const city=registry.destinations.find(d=>d.id==="cz-prague");
  const landmarks=registry.destinations.filter(d=>d.parent_id==="cz-prague"&&d.discovery_scope==="local_cluster"&&d.local_discovery_mode==="nearest_eight"&&d.local_discovery_group==="landmarks");
  assert.ok(city,"Prague city destination exists");
  assert.equal(city.type,"city");
  assert.equal(city.discovery_scope,undefined,"city remains in the default global scope");
- assert.equal(landmarks.length,9);
+ assert.equal(landmarks.length,10);
  const vysehrad=landmarks.find(d=>d.id==="cz-prague-vysehrad");
  assert.ok(vysehrad,"Vysehrad is registered as a separate Prague landmark");
  assert.deepEqual(vysehrad.coordinates,{lat:50.0647,lon:14.4172});
@@ -80,6 +80,14 @@ test("Prague is a global city hub with nine isolated local landmark guides",asyn
  assert.equal(powderGate.discovery_scope,"local_cluster");
  assert.equal(powderGate.local_discovery_mode,"nearest_eight");
  assert.equal(powderGate.local_discovery_group,"landmarks");
+ const petrin=landmarks.find(d=>d.id==="cz-prague-petrin-lookout-tower");
+ assert.ok(petrin,"Petřín Lookout Tower is registered as a separate Prague landmark");
+ assert.deepEqual(petrin.coordinates,{lat:50.08354,lon:14.39508});
+ assert.equal(petrin.significance_tier,"tier_1");
+ assert.equal(petrin.parent_id,"cz-prague");
+ assert.equal(petrin.discovery_scope,"local_cluster");
+ assert.equal(petrin.local_discovery_mode,"nearest_eight");
+ assert.equal(petrin.local_discovery_group,"landmarks");
  const cathedral=landmarks.find(d=>d.id==="cz-prague-st-vitus-cathedral");
  assert.ok(cathedral,"St Vitus Cathedral is registered as a separate Prague landmark");
  assert.deepEqual(cathedral.coordinates,{lat:50.090572,lon:14.399684});
