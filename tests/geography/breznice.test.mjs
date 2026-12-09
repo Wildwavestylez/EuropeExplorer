@@ -50,13 +50,15 @@ test('Březnice renders seven localized SSR pages, map links and 700–800 chara
 
 test('Březnice hero image attribution and all seven public URLs are complete', async () => {
   const html = await (await onRequestGet({ params: { lang: 'cs' } })).text()
-  assert.ok(html.includes('B%C5%99eznice%2C_z%C3%A1mek.jpg'))
-  assert.ok(html.includes('Photo: Aktron'))
-  assert.ok(html.includes('CC BY 4.0'))
-  assert.ok(html.includes('https://creativecommons.org/licenses/by/4.0/'))
+  assert.ok(html.includes('B%C5%99eznice_%2C_renesan%C4%8Dn%C3%AD_z%C3%A1mek.jpg'))
+  assert.ok(html.includes('Photo: Stanislav Dusík'))
+  assert.ok(html.includes('CC BY-SA 4.0'))
+  assert.ok(html.includes('og:image:width" content="1280"'))
+  assert.ok(html.includes('og:image:height" content="853"'))
+  assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'))
   assert.ok(photos.photos[id])
-  assert.equal(photos.photos[id].author, 'Aktron')
-  assert.equal(photos.photos[id].license, 'CC BY 4.0')
+  assert.equal(photos.photos[id].author, 'Stanislav Dusík')
+  assert.equal(photos.photos[id].license, 'CC BY-SA 4.0')
   for (const locale of locales) {
     assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + slug), locale + ': sitemap entry')
     assert.equal(relations.locales[locale].length, 8, locale + ': exactly eight nearest destinations')
