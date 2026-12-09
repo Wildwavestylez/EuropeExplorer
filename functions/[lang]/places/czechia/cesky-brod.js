@@ -4,6 +4,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/cesky-brod'
 const NAME = 'Český Brod'
+// Historical overview and landmark selection checked against municipal and regional heritage sources.
 const CENTER = { lat: '50.07376', lon: '14.86074', zoom: '16' }
 const DESTINATION = { lat: 50.07376, lon: 14.86074 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
