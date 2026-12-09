@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import { onRequestGet } from '../../functions/[lang]/places/czechia/breznice.js'
+import { onRequestGet as onRequestCentralBohemiaGet } from '../../functions/[lang]/places/czechia/central-bohemia.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const id = 'cz-breznice'
@@ -64,5 +65,12 @@ test('Březnice hero image attribution and all seven public URLs are complete', 
   for (const locale of locales) {
     assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + slug), locale + ': sitemap entry')
     assert.equal(relations.locales[locale].length, 8, locale + ': exactly eight nearest destinations')
+  }
+})
+
+test('Central Bohemia regional guide links to Březnice in all seven locales', async () => {
+  for (const locale of locales) {
+    const html = await (await onRequestCentralBohemiaGet({ params: { lang: locale } })).text()
+    assert.ok(html.includes('/places/czechia/breznice'), locale + ': Březnice regional discovery link')
   }
 })
