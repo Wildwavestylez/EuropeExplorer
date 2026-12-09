@@ -1,3 +1,4 @@
+// Votice is included in the Central Bohemia regional destination list.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
