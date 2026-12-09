@@ -449,6 +449,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-vlasim",
+      "name": "Vlašim",
+      "route": "/places/czechia/vlasim",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7063,
+        "lon": 14.8975
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vlašim",
+        "de": "Wlaschim",
+        "en": "Vlašim",
+        "es": "Vlašim",
+        "fr": "Vlašim",
+        "it": "Vlašim",
+        "nl": "Vlašim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-vodnany",
       "name": "Vodňany",
       "route": "/places/czechia/vodnany",
