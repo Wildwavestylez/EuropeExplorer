@@ -8842,6 +8842,47 @@
       ],
       "editorial_notes": "Město v kotlině pod Brdy. Reprezentativní bod je historické jádro mezi náměstím a zámkem; mapový výřez zahrnuje renesanční zámek, Podbrdské muzeum a přilehlé ulice. Hlavní příběh propojuje hrad a renesanční zámek pánů z Rožmitála, Johanku z Rožmitálu a hudební odkaz Jakuba Jana Ryby ve Starém Rožmitále. Hero fotografie zachycuje kostel svatého Jana Nepomuckého na náměstí; metadata a licence jsou uvedeny v PHOTO v route souboru.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-breznice",
+      "name": "Březnice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/breznice",
+      "source_file": "functions/[lang]/places/czechia/breznice.js",
+      "coordinates": {
+        "lat": 49.5574331,
+        "lon": 13.9504147
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Březnice",
+        "de": "Březnice",
+        "en": "Březnice",
+        "es": "Březnice",
+        "fr": "Březnice",
+        "it": "Březnice",
+        "nl": "Březnice"
+      },
+      "aliases": [
+        "Bresnitz",
+        "Breznice"
+      ],
+      "editorial_notes": "Historické město na pomezí středních a jižních Čech, jehož tržní osada je doložena roku 1327. Renesanční zámek vznikl přestavbou gotické tvrze rodu Buziců; v 16. století se zde tajně vzali Filipína Welserová a arcivévoda Ferdinand Tyrolský. Zámecká Lokšanská knihovna z roku 1558 se dochovala v původní podobě. Dalšími výraznými místy jsou jezuitský kostel, židovská čtvrť Lokšany se synagogou, kamenný most přes Vlčavu a barokní pivovar s tradicí od roku 1506. Reprezentativní bod je na náměstí; hero fotografie zobrazuje přední část renesančního zámku, autor Aktron, licence CC BY 4.0."
     }
   ]
 }
