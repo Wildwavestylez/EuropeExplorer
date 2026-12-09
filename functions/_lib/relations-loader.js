@@ -117,6 +117,7 @@ const loaders = {
   "cz-pribram": () => import("../../data/geography/relations/cz-pribram.json", { assert: { type: "json" } }),
   "cz-prostejov": () => import("../../data/geography/relations/cz-prostejov.json", { assert: { type: "json" } }),
   "cz-rakovnik": () => import("../../data/geography/relations/cz-rakovnik.json", { assert: { type: "json" } }),
+  "cz-ricany": () => import("../../data/geography/relations/cz-ricany.json", { assert: { type: "json" } }),
   "cz-rokycany": () => import("../../data/geography/relations/cz-rokycany.json", { assert: { type: "json" } }),
   "cz-rosice": () => import("../../data/geography/relations/cz-rosice.json", { assert: { type: "json" } }),
   "cz-rozmital-pod-tremsinem": () => import("../../data/geography/relations/cz-rozmital-pod-tremsinem.json", { assert: { type: "json" } }),

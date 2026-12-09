@@ -279,6 +279,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-ricany",
+      "name": "Říčany",
+      "route": "/places/czechia/ricany",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.99184,
+        "lon": 14.65559
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Říčany",
+        "de": "Říčany",
+        "en": "Říčany",
+        "es": "Říčany",
+        "fr": "Říčany",
+        "it": "Říčany",
+        "nl": "Říčany"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-sedlcany",
       "name": "Sedlčany",
       "route": "/places/czechia/sedlcany",
