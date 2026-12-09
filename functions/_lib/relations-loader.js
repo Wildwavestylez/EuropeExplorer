@@ -29,6 +29,7 @@ const loaders = {
   "cz-cheb": () => import("../../data/geography/relations/cz-cheb.json", { assert: { type: "json" } }),
   "cz-chomutov": () => import("../../data/geography/relations/cz-chomutov.json", { assert: { type: "json" } }),
   "cz-chrudim": () => import("../../data/geography/relations/cz-chrudim.json", { assert: { type: "json" } }),
+  "cz-dacice": () => import("../../data/geography/relations/cz-dacice.json", { assert: { type: "json" } }),
   "cz-decin": () => import("../../data/geography/relations/cz-decin.json", { assert: { type: "json" } }),
   "cz-domazlice": () => import("../../data/geography/relations/cz-domazlice.json", { assert: { type: "json" } }),
   "cz-dvur-kralove-nad-labem": () => import("../../data/geography/relations/cz-dvur-kralove-nad-labem.json", { assert: { type: "json" } }),
