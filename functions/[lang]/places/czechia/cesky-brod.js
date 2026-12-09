@@ -9,7 +9,7 @@ const CENTER = { lat: '50.07376', lon: '14.86074', zoom: '16' }
 const DESTINATION = { lat: 50.07376, lon: 14.86074 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/e/e3/%C4%8Cesk%C3%BD_Brod_-_kostel.jpg',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/%C4%8Cesk%C3%BD_Brod_-_kostel.jpg?width=1500',
   filePage: 'https://commons.wikimedia.org/wiki/File:%C4%8Cesk%C3%BD_Brod_-_kostel.jpg',
   author: 'Prazak',
   license: 'CC BY-SA 3.0',
