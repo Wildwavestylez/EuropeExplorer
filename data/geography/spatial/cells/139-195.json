@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-caslav",
+      "name": "Čáslav",
+      "route": "/places/czechia/caslav",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.91096,
+        "lon": 15.39057
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Čáslav",
+        "de": "Tschaslau",
+        "en": "Čáslav",
+        "es": "Čáslav",
+        "fr": "Čáslav",
+        "it": "Čáslav",
+        "nl": "Čáslav"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-chrudim",
       "name": "Chrudim",
       "route": "/places/czechia/chrudim",

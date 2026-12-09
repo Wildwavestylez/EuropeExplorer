@@ -22,6 +22,7 @@ const loaders = {
   "cz-breznice": () => import("../../data/geography/relations/cz-breznice.json", { assert: { type: "json" } }),
   "cz-brno": () => import("../../data/geography/relations/cz-brno.json", { assert: { type: "json" } }),
   "cz-bruntal": () => import("../../data/geography/relations/cz-bruntal.json", { assert: { type: "json" } }),
+  "cz-caslav": () => import("../../data/geography/relations/cz-caslav.json", { assert: { type: "json" } }),
   "cz-ceska-lipa": () => import("../../data/geography/relations/cz-ceska-lipa.json", { assert: { type: "json" } }),
   "cz-ceska-trebova": () => import("../../data/geography/relations/cz-ceska-trebova.json", { assert: { type: "json" } }),
   "cz-ceske-budejovice": () => import("../../data/geography/relations/cz-ceske-budejovice.json", { assert: { type: "json" } }),

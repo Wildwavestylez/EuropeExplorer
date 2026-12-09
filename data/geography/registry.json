@@ -1,5 +1,5 @@
 {
-  "registry_version": 223,
+  "registry_version": 224,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -9050,6 +9050,49 @@
         "Vlasim"
       ],
       "editorial_notes": "Historické město na Podblanicku. Dominantou je zámek nad řekou Blanicí, jehož gotické počátky sahají na počátek 14. století; za Trčků z Lípy byl přestavěn v renesančním duchu a Auerspergové mu vtiskli dnešní podobu v 19. století. Auerspergové v poslední čtvrtině 18. století založili v údolí Blanice romantický krajinářský park s pavilony, mosty a třemi novogotickými branami. V zámku sídlí Muzeum Podblanicka. Hero fotografie: Vlašimský zámek, autor VitVit, licence CC BY-SA 4.0. Stav published; produkční nasazení ověřeno 2026-12-09. Indexace ve vyhledávačích zatím neověřena.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-caslav",
+      "name": "Čáslav",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/caslav",
+      "source_file": "functions/[lang]/places/czechia/caslav.js",
+      "coordinates": {
+        "lat": 49.91096,
+        "lon": 15.39057
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Čáslav",
+        "de": "Tschaslau",
+        "en": "Čáslav",
+        "es": "Čáslav",
+        "fr": "Čáslav",
+        "it": "Čáslav",
+        "nl": "Čáslav"
+      },
+      "aliases": [
+        "Tschaslau",
+        "Caslav"
+      ],
+      "editorial_notes": "Královské město vzniklé kolem poloviny 13. století za Přemysla Otakara II. na jedné z hlavních cest mezi Čechami a Moravou. Zachoval se gotický půdorys, asi třetina hradeb se čtyřmi branami a válcová Otakarova věž u bývalé Brodské brány. Chrám sv. Petra a Pavla byl založen na konci 13. století a začlenil starší románský kostel sv. Michala. V červnu 1421 zde zasedal čáslavský zemský sněm, ustanovil dvacetičlennou zemskou vládu a zvolil Jana Žižku. Kosterní pozůstatky nalezené v chrámu roku 1910 jsou s vojevůdcem tradičně spojovány. Město poškodily požáry v letech 1452 a 1522. Hero fotografie: panorama Čáslavi od Filipova, autor VitVit, licence CC BY-SA 4.0.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
     }
