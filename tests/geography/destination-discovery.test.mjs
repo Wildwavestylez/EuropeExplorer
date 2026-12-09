@@ -84,7 +84,7 @@ test("Prague is a global city hub with five isolated local landmark guides",asyn
    assert.match(memberHtml,/id="destination-local-landmarks"/,landmark.id+" "+lang+" local peers");
    assert.ok(memberHtml.includes('href="/'+lang+city.route+'"'),landmark.id+" "+lang+" separate parent link");
    assert.doesNotMatch(memberHtml,/id="destination-discovery"/,landmark.id+" "+lang+" is excluded from global discovery");
-   const localSection=memberHtml.match(/<section id="destination-local-landmarks"[\\s\\S]*?<\\/section>/)?.[0]||"";
+   const localSection=memberHtml.match(/<section id="destination-local-landmarks"[\s\S]*?<\/section>/)?.[0]||"";
    assert.ok(localSection,"local landmark section is extractable");
    for(const peer of landmarks.filter(other=>other.id!==landmark.id))assert.ok(localSection.includes('href="/'+lang+peer.route+'"'),landmark.id+" links to "+peer.id);
    assert.ok(!localSection.includes('href="/'+lang+landmark.route+'"'),landmark.id+" does not link to itself");
