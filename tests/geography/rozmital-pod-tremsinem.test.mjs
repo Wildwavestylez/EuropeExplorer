@@ -50,7 +50,7 @@ test('Rožmitál renders seven localized SSR pages, map links and 700–800 char
 
 test('Rožmitál hero image has complete Wikimedia attribution and is indexed for discovery cards', async () => {
   const html = await (await onRequestGet({ params: { lang: 'cs' } })).text()
-  assert.ok(html.includes('Zamek_rozmital_2023.jpg'))
+  assert.ok(html.includes('Kostel_nepomuckeho_rozmital_ptr.jpg'))
   assert.ok(html.includes('Lucie Voříšková'))
   assert.ok(html.includes('CC BY-SA 4.0'))
   assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'))
