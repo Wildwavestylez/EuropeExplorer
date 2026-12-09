@@ -3119,6 +3119,50 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-krivoklat",
+      "name": "Hrad Křivoklát",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/krivoklat",
+      "source_file": "functions/[lang]/places/czechia/krivoklat.js",
+      "coordinates": {
+        "lat": 50.0375869,
+        "lon": 13.8726981
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Křivoklát",
+        "de": "Burg Křivoklát",
+        "en": "Křivoklát Castle",
+        "es": "Castillo de Křivoklát",
+        "fr": "Château de Křivoklát",
+        "it": "Castello di Křivoklát",
+        "nl": "Burcht Křivoklát"
+      },
+      "aliases": [
+        "Křivoklát",
+        "Křivoklát Castle",
+        "Burg Křivoklát",
+        "Hrad Křivoklát"
+      ],
+      "editorial_notes": "Samostatná stránka královského hradu s počátky ve 12. století. Gotický hrad Přemyslovců a Lucemburků, pobyty Karla IV., úschova českých korunovačních klenotů během husitských válek, věznění Jana Augusty a Edwarda Kelleyho; obnova Fürstenberky a prodej československému státu roku 1929. Reprezentativní bod označuje vlastní polohu hradu; hero fotografie: Jiří Sedláček, CC BY-SA 4.0.",
+      "created_from": "landmark_landing_page"
+    },
+    {
       "id": "cz-krnov",
       "name": "Krnov",
       "country_code": "CZ",
@@ -3369,6 +3413,52 @@
       ],
       "editorial_notes": "Historické severočeské město pod Ještědem. Reprezentativní bod je na náměstí Dr. E. Beneše u novorenesanční radnice; stránka propojuje textilní průmyslové dědictví, Valdštejnské domky a moderní architekturu Ještědu.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-lidice-memorial",
+      "name": "Památník Lidice",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/lidice-memorial",
+      "source_file": "functions/[lang]/places/czechia/lidice-memorial.js",
+      "coordinates": {
+        "lat": 50.1443444,
+        "lon": 14.1997444
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Památník Lidice",
+        "de": "Gedenkstätte Lidice",
+        "en": "Lidice Memorial",
+        "es": "Memorial de Lidice",
+        "fr": "Mémorial de Lidice",
+        "it": "Memoriale di Lidice",
+        "nl": "Lidice-monument"
+      },
+      "aliases": [
+        "Lidice",
+        "Památník Lidice",
+        "Lidice Memorial",
+        "Gedenkstätte Lidice",
+        "Lidice Memorial Site"
+      ],
+      "editorial_notes": "Samostatná památková stránka věnovaná vyhlazení Lidic 10. června 1942 a paměti obětí. Nacistická odveta následovala po atentátu na Reinharda Heydricha; podezření vůči obci nebylo podloženo důkazy. Oficiální Památník Lidice uvádí 173 zastřelených mužů a 340 zavražděných obyvatel; 82 dětí bylo zavražděno v Chełmnu. Nová obec vznikla nedaleko původního místa. Zdroje: https://www.lidice-memorial.cz/en/memorial/memorial-and-reverent-area/history-of-the-village-lidice/ ; https://encyclopedia.ushmm.org/content/en/article/lidice. Reprezentativní bod označuje pietní území; fotografie Miaow Miaow, public domain: https://commons.wikimedia.org/wiki/File:Lidice_CZ_overall_view_from_south.JPG. Nasazení na Cloudflare Pages ověřeno 2026-12-09; production deployment 95092a6e-769b-4408-b02d-d0c8c69aae85.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "global"
     },
     {
       "id": "cz-lipensko",
@@ -3866,6 +3956,50 @@
       ],
       "editorial_notes": "Historické město nad Jizerou s hradem založeným ve druhé polovině 10. století, palácem Templ a Staroměstským náměstím; zároveň rodiště automobilové tradice Laurin & Klement, jejíž dílna zde začala v prosinci 1895.",
       "created_from": "new_central_bohemia_destination"
+    },
+    {
+      "id": "cz-mnichovo-hradiste",
+      "name": "Mnichovo Hradiště",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/mnichovo-hradiste",
+      "source_file": "functions/[lang]/places/czechia/mnichovo-hradiste.js",
+      "coordinates": {
+        "lat": 50.5227606,
+        "lon": 14.9742328
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mnichovo Hradiště",
+        "de": "Münchengrätz",
+        "en": "Mnichovo Hradiště",
+        "es": "Mnichovo Hradiště",
+        "fr": "Mnichovo Hradiště",
+        "it": "Mnichovo Hradiště",
+        "nl": "Mnichovo Hradiště"
+      },
+      "aliases": [
+        "Münchengrätz",
+        "Muenchengraetz",
+        "Münchengrätz in Böhmen"
+      ],
+      "editorial_notes": "Historické město na prahu Českého ráje, jehož počátky souvisejí s cisterciáckým klášterem v Hradišti nad Jizerou (založen kolem roku 1145); první písemná zmínka o městečku pochází z roku 1279. Roku 1420 byly klášter i městečko vypáleny husitským vojskem. Václav Budovec z Budova zde roku 1606 vybudoval renesanční zámek; po jeho popravě přešel majetek na Albrechta z Valdštejna a rod Valdštejnů jej držel do roku 1945. Na přelomu 17. a 18. století vznikl barokní zámecký areál s kapucínským klášterem a kostelem sv. Tří králů; v kapli sv. Anny je hrobka Albrechta z Valdštejna. Roku 1833 se zde setkali rakouský císař František I., ruský car Mikuláš I. a pruský korunní princ Fridrich Vilém. Reprezentativní bod města je na Masarykově náměstí, GPS 50.5227606, 14.9742328. Mapový výřez je vystředěn mezi náměstím a zámkem na 50.52517, 14.972595 při zoomu 16. Hero fotografie: zámek Mnichovo Hradiště, Vlach Pavel, CC BY-SA 4.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     },
     {
       "id": "cz-moravian-karst",
@@ -4904,6 +5038,198 @@
       ],
       "editorial_notes": "Samostatná turistická destinace zaměřená výhradně na Staroměstské náměstí, Staroměstskou radnici a orloj; nepokrývá celé Staré Město.",
       "created_from": "existing_page_inventory",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "cz-prague-orloj",
+      "name": "Pražský orloj",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/orloj",
+      "source_file": "functions/[lang]/places/czechia/prague/orloj.js",
+      "coordinates": {
+        "lat": 50.087,
+        "lon": 14.4209
+      },
+      "parent_id": "cz-prague",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pražský orloj",
+        "de": "Prager astronomische Uhr",
+        "en": "Prague Astronomical Clock",
+        "es": "Reloj astronómico de Praga",
+        "fr": "Horloge astronomique de Prague",
+        "it": "Orologio astronomico di Praga",
+        "nl": "Astronomische klok van Praag"
+      },
+      "aliases": [
+        "Staroměstský orloj",
+        "Prague Orloj",
+        "Prague Astronomical Clock",
+        "Old Town Astronomical Clock"
+      ],
+      "editorial_notes": "Samostatná stránka věnovaná samotnému orloji: jeho mechanismu, astronomickému ciferníku, kalendářní desce a apoštolům; nepokrývá celé Staroměstské náměstí ani Staroměstskou radnici.",
+      "created_from": "new_destination_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "cz-prague-powder-gate",
+      "name": "Prašná brána",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/powder-gate",
+      "source_file": "functions/[lang]/places/czechia/prague/powder-gate.js",
+      "coordinates": {
+        "lat": 50.08724,
+        "lon": 14.42776
+      },
+      "parent_id": "cz-prague",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prašná brána",
+        "de": "Pulverturm",
+        "en": "Powder Gate Tower",
+        "es": "Torre de la Pólvora",
+        "fr": "Tour de la Poudrière",
+        "it": "Torre delle Polveri",
+        "nl": "Kruittoren"
+      },
+      "aliases": [
+        "Powder Tower",
+        "Powder Gate",
+        "Pulverturm",
+        "Torre de la Pólvora",
+        "Tour de la Poudrière",
+        "Torre delle Polveri",
+        "Kruittoren"
+      ],
+      "editorial_notes": "Samostatná památková stránka věnovaná pozdně gotické Prašné bráně na rozhraní Starého a Nového Města. Základní kámen položen roku 1475 za Vladislava II.; stavbu od roku 1478 vedl Matěj Rejsek. Brána zahajuje Královskou cestu a sloužila jako slavnostní vstup korunovačních průvodů do Starého Města. Název Prašná se používá od počátku 18. století, ale pražská památková správa upozorňuje, že skutečné skladování střelného prachu není doloženo. Dnešní vzhled pochází z novogotické obnovy Josefa Mockera v letech 1875–1886. Souřadnice odpovídají samotné věži. Samostatná lokální landmark skupina Prahy; nikoli globální destinace měst.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "cz-prague-st-vitus-cathedral",
+      "name": "Katedrála sv. Víta, Václava a Vojtěcha",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/st-vitus-cathedral",
+      "source_file": "functions/[lang]/places/czechia/prague/st-vitus-cathedral.js",
+      "coordinates": {
+        "lat": 50.090572,
+        "lon": 14.399684
+      },
+      "parent_id": "cz-prague",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Katedrála sv. Víta, Václava a Vojtěcha",
+        "de": "Veitsdom",
+        "en": "St. Vitus Cathedral",
+        "es": "Catedral de San Vito",
+        "fr": "Cathédrale Saint-Guy",
+        "it": "Cattedrale di San Vito",
+        "nl": "Sint-Vituskathedraal"
+      },
+      "aliases": [
+        "Katedrála sv. Víta",
+        "Chrám svatého Víta",
+        "St Vitus Cathedral",
+        "Cathedral of St Vitus, Wenceslas and Adalbert",
+        "Veitsdom"
+      ],
+      "editorial_notes": "Samostatná stránka věnovaná katedrále jako chrámu, královskému pohřebišti a architektonickému dílu. Nepokrývá celý areál Pražského hradu ani obecný průvodce hradem; obě destinace mají odlišný návštěvnický záměr.",
+      "created_from": "new_destination_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "cz-prague-vysehrad",
+      "name": "Vyšehrad",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/vysehrad",
+      "source_file": "functions/[lang]/places/czechia/prague/vysehrad.js",
+      "coordinates": {
+        "lat": 50.0647,
+        "lon": 14.4172
+      },
+      "parent_id": "cz-prague",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vyšehrad",
+        "de": "Vyšehrad",
+        "en": "Vyšehrad",
+        "es": "Vyšehrad",
+        "fr": "Vyšehrad",
+        "it": "Vyšehrad",
+        "nl": "Vyšehrad"
+      },
+      "aliases": [
+        "Vyšehrad Castle",
+        "Vysehrad",
+        "Vyšehrad Fortress",
+        "Wyszehrad"
+      ],
+      "editorial_notes": "Samostatná stránka věnovaná Vyšehradu jako historickému hradišti, královskému sídlu a barokní pevnosti. Propojuje doložené dějiny s českými pověstmi o Libuši a Horymírovi se Šemíkem; výslovně odlišuje tradici od historických pramenů. Zahrnuje baziliku sv. Petra a Pavla, rotundu sv. Martina, Slavín, hradby a vyhlídky. Lokální vztahy k ostatním pražským památkám se generují automaticky v režimu nearest_eight.",
+      "created_from": "new_destination_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
@@ -9550,282 +9876,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-mnichovo-hradiste",
-      "name": "Mnichovo Hradiště",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/mnichovo-hradiste",
-      "source_file": "functions/[lang]/places/czechia/mnichovo-hradiste.js",
-      "coordinates": {
-        "lat": 50.5227606,
-        "lon": 14.9742328
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Mnichovo Hradiště",
-        "de": "Münchengrätz",
-        "en": "Mnichovo Hradiště",
-        "es": "Mnichovo Hradiště",
-        "fr": "Mnichovo Hradiště",
-        "it": "Mnichovo Hradiště",
-        "nl": "Mnichovo Hradiště"
-      },
-      "aliases": [
-        "Münchengrätz",
-        "Muenchengraetz",
-        "Münchengrätz in Böhmen"
-      ],
-      "editorial_notes": "Historické město na prahu Českého ráje, jehož počátky souvisejí s cisterciáckým klášterem v Hradišti nad Jizerou (založen kolem roku 1145); první písemná zmínka o městečku pochází z roku 1279. Roku 1420 byly klášter i městečko vypáleny husitským vojskem. Václav Budovec z Budova zde roku 1606 vybudoval renesanční zámek; po jeho popravě přešel majetek na Albrechta z Valdštejna a rod Valdštejnů jej držel do roku 1945. Na přelomu 17. a 18. století vznikl barokní zámecký areál s kapucínským klášterem a kostelem sv. Tří králů; v kapli sv. Anny je hrobka Albrechta z Valdštejna. Roku 1833 se zde setkali rakouský císař František I., ruský car Mikuláš I. a pruský korunní princ Fridrich Vilém. Reprezentativní bod města je na Masarykově náměstí, GPS 50.5227606, 14.9742328. Mapový výřez je vystředěn mezi náměstím a zámkem na 50.52517, 14.972595 při zoomu 16. Hero fotografie: zámek Mnichovo Hradiště, Vlach Pavel, CC BY-SA 4.0.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "cz-krivoklat",
-      "name": "Hrad Křivoklát",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/krivoklat",
-      "source_file": "functions/[lang]/places/czechia/krivoklat.js",
-      "coordinates": {
-        "lat": 50.0375869,
-        "lon": 13.8726981
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hrad Křivoklát",
-        "de": "Burg Křivoklát",
-        "en": "Křivoklát Castle",
-        "es": "Castillo de Křivoklát",
-        "fr": "Château de Křivoklát",
-        "it": "Castello di Křivoklát",
-        "nl": "Burcht Křivoklát"
-      },
-      "aliases": [
-        "Křivoklát",
-        "Křivoklát Castle",
-        "Burg Křivoklát",
-        "Hrad Křivoklát"
-      ],
-      "editorial_notes": "Samostatná stránka královského hradu s počátky ve 12. století. Gotický hrad Přemyslovců a Lucemburků, pobyty Karla IV., úschova českých korunovačních klenotů během husitských válek, věznění Jana Augusty a Edwarda Kelleyho; obnova Fürstenberky a prodej československému státu roku 1929. Reprezentativní bod označuje vlastní polohu hradu; hero fotografie: Jiří Sedláček, CC BY-SA 4.0.",
-      "created_from": "landmark_landing_page"
-    },
-    {
-      "id": "cz-lidice-memorial",
-      "name": "Památník Lidice",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/lidice-memorial",
-      "source_file": "functions/[lang]/places/czechia/lidice-memorial.js",
-      "coordinates": {
-        "lat": 50.1443444,
-        "lon": 14.1997444
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Památník Lidice",
-        "de": "Gedenkstätte Lidice",
-        "en": "Lidice Memorial",
-        "es": "Memorial de Lidice",
-        "fr": "Mémorial de Lidice",
-        "it": "Memoriale di Lidice",
-        "nl": "Lidice-monument"
-      },
-      "aliases": [
-        "Lidice",
-        "Památník Lidice",
-        "Lidice Memorial",
-        "Gedenkstätte Lidice",
-        "Lidice Memorial Site"
-      ],
-      "editorial_notes": "Samostatná památková stránka věnovaná vyhlazení Lidic 10. června 1942 a paměti obětí. Nacistická odveta následovala po atentátu na Reinharda Heydricha; podezření vůči obci nebylo podloženo důkazy. Oficiální Památník Lidice uvádí 173 zastřelených mužů a 340 zavražděných obyvatel; 82 dětí bylo zavražděno v Chełmnu. Nová obec vznikla nedaleko původního místa. Zdroje: https://www.lidice-memorial.cz/en/memorial/memorial-and-reverent-area/history-of-the-village-lidice/ ; https://encyclopedia.ushmm.org/content/en/article/lidice. Reprezentativní bod označuje pietní území; fotografie Miaow Miaow, public domain: https://commons.wikimedia.org/wiki/File:Lidice_CZ_overall_view_from_south.JPG. Nasazení na Cloudflare Pages ověřeno 2026-12-09; production deployment 95092a6e-769b-4408-b02d-d0c8c69aae85.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "cz-prague-orloj",
-      "name": "Pražský orloj",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/prague/orloj",
-      "source_file": "functions/[lang]/places/czechia/prague/orloj.js",
-      "coordinates": {
-        "lat": 50.087,
-        "lon": 14.4209
-      },
-      "parent_id": "cz-prague",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pražský orloj",
-        "de": "Prager astronomische Uhr",
-        "en": "Prague Astronomical Clock",
-        "es": "Reloj astronómico de Praga",
-        "fr": "Horloge astronomique de Prague",
-        "it": "Orologio astronomico di Praga",
-        "nl": "Astronomische klok van Praag"
-      },
-      "aliases": [
-        "Staroměstský orloj",
-        "Prague Orloj",
-        "Prague Astronomical Clock",
-        "Old Town Astronomical Clock"
-      ],
-      "editorial_notes": "Samostatná stránka věnovaná samotnému orloji: jeho mechanismu, astronomickému ciferníku, kalendářní desce a apoštolům; nepokrývá celé Staroměstské náměstí ani Staroměstskou radnici.",
-      "created_from": "new_destination_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "cz-prague-st-vitus-cathedral",
-      "name": "Katedrála sv. Víta, Václava a Vojtěcha",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/prague/st-vitus-cathedral",
-      "source_file": "functions/[lang]/places/czechia/prague/st-vitus-cathedral.js",
-      "coordinates": {
-        "lat": 50.090572,
-        "lon": 14.399684
-      },
-      "parent_id": "cz-prague",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Katedrála sv. Víta, Václava a Vojtěcha",
-        "de": "Veitsdom",
-        "en": "St. Vitus Cathedral",
-        "es": "Catedral de San Vito",
-        "fr": "Cathédrale Saint-Guy",
-        "it": "Cattedrale di San Vito",
-        "nl": "Sint-Vituskathedraal"
-      },
-      "aliases": [
-        "Katedrála sv. Víta",
-        "Chrám svatého Víta",
-        "St Vitus Cathedral",
-        "Cathedral of St Vitus, Wenceslas and Adalbert",
-        "Veitsdom"
-      ],
-      "editorial_notes": "Samostatná stránka věnovaná katedrále jako chrámu, královskému pohřebišti a architektonickému dílu. Nepokrývá celý areál Pražského hradu ani obecný průvodce hradem; obě destinace mají odlišný návštěvnický záměr.",
-      "created_from": "new_destination_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "cz-prague-vysehrad",
-      "name": "Vyšehrad",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/prague/vysehrad",
-      "source_file": "functions/[lang]/places/czechia/prague/vysehrad.js",
-      "coordinates": {
-        "lat": 50.0647,
-        "lon": 14.4172
-      },
-      "parent_id": "cz-prague",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Vyšehrad",
-        "de": "Vyšehrad",
-        "en": "Vyšehrad",
-        "es": "Vyšehrad",
-        "fr": "Vyšehrad",
-        "it": "Vyšehrad",
-        "nl": "Vyšehrad"
-      },
-      "aliases": [
-        "Vyšehrad Castle",
-        "Vysehrad",
-        "Vyšehrad Fortress",
-        "Wyszehrad"
-      ],
-      "editorial_notes": "Samostatná stránka věnovaná Vyšehradu jako historickému hradišti, královskému sídlu a barokní pevnosti. Propojuje doložené dějiny s českými pověstmi o Libuši a Horymírovi se Šemíkem; výslovně odlišuje tradici od historických pramenů. Zahrnuje baziliku sv. Petra a Pavla, rotundu sv. Martina, Slavín, hradby a vyhlídky. Lokální vztahy k ostatním pražským památkám se generují automaticky v režimu nearest_eight.",
-      "created_from": "new_destination_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
     }
   ],
   "version": 249
