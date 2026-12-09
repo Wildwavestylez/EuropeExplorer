@@ -7,6 +7,8 @@ import {onRequestGet as orlojGet} from "../../functions/[lang]/places/czechia/pr
 import {onRequestGet as stVitusGet} from "../../functions/[lang]/places/czechia/prague/st-vitus-cathedral.js";
 import {onRequestGet as vysehradGet} from "../../functions/[lang]/places/czechia/prague/vysehrad.js";
 import {onRequestGet as powderGateGet} from "../../functions/[lang]/places/czechia/prague/powder-gate.js";
+import {onRequestGet as petrinGet} from "../../functions/[lang]/places/czechia/prague/petrin-lookout-tower.js";
+import {onRequestGet as pragueGet} from "../../functions/[lang]/places/czechia/prague.js";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import geographySchema from "../../data/geography/registry.schema.json" assert {type:"json"};
@@ -157,12 +159,13 @@ test("Prague landmark hub cards include their dedicated Wikimedia photos",async(
   ["cz-prague-orloj","Astronomical_clock_Prague"],
   ["cz-prague-st-vitus-cathedral","West_facade_of_St._Vitus_Cathedral"],
   ["cz-prague-vysehrad","Praha%2C_Vy%C5%A1ehrad%2C_Chr%C3%A1m_sv._Petra_a_Pavla"],
-  ["cz-prague-powder-gate","Prague_07-2016_Powder_Tower_from_Republic_Square"]
+  ["cz-prague-powder-gate","Prague_07-2016_Powder_Tower_from_Republic_Square"],
+  ["cz-prague-petrin-lookout-tower","Pet%C5%99%C3%ADn_rozhledna"]
  ]){
   assert.ok(html.includes(id)===false || html.includes(file),"expected Prague landmark image "+id);
   assert.ok(html.includes(file),"image URL missing for "+id);
  }
- assert.equal((html.match(/class="destination-local-card-media"/g)||[]).length,9);
+ assert.equal((html.match(/class="destination-local-card-media"/g)||[]).length,10);
 });
 
 test("Prague Astronomical Clock renders seven localized landmark pages with map and parent navigation",async()=>{
@@ -235,5 +238,36 @@ test("Prague Powder Gate renders seven localized landmark pages with verified im
   assert.ok(html.includes("1475"),lang+": foundation year");
   assert.ok(html.includes("Matěj Rejsek"),lang+": master builder");
   assert.ok(html.includes("186"),lang+": viewing staircase");
+ }
+});
+
+
+test("Prague Petřín Lookout Tower renders seven localized landmark pages with verified image and local navigation",async()=>{
+ for(const lang of ["cs","de","en","es","fr","it","nl"]){
+  const response=await petrinGet({params:{lang}});
+  assert.equal(response.status,200,lang);
+  const html=await response.text();
+  assert.ok(html.includes("Pet%C5%99%C3%ADn_rozhledna.JPG"),lang+": hero photo");
+  assert.ok(html.includes("28 October 2012"),lang+": photo date attribution");
+  assert.ok(html.includes("David Sedlecký"),lang+": photo author attribution");
+  assert.ok(html.includes("CC BY-SA 3.0"),lang+": photo licence");
+  assert.ok(html.includes("creativecommons.org/licenses/by-sa/3.0/"),lang+": licence URL");
+  assert.ok(html.includes('href="/'+lang+'/places/czechia/prague"'),lang+": parent city navigation");
+  assert.ok(html.includes("view=map"),lang+": map CTA");
+  assert.ok(html.includes("hreflang"),lang+": localized alternates");
+  assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark nearest-eight section");
+  assert.ok(html.includes("299"),lang+": stair count");
+  assert.ok(html.includes("58,70")||html.includes("58.70"),lang+": tower height");
+ }
+});
+
+test("Prague city page includes the complete local landmark discovery section",async()=>{
+ for(const lang of ["cs","de","en","es","fr","it","nl"]){
+  const response=await pragueGet({params:{lang}});
+  assert.equal(response.status,200,lang);
+  const html=await response.text();
+  assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark section");
+  assert.ok(html.includes('/'+lang+'/places/czechia/prague/petrin-lookout-tower'),lang+": Petřín card");
+  assert.ok(html.includes("Petřín_rozhledna.JPG"),lang+": Petřín card photo");
  }
 });

@@ -1,3 +1,4 @@
+import {localLandmarkDiscoveryHtml} from '../../../../_lib/local-cluster-discovery.js'
 import destinationRegistry from '../../../../data/geography/registry.json' assert { type: 'json' }
 
 const SITE = 'https://europe-explorer.org'
@@ -165,6 +166,7 @@ export async function onRequestGet({ params }) {
     return new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } })
   }
   const t = LANGS[lang]
+  const landmarkNavigation=await localLandmarkDiscoveryHtml(lang,'cz-prague')
   const canonical = SITE + '/' + lang + SLUG
   const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\n')
   const languageLinks = SUPPORTED.map(code => '<a href="/' + code + SLUG + '" hreflang="' + code + '" lang="' + code + '"' + (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>').join('')
@@ -207,7 +209,7 @@ export async function onRequestGet({ params }) {
 <figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="2777" height="2052" alt="${esc(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${esc(t.storyTitle)}</h2><p>${esc(t.story)}</p><div class="fact"><strong>${esc(t.factLabel)}</strong> ${esc(t.fact)}</div></article></section>
-
+${landmarkNavigation}
 </main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia">${esc(t.back)} ↗</a></footer>
 </div></body></html>`

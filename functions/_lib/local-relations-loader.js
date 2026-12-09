@@ -6,6 +6,7 @@ const loaders = {
   "cz-prague-national-theatre": () => import("../../data/geography/local-relations/cz-prague-national-theatre.json", { assert: { type: "json" } }),
   "cz-prague-old-town": () => import("../../data/geography/local-relations/cz-prague-old-town.json", { assert: { type: "json" } }),
   "cz-prague-orloj": () => import("../../data/geography/local-relations/cz-prague-orloj.json", { assert: { type: "json" } }),
+  "cz-prague-petrin-lookout-tower": () => import("../../data/geography/local-relations/cz-prague-petrin-lookout-tower.json", { assert: { type: "json" } }),
   "cz-prague-powder-gate": () => import("../../data/geography/local-relations/cz-prague-powder-gate.json", { assert: { type: "json" } }),
   "cz-prague-st-vitus-cathedral": () => import("../../data/geography/local-relations/cz-prague-st-vitus-cathedral.json", { assert: { type: "json" } }),
   "cz-prague-vysehrad": () => import("../../data/geography/local-relations/cz-prague-vysehrad.json", { assert: { type: "json" } }),

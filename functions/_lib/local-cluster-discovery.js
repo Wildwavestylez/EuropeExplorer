@@ -46,6 +46,7 @@ const LANDMARK_PHOTOS={
  "cz-prague-st-vitus-cathedral":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/West_facade_of_St._Vitus_Cathedral%2C_Prague%2C_Czechia%2C_January_2026.jpg?width=1600",alt:"West façade of St Vitus Cathedral in Prague"},
  "cz-prague-vysehrad":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Praha%2C_Vy%C5%A1ehrad%2C_Chr%C3%A1m_sv._Petra_a_Pavla.jpg?width=1280",alt:"Basilica of Saints Peter and Paul at Vyšehrad, Prague"},
  "cz-prague-powder-gate":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Prague_07-2016_Powder_Tower_from_Republic_Square.jpg?width=1280",alt:"Powder Gate Tower in Prague"},
+ "cz-prague-petrin-lookout-tower":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Pet%C5%99%C3%ADn_rozhledna.JPG?width=1280",alt:"Petřín Lookout Tower in Prague"},
  "it-rome":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Rome_Colosseum_exterior_panorama.jpg/1280px-Rome_Colosseum_exterior_panorama.jpg",alt:"Rome skyline"},
  "it-rome-trastevere":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Trastevere_Roma_Via_Garibaldi_2013_03.jpg/1280px-Trastevere_Roma_Via_Garibaldi_2013_03.jpg",alt:"Historic rooftops of Trastevere from Via Garibaldi"},
  "it-trevi-fountain":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Fontana_di_Trevi_-_panoramio_-_Vlad_Lesnov.jpg/1280px-Fontana_di_Trevi_-_panoramio_-_Vlad_Lesnov.jpg",alt:"Trevi Fountain"},
