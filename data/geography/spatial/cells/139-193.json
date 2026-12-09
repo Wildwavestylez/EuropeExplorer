@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-horovice",
+      "name": "Hořovice",
+      "route": "/places/czechia/horovice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.8363153,
+        "lon": 13.9027975
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hořovice",
+        "de": "Horschowitz",
+        "en": "Hořovice",
+        "es": "Hořovice",
+        "fr": "Hořovice",
+        "it": "Hořovice",
+        "nl": "Hořovice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-kasperske-hory",
       "name": "Kašperské Hory",
       "route": "/places/czechia/kasperske-hory",
@@ -647,4 +678,4 @@
       "publication_status": "source_implemented"
     }
   ]
-}
+}\n
