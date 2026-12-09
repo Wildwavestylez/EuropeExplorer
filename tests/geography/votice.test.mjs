@@ -8,6 +8,8 @@ const slug = '/places/czechia/votice'
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
+const relations = JSON.parse(readFileSync(new URL('../../data/geography/relations/cz-votice.json', import.meta.url), 'utf8'))
+const photos = JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json', import.meta.url), 'utf8'))
 const source = readFileSync(new URL('../../functions/[lang]/places/czechia/votice.js', import.meta.url), 'utf8')
 
 function story(html) {
@@ -57,6 +59,27 @@ test('Votice hero photo has verified attribution and all seven URLs are in sitem
   for (const locale of locales) {
     assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + slug), locale + ': sitemap entry')
   }
+})
+
+
+test('Votice belongs to the generated global nearest-eight network in all locales', () => {
+  for (const locale of locales) {
+    const neighbours = relations.locales[locale]
+    assert.equal(neighbours.length, 8, locale + ': exactly eight nearest destinations')
+    assert.ok(neighbours.every(item => item.id !== 'cz-votice'), locale + ': self excluded')
+    const distances = neighbours.map(item => item.distance_km)
+    assert.deepEqual(distances, [...distances].sort((a, b) => a - b), locale + ': nearest-first order')
+  }
+})
+
+test('Votice photo is present in the generated destination photo index', () => {
+  assert.deepEqual(photos.photos['cz-votice'], {
+    src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Franti%C5%A1k%C3%A1nsk%C3%BD_kl%C3%A1%C5%A1ter_ve_Votic%C3%ADch.JPG?width=1280',
+    filePage: 'https://commons.wikimedia.org/wiki/File:Franti%C5%A1k%C3%A1nsk%C3%BD_kl%C3%A1%C5%A1ter_ve_Votic%C3%ADch.JPG',
+    author: 'Standa Sojka',
+    license: 'CC BY-SA 3.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
+  })
 })
 
 test('unsupported locales return 404', async () => {
