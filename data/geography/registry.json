@@ -1,5 +1,5 @@
 {
-  "registry_version": 245,
+  "registry_version": 246,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -4679,6 +4679,52 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-prague",
+      "name": "Praha",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague",
+      "source_file": "functions/[lang]/places/czechia/prague.js",
+      "coordinates": {
+        "lat": 50.087,
+        "lon": 14.4206
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Praha",
+        "de": "Prag",
+        "en": "Prague",
+        "es": "Praga",
+        "fr": "Prague",
+        "it": "Praga",
+        "nl": "Praag"
+      },
+      "aliases": [
+        "Praha",
+        "Prague",
+        "Prag",
+        "Praga",
+        "Praag",
+        "Hlavní město Praha"
+      ],
+      "editorial_notes": "Hlavní město České republiky na obou březích Vltavy. Historické centrum zahrnuje Staré Město, Malou Stranu, Hradčany a Nové Město; městský příběh spojuje přemyslovské hradiště, středověké královské sídlo, založení Nového Města Karlem IV. roku 1348 a kulturní rozvoj moderní metropole. Samostatné lokální průvodce pokrývají pět významných pražských památek. Reprezentativní bod leží u Staroměstského náměstí.",
+      "created_from": "regional_hub_to_city_destination"
+    },
+    {
       "id": "cz-prague-castle",
       "name": "Pražský hrad",
       "country_code": "CZ",
@@ -4694,7 +4740,7 @@
         "lat": 50.0909,
         "lon": 14.4005
       },
-      "parent_id": null,
+      "parent_id": "cz-prague",
       "supported_languages": [
         "cs",
         "de",
@@ -4719,7 +4765,10 @@
         "Praagse Burcht"
       ],
       "editorial_notes": "Významný hradní komplex a historické sídlo českých panovníků i prezidentů; samostatná turistická destinace zahrnující katedrálu sv. Víta, Starý královský palác, baziliku sv. Jiří a Zlatou uličku.",
-      "created_from": "existing_page_inventory"
+      "created_from": "existing_page_inventory",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "cz-prague-charles-bridge",
@@ -4737,7 +4786,7 @@
         "lat": 50.0865,
         "lon": 14.4114
       },
-      "parent_id": null,
+      "parent_id": "cz-prague",
       "supported_languages": [
         "cs",
         "de",
@@ -4764,7 +4813,10 @@
         "Pont Charles"
       ],
       "editorial_notes": "Gotický kamenný most přes Vltavu spojující Staré Město a Malou Stranu; stavba zahájena roku 1357 za Karla IV. Průvodce pokrývá mostecké věže, sochařskou výzdobu, povodně a legendu o Janu Nepomuckém.",
-      "created_from": "new_destination_page"
+      "created_from": "new_destination_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "cz-prague-national-theatre",
@@ -4782,7 +4834,7 @@
         "lat": 50.081,
         "lon": 14.4136
       },
-      "parent_id": null,
+      "parent_id": "cz-prague",
       "supported_languages": [
         "cs",
         "de",
@@ -4805,7 +4857,10 @@
         "Národní divadlo v Praze"
       ],
       "editorial_notes": "Samostatná stránka pražské dominanty; souřadnice reprezentují samotnou budovu.",
-      "created_from": "new_destination_page"
+      "created_from": "new_destination_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "cz-prague-old-town",
@@ -4823,7 +4878,7 @@
         "lat": 50.087,
         "lon": 14.4206
       },
-      "parent_id": null,
+      "parent_id": "cz-prague",
       "supported_languages": [
         "cs",
         "de",
@@ -4848,7 +4903,10 @@
         "Prague Astronomical Clock"
       ],
       "editorial_notes": "Samostatná turistická destinace zaměřená výhradně na Staroměstské náměstí, Staroměstskou radnici a orloj; nepokrývá celé Staré Město.",
-      "created_from": "existing_page_inventory"
+      "created_from": "existing_page_inventory",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "cz-prague-wenceslas-square",
@@ -4866,7 +4924,7 @@
         "lat": 50.0798,
         "lon": 14.4297
       },
-      "parent_id": null,
+      "parent_id": "cz-prague",
       "supported_languages": [
         "cs",
         "de",
@@ -4892,7 +4950,10 @@
         "Place Venceslas"
       ],
       "editorial_notes": "Pražský historický bulvár založený roku 1348 jako Koňský trh; dominantu tvoří jezdecký pomník sv. Václava od J. V. Myslbeka. Samostatný průvodce vysvětluje život knížete Václava i význam náměstí v moderních českých dějinách.",
-      "created_from": "new_destination_page"
+      "created_from": "new_destination_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "cz-prerov",

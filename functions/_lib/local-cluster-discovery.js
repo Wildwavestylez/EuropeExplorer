@@ -61,13 +61,24 @@ fr:{hubTitle:"Découvrir les monuments de Rome",hubIntro:"Des guides dédiés au
 it:{hubTitle:"Scopri i monumenti di Roma",hubIntro:"Guide dedicate ai monumenti più importanti di Roma.",memberTitle:"Altri monumenti nelle vicinanze",memberIntro:"Continua verso altri monumenti vicini oppure torna alla guida principale di Roma.",parent:"Torna alla guida della città",label:"Monumento"},
 nl:{hubTitle:"Ontdek de bezienswaardigheden van Rome",hubIntro:"Speciale gidsen voor de belangrijkste bezienswaardigheden van Rome.",memberTitle:"Andere bezienswaardigheden in de buurt",memberIntro:"Ontdek andere bezienswaardigheden in de buurt of keer terug naar de hoofdgids van Rome.",parent:"Terug naar de stadsgids",label:"Bezienswaardigheid"}
 };
+
+const PRAGUE_LANDMARK_COPY={
+cs:{hubTitle:"Objevujte pražské památky",hubIntro:"Samostatní průvodci po významných pražských místech.",memberTitle:"Další pražské památky v okolí",memberIntro:"Pokračujte k dalším památkám v Praze nebo se vraťte na hlavního průvodce městem.",parent:"Zpět na průvodce Prahou",label:"Pražská památka"},
+de:{hubTitle:"Prags Sehenswürdigkeiten entdecken",hubIntro:"Eigene Reiseführer zu bedeutenden Orten der Stadt.",memberTitle:"Weitere Prager Sehenswürdigkeiten in der Nähe",memberIntro:"Entdecke weitere Sehenswürdigkeiten in Prag oder kehre zum Stadtführer zurück.",parent:"Zurück zum Prag-Stadtführer",label:"Prager Sehenswürdigkeit"},
+en:{hubTitle:"Explore Prague's landmarks",hubIntro:"Dedicated guides to Prague's most distinctive historic places.",memberTitle:"Nearby Prague landmarks",memberIntro:"Continue to other landmarks around Prague or return to the main city guide.",parent:"Back to the Prague city guide",label:"Prague landmark"},
+es:{hubTitle:"Descubre los monumentos de Praga",hubIntro:"Guías independientes de los lugares históricos más destacados de la ciudad.",memberTitle:"Otros monumentos de Praga cercanos",memberIntro:"Continúa hacia otros monumentos de Praga o vuelve a la guía principal de la ciudad.",parent:"Volver a la guía de Praga",label:"Monumento de Praga"},
+fr:{hubTitle:"Découvrir les monuments de Prague",hubIntro:"Des guides dédiés aux lieux historiques les plus remarquables de la ville.",memberTitle:"Autres monuments de Prague à proximité",memberIntro:"Poursuivez vers d'autres monuments de Prague ou revenez au guide principal de la ville.",parent:"Retour au guide de Prague",label:"Monument de Prague"},
+it:{hubTitle:"Scopri i monumenti di Praga",hubIntro:"Guide dedicate ai luoghi storici più significativi della città.",memberTitle:"Altri monumenti di Praga nelle vicinanze",memberIntro:"Continua verso altri monumenti di Praga oppure torna alla guida principale della città.",parent:"Torna alla guida di Praga",label:"Monumento di Praga"},
+nl:{hubTitle:"Ontdek de bezienswaardigheden van Praag",hubIntro:"Speciale gidsen voor de belangrijkste historische plekken van de stad.",memberTitle:"Andere bezienswaardigheden in Praag in de buurt",memberIntro:"Ontdek andere bezienswaardigheden in Praag of keer terug naar de stadsgids.",parent:"Terug naar de stadsgids van Praag",label:"Bezienswaardigheid in Praag"}
+};
 export async function localLandmarkDiscoveryHtml(lang,id,options={}){
- const copy=LANDMARK_COPY[lang];if(!copy)return "";
  const sourceRegistry=options.registry||registry;
  const loadRelations=options.loadRelations||getLocalLandmarkRelations;
  const eligibleLandmark=d=>eligible(d)&&d.discovery_scope==="local_cluster"&&d.local_discovery_mode==="nearest_eight"&&typeof d.local_discovery_group==="string"&&d.local_discovery_group.length>0;
  const current=sourceRegistry.destinations.find(d=>d.id===id&&d.record_status==="active");if(!current)return "";
  const isHub=current.discovery_scope!=="local_cluster";
+ const parentId=isHub?current.id:current.parent_id;
+ const copy=(parentId==="cz-prague"?PRAGUE_LANDMARK_COPY:LANDMARK_COPY)[lang];if(!copy)return "";
  let items=[],parent=null;
  if(isHub){
   items=sourceRegistry.destinations.filter(d=>eligibleLandmark(d)&&d.parent_id===current.id&&d.supported_languages.includes(lang)).sort((a,b)=>name(a,lang).localeCompare(name(b,lang)));

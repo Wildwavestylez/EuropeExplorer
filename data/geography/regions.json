@@ -342,63 +342,6 @@
       "created_from": "regional_hub_pilot"
     },
     {
-      "id": "cz-prague",
-      "name": "Praha",
-      "country_codes": [
-        "CZ"
-      ],
-      "type": "administrative",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "destination_ids": [
-        "cz-prague-old-town",
-        "cz-prague-castle",
-        "cz-prague-national-theatre",
-        "cz-prague-wenceslas-square",
-        "cz-prague-charles-bridge"
-      ],
-      "child_region_ids": [],
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Praha",
-        "de": "Prag",
-        "en": "Prague",
-        "es": "Praga",
-        "fr": "Prague",
-        "it": "Praga",
-        "nl": "Praag"
-      },
-      "aliases": [
-        "Hlavní město Praha",
-        "Praha"
-      ],
-      "map_scope": {
-        "country_codes": [
-          "CZ"
-        ],
-        "bbox": [
-          14.224,
-          49.941,
-          14.707,
-          50.178
-        ]
-      },
-      "editorial_notes": "Praha je samostatný administrativní regionální průvodce. Podřízené destination pages zahrnují Staroměstské náměstí, Pražský hrad, Národní divadlo, Václavské náměstí a Karlův most; další pražské destinace se budou doplňovat samostatně.",
-      "created_from": "regional_hub_pilot",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/prague",
-      "source_file": "functions/[lang]/places/czechia/prague.js"
-    },
-    {
       "id": "cz-central-bohemia",
       "name": "Středočeský kraj",
       "country_codes": [
