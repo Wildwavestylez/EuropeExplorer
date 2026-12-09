@@ -165,7 +165,9 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/dobris.js', slug: '/places/czechia/dobris', name: 'Dobříš', lat: '49.78135', lon: '14.17875' },
   { file: 'czechia/sedlcany.js', slug: '/places/czechia/sedlcany', name: 'Sedlčany', lat: '49.66065', lon: '14.426686', mapLat: '49.6589', mapLon: '14.4260' },
   { file: 'czechia/cernosice.js', slug: '/places/czechia/cernosice', name: 'Černošice', lat: '49.9635262', lon: '14.3226802' },
-])\n\nexport function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
+])
+
+export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
   const failures = []
   const requireMatch = (pattern, label) => {
     if (!pattern.test(html)) failures.push(label)
