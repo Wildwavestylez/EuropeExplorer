@@ -1,5 +1,5 @@
 {
-  "registry_version": 216,
+  "registry_version": 217,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -8883,6 +8883,48 @@
         "Breznice"
       ],
       "editorial_notes": "Historické město na pomezí středních a jižních Čech, jehož tržní osada je doložena roku 1327. Renesanční zámek vznikl přestavbou gotické tvrze rodu Buziců; v 16. století se zde tajně vzali Filipína Welserová a arcivévoda Ferdinand Tyrolský. Zámecká Lokšanská knihovna z roku 1558 se dochovala v původní podobě. Dalšími výraznými místy jsou jezuitský kostel, židovská čtvrť Lokšany se synagogou, kamenný most přes Vlčavu a barokní pivovar s tradicí od roku 1506. Reprezentativní bod je na náměstí; hero fotografie zobrazuje přední část renesančního zámku, autor Stanislav Dusík, licence CC BY-SA 4.0."
+    },
+    {
+      "id": "cz-dobris",
+      "name": "Dobříš",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/dobris",
+      "source_file": "functions/[lang]/places/czechia/dobris.js",
+      "coordinates": {
+        "lat": 49.78135,
+        "lon": 14.17875
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dobříš",
+        "de": "Dobříš",
+        "en": "Dobříš",
+        "es": "Dobříš",
+        "fr": "Dobříš",
+        "it": "Dobříš",
+        "nl": "Dobříš"
+      },
+      "aliases": [
+        "Dobrisch",
+        "Dobris"
+      ],
+      "editorial_notes": "Historické město na staré cestě z Prahy k Příbrami, poprvé písemně doložené roku 1252. Středověký hrad Vargač, po požáru roku 1720 přestavěný na sýpku, stojí nad Huťským rybníkem. Zámek získala rodina Mansfeldů roku 1630; po požáru byl v letech 1745–1765 přestavěn do rokokové podoby. Významný areál tvoří francouzská zahrada s oranžerií a anglický park. Dalšími památkami jsou kostel Nejsvětější Trojice z let 1791–1797, kostel Povýšení sv. Kříže a židovský hřbitov založený před polovinou 17. století. Nedaleká Strž ve Staré Huti je spojena s pobytem Karla Čapka a Olgy Scheinpflugové. Reprezentativní bod je v historickém centru mezi Mírovým náměstím a zámkem; hero fotografie zobrazuje zámek Dobříš, autor P.matel, public domain.",
+      "created_from": "city_landing_page"
     }
   ]
 }
