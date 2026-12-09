@@ -28,8 +28,8 @@ test('Nepomuk photo is included in the generated global destination photo index'
   assert.deepEqual(destinationPhotos.photos['cz-nepomuk'], {
     src: imageUrl,
     filePage,
-    author: 'Pasztilla aka Attila Terbócs',
-    license: 'CC BY-SA 4.0',
-    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+    author: 'Matěj Baťha',
+    license: 'CC BY-SA 3.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
   })
 })
