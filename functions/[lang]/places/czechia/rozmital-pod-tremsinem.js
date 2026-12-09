@@ -16,6 +16,7 @@ const PHOTO = {
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
 const COUNTRY = { cs: 'Česká republika', de: 'Tschechien', en: 'Czechia', es: 'Chequia', fr: 'Tchéquie', it: 'Cechia', nl: 'Tsjechië' }
+// The regional breadcrumb is contextual; Central Bohemia keeps its own curated hub-card selection.
 const region = regionRegistry.regions.find(item => item.id === 'cz-central-bohemia')
 const LANGS = {
   cs: {
