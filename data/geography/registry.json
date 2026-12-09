@@ -1,5 +1,5 @@
 {
-  "registry_version": 233,
+  "registry_version": 234,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -5305,6 +5305,50 @@
       ],
       "editorial_notes": "Historické město v Horním Pojizeří na Jizeře; novorománský kostel sv. Petra a Pavla z roku 1911 s vyhlídkovým ochozem, Jílovecké roubenky a expozice pilníkářství a lidového léčitelství, Muzeum a Pojizerská galerie v rodném domě Ivana Olbrachta, vazby na Antala Staška a Františka Ladislava Riegra. Reprezentativní bod je u Riegrova náměstí.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-slany",
+      "name": "Slaný",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/slany",
+      "source_file": "functions/[lang]/places/czechia/slany.js",
+      "coordinates": {
+        "lat": 50.230853,
+        "lon": 14.086668
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Slaný",
+        "de": "Schlan",
+        "en": "Slaný",
+        "es": "Slaný",
+        "fr": "Slaný",
+        "it": "Slaný",
+        "nl": "Slaný"
+      },
+      "aliases": [
+        "Slany",
+        "Schlan",
+        "Slaný u Kladna"
+      ],
+      "editorial_notes": "Historické královské město ve středních Čechách pod Slánskou horou. Podle pověsti získalo jméno od slaného pramene; archeologicky je doloženo pravěké osídlení Slánské hory. Královské město založil Václav II. na počátku 14. století, nejpozději roku 1305. Slaný patřilo mezi pět husitských vyvolených měst; roku 1425 bylo dobyto a vypáleno radikálními husitskými vojsky, tři kříže na Masarykově náměstí připomínají tragédii. Z opevnění zůstala Velvarská brána, jediná ze čtyř původních bran, pozdně gotická stavba z druhé poloviny 15. století. Dominantou okolí je čedičová Slánská hora (330 m n. m.), přírodní a archeologická památka. Reprezentativní bod: Masarykovo náměstí, GPS 50.230853, 14.086668. Hero fotografie: radnice a Martinický dvůr, Palickap, CC BY 4.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     },
     {
       "id": "cz-slavkov-u-brna",
