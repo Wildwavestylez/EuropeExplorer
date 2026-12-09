@@ -20,6 +20,7 @@ function story(html) {
 }
 
 test('Vlašim is registered as a seven-language city in Central Bohemia', () => {
+  assert.equal(registry.registry_version, 223)
   const destination = registry.destinations.find(item => item.id === 'cz-vlasim')
   assert.ok(destination)
   assert.equal(destination.type, 'city')
