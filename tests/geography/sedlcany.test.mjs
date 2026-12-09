@@ -23,8 +23,8 @@ test('Sedlčany has verified city coordinates and seven supported locales', () =
   assert.equal(destination.type, 'city')
   assert.deepEqual(destination.coordinates, { lat: 49.66065, lon: 14.426686 })
   assert.deepEqual(destination.supported_languages, locales)
-  assert.equal(destination.publication_status, 'source_implemented')
-  assert.equal(destination.deployment_verified, false)
+  assert.equal(destination.publication_status, 'published')
+  assert.equal(destination.deployment_verified, true)
 })
 
 test('Sedlčany editorial stories meet the 700–800 character target in all locales', async () => {

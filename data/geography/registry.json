@@ -1,5 +1,5 @@
 {
-  "registry_version": 221,
+  "registry_version": 222,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -9009,6 +9009,49 @@
       ],
       "editorial_notes": "Historické město na prahu České Sibiře. Komenského náměstí je reprezentativním bodem; hlavní příběh propojuje středověký kostel sv. Václava (zdivo kolem roku 1200; přestavba po požáru 1731), františkánský klášter založený z podnětu Sezimů z Vrtby (stavba od 1627, kostel vysvěcen 1631) a židovský hřbitov s dochovanými náhrobky od roku 1705. Mapa je vystředěna na Komenského náměstí. Stav published; produkční nasazení ověřeno 2026-12-09. Indexace ve vyhledávačích zatím neověřena. Hero fotografie: Wikimedia Commons, autor Standa Sojka, licence CC BY-SA 3.0.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-vlasim",
+      "name": "Vlašim",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/vlasim",
+      "source_file": "functions/[lang]/places/czechia/vlasim.js",
+      "coordinates": {
+        "lat": 49.7063,
+        "lon": 14.8975
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vlašim",
+        "de": "Wlaschim",
+        "en": "Vlašim",
+        "es": "Vlašim",
+        "fr": "Vlašim",
+        "it": "Vlašim",
+        "nl": "Vlašim"
+      },
+      "aliases": [
+        "Wlaschim",
+        "Vlasim"
+      ],
+      "editorial_notes": "Historické město na Podblanicku. Dominantou je zámek nad řekou Blanicí, jehož gotické počátky sahají na počátek 14. století; za Trčků z Lípy byl přestavěn v renesančním duchu a Auerspergové mu vtiskli dnešní podobu v 19. století. Auerspergové v poslední čtvrtině 18. století založili v údolí Blanice romantický krajinářský park s pavilony, mosty a třemi novogotickými branami. V zámku sídlí Muzeum Podblanicka. Hero fotografie: Vlašimský zámek, autor VitVit, licence CC BY-SA 4.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     }
   ]
 }
