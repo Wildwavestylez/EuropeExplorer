@@ -88,7 +88,7 @@ test('Votice publication state is backed by the production deployment', () => {
   assert.equal(destination.publication_status, 'published')
   assert.equal(destination.deployment_verified, true)
   assert.equal(destination.indexing_status, 'unknown')
-  assert.equal(registry.registry_version, 222)
+  assert.equal(registry.registry_version, 223)
 })
 
 test('unsupported locales return 404', async () => {

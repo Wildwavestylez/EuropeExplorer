@@ -20,12 +20,13 @@ function story(html) {
 }
 
 test('Vlašim is registered as a seven-language city in Central Bohemia', () => {
+  assert.equal(registry.registry_version, 223)
   const destination = registry.destinations.find(item => item.id === 'cz-vlasim')
   assert.ok(destination)
   assert.equal(destination.type, 'city')
   assert.equal(destination.route, slug)
-  assert.equal(destination.publication_status, 'source_implemented')
-  assert.equal(destination.deployment_verified, false)
+  assert.equal(destination.publication_status, 'published')
+  assert.equal(destination.deployment_verified, true)
   assert.deepEqual(destination.supported_languages, locales)
   assert.deepEqual(destination.coordinates, { lat: 49.7063, lon: 14.8975 })
   const centralBohemia = regions.regions.find(item => item.id === 'cz-central-bohemia')
@@ -70,10 +71,10 @@ test('Vlašim belongs to the generated global nearest-eight network in all local
   }
 })
 
-test('Vlašim publication state is not marked live before production deployment', () => {
+test('Vlašim production publication state is verified', () => {
   const destination = registry.destinations.find(item => item.id === 'cz-vlasim')
-  assert.equal(destination.publication_status, 'source_implemented')
-  assert.equal(destination.deployment_verified, false)
+  assert.equal(destination.publication_status, 'published')
+  assert.equal(destination.deployment_verified, true)
   assert.equal(destination.indexing_status, 'unknown')
 })
 
