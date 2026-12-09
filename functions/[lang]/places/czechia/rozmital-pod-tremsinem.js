@@ -9,8 +9,8 @@ const CENTER = { lat: '49.6018', lon: '13.8648', zoom: '16' }
 const DESTINATION = { lat: 49.6018, lon: 13.8648 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Zamek_rozmital_2023.jpg?width=1280',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Zamek_rozmital_2023.jpg',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kostel_nepomuckeho_rozmital_ptr.jpg?width=1280',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Kostel_nepomuckeho_rozmital_ptr.jpg',
   author: 'Lucie Voříšková',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
@@ -28,7 +28,7 @@ const LANGS = {
     cta: 'Prozkoumat Rožmitál na mapě', storyTitle: 'Od hradu Rosenthal k české vánoční mši',
     story: 'Rožmitál pod Třemšínem leží v kotlině pod Brdy, mezi lesy a rybníky. Jeho příběh začíná u hradu, který po polovině 13. století vybudoval Oldřich z rodu Buziců. Ze středověkého sídla se stal renesanční zámek a centrum panství Lvů z Rožmitála. Z tohoto rodu pocházela Johanka z Rožmitálu, manželka krále Jiřího z Poděbrad a česká královna. Město proslavila také hudba. Jakub Jan Ryba působil jako učitel a varhaník v nedalekém Starém Rožmitále. V kostele Povýšení svatého Kříže tam roku 1796 pravděpodobně poprvé zazněla jeho Česká mše vánoční „Hej, mistře“. Podbrdské muzeum dnes představuje historii šlechtického rodu, regionální řemesla, život pod Brdy i Rybův odkaz. Rožmitál tak spojuje královské dějiny, hudební tradici a krajinu, jejíž lesy a rybníky dodnes určují charakter města.',
     factLabel: 'Věděli jste?', fact: 'Jakub Jan Ryba působil ve Starém Rožmitále v letech 1788–1815. V tamním kostele se pravděpodobně roku 1796 poprvé hrála jeho Česká mše vánoční.',
-    imageAlt: 'Renesanční zámek Rožmitál pod Třemšínem, historické sídlo rodu Lvů z Rožmitála', back: 'Zpět na Europe Explorer'
+    imageAlt: 'Kostel svatého Jana Nepomuckého na náměstí v Rožmitále pod Třemšínem', back: 'Zpět na Europe Explorer'
   },
   de: {
     locale: 'de_DE', title: 'Rožmitál pod Třemšínem – Schloss, Königin Johanna und das musikalische Erbe Jakub Jan Rybas | Europe Explorer',
@@ -39,7 +39,7 @@ const LANGS = {
     cta: 'Rožmitál auf der Karte entdecken', storyTitle: 'Von der Burg Rosenthal zur böhmischen Weihnachtsmesse',
     story: 'Rožmitál pod Třemšínem liegt am Fuß des Brdy-Gebirges, zwischen Wäldern und Teichen. Seine Geschichte beginnt mit einer Burg, die Oldřich aus dem Geschlecht der Buzic nach der Mitte des 13. Jahrhunderts errichten ließ. Daraus entstand ein Renaissance-Schloss und das Zentrum der Herrschaft der Herren von Rožmitál. Aus dieser Familie stammte Johanna von Rožmitál, Gemahlin König Georgs von Podiebrad und Königin von Böhmen. Auch die Musik prägt die Stadtgeschichte. Jakub Jan Ryba wirkte als Lehrer und Organist im nahen Starý Rožmitál. In der dortigen Kirche zur Erhöhung des Heiligen Kreuzes erklang 1796 vermutlich erstmals seine berühmte Böhmische Weihnachtsmesse „Hej, mistře“. Das Podbrdské-Museum erzählt von der Adelsfamilie, traditionellen Handwerken, dem Leben in der Region und Rybas Werk.',
     factLabel: 'Schon gewusst?', fact: 'Jakub Jan Ryba wirkte von 1788 bis 1815 in Starý Rožmitál. In der dortigen Kirche wurde seine Böhmische Weihnachtsmesse vermutlich 1796 erstmals aufgeführt.',
-    imageAlt: 'Renaissanceschloss Rožmitál pod Třemšínem, historischer Sitz der Herren von Rožmitál', back: 'Zurück zu Europe Explorer'
+    imageAlt: 'St.-Johannes-Nepomuk-Kirche in Rožmitál pod Třemšínem', back: 'Zurück zu Europe Explorer'
   },
   en: {
     locale: 'en_US', title: 'Rožmitál pod Třemšínem – a Renaissance castle, a Bohemian queen and Jakub Jan Ryba | Europe Explorer',
@@ -50,7 +50,7 @@ const LANGS = {
     cta: 'Explore Rožmitál on the map', storyTitle: 'From Rosenthal Castle to a Czech Christmas Mass',
     story: 'Rožmitál pod Třemšínem lies beneath the Brdy hills, among forests and fishponds. Its story begins with a castle built after the middle of the thirteenth century by Oldřich of the Buzic family. The stronghold became a Renaissance residence and the centre of the estate held by the Lords of Rožmitál. The family gave Bohemian history Johanna of Rožmitál, wife of King George of Poděbrady and Queen of Bohemia. Music is another defining part of the town’s heritage. Jakub Jan Ryba worked as a teacher and organist in nearby Starý Rožmitál. In the Church of the Exaltation of the Holy Cross, his Czech Christmas Mass, “Hej, mistře”, was probably first performed in 1796. Today, the Podbrdské Museum introduces visitors to the noble family, traditional crafts, regional life and Ryba’s work.',
     factLabel: 'Did you know?', fact: 'Jakub Jan Ryba worked in Starý Rožmitál from 1788 to 1815. His Czech Christmas Mass was probably first performed in the local church in 1796.',
-    imageAlt: 'Renaissance castle of Rožmitál pod Třemšínem, historic seat of the Lords of Rožmitál', back: 'Back to Europe Explorer'
+    imageAlt: 'Church of Saint John of Nepomuk in Rožmitál pod Třemšínem', back: 'Back to Europe Explorer'
   },
   es: {
     locale: 'es_ES', title: 'Rožmitál pod Třemšínem – castillo renacentista, una reina de Bohemia y Jakub Jan Ryba | Europe Explorer',
@@ -61,7 +61,7 @@ const LANGS = {
     cta: 'Explorar Rožmitál en el mapa', storyTitle: 'Del castillo de Rosenthal a la misa de Navidad checa',
     story: 'Rožmitál pod Třemšínem se encuentra al pie de las colinas de Brdy, entre bosques y estanques. Su historia comienza con un castillo que Oldřich, de la familia Buzic, mandó construir después de mediados del siglo XIII. La fortaleza se convirtió en una residencia renacentista y en el centro del señorío de los señores de Rožmitál. De esta familia procedía Johanka de Rožmitál, esposa del rey Jorge de Poděbrady y reina de Bohemia. Jakub Jan Ryba trabajó como maestro y organista en el cercano Starý Rožmitál. En la iglesia de la Exaltación de la Santa Cruz se interpretó probablemente por primera vez en 1796 su célebre Misa de Navidad checa, «Hej, mistře». El Museo Podbrdské presenta la historia de la familia noble, los oficios tradicionales, la vida regional y la obra de Ryba.',
     factLabel: '¿Sabías que…?', fact: 'Jakub Jan Ryba trabajó en Starý Rožmitál entre 1788 y 1815. Su Misa de Navidad checa probablemente se interpretó allí por primera vez en 1796.',
-    imageAlt: 'Castillo renacentista de Rožmitál pod Třemšínem, antigua residencia de los señores de Rožmitál', back: 'Volver a Europe Explorer'
+    imageAlt: 'Iglesia de San Juan Nepomuceno en Rožmitál pod Třemšínem', back: 'Volver a Europe Explorer'
   },
   fr: {
     locale: 'fr_FR', title: 'Rožmitál pod Třemšínem – château Renaissance, reine de Bohême et Jakub Jan Ryba | Europe Explorer',
@@ -72,7 +72,7 @@ const LANGS = {
     cta: 'Explorer Rožmitál sur la carte', storyTitle: 'Du château de Rosenthal à la messe de Noël tchèque',
     story: 'Rožmitál pod Třemšínem se trouve au pied des monts Brdy, entre forêts et étangs. Son histoire commence avec un château qu’Oldřich, de la famille des Buzic, fit construire après le milieu du XIIIe siècle. La forteresse devint une résidence Renaissance et le centre du domaine des seigneurs de Rožmitál. Cette famille donna à la Bohême Johanka de Rožmitál, épouse du roi Georges de Poděbrady. La musique marque aussi l’histoire locale. Jakub Jan Ryba enseigna et joua de l’orgue dans le village voisin de Starý Rožmitál. Dans l’église de l’Exaltation de la Sainte-Croix, sa célèbre Messe de Noël tchèque, « Hej, mistře », aurait été interprétée pour la première fois en 1796. Le musée Podbrdské présente l’histoire de la famille noble, les métiers traditionnels, la vie régionale et l’œuvre de Ryba.',
     factLabel: 'Le saviez-vous ?', fact: 'Jakub Jan Ryba a travaillé à Starý Rožmitál de 1788 à 1815. Sa Messe de Noël tchèque y aurait été interprétée pour la première fois en 1796.',
-    imageAlt: 'Château Renaissance de Rožmitál pod Třemšínem, ancienne résidence des seigneurs de Rožmitál', back: 'Retour à Europe Explorer'
+    imageAlt: 'Église Saint-Jean-Népomucène à Rožmitál pod Třemšínem', back: 'Retour à Europe Explorer'
   },
   it: {
     locale: 'it_IT', title: 'Rožmitál pod Třemšínem – castello rinascimentale, una regina di Boemia e Jakub Jan Ryba | Europe Explorer',
@@ -83,7 +83,7 @@ const LANGS = {
     cta: 'Esplora Rožmitál sulla mappa', storyTitle: 'Dal castello di Rosenthal alla messa natalizia ceca',
     story: 'Rožmitál pod Třemšínem sorge ai piedi dei monti Brdy, tra boschi e stagni. La sua storia inizia con un castello fatto costruire dopo la metà del XIII secolo da Oldřich, della famiglia dei Buzic. La fortezza divenne una residenza rinascimentale e il centro dei possedimenti dei signori di Rožmitál. Da questa famiglia proveniva Johanka di Rožmitál, moglie del re Giorgio di Poděbrady e regina di Boemia. La musica segna anche la sua identità. Jakub Jan Ryba lavorò come insegnante e organista nella vicina Starý Rožmitál. Nella chiesa dell’Esaltazione della Santa Croce fu probabilmente eseguita per la prima volta nel 1796 la sua celebre Messa natalizia ceca, «Hej, mistře». Il Museo Podbrdské racconta la famiglia nobile, i mestieri tradizionali, la vita regionale e l’opera di Ryba.',
     factLabel: 'Lo sapevi?', fact: 'Jakub Jan Ryba lavorò a Starý Rožmitál dal 1788 al 1815. La sua Messa natalizia ceca vi fu probabilmente eseguita per la prima volta nel 1796.',
-    imageAlt: 'Castello rinascimentale di Rožmitál pod Třemšínem, antica sede dei signori di Rožmitál', back: 'Torna a Europe Explorer'
+    imageAlt: 'Chiesa di San Giovanni Nepomuceno a Rožmitál pod Třemšínem', back: 'Torna a Europe Explorer'
   },
   nl: {
     locale: 'nl_NL', title: 'Rožmitál pod Třemšínem – renaissancekasteel, een Boheemse koningin en Jakub Jan Ryba | Europe Explorer',
@@ -94,7 +94,7 @@ const LANGS = {
     cta: 'Ontdek Rožmitál op de kaart', storyTitle: 'Van kasteel Rosenthal tot de Tsjechische kerstmis',
     story: 'Rožmitál pod Třemšínem ligt aan de voet van het Brdygebergte, tussen bossen en vijvers. De geschiedenis begint met een kasteel dat Oldřich uit de familie Buzic na het midden van de dertiende eeuw liet bouwen. De burcht ontwikkelde zich tot een renaissancekasteel en het centrum van het landgoed van de heren van Rožmitál. Uit deze familie kwam Johanna van Rožmitál, echtgenote van koning George van Poděbrady en koningin van Bohemen. Jakub Jan Ryba werkte als leraar en organist in het nabijgelegen Starý Rožmitál. In de kerk van de Verheffing van het Heilig Kruis klonk vermoedelijk in 1796 voor het eerst zijn beroemde Tsjechische Kerstmis, „Hej, mistře“. Het Podbrdské Museum vertelt over de adellijke familie, traditionele ambachten, het regionale leven en Ryba’s werk.',
     factLabel: 'Wist je dat?', fact: 'Jakub Jan Ryba werkte van 1788 tot 1815 in Starý Rožmitál. Zijn Tsjechische Kerstmis werd daar vermoedelijk in 1796 voor het eerst uitgevoerd.',
-    imageAlt: 'Renaissanceslot Rožmitál pod Třemšínem, historische zetel van de heren van Rožmitál', back: 'Terug naar Europe Explorer'
+    imageAlt: 'Sint-Johannes-Nepomukkerk in Rožmitál pod Třemšínem', back: 'Terug naar Europe Explorer'
   }
 }
 
