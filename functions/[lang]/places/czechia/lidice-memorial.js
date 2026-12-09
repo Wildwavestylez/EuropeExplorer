@@ -5,11 +5,11 @@ const CENTER = { lat: '50.1443444', lon: '14.1997444', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const REGION = {"cs":"Středočeský kraj","de":"Mittelböhmische Region","en":"Central Bohemian Region","es":"Región de Bohemia Central","fr":"Région de Bohême centrale","it":"Regione della Boemia centrale","nl":"Midden-Boheemse Regio"}
 const PHOTO = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Lidice_CZ_overall_view_from_south.JPG/1280px-Lidice_CZ_overall_view_from_south.JPG",
-  "filePage": "https://commons.wikimedia.org/wiki/File:Lidice_CZ_overall_view_from_south.JPG",
-  "author": "Miaow Miaow",
-  "license": "Public domain",
-  "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-user"
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/88/Pam%C3%A1tn%C3%ADk_Lidice_%2C_pam%C3%A1tn%C3%ADk_v%C4%9Bnovan%C3%BDm_ob%C4%9Btovn%C3%BDm_d%C4%9Btem.jpg/1280px-Pam%C3%A1tn%C3%ADk_Lidice_%2C_pam%C3%A1tn%C3%ADk_v%C4%9Bnovan%C3%BDm_ob%C4%9Btovn%C3%BDm_d%C4%9Btem.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Pam%C3%A1tn%C3%ADk_Lidice_,_pam%C3%A1tn%C3%ADk_v%C4%9Bnovan%C3%BD_ob%C4%9Btovn%C3%BDm_d%C4%9Btem.jpg",
+  "author": "Michal Ritter",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
 }
 const T = {
   "cs": {
