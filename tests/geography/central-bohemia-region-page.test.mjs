@@ -13,7 +13,7 @@ test("Central Bohemia is registered as a separate active administrative region",
   assert.equal(region.type, "administrative");
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
-  assert.deepEqual(region.destination_ids, ["cz-kolin", "cz-kutna-hora", "cz-podebrady", "cz-nymburk", "cz-mlada-boleslav", "cz-melnik", "cz-kladno", "cz-rakovnik", "cz-breznice", "cz-dobris", "cz-sedlcany"]);
+  assert.deepEqual(region.destination_ids, ["cz-kolin", "cz-kutna-hora", "cz-podebrady", "cz-nymburk", "cz-mlada-boleslav", "cz-melnik", "cz-kladno", "cz-rakovnik", "cz-breznice", "cz-dobris", "cz-sedlcany", "cz-votice"]);
   assert.ok(!region.destination_ids.some(id => id.startsWith("cz-prague-")));
 });
 
@@ -37,6 +37,19 @@ test("Central Bohemia links only to existing destination guides", () => {
   assert.equal((page.match(/\/places\/czechia\/podebrady/g) || []).length, 7, "Poděbrady card must be localized in all seven languages");
   assert.equal((page.match(/\/places\/czechia\/nymburk/g) || []).length, 7, "Nymburk card must be localized in all seven languages");
 });
+test("Votice is linked from Central Bohemia in all seven localized variants", () => {
+  const route = "/places/czechia/votice";
+  assert.ok(page.includes(route));
+  assert.ok(destinations.destinations.some(item => item.id === "cz-votice" && item.route === route));
+  assert.equal(page.split(route).length - 1, 7);
+});
+test("all seven localized Votice routes are present in the sitemap", () => {
+  const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
+  for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
+    assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/czechia/votice"));
+  }
+});
+
 test("Czechia country hub links to the Central Bohemia guide", () => {
   const countryHub = readFileSync(new URL("../../functions/[lang]/places/czechia.js", import.meta.url), "utf8");
   assert.match(countryHub, /regionCard\(t\.central, '\/' \+ lang \+ '\/places\/czechia\/central-bohemia'\)/);
