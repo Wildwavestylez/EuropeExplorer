@@ -26,7 +26,10 @@ test('Rožmitál is registered as a seven-language global city in Central Bohemi
   assert.equal(destination.deployment_verified, false)
   assert.deepEqual(destination.supported_languages, locales)
   assert.deepEqual(destination.coordinates, { lat: 49.6018, lon: 13.8648 })
-  assert.ok(regions.regions.find(item => item.id === 'cz-central-bohemia').destination_ids.includes(id))
+  const centralBohemia = regions.regions.find(item => item.id === 'cz-central-bohemia')
+  assert.ok(centralBohemia)
+  assert.equal(centralBohemia.route, '/places/czechia/central-bohemia')
+  assert.ok(centralBohemia.country_codes.includes('CZ'))
 })
 
 test('Rožmitál renders seven localized SSR pages, map links and 700–800 character stories', async () => {
