@@ -8,9 +8,9 @@ const CENTER = { lat: '50.191', lon: '14.668', zoom: '13' }
 const DESTINATION = { lat: 50.18709, lon: 14.66326 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Brand%C3%BDs_nad_Labem%2C_z%C3%A1mek%2C_br%C3%A1na_u_%C5%99eky.jpg?width=1280',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Brand%C3%BDs_nad_Labem,_z%C3%A1mek,_br%C3%A1na_u_%C5%99eky.jpg',
-  author: 'Palickap',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Star%C3%A1_Boleslav_-_centrum_3.jpg?width=1280',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Star%C3%A1_Boleslav_-_centrum_3.jpg',
+  author: 'Palu',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
@@ -29,7 +29,7 @@ const LANGS = {
     story: "Brandýs nad Labem a Stará Boleslav mají odlišné kořeny, přesto dnes tvoří jeden městský celek. Stará Boleslav vznikla kolem přemyslovského hradiště založeného na přelomu 9. a 10. století k ochraně důležitého labského brodu. Právě zde byl podle tradice roku 935 zavražděn kníže Václav; na místě někdejšího kostela sv. Kosmy a Damiána stojí bazilika sv. Václava, založená po roce 1039. Roku 1052 tu vznikla nejstarší česká kolegiátní kapitula. Mladší Brandýs se rozvíjel u obchodní cesty a přechodu přes řeku. Gotický hrad byl v 16. století přestavěn na renesanční zámek, oblíbené sídlo Habsburků i císaře Rudolfa II. Roku 1813 se tu sešli rakouský císař, pruský král a ruský car při přípravách proti Napoleonovi. Obě města se spojila až roku 1960 a zachovala si svá historická jména.",
     factLabel: "Věděli jste?",
     fact: "V roce 1960 se dvě samostatná města spojila, ale návrhy na nový název neprošly. Výsledkem je nejdelší oficiální název města v Česku.",
-    imageAlt: "Renesanční zámek Brandýs nad Labem s branou nad řekou Labe",
+    imageAlt: "Historické centrum Staré Boleslavi",
     back: "Zpět na Europe Explorer",
   },
   de: {
@@ -44,7 +44,7 @@ const LANGS = {
     story: "Brandýs nad Labem und Stará Boleslav haben unterschiedliche Ursprünge, bilden heute aber eine Stadt. Stará Boleslav entstand aus einer Burgstätte um 900, die eine wichtige Elbfurt schützte. Der Überlieferung nach wurde hier 935 Fürst Wenzel ermordet. Die nach 1039 gegründete Wenzelsbasilika steht am Ort der früheren Kirche St. Kosmas und Damian; 1052 entstand das älteste Kollegiatkapitel Böhmens. Brandýs wuchs an einer Handelsstraße und am Flussübergang. Seine gotische Burg wurde im 16. Jahrhundert zum Renaissance-Schloss umgebaut und diente den Habsburgern, besonders Rudolf II., als Residenz. 1813 trafen sich hier der österreichische Kaiser, der preußische König und der russische Zar gegen Napoleon. Erst 1960 wurden beide Städte vereint, ihre Namen blieben erhalten.",
     factLabel: "Schon gewusst?",
     fact: "1960 wurden zwei eigenständige Städte vereinigt. Da man sich auf keinen neuen Namen einigte, blieb die ungewöhnlich lange historische Doppelbezeichnung bestehen.",
-    imageAlt: "Renaissanceschloss Brandýs nad Labem mit Toranlage über der Elbe",
+    imageAlt: "Historisches Zentrum von Stará Boleslav",
     back: "Zurück zu Europe Explorer",
   },
   en: {
@@ -59,7 +59,7 @@ const LANGS = {
     story: "Brandýs nad Labem and Stará Boleslav have different origins but now form one town. Stará Boleslav grew around a Přemyslid stronghold founded around 900 to guard an Elbe crossing. Tradition says Prince Wenceslas was murdered here in 935. The Basilica of St Wenceslas, founded after 1039, stands where the earlier Church of Saints Cosmas and Damian once stood; in 1052, Bohemia’s oldest collegiate chapter was established here. Brandýs developed later beside a trade route and river crossing. Its Gothic castle became a Renaissance château in the sixteenth century and a favoured Habsburg residence, especially for Emperor Rudolf II. In 1813, the Austrian emperor, Prussian king and Russian tsar met there to plan against Napoleon. The two towns united in 1960, keeping their historic names.",
     factLabel: "Did you know?",
     fact: "When the two towns merged in 1960, proposals for a new name were rejected. Their combined historic names created the Czech Republic’s longest town name.",
-    imageAlt: "Renaissance château of Brandýs nad Labem with its riverside gate above the Elbe",
+    imageAlt: "Historic centre of Stará Boleslav",
     back: "Back to Europe Explorer",
   },
   es: {
@@ -74,7 +74,7 @@ const LANGS = {
     story: "Brandýs nad Labem y Stará Boleslav tienen orígenes distintos, pero hoy forman una sola ciudad. Stará Boleslav surgió alrededor de una fortaleza premíslida fundada hacia 900 para proteger un vado del Elba. Según la tradición, allí fue asesinado el príncipe Wenceslao en 935. La basílica de San Wenceslao, fundada después de 1039, ocupa el lugar de la antigua iglesia de san Cosme y san Damián; en 1052 nació aquí el capítulo colegial más antiguo de Bohemia. Brandýs creció junto a una ruta comercial. Su castillo gótico se convirtió en palacio renacentista en el siglo XVI y fue residencia de los Habsburgo, incluido Rodolfo II. En 1813 se reunieron allí los monarcas de Austria, Prusia y Rusia para preparar la campaña contra Napoleón. Ambas ciudades se unieron en 1960 y conservaron sus nombres.",
     factLabel: "¿Sabías que…?",
     fact: "En 1960 se unieron dos ciudades independientes. Como no prosperó ningún nombre nuevo, conservaron sus denominaciones históricas y formaron el nombre municipal más largo de Chequia.",
-    imageAlt: "Castillo renacentista de Brandýs nad Labem con su puerta junto al río Elba",
+    imageAlt: "Centro histórico de Stará Boleslav",
     back: "Volver a Europe Explorer",
   },
   fr: {
@@ -89,7 +89,7 @@ const LANGS = {
     story: "Brandýs nad Labem et Stará Boleslav ont des origines différentes, mais forment aujourd’hui une seule ville. Stará Boleslav s’est développée autour d’un oppidum fondé vers 900 pour protéger un gué sur l’Elbe. Selon la tradition, le prince Venceslas y fut assassiné en 935. La basilique Saint-Venceslas, fondée après 1039, occupe l’emplacement de l’ancienne église Saints-Côme-et-Damien ; le plus ancien chapitre collégial de Bohême y fut établi en 1052. Brandýs grandit près d’une route commerciale. Son château gothique fut transformé en résidence Renaissance au XVIe siècle et accueillit les Habsbourg, notamment Rodolphe II. En 1813, les souverains d’Autriche, de Prusse et de Russie s’y rencontrèrent contre Napoléon. Les deux villes furent réunies en 1960 et gardèrent leurs noms historiques.",
     factLabel: "Le saviez-vous ?",
     fact: "En 1960, les deux villes furent réunies. Faute d’accord sur un nouveau nom, elles conservèrent leurs noms historiques, formant ainsi le plus long nom de ville de Tchéquie.",
-    imageAlt: "Château Renaissance de Brandýs nad Labem et sa porte au-dessus de l’Elbe",
+    imageAlt: "Centre historique de Stará Boleslav",
     back: "Retour à Europe Explorer",
   },
   it: {
@@ -104,7 +104,7 @@ const LANGS = {
     story: "Brandýs nad Labem e Stará Boleslav hanno origini diverse, ma oggi formano un’unica città. Stará Boleslav nacque attorno a una roccaforte dei Přemyslidi fondata intorno al 900 per proteggere un guado sull’Elba. Secondo la tradizione, qui il principe Venceslao fu assassinato nel 935. La basilica di San Venceslao, fondata dopo il 1039, sorge sul luogo dell’antica chiesa dei santi Cosma e Damiano; nel 1052 vi nacque il più antico capitolo collegiale della Boemia. Brandýs si sviluppò lungo una via commerciale. Il castello gotico divenne residenza rinascimentale nel XVI secolo e accolse gli Asburgo, tra cui Rodolfo II. Nel 1813 vi si incontrarono i sovrani di Austria, Prussia e Russia per preparare la campagna contro Napoleone. Le due città furono unite nel 1960, mantenendo i nomi storici.",
     factLabel: "Lo sapevi?",
     fact: "Nel 1960 due città autonome furono unite. Non essendo stato approvato un nuovo nome, conservarono le denominazioni storiche, formando il nome cittadino più lungo della Cechia.",
-    imageAlt: "Castello rinascimentale di Brandýs nad Labem con la porta sul fiume Elba",
+    imageAlt: "Centro storico di Stará Boleslav",
     back: "Torna a Europe Explorer",
   },
   nl: {
@@ -119,7 +119,7 @@ const LANGS = {
     story: "Brandýs nad Labem en Stará Boleslav hebben verschillende oorsprongen, maar vormen nu één stad. Stará Boleslav ontstond rond een Přemyslidenburcht die omstreeks 900 werd gebouwd om een Elbe-oversteek te bewaken. Volgens de overlevering werd prins Wenceslas hier in 935 vermoord. De Sint-Wenceslasbasiliek, gesticht na 1039, staat op de plek van de vroegere kerk van Cosmas en Damianus; in 1052 werd hier het oudste kapittel van Bohemen opgericht. Brandýs ontwikkelde zich bij een handelsroute. Het gotische kasteel werd in de zestiende eeuw verbouwd tot renaissancekasteel en was geliefd bij de Habsburgers, vooral keizer Rudolf II. In 1813 kwamen drie vorsten er bijeen om plannen tegen Napoleon te bespreken. Pas in 1960 werden de steden samengevoegd; hun historische namen bleven behouden.",
     factLabel: "Wist je dat?",
     fact: "In 1960 werden twee zelfstandige steden samengevoegd. Omdat er geen overeenstemming kwam over een nieuwe naam, bleven de historische namen samen bestaan.",
-    imageAlt: "Renaissanceslot van Brandýs nad Labem met de poort boven de rivier de Elbe",
+    imageAlt: "Historisch centrum van Stará Boleslav",
     back: "Terug naar Europe Explorer",
   }
 }
@@ -171,7 +171,7 @@ export async function onRequestGet({ params }) {
     '<header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER / DISCOVER</span></a><nav class="languages" aria-label="Language">' + languageLinks + '</nav></header>',
     '<main><section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/' + lang + '/places/czechia">' + escapeHtml(COUNTRY[lang]) + '</a><span aria-hidden="true">›</span><a href="/' + lang + (region?.route || '/places/czechia/central-bohemia') + '">' + escapeHtml(regionName) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + NAME + '</span></nav>',
     '<div class="hero-grid"><div class="copy"><div class="kicker">' + escapeHtml(t.kicker) + '</div><h1>' + NAME + '</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div>',
-    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="1280" height="960" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
+    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="1280" height="768" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section>',
     discoveryHtml, '</main>', '<footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/' + lang + '/places/czechia">' + escapeHtml(t.back) + ' ↗</a></footer>',
     '</div></body></html>'
