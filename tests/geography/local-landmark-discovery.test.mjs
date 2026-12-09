@@ -157,7 +157,7 @@ test("Prague landmark hub cards include their dedicated Wikimedia photos",async(
   ["cz-prague-orloj","Astronomical_clock_Prague"],
   ["cz-prague-st-vitus-cathedral","West_facade_of_St._Vitus_Cathedral"],
   ["cz-prague-vysehrad","Praha%2C_Vy%C5%A1ehrad%2C_Chr%C3%A1m_sv._Petra_a_Pavla"],
-  ["cz-prague-powder-gate","The_Powder_Tower%2C_Pra%C5%A1n%C3%A1_br%C3%A1na%2C_Prague_%2849459362278%29"]
+  ["cz-prague-powder-gate","Prague_07-2016_Powder_Tower_from_Republic_Square"]
  ]){
   assert.ok(html.includes(id)===false || html.includes(file),"expected Prague landmark image "+id);
   assert.ok(html.includes(file),"image URL missing for "+id);
@@ -171,6 +171,8 @@ test("Prague Astronomical Clock renders seven localized landmark pages with map 
   assert.equal(response.status,200,lang);
   const html=await response.text();
   assert.ok(html.includes("Astronomical_clock_Prague.jpg"),lang+": hero photo");
+  assert.ok(html.includes("20 July 2016"),lang+": photo date attribution");
+  assert.ok(html.includes("Prague 07-2016 Powder Tower from Republic Square"),lang+": photo title attribution");
   assert.ok(html.includes("/"+lang+"/places/czechia/prague"),lang+": parent city navigation");
   assert.ok(html.includes("view=map"),lang+": map CTA");
   assert.ok(html.includes("hreflang"),lang+": localized alternates");
@@ -227,9 +229,9 @@ test("Prague Powder Gate renders seven localized landmark pages with verified im
   assert.ok(html.includes("view=map"),lang+": map CTA");
   assert.ok(html.includes("hreflang"),lang+": localized alternates");
   assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark nearest-eight section");
-  assert.ok(html.includes("Andrew Milligan sumo"),lang+": photo author attribution");
-  assert.ok(html.includes("CC BY 2.0"),lang+": photo licence");
-  assert.ok(html.includes("creativecommons.org/licenses/by/2.0/"),lang+": licence URL");
+  assert.ok(html.includes("A.Savin"),lang+": photo author attribution");
+  assert.ok(html.includes("Free Art License 1.3 (FAL 1.3)"),lang+": photo licence");
+  assert.ok(html.includes("artlibre.org/licence/lal/en/"),lang+": licence URL");
   assert.ok(html.includes("1475"),lang+": foundation year");
   assert.ok(html.includes("Matěj Rejsek"),lang+": master builder");
   assert.ok(html.includes("186"),lang+": viewing staircase");
