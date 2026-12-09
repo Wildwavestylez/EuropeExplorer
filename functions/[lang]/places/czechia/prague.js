@@ -1,4 +1,4 @@
-import destinationRegistry from '../../../../data/geography/registry.json'
+import destinationRegistry from '../../../../data/geography/registry.json' assert { type: 'json' }
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/prague'
