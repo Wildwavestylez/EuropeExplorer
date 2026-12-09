@@ -10,8 +10,8 @@ test('Lidice Memorial is registered as an independent Czech landmark',()=>{
  const item=registry.destinations.find(entry=>entry.id==='cz-lidice-memorial')
  assert.ok(item);assert.equal(item.type,'landmark');assert.equal(item.route,slug)
  assert.deepEqual(item.coordinates,{lat:Number(lat),lon:Number(lon)})
- assert.equal(item.parent_id,null);assert.equal(item.publication_status,'source_implemented')
- assert.equal(item.deployment_verified,false);assert.deepEqual(item.supported_languages,SUPPORTED_DESTINATION_LOCALES)
+ assert.equal(item.parent_id,null);assert.equal(item.publication_status,'published')
+ assert.equal(item.deployment_verified,true);assert.deepEqual(item.supported_languages,SUPPORTED_DESTINATION_LOCALES)
 })
 
 test('Lidice Memorial renders seven localized pages with verified history and photo attribution',async()=>{
