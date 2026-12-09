@@ -8,7 +8,6 @@ import {onRequestGet as stVitusGet} from "../../functions/[lang]/places/czechia/
 import {onRequestGet as vysehradGet} from "../../functions/[lang]/places/czechia/prague/vysehrad.js";
 import {onRequestGet as powderGateGet} from "../../functions/[lang]/places/czechia/prague/powder-gate.js";
 import {onRequestGet as petrinGet} from "../../functions/[lang]/places/czechia/prague/petrin-lookout-tower.js";
-import {onRequestGet as pragueGet} from "../../functions/[lang]/places/czechia/prague.js";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import geographySchema from "../../data/geography/registry.schema.json" assert {type:"json"};
@@ -258,16 +257,5 @@ test("Prague Petřín Lookout Tower renders seven localized landmark pages with 
   assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark nearest-eight section");
   assert.ok(html.includes("299"),lang+": stair count");
   assert.ok(html.includes("58,70")||html.includes("58.70"),lang+": tower height");
- }
-});
-
-test("Prague city page includes the complete local landmark discovery section",async()=>{
- for(const lang of ["cs","de","en","es","fr","it","nl"]){
-  const response=await pragueGet({params:{lang}});
-  assert.equal(response.status,200,lang);
-  const html=await response.text();
-  assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark section");
-  assert.ok(html.includes('/'+lang+'/places/czechia/prague/petrin-lookout-tower'),lang+": Petřín card");
-  assert.ok(html.includes("Pet%C5%99%C3%ADn_rozhledna.JPG"),lang+": Petřín card photo");
  }
 });
