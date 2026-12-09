@@ -1,5 +1,5 @@
 {
-  "registry_version": 218,
+  "registry_version": 219,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -8924,6 +8924,48 @@
         "Dobris"
       ],
       "editorial_notes": "Historické město na staré cestě z Prahy k Příbrami, poprvé písemně doložené roku 1252. Středověký hrad Vargač, po požáru roku 1720 přestavěný na sýpku, stojí nad Huťským rybníkem. Zámek získala rodina Mansfeldů roku 1630; po požáru byl v letech 1745–1765 přestavěn do rokokové podoby. Významný areál tvoří francouzská zahrada s oranžerií a anglický park. Dalšími památkami jsou kostel Nejsvětější Trojice z let 1791–1797, kostel Povýšení sv. Kříže a židovský hřbitov založený před polovinou 17. století. Nedaleká Strž ve Staré Huti je spojena s pobytem Karla Čapka a Olgy Scheinpflugové. Reprezentativní bod je v historickém centru mezi Mírovým náměstím a zámkem; hero fotografie zobrazuje zámek Dobříš, autor P.matel, public domain.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-sedlcany",
+      "name": "Sedlčany",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/sedlcany",
+      "source_file": "functions/[lang]/places/czechia/sedlcany.js",
+      "coordinates": {
+        "lat": 49.66065,
+        "lon": 14.426686
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sedlčany",
+        "de": "Seltschan",
+        "en": "Sedlčany",
+        "es": "Sedlčany",
+        "fr": "Sedlčany",
+        "it": "Sedlčany",
+        "nl": "Sedlčany"
+      },
+      "aliases": [
+        "Seltschan"
+      ],
+      "editorial_notes": "Historické město ve středním Povltaví, poprvé písemně doložené roku 1294 jako trhová ves pánů z Hradce. Roku 1352 získali panství Rožmberkové a roku 1418 městečko obdrželo městská práva a pětilistou růži do znaku. Nejstarší památkou je gotický kostel sv. Martina, vystavěný roku 1374 na místě staršího románského chrámu; opevněný areál s kamennou hradbou, branou a příkopem sloužil jako útočiště. Na náměstí stojí barokní morový sloup z roku 1713, novorenesanční radnice z roku 1903 a bývalá stará radnice se šatlavou, dnes městské muzeum. V letech 1580–1604 patřily Sedlčany Jakubu Krčínovi. Roku 1943 město zasáhlo nucené vystěhování kvůli zřízení cvičiště SS. Hero fotografie zachycuje kostel sv. Martina a zvonici; autor ŠJů, licence CC BY 4.0.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
     }
