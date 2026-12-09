@@ -217,6 +217,16 @@ test('local landmark generation changes select isolated local checks without reb
   assert.ok(registry.tests.includes('local-landmark-discovery.test.mjs'))
 })
 
+test('a local-only registry addition rebuilds the isolated landmark graph without global spatial work', () => {
+  const plan = selectTestPlan(['data/geography/registry.json'], { globalRegistryChanged: false })
+  assert.equal(plan.runLocal, true)
+  assert.equal(plan.runSpatial, false)
+  assert.equal(plan.runSpatialTests, false)
+  assert.equal(plan.runBuild, true)
+  assert.ok(plan.tests.includes('local-landmark-discovery.test.mjs'))
+  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+})
+
 test('local discovery validator changes do not rebuild global spatial shards', () => {
   const plan = selectTestPlan(['scripts/geography/validate-registry.mjs'])
   assert.equal(plan.runLocal, true)
