@@ -143,7 +143,7 @@ export async function onRequestGet({ params }) {
     { '@type': 'ListItem', position: 3, name: NAME, item: canonical }
   ]
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'City', name: NAME, alternateName: ['Slany', 'Schlan'], description: t.description, url: canonical, image: PHOTO.src, geo: { '@type': 'GeoCoordinates', latitude: DESTINATION.lat, longitude: DESTINATION.lon } },
+    { '@context': 'https://schema.org', '@type': 'City', name: NAME, alternateName: ['Slany', 'Schlan', 'Slaný u Kladna'], description: t.description, url: canonical, image: PHOTO.src, geo: { '@type': 'GeoCoordinates', latitude: DESTINATION.lat, longitude: DESTINATION.lon } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: breadcrumbItems }
   ]
   const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\n')
