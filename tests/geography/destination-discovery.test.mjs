@@ -64,6 +64,10 @@ test("Prague is a global city hub with seven isolated local landmark guides",asy
  assert.equal(city.type,"city");
  assert.equal(city.discovery_scope,undefined,"city remains in the default global scope");
  assert.equal(landmarks.length,7);
+ const cathedral=landmarks.find(d=>d.id==="cz-prague-st-vitus-cathedral");
+ assert.ok(cathedral,"St Vitus Cathedral is registered as a separate Prague landmark");
+ assert.deepEqual(cathedral.coordinates,{lat:50.090572,lon:14.399684});
+ assert.equal(cathedral.significance_tier,"tier_1");
  for(const lang of locales){
   const source=await pragueRoute.onRequestGet({params:{lang}});
   assert.equal(source.status,200,lang);
