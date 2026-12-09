@@ -82,6 +82,7 @@ const loaders = {
   "cz-kyjov": () => import("../../data/geography/relations/cz-kyjov.json", { assert: { type: "json" } }),
   "cz-lednicko-valticky-areal": () => import("../../data/geography/relations/cz-lednicko-valticky-areal.json", { assert: { type: "json" } }),
   "cz-liberec": () => import("../../data/geography/relations/cz-liberec.json", { assert: { type: "json" } }),
+  "cz-lidice-memorial": () => import("../../data/geography/relations/cz-lidice-memorial.json", { assert: { type: "json" } }),
   "cz-lipensko": () => import("../../data/geography/relations/cz-lipensko.json", { assert: { type: "json" } }),
   "cz-litomerice": () => import("../../data/geography/relations/cz-litomerice.json", { assert: { type: "json" } }),
   "cz-litomysl": () => import("../../data/geography/relations/cz-litomysl.json", { assert: { type: "json" } }),

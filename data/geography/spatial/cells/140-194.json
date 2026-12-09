@@ -194,6 +194,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-lidice-memorial",
+      "name": "Památník Lidice",
+      "route": "/places/czechia/lidice-memorial",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.1443444,
+        "lon": 14.1997444
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Památník Lidice",
+        "de": "Gedenkstätte Lidice",
+        "en": "Lidice Memorial",
+        "es": "Memorial de Lidice",
+        "fr": "Mémorial de Lidice",
+        "it": "Memoriale di Lidice",
+        "nl": "Lidice-monument"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-litomerice",
       "name": "Litoměřice",
       "route": "/places/czechia/litomerice",
