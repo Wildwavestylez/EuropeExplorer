@@ -1,5 +1,5 @@
 {
-  "registry_version": 243,
+  "registry_version": 244,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -9577,7 +9577,53 @@
       ],
       "editorial_notes": "Samostatná stránka královského hradu s počátky ve 12. století. Gotický hrad Přemyslovců a Lucemburků, pobyty Karla IV., úschova českých korunovačních klenotů během husitských válek, věznění Jana Augusty a Edwarda Kelleyho; obnova Fürstenberky a prodej československému státu roku 1929. Reprezentativní bod označuje vlastní polohu hradu; hero fotografie: Jiří Sedláček, CC BY-SA 4.0.",
       "created_from": "landmark_landing_page"
+    },
+    {
+      "id": "cz-lidice-memorial",
+      "name": "Památník Lidice",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/lidice-memorial",
+      "source_file": "functions/[lang]/places/czechia/lidice-memorial.js",
+      "coordinates": {
+        "lat": 50.1443444,
+        "lon": 14.1997444
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Památník Lidice",
+        "de": "Gedenkstätte Lidice",
+        "en": "Lidice Memorial",
+        "es": "Memorial de Lidice",
+        "fr": "Mémorial de Lidice",
+        "it": "Memoriale di Lidice",
+        "nl": "Lidice-monument"
+      },
+      "aliases": [
+        "Lidice",
+        "Památník Lidice",
+        "Lidice Memorial",
+        "Gedenkstätte Lidice",
+        "Lidice Memorial Site"
+      ],
+      "editorial_notes": "Samostatná památková stránka věnovaná vyhlazení Lidic 10. června 1942 a paměti obětí. Nacistická odveta následovala po atentátu na Reinharda Heydricha; podezření vůči obci nebylo podloženo důkazy. Oficiální Památník Lidice uvádí 173 zastřelených mužů a 340 zavražděných obyvatel; 82 dětí bylo zavražděno v Chełmnu. Nová obec vznikla nedaleko původního místa. Zdroje: https://www.lidice-memorial.cz/en/memorial/memorial-and-reverent-area/history-of-the-village-lidice/ ; https://encyclopedia.ushmm.org/content/en/article/lidice. Reprezentativní bod označuje pietní území; fotografie Miaow Miaow, public domain: https://commons.wikimedia.org/wiki/File:Lidice_CZ_overall_view_from_south.JPG.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "global"
     }
   ],
-  "version": 246
+  "version": 247
 }
