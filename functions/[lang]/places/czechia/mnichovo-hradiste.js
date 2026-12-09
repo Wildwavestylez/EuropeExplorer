@@ -29,7 +29,7 @@ const LANGS = {
     "story": "Mnichovo Hradiště souvisí s cisterciáckým klášterem v Hradišti nad Jizerou, založeným kolem roku 1145. Městečko vzniklo ve 13. století; první písemná zmínka pochází z roku 1279. Roku 1420 je vypálilo husitské vojsko a klášter už obnoven nebyl. Roku 1606 zde Václav Budovec z Budova vystavěl renesanční zámek. Po jeho popravě roku 1621 přešel na Albrechta z Valdštejna a rod jej vlastnil až do roku 1945. Kolem roku 1700 získal zámek barokní podobu. Vedle vznikl kapucínský klášter s kostelem sv. Tří králů; v kapli sv. Anny je pohřben Valdštejn. Roku 1833 se zde sešli rakouský císař František I., ruský car Mikuláš I. a pruský korunní princ Fridrich Vilém. Zámecké divadlo pro tuto návštěvu se dochovalo dodnes.",
     "factLabel": "Věděli jste?",
     "fact": "Zámecké divadlo bylo slavnostně otevřeno při setkání panovníků Svaté aliance v roce 1833. Dochovalo se včetně historického jevištního vybavení.",
-    "imageAlt": "Barokní zámek Mnichovo Hradiště, někdejší sídlo Valdštejnů",
+    "imageAlt": "Jihovýchodní křídlo barokního zámku Mnichovo Hradiště se sochou Václava Budovce z Budova",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -44,7 +44,7 @@ const LANGS = {
     "story": "Die Stadt entstand beim um 1145 gegründeten Zisterzienserkloster Hradiště nad Jizerou; 1279 wurde sie erstmals erwähnt. 1420 brannten Hussiten den Ort nieder, das Kloster wurde nie wieder aufgebaut. 1606 ließ Václav Budovec von Budov ein Renaissance-Schloss errichten. Nach seiner Hinrichtung 1621 kam es an Albrecht von Wallenstein; seine Familie besaß es bis 1945. Um 1700 wurde das Schloss barock umgestaltet. Daneben entstanden Kapuzinerkloster und Kirche der Heiligen Drei Könige; in der St.-Anna-Kapelle liegt Wallenstein begraben. 1833 trafen hier Kaiser Franz I., Zar Nikolaus I. und der preußische Kronprinz Friedrich Wilhelm zusammen. Das für den Anlass hergerichtete Schlosstheater ist erhalten.",
     "factLabel": "Schon gewusst?",
     "fact": "Das historische Schlosstheater wurde anlässlich des Fürstentreffens von 1833 eröffnet und ist mit seiner erhaltenen Bühnentechnik eine besondere Rarität.",
-    "imageAlt": "Das barocke Schloss Mnichovo Hradiště, einstiger Sitz der Familie Wallenstein",
+    "imageAlt": "Der Südostflügel des Barockschlosses Mnichovo Hradiště mit dem Denkmal für Václav Budovec von Budov",
     "back": "Zurück zu Europe Explorer"
   },
   "en": {
@@ -59,7 +59,7 @@ const LANGS = {
     "story": "The town grew beside the Cistercian monastery at nearby Hradiště nad Jizerou, founded around 1145; it was first recorded in 1279. Hussite forces burned the settlement in 1420, and the monastery was never rebuilt. In 1606, Václav Budovec of Budov built a Renaissance chateau. After his execution in 1621, it passed to Albrecht von Wallenstein, whose family owned it until 1945. Around 1700, it was remodelled in Baroque style. A Capuchin monastery and the Church of the Three Kings were built beside it; Wallenstein was buried in the Chapel of St Anne. In 1833, Austrian Emperor Francis I, Russian Tsar Nicholas I and Prussian Crown Prince Frederick William met here. The historic theatre prepared for the occasion survives.",
     "factLabel": "Did you know?",
     "fact": "The chateau’s historic theatre was inaugurated for the 1833 meeting of the three monarchs and has preserved its period stage equipment.",
-    "imageAlt": "The Baroque chateau of Mnichovo Hradiště, former residence of the Wallenstein family",
+    "imageAlt": "The southeast wing of Mnichovo Hradiště Baroque chateau with the statue of Václav Budovec of Budov",
     "back": "Back to Europe Explorer"
   },
   "es": {
@@ -74,7 +74,7 @@ const LANGS = {
     "story": "Mnichovo Hradiště está ligada al monasterio cisterciense de Hradiště nad Jizerou, fundado hacia 1145. La población aparece documentada por primera vez en 1279. En 1420, las tropas husitas incendiaron la localidad y el monasterio nunca fue reconstruido. En 1606, Václav Budovec de Budov hizo construir un palacio renacentista. Tras su ejecución en 1621, pasó a Albrecht von Wallenstein y permaneció en su familia hasta 1945. Hacia 1700, el palacio adoptó su aspecto barroco. A su lado se levantaron un monasterio capuchino y la iglesia de los Santos Reyes Magos; la capilla de Santa Ana guarda la tumba de Wallenstein. En 1833 se reunieron aquí el emperador Francisco I, el zar Nicolás I y el príncipe heredero prusiano Federico Guillermo. El teatro histórico se conserva.",
     "factLabel": "¿Sabías que…?",
     "fact": "El teatro histórico del palacio se inauguró con motivo del encuentro de los tres soberanos de 1833 y conserva parte de su equipamiento escénico original.",
-    "imageAlt": "El palacio barroco de Mnichovo Hradiště, antigua residencia de la familia Wallenstein",
+    "imageAlt": "El ala sureste del palacio barroco de Mnichovo Hradiště con la estatua de Václav Budovec de Budov",
     "back": "Volver a Europe Explorer"
   },
   "fr": {
@@ -89,7 +89,7 @@ const LANGS = {
     "story": "Mnichovo Hradiště doit ses origines au monastère cistercien de Hradiště nad Jizerou, fondé vers 1145. Le bourg est mentionné pour la première fois en 1279. En 1420, les troupes hussites incendièrent la localité ; le monastère ne fut jamais reconstruit. En 1606, Václav Budovec de Budov fit bâtir un château Renaissance. Après son exécution en 1621, le domaine passa à Albrecht von Wallenstein et resta dans sa famille jusqu’en 1945. Vers 1700, le château fut transformé dans le style baroque. Un couvent capucin et l’église des Saints-Rois-Mages furent construits à proximité ; la chapelle Sainte-Anne abrite le tombeau de Wallenstein. En 1833, l’empereur François Ier, le tsar Nicolas Ier et le prince héritier prussien Frédéric-Guillaume se rencontrèrent ici. Le théâtre historique subsiste.",
     "factLabel": "Le saviez-vous ?",
     "fact": "Le théâtre du château fut inauguré à l’occasion de la rencontre des trois souverains en 1833. Une partie de son équipement scénique historique a été conservée.",
-    "imageAlt": "Le château baroque de Mnichovo Hradiště, ancienne résidence des Wallenstein",
+    "imageAlt": "L’aile sud-est du château baroque de Mnichovo Hradiště et la statue de Václav Budovec de Budov",
     "back": "Retour à Europe Explorer"
   },
   "it": {
@@ -104,7 +104,7 @@ const LANGS = {
     "story": "Mnichovo Hradiště nacque vicino al monastero cistercense di Hradiště nad Jizerou, fondato intorno al 1145. Il centro è citato per la prima volta nel 1279. Nel 1420 le truppe hussite incendiarono l’abitato e il monastero non fu mai ricostruito. Nel 1606 Václav Budovec di Budov fece costruire un castello rinascimentale. Dopo la sua esecuzione nel 1621, passò ad Albrecht von Wallenstein e rimase alla sua famiglia fino al 1945. Intorno al 1700 il castello fu trasformato in stile barocco. Accanto sorsero un monastero cappuccino e la chiesa dei Santi Re Magi; la cappella di Sant’Anna custodisce la tomba di Wallenstein. Nel 1833 si incontrarono qui l’imperatore Francesco I, lo zar Nicola I e il principe ereditario prussiano Federico Guglielmo. Il teatro storico è conservato.",
     "factLabel": "Lo sapevi?",
     "fact": "Il teatro storico del castello fu inaugurato in occasione dell’incontro dei tre sovrani del 1833 e conserva parte delle attrezzature sceniche d’epoca.",
-    "imageAlt": "Il castello barocco di Mnichovo Hradiště, antica residenza della famiglia Wallenstein",
+    "imageAlt": "L’ala sud-orientale del castello barocco di Mnichovo Hradiště con la statua di Václav Budovec di Budov",
     "back": "Torna a Europe Explorer"
   },
   "nl": {
@@ -119,7 +119,7 @@ const LANGS = {
     "story": "Mnichovo Hradiště ontstond bij het cisterciënzerklooster in Hradiště nad Jizerou, gesticht rond 1145. De plaats wordt voor het eerst vermeld in 1279. Hussitische troepen staken haar in 1420 in brand en het klooster werd nooit herbouwd. In 1606 liet Václav Budovec van Budov hier een renaissancekasteel bouwen. Na zijn terechtstelling in 1621 ging het over op Albrecht von Wallenstein en bleef het tot 1945 bij zijn familie. Rond 1700 kreeg het kasteel een barokke vorm. Ernaast verrezen een kapucijnenklooster en de kerk van de Drie Koningen; in de Sint-Annakerk ligt Wallenstein begraven. In 1833 ontmoetten keizer Frans I, tsaar Nicolaas I en de Pruisische kroonprins Frederik Willem elkaar hier. Het historische theater is bewaard gebleven.",
     "factLabel": "Wist je dat?",
     "fact": "Het historische kasteeltheater werd geopend ter gelegenheid van de vorstenbijeenkomst van 1833 en heeft delen van zijn historische toneeluitrusting behouden.",
-    "imageAlt": "Het barokke kasteel van Mnichovo Hradiště, voormalig bezit van de familie Wallenstein",
+    "imageAlt": "De zuidoostvleugel van het barokke kasteel van Mnichovo Hradiště met het standbeeld van Václav Budovec van Budov",
     "back": "Terug naar Europe Explorer"
   }
 }
