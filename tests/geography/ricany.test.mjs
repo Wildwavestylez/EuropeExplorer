@@ -8,12 +8,12 @@ const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 
-test('Říčany renders a complete localized castle story and credited Commons photograph', async () => {
+test('Říčany renders a complete localized city story and credited Commons photograph', async () => {
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale)
     const html = await response.text()
-    assert.ok(html.includes('Ricany_ruiny_hradu_od_jv.jpg'), locale + ': hero image')
+    assert.ok(html.includes('Ricany_kostel_petra_a_pavla_od_jv.jpg'), locale + ': hero image')
     assert.ok(html.includes('Photo: Lukáš Kalista'), locale + ': image author')
     assert.ok(html.includes('CC BY-SA 4.0'), locale + ': image license')
     assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'), locale + ': license URL')
