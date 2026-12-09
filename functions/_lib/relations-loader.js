@@ -128,6 +128,7 @@ const loaders = {
   "cz-rychnov-nad-kneznou": () => import("../../data/geography/relations/cz-rychnov-nad-kneznou.json", { assert: { type: "json" } }),
   "cz-sedlcany": () => import("../../data/geography/relations/cz-sedlcany.json", { assert: { type: "json" } }),
   "cz-semily": () => import("../../data/geography/relations/cz-semily.json", { assert: { type: "json" } }),
+  "cz-slany": () => import("../../data/geography/relations/cz-slany.json", { assert: { type: "json" } }),
   "cz-slavkov-u-brna": () => import("../../data/geography/relations/cz-slavkov-u-brna.json", { assert: { type: "json" } }),
   "cz-slavonice": () => import("../../data/geography/relations/cz-slavonice.json", { assert: { type: "json" } }),
   "cz-sobeslav": () => import("../../data/geography/relations/cz-sobeslav.json", { assert: { type: "json" } }),

@@ -410,6 +410,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-slany",
+      "name": "Slaný",
+      "route": "/places/czechia/slany",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.230853,
+        "lon": 14.086668
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Slaný",
+        "de": "Schlan",
+        "en": "Slaný",
+        "es": "Slaný",
+        "fr": "Slaný",
+        "it": "Slaný",
+        "nl": "Slaný"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-usti-nad-labem",
       "name": "Ústí nad Labem",
       "route": "/places/czechia/usti-nad-labem",
