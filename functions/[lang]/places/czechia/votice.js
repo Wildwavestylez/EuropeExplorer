@@ -5,6 +5,7 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/votice'
 const NAME = 'Votice'
 // Historical details checked against municipal, church, heritage and regional tourism sources.
+// Localized destination discovery is injected from the generated global nearest-eight network.
 const CENTER = { lat: '49.639014', lon: '14.641851', zoom: '16' }
 const DESTINATION = { lat: 49.639014, lon: 14.641851 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
