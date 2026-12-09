@@ -10,11 +10,11 @@ const CENTER = { lat: '49.639014', lon: '14.641851', zoom: '16' }
 const DESTINATION = { lat: 49.639014, lon: 14.641851 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Franti%C5%A1k%C3%A1nsk%C3%BD_kl%C3%A1%C5%A1ter_ve_Votic%C3%ADch.JPG?width=1280',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Franti%C5%A1k%C3%A1nsk%C3%BD_kl%C3%A1%C5%A1ter_ve_Votic%C3%ADch.JPG',
-  author: 'Standa Sojka',
-  license: 'CC BY-SA 3.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Votice_n%C3%A1m%C4%9Bst%C3%AD_celek_2.jpg?width=1280',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Votice_n%C3%A1m%C4%9Bst%C3%AD_celek_2.jpg',
+  author: 'VitVit',
+  license: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
 const COUNTRY = { cs: 'Česká republika', de: 'Tschechien', en: 'Czechia', es: 'Chequia', fr: 'Tchéquie', it: 'Cechia', nl: 'Tsjechië' }
 const region = regionRegistry.regions.find(item => item.id === 'cz-central-bohemia')
@@ -31,7 +31,7 @@ const LANGS = {
     "story": "Votice se rozvíjely v krajině, kde se středočeské pahorky zvedají směrem k České Sibiři. Ves je písemně doložena roku 1318, její dějiny však sahají hlouběji. Nad městem stojí kostel sv. Václava, jehož zdivo podle stavebního průzkumu pochází přibližně z roku 1200. Po požáru roku 1731 získal barokní podobu, ale uchoval starší křtitelnici i náhrobky. Výraznou stopu zanechal rod Sezimů z Vrtby: z jejich podnětu začala roku 1627 stavba františkánského kláštera a kostel byl vysvěcen roku 1631. Obnovený areál dnes slouží kultuře a muzejnictví. Východně od náměstí připomíná židovský hřbitov s náhrobky od roku 1705 dlouhou přítomnost místní komunity. Votice tak vyprávějí příběh víry, řemesel a proměn města na cestě mezi Prahou a jihem Čech.",
     "factLabel": "Věděli jste?",
     "fact": "Votický židovský hřbitov uchovává přibližně 360 náhrobků. Nejstarší dochované náhrobky pocházejí z roku 1705; bývalá obřadní síň dnes slouží jako regionální židovské muzeum.",
-    "imageAlt": "Františkánský klášter ve Voticích, barokní historický areál v centru města",
+    "imageAlt": "Komenského náměstí ve Voticích s historickou zástavbou a radnicí",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -46,7 +46,7 @@ const LANGS = {
     "story": "Votice liegt dort, wo die Hügel Mittelböhmens in das Gebiet des sogenannten Böhmischen Sibiriens übergehen. Das Dorf wird 1318 erstmals schriftlich erwähnt. Über der Stadt steht die St.-Wenzels-Kirche, deren Mauerwerk ungefähr aus dem Jahr 1200 stammt. Nach einem Brand von 1731 erhielt sie ihr barockes Erscheinungsbild, bewahrte jedoch ein älteres Taufbecken und historische Grabsteine. Die Familie Sezima von Vrtba prägte den Ort: Auf ihre Initiative begann 1627 der Bau des Franziskanerklosters; die Kirche wurde 1631 geweiht. Heute dient der erneuerte Komplex kulturellen und musealen Zwecken. Östlich des Marktplatzes erinnert der jüdische Friedhof mit Grabsteinen seit 1705 an die Geschichte der Gemeinde. Votice erzählt von Glauben, Handwerk und alten Wegen zwischen Prag und Südböhmen.",
     "factLabel": "Schon gewusst?",
     "fact": "Der jüdische Friedhof von Votice bewahrt rund 360 Grabsteine. Die ältesten erhaltenen Steine stammen aus dem Jahr 1705; die frühere Trauerhalle beherbergt heute ein regionales jüdisches Museum.",
-    "imageAlt": "Franziskanerkloster in Votice, eine barocke historische Anlage im Stadtzentrum",
+    "imageAlt": "Komenského-Platz in Votice mit historischem Häuserensemble und Rathaus",
     "back": "Zurück zu Europe Explorer"
   },
   "en": {
@@ -61,7 +61,7 @@ const LANGS = {
     "story": "Votice grew where the hills of Central Bohemia rise towards the region known as Czech Siberia. The village is recorded in 1318, although its history is older. Above the town stands the Church of St Wenceslas, whose masonry dates to around 1200. A fire in 1731 led to its Baroque rebuilding, but an older baptismal font and historic tombstones survived. The Sezima family of Vrtba left a lasting mark: the Franciscan monastery was begun in 1627, and its church was consecrated in 1631. The restored complex now serves cultural and museum purposes. East of the square, the Jewish cemetery preserves the memory of the local community, with gravestones dating from 1705. These places reveal a town shaped by faith, craft and old routes between Prague and southern Bohemia.",
     "factLabel": "Did you know?",
     "fact": "The Jewish cemetery in Votice preserves around 360 gravestones. The oldest surviving stones date from 1705, and the former ceremonial hall now houses a regional Jewish museum.",
-    "imageAlt": "Franciscan monastery in Votice, a Baroque historic complex in the town centre",
+    "imageAlt": "Komenského Square in Votice with its historic buildings and town hall",
     "back": "Back to Europe Explorer"
   },
   "es": {
@@ -76,7 +76,7 @@ const LANGS = {
     "story": "Votice creció donde las colinas de Bohemia Central se elevan hacia la región conocida como Siberia Checa. El pueblo aparece en documentos en 1318. Sobre la ciudad se alza la iglesia de San Wenceslao, cuyos muros datan aproximadamente del año 1200. Tras un incendio en 1731 adquirió su aspecto barroco, aunque conservó una pila bautismal antigua. La familia Sezima de Vrtba dejó una huella decisiva: el monasterio franciscano comenzó a construirse en 1627 y la iglesia fue consagrada en 1631. Hoy el conjunto restaurado tiene una función cultural y museística. Al este de la plaza, el cementerio judío recuerda la antigua comunidad; sus lápidas conservadas datan de 1705. Estos lugares cuentan la historia de una ciudad marcada por la fe, los oficios y las rutas entre Praga y el sur de Bohemia.",
     "factLabel": "¿Sabías que…?",
     "fact": "El cementerio judío de Votice conserva alrededor de 360 lápidas. Las más antiguas que se mantienen en pie datan de 1705; la antigua sala ceremonial alberga hoy un museo judío regional.",
-    "imageAlt": "Monasterio franciscano de Votice, conjunto histórico barroco en el centro de la ciudad",
+    "imageAlt": "Plaza Komenského de Votice con edificios históricos y el ayuntamiento",
     "back": "Volver a Europe Explorer"
   },
   "fr": {
@@ -91,7 +91,7 @@ const LANGS = {
     "story": "Votice s’est développée là où les collines de Bohême centrale s’élèvent vers la région surnommée la Sibérie tchèque. Le village est mentionné en 1318. Au-dessus de la ville se dresse l’église Saint-Venceslas, dont la maçonnerie remonte aux environs de 1200. Après l’incendie de 1731, elle prit son aspect baroque, tout en conservant des fonts baptismaux anciens. La famille Sezima de Vrtba a marqué Votice : le monastère franciscain fut entrepris en 1627 et son église consacrée en 1631. Restauré, l’ensemble accueille aujourd’hui un musée. À l’est de la place, le cimetière juif témoigne de la présence ancienne d’une communauté ; ses pierres tombales conservées datent de 1705. Ces lieux racontent une petite ville façonnée par la foi, les métiers et les routes entre Prague et le sud de la Bohême.",
     "factLabel": "Le saviez-vous ?",
     "fact": "Le cimetière juif de Votice conserve environ 360 pierres tombales. Les plus anciennes encore visibles datent de 1705 et l’ancienne salle de cérémonie abrite aujourd’hui un musée juif régional.",
-    "imageAlt": "Monastère franciscain de Votice, ensemble historique baroque au centre de la ville",
+    "imageAlt": "Place Komenského à Votice avec ses bâtiments historiques et la mairie",
     "back": "Retour à Europe Explorer"
   },
   "it": {
@@ -106,7 +106,7 @@ const LANGS = {
     "story": "Votice si è sviluppata dove le colline della Boemia centrale salgono verso la regione chiamata Siberia boema. Il villaggio è attestato nel 1318. Sopra la città sorge la chiesa di San Venceslao, le cui murature risalgono a circa il 1200. Dopo l’incendio del 1731 assunse l’aspetto barocco, conservando però un fonte battesimale antico. La famiglia Sezima di Vrtba lasciò un’impronta decisiva: il monastero francescano fu avviato nel 1627 e la chiesa consacrata nel 1631. Oggi il complesso restaurato ospita attività culturali e museali. A est della piazza, il cimitero ebraico ricorda la comunità locale; le lapidi conservate risalgono al 1705. Questi luoghi raccontano una cittadina plasmata dalla fede, dai mestieri e dalle antiche vie tra Praga e la Boemia meridionale.",
     "factLabel": "Lo sapevi?",
     "fact": "Il cimitero ebraico di Votice conserva circa 360 lapidi. Le più antiche ancora esistenti risalgono al 1705; l’ex sala delle cerimonie ospita oggi un museo ebraico regionale.",
-    "imageAlt": "Monastero francescano di Votice, complesso storico barocco nel centro della città",
+    "imageAlt": "Piazza Komenského a Votice con edifici storici e municipio",
     "back": "Torna a Europe Explorer"
   },
   "nl": {
@@ -121,7 +121,7 @@ const LANGS = {
     "story": "Votice ontwikkelde zich waar de heuvels van Midden-Bohemen overgaan in het gebied dat bekendstaat als Boheemse Siberië. Het dorp wordt in 1318 schriftelijk vermeld. Boven de stad staat de Sint-Wenceslauskerk, waarvan het muurwerk uit ongeveer 1200 dateert. Na een brand in 1731 kreeg de kerk haar barokke vorm, maar een ouder doopvont bleef behouden. De familie Sezima van Vrtba drukte een belangrijk stempel op Votice: de bouw van het Franciscanenklooster begon in 1627 en de kerk werd in 1631 ingewijd. Het complex heeft nu een museumfunctie. Ten oosten van het plein herinnert de Joodse begraafplaats aan de oude gemeenschap; de grafstenen dateren vanaf 1705. Samen vertellen deze plekken het verhaal van een stad gevormd door geloof, ambacht en oude routes tussen Praag en Zuid-Bohemen.",
     "factLabel": "Wist je dat?",
     "fact": "De Joodse begraafplaats van Votice telt ongeveer 360 grafstenen. De oudste bewaard gebleven stenen dateren uit 1705; de voormalige ceremoniële zaal is nu een regionaal Joods museum.",
-    "imageAlt": "Franciscanenklooster in Votice, een barok historisch complex in het stadscentrum",
+    "imageAlt": "Komenského-plein in Votice met historische gebouwen en het stadhuis",
     "back": "Terug naar Europe Explorer"
   }
 }
@@ -156,7 +156,7 @@ export async function onRequestGet({ params }) {
     '<title>' + escapeHtml(t.title) + '</title><meta name="description" content="' + escapeHtml(t.description) + '">',
     '<link rel="canonical" href="' + canonical + '"><link rel="alternate" hreflang="x-default" href="' + SITE + '/en' + SLUG + '">' + alternates,
     '<meta name="robots" content="index,follow,max-image-preview:large">',
-    '<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="' + t.locale + '"><meta property="og:title" content="' + escapeHtml(t.title) + '"><meta property="og:description" content="' + escapeHtml(t.description) + '"><meta property="og:url" content="' + canonical + '"><meta property="og:image" content="' + PHOTO.src + '"><meta property="og:image:secure_url" content="' + PHOTO.src + '"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="' + escapeHtml(t.imageAlt) + '"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="583">',
+    '<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="' + t.locale + '"><meta property="og:title" content="' + escapeHtml(t.title) + '"><meta property="og:description" content="' + escapeHtml(t.description) + '"><meta property="og:url" content="' + canonical + '"><meta property="og:image" content="' + PHOTO.src + '"><meta property="og:image:secure_url" content="' + PHOTO.src + '"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="' + escapeHtml(t.imageAlt) + '"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="683">',
     '<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="' + PHOTO.src + '"><meta name="twitter:image:alt" content="' + escapeHtml(t.imageAlt) + '">',
     '<script type="application/ld+json">' + JSON.stringify(jsonLd).replace(/</g, '\\u003c') + '</script>',
     '<style>',
@@ -172,7 +172,7 @@ export async function onRequestGet({ params }) {
     '<header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER / DISCOVER</span></a><nav class="languages" aria-label="Language">' + languageLinks + '</nav></header>',
     '<main><section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/' + lang + '/places/czechia">' + escapeHtml(COUNTRY[lang]) + '</a><span aria-hidden="true">›</span><a href="/' + lang + (region?.route || '/places/czechia/central-bohemia') + '">' + escapeHtml(regionName) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + NAME + '</span></nav>',
     '<div class="hero-grid"><div class="copy"><div class="kicker">' + escapeHtml(t.kicker) + '</div><h1>' + NAME + '</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div>',
-    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="1280" height="583" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
+    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="1280" height="683" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section>',
     discoveryHtml, '</main>', '<footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/' + lang + '/places/czechia">' + escapeHtml(t.back) + ' ↗</a></footer>',
     '</div></body></html>'
