@@ -122,7 +122,7 @@ test('spatial implementation changes select their dedicated validation group wit
 
 test('destination registry changes regenerate geography without re-testing unrelated city pages', () => {
   const plan = selectTestPlan(['data/geography/registry.json'])
-  assert.deepEqual(plan.tests, [])
+  assert.deepEqual(plan.tests, ['destination-discovery.test.mjs', 'local-landmark-discovery.test.mjs'])
   assert.equal(plan.runSpatial, true)
   assert.equal(plan.runSpatialTests, false)
   assert.equal(plan.runLocal, true)
@@ -297,7 +297,8 @@ test('one destination addition regenerates the network without testing unrelated
   assert.equal(plan.tests.includes('countries.test.mjs'), false)
   assert.equal(plan.tests.includes('piazza-navona.test.mjs'), false)
   assert.equal(plan.tests.includes('vatican-museums.test.mjs'), false)
-  assert.equal(plan.tests.includes('destination-discovery.test.mjs'), false)
+  assert.equal(plan.tests.includes('destination-discovery.test.mjs'), true)
+  assert.equal(plan.tests.includes('local-landmark-discovery.test.mjs'), true)
   assert.equal(plan.tests.includes('pages-functions-relations.test.mjs'), false)
   assert.equal(plan.runSpatial, true)
   assert.equal(plan.runSpatialTests, false)

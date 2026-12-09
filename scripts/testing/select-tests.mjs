@@ -158,6 +158,8 @@ export function selectTestPlan(changedFiles) {
       runSpatial = true
       runSpatialTests = false
       runLocal = true
+      add('local-landmark-discovery.test.mjs')
+      add('destination-discovery.test.mjs')
       runBuild = true
       hasApplicationChange = true
       reasons.push('destination registry changed; regenerate affected global and local graph data and validate focused discovery')
