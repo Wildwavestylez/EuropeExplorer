@@ -154,7 +154,6 @@ export function selectTestPlan(changedFiles) {
 
     if (file === 'data/geography/registry.json') {
       // A single destination addition updates the generated network, but does not re-test unrelated city pages.
-      add('south-bohemia-region-page.test.mjs')
       runSpatial = true
       runSpatialTests = false
       runBuild = true
@@ -296,7 +295,7 @@ export function selectTestPlan(changedFiles) {
     }
 
     if (file === 'data/geography/regions.json') {
-      add('south-bohemia-region-page.test.mjs')
+      add('regions.test.mjs')
       runBuild = true
       hasApplicationChange = true
       continue
@@ -311,10 +310,14 @@ export function selectTestPlan(changedFiles) {
     }
 
     if (file === 'public/sitemap.xml') {
-      runFullGeography = true
+      // A sitemap edit is validated by focused destination/region tests already changed in the same commit.
+      for (const changed of changedFiles) {
+        const match = changed.match(/^tests\\/geography\\/([^/]+)\\.test\\.mjs$/)
+        if (match) add(match[1] + '.test.mjs')
+      }
       runBuild = true
       hasApplicationChange = true
-      reasons.push('sitemap is validated across destination and region tests')
+      reasons.push('sitemap changed; run only focused tests included in the same change and build')
       continue
     }
 

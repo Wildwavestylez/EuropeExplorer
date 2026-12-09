@@ -14,7 +14,7 @@ test("Central Bohemia is registered as a separate active administrative region",
   assert.equal(region.type, "administrative");
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
-  assert.deepEqual(region.destination_ids, ["cz-breznice", "cz-caslav", "cz-cesky-brod", "cz-dobris", "cz-kladno", "cz-kolin", "cz-kutna-hora", "cz-melnik", "cz-mlada-boleslav", "cz-nymburk", "cz-podebrady", "cz-rakovnik", "cz-ricany", "cz-sedlcany", "cz-vlasim", "cz-votice"]);
+  assert.deepEqual(region.destination_ids, ["cz-breznice", "cz-caslav", "cz-cernosice", "cz-cesky-brod", "cz-dobris", "cz-kladno", "cz-kolin", "cz-kutna-hora", "cz-melnik", "cz-mlada-boleslav", "cz-nymburk", "cz-podebrady", "cz-rakovnik", "cz-ricany", "cz-sedlcany", "cz-vlasim", "cz-votice"]);
   assert.ok(!region.destination_ids.some(id => id.startsWith("cz-prague-")));
 });
 
@@ -167,5 +167,18 @@ test("all seven localized Vlašim routes are present in the sitemap", () => {
   const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
   for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
     assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/czechia/vlasim"));
+  }
+});
+
+test("Černošice is linked from Central Bohemia in all seven localized variants", () => {
+  const route = "/places/czechia/cernosice";
+  assert.ok(page.includes(route));
+  assert.ok(destinations.destinations.some(item => item.id === "cz-cernosice" && item.route === route));
+  assert.equal(page.split(route).length - 1, 7);
+});
+test("all seven localized Černošice routes are present in the sitemap", () => {
+  const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
+  for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
+    assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/czechia/cernosice"));
   }
 });

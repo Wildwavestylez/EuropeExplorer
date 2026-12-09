@@ -1,5 +1,5 @@
 {
-  "registry_version": 230,
+  "registry_version": 231,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -986,6 +986,48 @@
         "Caslav"
       ],
       "editorial_notes": "Královské město vzniklé kolem poloviny 13. století za Přemysla Otakara II. na jedné z hlavních cest mezi Čechami a Moravou. Zachoval se gotický půdorys, asi třetina hradeb se čtyřmi branami a válcová Otakarova věž u bývalé Brodské brány. Chrám sv. Petra a Pavla byl založen na konci 13. století a začlenil starší románský kostel sv. Michala. V červnu 1421 zde zasedal čáslavský zemský sněm, ustanovil dvacetičlennou zemskou vládu a zvolil Jana Žižku. Kosterní pozůstatky nalezené v chrámu roku 1910 jsou s vojevůdcem tradičně spojovány. Město poškodily požáry v letech 1452 a 1522. Hero fotografie: panorama Čáslavi od Filipova, autor VitVit, licence CC BY-SA 4.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-cernosice",
+      "name": "Černošice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/cernosice",
+      "source_file": "functions/[lang]/places/czechia/cernosice.js",
+      "coordinates": {
+        "lat": 49.9635262,
+        "lon": 14.3226802
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Černošice",
+        "de": "Černošice",
+        "en": "Černošice",
+        "es": "Černošice",
+        "fr": "Černošice",
+        "it": "Černošice",
+        "nl": "Černošice"
+      },
+      "aliases": [
+        "Cernosice"
+      ],
+      "editorial_notes": "Město na levém břehu Berounky vzniklé spojením historických Černošic, Dolních Mokropes a Vráže. První písemná zmínka o Černošicích pochází z roku 1115; roku 1292 byly darovány cisterciáckému klášteru na Zbraslavi. Otevření České západní dráhy roku 1862 proměnilo obec v oblíbené letovisko Pražanů. Podél řeky a železnice vznikla cenná vilová architektura, mimo jiné díla Jana Kotěry a Františka Roitha. Kostel Nanebevzetí Panny Marie je připomínán roku 1352. Reprezentativní mapový bod je u kostela (49.9635262, 14.3226802), zoom 15 zahrnuje historické jádro i vilovou čtvrť. Hero fotografie zachycuje vilu Anděla z roku 1910; autor ŠJů, licence CC BY-SA 3.0.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
     },

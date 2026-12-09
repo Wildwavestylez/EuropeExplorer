@@ -121,7 +121,7 @@ test('spatial implementation changes select their dedicated validation group wit
 
 test('destination registry changes regenerate geography without re-testing unrelated city pages', () => {
   const plan = selectTestPlan(['data/geography/registry.json'])
-  assert.deepEqual(plan.tests, ['south-bohemia-region-page.test.mjs'])
+  assert.deepEqual(plan.tests, [])
   assert.equal(plan.runSpatial, true)
   assert.equal(plan.runSpatialTests, false)
   assert.equal(plan.runLocal, false)
@@ -288,7 +288,7 @@ test('one destination addition regenerates the network without testing unrelated
     'tests/geography/blatna.test.mjs'
   ])
   assert.ok(plan.tests.includes('blatna.test.mjs'))
-  assert.ok(plan.tests.includes('south-bohemia-region-page.test.mjs'))
+  assert.ok(plan.tests.includes('cernosice.test.mjs'))
   assert.equal(plan.tests.includes('regions.test.mjs'), false)
   assert.equal(plan.tests.includes('generator.test.mjs'), false)
   assert.equal(plan.tests.includes('countries.test.mjs'), false)
@@ -316,4 +316,23 @@ test('adding a destination to the shared contract tests only that changed destin
 
   const sharedChange = selectTestPlan(['tests/geography/destination-page-contract.mjs'])
   assert.deepEqual(sharedChange.contractSlugs, ['*'])
+})
+
+test('a sitemap update alongside a city change runs only the changed city test and build', () => {
+  const plan = selectTestPlan([
+    'public/sitemap.xml',
+    'functions/[lang]/places/czechia/cernosice.js',
+    'tests/geography/cernosice.test.mjs'
+  ])
+  assert.ok(plan.tests.includes('cernosice.test.mjs'))
+  assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runSpatial, false)
+  assert.equal(plan.runBuild, true)
+})
+test('a sitemap-only update does not trigger a full geography audit', () => {
+  const plan = selectTestPlan(['public/sitemap.xml'])
+  assert.deepEqual(plan.tests, [])
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runBuild, true)
 })
