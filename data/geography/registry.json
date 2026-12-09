@@ -1,5 +1,5 @@
 {
-  "registry_version": 238,
+  "registry_version": 239,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -9489,7 +9489,51 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-mnichovo-hradiste",
+      "name": "Mnichovo Hradiště",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/mnichovo-hradiste",
+      "source_file": "functions/[lang]/places/czechia/mnichovo-hradiste.js",
+      "coordinates": {
+        "lat": 50.5272056,
+        "lon": 14.9713361
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mnichovo Hradiště",
+        "de": "Münchengrätz",
+        "en": "Mnichovo Hradiště",
+        "es": "Mnichovo Hradiště",
+        "fr": "Mnichovo Hradiště",
+        "it": "Mnichovo Hradiště",
+        "nl": "Mnichovo Hradiště"
+      },
+      "aliases": [
+        "Münchengrätz",
+        "Muenchengraetz",
+        "Münchengrätz in Böhmen"
+      ],
+      "editorial_notes": "Historické město na prahu Českého ráje, jehož počátky souvisejí s cisterciáckým klášterem v Hradišti nad Jizerou (založen kolem roku 1145); první písemná zmínka o městečku pochází z roku 1279. Roku 1420 byly klášter i městečko vypáleny husitským vojskem. Václav Budovec z Budova zde roku 1606 vybudoval renesanční zámek; po jeho popravě přešel majetek na Albrechta z Valdštejna a rod Valdštejnů jej držel do roku 1945. Na přelomu 17. a 18. století vznikl barokní zámecký areál s kapucínským klášterem a kostelem sv. Tří králů; v kapli sv. Anny je hrobka Albrechta z Valdštejna. Roku 1833 se zde setkali rakouský císař František I., ruský car Mikuláš I. a pruský korunní princ Fridrich Vilém. Reprezentativní bod je u zámku, GPS 50.5272056, 14.9713361. Hero fotografie: zámek Mnichovo Hradiště, Vlach Pavel, CC BY-SA 4.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     }
   ],
-  "version": 239
+  "version": 240
 }
