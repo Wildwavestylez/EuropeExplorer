@@ -153,12 +153,17 @@ export function selectTestPlan(changedFiles) {
     }
 
     if (file === 'data/geography/registry.json') {
-      // A single destination addition updates the generated network, but does not re-test unrelated city pages.
+      // Registry edits can affect both global eligibility and isolated local landmark peers.
+      // Keep the focused path: regenerate the local graph without adding unrelated city tests.
       runSpatial = true
       runSpatialTests = false
+      runLocal = true
+      add('local-landmark-discovery.test.mjs')
+      add('destination-discovery.test.mjs')
+      add('pages-functions-relations.test.mjs')
       runBuild = true
       hasApplicationChange = true
-      reasons.push('destination registry changed; regenerate affected geography data and validate only changed destinations')
+      reasons.push('destination registry changed; regenerate affected global and local graph data and validate focused discovery')
       continue
     }
 

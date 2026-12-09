@@ -125,9 +125,12 @@ test('destination registry changes regenerate geography without re-testing unrel
   assert.deepEqual(plan.tests, [])
   assert.equal(plan.runSpatial, true)
   assert.equal(plan.runSpatialTests, false)
-  assert.equal(plan.runLocal, false)
+  assert.equal(plan.runLocal, true)
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, false)
+  assert.ok(plan.tests.includes('local-landmark-discovery.test.mjs'))
+  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
 })
 
 test('a regional landing-page change selects only that region page test', () => {
@@ -209,9 +212,10 @@ test('local landmark generation changes select isolated local checks without reb
   assert.ok(generator.tests.includes('local-landmark-discovery.test.mjs'))
 
   const registry = selectTestPlan(['data/geography/registry.json'])
-  assert.equal(registry.runLocal, false)
+  assert.equal(registry.runLocal, true)
   assert.equal(registry.runSpatial, true)
   assert.equal(registry.runSpatialTests, false)
+  assert.ok(registry.tests.includes('local-landmark-discovery.test.mjs'))
 })
 
 test('local discovery validator changes do not rebuild global spatial shards', () => {
