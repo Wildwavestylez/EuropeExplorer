@@ -6,6 +6,7 @@ import {localLandmarkDiscoveryHtml} from "../../functions/_lib/local-cluster-dis
 import {onRequestGet as orlojGet} from "../../functions/[lang]/places/czechia/prague/orloj.js";
 import {onRequestGet as stVitusGet} from "../../functions/[lang]/places/czechia/prague/st-vitus-cathedral.js";
 import {onRequestGet as vysehradGet} from "../../functions/[lang]/places/czechia/prague/vysehrad.js";
+import {onRequestGet as powderGateGet} from "../../functions/[lang]/places/czechia/prague/powder-gate.js";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import geographySchema from "../../data/geography/registry.schema.json" assert {type:"json"};
@@ -155,12 +156,13 @@ test("Prague landmark hub cards include their dedicated Wikimedia photos",async(
   ["cz-prague-wenceslas-square","Statue_of_St_Wenceslas"],
   ["cz-prague-orloj","Astronomical_clock_Prague"],
   ["cz-prague-st-vitus-cathedral","West_facade_of_St._Vitus_Cathedral"],
-  ["cz-prague-vysehrad","Praha%2C_Vy%C5%A1ehrad%2C_Chr%C3%A1m_sv._Petra_a_Pavla"]
+  ["cz-prague-vysehrad","Praha%2C_Vy%C5%A1ehrad%2C_Chr%C3%A1m_sv._Petra_a_Pavla"],
+  ["cz-prague-powder-gate","The_Powder_Tower%2C_Pra%C5%A1n%C3%A1_br%C3%A1na%2C_Prague_%2849459362278%29"]
  ]){
   assert.ok(html.includes(id)===false || html.includes(file),"expected Prague landmark image "+id);
   assert.ok(html.includes(file),"image URL missing for "+id);
  }
- assert.equal((html.match(/class="destination-local-card-media"/g)||[]).length,8);
+ assert.equal((html.match(/class="destination-local-card-media"/g)||[]).length,9);
 });
 
 test("Prague Astronomical Clock renders seven localized landmark pages with map and parent navigation",async()=>{
@@ -211,5 +213,25 @@ test("Prague Vysehrad renders seven localized pages with the Horymir and Semik l
   assert.ok(html.includes("Stanislav Dusík"),lang+": photo author attribution");
   assert.ok(html.includes("CC BY-SA 4.0"),lang+": photo licence");
   assert.ok(html.includes("creativecommons.org/licenses/by-sa/4.0/"),lang+": licence URL");
+ }
+});
+
+
+test("Prague Powder Gate renders seven localized landmark pages with verified image and local navigation",async()=>{
+ for(const lang of ["cs","de","en","es","fr","it","nl"]){
+  const response=await powderGateGet({params:{lang}});
+  assert.equal(response.status,200,lang);
+  const html=await response.text();
+  assert.ok(html.includes("The_Powder_Tower%2C_Pra%C5%A1n%C3%A1_br%C3%A1na%2C_Prague_%2849459362278%29"),lang+": hero photo");
+  assert.ok(html.includes('href="/'+lang+'/places/czechia/prague"'),lang+": parent city navigation");
+  assert.ok(html.includes("view=map"),lang+": map CTA");
+  assert.ok(html.includes("hreflang"),lang+": localized alternates");
+  assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark nearest-eight section");
+  assert.ok(html.includes("Andrew Milligan sumo"),lang+": photo author attribution");
+  assert.ok(html.includes("CC BY 2.0"),lang+": photo licence");
+  assert.ok(html.includes("creativecommons.org/licenses/by/2.0/"),lang+": licence URL");
+  assert.ok(html.includes("1475"),lang+": foundation year");
+  assert.ok(html.includes("Matěj Rejsek"),lang+": master builder");
+  assert.ok(html.includes("186"),lang+": viewing staircase");
  }
 });
