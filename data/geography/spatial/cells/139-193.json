@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-breznice",
+      "name": "Březnice",
+      "route": "/places/czechia/breznice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.5574331,
+        "lon": 13.9504147
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Březnice",
+        "de": "Březnice",
+        "en": "Březnice",
+        "es": "Březnice",
+        "fr": "Březnice",
+        "it": "Březnice",
+        "nl": "Březnice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-horazdovice",
       "name": "Horažďovice",
       "route": "/places/czechia/horazdovice",

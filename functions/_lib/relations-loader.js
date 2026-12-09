@@ -19,6 +19,7 @@ const loaders = {
   "cz-bohumin": () => import("../../data/geography/relations/cz-bohumin.json", { assert: { type: "json" } }),
   "cz-boskovice": () => import("../../data/geography/relations/cz-boskovice.json", { assert: { type: "json" } }),
   "cz-breclav": () => import("../../data/geography/relations/cz-breclav.json", { assert: { type: "json" } }),
+  "cz-breznice": () => import("../../data/geography/relations/cz-breznice.json", { assert: { type: "json" } }),
   "cz-brno": () => import("../../data/geography/relations/cz-brno.json", { assert: { type: "json" } }),
   "cz-bruntal": () => import("../../data/geography/relations/cz-bruntal.json", { assert: { type: "json" } }),
   "cz-ceska-lipa": () => import("../../data/geography/relations/cz-ceska-lipa.json", { assert: { type: "json" } }),
