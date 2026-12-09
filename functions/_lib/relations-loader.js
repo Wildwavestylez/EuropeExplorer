@@ -93,6 +93,7 @@ const loaders = {
   "cz-mikulov": () => import("../../data/geography/relations/cz-mikulov.json", { assert: { type: "json" } }),
   "cz-milevsko": () => import("../../data/geography/relations/cz-milevsko.json", { assert: { type: "json" } }),
   "cz-mlada-boleslav": () => import("../../data/geography/relations/cz-mlada-boleslav.json", { assert: { type: "json" } }),
+  "cz-mnichovo-hradiste": () => import("../../data/geography/relations/cz-mnichovo-hradiste.json", { assert: { type: "json" } }),
   "cz-moravian-karst": () => import("../../data/geography/relations/cz-moravian-karst.json", { assert: { type: "json" } }),
   "cz-most": () => import("../../data/geography/relations/cz-most.json", { assert: { type: "json" } }),
   "cz-nachod": () => import("../../data/geography/relations/cz-nachod.json", { assert: { type: "json" } }),
