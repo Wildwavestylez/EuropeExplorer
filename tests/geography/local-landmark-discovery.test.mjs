@@ -268,6 +268,6 @@ test("Prague city page includes the complete local landmark discovery section",a
   const html=await response.text();
   assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark section");
   assert.ok(html.includes('/'+lang+'/places/czechia/prague/petrin-lookout-tower'),lang+": Petřín card");
-  assert.ok(html.includes("Petřín_rozhledna.JPG"),lang+": Petřín card photo");
+  assert.ok(html.includes("Pet%C5%99%C3%ADn_rozhledna.JPG"),lang+": Petřín card photo");
  }
 });
