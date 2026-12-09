@@ -1,5 +1,5 @@
 {
-  "registry_version": 227,
+  "registry_version": 228,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -4838,6 +4838,49 @@
       ],
       "editorial_notes": "Historické královské město s pozdně gotickými městskými branami, kostelem sv. Bartoloměje a tradicí chmelařství a pivovarnictví.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-ricany",
+      "name": "Říčany",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/ricany",
+      "source_file": "functions/[lang]/places/czechia/ricany.js",
+      "coordinates": {
+        "lat": 49.99184,
+        "lon": 14.65559
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Říčany",
+        "de": "Říčany",
+        "en": "Říčany",
+        "es": "Říčany",
+        "fr": "Říčany",
+        "it": "Říčany",
+        "nl": "Říčany"
+      },
+      "aliases": [
+        "Říčany u Prahy",
+        "Ricany"
+      ],
+      "editorial_notes": "Historické město na staré cestě z Prahy k Sázavě a Kouřimi. Ve druhé polovině 13. století zde pravděpodobně Ondřej ze Všechrom vybudoval raně gotický hrad; první bezpečná písemná zmínka pochází z roku 1289. Hrad roku 1420 dobyli husité a jeho kámen byl později rozebírán na stavební materiál. Kostel sv. Petra a Pavla vznikl patrně kolem let 1260–1280 a v 18. století prošel barokní přestavbou. Císař Maxmilián II. potvrdil městská privilegia, znak a tržní práva roku 1575. Železnice Praha–Benešov od roku 1869 podpořila rozvoj Říčan jako výletního a obytného místa. Reprezentativní bod je na Masarykově náměstí (49.99184, 14.65559); mapa v zoomu 16 zahrnuje historické centrum a hrad. Hero fotografie zachycuje zříceninu hradu od jihovýchodu, autor Lukáš Kalista, licence CC BY-SA 4.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     },
     {
       "id": "cz-rokycany",
