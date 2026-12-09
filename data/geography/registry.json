@@ -1,5 +1,5 @@
 {
-  "registry_version": 240,
+  "registry_version": 241,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -9533,7 +9533,51 @@
       "editorial_notes": "Historické město na prahu Českého ráje, jehož počátky souvisejí s cisterciáckým klášterem v Hradišti nad Jizerou (založen kolem roku 1145); první písemná zmínka o městečku pochází z roku 1279. Roku 1420 byly klášter i městečko vypáleny husitským vojskem. Václav Budovec z Budova zde roku 1606 vybudoval renesanční zámek; po jeho popravě přešel majetek na Albrechta z Valdštejna a rod Valdštejnů jej držel do roku 1945. Na přelomu 17. a 18. století vznikl barokní zámecký areál s kapucínským klášterem a kostelem sv. Tří králů; v kapli sv. Anny je hrobka Albrechta z Valdštejna. Roku 1833 se zde setkali rakouský císař František I., ruský car Mikuláš I. a pruský korunní princ Fridrich Vilém. Reprezentativní bod města je na Masarykově náměstí, GPS 50.5227606, 14.9742328. Mapový výřez je vystředěn mezi náměstím a zámkem na 50.52517, 14.972595 při zoomu 16. Hero fotografie: zámek Mnichovo Hradiště, Vlach Pavel, CC BY-SA 4.0.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "cz-krivoklat",
+      "name": "Hrad Křivoklát",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/krivoklat",
+      "source_file": "functions/[lang]/places/czechia/krivoklat.js",
+      "coordinates": {
+        "lat": 50.0375869,
+        "lon": 13.8726981
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Křivoklát",
+        "de": "Burg Křivoklát",
+        "en": "Křivoklát Castle",
+        "es": "Castillo de Křivoklát",
+        "fr": "Château de Křivoklát",
+        "it": "Castello di Křivoklát",
+        "nl": "Burcht Křivoklát"
+      },
+      "aliases": [
+        "Křivoklát",
+        "Křivoklát Castle",
+        "Burg Křivoklát",
+        "Hrad Křivoklát"
+      ],
+      "editorial_notes": "Samostatná stránka královského hradu s počátky ve 12. století. Gotický hrad Přemyslovců a Lucemburků, pobyty Karla IV., úschova českých korunovačních klenotů během husitských válek, věznění Jana Augusty a Edwarda Kelleyho; obnova Fürstenberky a prodej československému státu roku 1929. Reprezentativní bod označuje vlastní polohu hradu; hero fotografie: Jiří Sedláček, CC BY-SA 4.0.",
+      "created_from": "landmark_landing_page"
     }
   ],
-  "version": 243
+  "version": 244
 }
