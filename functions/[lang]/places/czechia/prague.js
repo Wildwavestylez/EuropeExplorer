@@ -1,4 +1,4 @@
-import regionRegistry from '../../../../data/geography/regions.json'
+import destinationRegistry from '../../../../data/geography/registry.json' assert { type: 'json' }
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/prague'
@@ -160,8 +160,8 @@ function mapUrl(lang) {
 export async function onRequestGet({ params }) {
   const lang = String(params.lang || '').toLowerCase()
   if (!SUPPORTED.includes(lang)) return new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } })
-  const region = regionRegistry.regions.find(item => item.id === 'cz-prague')
-  if (!region || region.record_status !== 'active' || !['source_implemented', 'published'].includes(region.publication_status)) {
+  const destination = destinationRegistry.destinations.find(item => item.id === 'cz-prague')
+  if (!destination || destination.record_status !== 'active' || destination.discovery_scope === 'local_cluster' || !['source_implemented', 'published'].includes(destination.publication_status)) {
     return new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } })
   }
   const t = LANGS[lang]
@@ -207,7 +207,7 @@ export async function onRequestGet({ params }) {
 <figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="2777" height="2052" alt="${esc(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure>
 </div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${esc(t.storyTitle)}</h2><p>${esc(t.story)}</p><div class="fact"><strong>${esc(t.factLabel)}</strong> ${esc(t.fact)}</div></article></section>
-<section class="discovery" aria-labelledby="discovery-title"><h2 id="discovery-title">${esc(t.discoveryHeading)}</h2><p class="discovery-intro">${esc(t.discoveryIntro)}</p><div class="place-grid">${cards}</div></section>
+
 </main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia">${esc(t.back)} ↗</a></footer>
 </div></body></html>`

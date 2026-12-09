@@ -35,14 +35,6 @@
         "distance_km": 17
       },
       {
-        "id": "cz-prague-castle",
-        "name": "Pražský hrad",
-        "route": "/places/czechia/prague/castle",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 18
-      },
-      {
         "id": "cz-kladno",
         "name": "Kladno",
         "route": "/places/czechia/kladno",
@@ -51,20 +43,28 @@
         "distance_km": 18
       },
       {
-        "id": "cz-prague-charles-bridge",
-        "name": "Karlův most",
-        "route": "/places/czechia/prague/charles-bridge",
+        "id": "cz-prague",
+        "name": "Praha",
+        "route": "/places/czechia/prague",
         "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 18
+        "type": "city",
+        "distance_km": 19
       },
       {
-        "id": "cz-prague-old-town",
-        "name": "Staroměstské náměstí",
-        "route": "/places/czechia/prague/old-town-square",
+        "id": "cz-brandys-nad-labem-stara-boleslav",
+        "name": "Brandýs nad Labem-Stará Boleslav",
+        "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
         "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 19
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-cernosice",
+        "name": "Černošice",
+        "route": "/places/czechia/cernosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "de": [
@@ -101,14 +101,6 @@
         "distance_km": 17
       },
       {
-        "id": "cz-prague-castle",
-        "name": "Prager Burg",
-        "route": "/places/czechia/prague/castle",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 18
-      },
-      {
         "id": "cz-kladno",
         "name": "Kladno",
         "route": "/places/czechia/kladno",
@@ -117,20 +109,28 @@
         "distance_km": 18
       },
       {
-        "id": "cz-prague-charles-bridge",
-        "name": "Karlsbrücke",
-        "route": "/places/czechia/prague/charles-bridge",
+        "id": "cz-prague",
+        "name": "Prag",
+        "route": "/places/czechia/prague",
         "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 18
+        "type": "city",
+        "distance_km": 19
       },
       {
-        "id": "cz-prague-old-town",
-        "name": "Altstädter Ring",
-        "route": "/places/czechia/prague/old-town-square",
+        "id": "cz-brandys-nad-labem-stara-boleslav",
+        "name": "Brandýs nad Labem-Stará Boleslav",
+        "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
         "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 19
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-cernosice",
+        "name": "Černošice",
+        "route": "/places/czechia/cernosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "en": [
@@ -167,14 +167,6 @@
         "distance_km": 17
       },
       {
-        "id": "cz-prague-castle",
-        "name": "Prague Castle",
-        "route": "/places/czechia/prague/castle",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 18
-      },
-      {
         "id": "cz-kladno",
         "name": "Kladno",
         "route": "/places/czechia/kladno",
@@ -183,20 +175,28 @@
         "distance_km": 18
       },
       {
-        "id": "cz-prague-charles-bridge",
-        "name": "Charles Bridge",
-        "route": "/places/czechia/prague/charles-bridge",
+        "id": "cz-prague",
+        "name": "Prague",
+        "route": "/places/czechia/prague",
         "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 18
+        "type": "city",
+        "distance_km": 19
       },
       {
-        "id": "cz-prague-old-town",
-        "name": "Old Town Square",
-        "route": "/places/czechia/prague/old-town-square",
+        "id": "cz-brandys-nad-labem-stara-boleslav",
+        "name": "Brandýs nad Labem-Stará Boleslav",
+        "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
         "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 19
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-cernosice",
+        "name": "Černošice",
+        "route": "/places/czechia/cernosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "es": [
@@ -233,14 +233,6 @@
         "distance_km": 17
       },
       {
-        "id": "cz-prague-castle",
-        "name": "Castillo de Praga",
-        "route": "/places/czechia/prague/castle",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 18
-      },
-      {
         "id": "cz-kladno",
         "name": "Kladno",
         "route": "/places/czechia/kladno",
@@ -249,20 +241,28 @@
         "distance_km": 18
       },
       {
-        "id": "cz-prague-charles-bridge",
-        "name": "Puente de Carlos",
-        "route": "/places/czechia/prague/charles-bridge",
+        "id": "cz-prague",
+        "name": "Praga",
+        "route": "/places/czechia/prague",
         "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 18
+        "type": "city",
+        "distance_km": 19
       },
       {
-        "id": "cz-prague-old-town",
-        "name": "Plaza de la Ciudad Vieja",
-        "route": "/places/czechia/prague/old-town-square",
+        "id": "cz-brandys-nad-labem-stara-boleslav",
+        "name": "Brandýs nad Labem-Stará Boleslav",
+        "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
         "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 19
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-cernosice",
+        "name": "Černošice",
+        "route": "/places/czechia/cernosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "fr": [
@@ -299,14 +299,6 @@
         "distance_km": 17
       },
       {
-        "id": "cz-prague-castle",
-        "name": "Château de Prague",
-        "route": "/places/czechia/prague/castle",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 18
-      },
-      {
         "id": "cz-kladno",
         "name": "Kladno",
         "route": "/places/czechia/kladno",
@@ -315,20 +307,28 @@
         "distance_km": 18
       },
       {
-        "id": "cz-prague-charles-bridge",
-        "name": "Pont Charles",
-        "route": "/places/czechia/prague/charles-bridge",
+        "id": "cz-prague",
+        "name": "Prague",
+        "route": "/places/czechia/prague",
         "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 18
+        "type": "city",
+        "distance_km": 19
       },
       {
-        "id": "cz-prague-old-town",
-        "name": "Place de la Vieille-Ville",
-        "route": "/places/czechia/prague/old-town-square",
+        "id": "cz-brandys-nad-labem-stara-boleslav",
+        "name": "Brandýs nad Labem-Stará Boleslav",
+        "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
         "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 19
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-cernosice",
+        "name": "Černošice",
+        "route": "/places/czechia/cernosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "it": [
@@ -365,14 +365,6 @@
         "distance_km": 17
       },
       {
-        "id": "cz-prague-castle",
-        "name": "Castello di Praga",
-        "route": "/places/czechia/prague/castle",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 18
-      },
-      {
         "id": "cz-kladno",
         "name": "Kladno",
         "route": "/places/czechia/kladno",
@@ -381,20 +373,28 @@
         "distance_km": 18
       },
       {
-        "id": "cz-prague-charles-bridge",
-        "name": "Ponte Carlo",
-        "route": "/places/czechia/prague/charles-bridge",
+        "id": "cz-prague",
+        "name": "Praga",
+        "route": "/places/czechia/prague",
         "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 18
+        "type": "city",
+        "distance_km": 19
       },
       {
-        "id": "cz-prague-old-town",
-        "name": "Piazza della Città Vecchia",
-        "route": "/places/czechia/prague/old-town-square",
+        "id": "cz-brandys-nad-labem-stara-boleslav",
+        "name": "Brandýs nad Labem-Stará Boleslav",
+        "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
         "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 19
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-cernosice",
+        "name": "Černošice",
+        "route": "/places/czechia/cernosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ],
     "nl": [
@@ -431,14 +431,6 @@
         "distance_km": 17
       },
       {
-        "id": "cz-prague-castle",
-        "name": "Praagse Burcht",
-        "route": "/places/czechia/prague/castle",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 18
-      },
-      {
         "id": "cz-kladno",
         "name": "Kladno",
         "route": "/places/czechia/kladno",
@@ -447,20 +439,28 @@
         "distance_km": 18
       },
       {
-        "id": "cz-prague-charles-bridge",
-        "name": "Karelsbrug",
-        "route": "/places/czechia/prague/charles-bridge",
+        "id": "cz-prague",
+        "name": "Praag",
+        "route": "/places/czechia/prague",
         "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 18
+        "type": "city",
+        "distance_km": 19
       },
       {
-        "id": "cz-prague-old-town",
-        "name": "Oudestadsplein",
-        "route": "/places/czechia/prague/old-town-square",
+        "id": "cz-brandys-nad-labem-stara-boleslav",
+        "name": "Brandýs nad Labem-Stará Boleslav",
+        "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
         "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 19
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-cernosice",
+        "name": "Černošice",
+        "route": "/places/czechia/cernosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
       }
     ]
   }

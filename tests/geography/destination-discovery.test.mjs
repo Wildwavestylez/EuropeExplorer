@@ -12,6 +12,7 @@ const romeRoute=await import("../../functions/[lang]/places/italy/rome.js");
 const colosseumRoute=await import("../../functions/[lang]/places/italy/rome/colosseum.js");
 const tivoliRoute=await import("../../functions/[lang]/places/italy/tivoli.js");
 const cerveteriRoute=await import("../../functions/[lang]/places/italy/cerveteri.js");
+const pragueRoute=await import("../../functions/[lang]/places/czechia/prague.js");
 const eligible=d=>d.record_status==="active"&&["source_implemented","published"].includes(d.publication_status);
 const global=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope!=="local_cluster");
 const local=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope==="local_cluster");
@@ -51,10 +52,45 @@ test("Rome SSR hub receives its localized local-cluster navigation from shared m
   assert.match(html,/id="destination-discovery"/,lang+" global discovery remains");
   assert.match(html,/id="destination-local-cluster"/,lang+" local cluster is injected");
   assert.ok(html.indexOf('id="destination-local-cluster"') < html.indexOf('id="destination-discovery"'),lang+" local navigation precedes global Nearest 8");
-  for(const member of local)assert.ok(html.includes('href="/'+lang+member.route+'"'),lang+" hub links to "+member.id);
+  for(const member of local.filter(member=>member.parent_id==="it-rome"))assert.ok(html.includes('href="/'+lang+member.route+'"'),lang+" hub links to "+member.id);
  }
 });
 
+
+test("Prague is a global city hub with five isolated local landmark guides",async()=>{
+ const city=registry.destinations.find(d=>d.id==="cz-prague");
+ const landmarks=registry.destinations.filter(d=>d.parent_id==="cz-prague"&&d.discovery_scope==="local_cluster"&&d.local_discovery_mode==="nearest_eight"&&d.local_discovery_group==="landmarks");
+ assert.ok(city,"Prague city destination exists");
+ assert.equal(city.type,"city");
+ assert.equal(city.discovery_scope,undefined,"city remains in the default global scope");
+ assert.equal(landmarks.length,5);
+ for(const lang of locales){
+  const source=await pragueRoute.onRequestGet({params:{lang}});
+  assert.equal(source.status,200,lang);
+  const sourceHtml=await source.text();
+  assert.doesNotMatch(sourceHtml,/id="destination-local-landmarks"/,"landmark index is supplied by shared middleware");
+  const response=await onRequest({request:new Request("https://europe-explorer.org/"+lang+city.route),next:async()=>new Response(sourceHtml,{headers:{"content-type":"text/html; charset=utf-8"}})});
+  const html=await response.text();
+  assert.match(html,/id="destination-local-landmarks"/,lang+" local landmark index");
+  assert.match(html,/id="destination-discovery"/,lang+" global city discovery remains");
+  assert.ok(html.indexOf('id="destination-local-landmarks"')<html.indexOf('id="destination-discovery"'),lang+" local landmark index precedes global Nearest 8");
+  for(const landmark of landmarks)assert.ok(html.includes('href="/'+lang+landmark.route+'"'),lang+" city hub links to "+landmark.id);
+  for(const landmark of landmarks){
+   const route=await import("../../"+landmark.source_file);
+   const memberSource=await route.onRequestGet({params:{lang}});
+   assert.equal(memberSource.status,200,landmark.id+" "+lang);
+   const memberResponse=await onRequest({request:new Request("https://europe-explorer.org/"+lang+landmark.route),next:async()=>new Response(await memberSource.text(),{headers:{"content-type":"text/html; charset=utf-8"}})});
+   const memberHtml=await memberResponse.text();
+   assert.match(memberHtml,/id="destination-local-landmarks"/,landmark.id+" "+lang+" local peers");
+   assert.ok(memberHtml.includes('href="/'+lang+city.route+'"'),landmark.id+" "+lang+" separate parent link");
+   assert.doesNotMatch(memberHtml,/id="destination-discovery"/,landmark.id+" "+lang+" is excluded from global discovery");
+   const localSection=memberHtml.match(/<section id="destination-local-landmarks"[\s\S]*?<\/section>/)?.[0]||"";
+   assert.ok(localSection,"local landmark section is extractable");
+   for(const peer of landmarks.filter(other=>other.id!==landmark.id))assert.ok(localSection.includes('href="/'+lang+peer.route+'"'),landmark.id+" links to "+peer.id);
+   assert.ok(!localSection.includes('href="/'+lang+landmark.route+'"'),landmark.id+" does not link to itself");
+  }
+ }
+});
 
 test("Rome city landing page has a credited Colosseum hero and localized editorial stories", async () => {
   for (const lang of locales) {

@@ -293,6 +293,11 @@
           }
         ]
       }
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Legacy registry counter retained for compatibility; registry_version remains the authoritative geography generation version."
     }
   }
 }

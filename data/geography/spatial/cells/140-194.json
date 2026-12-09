@@ -411,103 +411,11 @@
       "publication_status": "source_implemented"
     },
     {
-      "id": "cz-prague-castle",
-      "name": "Pražský hrad",
-      "route": "/places/czechia/prague/castle",
+      "id": "cz-prague",
+      "name": "Praha",
+      "route": "/places/czechia/prague",
       "country_code": "CZ",
-      "type": "landmark",
-      "coordinates": {
-        "lat": 50.0909,
-        "lon": 14.4005
-      },
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pražský hrad",
-        "de": "Prager Burg",
-        "en": "Prague Castle",
-        "es": "Castillo de Praga",
-        "fr": "Château de Prague",
-        "it": "Castello di Praga",
-        "nl": "Praagse Burcht"
-      },
-      "record_status": "active",
-      "publication_status": "source_implemented"
-    },
-    {
-      "id": "cz-prague-charles-bridge",
-      "name": "Karlův most",
-      "route": "/places/czechia/prague/charles-bridge",
-      "country_code": "CZ",
-      "type": "landmark",
-      "coordinates": {
-        "lat": 50.0865,
-        "lon": 14.4114
-      },
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Karlův most",
-        "de": "Karlsbrücke",
-        "en": "Charles Bridge",
-        "es": "Puente de Carlos",
-        "fr": "Pont Charles",
-        "it": "Ponte Carlo",
-        "nl": "Karelsbrug"
-      },
-      "record_status": "active",
-      "publication_status": "source_implemented"
-    },
-    {
-      "id": "cz-prague-national-theatre",
-      "name": "Národní divadlo",
-      "route": "/places/czechia/prague/national-theatre",
-      "country_code": "CZ",
-      "type": "landmark",
-      "coordinates": {
-        "lat": 50.081,
-        "lon": 14.4136
-      },
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "de": "Nationaltheater Prag",
-        "en": "National Theatre",
-        "es": "Teatro Nacional",
-        "fr": "Théâtre national",
-        "it": "Teatro Nazionale",
-        "nl": "Nationaal Theater"
-      },
-      "record_status": "active",
-      "publication_status": "source_implemented"
-    },
-    {
-      "id": "cz-prague-old-town",
-      "name": "Staroměstské náměstí",
-      "route": "/places/czechia/prague/old-town-square",
-      "country_code": "CZ",
-      "type": "landmark",
+      "type": "city",
       "coordinates": {
         "lat": 50.087,
         "lon": 14.4206
@@ -522,44 +430,13 @@
         "nl"
       ],
       "localized_names": {
-        "cs": "Staroměstské náměstí",
-        "de": "Altstädter Ring",
-        "en": "Old Town Square",
-        "es": "Plaza de la Ciudad Vieja",
-        "fr": "Place de la Vieille-Ville",
-        "it": "Piazza della Città Vecchia",
-        "nl": "Oudestadsplein"
-      },
-      "record_status": "active",
-      "publication_status": "source_implemented"
-    },
-    {
-      "id": "cz-prague-wenceslas-square",
-      "name": "Václavské náměstí",
-      "route": "/places/czechia/prague/wenceslas-square",
-      "country_code": "CZ",
-      "type": "landmark",
-      "coordinates": {
-        "lat": 50.0798,
-        "lon": 14.4297
-      },
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Václavské náměstí",
-        "de": "Wenzelsplatz",
-        "en": "Wenceslas Square",
-        "es": "Plaza de Wenceslao",
-        "fr": "Place Venceslas",
-        "it": "Piazza San Venceslao",
-        "nl": "Wenceslausplein"
+        "cs": "Praha",
+        "de": "Prag",
+        "en": "Prague",
+        "es": "Praga",
+        "fr": "Prague",
+        "it": "Praga",
+        "nl": "Praag"
       },
       "record_status": "active",
       "publication_status": "source_implemented"
