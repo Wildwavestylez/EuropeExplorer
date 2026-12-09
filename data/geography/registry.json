@@ -4721,7 +4721,7 @@
         "Praag",
         "Hlavní město Praha"
       ],
-      "editorial_notes": "Hlavní město České republiky na obou březích Vltavy. Historické centrum zahrnuje Staré Město, Malou Stranu, Hradčany a Nové Město; městský příběh spojuje přemyslovské hradiště, středověké královské sídlo, založení Nového Města Karlem IV. roku 1348 a kulturní rozvoj moderní metropole. Samostatné lokální průvodce pokrývají pět významných pražských památek. Reprezentativní bod leží u Staroměstského náměstí.",
+      "editorial_notes": "Hlavní město České republiky na obou březích Vltavy. Historické centrum zahrnuje Staré Město, Malou Stranu, Hradčany a Nové Město; městský příběh spojuje přemyslovské hradiště, středověké královské sídlo, založení Nového Města Karlem IV. roku 1348 a kulturní rozvoj moderní metropole. Samostatné lokální průvodce pokrývají osm významných pražských památek.",
       "created_from": "regional_hub_to_city_destination"
     },
     {
@@ -9779,7 +9779,54 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "cz-prague-vysehrad",
+      "name": "Vyšehrad",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/vysehrad",
+      "source_file": "functions/[lang]/places/czechia/prague/vysehrad.js",
+      "coordinates": {
+        "lat": 50.0647,
+        "lon": 14.4172
+      },
+      "parent_id": "cz-prague",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vyšehrad",
+        "de": "Vyšehrad",
+        "en": "Vyšehrad",
+        "es": "Vyšehrad",
+        "fr": "Vyšehrad",
+        "it": "Vyšehrad",
+        "nl": "Vyšehrad"
+      },
+      "aliases": [
+        "Vyšehrad Castle",
+        "Vysehrad",
+        "Vyšehrad Fortress",
+        "Wyszehrad"
+      ],
+      "editorial_notes": "Samostatná stránka věnovaná Vyšehradu jako historickému hradišti, královskému sídlu a barokní pevnosti. Propojuje doložené dějiny s českými pověstmi o Libuši a Horymírovi se Šemíkem; výslovně odlišuje tradici od historických pramenů. Zahrnuje baziliku sv. Petra a Pavla, rotundu sv. Martina, Slavín, hradby a vyhlídky.",
+      "created_from": "new_destination_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
-  "version": 248
+  "version": 249
 }
