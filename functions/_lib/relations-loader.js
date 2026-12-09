@@ -95,6 +95,7 @@ const loaders = {
   "cz-most": () => import("../../data/geography/relations/cz-most.json", { assert: { type: "json" } }),
   "cz-nachod": () => import("../../data/geography/relations/cz-nachod.json", { assert: { type: "json" } }),
   "cz-nepomuk": () => import("../../data/geography/relations/cz-nepomuk.json", { assert: { type: "json" } }),
+  "cz-neratovice": () => import("../../data/geography/relations/cz-neratovice.json", { assert: { type: "json" } }),
   "cz-nove-mesto-na-morave": () => import("../../data/geography/relations/cz-nove-mesto-na-morave.json", { assert: { type: "json" } }),
   "cz-novy-jicin": () => import("../../data/geography/relations/cz-novy-jicin.json", { assert: { type: "json" } }),
   "cz-nymburk": () => import("../../data/geography/relations/cz-nymburk.json", { assert: { type: "json" } }),

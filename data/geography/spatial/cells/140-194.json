@@ -256,6 +256,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-neratovice",
+      "name": "Neratovice",
+      "route": "/places/czechia/neratovice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.25944,
+        "lon": 14.51778
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neratovice",
+        "de": "Neratowitz",
+        "en": "Neratovice",
+        "es": "Neratovice",
+        "fr": "Neratovice",
+        "it": "Neratovice",
+        "nl": "Neratovice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-prague-castle",
       "name": "Pražský hrad",
       "route": "/places/czechia/prague/castle",
