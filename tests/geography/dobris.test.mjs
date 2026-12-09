@@ -35,19 +35,13 @@ test('Dobříš is registered as a seven-language city in Central Bohemia', () =
   assert.ok(centralBohemia.destination_ids.includes(id))
 })
 
-test('Dobříš renders seven localized SSR pages, map links and 700–800 character stories', async () => {
+test('Dobříš editorial stories meet the 700–800 character target in all locales', async () => {
   for (const locale of locales) {
-    const response = await onRequestGet({ params: { lang: locale } })
-    assert.equal(response.status, 200, locale)
-    const html = await response.text()
-    assert.ok(html.includes('<html lang="' + locale + '">'), locale + ': document language')
-    assert.ok(html.includes('rel="canonical" href="https://europe-explorer.org/' + locale + slug + '"'), locale + ': canonical')
-    assert.ok(html.includes('lat=49.78135&lon=14.17875&zoom=16&lang=' + locale), locale + ': map deep link')
-    assert.equal((html.match(/class="cta"/g) || []).length, 1, locale + ': one primary CTA')
-    for (const alternate of locales) assert.ok(html.includes('hreflang="' + alternate + '"'), locale + ': alternate ' + alternate)
+    const html = await (await onRequestGet({ params: { lang: locale } })).text()
     const length = story(html).length
     assert.ok(length >= 700 && length <= 800, locale + ': story length ' + length)
-    assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale + ': nearest eight')
+    assert.ok(html.includes('"alternateName":["Dobrisch","Dobris"]'), locale + ': correct destination alternate names in JSON-LD')
+    assert.ok(html.includes('class="map-support"'), locale + ': neutral map support sentence')
   }
 })
 

@@ -24,7 +24,7 @@ const LANGS = {
     "description": "Objevte Dobříš: rokokový zámek Colloredo-Mannsfeld, francouzský a anglický park, hrad Vargač i židovské dědictví.",
     "kicker": "Rokoková elegance na prahu Brd",
     "lead": "Dobříš spojuje výpravný rokokový zámek s francouzskou zahradou, pozůstatky středověkého hradu Vargač i příběhy města na staré obchodní cestě. Za historickými fasádami začíná krajina Brd.",
-    "support": "Prozkoumejte zámek, parky, kostely, židovský hřbitov i historické centrum Dobříše na mapě Europe Exploreru.",
+    "support": "Dobříš a její okolí si můžete prohlédnout na interaktivní mapě Europe Exploreru.",
     "cta": "Prozkoumat Dobříš na mapě",
     "storyTitle": "Od královského dvorce k rokokovému sídlu",
     "story": "Dobříš je písemně doložena roku 1252 a o rok později se připomíná jako královský dvorec. Poloha na staré cestě z Prahy k Příbrami a uprostřed lesů přála panovnickému lovu. Středověký hrad Vargač chránil zdejší panství; po požáru roku 1720 byl přestavěn na sýpku a jeho palác dodnes stojí nad Huťským rybníkem. Zámek získali Mansfeldové roku 1630. Po dalším požáru jej Jindřich Pavel Mansfeld v letech 1745–1765 přestavěl do dnešní rokokové podoby. Francouzská zahrada s oranžerií navazuje na anglický park. Naproti zámku stojí kostel Nejsvětější Trojice z let 1791–1797; kostel Povýšení sv. Kříže připomíná starší dějiny města. Dobříš uchovává také židovský hřbitov založený před polovinou 17. století.",
@@ -39,7 +39,7 @@ const LANGS = {
     "description": "Entdecken Sie Dobříš mit dem Rokokoschloss Colloredo-Mannsfeld, den Schlossparks, der Burg Vargač und jüdischem Erbe.",
     "kicker": "Rokoko-Eleganz am Rand des Brdy-Gebirges",
     "lead": "Dobříš verbindet ein prachtvolles Rokokoschloss und einen französischen Garten mit den Spuren der mittelalterlichen Burg Vargač und einer alten Handelsroute. Hinter den historischen Fassaden beginnt die Landschaft des Brdy-Gebirges.",
-    "support": "Entdecken Sie Schloss, Parks, Kirchen, den jüdischen Friedhof und die historische Stadtmitte von Dobříš auf der Europe-Explorer-Karte.",
+    "support": "Die Lage von Dobříš und ihre Umgebung können Sie auf der interaktiven Karte von Europe Explorer erkunden.",
     "cta": "Dobříš auf der Karte entdecken",
     "storyTitle": "Vom königlichen Hof zum Rokokositz",
     "story": "Dobříš ist erstmals 1252 schriftlich belegt; ein Jahr später wird der Ort als königlicher Hof erwähnt. Die Lage an der alten Straße von Prag nach Příbram und inmitten ausgedehnter Wälder machte ihn für die königliche Jagd attraktiv. Nach einem Brand 1720 wurde ihr Palast zum Speicher umgebaut und steht bis heute über dem Huťský-Teich. Die Familie Mansfeld erwarb das Schloss 1630. Nach einem weiteren Brand ließ Heinrich Paul von Mansfeld es 1745–1765 in seine heutige Rokokoform umbauen. Der französische Garten mit Orangerie geht in einen englischen Landschaftspark über. Gegenüber steht die Dreifaltigkeitskirche von 1791–1797; die Kreuzerhöhungskirche erinnert an ältere Ortsgeschichte. Zum Erbe gehört auch der jüdische Friedhof, der vor der Mitte des 17. Jahrhunderts angelegt wurde.",
@@ -54,7 +54,7 @@ const LANGS = {
     "description": "Discover Dobříš, its Colloredo-Mannsfeld Rococo chateau, formal gardens, the medieval Vargač castle and Jewish heritage.",
     "kicker": "Rococo elegance on the edge of the Brdy Hills",
     "lead": "Dobříš brings together an ornate Rococo chateau and French garden, the remains of medieval Vargač Castle and the story of a town on an old trade route. Beyond its historic façades lie the wooded Brdy Hills.",
-    "support": "Explore the chateau, gardens, churches, Jewish cemetery and historic centre of Dobříš on the Europe Explorer map.",
+    "support": "Use the Europe Explorer map to view Dobříš and its surrounding area.",
     "cta": "Explore Dobříš on the map",
     "storyTitle": "From royal estate to a Rococo residence",
     "story": "Dobříš is first recorded in 1252 and is mentioned a year later as a royal manor. Its position on an old route from Prague towards Příbram, amid extensive forests, made it a base for royal hunting. The medieval castle of Vargač guarded the estate; after a fire in 1720, its palace became a granary and still stands above Huťský Pond. The Mansfeld family acquired the chateau in 1630. Following another fire, Heinrich Paul of Mansfeld rebuilt it between 1745 and 1765 in the Rococo form seen today. The French garden and orangery open onto an English landscape park. Opposite stands the Church of the Holy Trinity, built in 1791–1797; the Church of the Exaltation of the Holy Cross recalls an older settlement. Dobříš also preserves a Jewish cemetery founded before the mid-seventeenth century.",
@@ -69,7 +69,7 @@ const LANGS = {
     "description": "Descubre Dobříš, su palacio rococó de los Colloredo-Mannsfeld, sus jardines, el castillo medieval de Vargač y su legado judío.",
     "kicker": "Elegancia rococó a las puertas de las colinas de Brdy",
     "lead": "Dobříš reúne un palacio rococó con jardín francés, los vestigios del castillo medieval de Vargač y la memoria de una antigua ruta comercial. Más allá de sus fachadas históricas comienza el paisaje boscoso de Brdy.",
-    "support": "Explora el palacio, los jardines, las iglesias, el cementerio judío y el centro histórico de Dobříš en el mapa de Europe Explorer.",
+    "support": "Consulta la ubicación de Dobříš y sus alrededores en el mapa interactivo de Europe Explorer.",
     "cta": "Explorar Dobříš en el mapa",
     "storyTitle": "De residencia real a palacio rococó",
     "story": "Dobříš aparece documentada por primera vez en 1252 y al año siguiente figura como residencia real. Su posición en la antigua ruta de Praga hacia Příbram, rodeada de bosques, favoreció la caza de los monarcas. El castillo medieval de Vargač protegía el señorío; tras un incendio en 1720, su palacio fue transformado en granero y aún se alza sobre el estanque Huťský. La familia Mansfeld adquirió el palacio en 1630. Después de otro incendio, Heinrich Paul de Mansfeld lo reconstruyó entre 1745 y 1765 con su actual aspecto rococó. El jardín francés y la orangerie enlazan con un amplio parque inglés. Frente al palacio se encuentra la iglesia de la Santísima Trinidad, construida entre 1791 y 1797. Dobříš conserva también un cementerio judío fundado antes de mediados del siglo XVII.",
@@ -84,7 +84,7 @@ const LANGS = {
     "description": "Découvrez Dobříš, son château rococo des Colloredo-Mannsfeld, ses jardins, le château médiéval de Vargač et son patrimoine juif.",
     "kicker": "L’élégance rococo aux portes des collines de Brdy",
     "lead": "Dobříš associe un château rococo et un jardin à la française aux vestiges du château médiéval de Vargač et à l’histoire d’une ancienne route commerciale. Au-delà des façades historiques s’étendent les forêts de Brdy.",
-    "support": "Explorez le château, les jardins, les églises, le cimetière juif et le centre historique de Dobříš sur la carte Europe Explorer.",
+    "support": "La carte interactive d’Europe Explorer permet de situer Dobříš et d’explorer ses environs.",
     "cta": "Explorer Dobříš sur la carte",
     "storyTitle": "Du domaine royal à la résidence rococo",
     "story": "Dobříš est mentionnée pour la première fois en 1252 et apparaît l’année suivante comme domaine royal. Sa position sur l’ancienne route de Prague vers Příbram, au milieu de vastes forêts, favorisait les chasses des souverains. Le château médiéval de Vargač protégeait le domaine ; après l’incendie de 1720, son palais fut transformé en grenier et domine encore l’étang Huťský. La famille Mansfeld acquit le château en 1630. Après un nouvel incendie, Heinrich Paul de Mansfeld le fit reconstruire entre 1745 et 1765 dans le style rococo actuel. Le jardin à la française et l’orangerie s’ouvrent sur un vaste parc à l’anglaise. En face se trouve l’église de la Sainte-Trinité, bâtie de 1791 à 1797. Dobříš conserve aussi un cimetière juif fondé avant le milieu du XVIIe siècle.",
@@ -99,7 +99,7 @@ const LANGS = {
     "description": "Scopri Dobříš, il castello rococò dei Colloredo-Mannsfeld, i giardini, il castello medievale di Vargač e il patrimonio ebraico.",
     "kicker": "Eleganza rococò alle porte dei monti Brdy",
     "lead": "Dobříš unisce un castello rococò con giardino alla francese, le tracce del castello medievale di Vargač e la storia di un’antica via commerciale. Oltre le facciate storiche si apre il paesaggio boscoso dei Brdy.",
-    "support": "Esplora il castello, i giardini, le chiese, il cimitero ebraico e il centro storico di Dobříš sulla mappa di Europe Explorer.",
+    "support": "La mappa interattiva di Europe Explorer permette di esplorare Dobříš e i suoi dintorni.",
     "cta": "Esplora Dobříš sulla mappa",
     "storyTitle": "Da residenza reale a dimora rococò",
     "story": "Dobříš è attestata per la prima volta nel 1252 e l’anno seguente è citata come residenza reale. La posizione lungo un’antica strada da Praga verso Příbram, tra vaste foreste, favoriva la caccia dei sovrani. Il castello medievale di Vargač proteggeva il territorio; dopo l’incendio del 1720, il palazzo fu trasformato in granaio e domina ancora lo stagno Huťský. La famiglia Mansfeld acquistò il castello nel 1630. Dopo un altro incendio, Heinrich Paul von Mansfeld lo ricostruì tra il 1745 e il 1765 nell’attuale stile rococò. Il giardino alla francese e l’orangerie si aprono su un parco all’inglese. Di fronte sorge la chiesa della Santissima Trinità, costruita tra il 1791 e il 1797. Dobříš conserva anche un cimitero ebraico fondato prima della metà del XVII secolo.",
@@ -114,7 +114,7 @@ const LANGS = {
     "description": "Ontdek Dobříš, het rococokasteel van Colloredo-Mannsfeld, de kasteeltuinen, het middeleeuwse Vargač en Joods erfgoed.",
     "kicker": "Rococo-elegantie aan de rand van het Brdygebergte",
     "lead": "Dobříš verbindt een rijk versierd rococokasteel en een Franse tuin met de resten van het middeleeuwse kasteel Vargač en de geschiedenis van een oude handelsroute. Achter de historische gevels begint het bosrijke Brdylandschap.",
-    "support": "Ontdek het kasteel, de parken, kerken, Joodse begraafplaats en het historische centrum van Dobříš op de Europe Explorer-kaart.",
+    "support": "Bekijk Dobříš en de omgeving op de interactieve kaart van Europe Explorer.",
     "cta": "Ontdek Dobříš op de kaart",
     "storyTitle": "Van koninklijk domein tot rococoresidentie",
     "story": "Dobříš wordt voor het eerst schriftelijk vermeld in 1252 en geldt een jaar later als koninklijk domein. De ligging aan een oude route van Praag richting Příbram, midden in uitgestrekte bossen, maakte het gebied geschikt voor koninklijke jacht. Het middeleeuwse kasteel Vargač bewaakte het domein. Na een brand in 1720 werd het paleis tot graanschuur verbouwd; het staat nog altijd boven de Huťský-vijver. De familie Mansfeld verwierf het kasteel in 1630. Na een nieuwe brand liet Heinrich Paul von Mansfeld het tussen 1745 en 1765 herbouwen in de huidige rococostijl. De Franse tuin met oranjerie loopt over in een Engels landschapspark. Tegenover staat de Drievuldigheidskerk uit 1791–1797. Dobříš bewaart ook een Joodse begraafplaats die vóór het midden van de zeventiende eeuw werd gesticht.",
@@ -143,7 +143,7 @@ export async function onRequestGet({ params }) {
     { '@type': 'ListItem', position: 3, name: NAME, item: canonical }
   ]
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'City', name: NAME, alternateName: ['Bresnitz', 'Breznice'], description: t.description, url: canonical, image: PHOTO.src, geo: { '@type': 'GeoCoordinates', latitude: DESTINATION.lat, longitude: DESTINATION.lon } },
+    { '@context': 'https://schema.org', '@type': 'City', name: NAME, alternateName: ['Dobrisch', 'Dobris'], description: t.description, url: canonical, image: PHOTO.src, geo: { '@type': 'GeoCoordinates', latitude: DESTINATION.lat, longitude: DESTINATION.lon } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: breadcrumbItems }
   ]
   const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\n')
