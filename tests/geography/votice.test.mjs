@@ -82,6 +82,15 @@ test('Votice photo is present in the generated destination photo index', () => {
   })
 })
 
+
+test('Votice publication state is backed by the production deployment', () => {
+  const destination = registry.destinations.find(item => item.id === 'cz-votice')
+  assert.equal(destination.publication_status, 'published')
+  assert.equal(destination.deployment_verified, true)
+  assert.equal(destination.indexing_status, 'unknown')
+  assert.equal(registry.registry_version, 221)
+})
+
 test('unsupported locales return 404', async () => {
   const response = await onRequestGet({ params: { lang: 'pl' } })
   assert.equal(response.status, 404)
