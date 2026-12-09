@@ -153,7 +153,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true } = 
     }
 
     if (file === 'data/geography/registry.json') {
-      // Only changes to global destinations require the global spatial network.
+      // Only changes to global destinations require the global spatial network; local-only changes stay isolated.
       // A local landmark addition affects the isolated local graph, not city nearest-eight.
       runSpatial = runSpatial || globalRegistryChanged
       runSpatialTests = false
