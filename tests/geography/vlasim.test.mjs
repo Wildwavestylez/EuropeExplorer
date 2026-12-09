@@ -44,7 +44,7 @@ test('Vlašim renders complete localized SSR pages and 700–800 character stori
     assert.ok(html.includes('class="map-support"'), locale + ': map support')
     assert.ok(html.includes('class="cta"'), locale + ': primary map CTA')
     assert.ok(html.includes('og:image:width" content="1280"'), locale + ': Open Graph image width')
-    assert.ok(html.includes('og:image:height" content="699"'), locale + ': Open Graph image height')
+    assert.ok(html.includes('og:image:height" content="837"'), locale + ': Open Graph image height')
     const length = story(html).length
     assert.ok(length >= 700 && length <= 800, locale + ': story length ' + length)
   }
@@ -52,10 +52,10 @@ test('Vlašim renders complete localized SSR pages and 700–800 character stori
 
 test('Vlašim hero photo has verified attribution and all seven URLs are in sitemap', async () => {
   const html = await (await onRequestGet({ params: { lang: 'cs' } })).text()
-  assert.ok(source.includes("author: 'VitVit'"))
+  assert.ok(source.includes("author: 'Sokoljan'"))
   assert.ok(source.includes("license: 'CC BY-SA 4.0'"))
-  assert.ok(html.includes('Vla%C5%A1im_z%C3%A1mek_celek_2_panorama.jpg'))
-  assert.ok(html.includes('width="1280" height="699"'))
+  assert.ok(html.includes('Vlasim_Zizkovo_od_SV_DSCN2283.JPG'))
+  assert.ok(html.includes('width="1280" height="837"'))
   for (const locale of locales) {
     assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + slug), locale + ': sitemap entry')
   }
