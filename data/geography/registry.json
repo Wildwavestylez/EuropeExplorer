@@ -1,5 +1,5 @@
 {
-  "registry_version": 235,
+  "registry_version": 236,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -2986,6 +2986,50 @@
         "Kralowitz"
       ],
       "editorial_notes": "Historické město na severním Plzeňsku poprvé doložené roku 1183. Roku 1547 získalo městská privilegia zásluhou Floriána Gryspeka; ten nechal v letech 1575–1581 přestavět kostel sv. Petra a Pavla. Renesanční chrám se sgrafity uchovává rodinnou hrobku a epitaf Floriána Gryspeka z roku 1593. Město historicky souviselo s cisterciáckým klášterem v Plasích."
+    },
+    {
+      "id": "cz-kralupy-nad-vltavou",
+      "name": "Kralupy nad Vltavou",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kralupy-nad-vltavou",
+      "source_file": "functions/[lang]/places/czechia/kralupy-nad-vltavou.js",
+      "coordinates": {
+        "lat": 50.239722,
+        "lon": 14.310944
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kralupy nad Vltavou",
+        "de": "Kralup an der Moldau",
+        "en": "Kralupy nad Vltavou",
+        "es": "Kralupy nad Vltavou",
+        "fr": "Kralupy nad Vltavou",
+        "it": "Kralupy nad Vltavou",
+        "nl": "Kralupy nad Vltavou"
+      },
+      "aliases": [
+        "Kralupy",
+        "Kralup an der Moldau",
+        "Kralupy nad Vltavou"
+      ],
+      "editorial_notes": "Město na Vltavě, jehož moderní rozvoj odstartovala železnice roku 1851; městysem od roku 1881 a městem od roku 1902. Po první světové válce spojil oba břehy Vltavy most T. G. Masaryka. Dne 22. března 1945 město těžce poškodil spojenecký nálet. Významnými místy jsou novogotický kostel Nanebevzetí Panny Marie a sv. Václava (1894–1895, věž 63 m), lesopark Hostibejk a Dvořákova stezka směrem k Nelahozevsi. Reprezentativní bod: Palackého náměstí, GPS 50.239722, 14.310944. Hero fotografie: most T. G. Masaryka přes Vltavu, autor ŠJů, CC BY-SA 3.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     },
     {
       "id": "cz-kraslice",
