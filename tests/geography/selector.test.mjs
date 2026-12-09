@@ -347,3 +347,15 @@ test('a city contract entry with a country-relative file path is selected for th
   assert.ok(plan.tests.includes('cernosice.test.mjs'))
   assert.equal(plan.runFullGeography, false)
 })
+
+test('Černošice route selects its focused test and country-relative shared contract', () => {
+  const plan = selectTestPlan([
+    'functions/[lang]/places/czechia/cernosice.js',
+    'tests/geography/cernosice.test.mjs'
+  ])
+  assert.deepEqual(plan.contractSlugs, ['/places/czechia/cernosice'])
+  assert.ok(plan.tests.includes('cernosice.test.mjs'))
+  assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runBuild, true)
+})
