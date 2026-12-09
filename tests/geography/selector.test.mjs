@@ -336,3 +336,14 @@ test('a sitemap-only update does not trigger a full geography audit', () => {
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
 })
+
+test('a city contract entry with a country-relative file path is selected for that route only', () => {
+  const plan = selectTestPlan([
+    'functions/[lang]/places/czechia/cernosice.js',
+    'tests/geography/cernosice.test.mjs'
+  ])
+  assert.deepEqual(plan.contractSlugs, ['/places/czechia/cernosice'])
+  assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
+  assert.ok(plan.tests.includes('cernosice.test.mjs'))
+  assert.equal(plan.runFullGeography, false)
+})

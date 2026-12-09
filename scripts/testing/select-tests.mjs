@@ -277,7 +277,7 @@ export function selectTestPlan(changedFiles) {
       ]
       candidates.forEach(add)
       const pageSlug = '/places/' + country + '/' + routeSlug
-      const hasSharedContract = country === 'czechia' && CONTRACT_PAGE_FILES.has(routeSlug + '.js')
+      const hasSharedContract = country === 'czechia' && (CONTRACT_PAGE_FILES.has(country + '/' + routeSlug + '.js') || CONTRACT_PAGE_FILES.has(routeSlug + '.js'))
       if (hasSharedContract) {
         contractSlugs.add(pageSlug)
         add('destination-page-contract.test.mjs')
