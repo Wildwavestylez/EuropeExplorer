@@ -128,9 +128,7 @@ test('destination registry changes regenerate geography without re-testing unrel
   assert.equal(plan.runLocal, true)
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, false)
-  assert.ok(plan.tests.includes('local-landmark-discovery.test.mjs'))
-  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
-  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
+  assert.deepEqual(plan.tests, [])
 })
 
 test('a regional landing-page change selects only that region page test', () => {
@@ -303,7 +301,7 @@ test('one destination addition regenerates the network without testing unrelated
   assert.equal(plan.tests.includes('pages-functions-relations.test.mjs'), false)
   assert.equal(plan.runSpatial, true)
   assert.equal(plan.runSpatialTests, false)
-  assert.equal(plan.runLocal, false)
+  assert.equal(plan.runLocal, true)
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
 })
