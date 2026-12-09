@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-krivoklat",
+      "name": "Hrad Křivoklát",
+      "route": "/places/czechia/krivoklat",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.0375869,
+        "lon": 13.8726981
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Křivoklát",
+        "de": "Burg Křivoklát",
+        "en": "Křivoklát Castle",
+        "es": "Castillo de Křivoklát",
+        "fr": "Château de Křivoklát",
+        "it": "Castello di Křivoklát",
+        "nl": "Burcht Křivoklát"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-louny",
       "name": "Louny",
       "route": "/places/czechia/louny",
