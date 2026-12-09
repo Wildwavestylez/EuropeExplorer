@@ -14,7 +14,7 @@ test("Central Bohemia is registered as a separate active administrative region",
   assert.equal(region.type, "administrative");
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
-  assert.deepEqual(region.destination_ids, ["cz-brandys-nad-labem-stara-boleslav", "cz-breznice", "cz-caslav", "cz-cernosice", "cz-cesky-brod", "cz-dobris", "cz-horovice", "cz-kladno", "cz-kolin", "cz-kralupy-nad-vltavou", "cz-kutna-hora", "cz-melnik", "cz-mlada-boleslav", "cz-neratovice", "cz-nymburk", "cz-podebrady", "cz-rakovnik", "cz-ricany", "cz-sedlcany", "cz-slany", "cz-vlasim", "cz-votice"]);
+  assert.deepEqual(region.destination_ids, ["cz-brandys-nad-labem-stara-boleslav", "cz-breznice", "cz-caslav", "cz-cernosice", "cz-cesky-brod", "cz-dobris", "cz-horovice", "cz-kladno", "cz-kolin", "cz-kralupy-nad-vltavou", "cz-kutna-hora", "cz-lysa-nad-labem", "cz-melnik", "cz-mlada-boleslav", "cz-neratovice", "cz-nymburk", "cz-podebrady", "cz-rakovnik", "cz-ricany", "cz-sedlcany", "cz-slany", "cz-vlasim", "cz-votice"]);
   assert.ok(!region.destination_ids.some(id => id.startsWith("cz-prague-")));
 });
 
@@ -217,5 +217,19 @@ test("all seven localized Brandýs nad Labem-Stará Boleslav routes are present 
   const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
   for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
     assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/czechia/brandys-nad-labem-stara-boleslav"));
+  }
+});
+
+
+test("Lysá nad Labem is linked from Central Bohemia in all seven localized variants", () => {
+  const route = "/places/czechia/lysa-nad-labem";
+  assert.ok(page.includes(route));
+  assert.ok(destinations.destinations.some(item => item.id === "cz-lysa-nad-labem" && item.route === route));
+  assert.equal(page.split(route).length - 1, 7);
+});
+test("all seven localized Lysá nad Labem routes are present in the sitemap", () => {
+  const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
+  for (const locale of ["cs", "de", "en", "es", "fr", "it", "nl"]) {
+    assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/czechia/lysa-nad-labem"));
   }
 });

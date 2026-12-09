@@ -799,47 +799,6 @@
       "created_from": "new_city_landing_page"
     },
     {
-      "id": "cz-breclav",
-      "name": "Břeclav",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/breclav",
-      "source_file": "functions/[lang]/places/czechia/breclav.js",
-      "coordinates": {
-        "lat": 48.75895,
-        "lon": 16.880646
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Břeclav",
-        "de": "Lundenburg",
-        "en": "Břeclav",
-        "es": "Břeclav",
-        "fr": "Břeclav",
-        "it": "Břeclav",
-        "nl": "Břeclav"
-      },
-      "aliases": [
-        "Lundenburg"
-      ],
-      "editorial_notes": "Městská landing page pro Břeclav, zaměřená na historický zámek (romantická podoba umělé zříceniny), železniční uzel od roku 1839, synagogu, Lichtenštejnský dům a slovanské Pohansko. Lednicko-valtický areál je širší okolní kulturní krajina, nikoli náhrada vlastního městského obsahu.",
-      "created_from": "new_city_landing_page"
-    },
-    {
       "id": "cz-brandys-nad-labem-stara-boleslav",
       "name": "Brandýs nad Labem-Stará Boleslav",
       "country_code": "CZ",
@@ -883,6 +842,47 @@
       "editorial_notes": "Souměstí dvou původně samostatných měst na obou březích Labe, sloučených roku 1960. Stará Boleslav vznikla kolem přemyslovského hradiště z přelomu 9. a 10. století; podle tradice zde byl roku 935 zavražděn kníže Václav. Bazilika sv. Václava byla založena po roce 1039 a roku 1052 zde vznikla nejstarší česká kolegiátní kapitula. Brandýs se rozvíjel u obchodní cesty a labského přechodu; gotický hrad byl v 16. století přestavěn na renesanční zámek, který si oblíbili Habsburkové a Rudolf II. Roku 1813 se zde sešli rakouský císař, pruský král a ruský car při přípravách proti Napoleonovi. Reprezentativní bod města: 50.18709, 14.66326. Hero fotografie: historické centrum Staré Boleslavi, autor Palu, CC BY-SA 4.0.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "cz-breclav",
+      "name": "Břeclav",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/breclav",
+      "source_file": "functions/[lang]/places/czechia/breclav.js",
+      "coordinates": {
+        "lat": 48.75895,
+        "lon": 16.880646
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Břeclav",
+        "de": "Lundenburg",
+        "en": "Břeclav",
+        "es": "Břeclav",
+        "fr": "Břeclav",
+        "it": "Břeclav",
+        "nl": "Břeclav"
+      },
+      "aliases": [
+        "Lundenburg"
+      ],
+      "editorial_notes": "Městská landing page pro Břeclav, zaměřená na historický zámek (romantická podoba umělé zříceniny), železniční uzel od roku 1839, synagogu, Lichtenštejnský dům a slovanské Pohansko. Lednicko-valtický areál je širší okolní kulturní krajina, nikoli náhrada vlastního městského obsahu.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-breznice",
@@ -3621,6 +3621,50 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-lysa-nad-labem",
+      "name": "Lysá nad Labem",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/lysa-nad-labem",
+      "source_file": "functions/[lang]/places/czechia/lysa-nad-labem.js",
+      "coordinates": {
+        "lat": 50.201886,
+        "lon": 14.839581
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lysá nad Labem",
+        "de": "Lysá nad Labem",
+        "en": "Lysá nad Labem",
+        "es": "Lysá nad Labem",
+        "fr": "Lysá nad Labem",
+        "it": "Lysá nad Labem",
+        "nl": "Lysá nad Labem"
+      },
+      "aliases": [
+        "Lysá nad Labem",
+        "Lissa an der Elbe",
+        "Lysa nad Labem"
+      ],
+      "editorial_notes": "Historické město v Polabí s prvními písemnými zprávami z 11. století; městský status a nové uspořádání získalo roku 1291 za královny Guty. Nejvýraznější barokní rozkvět přišel za Františka Antonína Šporka kolem roku 1700: zámek byl přestavěn na rezidenci a zámecký park získal soubor 55 alegorických plastik. Kostel sv. Jana Křtitele vznikl v letech 1719–1741 podle návrhu Františka Maxmiliána Kaňky. Město je rodištěm orientalisty Bedřicha Hrozného, který rozluštil chetitský jazyk. Železnice z roku 1874 z něj učinila významný dopravní uzel Polabí. Reprezentativní bod: 50.201886, 14.839581. Hero fotografie: zámek Lysá nad Labem, autor Honza Groh (Jagro), CC BY-SA 3.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
       "id": "cz-marianske-lazne",
       "name": "Mariánské Lázně",
       "country_code": "CZ",
@@ -3991,6 +4035,50 @@
       "editorial_notes": "Historické poutní město v jižním Plzeňsku, jehož počátky souvisejí s cisterciáckým klášterem založeným roku 1144 v nedalekém Pomuku. Tržní a správní centrum klášterní domény, rozvoj spojený také se stříbrným hornictvím a rýžováním zlata; městská práva nejpozději roku 1413. Rodiště Jana z Pomuku (kolem 1340–1393), svatořečeného roku 1729. Dominantou historického centra je barokní poutní chrám sv. Jana Nepomuckého přestavěný v letech 1734–1737 podle návrhu připisovaného Kiliánu Ignáci Dientzenhoferovi; nad městem se zvedá Zelená Hora se zámkem. Reprezentativní souřadnice odpovídají historickému centru Nepomuku."
     },
     {
+      "id": "cz-neratovice",
+      "name": "Neratovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/neratovice",
+      "source_file": "functions/[lang]/places/czechia/neratovice.js",
+      "coordinates": {
+        "lat": 50.25944,
+        "lon": 14.51778
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Neratovice",
+        "de": "Neratowitz",
+        "en": "Neratovice",
+        "es": "Neratovice",
+        "fr": "Neratovice",
+        "it": "Neratovice",
+        "nl": "Neratovice"
+      },
+      "aliases": [
+        "Neratovice",
+        "Neradice",
+        "Neratowitz"
+      ],
+      "editorial_notes": "Město na Labi s první písemnou zmínkou z roku 1227, kdy se uvádí ves Neradice. Historicky náleželo k panství Lobkovice; zdejší gotická tvrz byla na přelomu 16. a 17. století přestavěna na renesanční zámek a obnovena roku 1679. V 19. století zde pobýval František Palacký, jehož tchán Jan Měchura zámek koupil. Průmyslový rozvoj urychlila železnice a továrny na konci 19. století; podnik Spolana vznikl jako samostatný národní podnik roku 1950. Neratovice získaly status města v roce 1957. Významná místa: zámek Lobkovice, kostel Nanebevzetí Panny Marie, hrobka rodiny Palackých a Riegrovy a labská krajina. Reprezentativní bod města: 50.25944, 14.51778. Hero fotografie: zámek Lobkovice, autor Czeva, CC BY-SA 4.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
       "id": "cz-nove-mesto-na-morave",
       "name": "Nové Město na Moravě",
       "country_code": "CZ",
@@ -4075,50 +4163,6 @@
         "Neu Titschein"
       ],
       "editorial_notes": "Historické město na křižovatce obchodních cest s pravidelným čtvercovým Masarykovým náměstím a podloubím po celém obvodu. První písemná zmínka 1313; po požáru 1503 se rozšířila kamenná zástavba a arkády. Žerotínský zámek hostí Muzeum Novojičínska s významnou sbírkou klobouků; město je spojeno s více než čtyřsetletou tradicí kloboučnictví. V Laudonově domě zemřel 14. července 1790 rakouský polní maršál Ernst Gideon von Laudon."
-    },
-    {
-      "id": "cz-neratovice",
-      "name": "Neratovice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/neratovice",
-      "source_file": "functions/[lang]/places/czechia/neratovice.js",
-      "coordinates": {
-        "lat": 50.25944,
-        "lon": 14.51778
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Neratovice",
-        "de": "Neratowitz",
-        "en": "Neratovice",
-        "es": "Neratovice",
-        "fr": "Neratovice",
-        "it": "Neratovice",
-        "nl": "Neratovice"
-      },
-      "aliases": [
-        "Neratovice",
-        "Neradice",
-        "Neratowitz"
-      ],
-      "editorial_notes": "Město na Labi s první písemnou zmínkou z roku 1227, kdy se uvádí ves Neradice. Historicky náleželo k panství Lobkovice; zdejší gotická tvrz byla na přelomu 16. a 17. století přestavěna na renesanční zámek a obnovena roku 1679. V 19. století zde pobýval František Palacký, jehož tchán Jan Měchura zámek koupil. Průmyslový rozvoj urychlila železnice a továrny na konci 19. století; podnik Spolana vznikl jako samostatný národní podnik roku 1950. Neratovice získaly status města v roce 1957. Významná místa: zámek Lobkovice, kostel Nanebevzetí Panny Marie, hrobka rodiny Palackých a Riegrovy a labská krajina. Reprezentativní bod města: 50.25944, 14.51778. Hero fotografie: zámek Lobkovice, autor Czeva, CC BY-SA 4.0.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
     },
     {
       "id": "cz-nymburk",
@@ -9446,5 +9490,6 @@
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
     }
-  ]
+  ],
+  "version": 239
 }
