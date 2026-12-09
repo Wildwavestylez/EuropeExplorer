@@ -53,6 +53,8 @@ test('Březnice hero image attribution and all seven public URLs are complete', 
   assert.ok(html.includes('B%C5%99eznice_%2C_renesan%C4%8Dn%C3%AD_z%C3%A1mek.jpg'))
   assert.ok(html.includes('Photo: Stanislav Dusík'))
   assert.ok(html.includes('CC BY-SA 4.0'))
+  assert.ok(html.includes('width="1280" height="853"'))
+  assert.ok(html.includes('alt="Renesanční zámek Březnice s výraznou věží a sgrafitovou fasádou"'))
   assert.ok(html.includes('og:image:width" content="1280"'))
   assert.ok(html.includes('og:image:height" content="853"'))
   assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'))
