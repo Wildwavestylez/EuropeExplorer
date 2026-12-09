@@ -14,9 +14,11 @@ const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url
 const centralBohemiaSource = readFileSync(new URL('../../functions/[lang]/places/czechia/central-bohemia.js', import.meta.url), 'utf8')
 
 function story(html) {
-  const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\\s\\S]*?<\\/h2><p>([\\s\\S]*?)<\\/p>/)
-  assert.ok(match, 'editorial story must be rendered')
-  return match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+  const sectionStart = html.indexOf('<section class="story"')
+  const paragraphStart = html.indexOf('<p>', sectionStart) + 3
+  const paragraphEnd = html.indexOf('</p>', paragraphStart)
+  assert.ok(sectionStart >= 0 && paragraphStart >= 3 && paragraphEnd > paragraphStart, 'editorial story must be rendered')
+  return html.slice(paragraphStart, paragraphEnd).replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
 }
 
 test('Dobříš is registered as a seven-language city in Central Bohemia', () => {
@@ -69,5 +71,5 @@ test('Dobříš hero image attribution and seven public URLs are complete', asyn
 })
 
 test('Central Bohemia regional guide includes Dobříš in all seven locales', () => {
-  assert.equal((centralBohemiaSource.match(/\\/places\\/czechia\\/dobris/g) || []).length, 7, 'one regional card per locale')
+  assert.equal(centralBohemiaSource.split('/places/czechia/dobris').length - 1, 7, 'one regional card per locale')
 })
