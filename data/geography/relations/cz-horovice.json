@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-horovice",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-pribram",
+        "name": "Příbram",
+        "route": "/places/czechia/pribram",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-beroun",
+        "name": "Beroun",
+        "route": "/places/czechia/beroun",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-dobris",
+        "name": "Dobříš",
+        "route": "/places/czechia/dobris",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-karlstejn",
+        "name": "Hrad Karlštejn",
+        "route": "/places/czechia/karlstejn",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-rokycany",
+        "name": "Rokycany",
+        "route": "/places/czechia/rokycany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-rozmital-pod-tremsinem",
+        "name": "Rožmitál pod Třemšínem",
+        "route": "/places/czechia/rozmital-pod-tremsinem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-breznice",
+        "name": "Březnice",
+        "route": "/places/czechia/breznice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-rakovnik",
+        "name": "Rakovník",
+        "route": "/places/czechia/rakovnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-pribram",
+        "name": "Příbram",
+        "route": "/places/czechia/pribram",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-beroun",
+        "name": "Beraun",
+        "route": "/places/czechia/beroun",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-dobris",
+        "name": "Dobříš",
+        "route": "/places/czechia/dobris",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-karlstejn",
+        "name": "Burg Karlštejn",
+        "route": "/places/czechia/karlstejn",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-rokycany",
+        "name": "Rokycany",
+        "route": "/places/czechia/rokycany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-rozmital-pod-tremsinem",
+        "name": "Rožmitál pod Třemšínem",
+        "route": "/places/czechia/rozmital-pod-tremsinem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-breznice",
+        "name": "Březnice",
+        "route": "/places/czechia/breznice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-rakovnik",
+        "name": "Rakonitz",
+        "route": "/places/czechia/rakovnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-pribram",
+        "name": "Příbram",
+        "route": "/places/czechia/pribram",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-beroun",
+        "name": "Beroun",
+        "route": "/places/czechia/beroun",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-dobris",
+        "name": "Dobříš",
+        "route": "/places/czechia/dobris",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-karlstejn",
+        "name": "Karlštejn Castle",
+        "route": "/places/czechia/karlstejn",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-rokycany",
+        "name": "Rokycany",
+        "route": "/places/czechia/rokycany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-rozmital-pod-tremsinem",
+        "name": "Rožmitál pod Třemšínem",
+        "route": "/places/czechia/rozmital-pod-tremsinem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-breznice",
+        "name": "Březnice",
+        "route": "/places/czechia/breznice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-rakovnik",
+        "name": "Rakovník",
+        "route": "/places/czechia/rakovnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-pribram",
+        "name": "Příbram",
+        "route": "/places/czechia/pribram",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-beroun",
+        "name": "Beroun",
+        "route": "/places/czechia/beroun",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-dobris",
+        "name": "Dobříš",
+        "route": "/places/czechia/dobris",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-karlstejn",
+        "name": "Castillo de Karlštejn",
+        "route": "/places/czechia/karlstejn",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-rokycany",
+        "name": "Rokycany",
+        "route": "/places/czechia/rokycany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-rozmital-pod-tremsinem",
+        "name": "Rožmitál pod Třemšínem",
+        "route": "/places/czechia/rozmital-pod-tremsinem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-breznice",
+        "name": "Březnice",
+        "route": "/places/czechia/breznice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-rakovnik",
+        "name": "Rakovník",
+        "route": "/places/czechia/rakovnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-pribram",
+        "name": "Příbram",
+        "route": "/places/czechia/pribram",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-beroun",
+        "name": "Beroun",
+        "route": "/places/czechia/beroun",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-dobris",
+        "name": "Dobříš",
+        "route": "/places/czechia/dobris",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-karlstejn",
+        "name": "Château de Karlštejn",
+        "route": "/places/czechia/karlstejn",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-rokycany",
+        "name": "Rokycany",
+        "route": "/places/czechia/rokycany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-rozmital-pod-tremsinem",
+        "name": "Rožmitál pod Třemšínem",
+        "route": "/places/czechia/rozmital-pod-tremsinem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-breznice",
+        "name": "Březnice",
+        "route": "/places/czechia/breznice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-rakovnik",
+        "name": "Rakovník",
+        "route": "/places/czechia/rakovnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-pribram",
+        "name": "Příbram",
+        "route": "/places/czechia/pribram",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-beroun",
+        "name": "Beroun",
+        "route": "/places/czechia/beroun",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-dobris",
+        "name": "Dobříš",
+        "route": "/places/czechia/dobris",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-karlstejn",
+        "name": "Castello di Karlštejn",
+        "route": "/places/czechia/karlstejn",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-rokycany",
+        "name": "Rokycany",
+        "route": "/places/czechia/rokycany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-rozmital-pod-tremsinem",
+        "name": "Rožmitál pod Třemšínem",
+        "route": "/places/czechia/rozmital-pod-tremsinem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-breznice",
+        "name": "Březnice",
+        "route": "/places/czechia/breznice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-rakovnik",
+        "name": "Rakovník",
+        "route": "/places/czechia/rakovnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-pribram",
+        "name": "Příbram",
+        "route": "/places/czechia/pribram",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-beroun",
+        "name": "Beroun",
+        "route": "/places/czechia/beroun",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-dobris",
+        "name": "Dobříš",
+        "route": "/places/czechia/dobris",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-karlstejn",
+        "name": "Burcht Karlštejn",
+        "route": "/places/czechia/karlstejn",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-rokycany",
+        "name": "Rokycany",
+        "route": "/places/czechia/rokycany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-rozmital-pod-tremsinem",
+        "name": "Rožmitál pod Třemšínem",
+        "route": "/places/czechia/rozmital-pod-tremsinem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-breznice",
+        "name": "Březnice",
+        "route": "/places/czechia/breznice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-rakovnik",
+        "name": "Rakovník",
+        "route": "/places/czechia/rakovnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      }
+    ]
+  }
+}
