@@ -9497,8 +9497,8 @@
       "type": "city",
       "significance_tier": "tier_3",
       "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
+      "publication_status": "published",
+      "deployment_verified": true,
       "indexing_status": "unknown",
       "route": "/places/czechia/mnichovo-hradiste",
       "source_file": "functions/[lang]/places/czechia/mnichovo-hradiste.js",
@@ -9535,5 +9535,5 @@
       "discovery_scope": "global"
     }
   ],
-  "version": 242
+  "version": 243
 }
