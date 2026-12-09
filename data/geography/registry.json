@@ -1,5 +1,5 @@
 {
-  "registry_version": 246,
+  "registry_version": 247,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-09",
   "supported_languages": [
@@ -9727,6 +9727,54 @@
         "Old Town Astronomical Clock"
       ],
       "editorial_notes": "Samostatná stránka věnovaná samotnému orloji: jeho mechanismu, astronomickému ciferníku, kalendářní desce a apoštolům; nepokrývá celé Staroměstské náměstí ani Staroměstskou radnici.",
+      "created_from": "new_destination_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "cz-prague-st-vitus-cathedral",
+      "name": "Katedrála sv. Víta, Václava a Vojtěcha",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/st-vitus-cathedral",
+      "source_file": "functions/[lang]/places/czechia/prague/st-vitus-cathedral.js",
+      "coordinates": {
+        "lat": 50.090572,
+        "lon": 14.399684
+      },
+      "parent_id": "cz-prague",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Katedrála sv. Víta, Václava a Vojtěcha",
+        "de": "Veitsdom",
+        "en": "St. Vitus Cathedral",
+        "es": "Catedral de San Vito",
+        "fr": "Cathédrale Saint-Guy",
+        "it": "Cattedrale di San Vito",
+        "nl": "Sint-Vituskathedraal"
+      },
+      "aliases": [
+        "Katedrála sv. Víta",
+        "Chrám svatého Víta",
+        "St Vitus Cathedral",
+        "Cathedral of St Vitus, Wenceslas and Adalbert",
+        "Veitsdom"
+      ],
+      "editorial_notes": "Samostatná stránka věnovaná katedrále jako chrámu, královskému pohřebišti a architektonickému dílu; nepokrývá celý areál Pražského hradu.",
       "created_from": "new_destination_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
