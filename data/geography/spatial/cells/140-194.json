@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-brandys-nad-labem-stara-boleslav",
+      "name": "Brandýs nad Labem-Stará Boleslav",
+      "route": "/places/czechia/brandys-nad-labem-stara-boleslav",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.18709,
+        "lon": 14.66326
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Brandýs nad Labem-Stará Boleslav",
+        "de": "Brandýs nad Labem-Stará Boleslav",
+        "en": "Brandýs nad Labem-Stará Boleslav",
+        "es": "Brandýs nad Labem-Stará Boleslav",
+        "fr": "Brandýs nad Labem-Stará Boleslav",
+        "it": "Brandýs nad Labem-Stará Boleslav",
+        "nl": "Brandýs nad Labem-Stará Boleslav"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-ceska-lipa",
       "name": "Česká Lípa",
       "route": "/places/czechia/ceska-lipa",
