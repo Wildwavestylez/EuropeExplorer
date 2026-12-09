@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-cesky-brod",
+      "name": "Český Brod",
+      "route": "/places/czechia/cesky-brod",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.07376,
+        "lon": 14.86074
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Český Brod",
+        "de": "Böhmisch Brod",
+        "en": "Český Brod",
+        "es": "Český Brod",
+        "fr": "Český Brod",
+        "it": "Český Brod",
+        "nl": "Český Brod"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-decin",
       "name": "Děčín",
       "route": "/places/czechia/decin",
