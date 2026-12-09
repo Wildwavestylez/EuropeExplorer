@@ -18,7 +18,7 @@ const PHOTO = {
 const COUNTRY = { cs: 'Česká republika', de: 'Tschechien', en: 'Czechia', es: 'Chequia', fr: 'Tchéquie', it: 'Cechia', nl: 'Tsjechië' }
 // The regional breadcrumb is contextual; Central Bohemia keeps its own curated hub-card selection.
 const region = regionRegistry.regions.find(item => item.id === 'cz-central-bohemia')
-const LANGS =const LANGS =const LANGS =const LANGS = {
+const LANGS =const LANGS =const LANGS =const LANGS =const LANGS = {
   "cs": {
     "locale": "cs_CZ",
     "title": "Březnice – renesanční zámek, tajná svatba a Lokšanská knihovna | Europe Explorer",
@@ -73,7 +73,7 @@ const LANGS =const LANGS =const LANGS =const LANGS = {
     "support": "Explora el castillo, la biblioteca Lokšanská, el barrio judío, el puente histórico y otros lugares de Březnice en el mapa de Europe Explorer.",
     "cta": "Explorar Březnice en el mapa",
     "storyTitle": "Un castillo y las historias de varias comunidades",
-    "story": "Březnice creció junto a una ruta comercial entre Bohemia Central y Bohemia del Sur. En el siglo XIII existía aquí una fortaleza de la familia Buzic y el mercado aparece documentado en 1327. En el siglo XVI, los Lokšan transformaron el castillo en una residencia renacentista. Aquí se casaron en secreto Filipina Welser y el archiduque Fernando del Tirol. En la torre se conserva la biblioteca Lokšanská de 1558, la sala bibliotecaria más antigua de Bohemia conservada en su forma original. El centro histórico reúne la iglesia jesuita y el barrio judío de Lokšany con su sinagoga del siglo XVIII. Un puente de piedra sobre el río Vlčava y una cervecería barroca recuerdan la tradición artesanal; aquí se elaboraba cerveza ya en 1506. Březnice une historias nobiliarias, memoria judía y tradición artesanal.",
+    "story": "Březnice creció junto a una ruta comercial entre Bohemia Central y Bohemia del Sur. En el siglo XIII existía aquí una fortaleza de la familia Buzic y el mercado aparece documentado en 1327. En el siglo XVI, los Lokšan transformaron el castillo en una residencia renacentista. Aquí se casaron en secreto Filipina Welser y el archiduque Fernando del Tirol. En la torre se conserva la biblioteca Lokšanská de 1558, la sala bibliotecaria más antigua de Bohemia conservada en su forma original. El centro histórico reúne la iglesia jesuita y el barrio judío de Lokšany con su sinagoga del siglo XVIII. Un puente de piedra sobre el río Vlčava y una cervecería barroca recuerdan la tradición artesanal; aquí se elaboraba cerveza ya en 1506. Březnice conserva un patrimonio diverso.",
     "factLabel": "¿Sabías que…?",
     "fact": "La biblioteca Lokšanská, situada en la torre del castillo, data de 1558 y conserva su forma original.",
     "imageAlt": "Castillo renacentista de Březnice con su torre y fachada esgrafiada",
@@ -103,7 +103,7 @@ const LANGS =const LANGS =const LANGS =const LANGS = {
     "support": "Esplora il castello, la biblioteca Lokšanská, il quartiere ebraico, il ponte storico e gli altri luoghi di Březnice sulla mappa Europe Explorer.",
     "cta": "Esplora Březnice sulla mappa",
     "storyTitle": "Un castello e le storie di diverse comunità",
-    "story": "Březnice nacque lungo una via commerciale tra la Boemia centrale e quella meridionale. Nel XIII secolo qui sorgeva una fortezza della famiglia Buzic; il borgo di mercato è documentato dal 1327. Nel XVI secolo i Lokšan trasformarono il castello in una residenza rinascimentale. Qui si sposarono in segreto Filipina Welser e l’arciduca Ferdinando del Tirolo. Nella torre si conserva la biblioteca Lokšanská del 1558, la più antica biblioteca di castello boema conservata nella forma originaria. Il centro storico comprende la chiesa dei Gesuiti e il quartiere ebraico di Lokšany con la sinagoga del XVIII secolo. Un ponte in pietra sulla Vlčava e un birrificio barocco ricordano le tradizioni artigiane; qui si produceva birra già nel 1506. Březnice unisce storia nobiliare, memoria ebraica e artigianato.",
+    "story": "Březnice nacque lungo una via commerciale tra la Boemia centrale e quella meridionale. Nel XIII secolo qui sorgeva una fortezza della famiglia Buzic; il borgo di mercato è documentato dal 1327. Nel XVI secolo i Lokšan trasformarono il castello in una residenza rinascimentale. Qui si sposarono in segreto Filipina Welser e l’arciduca Ferdinando del Tirolo. Nella torre si conserva la biblioteca Lokšanská del 1558, la più antica biblioteca di castello boema conservata nella forma originaria. Il centro storico comprende la chiesa dei Gesuiti e il quartiere ebraico di Lokšany con la sinagoga del XVIII secolo. Un ponte in pietra sulla Vlčava e un birrificio barocco ricordano le tradizioni artigiane; qui si produceva birra già nel 1506. Březnice conserva un patrimonio ricco.",
     "factLabel": "Lo sapevi?",
     "fact": "La biblioteca Lokšanská, nella torre del castello, risale al 1558 e conserva la sua struttura originaria.",
     "imageAlt": "Castello rinascimentale di Březnice con la sua torre e la facciata a sgraffito",
