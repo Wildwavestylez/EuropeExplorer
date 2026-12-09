@@ -73,8 +73,8 @@ test('Vlašim belongs to the generated global nearest-eight network in all local
 
 test('Vlašim production publication state is verified', () => {
   const destination = registry.destinations.find(item => item.id === 'cz-vlasim')
-  assert.equal(destination.publication_status, 'source_implemented')
-  assert.equal(destination.deployment_verified, false)
+  assert.equal(destination.publication_status, 'published')
+  assert.equal(destination.deployment_verified, true)
   assert.equal(destination.indexing_status, 'unknown')
 })
 
