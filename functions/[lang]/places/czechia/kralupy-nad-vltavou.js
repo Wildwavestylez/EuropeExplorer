@@ -8,8 +8,8 @@ const CENTER = { lat: '50.239722', lon: '14.310944', zoom: '16' }
 const DESTINATION = { lat: 50.239722, lon: 14.310944 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kralupy_nad_Vltavou%2C_most_T._G._Masaryka.jpg/1280px-Kralupy_nad_Vltavou%2C_most_T._G._Masaryka.jpg",
-  "filePage": "https://commons.wikimedia.org/wiki/File:Kralupy_nad_Vltavou,_most_T._G._Masaryka.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Kralupy_nad_Vltavou%2C_Palack%C3%A9ho_n%C3%A1m%C4%9Bst%C3%AD_a_kostel.jpg/1280px-Kralupy_nad_Vltavou%2C_Palack%C3%A9ho_n%C3%A1m%C4%9Bst%C3%AD_a_kostel.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Kralupy_nad_Vltavou,_Palack%C3%A9ho_n%C3%A1m%C4%9Bst%C3%AD_a_kostel.jpg",
   "author": "ŠJů",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
@@ -29,7 +29,7 @@ const LANGS = {
     "story": "Kralupy nebyly odedávna městem, jaké známe dnes. První věrohodná písemná zmínka o vsi pochází z roku 1253, kdy ji král Václav I. daroval řádu Křižovníků s červenou hvězdou. Zlom přišel s železnicí: od roku 1851 se z malé obce stával důležitý dopravní uzel a spolu s tratěmi rostly továrny, rafinerie i nové čtvrti. Roku 1881 získaly Kralupy status městyse a v roce 1902 se staly městem. Po první světové válce spojil oba břehy Vltavy most T. G. Masaryka, jeden ze symbolů města. Moderní příběh však poznamenal také nálet 22. března 1945, který Kralupy těžce poškodil. Dnes nabízí jiný pohled lesopark Hostibejk s vyhlídkovým altánem. Podél řeky vede Dvořákova stezka směrem k Nelahozevsi, rodišti skladatele Antonína Dvořáka.",
     "factLabel": "Věděli jste?",
     "fact": "Kostel Nanebevzetí Panny Marie a sv. Václava byl postaven v letech 1894–1895; jeho věž dosahuje výšky 63 metrů.",
-    "imageAlt": "Most T. G. Masaryka přes Vltavu v Kralupech nad Vltavou",
+    "imageAlt": "Palackého náměstí a kostel Nanebevzetí Panny Marie a svatého Václava v Kralupech nad Vltavou",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -44,7 +44,7 @@ const LANGS = {
     "story": "Kralupy war nicht immer die Stadt von heute. Die erste verlässliche Erwähnung stammt aus dem Jahr 1253, als König Wenzel I. das Dorf dem Kreuzherrenorden mit dem Roten Stern schenkte. Der Wandel begann mit der Eisenbahn: Seit 1851 wurde der Ort zum Verkehrsknoten, und mit den Bahnlinien wuchsen Fabriken, Raffinerien und neue Viertel. 1881 erhielt Kralupy den Status eines Marktfleckens, 1902 wurde es zur Stadt. Nach dem Ersten Weltkrieg verband die T.-G.-Masaryk-Brücke beide Moldauufer und wurde zum Wahrzeichen. Der Luftangriff am 22. März 1945 hinterließ schwere Zerstörungen. Heute bietet der bewaldete Hügel Hostibejk mit seinem Aussichtspavillon einen ruhigeren Blick. Der Dvořák-Weg führt am Fluss entlang nach Nelahozeves, dem Geburtsort des Komponisten Antonín Dvořák.",
     "factLabel": "Schon gewusst?",
     "fact": "Die Kirche Mariä Himmelfahrt und des heiligen Wenzel entstand 1894–1895; ihr Turm ist 63 Meter hoch.",
-    "imageAlt": "Die T.-G.-Masaryk-Brücke über die Moldau in Kralupy nad Vltavou",
+    "imageAlt": "Palacký-Platz und die Kirche Mariä Himmelfahrt und des heiligen Wenzel in Kralupy nad Vltavou",
     "back": "Zurück zu Europe Explorer"
   },
   "en": {
@@ -59,7 +59,7 @@ const LANGS = {
     "story": "Kralupy was not always the town we see today. The first reliable written record dates from 1253, when King Wenceslas I granted the village to the Knights of the Cross with the Red Star. Its transformation began with the railway: from 1851, Kralupy grew into a transport hub, attracting factories, refineries and new neighbourhoods. It became a market town in 1881 and a town in 1902. After the First World War, the T. G. Masaryk Bridge connected both banks of the Vltava and became a local landmark. The air raid of 22 March 1945 left a deep scar on the town. Today, wooded Hostibejk hill offers a quieter perspective from its lookout pavilion. The Dvořák Trail follows the river towards nearby Nelahozeves, birthplace of composer Antonín Dvořák.",
     "factLabel": "Did you know?",
     "fact": "The Church of the Assumption of the Virgin Mary and St Wenceslas was built in 1894–1895; its tower stands 63 metres high.",
-    "imageAlt": "The T. G. Masaryk Bridge crossing the Vltava in Kralupy nad Vltavou",
+    "imageAlt": "Palacký Square and the Church of the Assumption of the Virgin Mary and St Wenceslas in Kralupy nad Vltavou",
     "back": "Back to Europe Explorer"
   },
   "es": {
@@ -74,7 +74,7 @@ const LANGS = {
     "story": "Kralupy no siempre fue la ciudad que conocemos hoy. La primera mención fiable del pueblo data de 1253, cuando el rey Wenceslao I lo entregó a la Orden de los Caballeros de la Cruz con Estrella Roja. Su transformación comenzó con el ferrocarril: desde 1851, se convirtió en un importante nudo de transporte, con fábricas, refinerías y nuevos barrios. Kralupy obtuvo el título de villa en 1881 y el de ciudad en 1902. Tras la Primera Guerra Mundial, el puente T. G. Masaryk unió ambas orillas del Moldava y se convirtió en un símbolo local. El bombardeo del 22 de marzo de 1945 causó enormes daños. Hoy, la colina de Hostibejk ofrece una vista tranquila desde su pabellón panorámico. El sendero Dvořák sigue el río hasta Nelahozeves, lugar natal del compositor Antonín Dvořák.",
     "factLabel": "¿Sabías que…?",
     "fact": "La iglesia de la Asunción de la Virgen María y San Wenceslao se construyó entre 1894 y 1895; su torre mide 63 metros.",
-    "imageAlt": "El puente T. G. Masaryk sobre el río Moldava en Kralupy nad Vltavou",
+    "imageAlt": "La plaza Palacký y la iglesia de la Asunción de la Virgen María y San Wenceslao en Kralupy nad Vltavou",
     "back": "Volver a Europe Explorer"
   },
   "fr": {
@@ -89,7 +89,7 @@ const LANGS = {
     "story": "Kralupy n’a pas toujours été la ville d’aujourd’hui. La première mention fiable du village date de 1253, lorsque le roi Venceslas Ier le donna aux Chevaliers de la Croix à l’étoile rouge. La transformation commença avec le chemin de fer : dès 1851, le village devint un nœud de transport, attirant usines, raffineries et nouveaux quartiers. Kralupy obtint le statut de bourg en 1881, puis celui de ville en 1902. Après la Première Guerre mondiale, le pont T. G. Masaryk relia les deux rives de la Vltava et devint un symbole local. Le bombardement du 22 mars 1945 causa d’immenses dégâts. Aujourd’hui, la colline boisée de Hostibejk offre une vue plus paisible depuis son pavillon. Le sentier Dvořák longe le fleuve vers Nelahozeves, village natal du compositeur Antonín Dvořák.",
     "factLabel": "Le saviez-vous ?",
     "fact": "L’église de l’Assomption de la Vierge Marie et de saint Venceslas fut construite en 1894–1895 ; sa tour atteint 63 mètres.",
-    "imageAlt": "Le pont T. G. Masaryk au-dessus de la Vltava à Kralupy nad Vltavou",
+    "imageAlt": "La place Palacký et l’église de l’Assomption de la Vierge Marie et de saint Venceslas à Kralupy nad Vltavou",
     "back": "Retour à Europe Explorer"
   },
   "it": {
@@ -104,7 +104,7 @@ const LANGS = {
     "story": "Kralupy non è sempre stata la città di oggi. La prima testimonianza attendibile del villaggio risale al 1253, quando il re Venceslao I lo donò ai Cavalieri della Croce con la Stella Rossa. La trasformazione iniziò con la ferrovia: dal 1851 il centro divenne un importante nodo di trasporto, attirando fabbriche, raffinerie e nuovi quartieri. Nel 1881 Kralupy ottenne il titolo di borgo e nel 1902 quello di città. Dopo la Prima guerra mondiale, il ponte T. G. Masaryk collegò le rive della Moldava e divenne un simbolo locale. Il bombardamento del 22 marzo 1945 lasciò una ferita profonda. Oggi la collina boscosa di Hostibejk offre una vista più tranquilla dal suo belvedere. Il sentiero Dvořák segue il fiume verso Nelahozeves, paese natale di Antonín Dvořák.",
     "factLabel": "Lo sapevi?",
     "fact": "La chiesa dell’Assunzione di Maria e di San Venceslao fu costruita nel 1894–1895; la sua torre è alta 63 metri.",
-    "imageAlt": "Il ponte T. G. Masaryk che attraversa la Moldava a Kralupy nad Vltavou",
+    "imageAlt": "Piazza Palacký e la chiesa dell’Assunzione di Maria e di San Venceslao a Kralupy nad Vltavou",
     "back": "Torna a Europe Explorer"
   },
   "nl": {
@@ -119,7 +119,7 @@ const LANGS = {
     "story": "Kralupy was niet altijd de stad van nu. De eerste betrouwbare vermelding van het dorp dateert uit 1253, toen koning Wenceslaus I het schonk aan de Kruisheren met de Rode Ster. De grote verandering begon met de spoorweg: vanaf 1851 groeide Kralupy uit tot een belangrijk vervoersknooppunt, met fabrieken, raffinaderijen en nieuwe wijken. In 1881 kreeg het de status van marktplaats en in 1902 werd het een stad. Na de Eerste Wereldoorlog verbond de T. G. Masarykbrug beide oevers van de Moldau en werd een herkenningsteken. Het bombardement van 22 maart 1945 liet diepe sporen na. Tegenwoordig biedt de groene heuvel Hostibejk met zijn uitkijkpaviljoen een rustiger perspectief. Het Dvořákpad volgt de rivier naar Nelahozeves, de geboorteplaats van Antonín Dvořák.",
     "factLabel": "Wist je dat?",
     "fact": "De Kerk van Maria-Tenhemelopneming en Sint-Wenceslaus werd gebouwd in 1894–1895; de toren is 63 meter hoog.",
-    "imageAlt": "De T. G. Masarykbrug over de Moldau in Kralupy nad Vltavou",
+    "imageAlt": "Het Palackýplein en de Kerk van Maria-Tenhemelopneming en Sint-Wenceslaus in Kralupy nad Vltavou",
     "back": "Terug naar Europe Explorer"
   }
 }

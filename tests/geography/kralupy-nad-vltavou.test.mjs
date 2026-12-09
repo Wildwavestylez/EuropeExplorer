@@ -48,13 +48,16 @@ test('Kralupy editorial stories meet the 700–800 character target in all local
 
 test('Kralupy hero photo attribution and reusable destination metadata are complete', async () => {
   const html = await (await onRequestGet({ params: { lang: 'cs' } })).text()
-  assert.ok(html.includes('1280px-Kralupy_nad_Vltavou%2C_most_T._G._Masaryka.jpg'))
+  assert.ok(html.includes('1280px-Kralupy_nad_Vltavou%2C_Palack%C3%A9ho_n%C3%A1m%C4%9Bst%C3%AD_a_kostel.jpg'))
   assert.ok(html.includes('Photo: ŠJů'))
+  assert.ok(html.includes('Palack%C3%A9ho_n%C3%A1m%C4%9Bst%C3%AD_a_kostel.jpg'))
+  assert.ok(html.includes('File:Kralupy_nad_Vltavou,_Palack%C3%A9ho_n%C3%A1m%C4%9Bst%C3%AD_a_kostel.jpg'))
   assert.ok(html.includes('CC BY-SA 3.0'))
   assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/3.0/'))
   assert.ok(html.includes('width="1280" height="960"'))
-  assert.ok(html.includes('alt="Most T. G. Masaryka přes Vltavu v Kralupech nad Vltavou"'))
+  assert.ok(html.includes('alt="Palackého náměstí a kostel Nanebevzetí Panny Marie a svatého Václava v Kralupech nad Vltavou"'))
   assert.ok(photos.photos[id])
+  assert.equal(photos.photos[id].filePage, 'https://commons.wikimedia.org/wiki/File:Kralupy_nad_Vltavou,_Palack%C3%A9ho_n%C3%A1m%C4%9Bst%C3%AD_a_kostel.jpg')
   assert.equal(photos.photos[id].author, 'ŠJů')
   assert.equal(photos.photos[id].license, 'CC BY-SA 3.0')
   assert.equal(photos.photos[id].licenseUrl, 'https://creativecommons.org/licenses/by-sa/3.0/')
