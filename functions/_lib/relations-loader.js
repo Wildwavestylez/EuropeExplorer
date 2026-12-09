@@ -121,6 +121,7 @@ const loaders = {
   "cz-roznov-pod-radhostem": () => import("../../data/geography/relations/cz-roznov-pod-radhostem.json", { assert: { type: "json" } }),
   "cz-rumburk": () => import("../../data/geography/relations/cz-rumburk.json", { assert: { type: "json" } }),
   "cz-rychnov-nad-kneznou": () => import("../../data/geography/relations/cz-rychnov-nad-kneznou.json", { assert: { type: "json" } }),
+  "cz-sedlcany": () => import("../../data/geography/relations/cz-sedlcany.json", { assert: { type: "json" } }),
   "cz-semily": () => import("../../data/geography/relations/cz-semily.json", { assert: { type: "json" } }),
   "cz-slavkov-u-brna": () => import("../../data/geography/relations/cz-slavkov-u-brna.json", { assert: { type: "json" } }),
   "cz-slavonice": () => import("../../data/geography/relations/cz-slavonice.json", { assert: { type: "json" } }),
