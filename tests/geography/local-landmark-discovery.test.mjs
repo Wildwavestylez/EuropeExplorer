@@ -171,8 +171,6 @@ test("Prague Astronomical Clock renders seven localized landmark pages with map 
   assert.equal(response.status,200,lang);
   const html=await response.text();
   assert.ok(html.includes("Astronomical_clock_Prague.jpg"),lang+": hero photo");
-  assert.ok(html.includes("20 July 2016"),lang+": photo date attribution");
-  assert.ok(html.includes("Prague 07-2016 Powder Tower from Republic Square"),lang+": photo title attribution");
   assert.ok(html.includes("/"+lang+"/places/czechia/prague"),lang+": parent city navigation");
   assert.ok(html.includes("view=map"),lang+": map CTA");
   assert.ok(html.includes("hreflang"),lang+": localized alternates");
@@ -224,7 +222,9 @@ test("Prague Powder Gate renders seven localized landmark pages with verified im
   const response=await powderGateGet({params:{lang}});
   assert.equal(response.status,200,lang);
   const html=await response.text();
-  assert.ok(html.includes("The_Powder_Tower%2C_Pra%C5%A1n%C3%A1_br%C3%A1na%2C_Prague_%2849459362278%29"),lang+": hero photo");
+  assert.ok(html.includes("Prague_07-2016_Powder_Tower_from_Republic_Square"),lang+": hero photo");
+  assert.ok(html.includes("20 July 2016"),lang+": photo date attribution");
+  assert.ok(html.includes("Prague 07-2016 Powder Tower from Republic Square"),lang+": photo title attribution");
   assert.ok(html.includes('href="/'+lang+'/places/czechia/prague"'),lang+": parent city navigation");
   assert.ok(html.includes("view=map"),lang+": map CTA");
   assert.ok(html.includes("hreflang"),lang+": localized alternates");
