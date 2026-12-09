@@ -51,7 +51,7 @@ function regionTests() {
     .sort()
 }
 
-export function selectTestPlan(changedFiles) {
+export function selectTestPlan(changedFiles, { globalRegistryChanged = true } = {}) {
   const tests = new Set()
   const contractSlugs = new Set()
   let runSpatial = false
@@ -153,16 +153,18 @@ export function selectTestPlan(changedFiles) {
     }
 
     if (file === 'data/geography/registry.json') {
-      // Registry edits can affect both global eligibility and isolated local landmark peers.
-      // Keep the focused path: regenerate the local graph without adding unrelated city tests.
-      runSpatial = true
+      // Only changes to global destinations require the global spatial network.
+      // A local landmark addition affects the isolated local graph, not city nearest-eight.
+      runSpatial = runSpatial || globalRegistryChanged
       runSpatialTests = false
       runLocal = true
       add('local-landmark-discovery.test.mjs')
       add('destination-discovery.test.mjs')
       runBuild = true
       hasApplicationChange = true
-      reasons.push('destination registry changed; regenerate affected global and local graph data and validate focused discovery')
+      reasons.push(globalRegistryChanged
+        ? 'destination registry changed globally; regenerate affected global and local graph data and validate focused discovery'
+        : 'local-only destination registry change; regenerate isolated local graph without rebuilding global spatial indexes')
       continue
     }
 
@@ -407,7 +409,22 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     console.error(error.message)
     process.exit(2)
   }
-  const plan = selectTestPlan(changed)
+  let globalRegistryChanged = true
+  if (changed.includes('data/geography/registry.json')) {
+    try {
+      const baseRegistry = JSON.parse(execFileSync('git', ['show', base + ':data/geography/registry.json'], { cwd: ROOT, encoding: 'utf8' }))
+      const headRegistry = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/geography/registry.json'), 'utf8'))
+      const globalProjection = registry => ({
+        registry_version: registry.registry_version,
+        destinations: registry.destinations.filter(destination => destination.discovery_scope !== 'local_cluster'),
+      })
+      globalRegistryChanged = JSON.stringify(globalProjection(baseRegistry)) !== JSON.stringify(globalProjection(headRegistry))
+    } catch (error) {
+      console.warn('Unable to compare global registry projections; retaining safe global regeneration.', error.message)
+      globalRegistryChanged = true
+    }
+  }
+  const plan = selectTestPlan(changed, { globalRegistryChanged })
   if (outputFlag === '--github-output' && outputPath) writeGithubOutput(outputPath, plan)
   console.log(JSON.stringify({ changed, ...plan }, null, 2))
 }
