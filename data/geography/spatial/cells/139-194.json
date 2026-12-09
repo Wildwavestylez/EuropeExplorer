@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-cernosice",
+      "name": "Černošice",
+      "route": "/places/czechia/cernosice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9635262,
+        "lon": 14.3226802
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Černošice",
+        "de": "Černošice",
+        "en": "Černošice",
+        "es": "Černošice",
+        "fr": "Černošice",
+        "it": "Černošice",
+        "nl": "Černošice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-dobris",
       "name": "Dobříš",
       "route": "/places/czechia/dobris",
