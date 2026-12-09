@@ -57,13 +57,13 @@ test("Rome SSR hub receives its localized local-cluster navigation from shared m
 });
 
 
-test("Prague is a global city hub with five isolated local landmark guides",async()=>{
+test("Prague is a global city hub with six isolated local landmark guides",async()=>{
  const city=registry.destinations.find(d=>d.id==="cz-prague");
  const landmarks=registry.destinations.filter(d=>d.parent_id==="cz-prague"&&d.discovery_scope==="local_cluster"&&d.local_discovery_mode==="nearest_eight"&&d.local_discovery_group==="landmarks");
  assert.ok(city,"Prague city destination exists");
  assert.equal(city.type,"city");
  assert.equal(city.discovery_scope,undefined,"city remains in the default global scope");
- assert.equal(landmarks.length,5);
+ assert.equal(landmarks.length,6);
  for(const lang of locales){
   const source=await pragueRoute.onRequestGet({params:{lang}});
   assert.equal(source.status,200,lang);
