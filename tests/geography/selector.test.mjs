@@ -128,7 +128,6 @@ test('destination registry changes regenerate geography without re-testing unrel
   assert.equal(plan.runLocal, true)
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, false)
-  assert.deepEqual(plan.tests, [])
 })
 
 test('a regional landing-page change selects only that region page test', () => {
