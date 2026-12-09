@@ -9,8 +9,8 @@ const CENTER = { lat: '49.9635262', lon: '14.3226802', zoom: '15' }
 const DESTINATION = { lat: 49.9635262, lon: 14.3226802 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/%C4%8Cerno%C5%A1ice%2C_vila_And%C4%9Bla.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:%C4%8Cerno%C5%A1ice,_vila_And%C4%9Bla.jpg',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/%C4%8Cerno%C5%A1ice%2C_Zde%C5%88ka_Lhoty%2C_vila_And%C4%9Bla.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:%C4%8Cerno%C5%A1ice,_Zde%C5%88ka_Lhoty,_vila_And%C4%9Bla.jpg',
   author: 'ŠJů',
   license: 'CC BY-SA 3.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
@@ -180,7 +180,7 @@ export async function onRequestGet({ params }) {
     '<main>',
     '<section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/' + lang + '/places/czechia">' + escapeHtml(COUNTRY[lang]) + '</a><span aria-hidden="true">›</span><a href="/' + lang + (region?.route || '/places/czechia/south-bohemia') + '">' + escapeHtml(regionName) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + NAME + '</span></nav>',
     '<div class="hero-grid"><div class="copy"><div class="kicker">' + escapeHtml(t.kicker) + '</div><h1>' + NAME + '</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div>',
-    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="3206" height="2333" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
+    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="2397" height="2825" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section>',
     discoveryHtml,
     '</main>',
