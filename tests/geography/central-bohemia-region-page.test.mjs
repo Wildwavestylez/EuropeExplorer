@@ -1,4 +1,4 @@
-// Votice is included in the Central Bohemia regional destination list.
+// Central Bohemia destination membership and localized regional links.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -14,7 +14,7 @@ test("Central Bohemia is registered as a separate active administrative region",
   assert.equal(region.type, "administrative");
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
-  assert.deepEqual(region.destination_ids, ["cz-kolin", "cz-kutna-hora", "cz-podebrady", "cz-nymburk", "cz-mlada-boleslav", "cz-melnik", "cz-kladno", "cz-rakovnik", "cz-breznice", "cz-dobris", "cz-sedlcany", "cz-votice", "cz-vlasim"]);
+  assert.deepEqual(region.destination_ids, ["cz-breznice", "cz-caslav", "cz-cesky-brod", "cz-dobris", "cz-kladno", "cz-kolin", "cz-kutna-hora", "cz-melnik", "cz-mlada-boleslav", "cz-nymburk", "cz-podebrady", "cz-rakovnik", "cz-ricany", "cz-sedlcany", "cz-vlasim", "cz-votice"]);
   assert.ok(!region.destination_ids.some(id => id.startsWith("cz-prague-")));
 });
 
