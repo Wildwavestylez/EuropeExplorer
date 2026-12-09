@@ -8968,6 +8968,47 @@
       "editorial_notes": "Historické město ve středním Povltaví, poprvé písemně doložené roku 1294 jako trhová ves pánů z Hradce. Roku 1352 získali panství Rožmberkové a roku 1418 městečko obdrželo městská práva a pětilistou růži do znaku. Nejstarší památkou je gotický kostel sv. Martina, vystavěný roku 1374 na místě staršího románského chrámu; opevněný areál s kamennou hradbou, branou a příkopem sloužil jako útočiště. Na náměstí stojí barokní morový sloup z roku 1713, novorenesanční radnice z roku 1903 a bývalá stará radnice se šatlavou, dnes městské muzeum. V letech 1580–1604 patřily Sedlčany Jakubu Krčínovi. Roku 1943 město zasáhlo nucené vystěhování kvůli zřízení cvičiště SS. Hero fotografie zachycuje kostel sv. Martina a zvonici; autor ŠJů, licence CC BY 4.0.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "cz-votice",
+      "name": "Votice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_4",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/votice",
+      "source_file": "functions/[lang]/places/czechia/votice.js",
+      "coordinates": {
+        "lat": 49.639014,
+        "lon": 14.641851
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Votice",
+        "de": "Wotitz",
+        "en": "Votice",
+        "es": "Votice",
+        "fr": "Votice",
+        "it": "Votice",
+        "nl": "Votice"
+      },
+      "aliases": [
+        "Wotitz"
+      ],
+      "editorial_notes": "Historické město na prahu České Sibiře. Komenského náměstí je reprezentativním bodem; hlavní příběh propojuje středověký kostel sv. Václava (zdivo kolem roku 1200; přestavba po požáru 1731), františkánský klášter založený z podnětu Sezimů z Vrtby (stavba od 1627, kostel vysvěcen 1631) a židovský hřbitov s dochovanými náhrobky od roku 1705. Mapa je vystředěna na Komenského náměstí.",
+      "created_from": "new_city_landing_page"
     }
   ]
 }
