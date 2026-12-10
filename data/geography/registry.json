@@ -1,5 +1,5 @@
 {
-  "registry_version": 253,
+  "registry_version": 254,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -4729,6 +4729,49 @@
       "created_from": "existing_page_inventory"
     },
     {
+      "id": "cz-podborany",
+      "name": "Podbořany",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/podborany",
+      "source_file": "functions/[lang]/places/czechia/podborany.js",
+      "coordinates": {
+        "lat": 50.22947,
+        "lon": 13.41199
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Podbořany",
+        "de": "Podersam",
+        "en": "Podbořany",
+        "es": "Podbořany",
+        "fr": "Podbořany",
+        "it": "Podbořany",
+        "nl": "Podbořany"
+      },
+      "aliases": [
+        "Podersam",
+        "Podborany",
+        "Podbořany"
+      ],
+      "editorial_notes": "Město na historické obchodní cestě přes Přísečnický průsmyk do Saska. Ve 14. století doloženo v písemných pramenech; páni z Gutštejna udělili právo středečního trhu a obchodu se solí, Kryštof Šlik rozšířil privilegia roku 1575 včetně češtiny u městského soudu. Barokní bývalá radnice z roku 1751 dnes slouží jako muzeum; kostel sv. Petra a Pavla byl postaven roku 1781. V 19. století se rozvíjela železnice, těžba kaolinu a od roku 1895 výroba porcelánu. Vrch Rubín je archeologicky významným místem s pravěkým osídlením. Reprezentativní bod je v historickém centru Podbořan.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-podebrady",
       "name": "Poděbrady",
       "country_code": "CZ",
@@ -4995,6 +5038,55 @@
         "Klementin"
       ],
       "editorial_notes": "Samostatná stránka pražského Klementina, národní kulturní památky a sídla Národní knihovny ČR. Jezuité přišli roku 1556; areál vznikal téměř 170 let a dnešní podobu získal roku 1726. Barokní knihovní sál s freskami Jana Hiebla a historickými glóby, 68m Astronomická věž; systematická meteorologická měření od 1775. Souřadnice 50.086590,14.416713 odpovídají návštěvnímu bodu u vstupu do historické prohlídkové trasy. Hero fotografie: Zuzana Homolka Fedorová, commissioned by National Library of the Czech Republic, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "cz-prague-loreta",
+      "name": "Prague Loreto",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/loreta",
+      "source_file": "functions/[lang]/places/czechia/prague/loreta.js",
+      "coordinates": {
+        "lat": 50.0892717,
+        "lon": 14.3917633
+      },
+      "parent_id": "cz-prague",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pražská Loreta",
+        "de": "Prager Loreto",
+        "en": "Prague Loreto",
+        "es": "Loreto de Praga",
+        "fr": "Lorette de Prague",
+        "it": "Loreto di Praga",
+        "nl": "Loreto van Praag"
+      },
+      "aliases": [
+        "Pražská Loreta",
+        "Loreta Praha",
+        "Prague Loreto",
+        "Loreto Prague",
+        "Prager Loreto",
+        "Lorette de Prague"
+      ],
+      "editorial_notes": "Baroque Marian pilgrimage complex on Loretánské náměstí. Construction began in 1626 at the initiative of Countess Kateřina Benigna of Lobkowicz; the Holy House was consecrated in 1631. Features include a replica of the Holy House, cloisters, chapels, Church of the Nativity, a carillon with 27 playable bells first heard over Prague in 1695, and the Loreto Treasure. The Prague Sun diamond monstrance was made in Vienna in 1696–1699 and is decorated with 6,222 diamonds. Main photo: Loreta Monastery.png by Rfinkels, CC BY-SA 4.0. Representative coordinates: 50.0892717, 14.3917633.",
       "created_from": "landmark_landing_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
@@ -5378,6 +5470,54 @@
       ],
       "editorial_notes": "Samostatná stránka věnovaná katedrále jako chrámu, královskému pohřebišti a architektonickému dílu. Nepokrývá celý areál Pražského hradu ani obecný průvodce hradem; obě destinace mají odlišný návštěvnický záměr.",
       "created_from": "new_destination_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "cz-prague-strahov-monastery",
+      "name": "Strahov Monastery",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/strahov-monastery",
+      "source_file": "functions/[lang]/places/czechia/prague/strahov-monastery.js",
+      "coordinates": {
+        "lat": 50.085964,
+        "lon": 14.38928
+      },
+      "parent_id": "cz-prague",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Strahovský klášter",
+        "de": "Kloster Strahov",
+        "en": "Strahov Monastery",
+        "es": "Monasterio de Strahov",
+        "fr": "Monastère de Strahov",
+        "it": "Monastero di Strahov",
+        "nl": "Klooster Strahov"
+      },
+      "aliases": [
+        "Strahovský klášter",
+        "Strahov Monastery",
+        "Kloster Strahov",
+        "Strahov Abbey",
+        "Royal Canonry of Premonstratensians at Strahov"
+      ],
+      "editorial_notes": "Premonstratensian monastery founded in the 12th century; community settled in 1143 under the initiative of Bishop Henry Zdík and support of Vladislaus II. Notable features include the Basilica of the Assumption, Theological Hall (1671–1679), Philosophical Hall completed at the end of the 18th century, library of approximately 200,000 volumes and art gallery. Main photo: View of Strahov Monastery by Yair Haklai, CC BY-SA 4.0. Representative coordinates follow the Commons geotag for the monastery complex. Seven-language SSR page implemented; deployment remains unverified.",
+      "created_from": "landmark_landing_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
@@ -10071,103 +10211,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-prague-strahov-monastery",
-      "name": "Strahov Monastery",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/prague/strahov-monastery",
-      "source_file": "functions/[lang]/places/czechia/prague/strahov-monastery.js",
-      "coordinates": {
-        "lat": 50.085964,
-        "lon": 14.38928
-      },
-      "parent_id": "cz-prague",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Strahovský klášter",
-        "de": "Kloster Strahov",
-        "en": "Strahov Monastery",
-        "es": "Monasterio de Strahov",
-        "fr": "Monastère de Strahov",
-        "it": "Monastero di Strahov",
-        "nl": "Klooster Strahov"
-      },
-      "aliases": [
-        "Strahovský klášter",
-        "Strahov Monastery",
-        "Kloster Strahov",
-        "Strahov Abbey",
-        "Royal Canonry of Premonstratensians at Strahov"
-      ],
-      "editorial_notes": "Premonstratensian monastery founded in the 12th century; community settled in 1143 under the initiative of Bishop Henry Zdík and support of Vladislaus II. Notable features include the Basilica of the Assumption, Theological Hall (1671–1679), Philosophical Hall completed at the end of the 18th century, library of approximately 200,000 volumes and art gallery. Main photo: View of Strahov Monastery by Yair Haklai, CC BY-SA 4.0. Representative coordinates follow the Commons geotag for the monastery complex. Seven-language SSR page implemented; deployment remains unverified.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "cz-prague-loreta",
-      "name": "Prague Loreto",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/prague/loreta",
-      "source_file": "functions/[lang]/places/czechia/prague/loreta.js",
-      "coordinates": {
-        "lat": 50.0892717,
-        "lon": 14.3917633
-      },
-      "parent_id": "cz-prague",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pražská Loreta",
-        "de": "Prager Loreto",
-        "en": "Prague Loreto",
-        "es": "Loreto de Praga",
-        "fr": "Lorette de Prague",
-        "it": "Loreto di Praga",
-        "nl": "Loreto van Praag"
-      },
-      "aliases": [
-        "Pražská Loreta",
-        "Loreta Praha",
-        "Prague Loreto",
-        "Loreto Prague",
-        "Prager Loreto",
-        "Lorette de Prague"
-      ],
-      "editorial_notes": "Baroque Marian pilgrimage complex on Loretánské náměstí. Construction began in 1626 at the initiative of Countess Kateřina Benigna of Lobkowicz; the Holy House was consecrated in 1631. Features include a replica of the Holy House, cloisters, chapels, Church of the Nativity, a carillon with 27 playable bells first heard over Prague in 1695, and the Loreto Treasure. The Prague Sun diamond monstrance was made in Vienna in 1696–1699 and is decorated with 6,222 diamonds. Main photo: Loreta Monastery.png by Rfinkels, CC BY-SA 4.0. Representative coordinates: 50.0892717, 14.3917633.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
     }
   ],
   "version": 252
