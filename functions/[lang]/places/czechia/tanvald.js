@@ -8,7 +8,7 @@ const CENTER = { lat: '50.7375', lon: '15.30583', zoom: '16' }
 const DESTINATION = { lat: 50.7375, lon: 15.30583 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/f/fb/Tanvald%2C_Radni%C4%8Dn%C3%AD%2C_ze_%C5%A0ul%C3%ADkovy_sk%C3%A1ly.jpg',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/3/3a/Tanvald%2C_Radni%C4%8Dn%C3%AD%2C_ze_%C5%A0ul%C3%ADkovy_sk%C3%A1ly.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Tanvald,_Radni%C4%8Dn%C3%AD,_ze_%C5%A0ul%C3%ADkovy_sk%C3%A1ly.jpg',
   author: 'ŠJů',
   license: 'CC BY-SA 3.0 Unported',

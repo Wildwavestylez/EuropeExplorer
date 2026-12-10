@@ -30,7 +30,7 @@ test('All seven Tanvald stories meet the editorial length target and use the cre
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'HTTP 200 for ' + locale)
     const html = await response.text()
-    assert.ok(html.includes('https://upload.wikimedia.org/wikipedia/commons/f/fb/Tanvald%2C_Radni%C4%8Dn%C3%AD%2C_ze_%C5%A0ul%C3%ADkovy_sk%C3%A1ly.jpg'), 'correct hero image for ' + locale)
+    assert.ok(html.includes('https://upload.wikimedia.org/wikipedia/commons/3/3a/Tanvald%2C_Radni%C4%8Dn%C3%AD%2C_ze_%C5%A0ul%C3%ADkovy_sk%C3%A1ly.jpg'), 'correct hero image for ' + locale)
     assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Tanvald,_Radni%C4%8Dn%C3%AD,_ze_%C5%A0ul%C3%ADkovy_sk%C3%A1ly.jpg'), 'Commons source page for ' + locale)
     assert.ok(html.includes('ŠJů') && html.includes('CC BY-SA 3.0 Unported'), 'photo author and license for ' + locale)
     assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/3.0/'), 'Creative Commons license URL for ' + locale)
