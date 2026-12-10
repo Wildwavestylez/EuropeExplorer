@@ -122,24 +122,6 @@ const COPY = {
     "story": "Dvůr Králové nad Labem groeide rond een middeleeuwse residentie die hier rond 1200 moet hebben gestaan. Archeologen vonden resten van een romaanse apsis en de plaatsnaam verwijst naar de oorspronkelijke curia, een hof. Boven het historische centrum staat de Sint-Johannes-de-Doperkerk. De toren raakte verbonden met een verhaal uit de Tsjechische nationale herleving: Václav Hanka beweerde hier in 1817 het zogenaamde Handschrift van Dvůr Králové te hebben gevonden. Tegenwoordig geldt het als vervalsing, maar de culturele invloed was groot. In de zestiende eeuw vormden wevers en ververs gilden; later verschenen manufacturen. Tijdens de industriële bloei kreeg de stad de bijnaam ‘Tsjechisch Manchester’. Het stadsmuseum vertelt dit verhaal in het barokke Kohoutův dvůr."
   }
 }
-const TYPE = {
-  cs:{city:'město',landmark:'památka',historic_area:'historická oblast',museum:'muzeum',natural_place:'přírodní místo',other:'destinace'},
-  de:{city:'Stadt',landmark:'Sehenswürdigkeit',historic_area:'historisches Gebiet',museum:'Museum',natural_place:'Naturgebiet',other:'Reiseziel'},
-  en:{city:'city',landmark:'landmark',historic_area:'historic area',museum:'museum',natural_place:'natural place',other:'destination'},
-  es:{city:'ciudad',landmark:'monumento',historic_area:'zona histórica',museum:'museo',natural_place:'espacio natural',other:'destino'},
-  fr:{city:'ville',landmark:'monument',historic_area:'quartier historique',museum:'musée',natural_place:'site naturel',other:'destination'},
-  it:{city:'città',landmark:'monumento',historic_area:'area storica',museum:'museo',natural_place:'luogo naturale',other:'destinazione'},
-  nl:{city:'stad',landmark:'bezienswaardigheid',historic_area:'historisch gebied',museum:'museum',natural_place:'natuurgebied',other:'bestemming'}
-}
-const DISCOVERY = {
-  cs:{heading:'Pokračujte v objevování Evropy',intro:'Osm nejbližších dalších destinací podle přímé vzdálenosti, bez ohledu na hranice regionů a států.',distance:'přibližně'},
-  de:{heading:'Europa weiter entdecken',intro:'Die acht nächstgelegenen weiteren Ziele nach Luftlinienentfernung – unabhängig von Regional- und Staatsgrenzen.',distance:'ca.'},
-  en:{heading:'Keep exploring Europe',intro:'The eight closest other destinations by straight-line distance, regardless of regional or national borders.',distance:'approx.'},
-  es:{heading:'Sigue descubriendo Europa',intro:'Los otros ocho destinos más cercanos en línea recta, sin importar las fronteras regionales o nacionales.',distance:'aprox.'},
-  fr:{heading:'Continuez à explorer l’Europe',intro:'Les huit autres destinations les plus proches à vol d’oiseau, sans tenir compte des frontières régionales ou nationales.',distance:'env.'},
-  it:{heading:'Continua a esplorare l’Europa',intro:'Le altre otto destinazioni più vicine in linea d’aria, senza considerare i confini regionali o nazionali.',distance:'circa'},
-  nl:{heading:'Ontdek verder in Europa',intro:'De acht dichtstbijzijnde andere bestemmingen in vogelvlucht, ongeacht regionale of landsgrenzen.',distance:'ca.'}
-}
 function esc(value=''){return String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]))}
 function mapUrl(lang){const p=new URLSearchParams({view:'map',country:'CZ',lat:CENTER.lat,lon:CENTER.lon,zoom:CENTER.zoom,lang});return '/?'+p.toString()}
 async function relatedHtml(lang){
@@ -179,7 +161,7 @@ export async function onRequestGet({params}){
 <body><div class="shell"><header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
 <main><section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${esc(COUNTRY[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">Dvůr Králové nad Labem</span></nav><div class="hero-grid"><div class="copy"><div class="kicker">${esc(t.kicker)}</div><h1>Dvůr Králové nad Labem</h1><p class="lead">${esc(t.lead)}</p><p class="map-support">${esc(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${esc(t.cta)} <span aria-hidden="true">↗</span></a></div>
 <figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="961" alt="${esc(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/User:Gabriela_Hojn%C3%A1" target="_blank" rel="noopener noreferrer">${PHOTO.author}</a> · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></section>
-<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${esc(t.storyTitle)}</h2><p>${esc(t.story)}</p><div class="fact"><strong>${esc(t.factLabel)}</strong> ${esc(t.fact)}</div></article></section>${await relatedHtml(lang)}</main>
+<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${esc(t.storyTitle)}</h2><p>${esc(t.story)}</p><div class="fact"><strong>${esc(t.factLabel)}</strong> ${esc(t.fact)}</div></article></section></main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia">${esc(t.back)} ↗</a></footer></div></body></html>`
   return new Response(html,{headers:{'content-type':'text/html; charset=utf-8','cache-control':'public, max-age=300, s-maxage=1800','x-content-type-options':'nosniff'}})
 }
