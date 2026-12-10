@@ -1,5 +1,5 @@
 {
-  "registry_version": 262,
+  "registry_version": 263,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -3796,6 +3796,46 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "cz-lovosice",
+      "name": "Lovosice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/lovosice",
+      "source_file": "functions/[lang]/places/czechia/lovosice.js",
+      "coordinates": {
+        "lat": 50.5152742,
+        "lon": 14.0510895
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lovosice",
+        "de": "Lobositz",
+        "en": "Lovosice",
+        "es": "Lovosice",
+        "fr": "Lovosice",
+        "it": "Lovosice",
+        "nl": "Lovosice"
+      },
+      "aliases": [
+        "Lobositz"
+      ],
+      "editorial_notes": "Historické město na levém břehu Labe s archeologickými doklady pravěkého osídlení a první písemnou zmínkou z roku 1143. Roku 1600 získalo městská práva; bitva u Lovosic 1. října 1756 patřila k prvním střetům sedmileté války. Železnice Praha–Drážďany podpořila průmyslový rozvoj v polovině 19. století. Mezi výrazné památky patří barokní kostel sv. Václava z roku 1745 a Pfannschmidtova vila z roku 1887. Lovoš a nedaleká Porta Bohemica propojují město s krajinou Českého středohoří. Mapové zaměření landing page využívá souřadnice městského centra a širšího historického jádra Lovosic."
+    },
+    {
       "id": "cz-luhacovice",
       "name": "Luhačovice",
       "country_code": "CZ",
@@ -6074,6 +6114,48 @@
         "Rossitz"
       ],
       "editorial_notes": "Historické město nad údolím Bobravy s gotickými kořeny a renesančním zámkem Žerotínů. Jan starší ze Žerotína získal panství roku 1562; roku 1607 zámek hostil důležitá jednání o moravsko-rakousko-uherské konfederaci. Charakteristické jsou arkádové nádvoří, renesanční a barokní štukové stropy a kryt civilní obrany pod zámeckou zahradou. Historické jádro města se soustředí kolem zámku a zámecké zahrady.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-roudnice-nad-labem",
+      "name": "Roudnice nad Labem",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/roudnice-nad-labem",
+      "source_file": "functions/[lang]/places/czechia/roudnice-nad-labem.js",
+      "coordinates": {
+        "lat": 50.425205,
+        "lon": 14.260465
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Roudnice nad Labem",
+        "de": "Raudnitz an der Elbe",
+        "en": "Roudnice nad Labem",
+        "es": "Roudnice nad Labem",
+        "fr": "Roudnice nad Labem",
+        "it": "Roudnice nad Labem",
+        "nl": "Roudnice nad Labem"
+      },
+      "aliases": [
+        "Raudnitz an der Elbe",
+        "Raudnitz"
+      ],
+      "editorial_notes": "Historické město na Labi, poprvé písemně doložené roku 1167. Významné památky: zámek Lobkowicz s románskými kořeny z konce 12. století a barokní přestavbou z let 1652–1684, věž Hláska jako pozůstatek městského opevnění, Kratochvílova rozhledna z roku 1934. Město je přirozeným východiskem k hoře Říp a do krajiny Podřipska.",
       "created_from": "new_city_landing_page"
     },
     {
@@ -10337,46 +10419,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-lovosice",
-      "name": "Lovosice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/lovosice",
-      "source_file": "functions/[lang]/places/czechia/lovosice.js",
-      "coordinates": {
-        "lat": 50.5152742,
-        "lon": 14.0510895
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lovosice",
-        "de": "Lobositz",
-        "en": "Lovosice",
-        "es": "Lovosice",
-        "fr": "Lovosice",
-        "it": "Lovosice",
-        "nl": "Lovosice"
-      },
-      "aliases": [
-        "Lobositz"
-      ],
-      "editorial_notes": "Historické město na levém břehu Labe s archeologickými doklady pravěkého osídlení a první písemnou zmínkou z roku 1143. Roku 1600 získalo městská práva; bitva u Lovosic 1. října 1756 patřila k prvním střetům sedmileté války. Železnice Praha–Drážďany podpořila průmyslový rozvoj v polovině 19. století. Mezi výrazné památky patří barokní kostel sv. Václava z roku 1745 a Pfannschmidtova vila z roku 1887. Lovoš a nedaleká Porta Bohemica propojují město s krajinou Českého středohoří. Mapové zaměření landing page využívá souřadnice městského centra a širšího historického jádra Lovosic."
     }
   ],
   "version": 252
