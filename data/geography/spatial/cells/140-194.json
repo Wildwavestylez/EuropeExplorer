@@ -659,6 +659,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-rip",
+      "name": "Hora Říp",
+      "route": "/places/czechia/rip",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 50.3865364,
+        "lon": 14.2896234
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hora Říp",
+        "de": "Berg Říp",
+        "en": "Mount Říp",
+        "es": "Monte Říp",
+        "fr": "Mont Říp",
+        "it": "Monte Říp",
+        "nl": "Berg Říp"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-roudnice-nad-labem",
       "name": "Roudnice nad Labem",
       "route": "/places/czechia/roudnice-nad-labem",
