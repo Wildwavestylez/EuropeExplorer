@@ -8,11 +8,11 @@ const CENTER = { lat: '50.75973', lon: '14.55722', zoom: '17' }
 const DESTINATION = { lat: 50.759731, lon: 14.557217 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Novy_Bor_glasmuseum.jpg",
-  "filePage": "https://commons.wikimedia.org/wiki/File:Novy_Bor_glasmuseum.jpg",
-  "author": "Weefemwe / Wikimedia Commons",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Kostel_Nanebevzet%C3%AD_P._Marie%2C_Nov%C3%BD_Bor%2C_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_05.JPG",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Kostel_Nanebevzet%C3%AD_P._Marie,_Nov%C3%BD_Bor,_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_05.JPG",
+  "author": "Wikimedia Commons (autor viz stránka souboru)",
+  "license": "Licence uvedena na Wikimedia Commons",
+  "licenseUrl": "https://commons.wikimedia.org/wiki/File:Kostel_Nanebevzet%C3%AD_P._Marie,_Nov%C3%BD_Bor,_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_05.JPG"
 }
 const COUNTRY = { cs: 'Česká republika', de: 'Tschechien', en: 'Czechia', es: 'Chequia', fr: 'Tchéquie', it: 'Cechia', nl: 'Tsjechië' }
 const region = regionRegistry.regions.find(item => item.id === 'cz-north-bohemia')
@@ -28,7 +28,7 @@ const LANGS = {
     "storyTitle": "Jak se z malé osady stalo město skla",
     "factLabel": "Věděli jste?",
     "fact": "Sklářské muzeum sídlí v empírové budově z roku 1804; zdejší muzeum založil sklářský spolek roku 1893.",
-    "imageAlt": "Historická budova Sklářského muzea na náměstí Míru v Novém Boru",
+    "imageAlt": "Kostel Nanebevzetí Panny Marie na náměstí Míru v Novém Boru",
     "back": "Zpět na Europe Explorer",
     "story": "Nový Bor vyrostl z malé osady, která vznikla roku 1692 rozdělením opuštěného statku. Zlom přišel s rodem Kinských: roku 1710 získal panství a na jeho žádost povýšila Marie Terezie 26. února 1757 Nový Bor na město. Jeho budoucnost však neurčovala jen nová městská práva. V podhůří Lužických hor už mělo sklářství dlouhou tradici a zdejší obchodníci, brusiči, rytci i malíři dokázali proměnit sklo v exportní zboží známé daleko za hranicemi. Sklářské muzeum sídlí v empírové budově z roku 1804; muzeum zde založil sklářský spolek roku 1893. Na náměstí Míru mu dělá společnost pozdně barokní kostel Nanebevzetí Panny Marie s cennými rokokovými varhanami. Nový Bor tak není jen místem, kde se sklo vyrábělo: po generace se tu zušlechťovalo, obchodovalo s ním a předávalo řemeslo dál."
   },
@@ -43,7 +43,7 @@ const LANGS = {
     "storyTitle": "Wie Glas aus einer kleinen Siedlung eine Stadt machte",
     "factLabel": "Schon gewusst?",
     "fact": "Das Glasmuseum befindet sich in einem Empiregebäude von 1804; gegründet wurde es 1893 von einer Vereinigung der Glasarbeiter.",
-    "imageAlt": "Historisches Glasmuseum am Friedensplatz in Nový Bor",
+    "imageAlt": "Mariä-Himmelfahrt-Kirche am Friedensplatz in Nový Bor",
     "back": "Zurück zu Europe Explorer",
     "story": "Nový Bor entstand 1692 auf dem Gelände eines verlassenen Hofes. Die Familie Kinsky übernahm 1710 die Herrschaft; auf ihre Bitte erhob Maria Theresia den Ort am 26. Februar 1757 zur Stadt. Seine Zukunft prägte vor allem das Glas. In den Ausläufern des Lausitzer Gebirges hatten Glasherstellung und Veredelung lange Tradition. Händler, Schleifer, Graveure und Glasmaler machten daraus ein Gewerbe, dessen Erzeugnisse weit über Böhmen hinaus bekannt wurden. Das Glasmuseum befindet sich in einem Empiregebäude von 1804 und wurde 1893 von einer Vereinigung der Glasarbeiter gegründet. Am Friedensplatz steht auch die spätbarocke Mariä-Himmelfahrt-Kirche mit ihrer Rokokoorgel. Nový Bor war nicht nur ein Ort der Glasproduktion: Hier wurde Glas veredelt, gehandelt und das Wissen weitergegeben."
   },
@@ -58,7 +58,7 @@ const LANGS = {
     "storyTitle": "How glass shaped a town",
     "factLabel": "Did you know?",
     "fact": "The Glass Museum occupies an Empire-style building from 1804; it was founded in 1893 by a local glassworkers’ association.",
-    "imageAlt": "Historic Glass Museum building on Míru Square in Nový Bor",
+    "imageAlt": "Church of the Assumption on Míru Square in Nový Bor",
     "back": "Back to Europe Explorer",
     "story": "Nový Bor began in 1692 on the land of an abandoned farm. The Kinsky family acquired the estate in 1710, and at the count’s request Maria Theresa granted the place town status on 26 February 1757. Its future was shaped above all by glass. In the foothills of the Lusatian Mountains, glassmaking and decoration had deep roots. Merchants, cutters, engravers and painters built a trade whose products travelled far beyond Bohemia. The Glass Museum occupies an Empire-style building from 1804; it was founded here in 1893 by a glassworkers’ association. Míru Square is also marked by the late-Baroque Church of the Assumption and its Rococo organ. Nový Bor became more than a place where glass was made: it was refined, traded and its skills passed on."
   },
@@ -73,7 +73,7 @@ const LANGS = {
     "storyTitle": "El vidrio que dio forma a una ciudad",
     "factLabel": "¿Sabías que…?",
     "fact": "El Museo del Vidrio ocupa un edificio de estilo Imperio de 1804 y fue fundado en 1893 por una asociación local de trabajadores del vidrio.",
-    "imageAlt": "Edificio histórico del Museo del Vidrio en la plaza Míru de Nový Bor",
+    "imageAlt": "Iglesia de la Asunción en la plaza Míru de Nový Bor",
     "back": "Volver a Europe Explorer",
     "story": "Nový Bor nació en 1692 en los terrenos de una granja abandonada. La familia Kinsky adquirió el señorío en 1710 y, a petición del conde, María Teresa concedió al lugar el título de ciudad el 26 de febrero de 1757. Su futuro lo marcó sobre todo el vidrio. En las estribaciones de los montes de Lusacia, su fabricación y decoración tenían profundas raíces. Comerciantes, talladores, grabadores y pintores desarrollaron un oficio cuyos productos viajaban más allá de Bohemia. El Museo del Vidrio ocupa un edificio de estilo Imperio de 1804 y fue fundado allí en 1893 por una asociación de trabajadores del vidrio. En la plaza Míru se alza también la iglesia tardobarroca de la Asunción. Nový Bor no fue solo un lugar de fabricación: aquí el vidrio se perfeccionó y comercializó."
   },
@@ -88,7 +88,7 @@ const LANGS = {
     "storyTitle": "Le verre qui a façonné une ville",
     "factLabel": "Le saviez-vous ?",
     "fact": "Le musée du Verre occupe un bâtiment de style Empire datant de 1804 ; il fut fondé en 1893 par une association locale d’ouvriers verriers.",
-    "imageAlt": "Bâtiment historique du musée du Verre sur la place Míru à Nový Bor",
+    "imageAlt": "Église de l’Assomption sur la place Míru à Nový Bor",
     "back": "Retour à Europe Explorer",
     "story": "Nový Bor naquit en 1692 sur les terres d’une ferme abandonnée. La famille Kinsky acquit le domaine en 1710 et, à la demande du comte, Marie-Thérèse accorda au lieu le statut de ville le 26 février 1757. Mais son avenir fut surtout façonné par le verre. Dans les contreforts des monts de Lusace, sa fabrication et sa décoration avaient de profondes racines. Marchands, tailleurs, graveurs et peintres développèrent un métier dont les produits circulaient au-delà de la Bohême. Le musée du Verre occupe un bâtiment de style Empire de 1804 ; il fut fondé ici en 1893 par une association d’ouvriers verriers. La place Míru accueille aussi l’église de l’Assomption, de style baroque tardif. Nový Bor n’était pas seulement un lieu de fabrication : le verre y était travaillé, commercialisé."
   },
@@ -103,7 +103,7 @@ const LANGS = {
     "storyTitle": "Il vetro che ha dato forma a una città",
     "factLabel": "Lo sapevi?",
     "fact": "Il Museo del Vetro ha sede in un edificio in stile Impero del 1804; fu fondato nel 1893 da un’associazione locale di lavoratori del vetro.",
-    "imageAlt": "Edificio storico del Museo del Vetro sulla piazza Míru a Nový Bor",
+    "imageAlt": "Chiesa dell’Assunzione sulla piazza Míru a Nový Bor",
     "back": "Torna a Europe Explorer",
     "story": "Nový Bor nacque nel 1692 sui terreni di una fattoria abbandonata. La famiglia Kinsky acquisì la tenuta nel 1710 e, su richiesta del conte, Maria Teresa elevò il villaggio al rango di città il 26 febbraio 1757. Il suo futuro fu segnato soprattutto dal vetro. Ai piedi dei Monti Lusaziani la lavorazione e la decorazione del vetro avevano radici profonde. Commercianti, molatori, incisori e pittori svilupparono un’attività i cui prodotti raggiunsero mercati oltre la Boemia. Il Museo del Vetro ha sede in un edificio in stile Impero del 1804; fu fondato nel 1893 da un’associazione di lavoratori del vetro. Sulla piazza Míru sorge anche la chiesa tardobarocca dell’Assunzione. Nový Bor non fu soltanto un luogo di produzione: qui il vetro veniva rifinito, commerciato e il sapere artigiano trasmesso."
   },
@@ -118,7 +118,7 @@ const LANGS = {
     "storyTitle": "Hoe glas een stad vormgaf",
     "factLabel": "Wist je dat?",
     "fact": "Het Glasmuseum is gevestigd in een Empiregebouw uit 1804 en werd in 1893 opgericht door een plaatselijke vereniging van glasarbeiders.",
-    "imageAlt": "Historisch Glasmuseum aan het Míru-plein in Nový Bor",
+    "imageAlt": "Maria-Hemelvaartkerk aan het Míru-plein in Nový Bor",
     "back": "Terug naar Europe Explorer",
     "story": "Nový Bor ontstond in 1692 op het terrein van een verlaten boerderij. De familie Kinsky verwierf het landgoed in 1710 en op verzoek van de graaf verleende Maria Theresia de plaats op 26 februari 1757 stadsrechten. Toch werd de toekomst vooral door glas bepaald. In de uitlopers van het Lausitzer Gebergte hadden glasbewerking en veredeling diepe wortels. Handelaren, slijpers, graveurs en glasschilders maakten er een bedrijfstak van waarvan de producten ver buiten Bohemen bekend werden. Het Glasmuseum is gevestigd in een Empiregebouw uit 1804 en werd in 1893 opgericht door een vereniging van glasarbeiders. Aan het Míru-plein staat de laatbarokke Maria-Hemelvaartkerk. Nový Bor was niet alleen een plaats waar glas werd gemaakt: het werd er verfijnd, verhandeld en het ambacht werd doorgegeven."
   }
@@ -157,7 +157,7 @@ export async function onRequestGet({ params }) {
     '<title>' + escapeHtml(t.title) + '</title><meta name="description" content="' + escapeHtml(t.description) + '">',
     '<link rel="canonical" href="' + canonical + '"><link rel="alternate" hreflang="x-default" href="' + SITE + '/en' + SLUG + '">' + alternates,
     '<meta name="robots" content="index,follow,max-image-preview:large">',
-    '<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="' + t.locale + '"><meta property="og:title" content="' + escapeHtml(t.title) + '"><meta property="og:description" content="' + escapeHtml(t.description) + '"><meta property="og:url" content="' + canonical + '"><meta property="og:image" content="' + PHOTO.src + '"><meta property="og:image:secure_url" content="' + PHOTO.src + '"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="' + escapeHtml(t.imageAlt) + '"><meta property="og:image:width" content="3648"><meta property="og:image:height" content="2736">',
+    '<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="' + t.locale + '"><meta property="og:title" content="' + escapeHtml(t.title) + '"><meta property="og:description" content="' + escapeHtml(t.description) + '"><meta property="og:url" content="' + canonical + '"><meta property="og:image" content="' + PHOTO.src + '"><meta property="og:image:secure_url" content="' + PHOTO.src + '"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="' + escapeHtml(t.imageAlt) + '"><meta property="og:image:width" content="2336"><meta property="og:image:height" content="3504">',
     '<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="' + PHOTO.src + '"><meta name="twitter:image:alt" content="' + escapeHtml(t.imageAlt) + '">',
     '<script type="application/ld+json">' + JSON.stringify(jsonLd).replace(/</g, '\\u003c') + '</script>',
     '<style>',
