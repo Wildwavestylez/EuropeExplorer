@@ -256,6 +256,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-lovosice",
+      "name": "Lovosice",
+      "route": "/places/czechia/lovosice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.5152742,
+        "lon": 14.0510895
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lovosice",
+        "de": "Lobositz",
+        "en": "Lovosice",
+        "es": "Lovosice",
+        "fr": "Lovosice",
+        "it": "Lovosice",
+        "nl": "Lovosice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-lysa-nad-labem",
       "name": "Lysá nad Labem",
       "route": "/places/czechia/lysa-nad-labem",
