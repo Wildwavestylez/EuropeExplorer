@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-bezdez",
+      "name": "Bezděz",
+      "route": "/places/czechia/bezdez",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 50.5390411,
+        "lon": 14.7198908
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Bezděz",
+        "de": "Burg Bezděz",
+        "en": "Bezděz Castle",
+        "es": "Castillo de Bezděz",
+        "fr": "Château de Bezděz",
+        "it": "Castello di Bezděz",
+        "nl": "Kasteel Bezděz"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-brandys-nad-labem-stara-boleslav",
       "name": "Brandýs nad Labem-Stará Boleslav",
       "route": "/places/czechia/brandys-nad-labem-stara-boleslav",

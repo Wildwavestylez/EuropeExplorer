@@ -1,5 +1,5 @@
 {
-  "registry_version": 277,
+  "registry_version": 278,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -10850,6 +10850,50 @@
         "Mácháč"
       ],
       "editorial_notes": "Významná rekreační a přírodní lokalita u Doks a Starých Splavů. Historický Velký Dokeský rybník založil podle pramenů Karel IV. roku 1366/1367; dnešní název Máchovo jezero se rozšířil později. Reprezentativní bod odpovídá ověřeným souřadnicím vodní plochy. Obsah propojuje písečné pláže, výletní lodní dopravu, výhled na Bezděz a chráněné mokřady NPP Swamp. Nejde o obecnou stránku Máchova kraje.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-bezdez",
+      "name": "Bezděz",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/bezdez",
+      "source_file": "functions/[lang]/places/czechia/bezdez.js",
+      "coordinates": {
+        "lat": 50.5390411,
+        "lon": 14.7198908
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Bezděz",
+        "de": "Burg Bezděz",
+        "en": "Bezděz Castle",
+        "es": "Castillo de Bezděz",
+        "fr": "Château de Bezděz",
+        "it": "Castello di Bezděz",
+        "nl": "Kasteel Bezděz"
+      },
+      "aliases": [
+        "Bezděz Castle",
+        "Burg Bezděz",
+        "Hrad Bezděz"
+      ],
+      "editorial_notes": "Samostatná globální památková destinace bez rodičovské vazby. Královský raně gotický hrad založený Přemyslem Otakarem II. roku 1264; roku 1279 zde byli vězněni mladý Václav II. a královna Kunhuta. Významné části: kaple sv. Michaela, královský palác, Čertova věž a Velká věž s vyhlídkou na Máchovo jezero a severní Čechy. Hrad byl v 17. století benediktinským poutním místem, po zrušení kláštera roku 1785 zpustl a v 19. století inspiroval romantiky včetně K. H. Máchy. Souřadnice: 50.5390411, 14.7198908. Hero fotografie: Tomas Cermak, Wikimedia Commons, CC BY-SA 2.0. Zdroje: https://www.hrad-bezdez.cz/cs/o-hradu/historie ; https://www.hrad-bezdez.cz/cs/o-hradu ; https://commons.wikimedia.org/wiki/File:Bezdez_0.jpg",
       "created_from": "new_destination_landing_page"
     }
   ],
