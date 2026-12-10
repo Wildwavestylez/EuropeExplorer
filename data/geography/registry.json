@@ -1,5 +1,5 @@
 {
-  "registry_version": 272,
+  "registry_version": 273,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -5951,6 +5951,52 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "cz-pravcicka-brana",
+      "name": "Pravčická brána",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/pravcicka-brana",
+      "source_file": "functions/[lang]/places/czechia/pravcicka-brana.js",
+      "coordinates": {
+        "lat": 50.883978,
+        "lon": 14.281381
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pravčická brána",
+        "de": "Prebischtor",
+        "en": "Pravčická brána",
+        "es": "Pravčická brána",
+        "fr": "Pravčická brána",
+        "it": "Pravčická brána",
+        "nl": "Pravčická brána"
+      },
+      "aliases": [
+        "Prebischtor",
+        "Pravcice Gate",
+        "Pravčice Gate",
+        "Pravcicka Gate",
+        "Prebisch Gate"
+      ],
+      "editorial_notes": "Monumentální přírodní pískovcový skalní oblouk v Národním parku České Švýcarsko, největší přírodní pískovcový oblouk v Evropě. Rozpětí oblouku přibližně 26,5 m, výška otvoru přibližně 16 m, vrchol přibližně 21 m nad úpatím. Pískovcové vrstvy se ukládaly na dně křídového moře asi před 90 miliony let; tvar vznikal následnou erozí. Turistické zázemí: první výčep a vstupné od roku 1827; výletní hotel Prebischtor (dnešní Sokolí hnízdo) postaven roku 1881 na příkaz Edmunda Clary-Aldringena. Národní park založen roku 2000. Oblouk je chráněn, na jeho vrchol se nevstupuje. Reprezentativní bod: 50.883978, 14.281381; mapový výřez zahrnuje oblouk, Sokolí hnízdo a okolní vyhlídky. Hero foto: Morpat3, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "new_landmark_landing_page",
+      "discovery_scope": "global"
     },
     {
       "id": "cz-prerov",
