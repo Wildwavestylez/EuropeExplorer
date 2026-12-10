@@ -4,6 +4,7 @@ import registry from "../../data/geography/registry.json" with { type: "json" };
 import relations from "./relation-shard-fixture.mjs";
 import {destinationDiscoveryHtml} from "../../functions/_lib/destination-discovery.js";
 import {localClusterDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
+import {getLocalLandmarkRelations} from "../../functions/_lib/local-relations-loader.js";
 import ladispoliRelations from "../../data/geography/relations/it-ladispoli.json" with { type: "json" };
 import {onRequest} from "../../functions/[lang]/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
@@ -118,8 +119,14 @@ test("Prague is a global city hub with ten isolated local landmark guides",async
    assert.doesNotMatch(memberHtml,/id="destination-discovery"/,landmark.id+" "+lang+" is excluded from global discovery");
    const localSection=memberHtml.match(/<section id="destination-local-landmarks"[\s\S]*?<\/section>/)?.[0]||"";
    assert.ok(localSection,"local landmark section is extractable");
-   for(const peer of landmarks.filter(other=>other.id!==landmark.id))assert.ok(localSection.includes('href="/'+lang+peer.route+'"'),landmark.id+" links to "+peer.id);
-   assert.ok(!localSection.includes('href="/'+lang+landmark.route+'"'),landmark.id+" does not link to itself");
+   const expectedRelations=await getLocalLandmarkRelations(landmark.id);
+    const expectedPeers=expectedRelations?.[lang]||[];
+    assert.equal(expectedPeers.length,8,landmark.id+" "+lang+" has exactly eight nearest local peers");
+    for(const peer of landmarks.filter(other=>other.id!==landmark.id)){
+     const linked=localSection.includes('href="/'+lang+peer.route+'"');
+     assert.equal(linked,expectedPeers.some(item=>item.id===peer.id),landmark.id+" nearest-eight membership for "+peer.id);
+    }
+    assert.ok(!localSection.includes('href="/'+lang+landmark.route+'"'),landmark.id+" does not link to itself");
   }
  }
 });
