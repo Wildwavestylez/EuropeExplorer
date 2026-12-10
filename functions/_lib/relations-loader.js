@@ -12,6 +12,7 @@ const loaders = {
   "cz-bechyne": () => import("../../data/geography/relations/cz-bechyne.json", { assert: { type: "json" } }),
   "cz-benesov": () => import("../../data/geography/relations/cz-benesov.json", { assert: { type: "json" } }),
   "cz-beroun": () => import("../../data/geography/relations/cz-beroun.json", { assert: { type: "json" } }),
+  "cz-bilina": () => import("../../data/geography/relations/cz-bilina.json", { assert: { type: "json" } }),
   "cz-bitva-u-slavkova": () => import("../../data/geography/relations/cz-bitva-u-slavkova.json", { assert: { type: "json" } }),
   "cz-blansko": () => import("../../data/geography/relations/cz-blansko.json", { assert: { type: "json" } }),
   "cz-blatna": () => import("../../data/geography/relations/cz-blatna.json", { assert: { type: "json" } }),

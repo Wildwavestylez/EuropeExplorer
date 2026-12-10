@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-bilina",
+      "name": "Bílina",
+      "route": "/places/czechia/bilina",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.54854,
+        "lon": 13.77536
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bílina",
+        "de": "Bilin",
+        "en": "Bílina",
+        "es": "Bílina",
+        "fr": "Bílina",
+        "it": "Bílina",
+        "nl": "Bílina"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-chomutov",
       "name": "Chomutov",
       "route": "/places/czechia/chomutov",
