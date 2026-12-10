@@ -339,7 +339,7 @@ test("Prague Strahov Monastery renders seven localized landmark pages with verif
   assert.ok(html.includes("view=map"),lang+": map CTA");
   assert.ok(html.includes("hreflang"),lang+": localized alternates");
   assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark nearest-eight section");
-  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/)?.[1];
+  const story=html.split('<section class="story"\')[1]?.split('<p>\')[1]?.split('</p>\')[0];
   assert.ok(story&&story.length>=700&&story.length<=800,lang+": editorial story length "+(story?.length||0));
  }
  const hub=await localLandmarkDiscoveryHtml("cs","cz-prague");
