@@ -7,8 +7,8 @@ const CENTER={lat:'50.368653',lon:'15.632606',zoom:'16'}
 const DESTINATION={lat:50.368653,lon:15.632606}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={
-  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Socha%C5%99sk%C3%BD_park_na_vrchu_Gotthard_v_Ho%C5%99ic%C3%ADch_01.jpg",
-  "filePage": "https://commons.wikimedia.org/wiki/File:Socha%C5%99sk%C3%BD_park_na_vrchu_Gotthard_v_Ho%C5%99ic%C3%ADch_01.jpg",
+  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ka%C5%A1na_na_n%C3%A1m%C4%9Bst%C3%AD_Ji%C5%99%C3%ADho_z_Pod%C4%9Bbrad_v_Ho%C5%99ic%C3%ADch.jpg",
+  "filePage": "https://commons.wikimedia.org/wiki/File:Ka%C5%A1na_na_n%C3%A1m%C4%9Bst%C3%AD_Ji%C5%99%C3%ADho_z_Pod%C4%9Bbrad_v_Ho%C5%99ic%C3%ADch.jpg",
   "author": "Petr1888",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -26,7 +26,7 @@ const LANGS={
     "storyTitle": "Město, které proměnilo kámen v umění",
     "factLabel": "Věděli jste?",
     "fact": "Hořická sochařsko-kamenická škola byla založena roku 1884 jako první odborná škola svého druhu v tehdejším Rakousko-Uhersku.",
-    "imageAlt": "Kamenné plastiky v sochařském parku na vrchu Gothard v Hořicích",
+    "imageAlt": "Kamenná kašna na náměstí Jiřího z Poděbrad v Hořicích",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -40,7 +40,7 @@ const LANGS={
     "storyTitle": "Eine Stadt, die Stein in Kunst verwandelt",
     "factLabel": "Schon gewusst?",
     "fact": "Die Fachschule für Bildhauerei und Steinmetzkunst wurde 1884 als erste ihrer Art in der damaligen Österreichisch-Ungarischen Monarchie gegründet.",
-    "imageAlt": "Steinskulpturen im Skulpturenpark auf dem Gothard-Hügel in Hořice",
+    "imageAlt": "Der steinerne Brunnen auf dem Platz Jiřího z Poděbrad in Hořice",
     "back": "Zurück zu Europe Explorer"
   },
   "en": {
@@ -54,7 +54,7 @@ const LANGS={
     "storyTitle": "A town that turned stone into art",
     "factLabel": "Did you know?",
     "fact": "Hořice founded its specialist school of sculpture and stonework in 1884, the first institution of its kind in the Austro-Hungarian monarchy.",
-    "imageAlt": "Stone sculptures in the sculpture park on Gothard Hill in Hořice",
+    "imageAlt": "The stone fountain in Jiřího z Poděbrad Square in Hořice",
     "back": "Back to Europe Explorer"
   },
   "es": {
@@ -68,7 +68,7 @@ const LANGS={
     "storyTitle": "Una ciudad que convirtió la piedra en arte",
     "factLabel": "¿Sabías que…?",
     "fact": "La escuela especializada en escultura y cantería de Hořice se fundó en 1884 y fue la primera de su tipo en la monarquía austrohúngara.",
-    "imageAlt": "Esculturas de piedra en el parque escultórico de la colina de Gothard, en Hořice",
+    "imageAlt": "La fuente de piedra en la plaza Jiřího z Poděbrad de Hořice",
     "back": "Volver a Europe Explorer"
   },
   "fr": {
@@ -82,7 +82,7 @@ const LANGS={
     "storyTitle": "Une ville qui a transformé la pierre en art",
     "factLabel": "Le saviez-vous ?",
     "fact": "L’école spécialisée de sculpture et de taille de pierre de Hořice fut fondée en 1884, première institution de ce type dans la monarchie austro-hongroise.",
-    "imageAlt": "Sculptures de pierre dans le parc de la colline de Gothard à Hořice",
+    "imageAlt": "La fontaine en pierre sur la place Jiřího z Poděbrad à Hořice",
     "back": "Retour à Europe Explorer"
   },
   "it": {
@@ -96,7 +96,7 @@ const LANGS={
     "storyTitle": "Una città che ha trasformato la pietra in arte",
     "factLabel": "Lo sapevi?",
     "fact": "La scuola specializzata in scultura e lavorazione della pietra di Hořice fu fondata nel 1884, la prima del suo genere nella monarchia austro-ungarica.",
-    "imageAlt": "Sculture in pietra nel parco sulla collina di Gothard a Hořice",
+    "imageAlt": "La fontana in pietra nella piazza Jiřího z Poděbrad a Hořice",
     "back": "Torna a Europe Explorer"
   },
   "nl": {
@@ -110,7 +110,7 @@ const LANGS={
     "storyTitle": "Een stad die steen in kunst veranderde",
     "factLabel": "Wist je dat?",
     "fact": "De vakschool voor beeldhouwkunst en steenbewerking in Hořice werd in 1884 opgericht als de eerste in haar soort in de Oostenrijks-Hongaarse monarchie.",
-    "imageAlt": "Stenen beelden in het beeldenpark op de Gothardheuvel in Hořice",
+    "imageAlt": "De stenen fontein op het plein Jiřího z Poděbrad in Hořice",
     "back": "Terug naar Europe Explorer"
   }
 }
