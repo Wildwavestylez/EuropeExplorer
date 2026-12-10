@@ -101,6 +101,37 @@
       "publication_status": "published"
     },
     {
+      "id": "cz-litvinov",
+      "name": "Litvínov",
+      "route": "/places/czechia/litvinov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.599369,
+        "lon": 13.61383
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Litvínov",
+        "de": "Oberleutensdorf",
+        "en": "Litvínov",
+        "es": "Litvínov",
+        "fr": "Litvínov",
+        "it": "Litvínov",
+        "nl": "Litvínov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-louny",
       "name": "Louny",
       "route": "/places/czechia/louny",

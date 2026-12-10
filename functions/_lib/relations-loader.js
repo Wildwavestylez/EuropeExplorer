@@ -87,6 +87,7 @@ const loaders = {
   "cz-litomerice": () => import("../../data/geography/relations/cz-litomerice.json", { assert: { type: "json" } }),
   "cz-litomysl": () => import("../../data/geography/relations/cz-litomysl.json", { assert: { type: "json" } }),
   "cz-litovel": () => import("../../data/geography/relations/cz-litovel.json", { assert: { type: "json" } }),
+  "cz-litvinov": () => import("../../data/geography/relations/cz-litvinov.json", { assert: { type: "json" } }),
   "cz-louny": () => import("../../data/geography/relations/cz-louny.json", { assert: { type: "json" } }),
   "cz-luhacovice": () => import("../../data/geography/relations/cz-luhacovice.json", { assert: { type: "json" } }),
   "cz-lysa-nad-labem": () => import("../../data/geography/relations/cz-lysa-nad-labem.json", { assert: { type: "json" } }),
