@@ -314,6 +314,8 @@ if (shouldRunCitySpecific('klasterec-nad-ohri')) {
       assert.ok(html.includes('lat=50.38464') && html.includes('lon=13.17111') && html.includes('zoom=16'), 'map deep link is centred on Klášterec nad Ohří for ' + locale)
       assert.ok(html.includes('id="destination-discovery"'), 'Europe-wide discovery section is rendered for ' + locale)
       assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, 'Klášterec shows exactly eight generated nearest destinations for ' + locale)
+      assert.ok(html.includes('href="/' + locale + '/places/czechia/kadan"'), 'Klášterec uses its own nearest-eight shard, beginning with Kadaň, for ' + locale)
+      assert.ok(!html.includes('href="/' + locale + '/places/czechia/jilemnice"'), 'Jilemnice relations must not leak into Klášterec for ' + locale)
       const story = extractStory(html, 'Klášterec nad Ohří', locale)
       assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
       assert.ok(story.includes('Vivat Bohemia'), 'porcelain history fact is present for ' + locale)
