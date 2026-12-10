@@ -175,6 +175,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/prague/loreta.js', slug: '/places/czechia/prague/loreta', name: 'Prague Loreto', lat: '50.0892717', lon: '14.3917633', entityType: 'TouristAttraction' },
   { file: 'czechia/prague/klementinum.js', slug: '/places/czechia/prague/klementinum', name: 'Clementinum', lat: '50.086590', lon: '14.416713', entityType: 'TouristAttraction' },
   { file: 'czechia/novy-bor.js', slug: '/places/czechia/novy-bor', name: 'Nový Bor', lat: '50.759731', lon: '14.557217', mapLat: '50.75973', mapLon: '14.55722', entityType: 'City' },
+  { file: 'czechia/tanvald.js', slug: '/places/czechia/tanvald', name: 'Tanvald', lat: '50.7375', lon: '15.30583' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
