@@ -1,5 +1,5 @@
 {
-  "registry_version": 258,
+  "registry_version": 259,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -1590,6 +1590,48 @@
       ],
       "editorial_notes": "Historické královské město a kulturní centrum Chodska; městská památková rezervace.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-duchcov",
+      "name": "Duchcov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/duchcov",
+      "source_file": "functions/[lang]/places/czechia/duchcov.js",
+      "coordinates": {
+        "lat": 50.6037667,
+        "lon": 13.7462083
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Duchcov",
+        "de": "Dux",
+        "en": "Duchcov",
+        "es": "Duchcov",
+        "fr": "Duchcov",
+        "it": "Duchcov",
+        "nl": "Duchcov"
+      },
+      "aliases": [
+        "Dux",
+        "Duchcov (Dux)"
+      ],
+      "editorial_notes": "Severočeské město s první písemnou zmínkou z roku 1240 a městskými právy od Jiřího z Poděbrad (1460). Zásadní stavební a kulturní rozvoj přinesli Valdštejnové, kteří panství získali roku 1642; barokní zámek podle projektu Jeana Baptista Matheye vznikl v letech 1675–1685. Evropský přesah městu dává Giacomo Casanova, jenž zde posledních třináct let života působil jako knihovník a sepsal své paměti. Městská stránka propojuje zámek, historické centrum a příběh Casanovy.",
+      "created_from": "city_landing_page"
     },
     {
       "id": "cz-dvur-kralove-nad-labem",
