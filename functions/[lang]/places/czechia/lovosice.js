@@ -8,9 +8,9 @@ const CENTER = { lat: '50.51527', lon: '14.05109', zoom: '16' }
 const DESTINATION = { lat: 50.5152742, lon: 14.0510895 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/9/9b/Lovosice%2C_Lovo%C5%A1%2C_pohled_na_m%C4%9Bsto_Lovosice.JPG',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Lovosice,_Lovoš,_pohled_na_město_Lovosice.JPG',
-  author: 'Aktron / Wikimedia Commons',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/b/bd/Lovosice-tower.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Lovosice-tower.jpg',
+  author: 'Miraceti / Wikimedia Commons',
   license: 'CC BY-SA 3.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
 }
@@ -28,7 +28,7 @@ const LANGS = {
     storyTitle: 'Od staré obchodní osady k městu na labské cestě',
     factLabel: 'Věděli jste?',
     fact: 'U Lovosic se 1. října 1756 odehrála první velká bitva sedmileté války mezi pruským a rakouským vojskem.',
-    imageAlt: 'Panoramatický pohled na Lovosice a labskou krajinu z vrchu Lovoš',
+    imageAlt: 'Historická radnice v Lovosicích s věžičkou',
     back: 'Zpět na Europe Explorer',
     story: 'Lovosice mají historii starší, než by napovídala jejich dnešní průmyslová tvář. Archeologické nálezy dokládají význam zdejšího místa už v pravěku; první písemná zmínka pochází z roku 1143, kdy kníže Vladislav II. daroval ves premonstrátům ze Strahova. V 16. století zdejší tvrz postupně získala podobu renesančního zámku a roku 1600 povýšil Adam z Valdštejna Lovosice na město. Do evropských dějin vstoupily také bitvou z 1. října 1756, která zahájila vojenské střetnutí sedmileté války mezi Pruskem a Rakouskem. V 19. století přivedla železnice spojující Prahu s Drážďany průmysl i nové obyvatele. Připomínkou starší elegance zůstává barokní kostel sv. Václava z roku 1745 a Pfannschmidtova vila z roku 1887. Nad městem se zvedá Lovoš a nedaleká Porta Bohemica otevírá cestu do Českého středohoří.'
   },
@@ -43,7 +43,7 @@ const LANGS = {
     storyTitle: 'Von der alten Handelssiedlung zur Stadt an der Elbe',
     factLabel: 'Schon gewusst?',
     fact: 'Bei Lovosice fand am 1. Oktober 1756 die erste große Schlacht des Siebenjährigen Krieges zwischen Preußen und Österreich statt.',
-    imageAlt: 'Panoramablick vom Berg Lovoš auf Lovosice und die Elbelandschaft',
+    imageAlt: 'Historisches Rathaus von Lovosice mit seinem Turm',
     back: 'Zurück zu Europe Explorer',
     story: 'Archäologische Funde belegen, dass Lovosice schon in vorgeschichtlicher Zeit ein bedeutender Ort war. Schriftlich erscheint das Dorf erstmals 1143, als Fürst Vladislav II. es dem Kloster Strahov schenkte. Im 16. Jahrhundert wurde die örtliche Feste zu einem Renaissance-Schloss umgebaut; 1600 erhob Adam von Waldstein Lovosice zur Stadt. Am 1. Oktober 1756 trafen bei Lovosice preußische und österreichische Truppen in einer Schlacht aufeinander, einem der ersten großen Gefechte des Siebenjährigen Krieges. Die Eisenbahn zwischen Prag und Dresden brachte ab 1850 neue Impulse für die Industrie. Die Barockkirche St. Wenzel von 1745 und die Pfannschmidt-Villa von 1887 erinnern an ältere Epochen. Über der Elbestadt erhebt sich der Lovoš; die nahe Porta Bohemica führt in das Böhmische Mittelgebirge.'
   },
@@ -58,7 +58,7 @@ const LANGS = {
     storyTitle: 'From an old trading settlement to an Elbe town',
     factLabel: 'Did you know?',
     fact: 'The first major battle of the Seven Years’ War, between Prussian and Austrian forces, took place near Lovosice on 1 October 1756.',
-    imageAlt: 'Panoramic view of Lovosice and the Elbe plain from Mount Lovoš',
+    imageAlt: 'Historic town hall of Lovosice with its tower',
     back: 'Back to Europe Explorer',
     story: 'Archaeological finds show that Lovosice was an important place in prehistoric times. The village first appears in written records in 1143, when Prince Vladislaus II donated it to Strahov Monastery. In the sixteenth century, the local fortress was rebuilt as a Renaissance château; in 1600 Adam of Waldstein granted Lovosice town status. On 1 October 1756, Prussian and Austrian troops fought near the town in one of the first major battles of the Seven Years’ War. The railway between Prague and Dresden brought new momentum to local industry from 1850. The Baroque Church of St Wenceslas, dating from 1745, and Pfannschmidt Villa, built in 1887, recall earlier eras. Mount Lovoš rises above the Elbe, and nearby Porta Bohemica leads into the Bohemian Uplands.'
   },
@@ -73,7 +73,7 @@ const LANGS = {
     storyTitle: 'De antiguo asentamiento comercial a ciudad del Elba',
     factLabel: '¿Sabías que…?',
     fact: 'La primera gran batalla de la guerra de los Siete Años entre Prusia y Austria tuvo lugar cerca de Lovosice el 1 de octubre de 1756.',
-    imageAlt: 'Vista panorámica de Lovosice y la llanura del Elba desde el monte Lovoš',
+    imageAlt: 'Ayuntamiento histórico de Lovosice con su torre',
     back: 'Volver a Europe Explorer',
     story: 'Los hallazgos arqueológicos demuestran que Lovosice ya era importante en tiempos prehistóricos. La primera mención escrita data de 1143, cuando el príncipe Vladislao II donó la aldea al monasterio de Strahov. En el siglo XVI, la fortaleza se convirtió en palacio renacentista y, en 1600, Adam de Valdštejn concedió a Lovosice el rango de ciudad. El 1 de octubre de 1756, tropas prusianas y austriacas se enfrentaron cerca en una de las primeras grandes batallas de la guerra de los Siete Años. El ferrocarril entre Praga y Dresde impulsó la industria desde 1850. La iglesia barroca de San Wenceslao, de 1745, y la villa Pfannschmidt de 1887 recuerdan otras épocas. El monte Lovoš domina la ciudad y la Porta Bohemica conduce a las Tierras Altas de Bohemia.'
   },
@@ -88,7 +88,7 @@ const LANGS = {
     storyTitle: 'D’un ancien comptoir commercial à une ville de l’Elbe',
     factLabel: 'Le saviez-vous ?',
     fact: 'La première grande bataille de la guerre de Sept Ans entre les armées prussienne et autrichienne eut lieu près de Lovosice le 1er octobre 1756.',
-    imageAlt: 'Vue panoramique de Lovosice et de la plaine de l’Elbe depuis le mont Lovoš',
+    imageAlt: 'Hôtel de ville historique de Lovosice et sa tour',
     back: 'Retour à Europe Explorer',
     story: 'Les découvertes archéologiques montrent que Lovosice était déjà important à la préhistoire. Le village apparaît dans les textes en 1143, lorsque le prince Vladislav II le donna au monastère de Strahov. Au XVIe siècle, la forteresse devint un château Renaissance ; en 1600, Adam de Valdštejn éleva Lovosice au rang de ville. Le 1er octobre 1756, Prussiens et Autrichiens s’affrontèrent près de la ville lors d’une des premières grandes batailles de la guerre de Sept Ans. Le chemin de fer entre Prague et Dresde stimula l’industrie à partir de 1850. L’église baroque Saint-Venceslas de 1745 et la villa Pfannschmidt de 1887 rappellent les époques précédentes. Le mont Lovoš domine la vallée de l’Elbe ; la Porta Bohemica ouvre la voie vers les Hautes Terres de Bohême.'
   },
@@ -103,7 +103,7 @@ const LANGS = {
     storyTitle: 'Da antico insediamento commerciale a città sull’Elba',
     factLabel: 'Lo sapevi?',
     fact: 'La prima grande battaglia della guerra dei Sette Anni tra Prussia e Austria si svolse vicino a Lovosice il 1º ottobre 1756.',
-    imageAlt: 'Veduta panoramica di Lovosice e della pianura dell’Elba dal monte Lovoš',
+    imageAlt: 'Municipio storico di Lovosice con la sua torre',
     back: 'Torna a Europe Explorer',
     story: 'I ritrovamenti archeologici dimostrano che Lovosice era importante già in epoca preistorica. Il villaggio compare nei documenti nel 1143, quando il principe Vladislao II lo donò al monastero di Strahov. Nel XVI secolo la fortezza divenne un castello rinascimentale; nel 1600 Adam di Valdštejn conferì a Lovosice il titolo di città. Il 1º ottobre 1756 truppe prussiane e austriache si scontrarono vicino alla città in una delle prime battaglie della guerra dei Sette Anni. La ferrovia tra Praga e Dresda diede impulso all’industria dal 1850. La chiesa barocca di San Venceslao del 1745 e Villa Pfannschmidt del 1887 ricordano le epoche precedenti. Il monte Lovoš domina la valle dell’Elba e la vicina Porta Bohemica apre la strada agli Altipiani boemi.'
   },
@@ -118,7 +118,7 @@ const LANGS = {
     storyTitle: 'Van oude handelsnederzetting tot stad aan de Elbe',
     factLabel: 'Wist je dat?',
     fact: 'De eerste grote veldslag van de Zevenjarige Oorlog tussen Pruisen en Oostenrijk vond op 1 oktober 1756 bij Lovosice plaats.',
-    imageAlt: 'Panoramisch uitzicht op Lovosice en de Elbevlakte vanaf de berg Lovoš',
+    imageAlt: 'Historisch stadhuis van Lovosice met zijn toren',
     back: 'Terug naar Europe Explorer',
     story: 'Archeologische vondsten tonen aan dat Lovosice al in de prehistorie een belangrijke plaats was. Het dorp wordt voor het eerst schriftelijk genoemd in 1143, toen vorst Vladislav II het aan het klooster Strahov schonk. In de zestiende eeuw werd de plaatselijke vesting verbouwd tot een renaissancekasteel; in 1600 verhief Adam van Valdštejn Lovosice tot stad. Op 1 oktober 1756 vochten Pruisische en Oostenrijkse troepen bij de stad een van de eerste grote veldslagen van de Zevenjarige Oorlog uit. De spoorlijn tussen Praag en Dresden gaf de industrie vanaf 1850 een impuls. De barokke Sint-Wenceslauskerk uit 1745 en de Pfannschmidt-villa uit 1887 herinneren aan vroegere tijden. De Lovoš torent boven het Elbedal uit en de nabijgelegen Porta Bohemica vormt de toegang tot het Boheems Middengebergte.'
   }
@@ -157,7 +157,7 @@ export async function onRequestGet({ params }) {
     '<title>' + escapeHtml(t.title) + '</title><meta name="description" content="' + escapeHtml(t.description) + '">',
     '<link rel="canonical" href="' + canonical + '"><link rel="alternate" hreflang="x-default" href="' + SITE + '/en' + SLUG + '">' + alternates,
     '<meta name="robots" content="index,follow,max-image-preview:large">',
-    '<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="' + t.locale + '"><meta property="og:title" content="' + escapeHtml(t.title) + '"><meta property="og:description" content="' + escapeHtml(t.description) + '"><meta property="og:url" content="' + canonical + '"><meta property="og:image" content="' + PHOTO.src + '"><meta property="og:image:secure_url" content="' + PHOTO.src + '"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="' + escapeHtml(t.imageAlt) + '"><meta property="og:image:width" content="2848"><meta property="og:image:height" content="2136">',
+    '<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="' + t.locale + '"><meta property="og:title" content="' + escapeHtml(t.title) + '"><meta property="og:description" content="' + escapeHtml(t.description) + '"><meta property="og:url" content="' + canonical + '"><meta property="og:image" content="' + PHOTO.src + '"><meta property="og:image:secure_url" content="' + PHOTO.src + '"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="' + escapeHtml(t.imageAlt) + '"><meta property="og:image:width" content="420"><meta property="og:image:height" content="560">',
     '<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="' + PHOTO.src + '"><meta name="twitter:image:alt" content="' + escapeHtml(t.imageAlt) + '">',
     '<script type="application/ld+json">' + JSON.stringify(jsonLd).replace(/</g, '\\u003c') + '</script>',
     '<style>',
@@ -173,7 +173,7 @@ export async function onRequestGet({ params }) {
     '<header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER / DISCOVER</span></a><nav class="languages" aria-label="Language">' + languageLinks + '</nav></header>',
     '<main><section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/' + lang + '/places/czechia">' + escapeHtml(COUNTRY[lang]) + '</a><span aria-hidden="true">›</span><a href="/' + lang + (region?.route || '/places/czechia/north-bohemia') + '">' + escapeHtml(regionName) + '</a><span aria-hidden="true">›</span><span aria-current="page">' + NAME + '</span></nav>',
     '<div class="hero-grid"><div class="copy"><div class="kicker">' + escapeHtml(t.kicker) + '</div><h1>' + NAME + '</h1><p class="lead">' + escapeHtml(t.lead) + '</p><p class="map-support">' + escapeHtml(t.support) + '</p><a class="cta" href="' + mapUrl(lang) + '">' + escapeHtml(t.cta) + ' <span aria-hidden="true">↗</span></a></div>',
-    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="2848" height="2136" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
+    '<figure class="photo-wrap"><img class="hero-photo" src="' + PHOTO.src + '" width="420" height="560" alt="' + escapeHtml(t.imageAlt) + '" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ' + PHOTO.author + ' · <a href="' + PHOTO.filePage + '" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="' + PHOTO.licenseUrl + '" target="_blank" rel="license noopener noreferrer">' + PHOTO.license + '</a></figcaption></figure></div></section>',
     '<section class="story" aria-labelledby="story-title"><article><h2 id="story-title">' + escapeHtml(t.storyTitle) + '</h2><p>' + escapeHtml(t.story) + '</p><div class="fact"><strong>' + escapeHtml(t.factLabel) + '</strong> ' + escapeHtml(t.fact) + '</div></article></section>',
     discoveryHtml, '</main>', '<footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/' + lang + '/places/czechia">' + escapeHtml(t.back) + ' ↗</a></footer>',
     '</div></body></html>'
