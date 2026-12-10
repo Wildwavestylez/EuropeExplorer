@@ -334,6 +334,7 @@ if (shouldRunCitySpecific('terezin')) {
       assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
       assert.ok(html.includes('Theresienstadt'), 'German historical name is present in structured data for ' + locale)
       assert.ok(html.includes('UNESCO') && html.includes('2026'), 'Tentative List context is present for ' + locale)
+      assert.ok(html.includes('Litoměřice') && html.includes('history-note'), 'the separate Litoměřice camp is clearly distinguished from Terezín for ' + locale)
       assert.ok(html.includes('1940') && html.includes('1941'), 'the separate Gestapo prison and ghetto periods are both dated for ' + locale)
       assert.ok(html.includes('country=CZ'), 'map deep link targets Czechia for ' + locale)
       assert.ok(html.includes('lat=50.51072') && html.includes('lon=14.14971') && html.includes('zoom=15'), 'map deep link is centred on Terezín for ' + locale)

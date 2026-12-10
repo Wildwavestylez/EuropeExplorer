@@ -29,7 +29,8 @@ const LANGS = {
     "factLabel": "Terezín a UNESCO",
     "fact": "Pevnostní města Terezín a Josefov byla 18. listopadu 2026 zařazena na předběžný seznam UNESCO. Nejde zatím o zápis na Seznam světového dědictví.",
     "imageAlt": "Hlavní vstupní brána Malé pevnosti v Terezíně",
-    "back": "Zpět na Europe Explorer"
+    "back": "Zpět na Europe Explorer",
+    "historyNote": "Důležité rozlišení: koncentrační tábor Litoměřice byl samostatným areálem mimo Terezín. Není totožný s židovským ghettem v Hlavní pevnosti ani s věznicí gestapa v Malé pevnosti."
   },
   "de": {
     "locale": "de_DE",
@@ -43,7 +44,8 @@ const LANGS = {
     "factLabel": "Terezín und die UNESCO",
     "fact": "Die Festungsstädte Terezín und Josefov wurden am 18. November 2026 in die UNESCO-Vorschlagsliste aufgenommen. Das ist noch keine Eintragung in die Welterbeliste.",
     "imageAlt": "Haupteingang der Kleinen Festung in Terezín",
-    "back": "Zurück zu Europe Explorer"
+    "back": "Zurück zu Europe Explorer",
+    "historyNote": "Wichtige Unterscheidung: Das Konzentrationslager Leitmeritz befand sich an einem eigenen Standort außerhalb von Terezín. Es war weder das jüdische Ghetto in der Hauptfestung noch das Gestapo-Gefängnis in der Kleinen Festung."
   },
   "en": {
     "locale": "en_GB",
@@ -57,7 +59,8 @@ const LANGS = {
     "factLabel": "Terezín and UNESCO",
     "fact": "The fortress towns of Terezín and Josefov were added to UNESCO’s Tentative List on 18 November 2026. This is not yet an inscription on the World Heritage List.",
     "imageAlt": "Main entrance gate of the Small Fortress in Terezín",
-    "back": "Back to Europe Explorer"
+    "back": "Back to Europe Explorer",
+    "historyNote": "An important distinction: the Litoměřice concentration camp was a separate site outside Terezín. It was not the Jewish ghetto in the Main Fortress or the Gestapo prison in the Small Fortress."
   },
   "es": {
     "locale": "es_ES",
@@ -71,7 +74,8 @@ const LANGS = {
     "factLabel": "Terezín y la UNESCO",
     "fact": "Las ciudades fortificadas de Terezín y Josefov fueron incluidas en la Lista Indicativa de la UNESCO el 18 de noviembre de 2026. Aún no forman parte de la Lista del Patrimonio Mundial.",
     "imageAlt": "Entrada principal de la Pequeña Fortaleza de Terezín",
-    "back": "Volver a Europe Explorer"
+    "back": "Volver a Europe Explorer",
+    "historyNote": "Una distinción importante: el campo de concentración de Litoměřice era un recinto separado fuera de Terezín. No era el gueto judío de la Fortaleza Principal ni la prisión de la Gestapo en la Pequeña Fortaleza."
   },
   "fr": {
     "locale": "fr_FR",
@@ -85,7 +89,8 @@ const LANGS = {
     "factLabel": "Terezín et l’UNESCO",
     "fact": "Les villes fortifiées de Terezín et Josefov ont été ajoutées à la liste indicative de l’UNESCO le 18 novembre 2026. Elles ne sont pas encore inscrites sur la Liste du patrimoine mondial.",
     "imageAlt": "Entrée principale de la petite forteresse de Terezín",
-    "back": "Retour à Europe Explorer"
+    "back": "Retour à Europe Explorer",
+    "historyNote": "Une distinction essentielle : le camp de concentration de Litoměřice se trouvait sur un site distinct, à l’extérieur de Terezín. Il ne s’agissait ni du ghetto juif de la forteresse principale ni de la prison de la Gestapo dans la petite forteresse."
   },
   "it": {
     "locale": "it_IT",
@@ -99,7 +104,8 @@ const LANGS = {
     "factLabel": "Terezín e l’UNESCO",
     "fact": "Le città-fortezza di Terezín e Josefov sono state inserite nella Lista propositiva dell’UNESCO il 18 novembre 2026. Non sono ancora iscritte nella Lista del Patrimonio Mondiale.",
     "imageAlt": "Ingresso principale della Piccola Fortezza di Terezín",
-    "back": "Torna a Europe Explorer"
+    "back": "Torna a Europe Explorer",
+    "historyNote": "Una distinzione importante: il campo di concentramento di Litoměřice si trovava in un sito separato fuori da Terezín. Non era il ghetto ebraico della Fortezza Principale né la prigione della Gestapo nella Piccola Fortezza."
   },
   "nl": {
     "locale": "nl_NL",
@@ -113,7 +119,8 @@ const LANGS = {
     "factLabel": "Terezín en UNESCO",
     "fact": "De vestingsteden Terezín en Josefov zijn op 18 november 2026 toegevoegd aan de voorlopige UNESCO-lijst. Ze staan nog niet op de Werelderfgoedlijst.",
     "imageAlt": "Hoofdingang van de Kleine Vesting in Terezín",
-    "back": "Terug naar Europe Explorer"
+    "back": "Terug naar Europe Explorer",
+    "historyNote": "Een belangrijk onderscheid: het concentratiekamp Litoměřice lag op een afzonderlijke locatie buiten Terezín. Het was niet het Joodse getto in de Hoofdfestung en ook niet de Gestapo-gevangenis in de Kleine Vesting."
   }
 }
 const STORIES = {
@@ -160,7 +167,7 @@ export async function onRequestGet({params}){
  '.topbar{min-height:76px;padding:12px clamp(22px,5.5vw,90px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263647;gap:18px}.brand{display:flex;align-items:center;gap:11px;color:#f4f1e9;text-decoration:none;font:800 13px Manrope,sans-serif;letter-spacing:2px;white-space:nowrap}.mark{width:34px;height:34px;border:1px solid #496071;border-radius:50%;display:grid;place-items:center;color:#f2a65a;font-size:19px}.languages{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}.languages a{padding:7px 8px;color:#81919d;text-decoration:none;font:10px DM Mono,monospace;border-radius:4px}.languages a:hover,.languages a.active{color:#f2a65a;background:#263647}',
  '.hero{padding:52px clamp(24px,8vw,130px) 48px;background:radial-gradient(ellipse at 75% 35%,#20394d 0,transparent 45%),linear-gradient(115deg,#142334,#172b3e 65%,#101c2b)}.crumb{display:flex;align-items:center;gap:10px;margin-bottom:26px;color:#f2a65a;font:10px DM Mono,monospace;letter-spacing:1.2px;text-transform:uppercase;flex-wrap:wrap}.crumb a{color:inherit;text-decoration:none;border-bottom:1px solid #f2a65a66}.crumb [aria-current=page]{color:#aab7c0}',
  '.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(300px,.95fr);gap:clamp(34px,5vw,76px);align-items:center}.copy{max-width:760px}.kicker{color:#9aabb7;margin:0 0 18px;font:10px DM Mono,monospace;letter-spacing:1.2px;text-transform:uppercase}.hero h1{font:600 clamp(42px,6vw,76px)/1.05 Manrope,sans-serif;letter-spacing:-3px;color:#f4f1e9;margin:0 0 20px}.lead{color:#e6edf0;font-size:clamp(17px,1.8vw,20px);line-height:1.7;margin:0 0 18px}.map-support{color:#e3ad72;font-size:14px;line-height:1.65;margin:18px 0 0}.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 22px;background:#f2a65a;color:#172536;text-decoration:none;font:700 13px Manrope,sans-serif;border-radius:3px;min-width:220px;min-height:52px;margin-top:25px}.cta:hover{background:#ffc17d}.photo-wrap{min-width:0;margin:0}.hero-photo{display:block;width:100%;height:auto;object-fit:contain;border:1px solid #40576a;background:#142437}.photo-credit{margin:10px 0 0;color:#91a2ae;font-size:11px;line-height:1.6}.photo-credit a{color:#d8b080;text-decoration:none}',
- '.story{max-width:1180px;margin:0 auto;padding:58px 28px 66px}.story h2{font:650 clamp(23px,3vw,34px)/1.2 Manrope,sans-serif;color:#f4f1e9;margin:0 0 17px}.story p{font-size:15px;line-height:1.9;color:#b9c6cf;margin:0 0 17px}.fact{margin-top:28px;padding:18px 22px;border-left:2px solid #f2a65a;background:#172b3e;color:#e8c69f;font-size:14px;line-height:1.7}',
+ '.story{max-width:1180px;margin:0 auto;padding:58px 28px 66px}.story h2{font:650 clamp(23px,3vw,34px)/1.2 Manrope,sans-serif;color:#f4f1e9;margin:0 0 17px}.story p{font-size:15px;line-height:1.9;color:#b9c6cf;margin:0 0 17px}.history-note{margin-top:20px;padding:14px 18px;border-left:2px solid #7d91a2;background:#142638;color:#c5d0d8;font-size:13px;line-height:1.7}.fact{margin-top:28px;padding:18px 22px;border-left:2px solid #f2a65a;background:#172b3e;color:#e8c69f;font-size:14px;line-height:1.7}',
  '.foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d;font:10px DM Mono,monospace;letter-spacing:.7px;text-transform:uppercase}.foot a{color:#c4d0d7;text-decoration:none}.foot a:hover{color:#f2a65a}',
  '@media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:30px}.hero{padding-top:38px}.story{padding:42px 24px 48px}}@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.languages{justify-content:flex-start}.hero{padding:32px 22px 38px}.hero h1{letter-spacing:-1.8px}.cta{width:100%}.story{padding:34px 22px 42px}.foot{align-items:flex-start;flex-direction:column}}',
  '</style>','</head>','<body><div class="shell">',
