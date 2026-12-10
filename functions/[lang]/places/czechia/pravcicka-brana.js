@@ -8,9 +8,9 @@ const CENTER = { lat: '50.883978', lon: '14.281381', zoom: '15' }
 const DESTINATION = { lat: 50.883978, lon: 14.281381 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Brama_Prav%C4%8Dicka.jpg?width=1600',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Brama_Prav%C4%8Dicka.jpg',
-  author: 'Morpat3',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Prav%C4%8Dick%C3%A1_br%C3%A1na_(Prebischtor)_-_by_Pudelek.jpg?width=1600',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Prav%C4%8Dick%C3%A1_br%C3%A1na_(Prebischtor)_-_by_Pudelek.jpg',
+  author: 'Pudelek',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
