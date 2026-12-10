@@ -10,6 +10,7 @@ import {onRequestGet as powderGateGet} from "../../functions/[lang]/places/czech
 import {onRequestGet as petrinGet} from "../../functions/[lang]/places/czechia/prague/petrin-lookout-tower.js";
 import {onRequestGet as nationalMuseumGet} from "../../functions/[lang]/places/czechia/prague/national-museum.js";
 import {onRequestGet as municipalHouseGet} from "../../functions/[lang]/places/czechia/prague/obecni-dum.js";
+import {onRequestGet as klementinumGet} from "../../functions/[lang]/places/czechia/prague/klementinum.js";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import geographySchema from "../../data/geography/registry.schema.json" assert {type:"json"};
@@ -297,4 +298,27 @@ test("Prague Municipal House renders seven localized landmark pages with verifie
   const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/)?.[1];
   assert.ok(story&&story.length>=700&&story.length<=800,lang+": editorial story length "+(story?.length||0));
  }
+});
+
+
+test("Prague Klementinum renders seven localized landmark pages with verified image and nearest-eight navigation",async()=>{
+ for(const lang of ["cs","de","en","es","fr","it","nl"]){
+  const response=await klementinumGet({params:{lang}});
+  assert.equal(response.status,200,lang);
+  const html=await response.text();
+  assert.ok(html.includes("Klementinum%2C_Barokn%C3%AD_knihovn%C3%AD_s%C3%A1l_01.jpg"),lang+": hero photo");
+  assert.ok(html.includes("Zuzana Homolka Fedorová"),lang+": photo author attribution");
+  assert.ok(html.includes("CC BY-SA 4.0"),lang+": photo licence");
+  assert.ok(html.includes("creativecommons.org/licenses/by-sa/4.0/"),lang+": licence URL");
+  assert.ok(html.includes('href="/'+lang+'/places/czechia/prague"'),lang+": parent city navigation");
+  assert.ok(html.includes("view=map"),lang+": map CTA");
+  assert.ok(html.includes("hreflang"),lang+": localized alternates");
+  assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark nearest-eight section");
+  assert.ok(html.includes('href="/'+lang+'/places/czechia/prague/obecni-dum"'),lang+": nearby Municipal House peer");
+  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/)?.[1];
+  assert.ok(story&&story.length>=700&&story.length<=800,lang+": editorial story length "+(story?.length||0));
+ }
+ const hub=localLandmarkDiscoveryHtml("cs","cz-prague");
+ assert.ok(hub.includes('/cs/places/czechia/prague/klementinum'),"Prague hub includes Klementinum");
+ assert.ok(hub.includes("Klementinum%2C_Barokn%C3%AD_knihovn%C3%AD_s%C3%A1l_01.jpg"),"Prague hub uses Klementinum's verified card image");
 });
