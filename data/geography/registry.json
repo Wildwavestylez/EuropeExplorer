@@ -1,5 +1,5 @@
 {
-  "registry_version": 275,
+  "registry_version": 276,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -10807,6 +10807,50 @@
         "Nationaal Park Boheems Zwitserland"
       ],
       "editorial_notes": "Národní park na severu Čech, vyhlášený 1. 1. 2000, o rozloze přibližně 79 km². Chrání pískovcový reliéf, skalní města, hluboké kaňony Labe, Kamenice a Křinice a na ně vázané lesní a další ekosystémy. Pískovcové vrstvy vznikaly v mělkém křídovém moři přibližně před 95 miliony let; dnešní tvary dotvářela eroze. Reprezentativní mapový bod 50.85865, 14.348877 leží u vyhlídky Na Zámečku a slouží jako orientační střed oblasti, nikoli jako geometrický centroid nebo hranice parku. Hero fotografie: NutzerAusBerlin, Wikimedia Commons, CC0 1.0. Ověřené zdroje: https://www.npcs.cz/geologie ; https://www.npcs.cz/priroda-krajina-ceskosaskeho-svycarska ; https://www.npcs.cz/historie-ochrany-prirody ; https://portal.nature.cz/w/uzemi-15"
+    },
+    {
+      "id": "cz-machovo-jezero",
+      "name": "Máchovo jezero",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/machovo-jezero",
+      "source_file": "functions/[lang]/places/czechia/machovo-jezero.js",
+      "coordinates": {
+        "lat": 50.582582625,
+        "lon": 14.650611877
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Máchovo jezero",
+        "de": "Mácha-See",
+        "en": "Lake Mácha",
+        "es": "Lago Mácha",
+        "fr": "Lac Mácha",
+        "it": "Lago Mácha",
+        "nl": "Mácha-meer"
+      },
+      "aliases": [
+        "Velký Dokeský rybník",
+        "Lake Mácha",
+        "Mácha-See",
+        "Mácháč"
+      ],
+      "editorial_notes": "Významná rekreační a přírodní lokalita u Doks a Starých Splavů. Historický Velký Dokeský rybník založil podle pramenů Karel IV. roku 1366/1367; dnešní název Máchovo jezero se rozšířil později. Reprezentativní bod odpovídá ověřeným souřadnicím vodní plochy. Obsah propojuje písečné pláže, výletní lodní dopravu, výhled na Bezděz a chráněné mokřady NPP Swamp. Nejde o obecnou stránku Máchova kraje.",
+      "created_from": "new_destination_landing_page"
     }
   ],
   "version": 254
