@@ -1,5 +1,5 @@
 {
-  "registry_version": 271,
+  "registry_version": 272,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -2300,6 +2300,48 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "cz-hrensko",
+      "name": "Hřensko",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/hrensko",
+      "source_file": "functions/[lang]/places/czechia/hrensko.js",
+      "coordinates": {
+        "lat": 50.8744056,
+        "lon": 14.2425028
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hřensko",
+        "de": "Herrnskretschen",
+        "en": "Hřensko",
+        "es": "Hřensko",
+        "fr": "Hřensko",
+        "it": "Hřensko",
+        "nl": "Hřensko"
+      },
+      "aliases": [
+        "Herrnskretschen",
+        "Hrensko"
+      ],
+      "editorial_notes": "Pohraniční obec na soutoku Labe a Kamenice, nejníže položená obec v Česku (přibližně 115 m n. m.). První doklad o krčmě na labském břehu pochází z roku 1408, Hřensko je písemně doloženo roku 1475. Historii formoval obchod, plavení dřeva, obilí, skla a soli; v 18. století zde pracovaly čtyři pily. Turistický rozvoj zesílil v 19. století: stezka k Pravčické bráně byla upravena ve 30. letech, Horský spolek pro České Švýcarsko vznikl roku 1879 a soutěsky Kamenice byly zpřístupněny roku 1898. Reprezentativní bod označuje centrum obce u soutoku; mapový výřez zahrnuje dolní část obce, řeku Labe a ústí Kamenice.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-humpolec",
       "name": "Humpolec",
       "country_code": "CZ",
@@ -2637,6 +2679,48 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-jilemnice",
+      "name": "Jilemnice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/jilemnice",
+      "source_file": "functions/[lang]/places/czechia/jilemnice.js",
+      "coordinates": {
+        "lat": 50.60901,
+        "lon": 15.50669
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jilemnice",
+        "de": "Starkenbach",
+        "en": "Jilemnice",
+        "es": "Jilemnice",
+        "fr": "Jilemnice",
+        "it": "Jilemnice",
+        "nl": "Jilemnice"
+      },
+      "aliases": [
+        "Starkenbach",
+        "Jilemnitz"
+      ],
+      "editorial_notes": "Historické město v západním podhůří Krkonoš, vzniklé na počátku 14. století jako hospodářské centrum štěpanického panství Valdštejnů. Roku 1634 bylo vypáleno švédskými vojsky; nový rozmach přinesli Harrachové na počátku 18. století. Jilemnice je kolébkou českého lyžování: hrabě Jan Harrach přivezl lyže pro lesní dělníky roku 1892 a v roce 1894 se zde ustavil lyžařský spolek. Charakteristické jsou Zvědavá ulička s roubenými domy, renesanční zámek s Krkonošským muzeem a klasicistní radnice s mechanickými opakovacími hodinami. Reprezentativní bod označuje Masarykovo náměstí; mapový výřez zahrnuje historické centrum, zámek i Zvědavou uličku. Historický německý název města je Starkenbach.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "cz-jindrichuv-hradec",
       "name": "Jindřichův Hradec",
       "country_code": "CZ",
@@ -2952,6 +3036,49 @@
       ],
       "editorial_notes": "Středočeské město s barokním zámkem přestavěným podle K. I. Dientzenhofera, radnicí na náměstí Starosty Pavla a průmyslovým dědictvím spojeným s nálezem uhlí roku 1846, hutí Poldi a hornickým skanzenem Mayrau.",
       "created_from": "new_central_bohemia_destination"
+    },
+    {
+      "id": "cz-klasterec-nad-ohri",
+      "name": "Klášterec nad Ohří",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/klasterec-nad-ohri",
+      "source_file": "functions/[lang]/places/czechia/klasterec-nad-ohri.js",
+      "coordinates": {
+        "lat": 50.3846367,
+        "lon": 13.1711136
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klášterec nad Ohří",
+        "de": "Klösterle an der Eger",
+        "en": "Klášterec nad Ohří",
+        "es": "Klášterec nad Ohří",
+        "fr": "Klášterec nad Ohří",
+        "it": "Klášterec nad Ohří",
+        "nl": "Klášterec nad Ohří"
+      },
+      "aliases": [
+        "Klösterle",
+        "Klosterlin",
+        "Claustrellum",
+        "Klasterec nad Ohri"
+      ],
+      "editorial_notes": "Historické město na Ohři mezi Krušnými a Doupovskými horami. Dominantou je novogotický zámek s muzeem českého porcelánu, jehož tradice sahá k založení druhé nejstarší porcelánky v českých zemích roku 1794. Zámecký park zahrnuje barokní Sala Terrena, sochy Jana Brokoffa a soubor Sedmi bolestí Panny Marie. Město doplňuje lázeňský areál Evženie s minerálními prameny objevenými v 19. století, historické centrum a kostel Nejsvětější Trojice s Thunskou hrobkou. Mapový výřez je zaměřen na městské centrum a zámecký areál."
     },
     {
       "id": "cz-klatovy",
@@ -7144,6 +7271,47 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-terezin",
+      "name": "Terezín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/terezin",
+      "source_file": "functions/[lang]/places/czechia/terezin.js",
+      "coordinates": {
+        "lat": 50.5107181,
+        "lon": 14.1497106
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Terezín",
+        "de": "Theresienstadt",
+        "en": "Terezín",
+        "es": "Terezín",
+        "fr": "Terezín",
+        "it": "Terezín",
+        "nl": "Terezín"
+      },
+      "aliases": [
+        "Theresienstadt",
+        "Theresienstadt Fortress"
+      ],
+      "editorial_notes": "Mezinárodně významné pevnostní město a místo paměti. Hlavní pevnost je historické město, kde nacisté v listopadu 1941 zřídili židovské ghetto využívané také jako tranzitní místo pro deportace do dalších ghett a koncentračních táborů; v Malé pevnosti zřídilo pražské gestapo roku 1940 policejní věznici. Tyto dvě instituce se nesmějí zaměňovat. Koncentrační tábor Litoměřice byl samostatný areál mimo Terezín. Památník Terezín spravuje Muzeum ghetta, Malou pevnost, Magdeburská kasárna a další pietní místa. Pevnostní města Terezín a Josefov byla 18. 11. 2026 přidána na předběžný seznam UNESCO; nejde o zápis na Seznam světového dědictví."
+    },
+    {
       "id": "cz-tisnov",
       "name": "Tišnov",
       "country_code": "CZ",
@@ -8338,6 +8506,49 @@
         "Železnorudsko"
       ],
       "editorial_notes": "Horské město na horním toku Řezné, založené na počátku 16. století u ložisek železné rudy a obchodní stezky přes Šumavu. Roku 1569 doložen hamr a důl pronajatý podnikatelům z Pasova. Od roku 1676 rozvoj sklářství za hraběte Jindřicha Nothaft; místní hutě vyráběly tabulové a zrcadlové sklo. Dominantou je barokní kostel Panny Marie Pomocné z Hvězdy (1727–1732), jehož půdorys má podobu šesticípé hvězdy. Železnice z Plzně do Bavorska byla vybudována v letech 1874–1877; Špičácký tunel měří 1 747 m a dlouho byl nejdelším v Čechách. Reprezentativní bod je historické centrum u kostela; globální nearest-eight destinace.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-zelezny-brod",
+      "name": "Železný Brod",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zelezny-brod",
+      "source_file": "functions/[lang]/places/czechia/zelezny-brod.js",
+      "coordinates": {
+        "lat": 50.643,
+        "lon": 15.2558
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Železný Brod",
+        "de": "Eisenbrod",
+        "en": "Železný Brod",
+        "es": "Železný Brod",
+        "fr": "Železný Brod",
+        "it": "Železný Brod",
+        "nl": "Železný Brod"
+      },
+      "aliases": [
+        "Eisenbrod",
+        "Brod",
+        "Brodek"
+      ],
+      "editorial_notes": "Město v údolí Jizery na historickém brodu obchodní stezky mezi Prahou, Německem a Polskem. Osada Brod/Brodek se podle města utvářela v 11.–12. století; městská práva získala ve 13. století a Vladislav II. Jagellonský je obnovil roku 1501. Charakter města utváří lidová architektura památkové rezervace Trávníky, areál kostela sv. Jakuba Většího s dřevěnou zvonicí a sklářská tradice. Domácí výroba skleněných výrobků se rozvíjela od poloviny 19. století; roku 1920 byla založena odborná sklářsko-obchodní škola. Reprezentativní bod označuje historické centrum u Malého náměstí; mapový výřez zahrnuje kostelní vršek, historické jádro a údolí Jizery.",
       "created_from": "city_landing_page"
     },
     {
@@ -10503,176 +10714,7 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-zelezny-brod",
-      "name": "Železný Brod",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/zelezny-brod",
-      "source_file": "functions/[lang]/places/czechia/zelezny-brod.js",
-      "coordinates": {
-        "lat": 50.643,
-        "lon": 15.2558
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Železný Brod",
-        "de": "Eisenbrod",
-        "en": "Železný Brod",
-        "es": "Železný Brod",
-        "fr": "Železný Brod",
-        "it": "Železný Brod",
-        "nl": "Železný Brod"
-      },
-      "aliases": [
-        "Eisenbrod",
-        "Brod",
-        "Brodek"
-      ],
-      "editorial_notes": "Město v údolí Jizery na historickém brodu obchodní stezky mezi Prahou, Německem a Polskem. Osada Brod/Brodek se podle města utvářela v 11.–12. století; městská práva získala ve 13. století a Vladislav II. Jagellonský je obnovil roku 1501. Charakter města utváří lidová architektura památkové rezervace Trávníky, areál kostela sv. Jakuba Většího s dřevěnou zvonicí a sklářská tradice. Domácí výroba skleněných výrobků se rozvíjela od poloviny 19. století; roku 1920 byla založena odborná sklářsko-obchodní škola. Reprezentativní bod označuje historické centrum u Malého náměstí; mapový výřez zahrnuje kostelní vršek, historické jádro a údolí Jizery.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "cz-jilemnice",
-      "name": "Jilemnice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/jilemnice",
-      "source_file": "functions/[lang]/places/czechia/jilemnice.js",
-      "coordinates": {
-        "lat": 50.60901,
-        "lon": 15.50669
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Jilemnice",
-        "de": "Starkenbach",
-        "en": "Jilemnice",
-        "es": "Jilemnice",
-        "fr": "Jilemnice",
-        "it": "Jilemnice",
-        "nl": "Jilemnice"
-      },
-      "aliases": [
-        "Starkenbach",
-        "Jilemnitz"
-      ],
-      "editorial_notes": "Historické město v západním podhůří Krkonoš, vzniklé na počátku 14. století jako hospodářské centrum štěpanického panství Valdštejnů. Roku 1634 bylo vypáleno švédskými vojsky; nový rozmach přinesli Harrachové na počátku 18. století. Jilemnice je kolébkou českého lyžování: hrabě Jan Harrach přivezl lyže pro lesní dělníky roku 1892 a v roce 1894 se zde ustavil lyžařský spolek. Charakteristické jsou Zvědavá ulička s roubenými domy, renesanční zámek s Krkonošským muzeem a klasicistní radnice s mechanickými opakovacími hodinami. Reprezentativní bod označuje Masarykovo náměstí; mapový výřez zahrnuje historické centrum, zámek i Zvědavou uličku. Historický německý název města je Starkenbach.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "cz-klasterec-nad-ohri",
-      "name": "Klášterec nad Ohří",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/klasterec-nad-ohri",
-      "source_file": "functions/[lang]/places/czechia/klasterec-nad-ohri.js",
-      "coordinates": {
-        "lat": 50.3846367,
-        "lon": 13.1711136
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Klášterec nad Ohří",
-        "de": "Klösterle an der Eger",
-        "en": "Klášterec nad Ohří",
-        "es": "Klášterec nad Ohří",
-        "fr": "Klášterec nad Ohří",
-        "it": "Klášterec nad Ohří",
-        "nl": "Klášterec nad Ohří"
-      },
-      "aliases": [
-        "Klösterle",
-        "Klosterlin",
-        "Claustrellum",
-        "Klasterec nad Ohri"
-      ],
-      "editorial_notes": "Historické město na Ohři mezi Krušnými a Doupovskými horami. Dominantou je novogotický zámek s muzeem českého porcelánu, jehož tradice sahá k založení druhé nejstarší porcelánky v českých zemích roku 1794. Zámecký park zahrnuje barokní Sala Terrena, sochy Jana Brokoffa a soubor Sedmi bolestí Panny Marie. Město doplňuje lázeňský areál Evženie s minerálními prameny objevenými v 19. století, historické centrum a kostel Nejsvětější Trojice s Thunskou hrobkou. Mapový výřez je zaměřen na městské centrum a zámecký areál."
-    },
-    {
-      "id": "cz-terezin",
-      "name": "Terezín",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/terezin",
-      "source_file": "functions/[lang]/places/czechia/terezin.js",
-      "coordinates": {
-        "lat": 50.5107181,
-        "lon": 14.1497106
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Terezín",
-        "de": "Theresienstadt",
-        "en": "Terezín",
-        "es": "Terezín",
-        "fr": "Terezín",
-        "it": "Terezín",
-        "nl": "Terezín"
-      },
-      "aliases": [
-        "Theresienstadt",
-        "Theresienstadt Fortress"
-      ],
-      "editorial_notes": "Mezinárodně významné pevnostní město a místo paměti. Hlavní pevnost je historické město, kde nacisté v listopadu 1941 zřídili židovské ghetto využívané také jako tranzitní místo pro deportace do dalších ghett a koncentračních táborů; v Malé pevnosti zřídilo pražské gestapo roku 1940 policejní věznici. Tyto dvě instituce se nesmějí zaměňovat. Koncentrační tábor Litoměřice byl samostatný areál mimo Terezín. Památník Terezín spravuje Muzeum ghetta, Malou pevnost, Magdeburská kasárna a další pietní místa. Pevnostní města Terezín a Josefov byla 18. 11. 2026 přidána na předběžný seznam UNESCO; nejde o zápis na Seznam světového dědictví."
     }
   ],
-  "version": 253
+  "version": 254
 }
