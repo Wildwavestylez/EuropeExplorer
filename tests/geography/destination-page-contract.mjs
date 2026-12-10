@@ -8,6 +8,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/lysa-nad-labem.js', slug: '/places/czechia/lysa-nad-labem', name: 'Lysá nad Labem', lat: '50.201886', lon: '14.839581' },
   { file: 'czechia/tyn-nad-vltavou.js', slug: '/places/czechia/tyn-nad-vltavou', name: 'Týn nad Vltavou', lat: '49.2231932', lon: '14.4212106' },
+  { file: 'czechia/litvinov.js', slug: '/places/czechia/litvinov', name: 'Litvínov', lat: '50.599369', lon: '13.613830', entityType: 'City' },
   { file: 'czechia/podborany.js', slug: '/places/czechia/podborany', name: 'Podbořany', lat: '50.22947', lon: '13.41199', entityType: 'City' },
   { file: 'czechia/bechyne.js', slug: '/places/czechia/bechyne', name: 'Bechyně', lat: '49.2953', lon: '14.4687' },
   { file: 'czechia/veseli-nad-luznici.js', slug: '/places/czechia/veseli-nad-luznici', name: 'Veselí nad Lužnicí', lat: '49.1874', lon: '14.6990' },

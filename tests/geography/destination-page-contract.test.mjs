@@ -274,3 +274,25 @@ if (shouldRunCitySpecific('stribro')) {
     }
   })
 }
+
+
+if (shouldRunCitySpecific('litvinov')) {
+  test('Litvínov localized stories and St Michael church photo attribution satisfy the destination contract', async () => {
+    const route = await import(new URL('../../functions/[lang]/places/czechia/litvinov.js', import.meta.url))
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+      const response = await route.onRequestGet({ params: { lang: locale } })
+      assert.equal(response.status, 200, 'Litvínov page returns HTTP 200 for ' + locale)
+      const html = await response.text()
+      assert.ok(html.includes('Litvinov-Michaelskirche-1.jpg'), 'St Michael church hero photo is present for ' + locale)
+      assert.ok(html.includes('SchiDD'), 'photo author attribution is present for ' + locale)
+      assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
+      assert.ok(html.includes('country=CZ'), 'map deep link targets Czechia for ' + locale)
+      assert.ok(html.includes('lat=50.599369') && html.includes('lon=13.613830') && html.includes('zoom=16'), 'map deep link is centred on Litvínov historic centre for ' + locale)
+      assert.ok(html.includes('id="destination-discovery"'), 'Europe-wide discovery section is rendered for ' + locale)
+      assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, 'Litvínov shows exactly eight generated nearest destinations for ' + locale)
+      const story = extractStory(html, 'Litvínov', locale)
+      assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+      assert.ok(story.includes('1715'), 'the founding year of the Waldstein manufactory is present for ' + locale)
+    }
+  })
+}

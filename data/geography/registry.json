@@ -1,5 +1,5 @@
 {
-  "registry_version": 257,
+  "registry_version": 258,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -3627,6 +3627,49 @@
       ],
       "editorial_notes": "Historické královské město na šesti ramenech Moravy, založené Přemyslem Otakarem II. přibližně v letech 1252–1256. Přezdívku Hanácké Benátky připomíná říční síť v centru a mlýnský náhon Nečíz pod radniční věží. Radnice je doložena roku 1287; k památkám patří kostel sv. Marka, morový sloup z roku 1724 a Svatojánský most postavený před rokem 1592. Na okraji města začíná CHKO Litovelské Pomoraví s lužními lesy, mokřady a meandry Moravy. Reprezentativní bod: historická radnice na náměstí Přemysla Otakara. Pivovarnická tradice města sahá podle místních historických podkladů do roku 1291; současný pivovar vaří od roku 1893.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-litvinov",
+      "name": "Litvínov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/litvinov",
+      "source_file": "functions/[lang]/places/czechia/litvinov.js",
+      "coordinates": {
+        "lat": 50.599369,
+        "lon": 13.61383
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Litvínov",
+        "de": "Oberleutensdorf",
+        "en": "Litvínov",
+        "es": "Litvínov",
+        "fr": "Litvínov",
+        "it": "Litvínov",
+        "nl": "Litvínov"
+      },
+      "aliases": [
+        "Oberleutensdorf",
+        "Litvinov",
+        "Horní Litvínov"
+      ],
+      "editorial_notes": "Město na jižním úpatí Krušných hor, poprvé písemně doložené roku 1352. Roku 1715 Jan Josef z Valdštejna založil významnou manufakturu na výrobu sukna a Horní Litvínov získal městecká privilegia. Hlavní historickou dominantou je barokní kostel sv. Michaela archanděla z let 1685–1694, navržený Jeanem Baptistou Matheyem; další valdštejnskou stopou je zámek. V 19. a 20. století se rozvíjela železnice, těžba hnědého uhlí a chemický průmysl v Záluží. Reprezentativní bod je historické centrum u kostela na Masarykově náměstí.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-louny",
