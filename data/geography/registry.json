@@ -1,5 +1,5 @@
 {
-  "registry_version": 249,
+  "registry_version": 250,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -5042,6 +5042,56 @@
       ],
       "editorial_notes": "Samostatná stránka pražské dominanty; souřadnice reprezentují samotnou budovu.",
       "created_from": "new_destination_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "cz-prague-obecni-dum",
+      "name": "Municipal House",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/obecni-dum",
+      "source_file": "functions/[lang]/places/czechia/prague/obecni-dum.js",
+      "coordinates": {
+        "lat": 50.087108,
+        "lon": 14.428775
+      },
+      "parent_id": "cz-prague",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Obecní dům",
+        "de": "Gemeindehaus",
+        "en": "Municipal House",
+        "es": "Casa Municipal",
+        "fr": "Maison municipale",
+        "it": "Casa Municipale",
+        "nl": "Gemeentehuis"
+      },
+      "aliases": [
+        "Obecní dům",
+        "Municipal House Prague",
+        "Gemeindehaus Prag",
+        "Casa Municipal de Praga",
+        "Maison municipale de Prague",
+        "Casa Municipale di Praga",
+        "Gemeentehuis Praag"
+      ],
+      "editorial_notes": "Samostatná stránka pražského Obecního domu na náměstí Republiky 1090/5. Na místě stál Králův dvůr; dnešní budova byla navržena Antonínem Balšánkem a Osvaldem Polívkou, stavba začala roku 1905 a objekt byl definitivně zkolaudován 22. 11. 1912. Na výzdobě se podíleli Alfons Mucha, Jan Preisler a Ladislav Šaloun. Dne 6. 1. 1918 zde byla přijata Tříkrálová deklarace. Hlavní fotografie: Mike is Michi, Wikimedia Commons, CC BY-SA 4.0. Souřadnice odpovídají poloze budovy.",
+      "created_from": "landmark_landing_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
