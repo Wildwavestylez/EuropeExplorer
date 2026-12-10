@@ -112,6 +112,7 @@ const loaders = {
   "cz-nachod": () => import("../../data/geography/relations/cz-nachod.json", { assert: { type: "json" } }),
   "cz-nepomuk": () => import("../../data/geography/relations/cz-nepomuk.json", { assert: { type: "json" } }),
   "cz-neratovice": () => import("../../data/geography/relations/cz-neratovice.json", { assert: { type: "json" } }),
+  "cz-nova-paka": () => import("../../data/geography/relations/cz-nova-paka.json", { assert: { type: "json" } }),
   "cz-nove-mesto-na-morave": () => import("../../data/geography/relations/cz-nove-mesto-na-morave.json", { assert: { type: "json" } }),
   "cz-novy-bor": () => import("../../data/geography/relations/cz-novy-bor.json", { assert: { type: "json" } }),
   "cz-novy-jicin": () => import("../../data/geography/relations/cz-novy-jicin.json", { assert: { type: "json" } }),

@@ -318,6 +318,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-nova-paka",
+      "name": "Nová Paka",
+      "route": "/places/czechia/nova-paka",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.4949,
+        "lon": 15.5154
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nová Paka",
+        "de": "Nová Paka",
+        "en": "Nová Paka",
+        "es": "Nová Paka",
+        "fr": "Nová Paka",
+        "it": "Nová Paka",
+        "nl": "Nová Paka"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-nymburk",
       "name": "Nymburk",
       "route": "/places/czechia/nymburk",
