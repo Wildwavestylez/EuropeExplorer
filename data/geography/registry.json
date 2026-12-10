@@ -1,5 +1,5 @@
 {
-  "registry_version": 263,
+  "registry_version": 264,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -4420,6 +4420,48 @@
         "Nové Město"
       ],
       "editorial_notes": "Město v okrese Žďár nad Sázavou v Kraji Vysočina, založené ve 13. století. Reprezentativní bod je na Vratislavově náměstí. Historické jádro je městskou památkovou zónou; hlavními cíli jsou kostel sv. Kunhuty se sgrafitovou výzdobou Karla Němce, bývalá radnice s Horáckým muzeem, renesanční zámek s Horáckou galerií a Vysočina Arena. Město má dlouhou tradici lyžování: první závod se konal roku 1910 a Zlatá lyže se pořádá od roku 1934. Město je zařazeno do širší turisticko-geografické oblasti Vysočina.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-novy-bor",
+      "name": "Nový Bor",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/novy-bor",
+      "source_file": "functions/[lang]/places/czechia/novy-bor.js",
+      "coordinates": {
+        "lat": 50.759731,
+        "lon": 14.557217
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nový Bor",
+        "de": "Haida",
+        "en": "Nový Bor",
+        "es": "Nový Bor",
+        "fr": "Nový Bor",
+        "it": "Nový Bor",
+        "nl": "Nový Bor"
+      },
+      "aliases": [
+        "Haida",
+        "Novy Bor"
+      ],
+      "editorial_notes": "Historické město skla v podhůří Lužických hor; založeno roku 1692, městská práva získalo 26. února 1757 na žádost hraběte Kinského. Sklářské muzeum sídlí v empírové budově z roku 1804 a bylo založeno roku 1893; na náměstí Míru stojí pozdně barokní kostel Nanebevzetí Panny Marie s rokokovými varhanami. Reprezentativní bod je u Sklářského muzea na náměstí Míru.",
       "created_from": "new_city_landing_page"
     },
     {

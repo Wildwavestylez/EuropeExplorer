@@ -192,6 +192,7 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   { file: 'slovakia/zilina.js', slug: '/places/slovakia/zilina', name: 'Žilina', lat: '49.2231', lon: '18.7394', mapLat: '49.22386', mapLon: '18.739616', entityType: 'City' },
   { file: 'slovakia/bytca.js', slug: '/places/slovakia/bytca', name: 'Bytča', lat: '49.2233', lon: '18.55883', mapLat: '49.2233', mapLon: '18.55883', entityType: 'City' },
   { file: 'czechia/zelezna-ruda.js', slug: '/places/czechia/zelezna-ruda', name: 'Železná Ruda', lat: '49.1375', lon: '13.2337', mapLat: '49.1375', mapLon: '13.2337', entityType: 'City' },
+  { file: 'czechia/novy-bor.js', slug: '/places/czechia/novy-bor', name: 'Nový Bor', lat: '50.759731', lon: '14.557217', mapLat: '50.75973', mapLon: '14.55722', entityType: 'City' },
 ]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
