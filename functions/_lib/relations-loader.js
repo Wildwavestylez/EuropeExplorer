@@ -126,6 +126,7 @@ const loaders = {
   "cz-podebrady": () => import("../../data/geography/relations/cz-podebrady.json", { assert: { type: "json" } }),
   "cz-prachatice": () => import("../../data/geography/relations/cz-prachatice.json", { assert: { type: "json" } }),
   "cz-prague": () => import("../../data/geography/relations/cz-prague.json", { assert: { type: "json" } }),
+  "cz-pravcicka-brana": () => import("../../data/geography/relations/cz-pravcicka-brana.json", { assert: { type: "json" } }),
   "cz-prerov": () => import("../../data/geography/relations/cz-prerov.json", { assert: { type: "json" } }),
   "cz-prestice": () => import("../../data/geography/relations/cz-prestice.json", { assert: { type: "json" } }),
   "cz-pribram": () => import("../../data/geography/relations/cz-pribram.json", { assert: { type: "json" } }),
