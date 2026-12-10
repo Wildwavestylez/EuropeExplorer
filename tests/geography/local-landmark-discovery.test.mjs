@@ -8,6 +8,7 @@ import {onRequestGet as stVitusGet} from "../../functions/[lang]/places/czechia/
 import {onRequestGet as vysehradGet} from "../../functions/[lang]/places/czechia/prague/vysehrad.js";
 import {onRequestGet as powderGateGet} from "../../functions/[lang]/places/czechia/prague/powder-gate.js";
 import {onRequestGet as petrinGet} from "../../functions/[lang]/places/czechia/prague/petrin-lookout-tower.js";
+import {onRequestGet as nationalMuseumGet} from "../../functions/[lang]/places/czechia/prague/national-museum.js";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import geographySchema from "../../data/geography/registry.schema.json" assert {type:"json"};
@@ -159,12 +160,13 @@ test("Prague landmark hub cards include their dedicated Wikimedia photos",async(
   ["cz-prague-st-vitus-cathedral","West_facade_of_St._Vitus_Cathedral"],
   ["cz-prague-vysehrad","Praha%2C_Vy%C5%A1ehrad%2C_Chr%C3%A1m_sv._Petra_a_Pavla"],
   ["cz-prague-powder-gate","Prague_07-2016_Powder_Tower_from_Republic_Square"],
-  ["cz-prague-petrin-lookout-tower","Pet%C5%99%C3%ADn_rozhledna_a_socha"]
+  ["cz-prague-petrin-lookout-tower","Pet%C5%99%C3%ADn_rozhledna_a_socha"],
+  ["cz-prague-national-museum","National_Museum_in_Prague_%28main_building%29"]
  ]){
   assert.ok(html.includes(id)===false || html.includes(file),"expected Prague landmark image "+id);
   assert.ok(html.includes(file),"image URL missing for "+id);
  }
- assert.equal((html.match(/class="destination-local-card-media"/g)||[]).length,10);
+ assert.equal((html.match(/class="destination-local-card-media"/g)||[]).length,11);
 });
 
 test("Prague Astronomical Clock renders seven localized landmark pages with map and parent navigation",async()=>{
@@ -257,5 +259,21 @@ test("Prague Petřín Lookout Tower renders seven localized landmark pages with 
   assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark nearest-eight section");
   assert.ok(html.includes("299"),lang+": stair count");
   assert.ok(html.includes("58,70")||html.includes("58.70"),lang+": tower height");
+ }
+});
+
+
+test("Prague National Museum renders seven localized landmark pages with verified image and map navigation",async()=>{
+ for(const lang of ["cs","de","en","es","fr","it","nl"]){
+  const response=await nationalMuseumGet({params:{lang}});
+  assert.equal(response.status,200,lang);
+  const html=await response.text();
+  assert.ok(html.includes("National_Museum_in_Prague"),lang+": hero photo");
+  assert.ok(html.includes('href="/'+lang+'/places/czechia/prague"'),lang+": parent city navigation");
+  assert.ok(html.includes("view=map"),lang+": map CTA");
+  assert.ok(html.includes("hreflang"),lang+": localized alternates");
+  assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark nearest-eight section");
+  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/)?.[1];
+  assert.ok(story&&story.length>=700&&story.length<=800,lang+": editorial story length "+(story?.length||0));
  }
 });
