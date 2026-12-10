@@ -27,6 +27,14 @@
         "distance_km": 16
       },
       {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
         "id": "cz-semily",
         "name": "Semily",
         "route": "/places/czechia/semily",
@@ -57,14 +65,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 27
-      },
-      {
-        "id": "cz-trutnov",
-        "name": "Trutnov",
-        "route": "/places/czechia/trutnov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 29
       }
     ],
     "de": [
@@ -88,6 +88,14 @@
         "id": "cz-vrchlabi",
         "name": "Hohenelbe",
         "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 16
@@ -123,14 +131,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 27
-      },
-      {
-        "id": "cz-trutnov",
-        "name": "Trautenau",
-        "route": "/places/czechia/trutnov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 29
       }
     ],
     "en": [
@@ -159,6 +159,14 @@
         "distance_km": 16
       },
       {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
         "id": "cz-semily",
         "name": "Semily",
         "route": "/places/czechia/semily",
@@ -189,14 +197,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 27
-      },
-      {
-        "id": "cz-trutnov",
-        "name": "Trutnov",
-        "route": "/places/czechia/trutnov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 29
       }
     ],
     "es": [
@@ -225,6 +225,14 @@
         "distance_km": 16
       },
       {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
         "id": "cz-semily",
         "name": "Semily",
         "route": "/places/czechia/semily",
@@ -255,14 +263,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 27
-      },
-      {
-        "id": "cz-trutnov",
-        "name": "Trutnov",
-        "route": "/places/czechia/trutnov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 29
       }
     ],
     "fr": [
@@ -291,6 +291,14 @@
         "distance_km": 16
       },
       {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
         "id": "cz-semily",
         "name": "Semily",
         "route": "/places/czechia/semily",
@@ -321,14 +329,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 27
-      },
-      {
-        "id": "cz-trutnov",
-        "name": "Trutnov",
-        "route": "/places/czechia/trutnov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 29
       }
     ],
     "it": [
@@ -357,67 +357,9 @@
         "distance_km": 16
       },
       {
-        "id": "cz-semily",
-        "name": "Semily",
-        "route": "/places/czechia/semily",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 18
-      },
-      {
-        "id": "cz-dvur-kralove-nad-labem",
-        "name": "Dvůr Králové nad Labem",
-        "route": "/places/czechia/dvur-kralove-nad-labem",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "cz-zelezny-brod",
-        "name": "Železný Brod",
-        "route": "/places/czechia/zelezny-brod",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 25
-      },
-      {
-        "id": "cz-turnov",
-        "name": "Turnov",
-        "route": "/places/czechia/turnov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "cz-trutnov",
-        "name": "Trutnov",
-        "route": "/places/czechia/trutnov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 29
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-jilemnice",
-        "name": "Jilemnice",
-        "route": "/places/czechia/jilemnice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "cz-jicin",
-        "name": "Jičín",
-        "route": "/places/czechia/jicin",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "cz-vrchlabi",
-        "name": "Vrchlabí",
-        "route": "/places/czechia/vrchlabi",
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 16
@@ -453,14 +395,72 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 27
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "cz-trutnov",
-        "name": "Trutnov",
-        "route": "/places/czechia/trutnov",
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 29
+        "distance_km": 13
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
       }
     ]
   }

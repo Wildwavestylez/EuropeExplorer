@@ -101,6 +101,37 @@
       "publication_status": "published"
     },
     {
+      "id": "cz-horice",
+      "name": "Hořice",
+      "route": "/places/czechia/horice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.368653,
+        "lon": 15.632606
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hořice",
+        "de": "Hořice",
+        "en": "Hořice",
+        "es": "Hořice",
+        "fr": "Hořice",
+        "it": "Hořice",
+        "nl": "Hořice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-hradec-kralove",
       "name": "Hradec Králové",
       "route": "/places/czechia/hradec-kralove",
