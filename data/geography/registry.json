@@ -1,5 +1,5 @@
 {
-  "registry_version": 269,
+  "registry_version": 270,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -10596,8 +10596,8 @@
       "type": "city",
       "significance_tier": "tier_2",
       "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
+      "publication_status": "published",
+      "deployment_verified": true,
       "indexing_status": "unknown",
       "route": "/places/czechia/klasterec-nad-ohri",
       "source_file": "functions/[lang]/places/czechia/klasterec-nad-ohri.js",
