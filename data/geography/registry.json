@@ -1,5 +1,5 @@
 {
-  "registry_version": 268,
+  "registry_version": 269,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -10588,6 +10588,49 @@
       ],
       "editorial_notes": "Historické město v západním podhůří Krkonoš, vzniklé na počátku 14. století jako hospodářské centrum štěpanického panství Valdštejnů. Roku 1634 bylo vypáleno švédskými vojsky; nový rozmach přinesli Harrachové na počátku 18. století. Jilemnice je kolébkou českého lyžování: hrabě Jan Harrach přivezl lyže pro lesní dělníky roku 1892 a v roce 1894 se zde ustavil lyžařský spolek. Charakteristické jsou Zvědavá ulička s roubenými domy, renesanční zámek s Krkonošským muzeem a klasicistní radnice s mechanickými opakovacími hodinami. Reprezentativní bod označuje Masarykovo náměstí; mapový výřez zahrnuje historické centrum, zámek i Zvědavou uličku. Historický německý název města je Starkenbach.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-klasterec-nad-ohri",
+      "name": "Klášterec nad Ohří",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/klasterec-nad-ohri",
+      "source_file": "functions/[lang]/places/czechia/klasterec-nad-ohri.js",
+      "coordinates": {
+        "lat": 50.3846367,
+        "lon": 13.1711136
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klášterec nad Ohří",
+        "de": "Klösterle an der Eger",
+        "en": "Klášterec nad Ohří",
+        "es": "Klášterec nad Ohří",
+        "fr": "Klášterec nad Ohří",
+        "it": "Klášterec nad Ohří",
+        "nl": "Klášterec nad Ohří"
+      },
+      "aliases": [
+        "Klösterle",
+        "Klosterlin",
+        "Claustrellum",
+        "Klasterec nad Ohri"
+      ],
+      "editorial_notes": "Historické město na Ohři mezi Krušnými a Doupovskými horami. Dominantou je novogotický zámek s muzeem českého porcelánu, jehož tradice sahá k založení druhé nejstarší porcelánky v českých zemích roku 1794. Zámecký park zahrnuje barokní Sala Terrena, sochy Jana Brokoffa a soubor Sedmi bolestí Panny Marie. Město doplňuje lázeňský areál Evženie s minerálními prameny objevenými v 19. století, historické centrum a kostel Nejsvětější Trojice s Thunskou hrobkou. Mapový výřez je zaměřen na městské centrum a zámecký areál."
     }
   ],
   "version": 253
