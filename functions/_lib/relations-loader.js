@@ -63,6 +63,7 @@ const loaders = {
   "cz-jesenik": () => import("../../data/geography/relations/cz-jesenik.json", { assert: { type: "json" } }),
   "cz-jicin": () => import("../../data/geography/relations/cz-jicin.json", { assert: { type: "json" } }),
   "cz-jihlava": () => import("../../data/geography/relations/cz-jihlava.json", { assert: { type: "json" } }),
+  "cz-jilemnice": () => import("../../data/geography/relations/cz-jilemnice.json", { assert: { type: "json" } }),
   "cz-jindrichuv-hradec": () => import("../../data/geography/relations/cz-jindrichuv-hradec.json", { assert: { type: "json" } }),
   "cz-kadan": () => import("../../data/geography/relations/cz-kadan.json", { assert: { type: "json" } }),
   "cz-kaplice": () => import("../../data/geography/relations/cz-kaplice.json", { assert: { type: "json" } }),

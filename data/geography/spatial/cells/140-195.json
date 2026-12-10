@@ -194,6 +194,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-jilemnice",
+      "name": "Jilemnice",
+      "route": "/places/czechia/jilemnice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.60901,
+        "lon": 15.50669
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jilemnice",
+        "de": "Starkenbach",
+        "en": "Jilemnice",
+        "es": "Jilemnice",
+        "fr": "Jilemnice",
+        "it": "Jilemnice",
+        "nl": "Jilemnice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-kolin",
       "name": "Kolín",
       "route": "/places/czechia/kolin",
