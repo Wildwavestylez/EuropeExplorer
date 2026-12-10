@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-hrensko",
+      "name": "Hřensko",
+      "route": "/places/czechia/hrensko",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.8744056,
+        "lon": 14.2425028
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hřensko",
+        "de": "Herrnskretschen",
+        "en": "Hřensko",
+        "es": "Hřensko",
+        "fr": "Hřensko",
+        "it": "Hřensko",
+        "nl": "Hřensko"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-kladno",
       "name": "Kladno",
       "route": "/places/czechia/kladno",
