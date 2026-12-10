@@ -222,7 +222,7 @@ export async function onRequestGet({ params }) {
 <nav class="eyebrow" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span><a href="/${lang}${PARENT.route}">${escapeHtml(PARENT.name[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">${escapeHtml(NAME)}</span></nav>
 <div class="kicker">${escapeHtml(t.kicker)}</div><h1>${escapeHtml(NAME)}</h1><p class="hook">${escapeHtml(t.hook)}</p><p class="map-support">${escapeHtml(t.support)}</p><div class="hero-action"><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
 </div></section>
-<figure class="hero-photo"><img src="${PHOTO.src}" width="1600" height="1067" alt="${escapeHtml(t.imageAlt)}" loading="eager" decoding="async"><figcaption><a href="${PHOTO.filePage}">© ${escapeHtml(PHOTO.author)} / Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}">${PHOTO.license}</a></figcaption></figure>
+<figure class="hero-photo"><img src="${PHOTO.src}" width="1600" height="1108" alt="${escapeHtml(t.imageAlt)}" loading="eager" decoding="async"><figcaption><a href="${PHOTO.filePage}">© ${escapeHtml(PHOTO.author)} / Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}">${PHOTO.license}</a></figcaption></figure>
 <section class="story"><p class="story-label">${escapeHtml(t.tag)}</p><h2>${escapeHtml(story.title)}</h2><p>${escapeHtml(story.text)}</p></section>
 <aside class="fact"><strong>${escapeHtml(t.factLabel)}</strong>${escapeHtml(t.fact)}</aside>
 ${discovery}
