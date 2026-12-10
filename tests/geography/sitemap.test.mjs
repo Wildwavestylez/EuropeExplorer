@@ -54,5 +54,5 @@ test("Prague Loreto has all seven localized sitemap URLs exactly once",()=>{
   assert.ok(sitemap.includes("<loc>"+url+"</loc>"),"missing sitemap URL "+url);
   assert.equal(sitemap.split("<loc>"+url+"</loc>").length-1,1,"duplicate sitemap URL "+url);
  }
- assert.equal((sitemap.match(/<loc>https:\/\/europe-explorer\.org\/(?:cs|de|en|es|fr|it|nl)\/places\/czechia\/prague\/loreta<\/loc>/g)||[]).length,7,"all seven localized Loreto URLs are present exactly once");
+ assert.equal(["cs","de","en","es","fr","it","nl"].filter(lang=>sitemap.includes("<loc>https://europe-explorer.org/"+lang+"/places/czechia/prague/loreta</loc>")).length,7,"all seven localized Loreto URLs are present");
 });
