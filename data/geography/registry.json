@@ -1,5 +1,5 @@
 {
-  "registry_version": 285,
+  "registry_version": 286,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -11026,6 +11026,50 @@
         "Paka Mladá"
       ],
       "editorial_notes": "Samostatná městská destinace na rozhraní Českého ráje a Podkrkonoší, doložená v písemných pramenech od roku 1357 jako Paka Mladá. Město je známé novorenesančním Suchardovým domem z roku 1896, uměleckým rodem Suchardů, geologicky bohatým okolím s acháty, minerály a zkamenělinami a místní tradicí spiritismu. Městské muzeum bylo založeno roku 1908; jeho expozice zahrnují Suchardův dům a Klenotnici drahých kamenů. Reprezentativní bod leží na Masarykově náměstí; mapový výřez zahrnuje historické centrum. Samostatná globální destinace bez rodičovské vazby.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-horice",
+      "name": "Hořice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/horice",
+      "source_file": "functions/[lang]/places/czechia/horice.js",
+      "coordinates": {
+        "lat": 50.368653,
+        "lon": 15.632606
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hořice",
+        "de": "Hořice",
+        "en": "Hořice",
+        "es": "Hořice",
+        "fr": "Hořice",
+        "it": "Hořice",
+        "nl": "Hořice"
+      },
+      "aliases": [
+        "Horice",
+        "Hořice v Podkrkonoší",
+        "Horitz"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Podkrkonoší. Osídlení pod vrchem Gothard navazuje na středověké počátky; Hořice jsou doloženy jako městečko roku 1365. Místní pískovec a kamenolomy ovlivnily rozvoj města zejména po požáru roku 1846. Sochařsko-kamenická škola byla založena roku 1884 a vychovala řadu významných českých sochařů; Galerie plastik a mezinárodní sochařská sympozia (od roku 1966) utvářejí sochařský park na Gothardu. Masarykova věž samostatnosti má základní kámen položený T. G. Masarykem roku 1926. Další místní specialitou jsou ručně stáčené Hořické trubičky. Reprezentativní bod označuje náměstí Jiřího z Poděbrad; mapový výřez zahrnuje historické centrum a přístup k vrchu Gothard. Samostatná globální destinace bez rodičovské vazby.",
       "created_from": "city_landing_page"
     }
   ],
