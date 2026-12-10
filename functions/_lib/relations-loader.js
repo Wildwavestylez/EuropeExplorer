@@ -152,6 +152,7 @@ const loaders = {
   "cz-svitavy": () => import("../../data/geography/relations/cz-svitavy.json", { assert: { type: "json" } }),
   "cz-tabor": () => import("../../data/geography/relations/cz-tabor.json", { assert: { type: "json" } }),
   "cz-tachov": () => import("../../data/geography/relations/cz-tachov.json", { assert: { type: "json" } }),
+  "cz-tanvald": () => import("../../data/geography/relations/cz-tanvald.json", { assert: { type: "json" } }),
   "cz-telc": () => import("../../data/geography/relations/cz-telc.json", { assert: { type: "json" } }),
   "cz-teplice": () => import("../../data/geography/relations/cz-teplice.json", { assert: { type: "json" } }),
   "cz-tisnov": () => import("../../data/geography/relations/cz-tisnov.json", { assert: { type: "json" } }),

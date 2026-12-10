@@ -380,6 +380,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-tanvald",
+      "name": "Tanvald",
+      "route": "/places/czechia/tanvald",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.7375,
+        "lon": 15.30583
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tanvald",
+        "de": "Tanwald",
+        "en": "Tanvald",
+        "es": "Tanvald",
+        "fr": "Tanvald",
+        "it": "Tanvald",
+        "nl": "Tanvald"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-trutnov",
       "name": "Trutnov",
       "route": "/places/czechia/trutnov",
