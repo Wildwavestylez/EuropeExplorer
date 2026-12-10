@@ -1,5 +1,5 @@
 {
-  "registry_version": 261,
+  "registry_version": 262,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -10337,6 +10337,46 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-lovosice",
+      "name": "Lovosice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/lovosice",
+      "source_file": "functions/[lang]/places/czechia/lovosice.js",
+      "coordinates": {
+        "lat": 50.5152742,
+        "lon": 14.0510895
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lovosice",
+        "de": "Lobositz",
+        "en": "Lovosice",
+        "es": "Lovosice",
+        "fr": "Lovosice",
+        "it": "Lovosice",
+        "nl": "Lovosice"
+      },
+      "aliases": [
+        "Lobositz"
+      ],
+      "editorial_notes": "Historické město na levém břehu Labe s archeologickými doklady pravěkého osídlení a první písemnou zmínkou z roku 1143. Roku 1600 získalo městská práva; bitva u Lovosic 1. října 1756 patřila k prvním střetům sedmileté války. Železnice Praha–Drážďany podpořila průmyslový rozvoj v polovině 19. století. Mezi výrazné památky patří barokní kostel sv. Václava z roku 1745 a Pfannschmidtova vila z roku 1887. Lovoš a nedaleká Porta Bohemica propojují město s krajinou Českého středohoří. Mapové zaměření landing page využívá souřadnice městského centra a širšího historického jádra Lovosic."
     }
   ],
   "version": 252
