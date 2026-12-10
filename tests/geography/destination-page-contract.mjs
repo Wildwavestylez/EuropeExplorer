@@ -10,6 +10,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/hrensko.js', slug: '/places/czechia/hrensko', name: 'Hřensko', lat: '50.8744056', lon: '14.2425028', mapLat: '50.8744056', mapLon: '14.2425028', entityType: 'Place' },
   { file: 'czechia/pravcicka-brana.js', slug: '/places/czechia/pravcicka-brana', name: 'Pravčická brána', lat: '50.883978', lon: '14.281381', mapLat: '50.883978', mapLon: '14.281381', entityType: 'Landform' },
   { file: 'czechia/jilemnice.js', slug: '/places/czechia/jilemnice', name: 'Jilemnice', lat: '50.60901', lon: '15.50669' },
+  { file: 'czechia/novy-bydzov.js', slug: '/places/czechia/novy-bydzov', name: 'Nový Bydžov', lat: '50.24144', lon: '15.49089' },
   { file: 'czechia/lysa-nad-labem.js', slug: '/places/czechia/lysa-nad-labem', name: 'Lysá nad Labem', lat: '50.201886', lon: '14.839581' },
   { file: 'czechia/tyn-nad-vltavou.js', slug: '/places/czechia/tyn-nad-vltavou', name: 'Týn nad Vltavou', lat: '49.2231932', lon: '14.4212106' },
   { file: 'czechia/litvinov.js', slug: '/places/czechia/litvinov', name: 'Litvínov', lat: '50.599369', lon: '13.613830', entityType: 'City' },

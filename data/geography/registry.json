@@ -1,5 +1,5 @@
 {
-  "registry_version": 287,
+  "registry_version": 288,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -11071,7 +11071,50 @@
       ],
       "editorial_notes": "Samostatná městská destinace v Podkrkonoší. Osídlení pod vrchem Gothard navazuje na středověké počátky; Hořice jsou doloženy jako městečko roku 1365. Místní pískovec a kamenolomy ovlivnily rozvoj města zejména po požáru roku 1846. Sochařsko-kamenická škola byla založena roku 1884 a vychovala řadu významných českých sochařů; Galerie plastik a mezinárodní sochařská sympozia (od roku 1966) utvářejí sochařský park na Gothardu. Masarykova věž samostatnosti má základní kámen položený T. G. Masarykem roku 1926. Další místní specialitou jsou ručně stáčené Hořické trubičky. Reprezentativní bod označuje náměstí Jiřího z Poděbrad; mapový výřez zahrnuje historické centrum a přístup k vrchu Gothard. Samostatná globální destinace bez rodičovské vazby. Hero fotografie: Petr1888, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-novy-bydzov",
+      "name": "Nový Bydžov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/novy-bydzov",
+      "source_file": "functions/[lang]/places/czechia/novy-bydzov.js",
+      "coordinates": {
+        "lat": 50.24144,
+        "lon": 15.49089
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nový Bydžov",
+        "de": "Neubidschow",
+        "en": "Nový Bydžov",
+        "es": "Nový Bydžov",
+        "fr": "Nový Bydžov",
+        "it": "Nový Bydžov",
+        "nl": "Nový Bydžov"
+      },
+      "aliases": [
+        "Novy Bydzov",
+        "Neubidschow"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace bez rodičovské vazby. Královské město doložené roku 1305 na řece Cidlině, s pravidelným středověkým půdorysem. Kostel sv. Vavřince vznikal v letech 1305–1311; roku 1569 se město vykoupilo z poddanství a stalo se královským věnným městem. Historické centrum doplňuje novogotická radnice z let 1862–1865, mariánský morový sloup dokončený roku 1716 a židovský hřbitov založený roku 1520. Reprezentativní bod: Masarykovo náměstí 50.24144, 15.49089. Hero fotografie: Ben Skála, kostel sv. Vavřince, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.vennamesta.cz/vylet/za-historii-i-umeni-v-novem-bydzove ; https://www.hradecko.cz/turisticka-stezka-novy-bydzov ; https://commons.wikimedia.org/wiki/File:Nov%C3%BD-Byd%C5%BEov-kostel-svat%C3%A9ho-Vav%C5%99ince2022.jpg",
+      "created_from": "new_city_landing_page"
     }
   ],
-  "version": 254
+  "version": 255
 }
