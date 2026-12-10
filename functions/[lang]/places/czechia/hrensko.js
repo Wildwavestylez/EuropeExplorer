@@ -1,4 +1,3 @@
-import regionRegistry from '../../../../data/geography/regions.json' assert { type: 'json' }
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 
 const SITE = 'https://europe-explorer.org'
@@ -18,8 +17,6 @@ const PHOTO = {
 const COUNTRY = { cs: 'Česká republika', de: 'Tschechien', en: 'Czechia', es: 'Chequia', fr: 'Tchéquie', it: 'Cechia', nl: 'Tsjechië' }
 const REGION = { cs: 'Severní Čechy', de: 'Nordböhmen', en: 'Northern Bohemia', es: 'Bohemia del Norte', fr: 'Bohême du Nord', it: 'Boemia settentrionale', nl: 'Noord-Bohemen' }
 const REGION_ROUTE = '/places/czechia/north-bohemia'
-const region = regionRegistry.regions.find(item => item.id === 'cz-north-bohemia')
-
 const LANGS = {
   cs: {
     locale: 'cs_CZ',
