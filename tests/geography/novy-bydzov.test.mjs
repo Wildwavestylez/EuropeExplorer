@@ -13,6 +13,7 @@ test('Nový Bydžov is an independent global Czech city destination',()=>{
  const d=matches[0]
  assert.equal(d.name,'Nový Bydžov')
  assert.equal(d.type,'city')
+ assert.equal(d.significance_tier,'tier_3')
  assert.equal(d.parent_id,null)
  assert.equal(d.discovery_scope,'global')
  assert.equal(d.source_file,'functions/[lang]/places/czechia/novy-bydzov.js')
