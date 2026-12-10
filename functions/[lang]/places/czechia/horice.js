@@ -6,6 +6,7 @@ const NAME='Hořice'
 const CENTER={lat:'50.368653',lon:'15.632606',zoom:'16'}
 const DESTINATION={lat:50.368653,lon:15.632606}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
+// Hero photograph: fountain on Náměstí Jiřího z Poděbrad, Hořice (Wikimedia Commons).
 const PHOTO={
   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ka%C5%A1na_na_n%C3%A1m%C4%9Bst%C3%AD_Ji%C5%99%C3%ADho_z_Pod%C4%9Bbrad_v_Ho%C5%99ic%C3%ADch.jpg",
   "filePage": "https://commons.wikimedia.org/wiki/File:Ka%C5%A1na_na_n%C3%A1m%C4%9Bst%C3%AD_Ji%C5%99%C3%ADho_z_Pod%C4%9Bbrad_v_Ho%C5%99ic%C3%ADch.jpg",
