@@ -15,11 +15,11 @@ const DESTINATION = { lat: 50.85865, lon: 14.348877 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Prav%C4%8Dick%C3%A1_br%C3%A1na_(Prebischtor)_-_by_Pudelek.jpg?width=1600',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Prav%C4%8Dick%C3%A1_br%C3%A1na_(Prebischtor)_-_by_Pudelek.jpg',
-  author: 'Pudelek',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mariina%20sk%C3%A1la%204772.jpg?width=1600',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Mariina_sk%C3%A1la_4772.jpg',
+  author: 'Matěj Baťha',
+  license: 'CC BY-SA 3.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
 }
 
 const STORY = {
@@ -66,7 +66,7 @@ const LANGS = {
     back: 'Zpět na Severní Čechy',
     factLabel: 'Věděli jste?',
     fact: 'Národní park byl vyhlášen 1. ledna 2000 a jeho rozloha činí přibližně 79 km².',
-    imageAlt: 'Pravčická brána, mohutný pískovcový skalní oblouk v Českém Švýcarsku'
+    imageAlt: 'Mariina skála, známá skalní vyhlídka v Jetřichovických stěnách'
   },
   de: {
     locale: 'de_DE',
@@ -80,7 +80,7 @@ const LANGS = {
     back: 'Zurück nach Nordböhmen',
     factLabel: 'Schon gewusst?',
     fact: 'Der Nationalpark wurde am 1. Januar 2000 gegründet und ist rund 79 km² groß.',
-    imageAlt: 'Prebischtor, ein großer Sandstein-Felsbogen in der Böhmischen Schweiz'
+    imageAlt: 'Mariina skála, ein bekannter Felsenaussichtspunkt in den Dittersbacher Wänden'
   },
   en: {
     locale: 'en_GB',
@@ -94,7 +94,7 @@ const LANGS = {
     back: 'Back to Northern Bohemia',
     factLabel: 'Did you know?',
     fact: 'The national park was established on 1 January 2000 and covers approximately 79 km².',
-    imageAlt: 'Pravčická Gate, the great sandstone arch in Bohemian Switzerland'
+    imageAlt: 'Mariina Rock, a well-known sandstone viewpoint in the Dittersbach Walls'
   },
   es: {
     locale: 'es_ES',
@@ -108,7 +108,7 @@ const LANGS = {
     back: 'Volver a Bohemia del Norte',
     factLabel: '¿Sabías que…?',
     fact: 'El parque nacional se creó el 1 de enero de 2000 y ocupa aproximadamente 79 km².',
-    imageAlt: 'Puerta de Pravčice, el gran arco de arenisca de la Suiza de Bohemia'
+    imageAlt: 'Mariina skála, un conocido mirador rocoso en las paredes de Jetřichovice'
   },
   fr: {
     locale: 'fr_FR',
@@ -122,7 +122,7 @@ const LANGS = {
     back: 'Retour en Bohême du Nord',
     factLabel: 'Le saviez-vous ?',
     fact: 'Le parc national a été créé le 1er janvier 2000 et couvre environ 79 km².',
-    imageAlt: 'Porte de Pravčice, le grand arc de grès de la Suisse bohémienne'
+    imageAlt: 'Mariina skála, un célèbre belvédère rocheux des parois de Jetřichovice'
   },
   it: {
     locale: 'it_IT',
@@ -136,7 +136,7 @@ const LANGS = {
     back: 'Torna alla Boemia settentrionale',
     factLabel: 'Lo sapevi?',
     fact: 'Il parco nazionale è stato istituito il 1º gennaio 2000 e si estende per circa 79 km².',
-    imageAlt: 'Porta di Pravčice, il grande arco di arenaria della Svizzera Boema'
+    imageAlt: 'Mariina skála, un noto punto panoramico roccioso nelle pareti di Jetřichovice'
   },
   nl: {
     locale: 'nl_NL',
@@ -150,7 +150,7 @@ const LANGS = {
     back: 'Terug naar Noord-Bohemen',
     factLabel: 'Wist je dat?',
     fact: 'Het nationale park werd opgericht op 1 januari 2000 en beslaat ongeveer 79 km².',
-    imageAlt: 'Pravčická-brug, de grote zandstenen rotsboog in Boheems Zwitserland'
+    imageAlt: 'Mariina skála, een bekend rotsuitzichtpunt in de rotswanden van Jetřichovice'
   }
 }
 
