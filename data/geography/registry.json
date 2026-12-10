@@ -1,5 +1,5 @@
 {
-  "registry_version": 259,
+  "registry_version": 260,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -546,6 +546,47 @@
       ],
       "editorial_notes": "Historické královské město na trase Praha–Plzeň; Plzeňská brána, středověké hradby a tradice berounské keramiky.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-bilina",
+      "name": "Bílina",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/bilina",
+      "source_file": "functions/[lang]/places/czechia/bilina.js",
+      "coordinates": {
+        "lat": 50.54854,
+        "lon": 13.77536
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bílina",
+        "de": "Bilin",
+        "en": "Bílina",
+        "es": "Bílina",
+        "fr": "Bílina",
+        "it": "Bílina",
+        "nl": "Bílina"
+      },
+      "aliases": [
+        "Bilin"
+      ],
+      "editorial_notes": "Historické město s první písemnou zmínkou v listině papeže Jana XV. z roku 993; přemyslovské hradiště střežilo důležitou cestu ze Saska. Ve 13. století vznikl hrad a opevněné město, pozdější podobu zámku utvářeli Lobkovicové. Od 17. století proslula Bílinská kyselka jako alkalická minerální voda; nad městem dominuje 539 m vysoký znělcový vrch Bořeň se siluetou ležícího lva. Landing page propojuje hradní a městskou historii, lázeňskou tradici a krajinu Českého středohoří.",
+      "created_from": "city_landing_page"
     },
     {
       "id": "cz-bitva-u-slavkova",
