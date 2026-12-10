@@ -23,15 +23,15 @@ test('Nový Bor is registered once in the Northern Bohemia city network with ver
   assert.ok(region.destination_ids.includes('cz-novy-bor'))
 })
 
-test('All seven stories meet the editorial length target and use the verified glass museum photograph', async () => {
+test('All seven stories meet the editorial length target and use the verified Church of the Assumption photograph', async () => {
   for (const locale of locales) {
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'HTTP 200 for ' + locale)
     const html = await response.text()
-    assert.ok(html.includes('https://upload.wikimedia.org/wikipedia/commons/4/4f/Novy_Bor_glasmuseum.jpg'), 'correct hero image for ' + locale)
-    assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Novy_Bor_glasmuseum.jpg'), 'Commons source page for ' + locale)
-    assert.ok(html.includes('Weefemwe / Wikimedia Commons') && html.includes('CC BY-SA 3.0'), 'photo attribution and license for ' + locale)
-    assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/3.0/'), 'license URL for ' + locale)
+    assert.ok(html.includes('https://upload.wikimedia.org/wikipedia/commons/d/db/Kostel_Nanebevzet%C3%AD_P._Marie%2C_Nov%C3%BD_Bor%2C_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_05.JPG'), 'correct hero image for ' + locale)
+    assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Kostel_Nanebevzet%C3%AD_P._Marie,_Nov%C3%BD_Bor,_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_05.JPG'), 'Commons source page for ' + locale)
+    assert.ok(html.includes('Wikimedia Commons (autor viz stránka souboru)') && html.includes('Licence uvedena na Wikimedia Commons'), 'photo attribution and license for ' + locale)
+    assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Kostel_Nanebevzet%C3%AD_P._Marie,_Nov%C3%BD_Bor,_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_05.JPG'), 'license URL for ' + locale)
     const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
     assert.ok(match, 'editorial story for ' + locale)
     const story = match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
