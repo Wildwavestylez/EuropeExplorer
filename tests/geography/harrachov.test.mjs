@@ -39,6 +39,7 @@ test('All seven localized pages render the licensed hero, map deep link and 700�
   assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Harrachov_z_%C4%8Certovy_hory.jpg'),'Commons source: '+locale)
   assert.ok(html.includes('Ondřej Žváček')&&html.includes('CC BY 4.0'),'photo credit: '+locale)
   assert.ok(html.includes('https://creativecommons.org/licenses/by/4.0/'),'license URL: '+locale)
+  assert.ok(html.includes('width="4161" height="1979"'),'natural image dimensions: '+locale)
   assert.ok(html.includes('view=map&country=CZ&lat='+lat+'&lon='+lon+'&zoom='+zoom+'&lang='+locale),'map deep link: '+locale)
   const match=html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
   assert.ok(match,'story: '+locale)
