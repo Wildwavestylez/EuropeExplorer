@@ -139,7 +139,7 @@ export async function onRequestGet({params}){
   {'@type':'ListItem',position:3,name:NAME,item:canonical}
  ]
  const jsonLd=[
-  {'@context':'https://schema.org','@type':'City',name:NAME,alternateName:['Starkenbach','Jilemnitz'],description:t.description,url:canonical,image:PHOTO.src,geo:{'@type':'GeoCoordinates',latitude:DESTINATION.lat,longitude:DESTINATION.lon}},
+  {'@context':'https://schema.org','@type':'City',name:NAME,alternateName:['Klösterle','Klosterlin','Claustrellum'],description:t.description,url:canonical,image:PHOTO.src,geo:{'@type':'GeoCoordinates',latitude:DESTINATION.lat,longitude:DESTINATION.lon}},
   {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:breadcrumbItems}
  ]
  const alternates=SUPPORTED.map(code=>'<link rel="alternate" hreflang="'+code+'" href="'+SITE+'/'+code+SLUG+'">').join('\n')

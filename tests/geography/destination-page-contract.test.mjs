@@ -308,6 +308,8 @@ if (shouldRunCitySpecific('klasterec-nad-ohri')) {
       assert.ok(html.includes('Kl%C3%A1%C5%A1terec_nad_Oh%C5%99%C3%AD%2C_Z%C3%A1mek.jpg'), 'castle hero photo is present for ' + locale)
       assert.ok(html.includes('Jan Beránek'), 'photo author attribution is present for ' + locale)
       assert.ok(html.includes('CC BY-SA 3.0'), 'photo license credit is present for ' + locale)
+      assert.ok(html.includes('Klösterle') && html.includes('Claustrellum'), 'Klášterec alternate names are present in structured data for ' + locale)
+      assert.ok(!html.includes('Starkenbach') && !html.includes('Jilemnitz'), 'template city names do not leak into structured data for ' + locale)
       assert.ok(html.includes('country=CZ'), 'map deep link targets Czechia for ' + locale)
       assert.ok(html.includes('lat=50.38464') && html.includes('lon=13.17111') && html.includes('zoom=16'), 'map deep link is centred on Klášterec nad Ohří for ' + locale)
       assert.ok(html.includes('id="destination-discovery"'), 'Europe-wide discovery section is rendered for ' + locale)
