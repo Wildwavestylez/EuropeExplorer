@@ -144,7 +144,7 @@ export async function onRequestGet({params}){
  ]
  const alternates=SUPPORTED.map(code=>'<link rel="alternate" hreflang="'+code+'" href="'+SITE+'/'+code+SLUG+'">').join('\n')
  const languageLinks=SUPPORTED.map(code=>'<a href="/'+code+SLUG+'" hreflang="'+code+'" lang="'+code+'"'+(code===lang?' aria-current="page" class="active"':'')+'>'+code.toUpperCase()+'</a>').join('')
- const discoveryHtml=await destinationDiscoveryHtml(lang,'cz-jilemnice')
+ const discoveryHtml=await destinationDiscoveryHtml(lang,'cz-klasterec-nad-ohri')
  const html=[
  '<!doctype html>','<html lang="'+lang+'">','<head>',
  '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
