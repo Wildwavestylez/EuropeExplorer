@@ -31,7 +31,7 @@ test('Bílina renders seven localized landing pages with Bílinská kyselka stor
     assert.ok(html.includes('<html lang="' + locale + '">'), 'localized document language')
     assert.ok(html.includes('https://europe-explorer.org/' + locale + '/places/czechia/bilina'), 'canonical route')
     assert.ok(html.includes('hreflang="' + locale + '"') && html.includes('hreflang="x-default"'), 'localized alternates')
-    assert.ok(html.includes('Bílina_2016-07-20_Z%C3%A1mek.jpg'), 'Commons castle image')
+    assert.ok(html.includes('B%C3%ADlina_-_pohled_z_vyhl%C3%ADdky_Na_Chlumu'), 'Commons castle image')
     assert.ok(html.includes('Roman Mifek') && html.includes('CC BY-SA 4.0'), 'photo attribution and license')
     assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'), 'license URL')
     assert.ok(html.includes('Bílinská kyselka'), 'distinctive local history')
