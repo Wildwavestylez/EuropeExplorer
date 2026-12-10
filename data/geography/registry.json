@@ -1,5 +1,5 @@
 {
-  "registry_version": 274,
+  "registry_version": 275,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -10761,6 +10761,52 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-ceske-svycarsko",
+      "name": "České Švýcarsko",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/ceske-svycarsko",
+      "source_file": "functions/[lang]/places/czechia/ceske-svycarsko.js",
+      "coordinates": {
+        "lat": 50.85865,
+        "lon": 14.348877
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "České Švýcarsko",
+        "de": "Böhmische Schweiz",
+        "en": "Bohemian Switzerland",
+        "es": "Suiza de Bohemia",
+        "fr": "Suisse bohémienne",
+        "it": "Svizzera Boema",
+        "nl": "Boheems Zwitserland"
+      },
+      "aliases": [
+        "Národní park České Švýcarsko",
+        "Bohemian Switzerland National Park",
+        "Nationalpark Böhmische Schweiz",
+        "Parque Nacional de la Suiza de Bohemia",
+        "Parc national de la Suisse bohémienne",
+        "Parco nazionale della Svizzera Boema",
+        "Nationaal Park Boheems Zwitserland"
+      ],
+      "editorial_notes": "Národní park na severu Čech, vyhlášený 1. 1. 2000, o rozloze přibližně 79 km². Chrání pískovcový reliéf, skalní města, hluboké kaňony Labe, Kamenice a Křinice a na ně vázané lesní a další ekosystémy. Pískovcové vrstvy vznikaly v mělkém křídovém moři přibližně před 95 miliony let; dnešní tvary dotvářela eroze. Reprezentativní mapový bod 50.85865, 14.348877 leží u vyhlídky Na Zámečku a slouží jako orientační střed oblasti, nikoli jako geometrický centroid nebo hranice parku. Hero fotografie: NutzerAusBerlin, Wikimedia Commons, CC0 1.0. Ověřené zdroje: https://www.npcs.cz/geologie ; https://www.npcs.cz/priroda-krajina-ceskosaskeho-svycarska ; https://www.npcs.cz/historie-ochrany-prirody ; https://portal.nature.cz/w/uzemi-15"
     }
   ],
   "version": 254
