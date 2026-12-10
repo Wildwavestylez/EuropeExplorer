@@ -12,6 +12,7 @@ import {onRequestGet as nationalMuseumGet} from "../../functions/[lang]/places/c
 import {onRequestGet as municipalHouseGet} from "../../functions/[lang]/places/czechia/prague/obecni-dum.js";
 import {onRequestGet as klementinumGet} from "../../functions/[lang]/places/czechia/prague/klementinum.js";
 import {onRequestGet as strahovGet} from "../../functions/[lang]/places/czechia/prague/strahov-monastery.js";
+import {onRequestGet as loretaGet} from "../../functions/[lang]/places/czechia/prague/loreta.js";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import geographySchema from "../../data/geography/registry.schema.json" assert {type:"json"};
@@ -344,4 +345,31 @@ test("Prague Strahov Monastery renders seven localized landmark pages with verif
  const hub=await localLandmarkDiscoveryHtml("cs","cz-prague");
  assert.ok(hub.includes("/places/czechia/prague/strahov-monastery"),"Prague hub includes Strahov");
  assert.ok(hub.includes("View_of_Strahov_Monastery.jpg"),"Prague hub card uses verified Strahov image");
+});
+
+
+test("Prague Loreto renders seven localized landmark pages with verified image and nearest-eight navigation",async()=>{
+ for(const lang of ["cs","de","en","es","fr","it","nl"]){
+  const response=await loretaGet({params:{lang}});
+  assert.equal(response.status,200,lang);
+  const html=await response.text();
+  assert.ok(html.includes("Loreta_Monastery.png"),lang+": hero photo");
+  assert.ok(html.includes("Rfinkels"),lang+": photo author attribution");
+  assert.ok(html.includes("CC BY-SA 4.0"),lang+": photo licence");
+  assert.ok(html.includes("creativecommons.org/licenses/by-sa/4.0/"),lang+": licence URL");
+  assert.ok(html.includes('href="/'+lang+'/places/czechia/prague"'),lang+": parent city navigation");
+  assert.ok(html.includes("view=map"),lang+": map CTA");
+  assert.ok(html.includes("hreflang"),lang+": localized alternates");
+  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/)?.[1];
+  assert.ok(story&&story.length>=700&&story.length<=800,lang+": editorial story length "+(story?.length||0));
+ }
+ const {onRequest}=await import("../../functions/[lang]/places/_middleware.js");
+ const html=await loretaGet({params:{lang:"cs"}}).then(r=>r.text());
+ const wrapped=await onRequest({request:new Request("https://europe-explorer.org/cs/places/czechia/prague/loreta"),next:async()=>new Response(html,{headers:{"content-type":"text/html; charset=utf-8"}})});
+ const rendered=await wrapped.text();
+ assert.ok(rendered.includes('id="destination-local-landmarks"'),"local landmark nearest-eight section");
+ assert.ok(rendered.includes('href="/cs/places/czechia/prague"'),"separate parent-city navigation");
+ const hub=await localLandmarkDiscoveryHtml("cs","cz-prague");
+ assert.ok(hub.includes("/cs/places/czechia/prague/loreta"),"Prague hub includes Loreto");
+ assert.ok(hub.includes("Loreta_Monastery.png"),"Prague hub card uses Loreto's verified image");
 });
