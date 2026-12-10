@@ -380,6 +380,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-machovo-jezero",
+      "name": "Máchovo jezero",
+      "route": "/places/czechia/machovo-jezero",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 50.582582625,
+        "lon": 14.650611877
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Máchovo jezero",
+        "de": "Mácha-See",
+        "en": "Lake Mácha",
+        "es": "Lago Mácha",
+        "fr": "Lac Mácha",
+        "it": "Lago Mácha",
+        "nl": "Mácha-meer"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-melnik",
       "name": "Mělník",
       "route": "/places/czechia/melnik",

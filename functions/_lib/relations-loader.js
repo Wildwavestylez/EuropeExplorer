@@ -98,6 +98,7 @@ const loaders = {
   "cz-lovosice": () => import("../../data/geography/relations/cz-lovosice.json", { assert: { type: "json" } }),
   "cz-luhacovice": () => import("../../data/geography/relations/cz-luhacovice.json", { assert: { type: "json" } }),
   "cz-lysa-nad-labem": () => import("../../data/geography/relations/cz-lysa-nad-labem.json", { assert: { type: "json" } }),
+  "cz-machovo-jezero": () => import("../../data/geography/relations/cz-machovo-jezero.json", { assert: { type: "json" } }),
   "cz-marianske-lazne": () => import("../../data/geography/relations/cz-marianske-lazne.json", { assert: { type: "json" } }),
   "cz-melnik": () => import("../../data/geography/relations/cz-melnik.json", { assert: { type: "json" } }),
   "cz-mikulov": () => import("../../data/geography/relations/cz-mikulov.json", { assert: { type: "json" } }),
