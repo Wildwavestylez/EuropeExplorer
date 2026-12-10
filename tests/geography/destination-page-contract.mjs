@@ -11,6 +11,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/litvinov.js', slug: '/places/czechia/litvinov', name: 'Litvínov', lat: '50.599369', lon: '13.613830', entityType: 'City' },
   { file: 'czechia/duchcov.js', slug: '/places/czechia/duchcov', name: 'Duchcov', lat: '50.6021667', lon: '13.7446031', entityType: 'City' },
   { file: 'czechia/bilina.js', slug: '/places/czechia/bilina', name: 'Bílina', lat: '50.54854', lon: '13.77536', entityType: 'City' },
+  { file: 'czechia/lovosice.js', slug: '/places/czechia/lovosice', name: 'Lovosice', lat: '50.5152742', lon: '14.0510895', mapLat: '50.51527', mapLon: '14.05109', entityType: 'City' },
   { file: 'czechia/podborany.js', slug: '/places/czechia/podborany', name: 'Podbořany', lat: '50.22947', lon: '13.41199', entityType: 'City' },
   { file: 'czechia/bechyne.js', slug: '/places/czechia/bechyne', name: 'Bechyně', lat: '49.2953', lon: '14.4687' },
   { file: 'czechia/veseli-nad-luznici.js', slug: '/places/czechia/veseli-nad-luznici', name: 'Veselí nad Lužnicí', lat: '49.1874', lon: '14.6990' },
