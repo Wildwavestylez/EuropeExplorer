@@ -1,5 +1,5 @@
 {
-  "registry_version": 251,
+  "registry_version": 252,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -10071,6 +10071,54 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-prague-strahov-monastery",
+      "name": "Strahov Monastery",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/strahov-monastery",
+      "source_file": "functions/[lang]/places/czechia/prague/strahov-monastery.js",
+      "coordinates": {
+        "lat": 50.085964,
+        "lon": 14.38928
+      },
+      "parent_id": "cz-prague",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Strahovský klášter",
+        "de": "Kloster Strahov",
+        "en": "Strahov Monastery",
+        "es": "Monasterio de Strahov",
+        "fr": "Monastère de Strahov",
+        "it": "Monastero di Strahov",
+        "nl": "Klooster Strahov"
+      },
+      "aliases": [
+        "Strahovský klášter",
+        "Strahov Monastery",
+        "Kloster Strahov",
+        "Strahov Abbey",
+        "Royal Canonry of Premonstratensians at Strahov"
+      ],
+      "editorial_notes": "Premonstratensian monastery founded in the 12th century; community settled in 1143 under the initiative of Bishop Henry Zdík and support of Vladislaus II. Notable features include the Basilica of the Assumption, Theological Hall (1671–1679), Philosophical Hall completed at the end of the 18th century, library of approximately 200,000 volumes and art gallery. Main photo: View of Strahov Monastery by Yair Haklai, CC BY-SA 4.0. Representative coordinates follow the Commons geotag for the monastery complex. Seven-language SSR page implemented; deployment remains unverified.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 251
