@@ -1,5 +1,5 @@
 {
-  "registry_version": 250,
+  "registry_version": 251,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -4948,6 +4948,54 @@
       ],
       "editorial_notes": "Gotický kamenný most přes Vltavu spojující Staré Město a Malou Stranu; stavba zahájena roku 1357 za Karla IV. Průvodce pokrývá mostecké věže, sochařskou výzdobu, povodně a legendu o Janu Nepomuckém.",
       "created_from": "new_destination_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "cz-prague-klementinum",
+      "name": "Clementinum",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/klementinum",
+      "source_file": "functions/[lang]/places/czechia/prague/klementinum.js",
+      "coordinates": {
+        "lat": 50.08659,
+        "lon": 14.416713
+      },
+      "parent_id": "cz-prague",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klementinum",
+        "de": "Klementinum",
+        "en": "Clementinum",
+        "es": "Clementinum",
+        "fr": "Clementinum",
+        "it": "Clementinum",
+        "nl": "Clementinum"
+      },
+      "aliases": [
+        "Klementinum",
+        "Clementinum",
+        "Clementinum Baroque Library",
+        "Jesuit College of Clementinum",
+        "Klementin"
+      ],
+      "editorial_notes": "Samostatná stránka pražského Klementina, národní kulturní památky a sídla Národní knihovny ČR. Jezuité přišli roku 1556; areál vznikal téměř 170 let a dnešní podobu získal roku 1726. Barokní knihovní sál s freskami Jana Hiebla a historickými glóby, 68m Astronomická věž; systematická meteorologická měření od 1775. Souřadnice 50.086590,14.416713 odpovídají návštěvnímu bodu u vstupu do historické prohlídkové trasy. Hero fotografie: Zuzana Homolka Fedorová, commissioned by National Library of the Czech Republic, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "landmark_landing_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
