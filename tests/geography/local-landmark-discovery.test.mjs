@@ -171,7 +171,7 @@ test("Prague landmark hub cards include their dedicated Wikimedia photos",async(
   assert.ok(html.includes(id)===false || html.includes(file),"expected Prague landmark image "+id);
   assert.ok(html.includes(file),"image URL missing for "+id);
  }
- assert.equal((html.match(/class="destination-local-card-media"/g)||[]).length,13);
+ assert.equal((html.match(/class="destination-local-card-media"/g)||[]).length,15);
 });
 
 test("Prague Astronomical Clock renders seven localized landmark pages with map and parent navigation",async()=>{
@@ -320,7 +320,7 @@ test("Prague Klementinum renders seven localized landmark pages with verified im
   const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/)?.[1];
   assert.ok(story&&story.length>=700&&story.length<=800,lang+": editorial story length "+(story?.length||0));
  }
- const hub=localLandmarkDiscoveryHtml("cs","cz-prague");
+ const hub=await localLandmarkDiscoveryHtml("cs","cz-prague");
  assert.ok(hub.includes('/cs/places/czechia/prague/klementinum'),"Prague hub includes Klementinum");
  assert.ok(hub.includes("Klementinum%2C_Barokn%C3%AD_knihovn%C3%AD_s%C3%A1l_01.jpg"),"Prague hub uses Klementinum's verified card image");
 });
