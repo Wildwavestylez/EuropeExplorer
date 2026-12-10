@@ -66,7 +66,7 @@ const LANGS = {
     back: 'Zpět na Severní Čechy',
     factLabel: 'Věděli jste?',
     fact: 'Národní park byl vyhlášen 1. ledna 2000 a jeho rozloha činí přibližně 79 km².',
-    imageAlt: 'Pískovcová krajina Českého Švýcarska s členitými skalními stěnami a lesy'
+    imageAlt: 'Pravčická brána, mohutný pískovcový skalní oblouk v Českém Švýcarsku'
   },
   de: {
     locale: 'de_DE',
@@ -80,7 +80,7 @@ const LANGS = {
     back: 'Zurück nach Nordböhmen',
     factLabel: 'Schon gewusst?',
     fact: 'Der Nationalpark wurde am 1. Januar 2000 gegründet und ist rund 79 km² groß.',
-    imageAlt: 'Sandsteinlandschaft der Böhmischen Schweiz mit zerklüfteten Felswänden und Wäldern'
+    imageAlt: 'Prebischtor, ein großer Sandstein-Felsbogen in der Böhmischen Schweiz'
   },
   en: {
     locale: 'en_GB',
@@ -94,7 +94,7 @@ const LANGS = {
     back: 'Back to Northern Bohemia',
     factLabel: 'Did you know?',
     fact: 'The national park was established on 1 January 2000 and covers approximately 79 km².',
-    imageAlt: 'Sandstone landscape of Bohemian Switzerland with rugged cliffs and forests'
+    imageAlt: 'Pravčická Gate, the great sandstone arch in Bohemian Switzerland'
   },
   es: {
     locale: 'es_ES',
@@ -108,7 +108,7 @@ const LANGS = {
     back: 'Volver a Bohemia del Norte',
     factLabel: '¿Sabías que…?',
     fact: 'El parque nacional se creó el 1 de enero de 2000 y ocupa aproximadamente 79 km².',
-    imageAlt: 'Paisaje de arenisca de la Suiza de Bohemia con paredes rocosas y bosques'
+    imageAlt: 'Puerta de Pravčice, el gran arco de arenisca de la Suiza de Bohemia'
   },
   fr: {
     locale: 'fr_FR',
@@ -122,7 +122,7 @@ const LANGS = {
     back: 'Retour en Bohême du Nord',
     factLabel: 'Le saviez-vous ?',
     fact: 'Le parc national a été créé le 1er janvier 2000 et couvre environ 79 km².',
-    imageAlt: 'Paysage de grès de la Suisse bohémienne avec falaises découpées et forêts'
+    imageAlt: 'Porte de Pravčice, le grand arc de grès de la Suisse bohémienne'
   },
   it: {
     locale: 'it_IT',
@@ -136,7 +136,7 @@ const LANGS = {
     back: 'Torna alla Boemia settentrionale',
     factLabel: 'Lo sapevi?',
     fact: 'Il parco nazionale è stato istituito il 1º gennaio 2000 e si estende per circa 79 km².',
-    imageAlt: 'Paesaggio di arenaria della Svizzera Boema con pareti rocciose e foreste'
+    imageAlt: 'Porta di Pravčice, il grande arco di arenaria della Svizzera Boema'
   },
   nl: {
     locale: 'nl_NL',
@@ -150,7 +150,7 @@ const LANGS = {
     back: 'Terug naar Noord-Bohemen',
     factLabel: 'Wist je dat?',
     fact: 'Het nationale park werd opgericht op 1 januari 2000 en beslaat ongeveer 79 km².',
-    imageAlt: 'Zandsteenlandschap van Boheems Zwitserland met grillige rotswanden en bossen'
+    imageAlt: 'Pravčická-brug, de grote zandstenen rotsboog in Boheems Zwitserland'
   }
 }
 
