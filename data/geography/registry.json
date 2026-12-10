@@ -1,5 +1,5 @@
 {
-  "registry_version": 278,
+  "registry_version": 279,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -546,6 +546,50 @@
       ],
       "editorial_notes": "Historické královské město na trase Praha–Plzeň; Plzeňská brána, středověké hradby a tradice berounské keramiky.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-bezdez",
+      "name": "Bezděz",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/bezdez",
+      "source_file": "functions/[lang]/places/czechia/bezdez.js",
+      "coordinates": {
+        "lat": 50.5390411,
+        "lon": 14.7198908
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Bezděz",
+        "de": "Burg Bezděz",
+        "en": "Bezděz Castle",
+        "es": "Castillo de Bezděz",
+        "fr": "Château de Bezděz",
+        "it": "Castello di Bezděz",
+        "nl": "Kasteel Bezděz"
+      },
+      "aliases": [
+        "Bezděz Castle",
+        "Burg Bezděz",
+        "Hrad Bezděz"
+      ],
+      "editorial_notes": "Samostatná globální památková destinace bez rodičovské vazby. Královský raně gotický hrad založený Přemyslem Otakarem II. roku 1264; roku 1279 zde byli vězněni mladý Václav II. a královna Kunhuta. Významné části: kaple sv. Michaela, královský palác, Čertova věž a Velká věž s vyhlídkou na Máchovo jezero a severní Čechy. Hrad byl v 17. století benediktinským poutním místem, po zrušení kláštera roku 1785 zpustl a v 19. století inspiroval romantiky včetně K. H. Máchy. Souřadnice: 50.5390411, 14.7198908. Hero fotografie: Tomas Cermak, Wikimedia Commons, CC BY-SA 2.0. Zdroje: https://www.hrad-bezdez.cz/cs/o-hradu/historie ; https://www.hrad-bezdez.cz/cs/o-hradu ; https://commons.wikimedia.org/wiki/File:Bezdez_0.jpg",
+      "created_from": "new_destination_landing_page"
     },
     {
       "id": "cz-bilina",
@@ -1232,6 +1276,52 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-ceske-svycarsko",
+      "name": "České Švýcarsko",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/ceske-svycarsko",
+      "source_file": "functions/[lang]/places/czechia/ceske-svycarsko.js",
+      "coordinates": {
+        "lat": 50.85865,
+        "lon": 14.348877
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "České Švýcarsko",
+        "de": "Böhmische Schweiz",
+        "en": "Bohemian Switzerland",
+        "es": "Suiza de Bohemia",
+        "fr": "Suisse bohémienne",
+        "it": "Svizzera Boema",
+        "nl": "Boheems Zwitserland"
+      },
+      "aliases": [
+        "Národní park České Švýcarsko",
+        "Bohemian Switzerland National Park",
+        "Nationalpark Böhmische Schweiz",
+        "Parque Nacional de la Suiza de Bohemia",
+        "Parc national de la Suisse bohémienne",
+        "Parco nazionale della Svizzera Boema",
+        "Nationaal Park Boheems Zwitserland"
+      ],
+      "editorial_notes": "Národní park na severu Čech, vyhlášený 1. 1. 2000, o rozloze přibližně 79 km². Chrání pískovcový reliéf, skalní města, hluboké kaňony Labe, Kamenice a Křinice a na ně vázané lesní a další ekosystémy. Pískovcové vrstvy vznikaly v mělkém křídovém moři přibližně před 95 miliony let; dnešní tvary dotvářela eroze. Reprezentativní mapový bod 50.85865, 14.348877 leží u vyhlídky Na Zámečku a slouží jako orientační střed oblasti, nikoli jako geometrický centroid nebo hranice parku. Hero fotografie: NutzerAusBerlin, Wikimedia Commons, CC0 1.0. Ověřené zdroje: https://www.npcs.cz/geologie ; https://www.npcs.cz/priroda-krajina-ceskosaskeho-svycarska ; https://www.npcs.cz/historie-ochrany-prirody ; https://portal.nature.cz/w/uzemi-15"
     },
     {
       "id": "cz-cesky-brod",
@@ -4049,6 +4139,50 @@
       "discovery_scope": "global"
     },
     {
+      "id": "cz-machovo-jezero",
+      "name": "Máchovo jezero",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/machovo-jezero",
+      "source_file": "functions/[lang]/places/czechia/machovo-jezero.js",
+      "coordinates": {
+        "lat": 50.582582625,
+        "lon": 14.650611877
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Máchovo jezero",
+        "de": "Mácha-See",
+        "en": "Lake Mácha",
+        "es": "Lago Mácha",
+        "fr": "Lac Mácha",
+        "it": "Lago Mácha",
+        "nl": "Mácha-meer"
+      },
+      "aliases": [
+        "Velký Dokeský rybník",
+        "Lake Mácha",
+        "Mácha-See",
+        "Mácháč"
+      ],
+      "editorial_notes": "Významná rekreační a přírodní lokalita u Doks a Starých Splavů. Historický Velký Dokeský rybník založil podle pramenů Karel IV. roku 1366/1367; dnešní název Máchovo jezero se rozšířil později. Reprezentativní bod odpovídá ověřeným souřadnicím vodní plochy. Obsah propojuje písečné pláže, výletní lodní dopravu, výhled na Bezděz a chráněné mokřady NPP Swamp. Nejde o obecnou stránku Máchova kraje.",
+      "created_from": "new_destination_landing_page"
+    },
+    {
       "id": "cz-marianske-lazne",
       "name": "Mariánské Lázně",
       "country_code": "CZ",
@@ -6248,6 +6382,51 @@
       "editorial_notes": "Historické město na staré cestě z Prahy k Sázavě a Kouřimi. Ve druhé polovině 13. století zde pravděpodobně Ondřej ze Všechrom vybudoval raně gotický hrad; první bezpečná písemná zmínka pochází z roku 1289. Hrad roku 1420 dobyli husité a jeho kámen byl později rozebírán na stavební materiál. Kostel sv. Petra a Pavla vznikl patrně kolem let 1260–1280 a v 18. století prošel barokní přestavbou. Císař Maxmilián II. potvrdil městská privilegia, znak a tržní práva roku 1575. Železnice Praha–Benešov od roku 1869 podpořila rozvoj Říčan jako výletního a obytného místa. Reprezentativní bod je na Masarykově náměstí (49.99184, 14.65559); mapa v zoomu 16 zahrnuje historické centrum a hrad. Hero fotografie zachycuje kostel sv. Petra a Pavla od jihovýchodu, autor Lukáš Kalista, licence CC BY-SA 4.0.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "cz-rip",
+      "name": "Hora Říp",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/rip",
+      "source_file": "functions/[lang]/places/czechia/rip.js",
+      "coordinates": {
+        "lat": 50.3865364,
+        "lon": 14.2896234
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hora Říp",
+        "de": "Berg Říp",
+        "en": "Mount Říp",
+        "es": "Monte Říp",
+        "fr": "Mont Říp",
+        "it": "Monte Říp",
+        "nl": "Berg Říp"
+      },
+      "aliases": [
+        "Mount Říp",
+        "Říp Mountain",
+        "Berg Říp",
+        "Hora Říp"
+      ],
+      "editorial_notes": "Samostatná globální přírodní destinace bez rodičovské vazby. Výrazná čedičová kupa v Polabí s románskou rotundou sv. Jiří a sv. Vojtěcha na vrcholu. K hoře se váže pověst o praotci Čechovi; jde o mytologickou tradici, nikoli doloženou historickou událost. Rotunda je doložena od počátku 12. století a byla opravena roku 1126 po vítězství Soběslava I. u Chlumce. Hora je sopečného původu a její čedičové podloží způsobuje lokální magnetické anomálie. Souřadnice vrcholu: 50.3865364, 14.2896234. Hero fotografie: Digiart1 (Roman Kopacek), Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.npu.cz/cs/hrady-a-zamky/tipy-na-vylet/8068-hora-rip ; https://www.severozapadnicechy.tourism.cz/encyklopedie/objekty1.phtml?id=122205 ; https://commons.wikimedia.org/wiki/File:Hora_%C5%98%C3%ADp.jpg",
+      "created_from": "new_destination_landing_page"
     },
     {
       "id": "cz-rokycany",
@@ -10761,140 +10940,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-ceske-svycarsko",
-      "name": "České Švýcarsko",
-      "country_code": "CZ",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/ceske-svycarsko",
-      "source_file": "functions/[lang]/places/czechia/ceske-svycarsko.js",
-      "coordinates": {
-        "lat": 50.85865,
-        "lon": 14.348877
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "České Švýcarsko",
-        "de": "Böhmische Schweiz",
-        "en": "Bohemian Switzerland",
-        "es": "Suiza de Bohemia",
-        "fr": "Suisse bohémienne",
-        "it": "Svizzera Boema",
-        "nl": "Boheems Zwitserland"
-      },
-      "aliases": [
-        "Národní park České Švýcarsko",
-        "Bohemian Switzerland National Park",
-        "Nationalpark Böhmische Schweiz",
-        "Parque Nacional de la Suiza de Bohemia",
-        "Parc national de la Suisse bohémienne",
-        "Parco nazionale della Svizzera Boema",
-        "Nationaal Park Boheems Zwitserland"
-      ],
-      "editorial_notes": "Národní park na severu Čech, vyhlášený 1. 1. 2000, o rozloze přibližně 79 km². Chrání pískovcový reliéf, skalní města, hluboké kaňony Labe, Kamenice a Křinice a na ně vázané lesní a další ekosystémy. Pískovcové vrstvy vznikaly v mělkém křídovém moři přibližně před 95 miliony let; dnešní tvary dotvářela eroze. Reprezentativní mapový bod 50.85865, 14.348877 leží u vyhlídky Na Zámečku a slouží jako orientační střed oblasti, nikoli jako geometrický centroid nebo hranice parku. Hero fotografie: NutzerAusBerlin, Wikimedia Commons, CC0 1.0. Ověřené zdroje: https://www.npcs.cz/geologie ; https://www.npcs.cz/priroda-krajina-ceskosaskeho-svycarska ; https://www.npcs.cz/historie-ochrany-prirody ; https://portal.nature.cz/w/uzemi-15"
-    },
-    {
-      "id": "cz-machovo-jezero",
-      "name": "Máchovo jezero",
-      "country_code": "CZ",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/machovo-jezero",
-      "source_file": "functions/[lang]/places/czechia/machovo-jezero.js",
-      "coordinates": {
-        "lat": 50.582582625,
-        "lon": 14.650611877
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Máchovo jezero",
-        "de": "Mácha-See",
-        "en": "Lake Mácha",
-        "es": "Lago Mácha",
-        "fr": "Lac Mácha",
-        "it": "Lago Mácha",
-        "nl": "Mácha-meer"
-      },
-      "aliases": [
-        "Velký Dokeský rybník",
-        "Lake Mácha",
-        "Mácha-See",
-        "Mácháč"
-      ],
-      "editorial_notes": "Významná rekreační a přírodní lokalita u Doks a Starých Splavů. Historický Velký Dokeský rybník založil podle pramenů Karel IV. roku 1366/1367; dnešní název Máchovo jezero se rozšířil později. Reprezentativní bod odpovídá ověřeným souřadnicím vodní plochy. Obsah propojuje písečné pláže, výletní lodní dopravu, výhled na Bezděz a chráněné mokřady NPP Swamp. Nejde o obecnou stránku Máchova kraje.",
-      "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-bezdez",
-      "name": "Bezděz",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/bezdez",
-      "source_file": "functions/[lang]/places/czechia/bezdez.js",
-      "coordinates": {
-        "lat": 50.5390411,
-        "lon": 14.7198908
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hrad Bezděz",
-        "de": "Burg Bezděz",
-        "en": "Bezděz Castle",
-        "es": "Castillo de Bezděz",
-        "fr": "Château de Bezděz",
-        "it": "Castello di Bezděz",
-        "nl": "Kasteel Bezděz"
-      },
-      "aliases": [
-        "Bezděz Castle",
-        "Burg Bezděz",
-        "Hrad Bezděz"
-      ],
-      "editorial_notes": "Samostatná globální památková destinace bez rodičovské vazby. Královský raně gotický hrad založený Přemyslem Otakarem II. roku 1264; roku 1279 zde byli vězněni mladý Václav II. a královna Kunhuta. Významné části: kaple sv. Michaela, královský palác, Čertova věž a Velká věž s vyhlídkou na Máchovo jezero a severní Čechy. Hrad byl v 17. století benediktinským poutním místem, po zrušení kláštera roku 1785 zpustl a v 19. století inspiroval romantiky včetně K. H. Máchy. Souřadnice: 50.5390411, 14.7198908. Hero fotografie: Tomas Cermak, Wikimedia Commons, CC BY-SA 2.0. Zdroje: https://www.hrad-bezdez.cz/cs/o-hradu/historie ; https://www.hrad-bezdez.cz/cs/o-hradu ; https://commons.wikimedia.org/wiki/File:Bezdez_0.jpg",
-      "created_from": "new_destination_landing_page"
     }
   ],
   "version": 254
