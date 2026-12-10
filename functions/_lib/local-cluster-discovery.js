@@ -49,6 +49,7 @@ const LANDMARK_PHOTOS={
  "cz-prague-national-museum":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/National_Museum_in_Prague_%28main_building%29.jpg/1280px-National_Museum_in_Prague_%28main_building%29.jpg",alt:"Historic building of the National Museum at the top of Wenceslas Square in Prague"},
  "cz-prague-obecni-dum":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Municipal_House_Prague_2026.JPG?width=1600",alt:"Art Nouveau façade of Prague Municipal House on Republic Square"},
  "cz-prague-strahov-monastery":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Strahov_Monastery.jpg?width=1280",alt:"View of the historic Strahov Monastery complex in Prague"},
+ "cz-prague-loreta":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Loreta_Monastery.png?width=1280",alt:"Baroque exterior of Prague Loreto on Hradčany"},
  "cz-prague-klementinum":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Klementinum%2C_Barokn%C3%AD_knihovn%C3%AD_s%C3%A1l_01.jpg?width=1600",alt:"Baroque Library Hall of the Clementinum in Prague, with historic globes and frescoes by Jan Hiebel"},
  "cz-prague-petrin-lookout-tower":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Pet%C5%99%C3%ADn_rozhledna_a_socha.jpg?width=1280",alt:"Petřín Lookout Tower and statue in Prague"},
  "it-rome":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Rome_Colosseum_exterior_panorama.jpg/1280px-Rome_Colosseum_exterior_panorama.jpg",alt:"Rome skyline"},
