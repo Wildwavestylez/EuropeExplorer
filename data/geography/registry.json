@@ -1,5 +1,5 @@
 {
-  "registry_version": 248,
+  "registry_version": 249,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -4953,6 +4953,56 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "cz-prague-national-museum",
+      "name": "National Museum",
+      "country_code": "CZ",
+      "type": "museum",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/national-museum",
+      "source_file": "functions/[lang]/places/czechia/prague/national-museum.js",
+      "coordinates": {
+        "lat": 50.079314,
+        "lon": 14.430106
+      },
+      "parent_id": "cz-prague",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Národní muzeum",
+        "de": "Nationalmuseum",
+        "en": "National Museum",
+        "es": "Museo Nacional",
+        "fr": "Musée national",
+        "it": "Museo Nazionale",
+        "nl": "Nationaal Museum"
+      },
+      "aliases": [
+        "Národní muzeum",
+        "National Museum Prague",
+        "Nationalmuseum Prag",
+        "Museo Nacional de Praga",
+        "Musée national de Prague",
+        "Museo Nazionale di Praga",
+        "Nationaal Museum Praag"
+      ],
+      "editorial_notes": "Samostatná stránka historické budovy Národního muzea na horním konci Václavského náměstí v Praze. Instituce byla založena roku 1818; novorenesanční budovu navrhl Josef Schulz a slavnostně otevřena byla roku 1891 během Zemské jubilejní výstavy. Roku 1962 byla prohlášena národní kulturní památkou. Po rozsáhlé rekonstrukci se znovu otevřela 28. října 2018; v listopadu 2019 ji s Novou budovou propojila podzemní chodba s multimediální expozicí. Souřadnice 50.079314, 14.430106 označují historickou budovu. Hlavní fotografie: Yair Haklai, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
       "id": "cz-prague-national-theatre",
       "name": "Národní divadlo",
       "country_code": "CZ",
@@ -5085,6 +5135,53 @@
       ],
       "editorial_notes": "Samostatná stránka věnovaná samotnému orloji: jeho mechanismu, astronomickému ciferníku, kalendářní desce a apoštolům; nepokrývá celé Staroměstské náměstí ani Staroměstskou radnici.",
       "created_from": "new_destination_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "cz-prague-petrin-lookout-tower",
+      "name": "Petřínská rozhledna",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/petrin-lookout-tower",
+      "source_file": "functions/[lang]/places/czechia/prague/petrin-lookout-tower.js",
+      "coordinates": {
+        "lat": 50.08354,
+        "lon": 14.39508
+      },
+      "parent_id": "cz-prague",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Petřínská rozhledna",
+        "de": "Aussichtsturm Petřín",
+        "en": "Petřín Lookout Tower",
+        "es": "Torre mirador de Petřín",
+        "fr": "Tour d’observation de Petřín",
+        "it": "Torre panoramica di Petřín",
+        "nl": "Uitkijktoren van Petřín"
+      },
+      "aliases": [
+        "Petřín Tower",
+        "Petřín Lookout Tower",
+        "Petřín Observation Tower",
+        "Petřínská věž"
+      ],
+      "editorial_notes": "Samostatná památková stránka věnovaná Petřínské rozhledně na vrcholu Petřína v Praze. Podnět ke stavbě vznikl roku 1889 po návštěvě pařížské světové výstavy členy Klubu českých turistů. Projekt připravil Vratislav Pasovský, konstrukci navrhli inženýři František Prášil a Julius Souček. Stavba začala v březnu 1891 a rozhledna byla slavnostně otevřena 20. srpna 1891 v souvislosti se Zemskou jubilejní výstavou. Osmiboká ocelová příhradová konstrukce spotřebovala přibližně 175 tun železa; k vyhlídkové kabině ve výšce 51 metrů vede 299 schodů. Celková výška podle přeměření z roku 2021 činí 58,70 metru. Souřadnice odpovídají samotné věži. Samostatná lokální landmark skupina Prahy; nikoli globální destinace měst.",
+      "created_from": "landmark_landing_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
@@ -9876,54 +9973,7 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-prague-petrin-lookout-tower",
-      "name": "Petřínská rozhledna",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/prague/petrin-lookout-tower",
-      "source_file": "functions/[lang]/places/czechia/prague/petrin-lookout-tower.js",
-      "coordinates": {
-        "lat": 50.08354,
-        "lon": 14.39508
-      },
-      "parent_id": "cz-prague",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Petřínská rozhledna",
-        "de": "Aussichtsturm Petřín",
-        "en": "Petřín Lookout Tower",
-        "es": "Torre mirador de Petřín",
-        "fr": "Tour d’observation de Petřín",
-        "it": "Torre panoramica di Petřín",
-        "nl": "Uitkijktoren van Petřín"
-      },
-      "aliases": [
-        "Petřín Tower",
-        "Petřín Lookout Tower",
-        "Petřín Observation Tower",
-        "Petřínská věž"
-      ],
-      "editorial_notes": "Samostatná památková stránka věnovaná Petřínské rozhledně na vrcholu Petřína v Praze. Podnět ke stavbě vznikl roku 1889 po návštěvě pařížské světové výstavy členy Klubu českých turistů. Projekt připravil Vratislav Pasovský, konstrukci navrhli inženýři František Prášil a Julius Souček. Stavba začala v březnu 1891 a rozhledna byla slavnostně otevřena 20. srpna 1891 v souvislosti se Zemskou jubilejní výstavou. Osmiboká ocelová příhradová konstrukce spotřebovala přibližně 175 tun železa; k vyhlídkové kabině ve výšce 51 metrů vede 299 schodů. Celková výška podle přeměření z roku 2021 činí 58,70 metru. Souřadnice odpovídají samotné věži. Samostatná lokální landmark skupina Prahy; nikoli globální destinace měst.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
     }
   ],
-  "version": 250
+  "version": 251
 }
