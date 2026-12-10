@@ -315,7 +315,7 @@ test("Prague Klementinum renders seven localized landmark pages with verified im
   assert.ok(html.includes("hreflang"),lang+": localized alternates");
   assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark nearest-eight section");
   assert.ok(html.includes('href="/'+lang+'/places/czechia/prague/obecni-dum"'),lang+": nearby Municipal House peer");
-  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/)?.[1];
+  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/)?.[1];
   assert.ok(story&&story.length>=700&&story.length<=800,lang+": editorial story length "+(story?.length||0));
  }
  const hub=localLandmarkDiscoveryHtml("cs","cz-prague");
