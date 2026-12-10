@@ -1,5 +1,5 @@
 {
-  "registry_version": 265,
+  "registry_version": 266,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -7015,6 +7015,48 @@
       ],
       "editorial_notes": "Historické královské město v okrese Tachov. Reprezentativní bod je v historickém centru u gotického kostela Nanebevzetí Panny Marie; významnými motivy jsou dochované městské hradby a jízdárna ve Světcích.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-tanvald",
+      "name": "Tanvald",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/tanvald",
+      "source_file": "functions/[lang]/places/czechia/tanvald.js",
+      "coordinates": {
+        "lat": 50.7375,
+        "lon": 15.30583
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tanvald",
+        "de": "Tanwald",
+        "en": "Tanvald",
+        "es": "Tanvald",
+        "fr": "Tanvald",
+        "it": "Tanvald",
+        "nl": "Tanvald"
+      },
+      "aliases": [
+        "Tannwald",
+        "Tanwald"
+      ],
+      "editorial_notes": "Horské město na soutoku Kamenice a Desné, jehož první písemná zmínka pochází z roku 1611. Původní dřevařská osada se v 19. století proměnila v textilní průmyslové centrum: strojová přádelna bavlny vznikla roku 1828 a mechanická tkalcovna roku 1845. Tanvald získal městská práva roku 1905; secesní radnice byla dokončena roku 1909. Město je spojené s ozubnicovou tratí přes Kořenov, vyhlídkou Terezínka a Tanvaldským Špičákem. Reprezentativní bod označuje centrum města na Krkonošské ulici; mapový výřez zahrnuje historickou radnici a údolí Kamenice a Desné.",
+      "created_from": "city_landing_page"
     },
     {
       "id": "cz-telc",
