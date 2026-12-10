@@ -64,7 +64,16 @@ test("Prague is a global city hub with ten isolated local landmark guides",async
  assert.ok(city,"Prague city destination exists");
  assert.equal(city.type,"city");
  assert.equal(city.discovery_scope,undefined,"city remains in the default global scope");
- assert.equal(landmarks.length,10);
+ assert.equal(landmarks.length,11);
+ const nationalMuseum=landmarks.find(d=>d.id==="cz-prague-national-museum");
+ assert.ok(nationalMuseum,"National Museum is registered as a separate Prague landmark");
+ assert.deepEqual(nationalMuseum.coordinates,{lat:50.079314,lon:14.430106});
+ assert.equal(nationalMuseum.type,"museum");
+ assert.equal(nationalMuseum.significance_tier,"tier_1");
+ assert.equal(nationalMuseum.parent_id,"cz-prague");
+ assert.equal(nationalMuseum.discovery_scope,"local_cluster");
+ assert.equal(nationalMuseum.local_discovery_mode,"nearest_eight");
+ assert.equal(nationalMuseum.local_discovery_group,"landmarks");
  const vysehrad=landmarks.find(d=>d.id==="cz-prague-vysehrad");
  assert.ok(vysehrad,"Vysehrad is registered as a separate Prague landmark");
  assert.deepEqual(vysehrad.coordinates,{lat:50.0647,lon:14.4172});
