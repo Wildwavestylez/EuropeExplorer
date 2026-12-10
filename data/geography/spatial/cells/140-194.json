@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-ceske-svycarsko",
+      "name": "České Švýcarsko",
+      "route": "/places/czechia/ceske-svycarsko",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 50.85865,
+        "lon": 14.348877
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "České Švýcarsko",
+        "de": "Böhmische Schweiz",
+        "en": "Bohemian Switzerland",
+        "es": "Suiza de Bohemia",
+        "fr": "Suisse bohémienne",
+        "it": "Svizzera Boema",
+        "nl": "Boheems Zwitserland"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-cesky-brod",
       "name": "Český Brod",
       "route": "/places/czechia/cesky-brod",

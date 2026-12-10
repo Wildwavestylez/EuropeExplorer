@@ -19,6 +19,14 @@
         "distance_km": 18
       },
       {
+        "id": "cz-ceske-svycarsko",
+        "name": "České Švýcarsko",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
         "id": "cz-rumburk",
         "name": "Rumburk",
         "route": "/places/czechia/rumburk",
@@ -57,14 +65,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-usti-nad-labem",
-        "name": "Ústí nad Labem",
-        "route": "/places/czechia/usti-nad-labem",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
       }
     ],
     "de": [
@@ -82,6 +82,14 @@
         "route": "/places/czechia/varnsdorf",
         "country_code": "CZ",
         "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-ceske-svycarsko",
+        "name": "Böhmische Schweiz",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
         "distance_km": 18
       },
       {
@@ -123,14 +131,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-usti-nad-labem",
-        "name": "Ústí nad Labem",
-        "route": "/places/czechia/usti-nad-labem",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
       }
     ],
     "en": [
@@ -151,6 +151,14 @@
         "distance_km": 18
       },
       {
+        "id": "cz-ceske-svycarsko",
+        "name": "Bohemian Switzerland",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
         "id": "cz-rumburk",
         "name": "Rumburk",
         "route": "/places/czechia/rumburk",
@@ -189,14 +197,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-usti-nad-labem",
-        "name": "Ústí nad Labem",
-        "route": "/places/czechia/usti-nad-labem",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
       }
     ],
     "es": [
@@ -217,6 +217,14 @@
         "distance_km": 18
       },
       {
+        "id": "cz-ceske-svycarsko",
+        "name": "Suiza de Bohemia",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
         "id": "cz-rumburk",
         "name": "Rumburk",
         "route": "/places/czechia/rumburk",
@@ -255,14 +263,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-usti-nad-labem",
-        "name": "Ústí nad Labem",
-        "route": "/places/czechia/usti-nad-labem",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
       }
     ],
     "fr": [
@@ -283,6 +283,14 @@
         "distance_km": 18
       },
       {
+        "id": "cz-ceske-svycarsko",
+        "name": "Suisse bohémienne",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
         "id": "cz-rumburk",
         "name": "Rumburk",
         "route": "/places/czechia/rumburk",
@@ -321,14 +329,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-usti-nad-labem",
-        "name": "Ústí nad Labem",
-        "route": "/places/czechia/usti-nad-labem",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
       }
     ],
     "it": [
@@ -349,69 +349,11 @@
         "distance_km": 18
       },
       {
-        "id": "cz-rumburk",
-        "name": "Rumburk",
-        "route": "/places/czechia/rumburk",
+        "id": "cz-ceske-svycarsko",
+        "name": "Svizzera Boema",
+        "route": "/places/czechia/ceske-svycarsko",
         "country_code": "CZ",
-        "type": "city",
-        "distance_km": 21
-      },
-      {
-        "id": "cz-pravcicka-brana",
-        "name": "Pravčická brána",
-        "route": "/places/czechia/pravcicka-brana",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 24
-      },
-      {
-        "id": "cz-decin",
-        "name": "Děčín",
-        "route": "/places/czechia/decin",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "cz-hrensko",
-        "name": "Hřensko",
-        "route": "/places/czechia/hrensko",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "cz-liberec",
-        "name": "Liberec",
-        "route": "/places/czechia/liberec",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "cz-usti-nad-labem",
-        "name": "Ústí nad Labem",
-        "route": "/places/czechia/usti-nad-labem",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-ceska-lipa",
-        "name": "Česká Lípa",
-        "route": "/places/czechia/ceska-lipa",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 8
-      },
-      {
-        "id": "cz-varnsdorf",
-        "name": "Varnsdorf",
-        "route": "/places/czechia/varnsdorf",
-        "country_code": "CZ",
-        "type": "city",
+        "type": "natural_place",
         "distance_km": 18
       },
       {
@@ -453,14 +395,72 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "cz-usti-nad-labem",
-        "name": "Ústí nad Labem",
-        "route": "/places/czechia/usti-nad-labem",
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 38
+        "distance_km": 8
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-ceske-svycarsko",
+        "name": "Boheems Zwitserland",
+        "route": "/places/czechia/ceske-svycarsko",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-pravcicka-brana",
+        "name": "Pravčická brána",
+        "route": "/places/czechia/pravcicka-brana",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-hrensko",
+        "name": "Hřensko",
+        "route": "/places/czechia/hrensko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
       }
     ]
   }
