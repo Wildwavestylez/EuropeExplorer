@@ -1,3 +1,4 @@
+// Prague Loreto landmark landing page — seven localized SSR variants.
 import {localLandmarkDiscoveryHtml} from '../../../../_lib/local-cluster-discovery.js'
 
 const SITE='https://europe-explorer.org'
