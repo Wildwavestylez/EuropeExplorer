@@ -11,6 +11,7 @@ import {onRequestGet as petrinGet} from "../../functions/[lang]/places/czechia/p
 import {onRequestGet as nationalMuseumGet} from "../../functions/[lang]/places/czechia/prague/national-museum.js";
 import {onRequestGet as municipalHouseGet} from "../../functions/[lang]/places/czechia/prague/obecni-dum.js";
 import {onRequestGet as klementinumGet} from "../../functions/[lang]/places/czechia/prague/klementinum.js";
+import {onRequestGet as strahovGet} from "../../functions/[lang]/places/czechia/prague/strahov-monastery.js";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import geographySchema from "../../data/geography/registry.schema.json" assert {type:"json"};
@@ -169,7 +170,7 @@ test("Prague landmark hub cards include their dedicated Wikimedia photos",async(
   assert.ok(html.includes(id)===false || html.includes(file),"expected Prague landmark image "+id);
   assert.ok(html.includes(file),"image URL missing for "+id);
  }
- assert.equal((html.match(/class="destination-local-card-media"/g)||[]).length,12);
+ assert.equal((html.match(/class="destination-local-card-media"/g)||[]).length,13);
 });
 
 test("Prague Astronomical Clock renders seven localized landmark pages with map and parent navigation",async()=>{
@@ -321,4 +322,26 @@ test("Prague Klementinum renders seven localized landmark pages with verified im
  const hub=localLandmarkDiscoveryHtml("cs","cz-prague");
  assert.ok(hub.includes('/cs/places/czechia/prague/klementinum'),"Prague hub includes Klementinum");
  assert.ok(hub.includes("Klementinum%2C_Barokn%C3%AD_knihovn%C3%AD_s%C3%A1l_01.jpg"),"Prague hub uses Klementinum's verified card image");
+});
+
+
+test("Prague Strahov Monastery renders seven localized landmark pages with verified image and nearest-eight navigation",async()=>{
+ for(const lang of ["cs","de","en","es","fr","it","nl"]){
+  const response=await strahovGet({params:{lang}});
+  assert.equal(response.status,200,lang);
+  const html=await response.text();
+  assert.ok(html.includes("View_of_Strahov_Monastery.jpg"),lang+": hero photo");
+  assert.ok(html.includes("Yair Haklai"),lang+": photo author attribution");
+  assert.ok(html.includes("CC BY-SA 4.0"),lang+": photo licence");
+  assert.ok(html.includes("creativecommons.org/licenses/by-sa/4.0/"),lang+": licence URL");
+  assert.ok(html.includes('href="/'+lang+'/places/czechia/prague"'),lang+": parent city navigation");
+  assert.ok(html.includes("view=map"),lang+": map CTA");
+  assert.ok(html.includes("hreflang"),lang+": localized alternates");
+  assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark nearest-eight section");
+  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/)?.[1];
+  assert.ok(story&&story.length>=700&&story.length<=800,lang+": editorial story length "+(story?.length||0));
+ }
+ const hub=await localLandmarkDiscoveryHtml("cs","cz-prague");
+ assert.ok(hub.includes("/places/czechia/prague/strahov-monastery"),"Prague hub includes Strahov");
+ assert.ok(hub.includes("View_of_Strahov_Monastery.jpg"),"Prague hub card uses verified Strahov image");
 });
