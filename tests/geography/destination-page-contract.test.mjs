@@ -296,3 +296,25 @@ if (shouldRunCitySpecific('litvinov')) {
     }
   })
 }
+
+
+if (shouldRunCitySpecific('klasterec-nad-ohri')) {
+  test('Klášterec nad Ohří localized stories, porcelain history and castle photo attribution satisfy the destination contract', async () => {
+    const route = await import(new URL('../../functions/[lang]/places/czechia/klasterec-nad-ohri.js', import.meta.url))
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+      const response = await route.onRequestGet({ params: { lang: locale } })
+      assert.equal(response.status, 200, 'Klášterec nad Ohří page returns HTTP 200 for ' + locale)
+      const html = await response.text()
+      assert.ok(html.includes('Kl%C3%A1%C5%A1terec_nad_Oh%C5%99%C3%AD%2C_Z%C3%A1mek.jpg'), 'castle hero photo is present for ' + locale)
+      assert.ok(html.includes('Jan Beránek'), 'photo author attribution is present for ' + locale)
+      assert.ok(html.includes('CC BY-SA 3.0'), 'photo license credit is present for ' + locale)
+      assert.ok(html.includes('country=CZ'), 'map deep link targets Czechia for ' + locale)
+      assert.ok(html.includes('lat=50.38464') && html.includes('lon=13.17111') && html.includes('zoom=16'), 'map deep link is centred on Klášterec nad Ohří for ' + locale)
+      assert.ok(html.includes('id="destination-discovery"'), 'Europe-wide discovery section is rendered for ' + locale)
+      assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, 'Klášterec shows exactly eight generated nearest destinations for ' + locale)
+      const story = extractStory(html, 'Klášterec nad Ohří', locale)
+      assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+      assert.ok(story.includes('Vivat Bohemia'), 'porcelain history fact is present for ' + locale)
+    }
+  })
+}
