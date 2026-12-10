@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-novy-bor",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Böhmisch Leipa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Warnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburg",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-decin",
+        "name": "Tetschen",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Reichenberg",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Leitmeritz",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Münchengrätz",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-ceska-lipa",
+        "name": "Česká Lípa",
+        "route": "/places/czechia/ceska-lipa",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-varnsdorf",
+        "name": "Varnsdorf",
+        "route": "/places/czechia/varnsdorf",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-rumburk",
+        "name": "Rumburk",
+        "route": "/places/czechia/rumburk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-decin",
+        "name": "Děčín",
+        "route": "/places/czechia/decin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 39
+      }
+    ]
+  }
+}

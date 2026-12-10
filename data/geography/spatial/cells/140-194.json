@@ -442,6 +442,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-novy-bor",
+      "name": "Nový Bor",
+      "route": "/places/czechia/novy-bor",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.759731,
+        "lon": 14.557217
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nový Bor",
+        "de": "Haida",
+        "en": "Nový Bor",
+        "es": "Nový Bor",
+        "fr": "Nový Bor",
+        "it": "Nový Bor",
+        "nl": "Nový Bor"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-prague",
       "name": "Praha",
       "route": "/places/czechia/prague",
