@@ -6,6 +6,7 @@ import { onRequestGet } from '../../functions/[lang]/places/czechia/tanvald.js'
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
+const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 
 test('Tanvald is registered once as a Northern Bohemia city with verified representative coordinates', () => {
   const matches = registry.destinations.filter(item => item.id === 'cz-tanvald' || item.route === '/places/czechia/tanvald')
@@ -19,6 +20,7 @@ test('Tanvald is registered once as a Northern Bohemia city with verified repres
   assert.deepEqual(destination.supported_languages, locales)
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.deployment_verified, false)
+  for (const locale of locales) assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + '/places/czechia/tanvald'), locale + ': sitemap entry')
   const region = regions.regions.find(item => item.id === 'cz-north-bohemia')
   assert.ok(region.destination_ids.includes('cz-tanvald'))
 })
