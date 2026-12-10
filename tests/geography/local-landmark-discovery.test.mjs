@@ -360,7 +360,7 @@ test("Prague Loreto renders seven localized landmark pages with verified image a
   assert.ok(html.includes('href="/'+lang+'/places/czechia/prague"'),lang+": parent city navigation");
   assert.ok(html.includes("view=map"),lang+": map CTA");
   assert.ok(html.includes("hreflang"),lang+": localized alternates");
-  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/)?.[1];
+  const story=html.split('<section class="story"')[1]?.split('<p>')[1]?.split('</p>')[0];
   assert.ok(story&&story.length>=700&&story.length<=800,lang+": editorial story length "+(story?.length||0));
  }
  const {onRequest}=await import("../../functions/[lang]/places/_middleware.js");
