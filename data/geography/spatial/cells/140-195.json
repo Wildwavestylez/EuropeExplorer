@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-harrachov",
+      "name": "Harrachov",
+      "route": "/places/czechia/harrachov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.7751731,
+        "lon": 15.4254981
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Harrachov",
+        "de": "Harrachsdorf",
+        "en": "Harrachov",
+        "es": "Harrachov",
+        "fr": "Harrachov",
+        "it": "Harrachov",
+        "nl": "Harrachov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-hradec-kralove",
       "name": "Hradec Králové",
       "route": "/places/czechia/hradec-kralove",
