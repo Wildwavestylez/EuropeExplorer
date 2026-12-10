@@ -1,5 +1,5 @@
 {
-  "registry_version": 267,
+  "registry_version": 268,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -10546,7 +10546,49 @@
       ],
       "editorial_notes": "Město v údolí Jizery na historickém brodu obchodní stezky mezi Prahou, Německem a Polskem. Osada Brod/Brodek se podle města utvářela v 11.–12. století; městská práva získala ve 13. století a Vladislav II. Jagellonský je obnovil roku 1501. Charakter města utváří lidová architektura památkové rezervace Trávníky, areál kostela sv. Jakuba Většího s dřevěnou zvonicí a sklářská tradice. Domácí výroba skleněných výrobků se rozvíjela od poloviny 19. století; roku 1920 byla založena odborná sklářsko-obchodní škola. Reprezentativní bod označuje historické centrum u Malého náměstí; mapový výřez zahrnuje kostelní vršek, historické jádro a údolí Jizery.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-jilemnice",
+      "name": "Jilemnice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/jilemnice",
+      "source_file": "functions/[lang]/places/czechia/jilemnice.js",
+      "coordinates": {
+        "lat": 50.60901,
+        "lon": 15.50669
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jilemnice",
+        "de": "Starkenbach",
+        "en": "Jilemnice",
+        "es": "Jilemnice",
+        "fr": "Jilemnice",
+        "it": "Jilemnice",
+        "nl": "Jilemnice"
+      },
+      "aliases": [
+        "Starkenbach",
+        "Jilemnitz"
+      ],
+      "editorial_notes": "Historické město v západním podhůří Krkonoš, vzniklé na počátku 14. století jako hospodářské centrum štěpanického panství Valdštejnů. Roku 1634 bylo vypáleno švédskými vojsky; nový rozmach přinesli Harrachové na počátku 18. století. Jilemnice je kolébkou českého lyžování: hrabě Jan Harrach přivezl lyže pro lesní dělníky roku 1892 a v roce 1894 se zde ustavil lyžařský spolek. Charakteristické jsou Zvědavá ulička s roubenými domy, renesanční zámek s Krkonošským muzeem a klasicistní radnice s mechanickými opakovacími hodinami. Reprezentativní bod označuje Masarykovo náměstí; mapový výřez zahrnuje historické centrum, zámek i Zvědavou uličku.",
+      "created_from": "city_landing_page"
     }
   ],
-  "version": 252
+  "version": 253
 }
