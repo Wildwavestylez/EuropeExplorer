@@ -320,3 +320,27 @@ if (shouldRunCitySpecific('klasterec-nad-ohri')) {
     }
   })
 }
+
+
+if (shouldRunCitySpecific('terezin')) {
+  test('Terezín localized memorial history, UNESCO Tentative List status and fortress photo attribution satisfy the destination contract', async () => {
+    const route = await import(new URL('../../functions/[lang]/places/czechia/terezin.js', import.meta.url))
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+      const response = await route.onRequestGet({ params: { lang: locale } })
+      assert.equal(response.status, 200, 'Terezín page returns HTTP 200 for ' + locale)
+      const html = await response.text()
+      assert.ok(html.includes('Terez%C3%ADn_Mal%C3%A1_pevnost_br%C3%A1na_1.jpg'), 'Small Fortress hero photo is present for ' + locale)
+      assert.ok(html.includes('VitVit'), 'photo author attribution is present for ' + locale)
+      assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
+      assert.ok(html.includes('Theresienstadt'), 'German historical name is present in structured data for ' + locale)
+      assert.ok(html.includes('UNESCO') && html.includes('2026'), 'Tentative List context is present for ' + locale)
+      assert.ok(html.includes('1940') && html.includes('1941'), 'the separate Gestapo prison and ghetto periods are both dated for ' + locale)
+      assert.ok(html.includes('country=CZ'), 'map deep link targets Czechia for ' + locale)
+      assert.ok(html.includes('lat=50.51072') && html.includes('lon=14.14971') && html.includes('zoom=15'), 'map deep link is centred on Terezín for ' + locale)
+      assert.ok(html.includes('id="destination-discovery"'), 'Europe-wide discovery section is rendered for ' + locale)
+      assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, 'Terezín shows exactly eight generated nearest destinations for ' + locale)
+      const story = extractStory(html, 'Terezín', locale)
+      assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+    }
+  })
+}

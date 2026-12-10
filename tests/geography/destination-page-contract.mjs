@@ -14,6 +14,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/bilina.js', slug: '/places/czechia/bilina', name: 'Bílina', lat: '50.54854', lon: '13.77536', entityType: 'City' },
   { file: 'czechia/lovosice.js', slug: '/places/czechia/lovosice', name: 'Lovosice', lat: '50.5152742', lon: '14.0510895', mapLat: '50.51527', mapLon: '14.05109', entityType: 'City' },
   { file: 'czechia/klasterec-nad-ohri.js', slug: '/places/czechia/klasterec-nad-ohri', name: 'Klášterec nad Ohří', lat: '50.3846367', lon: '13.1711136', mapLat: '50.38464', mapLon: '13.17111', entityType: 'City' },
+  { file: 'czechia/terezin.js', slug: '/places/czechia/terezin', name: 'Terezín', lat: '50.5107181', lon: '14.1497106', mapLat: '50.51072', mapLon: '14.14971', entityType: 'City' },
   { file: 'czechia/podborany.js', slug: '/places/czechia/podborany', name: 'Podbořany', lat: '50.22947', lon: '13.41199', entityType: 'City' },
   { file: 'czechia/bechyne.js', slug: '/places/czechia/bechyne', name: 'Bechyně', lat: '49.2953', lon: '14.4687' },
   { file: 'czechia/veseli-nad-luznici.js', slug: '/places/czechia/veseli-nad-luznici', name: 'Veselí nad Lužnicí', lat: '49.1874', lon: '14.6990' },

@@ -1,5 +1,5 @@
 {
-  "registry_version": 270,
+  "registry_version": 271,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -10631,6 +10631,47 @@
         "Klasterec nad Ohri"
       ],
       "editorial_notes": "Historické město na Ohři mezi Krušnými a Doupovskými horami. Dominantou je novogotický zámek s muzeem českého porcelánu, jehož tradice sahá k založení druhé nejstarší porcelánky v českých zemích roku 1794. Zámecký park zahrnuje barokní Sala Terrena, sochy Jana Brokoffa a soubor Sedmi bolestí Panny Marie. Město doplňuje lázeňský areál Evženie s minerálními prameny objevenými v 19. století, historické centrum a kostel Nejsvětější Trojice s Thunskou hrobkou. Mapový výřez je zaměřen na městské centrum a zámecký areál."
+    },
+    {
+      "id": "cz-terezin",
+      "name": "Terezín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/terezin",
+      "source_file": "functions/[lang]/places/czechia/terezin.js",
+      "coordinates": {
+        "lat": 50.5107181,
+        "lon": 14.1497106
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Terezín",
+        "de": "Theresienstadt",
+        "en": "Terezín",
+        "es": "Terezín",
+        "fr": "Terezín",
+        "it": "Terezín",
+        "nl": "Terezín"
+      },
+      "aliases": [
+        "Theresienstadt",
+        "Theresienstadt Fortress"
+      ],
+      "editorial_notes": "Mezinárodně významné pevnostní město a místo paměti. Hlavní pevnost je historické město, kde nacisté v listopadu 1941 zřídili židovské ghetto využívané také jako tranzitní místo pro deportace do dalších ghett a koncentračních táborů; v Malé pevnosti zřídilo pražské gestapo roku 1940 policejní věznici. Tyto dvě instituce se nesmějí zaměňovat. Koncentrační tábor Litoměřice byl samostatný areál mimo Terezín. Památník Terezín spravuje Muzeum ghetta, Malou pevnost, Magdeburská kasárna a další pietní místa. Pevnostní města Terezín a Josefov byla 18. 11. 2026 přidána na předběžný seznam UNESCO; nejde o zápis na Seznam světového dědictví."
     }
   ],
   "version": 253
