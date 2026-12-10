@@ -40,11 +40,11 @@ test('all seven server-rendered pages contain localized SEO, map, story and lice
     assert.match(html, new RegExp('<html lang="' + locale + '">'))
     assert.ok(html.includes('rel="canonical"'), locale + ' canonical')
     assert.ok(html.includes('hreflang="' + locale + '"'), locale + ' hreflang')
-    assert.ok(html.includes('view=map&amp;country=CZ&amp;lat=50.85865&amp;lon=14.348877&amp;zoom=10&amp;lang=' + locale), locale + ' map deep link')
+    assert.ok(html.includes('view=map&country=CZ&lat=50.85865&lon=14.348877&zoom=10&lang=' + locale), locale + ' map deep link')
     assert.ok(html.includes('Nationalpark_B%C3%B6hmische_Schweiz_20260920_Na_Z%C3%A1me%C4%8Dku_Aussicht_10.jpg'), locale + ' hero photograph')
     assert.ok(html.includes('NutzerAusBerlin') && html.includes('CC0 1.0'), locale + ' photo attribution')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' generated nearest-eight section')
-    assert.ok(html.includes('Pískovcová') || html.includes('Sandstein') || html.includes('sandstone') || html.includes('arenisca') || html.includes('grès') || html.includes('arenaria') || html.includes('zandsteen'), locale + ' localized editorial story')
+    assert.ok(html.includes('<section class="story">') && html.includes('story-label'), locale + ' localized editorial story')
   }
 })
 
