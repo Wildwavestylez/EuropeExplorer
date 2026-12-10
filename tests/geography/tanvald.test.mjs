@@ -42,6 +42,7 @@ test('All seven Tanvald stories meet the editorial length target and use the cre
   const response = await onRequestGet({ params: { lang: 'cs' } })
   const html = await response.text()
   assert.ok(html.includes('První písemná zmínka pochází z roku 1611'), 'verified foundation-era fact appears in Czech')
+  assert.ok(html.includes('Tanvald získal městská práva v roce 1905'), 'verified town-status fact appears in Czech')
   assert.ok(html.includes('lat=50.7375&lon=15.30583&zoom=16'), 'map opens over Tanvald centre')
 })
 
