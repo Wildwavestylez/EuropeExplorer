@@ -3,6 +3,7 @@
 const loaders = {
   "cz-prague-castle": () => import("../../data/geography/local-relations/cz-prague-castle.json", { assert: { type: "json" } }),
   "cz-prague-charles-bridge": () => import("../../data/geography/local-relations/cz-prague-charles-bridge.json", { assert: { type: "json" } }),
+  "cz-prague-klementinum": () => import("../../data/geography/local-relations/cz-prague-klementinum.json", { assert: { type: "json" } }),
   "cz-prague-national-museum": () => import("../../data/geography/local-relations/cz-prague-national-museum.json", { assert: { type: "json" } }),
   "cz-prague-national-theatre": () => import("../../data/geography/local-relations/cz-prague-national-theatre.json", { assert: { type: "json" } }),
   "cz-prague-obecni-dum": () => import("../../data/geography/local-relations/cz-prague-obecni-dum.json", { assert: { type: "json" } }),
