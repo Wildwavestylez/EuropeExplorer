@@ -167,6 +167,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/sedlcany.js', slug: '/places/czechia/sedlcany', name: 'Sedlčany', lat: '49.66065', lon: '14.426686', mapLat: '49.6589', mapLon: '14.4260' },
   { file: 'czechia/cernosice.js', slug: '/places/czechia/cernosice', name: 'Černošice', lat: '49.9635262', lon: '14.3226802' },
   { file: 'czechia/prague/strahov-monastery.js', slug: '/places/czechia/prague/strahov-monastery', name: 'Strahov Monastery', lat: '50.085964', lon: '14.389280', entityType: 'TouristAttraction' },
+  { file: 'czechia/prague/loreta.js', slug: '/places/czechia/prague/loreta', name: 'Prague Loreto', lat: '50.0892717', lon: '14.3917633', entityType: 'TouristAttraction' },
   { file: 'czechia/prague/klementinum.js', slug: '/places/czechia/prague/klementinum', name: 'Clementinum', lat: '50.086590', lon: '14.416713', entityType: 'TouristAttraction' },
 ])
 
