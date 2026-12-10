@@ -184,6 +184,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/tanvald.js', slug: '/places/czechia/tanvald', name: 'Tanvald', lat: '50.7375', lon: '15.30583' },
   { file: 'czechia/zelezny-brod.js', slug: '/places/czechia/zelezny-brod', name: 'Železný Brod', lat: '50.6430', lon: '15.2558', mapLat: '50.6430', mapLon: '15.2558' },
   { file: 'czechia/nova-paka.js', slug: '/places/czechia/nova-paka', name: 'Nová Paka', lat: '50.4949', lon: '15.5154' },
+  { file: 'czechia/horice.js', slug: '/places/czechia/horice', name: 'Hořice', lat: '50.368653', lon: '15.632606' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
