@@ -9,6 +9,7 @@ import {onRequestGet as vysehradGet} from "../../functions/[lang]/places/czechia
 import {onRequestGet as powderGateGet} from "../../functions/[lang]/places/czechia/prague/powder-gate.js";
 import {onRequestGet as petrinGet} from "../../functions/[lang]/places/czechia/prague/petrin-lookout-tower.js";
 import {onRequestGet as nationalMuseumGet} from "../../functions/[lang]/places/czechia/prague/national-museum.js";
+import {onRequestGet as municipalHouseGet} from "../../functions/[lang]/places/czechia/prague/obecni-dum.js";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import geographySchema from "../../data/geography/registry.schema.json" assert {type:"json"};
@@ -161,12 +162,13 @@ test("Prague landmark hub cards include their dedicated Wikimedia photos",async(
   ["cz-prague-vysehrad","Praha%2C_Vy%C5%A1ehrad%2C_Chr%C3%A1m_sv._Petra_a_Pavla"],
   ["cz-prague-powder-gate","Prague_07-2016_Powder_Tower_from_Republic_Square"],
   ["cz-prague-petrin-lookout-tower","Pet%C5%99%C3%ADn_rozhledna_a_socha"],
-  ["cz-prague-national-museum","National_Museum_in_Prague_%28main_building%29"]
+  ["cz-prague-national-museum","National_Museum_in_Prague_%28main_building%29"],
+  ["cz-prague-obecni-dum","Municipal_House_Prague_2026"]
  ]){
   assert.ok(html.includes(id)===false || html.includes(file),"expected Prague landmark image "+id);
   assert.ok(html.includes(file),"image URL missing for "+id);
  }
- assert.equal((html.match(/class="destination-local-card-media"/g)||[]).length,11);
+ assert.equal((html.match(/class="destination-local-card-media"/g)||[]).length,12);
 });
 
 test("Prague Astronomical Clock renders seven localized landmark pages with map and parent navigation",async()=>{
@@ -274,6 +276,25 @@ test("Prague National Museum renders seven localized landmark pages with verifie
   assert.ok(html.includes("hreflang"),lang+": localized alternates");
   assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark nearest-eight section");
   const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/)?.[1];
+  assert.ok(story&&story.length>=700&&story.length<=800,lang+": editorial story length "+(story?.length||0));
+ }
+});
+
+
+test("Prague Municipal House renders seven localized landmark pages with verified image and nearest-eight navigation",async()=>{
+ for(const lang of ["cs","de","en","es","fr","it","nl"]){
+  const response=await municipalHouseGet({params:{lang}});
+  assert.equal(response.status,200,lang);
+  const html=await response.text();
+  assert.ok(html.includes("Municipal_House_Prague_2026.JPG"),lang+": hero photo");
+  assert.ok(html.includes("Mike is Michi"),lang+": photo author attribution");
+  assert.ok(html.includes("CC BY-SA 4.0"),lang+": photo licence");
+  assert.ok(html.includes("creativecommons.org/licenses/by-sa/4.0/"),lang+": licence URL");
+  assert.ok(html.includes('href="/'+lang+'/places/czechia/prague"'),lang+": parent city navigation");
+  assert.ok(html.includes("view=map"),lang+": map CTA");
+  assert.ok(html.includes("hreflang"),lang+": localized alternates");
+  assert.ok(html.includes('id="destination-local-landmarks"'),lang+": local landmark nearest-eight section");
+  const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/)?.[1];
   assert.ok(story&&story.length>=700&&story.length<=800,lang+": editorial story length "+(story?.length||0));
  }
 });
