@@ -1,5 +1,5 @@
 {
-  "registry_version": 281,
+  "registry_version": 282,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -10948,8 +10948,8 @@
       "type": "city",
       "significance_tier": "tier_2",
       "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
+      "publication_status": "published",
+      "deployment_verified": true,
       "indexing_status": "unknown",
       "route": "/places/czechia/harrachov",
       "source_file": "functions/[lang]/places/czechia/harrachov.js",
@@ -10983,7 +10983,7 @@
         "Harrachów"
       ],
       "editorial_notes": "Samostatná globální městská destinace v Krkonoších, bez rodičovské vazby. Osada Dörfl je doložena od 17. století a později přijala jméno Harrachov podle šlechtického rodu Harrachů. Sklářská výroba se v okolí rozvíjela od 14. století; dnešní sklárnu založil Antonín Harrach roku 1712. Hrabě Jan Harrach přivezl lyže pro lesní dělníky; první mezinárodní lyžařské závody se v Harrachově konaly roku 1923. Město je známé skokanskými můstky včetně Mamutího můstku postaveného roku 1980. Reprezentativní mapový bod: centrum Harrachova 50.7751731, 15.4254981. Hero fotografie: Ondřej Žváček, pohled na Harrachov z Čertovy hory, Wikimedia Commons, CC BY 4.0. Zdroje: https://www.harrachovcard.cz/en/harrachov/history ; https://commons.wikimedia.org/wiki/File:Harrachov_z_%C4%8Certovy_hory.jpg ; https://commons.wikimedia.org/wiki/Category:Views_of_Harrachov",
-      "created_from": "new_destination_landing_page"
+      "created_from": "city_landing_page"
     }
   ],
   "version": 254
