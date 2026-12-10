@@ -473,6 +473,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-roudnice-nad-labem",
+      "name": "Roudnice nad Labem",
+      "route": "/places/czechia/roudnice-nad-labem",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.425205,
+        "lon": 14.260465
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Roudnice nad Labem",
+        "de": "Raudnitz an der Elbe",
+        "en": "Roudnice nad Labem",
+        "es": "Roudnice nad Labem",
+        "fr": "Roudnice nad Labem",
+        "it": "Roudnice nad Labem",
+        "nl": "Roudnice nad Labem"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-rumburk",
       "name": "Rumburk",
       "route": "/places/czechia/rumburk",

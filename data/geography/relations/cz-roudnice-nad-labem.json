@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-roudnice-nad-labem",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-lovosice",
+        "name": "Lovosice",
+        "route": "/places/czechia/lovosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-kralupy-nad-vltavou",
+        "name": "Kralupy nad Vltavou",
+        "route": "/places/czechia/kralupy-nad-vltavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-slany",
+        "name": "Slaný",
+        "route": "/places/czechia/slany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-neratovice",
+        "name": "Neratovice",
+        "route": "/places/czechia/neratovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lidice-memorial",
+        "name": "Památník Lidice",
+        "route": "/places/czechia/lidice-memorial",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 32
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-litomerice",
+        "name": "Leitmeritz",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Melnik",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-lovosice",
+        "name": "Lobositz",
+        "route": "/places/czechia/lovosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-kralupy-nad-vltavou",
+        "name": "Kralup an der Moldau",
+        "route": "/places/czechia/kralupy-nad-vltavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-slany",
+        "name": "Schlan",
+        "route": "/places/czechia/slany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-neratovice",
+        "name": "Neratowitz",
+        "route": "/places/czechia/neratovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lidice-memorial",
+        "name": "Gedenkstätte Lidice",
+        "route": "/places/czechia/lidice-memorial",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 32
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-lovosice",
+        "name": "Lovosice",
+        "route": "/places/czechia/lovosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-kralupy-nad-vltavou",
+        "name": "Kralupy nad Vltavou",
+        "route": "/places/czechia/kralupy-nad-vltavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-slany",
+        "name": "Slaný",
+        "route": "/places/czechia/slany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-neratovice",
+        "name": "Neratovice",
+        "route": "/places/czechia/neratovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lidice-memorial",
+        "name": "Lidice Memorial",
+        "route": "/places/czechia/lidice-memorial",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 32
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-lovosice",
+        "name": "Lovosice",
+        "route": "/places/czechia/lovosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-kralupy-nad-vltavou",
+        "name": "Kralupy nad Vltavou",
+        "route": "/places/czechia/kralupy-nad-vltavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-slany",
+        "name": "Slaný",
+        "route": "/places/czechia/slany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-neratovice",
+        "name": "Neratovice",
+        "route": "/places/czechia/neratovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lidice-memorial",
+        "name": "Memorial de Lidice",
+        "route": "/places/czechia/lidice-memorial",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 32
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-lovosice",
+        "name": "Lovosice",
+        "route": "/places/czechia/lovosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-kralupy-nad-vltavou",
+        "name": "Kralupy nad Vltavou",
+        "route": "/places/czechia/kralupy-nad-vltavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-slany",
+        "name": "Slaný",
+        "route": "/places/czechia/slany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-neratovice",
+        "name": "Neratovice",
+        "route": "/places/czechia/neratovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lidice-memorial",
+        "name": "Mémorial de Lidice",
+        "route": "/places/czechia/lidice-memorial",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 32
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-lovosice",
+        "name": "Lovosice",
+        "route": "/places/czechia/lovosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-kralupy-nad-vltavou",
+        "name": "Kralupy nad Vltavou",
+        "route": "/places/czechia/kralupy-nad-vltavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-slany",
+        "name": "Slaný",
+        "route": "/places/czechia/slany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-neratovice",
+        "name": "Neratovice",
+        "route": "/places/czechia/neratovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lidice-memorial",
+        "name": "Memoriale di Lidice",
+        "route": "/places/czechia/lidice-memorial",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 32
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-litomerice",
+        "name": "Litoměřice",
+        "route": "/places/czechia/litomerice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-melnik",
+        "name": "Mělník",
+        "route": "/places/czechia/melnik",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-lovosice",
+        "name": "Lovosice",
+        "route": "/places/czechia/lovosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-kralupy-nad-vltavou",
+        "name": "Kralupy nad Vltavou",
+        "route": "/places/czechia/kralupy-nad-vltavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-slany",
+        "name": "Slaný",
+        "route": "/places/czechia/slany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-neratovice",
+        "name": "Neratovice",
+        "route": "/places/czechia/neratovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-usti-nad-labem",
+        "name": "Ústí nad Labem",
+        "route": "/places/czechia/usti-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-lidice-memorial",
+        "name": "Lidice-monument",
+        "route": "/places/czechia/lidice-memorial",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 32
+      }
+    ]
+  }
+}
