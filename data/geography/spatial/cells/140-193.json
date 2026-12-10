@@ -163,6 +163,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-podborany",
+      "name": "Podbořany",
+      "route": "/places/czechia/podborany",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.22947,
+        "lon": 13.41199
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Podbořany",
+        "de": "Podersam",
+        "en": "Podbořany",
+        "es": "Podbořany",
+        "fr": "Podbořany",
+        "it": "Podbořany",
+        "nl": "Podbořany"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-rakovnik",
       "name": "Rakovník",
       "route": "/places/czechia/rakovnik",

@@ -3,6 +3,14 @@
   "locales": {
     "cs": [
       {
+        "id": "cz-podborany",
+        "name": "Podbořany",
+        "route": "/places/czechia/podborany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "cz-chomutov",
         "name": "Chomutov",
         "route": "/places/czechia/chomutov",
@@ -57,17 +65,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 40
-      },
-      {
-        "id": "cz-krivoklat",
-        "name": "Hrad Křivoklát",
-        "route": "/places/czechia/krivoklat",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 40
       }
     ],
     "de": [
+      {
+        "id": "cz-podborany",
+        "name": "Podersam",
+        "route": "/places/czechia/podborany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
       {
         "id": "cz-chomutov",
         "name": "Komotau",
@@ -123,17 +131,17 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 40
-      },
-      {
-        "id": "cz-krivoklat",
-        "name": "Burg Křivoklát",
-        "route": "/places/czechia/krivoklat",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 40
       }
     ],
     "en": [
+      {
+        "id": "cz-podborany",
+        "name": "Podbořany",
+        "route": "/places/czechia/podborany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
       {
         "id": "cz-chomutov",
         "name": "Chomutov",
@@ -188,19 +196,19 @@
         "route": "/places/czechia/teplice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-krivoklat",
-        "name": "Křivoklát Castle",
-        "route": "/places/czechia/krivoklat",
-        "country_code": "CZ",
-        "type": "landmark",
         "distance_km": 40
       }
     ],
     "es": [
       {
+        "id": "cz-podborany",
+        "name": "Podbořany",
+        "route": "/places/czechia/podborany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "cz-chomutov",
         "name": "Chomutov",
         "route": "/places/czechia/chomutov",
@@ -254,19 +262,19 @@
         "route": "/places/czechia/teplice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-krivoklat",
-        "name": "Castillo de Křivoklát",
-        "route": "/places/czechia/krivoklat",
-        "country_code": "CZ",
-        "type": "landmark",
         "distance_km": 40
       }
     ],
     "fr": [
       {
+        "id": "cz-podborany",
+        "name": "Podbořany",
+        "route": "/places/czechia/podborany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "cz-chomutov",
         "name": "Chomutov",
         "route": "/places/czechia/chomutov",
@@ -320,19 +328,19 @@
         "route": "/places/czechia/teplice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-krivoklat",
-        "name": "Château de Křivoklát",
-        "route": "/places/czechia/krivoklat",
-        "country_code": "CZ",
-        "type": "landmark",
         "distance_km": 40
       }
     ],
     "it": [
       {
+        "id": "cz-podborany",
+        "name": "Podbořany",
+        "route": "/places/czechia/podborany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "cz-chomutov",
         "name": "Chomutov",
         "route": "/places/czechia/chomutov",
@@ -386,19 +394,19 @@
         "route": "/places/czechia/teplice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-krivoklat",
-        "name": "Castello di Křivoklát",
-        "route": "/places/czechia/krivoklat",
-        "country_code": "CZ",
-        "type": "landmark",
         "distance_km": 40
       }
     ],
     "nl": [
       {
+        "id": "cz-podborany",
+        "name": "Podbořany",
+        "route": "/places/czechia/podborany",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
         "id": "cz-chomutov",
         "name": "Chomutov",
         "route": "/places/czechia/chomutov",
@@ -452,14 +460,6 @@
         "route": "/places/czechia/teplice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 40
-      },
-      {
-        "id": "cz-krivoklat",
-        "name": "Burcht Křivoklát",
-        "route": "/places/czechia/krivoklat",
-        "country_code": "CZ",
-        "type": "landmark",
         "distance_km": 40
       }
     ]
