@@ -15,11 +15,11 @@ const DESTINATION = { lat: 50.85865, lon: 14.348877 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
 const PHOTO = {
-  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Nationalpark_B%C3%B6hmische_Schweiz_20260920_Na_Z%C3%A1me%C4%8Dku_Aussicht_10.jpg?width=1600',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Nationalpark_B%C3%B6hmische_Schweiz_20260920_Na_Z%C3%A1me%C4%8Dku_Aussicht_10.jpg',
-  author: 'NutzerAusBerlin',
-  license: 'CC0 1.0',
-  licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/'
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Prav%C4%8Dick%C3%A1_br%C3%A1na_(Prebischtor)_-_by_Pudelek.jpg?width=1600',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Prav%C4%8Dick%C3%A1_br%C3%A1na_(Prebischtor)_-_by_Pudelek.jpg',
+  author: 'Pudelek',
+  license: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
 
 const STORY = {
@@ -222,7 +222,7 @@ export async function onRequestGet({ params }) {
 <nav class="eyebrow" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span><a href="/${lang}${PARENT.route}">${escapeHtml(PARENT.name[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">${escapeHtml(NAME)}</span></nav>
 <div class="kicker">${escapeHtml(t.kicker)}</div><h1>${escapeHtml(NAME)}</h1><p class="hook">${escapeHtml(t.hook)}</p><p class="map-support">${escapeHtml(t.support)}</p><div class="hero-action"><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
 </div></section>
-<figure class="hero-photo"><img src="${PHOTO.src}" width="1600" height="1200" alt="${escapeHtml(t.imageAlt)}" loading="eager" decoding="async"><figcaption><a href="${PHOTO.filePage}">© ${escapeHtml(PHOTO.author)} / Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}">${PHOTO.license}</a></figcaption></figure>
+<figure class="hero-photo"><img src="${PHOTO.src}" width="1600" height="1067" alt="${escapeHtml(t.imageAlt)}" loading="eager" decoding="async"><figcaption><a href="${PHOTO.filePage}">© ${escapeHtml(PHOTO.author)} / Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}">${PHOTO.license}</a></figcaption></figure>
 <section class="story"><p class="story-label">${escapeHtml(t.tag)}</p><h2>${escapeHtml(story.title)}</h2><p>${escapeHtml(story.text)}</p></section>
 <aside class="fact"><strong>${escapeHtml(t.factLabel)}</strong>${escapeHtml(t.fact)}</aside>
 ${discovery}
