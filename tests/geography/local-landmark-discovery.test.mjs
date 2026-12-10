@@ -159,7 +159,7 @@ test("Prague landmark hub cards include their dedicated Wikimedia photos",async(
   ["cz-prague-st-vitus-cathedral","West_facade_of_St._Vitus_Cathedral"],
   ["cz-prague-vysehrad","Praha%2C_Vy%C5%A1ehrad%2C_Chr%C3%A1m_sv._Petra_a_Pavla"],
   ["cz-prague-powder-gate","Prague_07-2016_Powder_Tower_from_Republic_Square"],
-  ["cz-prague-petrin-lookout-tower","Pet%C5%99%C3%ADn_rozhledna"]
+  ["cz-prague-petrin-lookout-tower","Pet%C5%99%C3%ADn_rozhledna_a_socha"]
  ]){
   assert.ok(html.includes(id)===false || html.includes(file),"expected Prague landmark image "+id);
   assert.ok(html.includes(file),"image URL missing for "+id);
@@ -246,9 +246,9 @@ test("Prague Petřín Lookout Tower renders seven localized landmark pages with 
   const response=await petrinGet({params:{lang}});
   assert.equal(response.status,200,lang);
   const html=await response.text();
-  assert.ok(html.includes("Pet%C5%99%C3%ADn_rozhledna.JPG"),lang+": hero photo");
+  assert.ok(html.includes("Pet%C5%99%C3%ADn_rozhledna_a_socha.jpg"),lang+": hero photo");
   assert.ok(html.includes("28 October 2012"),lang+": photo date attribution");
-  assert.ok(html.includes("David Sedlecký"),lang+": photo author attribution");
+  assert.ok(html.includes("David Sedlecký")&&html.includes("cropped by ŠJů"),lang+": photo author and crop attribution");
   assert.ok(html.includes("CC BY-SA 3.0"),lang+": photo licence");
   assert.ok(html.includes("creativecommons.org/licenses/by-sa/3.0/"),lang+": licence URL");
   assert.ok(html.includes('href="/'+lang+'/places/czechia/prague"'),lang+": parent city navigation");
