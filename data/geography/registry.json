@@ -1,5 +1,5 @@
 {
-  "registry_version": 252,
+  "registry_version": 253,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -10119,7 +10119,56 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "cz-prague-loreta",
+      "name": "Prague Loreto",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prague/loreta",
+      "source_file": "functions/[lang]/places/czechia/prague/loreta.js",
+      "coordinates": {
+        "lat": 50.0892717,
+        "lon": 14.3917633
+      },
+      "parent_id": "cz-prague",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pražská Loreta",
+        "de": "Prager Loreto",
+        "en": "Prague Loreto",
+        "es": "Loreto de Praga",
+        "fr": "Lorette de Prague",
+        "it": "Loreto di Praga",
+        "nl": "Loreto van Praag"
+      },
+      "aliases": [
+        "Pražská Loreta",
+        "Loreta Praha",
+        "Prague Loreto",
+        "Loreto Prague",
+        "Prager Loreto",
+        "Lorette de Prague"
+      ],
+      "editorial_notes": "Baroque Marian pilgrimage complex on Loretánské náměstí. Construction began in 1626 at the initiative of Countess Kateřina Benigna of Lobkowicz; the Holy House was consecrated in 1631. Features include a replica of the Holy House, cloisters, chapels, Church of the Nativity, a carillon with 27 playable bells first heard over Prague in 1695, and the Loreto Treasure. The Prague Sun diamond monstrance was made in Vienna in 1696–1699 and is decorated with 6,222 diamonds. Main photo: Loreta Monastery.png by Rfinkels, CC BY-SA 4.0. Representative coordinates: 50.0892717, 14.3917633.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
-  "version": 251
+  "version": 252
 }
