@@ -1,5 +1,5 @@
 {
-  "registry_version": 270,
+  "registry_version": 271,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-10",
   "supported_languages": [
@@ -139,7 +139,9 @@
         "cz-hrensko",
         "cz-pravcicka-brana"
       ],
-      "child_region_ids": [],
+      "child_region_ids": [
+        "cz-ceske-svycarsko"
+      ],
       "supported_languages": [
         "cs",
         "de",
@@ -1357,6 +1359,55 @@
       "source_file": "functions/[lang]/places/austria/salzburg-region.js",
       "deployment_verified": false,
       "indexing_status": "unknown"
+    },
+    {
+      "id": "cz-ceske-svycarsko",
+      "name": "České Švýcarsko",
+      "country_codes": [
+        "CZ"
+      ],
+      "type": "natural",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "destination_ids": [
+        "cz-ceske-svycarsko"
+      ],
+      "child_region_ids": [],
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "České Švýcarsko",
+        "de": "Böhmische Schweiz",
+        "en": "Bohemian Switzerland",
+        "es": "Suiza de Bohemia",
+        "fr": "Suisse bohémienne",
+        "it": "Svizzera Boema",
+        "nl": "Boheems Zwitserland"
+      },
+      "aliases": [
+        "Národní park České Švýcarsko",
+        "Bohemian Switzerland National Park",
+        "Nationalpark Böhmische Schweiz"
+      ],
+      "map_scope": {
+        "country_codes": [
+          "CZ"
+        ]
+      },
+      "editorial_notes": "Přírodní regionální průvodce věnovaný Národnímu parku České Švýcarsko, nikoli celé širší oblasti Českosaského Švýcarska. Reprezentativní mapový bod u Na Zámečku (50.85865, 14.348877) je orientačním středem pro široký pohled, ne hranicí parku. Nadřazeným turisticko-geografickým regionem jsou Severní Čechy. Hlavní témata: křídové pískovce, skalní města, kaňony Labe a Kamenice, lesní ekosystémy a přeshraniční návaznost na Saské Švýcarsko.",
+      "created_from": "new_natural_region_page",
+      "route": "/places/czechia/ceske-svycarsko",
+      "source_file": "functions/[lang]/places/czechia/ceske-svycarsko.js",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "parent_region_id": "cz-north-bohemia"
     }
   ]
 }

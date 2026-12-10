@@ -18,7 +18,7 @@ const LANGS = {
     areasHeading: 'Oblasti, které stojí za objevování',
     intro: 'Severní Čechy se dají objevovat po jednotlivých oblastech. Každá má jiný charakter – od pískovcových soutěsek po horské hřebeny a jezerní rekreaci.',
     areas: [
-      ['České Švýcarsko a Labské pískovce', 'Pískovcová skalní města, hluboké soutěsky a Pravčická brána nad krajinou u Hřenska.'],
+      ['České Švýcarsko a Labské pískovce', 'Pískovcová skalní města, hluboké soutěsky a Pravčická brána nad krajinou u Hřenska.', '/places/czechia/ceske-svycarsko'],
       ['České středohoří a Porta Bohemica', 'Sopečné kužely, vinice a vyhlídky nad Labem v krajině, kterou řeka rozděluje do výrazných svahů.'],
       ['Krušné hory a Podkrušnohoří', 'Horské pláně, lesy a hornická krajina s památkami připomínajícími staletí těžby.'],
       ['Jizerské a Lužické hory', 'Horské louky, rozhledny, lesní cesty, sklářská tradice a výrazná silueta Ještědu nad Libercem.'],
@@ -41,7 +41,7 @@ const LANGS = {
     areasHeading: 'Landschaften, die es zu entdecken lohnt',
     intro: 'Nordböhmen lässt sich in mehreren Landschaftsräumen entdecken. Jeder besitzt seinen eigenen Charakter – von Sandsteinschluchten bis zu Gebirgskämmen und Seenlandschaften.',
     areas: [
-      ['Böhmische Schweiz und Elbsandsteingebirge', 'Sandsteinfelsen, tiefe Schluchten und das Prebischtor oberhalb der Landschaft bei Herrnskretschen.'],
+      ['Böhmische Schweiz und Elbsandsteingebirge', 'Sandsteinfelsen, tiefe Schluchten und das Prebischtor oberhalb der Landschaft bei Herrnskretschen.', '/places/czechia/ceske-svycarsko'],
       ['Böhmisches Mittelgebirge und Porta Bohemica', 'Vulkankegel, Weinberge und Aussichten über die Elbe in einer markanten Flusslandschaft.'],
       ['Erzgebirge und Vorland', 'Hochflächen, Wälder und Bergbaulandschaften mit Zeugnissen einer jahrhundertealten Montangeschichte.'],
       ['Iser- und Lausitzer Gebirge', 'Bergwiesen, Aussichtstürme, Waldwege, Glastradition und die Silhouette des Jeschken über Reichenberg.'],
@@ -64,7 +64,7 @@ const LANGS = {
     areasHeading: 'Areas worth discovering',
     intro: 'Northern Bohemia is best explored through its distinct subregions. Each has a different feel, from sandstone gorges to mountain ridges and lakeside escapes.',
     areas: [
-      ['Bohemian Switzerland and the Elbe Sandstones', 'Sandstone rock cities, deep gorges and the Pravčická Gate above the landscape around Hřensko.'],
+      ['Bohemian Switzerland and the Elbe Sandstones', 'Sandstone rock cities, deep gorges and the Pravčická Gate above the landscape around Hřensko.', '/places/czechia/ceske-svycarsko'],
       ['Bohemian Central Uplands and Porta Bohemica', 'Volcanic hills, vineyards and views over the Elbe in a dramatic river landscape.'],
       ['Ore Mountains and their foothills', 'Open uplands, forests and mining landscapes marked by centuries of mineral extraction.'],
       ['Jizera and Lusatian Mountains', 'Mountain meadows, lookout towers, forest trails, glassmaking heritage and the distinctive Ještěd ridge above Liberec.'],
@@ -87,7 +87,7 @@ const LANGS = {
     areasHeading: 'Zonas que merece la pena descubrir',
     intro: 'Bohemia del Norte se descubre a través de sus distintas zonas, desde gargantas de arenisca hasta cordilleras y paisajes lacustres.',
     areas: [
-      ['Suiza Checa y areniscas del Elba', 'Ciudades rocosas de arenisca, gargantas profundas y la Puerta de Pravčice sobre el paisaje de Hřensko.'],
+      ['Suiza Checa y areniscas del Elba', 'Ciudades rocosas de arenisca, gargantas profundas y la Puerta de Pravčice sobre el paisaje de Hřensko.', '/places/czechia/ceske-svycarsko'],
       ['Tierras Altas Centrales y Porta Bohemica', 'Colinas volcánicas, viñedos y miradores sobre el Elba en un paisaje fluvial espectacular.'],
       ['Montes Metálicos y sus estribaciones', 'Mesetas, bosques y paisajes mineros que conservan la huella de siglos de extracción.'],
       ['Montañas Jizera y Lužické', 'Prados de montaña, miradores, senderos forestales, tradición vidriera y la silueta de Ještěd sobre Liberec.'],
@@ -110,7 +110,7 @@ const LANGS = {
     areasHeading: 'Des territoires à découvrir',
     intro: 'La Bohême du Nord se découvre par grands ensembles paysagers, des gorges de grès aux crêtes montagneuses et aux paysages lacustres.',
     areas: [
-      ['Suisse bohémienne et grès de l’Elbe', 'Cités rocheuses de grès, gorges profondes et porte de Pravčice au-dessus des paysages de Hřensko.'],
+      ['Suisse bohémienne et grès de l’Elbe', 'Cités rocheuses de grès, gorges profondes et porte de Pravčice au-dessus des paysages de Hřensko.', '/places/czechia/ceske-svycarsko'],
       ['Hautes terres centrales et Porta Bohemica', 'Collines volcaniques, vignobles et points de vue sur l’Elbe dans un paysage fluvial spectaculaire.'],
       ['Monts Métallifères et piémont', 'Plateaux, forêts et paysages miniers marqués par des siècles d’extraction.'],
       ['Monts Jizera et de Lusace', 'Prairies d’altitude, belvédères, chemins forestiers, tradition verrière et silhouette du Ještěd au-dessus de Liberec.'],
@@ -133,7 +133,7 @@ const LANGS = {
     areasHeading: 'Aree da scoprire',
     intro: 'La Boemia settentrionale si scopre attraverso le sue diverse aree, dalle gole di arenaria alle creste montuose e ai paesaggi lacustri.',
     areas: [
-      ['Svizzera Boema e arenarie dell’Elba', 'Città rocciose di arenaria, gole profonde e la Porta di Pravčice sopra il paesaggio di Hřensko.'],
+      ['Svizzera Boema e arenarie dell’Elba', 'Città rocciose di arenaria, gole profonde e la Porta di Pravčice sopra il paesaggio di Hřensko.', '/places/czechia/ceske-svycarsko'],
       ['Altipiani centrali boemi e Porta Bohemica', 'Colline vulcaniche, vigneti e punti panoramici sull’Elba in un paesaggio fluviale spettacolare.'],
       ['Monti Metalliferi e pedemontana', 'Altipiani, foreste e paesaggi minerari che conservano la memoria di secoli di estrazione.'],
       ['Monti Jizera e Lusaziani', 'Prati montani, torri panoramiche, sentieri nei boschi, tradizione del vetro e la sagoma dello Ještěd sopra Liberec.'],
@@ -156,7 +156,7 @@ const LANGS = {
     areasHeading: 'Gebieden die het ontdekken waard zijn',
     intro: 'Noord-Bohemen ontdek je via de verschillende landschappen, van zandsteengkloven tot bergruggen en meren.',
     areas: [
-      ['Boheems Zwitserland en het Elbezandsteen', 'Zandstenen rotssteden, diepe kloven en de Pravčická-poort boven het landschap bij Hřensko.'],
+      ['Boheems Zwitserland en het Elbezandsteen', 'Zandstenen rotssteden, diepe kloven en de Pravčická-poort boven het landschap bij Hřensko.', '/places/czechia/ceske-svycarsko'],
       ['Boheems Middelgebergte en Porta Bohemica', 'Vulkanische heuvels, wijngaarden en uitzicht over de Elbe in een indrukwekkend rivierlandschap.'],
       ['Ertsgebergte en het voorland', 'Hoogvlaktes, bossen en mijnlandschappen met sporen van eeuwenlange winning.'],
       ['IJzergebergte en Lausitzer Gebergte', 'Bergweiden, uitkijktorens, bospaden, glastraditie en de herkenbare Ještěd boven Liberec.'],
@@ -199,7 +199,7 @@ export async function onRequestGet({ params }) {
       { '@type': 'ListItem', position: 2, name: NAME, item: canonical }
     ]}
   ]
-  const areas = t.areas.map(([name, description]) => '<article class="area-card"><h3>' + escapeHtml(name) + '</h3><p>' + escapeHtml(description) + '</p></article>').join('')
+  const areas = t.areas.map(([name, description, route]) => route ? '<a class="area-card area-link" href="/' + lang + route + '"><h3>' + escapeHtml(name) + '</h3><p>' + escapeHtml(description) + '</p><span class="area-arrow" aria-hidden="true">↗</span></a>' : '<article class="area-card"><h3>' + escapeHtml(name) + '</h3><p>' + escapeHtml(description) + '</p></article>').join('')
   const cards = t.cards.map(([name, description, route]) => '<a class="place-card" href="/' + lang + route + '"><span class="place-name">' + escapeHtml(name) + '</span><span class="place-arrow" aria-hidden="true">↗</span></a>').join('')
 
   const css = [
@@ -208,7 +208,7 @@ export async function onRequestGet({ params }) {
     ".topbar{min-height:76px;padding:12px clamp(22px,5.5vw,90px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263647;gap:18px}.brand{display:flex;align-items:center;gap:11px;color:#f4f1e9;text-decoration:none;font:800 13px Manrope,sans-serif;letter-spacing:2px;white-space:nowrap}.mark{width:34px;height:34px;border:1px solid #496071;border-radius:50%;display:grid;place-items:center;color:#f2a65a;font-size:19px}.brand-light{font-weight:500;color:#9aabb7;margin-left:4px}.languages{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}.languages a{padding:7px 8px;color:#81919d;text-decoration:none;font:10px 'DM Mono',monospace;border-radius:4px}.languages a:hover,.languages a.active{color:#f2a65a;background:#263647}",
     ".hero{position:relative;overflow:hidden;min-height:500px;padding:clamp(54px,8vw,100px) clamp(24px,10vw,160px);display:flex;align-items:center;background:radial-gradient(ellipse at 78% 45%,#1e3548 0,transparent 42%),linear-gradient(115deg,#142334,#172b3e 65%,#101c2b)}.copy{max-width:850px;position:relative;z-index:2}.eyebrow,.kicker,.visual-label{font:10px 'DM Mono',monospace;letter-spacing:1.2px;text-transform:uppercase}.eyebrow{display:flex;align-items:center;gap:10px;color:#f2a65a}.eyebrow:before{content:'';width:25px;height:1px;background:#f2a65a}.kicker{margin-top:27px;color:#9aabb7}.hero h1{font:600 clamp(42px,6vw,76px)/1.05 Manrope,sans-serif;letter-spacing:-3px;color:#f4f1e9;margin:17px 0 20px}.hook{max-width:790px;color:#c3cdd3;font-size:clamp(16px,1.7vw,19px);line-height:1.8;margin:0}.map-support{max-width:790px;color:#9eafb9;font-size:14px;line-height:1.7;margin:18px 0 0}.hero-action{margin-top:28px}.cta{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:16px 22px;background:#f2a65a;color:#172536;text-decoration:none;font:700 13px Manrope,sans-serif;border-radius:3px;min-width:250px;min-height:52px;transition:background .15s,transform .15s}.cta:hover{background:#ffc17d;transform:translateY(-2px)}.cta:focus-visible,.place-card:focus-visible{outline:2px solid #f2a65a;outline-offset:4px}.cta span{font-size:19px}",
     ".art{position:absolute;right:7%;top:50%;transform:translateY(-50%);width:min(31vw,390px);height:300px;opacity:.92}.orb{position:absolute;inset:32px 50px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#42647a,#203b50 58%,#172a3b);box-shadow:inset -20px -12px 35px #0b1724,0 0 65px #294b6144}.grid-lines{position:absolute;inset:0;border-radius:50%;background:repeating-linear-gradient(0deg,transparent 0 27px,#b1c1c51c 28px 29px),repeating-linear-gradient(90deg,transparent 0 27px,#b1c1c51c 28px 29px);transform:rotate(-18deg)}.orbit{position:absolute;left:14px;top:93px;width:360px;height:130px;border:1px solid #e3a35c66;border-radius:50%;transform:rotate(-28deg)}.orbit.two{transform:rotate(34deg);border-color:#8fa9b744}.pin{position:absolute;width:9px;height:9px;border-radius:50%;background:#f2a65a;box-shadow:0 0 0 7px #f2a65a25}.pin.one{top:83px;left:166px}.pin.two{top:153px;left:243px}.pin.three{top:194px;left:112px}.visual-label{position:absolute;color:#d2a36f;font:9px 'DM Mono',monospace;letter-spacing:1px}.visual-label.a{right:0;top:15px}.visual-label.b{left:0;bottom:13px}",
-    ".content{padding:48px clamp(24px,10vw,160px) 74px}.section-heading{font:600 clamp(22px,3vw,31px) Manrope,sans-serif;letter-spacing:-.7px;color:#f0eee8;margin:0 0 13px}.section-intro{font-size:15px;line-height:1.8;color:#aab7c0;margin:0 0 26px;max-width:850px}.area-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.area-card{padding:18px 17px;border:1px solid #2b4052;border-radius:4px;background:linear-gradient(145deg,#172b3e,#142437);min-height:140px}.area-card h3{font:600 14px/1.4 Manrope,sans-serif;color:#f0eee8;margin:0 0 9px}.area-card p{font-size:13px;line-height:1.65;color:#aab7c0;margin:0}.places{padding-top:46px}.place-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;max-width:1080px}.place-card{position:relative;display:flex;align-items:center;min-height:50px;padding:11px 38px 11px 15px;border:1px solid #795c3e;border-radius:4px;background:linear-gradient(110deg,#1a2c3d,#172638);color:#f0eee8;text-decoration:none;transition:border-color .15s,transform .15s}.place-card:hover{border-color:#f2a65a;transform:translateY(-2px)}.place-name{font:600 14px Manrope,sans-serif}.place-arrow{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:#f2a65a;font-size:18px}",
+    ".content{padding:48px clamp(24px,10vw,160px) 74px}.section-heading{font:600 clamp(22px,3vw,31px) Manrope,sans-serif;letter-spacing:-.7px;color:#f0eee8;margin:0 0 13px}.section-intro{font-size:15px;line-height:1.8;color:#aab7c0;margin:0 0 26px;max-width:850px}.area-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.area-card{padding:18px 17px;border:1px solid #2b4052;border-radius:4px;background:linear-gradient(145deg,#172b3e,#142437);min-height:140px}.area-link{position:relative;display:block;text-decoration:none;color:inherit;padding-right:42px;transition:border-color .15s,transform .15s}.area-link:hover{border-color:#f2a65a;transform:translateY(-2px)}.area-arrow{position:absolute;right:17px;top:17px;color:#f2a65a;font-size:17px}.area-card h3{font:600 14px/1.4 Manrope,sans-serif;color:#f0eee8;margin:0 0 9px}.area-card p{font-size:13px;line-height:1.65;color:#aab7c0;margin:0}.places{padding-top:46px}.place-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;max-width:1080px}.place-card{position:relative;display:flex;align-items:center;min-height:50px;padding:11px 38px 11px 15px;border:1px solid #795c3e;border-radius:4px;background:linear-gradient(110deg,#1a2c3d,#172638);color:#f0eee8;text-decoration:none;transition:border-color .15s,transform .15s}.place-card:hover{border-color:#f2a65a;transform:translateY(-2px)}.place-name{font:600 14px Manrope,sans-serif}.place-arrow{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:#f2a65a;font-size:18px}",
     ".foot{padding:20px clamp(22px,5.5vw,90px);border-top:1px solid #293b4c;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#81919d;font:10px 'DM Mono',monospace;letter-spacing:.7px;text-transform:uppercase}.foot a{color:#c4d0d7;text-decoration:none}.foot a:hover{color:#f2a65a}",
     "@media(max-width:950px){.art{right:-55px;opacity:.26}.area-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.place-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}",
     "@media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.languages{justify-content:flex-start}.hero{padding:62px 23px 54px;min-height:0}.hero h1{letter-spacing:-1.8px}.hook{font-size:16px;line-height:1.68}.art{right:-155px;top:52%;opacity:.18}.cta{width:100%;min-width:0}.content{padding:38px 23px 52px}.area-grid{grid-template-columns:1fr;gap:8px}.area-card{min-height:0;padding:15px}.places{padding-top:34px}.place-grid{grid-template-columns:1fr}.place-card{padding:10px 32px 10px 12px}.place-name{font-size:13px}.foot{align-items:flex-start;flex-direction:column}}"

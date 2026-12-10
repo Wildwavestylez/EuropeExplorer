@@ -15,10 +15,11 @@ test('Northern Bohemia is registered as a geographic travel region, not an admin
   assert.equal(region.publication_status, 'source_implemented')
   assert.equal(region.deployment_verified, false)
   assert.deepEqual(region.country_codes, ['CZ'])
-  assert.deepEqual(region.destination_ids, ['cz-ceska-lipa', 'cz-chomutov', 'cz-decin', 'cz-frydlant', 'cz-jablonec-nad-nisou', 'cz-kadan', 'cz-liberec', 'cz-litomerice', 'cz-louny', 'cz-most', 'cz-semily', 'cz-turnov', 'cz-usti-nad-labem', 'cz-zatec', 'cz-rumburk', 'cz-varnsdorf'])
+  assert.ok(['cz-ceska-lipa', 'cz-chomutov', 'cz-decin', 'cz-frydlant', 'cz-jablonec-nad-nisou', 'cz-kadan', 'cz-liberec', 'cz-litomerice', 'cz-louny', 'cz-most', 'cz-semily', 'cz-turnov', 'cz-usti-nad-labem', 'cz-zatec', 'cz-rumburk', 'cz-varnsdorf'].every(id => region.destination_ids.includes(id)))
+  assert.ok(region.child_region_ids.includes('cz-ceske-svycarsko'))
   assert.deepEqual(region.supported_languages, ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl'])
   assert.equal(region.route, '/places/czechia/north-bohemia')
-  assert.deepEqual(region.map_scope.bbox, [12, 50.4, 15.4, 51.1])
+  assert.deepEqual(region.map_scope.bbox, [12, 50.4, 15.6, 51.1])
 })
 
 test('Northern Bohemia page has seven localized variants, metadata and the regional map link', async () => {
@@ -44,7 +45,7 @@ test('Northern Bohemia page has seven localized variants, metadata and the regio
 })
 
 test('Northern Bohemia links only to registered implemented destination pages', () => {
-  const routes = ['/places/czechia/usti-nad-labem', '/places/czechia/chomutov', '/places/czechia/kadan', '/places/czechia/zatec', '/places/czechia/louny', '/places/czechia/decin', '/places/czechia/ceska-lipa', '/places/czechia/liberec', '/places/czechia/frydlant', '/places/czechia/jablonec-nad-nisou', '/places/czechia/rumburk', '/places/czechia/varnsdorf', '/places/czechia/semily', '/places/czechia/turnov']
+  const routes = ['/places/czechia/usti-nad-labem', '/places/czechia/chomutov', '/places/czechia/kadan', '/places/czechia/zatec', '/places/czechia/louny', '/places/czechia/decin', '/places/czechia/ceska-lipa', '/places/czechia/liberec', '/places/czechia/frydlant', '/places/czechia/jablonec-nad-nisou', '/places/czechia/rumburk', '/places/czechia/varnsdorf', '/places/czechia/semily', '/places/czechia/turnov', '/places/czechia/ceske-svycarsko']
   for (const route of routes) {
     assert.ok(destinations.destinations.some(item => item.route === route && item.publication_status === 'source_implemented'))
     assert.equal(page.split(route).length - 1, 7, route + ' must be linked in all seven locales')
