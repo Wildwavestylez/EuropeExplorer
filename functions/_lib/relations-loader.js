@@ -136,6 +136,7 @@ const loaders = {
   "cz-prostejov": () => import("../../data/geography/relations/cz-prostejov.json", { assert: { type: "json" } }),
   "cz-rakovnik": () => import("../../data/geography/relations/cz-rakovnik.json", { assert: { type: "json" } }),
   "cz-ricany": () => import("../../data/geography/relations/cz-ricany.json", { assert: { type: "json" } }),
+  "cz-rip": () => import("../../data/geography/relations/cz-rip.json", { assert: { type: "json" } }),
   "cz-rokycany": () => import("../../data/geography/relations/cz-rokycany.json", { assert: { type: "json" } }),
   "cz-rosice": () => import("../../data/geography/relations/cz-rosice.json", { assert: { type: "json" } }),
   "cz-roudnice-nad-labem": () => import("../../data/geography/relations/cz-roudnice-nad-labem.json", { assert: { type: "json" } }),
