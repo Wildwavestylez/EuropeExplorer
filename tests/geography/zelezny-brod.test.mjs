@@ -26,7 +26,7 @@ test('All seven pages render localized metadata, credited hero photo and 700–8
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale)
     const html = await response.text()
-    assert.equal(html.includes('\\\\n'), false, 'no escaped newline sequence: ' + locale)
+    assert.equal(html.includes('\\n'), false, 'no escaped newline sequence: ' + locale)
     assert.ok(html.includes(photo), 'hero image: ' + locale)
     assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Eisenbrod-Jakobskirche-1.jpg'), 'Commons source: ' + locale)
     assert.ok(html.includes('SchiDD') && html.includes('CC BY-SA 4.0'), 'photo credit: ' + locale)
