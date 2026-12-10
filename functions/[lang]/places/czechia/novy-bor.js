@@ -8,7 +8,7 @@ const CENTER = { lat: '50.75973', lon: '14.55722', zoom: '17' }
 const DESTINATION = { lat: 50.759731, lon: 14.557217 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Kostel_Nanebevzet%C3%AD_P._Marie%2C_Nov%C3%BD_Bor%2C_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_05.JPG",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Kostel_Nanebevzet%C3%AD_P._Marie%2C_Nov%C3%BD_Bor%2C_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_05.JPG",
   "filePage": "https://commons.wikimedia.org/wiki/File:Kostel_Nanebevzet%C3%AD_P._Marie,_Nov%C3%BD_Bor,_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_05.JPG",
   "author": "Wikimedia Commons (autor viz stránka souboru)",
   "license": "Licence uvedena na Wikimedia Commons",
