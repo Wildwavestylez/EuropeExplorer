@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-zelezny-brod",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnau",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Gablonz an der Neiße",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanwald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Reichenberg",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Gitschin",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Münchengrätz",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Hohenelbe",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-jablonec-nad-nisou",
+        "name": "Jablonec nad Nisou",
+        "route": "/places/czechia/jablonec-nad-nisou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-tanvald",
+        "name": "Tanvald",
+        "route": "/places/czechia/tanvald",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-liberec",
+        "name": "Liberec",
+        "route": "/places/czechia/liberec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-vrchlabi",
+        "name": "Vrchlabí",
+        "route": "/places/czechia/vrchlabi",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ]
+  }
+}

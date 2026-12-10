@@ -502,6 +502,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-zelezny-brod",
+      "name": "Železný Brod",
+      "route": "/places/czechia/zelezny-brod",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.643,
+        "lon": 15.2558
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Železný Brod",
+        "de": "Eisenbrod",
+        "en": "Železný Brod",
+        "es": "Železný Brod",
+        "fr": "Železný Brod",
+        "it": "Železný Brod",
+        "nl": "Železný Brod"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
