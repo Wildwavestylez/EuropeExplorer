@@ -38,6 +38,7 @@ const loaders = {
   "cz-decin": () => import("../../data/geography/relations/cz-decin.json", { assert: { type: "json" } }),
   "cz-dobris": () => import("../../data/geography/relations/cz-dobris.json", { assert: { type: "json" } }),
   "cz-domazlice": () => import("../../data/geography/relations/cz-domazlice.json", { assert: { type: "json" } }),
+  "cz-duchcov": () => import("../../data/geography/relations/cz-duchcov.json", { assert: { type: "json" } }),
   "cz-dvur-kralove-nad-labem": () => import("../../data/geography/relations/cz-dvur-kralove-nad-labem.json", { assert: { type: "json" } }),
   "cz-frantiskovy-lazne": () => import("../../data/geography/relations/cz-frantiskovy-lazne.json", { assert: { type: "json" } }),
   "cz-frydek-mistek": () => import("../../data/geography/relations/cz-frydek-mistek.json", { assert: { type: "json" } }),

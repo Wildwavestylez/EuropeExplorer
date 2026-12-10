@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-duchcov",
+      "name": "Duchcov",
+      "route": "/places/czechia/duchcov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.6037667,
+        "lon": 13.7462083
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Duchcov",
+        "de": "Dux",
+        "en": "Duchcov",
+        "es": "Duchcov",
+        "fr": "Duchcov",
+        "it": "Duchcov",
+        "nl": "Duchcov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-kadan",
       "name": "Kadaň",
       "route": "/places/czechia/kadan",
