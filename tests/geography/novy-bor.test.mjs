@@ -28,7 +28,7 @@ test('All seven stories meet the editorial length target and use the verified Ch
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'HTTP 200 for ' + locale)
     const html = await response.text()
-    assert.ok(html.includes('https://upload.wikimedia.org/wikipedia/commons/d/db/Kostel_Nanebevzet%C3%AD_P._Marie%2C_Nov%C3%BD_Bor%2C_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_05.JPG'), 'correct hero image for ' + locale)
+    assert.ok(html.includes('https://upload.wikimedia.org/wikipedia/commons/7/70/Kostel_Nanebevzet%C3%AD_P._Marie%2C_Nov%C3%BD_Bor%2C_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_05.JPG'), 'correct hero image for ' + locale)
     assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Kostel_Nanebevzet%C3%AD_P._Marie,_Nov%C3%BD_Bor,_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_05.JPG'), 'Commons source page for ' + locale)
     assert.ok(html.includes('Wikimedia Commons (autor viz stránka souboru)') && html.includes('Licence uvedena na Wikimedia Commons'), 'photo attribution and license for ' + locale)
     assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Kostel_Nanebevzet%C3%AD_P._Marie,_Nov%C3%BD_Bor,_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru_05.JPG'), 'license URL for ' + locale)
