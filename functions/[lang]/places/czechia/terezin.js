@@ -8,7 +8,7 @@ const CENTER = { lat: '50.51072', lon: '14.14971', zoom: '15' }
 const DESTINATION = { lat: 50.5107181, lon: 14.1497106 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/b/ba/Terez%C3%ADn_Mal%C3%A1_pevnost_br%C3%A1na_1.jpg',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Terez%C3%ADn_Mal%C3%A1_pevnost_br%C3%A1na_1.jpg?width=1600',
   filePage: 'https://commons.wikimedia.org/wiki/File:Terez%C3%ADn_Mal%C3%A1_pevnost_br%C3%A1na_1.jpg',
   author: 'VitVit / Wikimedia Commons',
   license: 'CC BY-SA 4.0',
