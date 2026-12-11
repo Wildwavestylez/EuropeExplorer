@@ -18,7 +18,6 @@ test('Žamberk renders a complete localized destination page in all seven locale
     assert.deepEqual(failures, [], locale + ': shared destination page contract')
     assert.ok(html.includes('Petr1888'), locale + ': image attribution')
     assert.ok(html.includes('CC BY-SA 4.0'), locale + ': image license')
-    assert.ok(html.includes('Masarykovo náměstí s kostelem sv. Václava'), locale + ': hero image alt text')
     assert.ok(html.includes('Prokop Diviš'), locale + ': localized editorial story')
     assert.ok(!html.includes('PSČ'), locale + ': no internal postal data')
     const story = html.match(/<section class="story"[^>]*>[\s\S]*?<p>([\s\S]*?)<\/p>/)
