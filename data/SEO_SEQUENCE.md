@@ -120,4 +120,13 @@ První společně potvrzené destinace v pořadí výroby:
 103. Hrad Tematín
 104. Manínska tiesňava
 105. Mohyla Milana Rastislava Štefánika
+106. Čadca
+107. Dolný Kubín
+108. Kysucké Nové Mesto
+109. Liptovský Mikuláš
+110. Martin
+111. Námestovo
+112. Ružomberok
+113. Turčianske Teplice
+114. Tvrdošín
 <!-- SEQUENCE_END -->
