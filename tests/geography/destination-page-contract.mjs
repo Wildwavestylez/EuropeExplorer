@@ -8,6 +8,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/moravska-trebova.js', slug: '/places/czechia/moravska-trebova', name: 'Moravská Třebová', lat: '49.7573931', lon: '16.6640139', mapLat: '49.7573931', mapLon: '16.6640139', entityType: 'City' },
   { file: 'czechia/policka.js', slug: '/places/czechia/policka', name: 'Polička', lat: '49.7142', lon: '16.2653', mapLat: '49.7142', mapLon: '16.2653', entityType: 'City' },
+  { file: 'czechia/vysoke-myto.js', slug: '/places/czechia/vysoke-myto', name: 'Vysoké Mýto', lat: '49.953525', lon: '16.160725', mapLat: '49.953525', mapLon: '16.160725', entityType: 'City' },
   { file: 'czechia/lanskroun.js', slug: '/places/czechia/lanskroun', name: 'Lanškroun', lat: '49.9120097', lon: '16.6115542', mapLat: '49.9120097', mapLon: '16.6115542', entityType: 'City' },
   { file: 'czechia/bezdez.js', slug: '/places/czechia/bezdez', name: 'Hrad Bezděz', lat: '50.5390411', lon: '14.7198908', entityType: 'TouristAttraction' },
   { file: 'czechia/hrensko.js', slug: '/places/czechia/hrensko', name: 'Hřensko', lat: '50.8744056', lon: '14.2425028', mapLat: '50.8744056', mapLon: '14.2425028', entityType: 'Place' },

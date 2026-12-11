@@ -1,5 +1,5 @@
 {
-  "registry_version": 302,
+  "registry_version": 303,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-11",
   "supported_languages": [
@@ -9041,6 +9041,49 @@
         "Wischau"
       ],
       "editorial_notes": "Historické biskupské město na řece Hané. První písemná zmínka z roku 1141; více než šest století spojeno s olomouckými biskupy. Zámek přestavěný z gotického hradu, renesanční radnice s věží a prampouchy, kostel Nanebevzetí Panny Marie. Reprezentativní bod je historické centrum u Masarykova náměstí.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-vysoke-myto",
+      "name": "Vysoké Mýto",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/vysoke-myto",
+      "source_file": "functions/[lang]/places/czechia/vysoke-myto.js",
+      "coordinates": {
+        "lat": 49.953525,
+        "lon": 16.160725
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vysoké Mýto",
+        "de": "Vysoké Mýto",
+        "en": "Vysoké Mýto",
+        "es": "Vysoké Mýto",
+        "fr": "Vysoké Mýto",
+        "it": "Vysoké Mýto",
+        "nl": "Vysoké Mýto"
+      },
+      "aliases": [
+        "Hohenmauth",
+        "Vysoké Mýto, Czechia",
+        "Vysoké Mýto, Czech Republic"
+      ],
+      "editorial_notes": "Královské město založené Přemyslem Otakarem II. kolem roku 1260 na obchodní cestě mezi Čechami a Moravou; první písemná zmínka 1265. Pravidelný středověký půdorys vznikl na zelené louce kolem náměstí Přemysla Otakara II. o rozloze téměř 2 ha. Ve 14. století město chránily kamenné hradby se třemi branami a přibližně 25 baštami. Nejlépe dochovaná Pražská brána získala dnešní novogotickou podobu při opravě 1882–1883; její věž slouží jako vyhlídka. Výrazná gotická dominanta města je kostel sv. Vavřince se dvěma věžemi. Novodobou tradici představuje karosárna Sodomka, jejíž kořeny sahají do 90. let 19. století a která od roku 1925 vyráběla karoserie osobních automobilů. Reprezentativní mapový bod: náměstí Přemysla Otakara II., 49.953525, 16.160725, zoom 16. Turisticko-geografická příslušnost: Východní Čechy.",
       "created_from": "new_city_landing_page"
     },
     {
