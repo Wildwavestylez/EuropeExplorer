@@ -1,5 +1,5 @@
 {
-  "registry_version": 307,
+  "registry_version": 308,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-11",
   "supported_languages": [
@@ -11714,6 +11714,50 @@
         "Przelautsch"
       ],
       "editorial_notes": "Historické město ve východním Polabí na Labi; název souvisí se starším označením Přelučie a cestou přes louky. První písemná zmínka 1086, kdy je král Vratislav daroval benediktinskému klášteru v Opatovicích. Přemysl Otakar II. povýšil Přelouč na městečko 8. 9. 1261. Poloha u labského brodu podporovala obchodní význam na cestě mezi Kutnou Horou a Hradcem Králové. Roku 1421 bylo město dobyto a zničeno; v roce 1580 Rudolf II. potvrdil privilegia královského komorního města. Významný hospodářský rozvoj přinesla železnice v 19. století. Hlavní architektonické památky: původně románský kostel sv. Jakuba, barokně upravený, a novorenesanční Občanská záložna na Masarykově náměstí, postavená 1899–1901 podle návrhu Rudolfa Kříženeckého. Reprezentativní mapový bod: Občanská záložna, GPS 50.0394989, 15.5613497. Hero fotografie zachycuje Občanskou záložnu; autor Jáchym Opavský, CC BY-SA 4.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-kladruby-nad-labem",
+      "name": "Kladruby nad Labem",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kladruby-nad-labem",
+      "source_file": "functions/[lang]/places/czechia/kladruby-nad-labem.js",
+      "coordinates": {
+        "lat": 50.057773,
+        "lon": 15.486188
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kladruby nad Labem",
+        "de": "Kladruby nad Labem",
+        "en": "Kladruby nad Labem",
+        "es": "Kladruby nad Labem",
+        "fr": "Kladruby nad Labem",
+        "it": "Kladruby nad Labem",
+        "nl": "Kladruby nad Labem"
+      },
+      "aliases": [
+        "Kladruby",
+        "Kladrub",
+        "Kladruby an der Elbe"
+      ],
+      "editorial_notes": "Obec v Pardubickém kraji ve východním Polabí, písemně doložená roku 1295. Císař Maxmilián II. zde roku 1563 založil hřebčín; Rudolf II. mu 6. března 1579 udělil statut císařského dvorního hřebčína. Od počátku 17. století se zde chovají starokladrubští koně pro slavnostní kočárovou službu habsburského dvora. Chov koní utvářel okolní krajinu pastvin, alejí, vodních kanálů, lesů, parkových ploch a starých ramen Labe. Historický areál tvoří stáje, zámek a kostel sv. Václava a Leopolda; v krajině jsou významné kompoziční osy Řečanská a Selmická alej. Krajina chovu a výcviku ceremoniálních kočárových koní byla roku 2019 zapsána na seznam světového dědictví UNESCO. Reprezentativní bod 50.057773, 15.486188 odpovídá areálu Národního hřebčína; mapový výřez je zaměřen na historické stáje a nádvoří.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
     }
