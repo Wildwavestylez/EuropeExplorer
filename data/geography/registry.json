@@ -1,5 +1,5 @@
 {
-  "registry_version": 301,
+  "registry_version": 302,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-11",
   "supported_languages": [
@@ -3891,6 +3891,50 @@
       "editorial_notes": "Městská landing page zaměřená na historické centrum, renesanční radnici, Vlastivědné muzeum a živou folklorní kulturu Slovácka. Moravské Toskánsko lze zmínit jako okolní krajinný region, nikoli zaměnit za polohu centra města."
     },
     {
+      "id": "cz-lanskroun",
+      "name": "Lanškroun",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/lanskroun",
+      "source_file": "functions/[lang]/places/czechia/lanskroun.js",
+      "coordinates": {
+        "lat": 49.9120097,
+        "lon": 16.6115542
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lanškroun",
+        "de": "Landskron",
+        "en": "Lanškroun",
+        "es": "Lanškroun",
+        "fr": "Lanškroun",
+        "it": "Lanškroun",
+        "nl": "Lanškroun"
+      },
+      "aliases": [
+        "Landskron",
+        "Landeskrone",
+        "Landeskrone in Böhmen",
+        "Lanškroun, Czechia"
+      ],
+      "editorial_notes": "Město v Pardubickém kraji založené ve druhé polovině 13. století za vlády Přemysla Otakara II.; první písemná zmínka pochází z roku 1285. Pravidelné středověké jádro tvoří čtvercové náměstí Jana Marka Marků s renesanční radnicí z let 1581–1582, postavenou za Vratislava z Pernštejna. Roku 1371 založil Petr Jelito augustiniánský klášter; jeho pozdější stavební vývoj souvisí s dnešním zámkem a městským muzeem. Město se rozvíjelo díky obchodu, řemeslům a textilní výrobě, železniční spojení získalo roku 1885. Lanškroun je rodištěm učence Jana Marka Marciho (1595–1667), který se zabýval matematikou, fyzikou, astronomií a lékařstvím. Reprezentativní bod i mapový výřez míří na historické náměstí Jana Marka Marků; mapa je popsána jako částečně doplňovaná.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "cz-lednicko-valticky-areal",
       "name": "Lednicko-valtický areál",
       "country_code": "CZ",
@@ -4732,6 +4776,48 @@
       ],
       "editorial_notes": "Přírodní krasová oblast v devonských vápencích severně od Brna. Reprezentativní bod je u informačního centra Skalní mlýn; mapa záměrně otevírá širší okolí a podrobné přírodní cíle se zobrazují v existující mapové/PSČ vrstvě.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-moravska-trebova",
+      "name": "Moravská Třebová",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/moravska-trebova",
+      "source_file": "functions/[lang]/places/czechia/moravska-trebova.js",
+      "coordinates": {
+        "lat": 49.7573931,
+        "lon": 16.6640139
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moravská Třebová",
+        "de": "Mährisch Trübau",
+        "en": "Moravská Třebová",
+        "es": "Moravská Třebová",
+        "fr": "Moravská Třebová",
+        "it": "Moravská Třebová",
+        "nl": "Moravská Třebová"
+      },
+      "aliases": [
+        "Mährisch Trübau",
+        "Moravska Trebova",
+        "Moravská Třebová, Czechia"
+      ],
+      "editorial_notes": "Město na česko-moravském pomezí založené ve druhé polovině 13. století Borešem z Rýzmburka; první písemná zmínka 1270. Pravidelný kolonizační půdorys a historické jádro městské památkové rezervace. Původní hrad přestavován na renesanční zámek od konce 15. století za pánů z Boskovic; vstupní portál datovaný 1492 patří k nejstarším renesančním památkám severně od Alp. Za Ladislava Velena ze Žerotína získal zámek v první třetině 17. století manýristické arkády; město se stalo centrem vzdělanosti přezdívaným Moravské Athény. Další dominanty historického jádra: pozdně gotická a renesančně přestavěná radnice, morový sloup z let 1717–1718, kostel Nanebevzetí Panny Marie, latinská škola dokončená 1566 a barokní Kalvárie na Křížovém vrchu. Reprezentativní bod je náměstí T. G. Masaryka / turistické informační centrum; mapový výřez míří na historické centrum."
     },
     {
       "id": "cz-most",
@@ -5672,6 +5758,49 @@
       ],
       "editorial_notes": "Historické město na Labi spojené s českým králem Jiřím z Poděbrad a s lázeňskou tradicí zahájenou po objevu uhličité minerální vody v roce 1905.",
       "created_from": "new_central_bohemia_destination"
+    },
+    {
+      "id": "cz-policka",
+      "name": "Polička",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/policka",
+      "source_file": "functions/[lang]/places/czechia/policka.js",
+      "coordinates": {
+        "lat": 49.7142,
+        "lon": 16.2653
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Polička",
+        "de": "Polička",
+        "en": "Polička",
+        "es": "Polička",
+        "fr": "Polička",
+        "it": "Polička",
+        "nl": "Polička"
+      },
+      "aliases": [
+        "Politschka",
+        "Polička, Czechia",
+        "Polička, Czech Republic"
+      ],
+      "editorial_notes": "Královské město založené Přemyslem Otakarem II. roku 1265 (zakládací listina 27. 9. 1265). Historické jádro s pravidelným půdorysem obepíná 1 220 m dlouhý pás gotických městských hradeb s 19 baštami, jeden z nejzachovalejších příkladů středoevropského městského opevnění. Na Palackého náměstí stojí barokní radnice a mariánský sloup. Věž novogotického kostela sv. Jakuba je rodištěm Bohuslava Martinů (8. 12. 1890); jeho rodina obývala světničku ve výšce 36 m, kam vede 192 schodů. Reprezentativní mapový bod je Palackého náměstí / historické centrum; mapa zoom 16. Globální městská destinace, sedm jazyků SSR.",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-prachatice",
@@ -11372,92 +11501,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-lanskroun",
-      "name": "Lanškroun",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/lanskroun",
-      "source_file": "functions/[lang]/places/czechia/lanskroun.js",
-      "coordinates": {
-        "lat": 49.9120097,
-        "lon": 16.6115542
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lanškroun",
-        "de": "Landskron",
-        "en": "Lanškroun",
-        "es": "Lanškroun",
-        "fr": "Lanškroun",
-        "it": "Lanškroun",
-        "nl": "Lanškroun"
-      },
-      "aliases": [
-        "Landskron",
-        "Landeskrone",
-        "Landeskrone in Böhmen",
-        "Lanškroun, Czechia"
-      ],
-      "editorial_notes": "Město v Pardubickém kraji založené ve druhé polovině 13. století za vlády Přemysla Otakara II.; první písemná zmínka pochází z roku 1285. Pravidelné středověké jádro tvoří čtvercové náměstí Jana Marka Marků s renesanční radnicí z let 1581–1582, postavenou za Vratislava z Pernštejna. Roku 1371 založil Petr Jelito augustiniánský klášter; jeho pozdější stavební vývoj souvisí s dnešním zámkem a městským muzeem. Město se rozvíjelo díky obchodu, řemeslům a textilní výrobě, železniční spojení získalo roku 1885. Lanškroun je rodištěm učence Jana Marka Marciho (1595–1667), který se zabýval matematikou, fyzikou, astronomií a lékařstvím. Reprezentativní bod i mapový výřez míří na historické náměstí Jana Marka Marků; mapa je popsána jako částečně doplňovaná.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "cz-moravska-trebova",
-      "name": "Moravská Třebová",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/moravska-trebova",
-      "source_file": "functions/[lang]/places/czechia/moravska-trebova.js",
-      "coordinates": {
-        "lat": 49.7573931,
-        "lon": 16.6640139
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Moravská Třebová",
-        "de": "Mährisch Trübau",
-        "en": "Moravská Třebová",
-        "es": "Moravská Třebová",
-        "fr": "Moravská Třebová",
-        "it": "Moravská Třebová",
-        "nl": "Moravská Třebová"
-      },
-      "aliases": [
-        "Mährisch Trübau",
-        "Moravska Trebova",
-        "Moravská Třebová, Czechia"
-      ],
-      "editorial_notes": "Město na česko-moravském pomezí založené ve druhé polovině 13. století Borešem z Rýzmburka; první písemná zmínka 1270. Pravidelný kolonizační půdorys a historické jádro městské památkové rezervace. Původní hrad přestavován na renesanční zámek od konce 15. století za pánů z Boskovic; vstupní portál datovaný 1492 patří k nejstarším renesančním památkám severně od Alp. Za Ladislava Velena ze Žerotína získal zámek v první třetině 17. století manýristické arkády; město se stalo centrem vzdělanosti přezdívaným Moravské Athény. Další dominanty historického jádra: pozdně gotická a renesančně přestavěná radnice, morový sloup z let 1717–1718, kostel Nanebevzetí Panny Marie, latinská škola dokončená 1566 a barokní Kalvárie na Křížovém vrchu. Reprezentativní bod je náměstí T. G. Masaryka / turistické informační centrum; mapový výřez míří na historické centrum."
     }
   ],
   "version": 297
