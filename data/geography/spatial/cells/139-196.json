@@ -341,6 +341,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-policka",
+      "name": "Polička",
+      "route": "/places/czechia/policka",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7142,
+        "lon": 16.2653
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Polička",
+        "de": "Polička",
+        "en": "Polička",
+        "es": "Polička",
+        "fr": "Polička",
+        "it": "Polička",
+        "nl": "Polička"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-rosice",
       "name": "Rosice",
       "route": "/places/czechia/rosice",

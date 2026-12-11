@@ -138,6 +138,7 @@ const loaders = {
   "cz-plzen": () => import("../../data/geography/relations/cz-plzen.json", { assert: { type: "json" } }),
   "cz-podborany": () => import("../../data/geography/relations/cz-podborany.json", { assert: { type: "json" } }),
   "cz-podebrady": () => import("../../data/geography/relations/cz-podebrady.json", { assert: { type: "json" } }),
+  "cz-policka": () => import("../../data/geography/relations/cz-policka.json", { assert: { type: "json" } }),
   "cz-prachatice": () => import("../../data/geography/relations/cz-prachatice.json", { assert: { type: "json" } }),
   "cz-prague": () => import("../../data/geography/relations/cz-prague.json", { assert: { type: "json" } }),
   "cz-pravcicka-brana": () => import("../../data/geography/relations/cz-pravcicka-brana.json", { assert: { type: "json" } }),
