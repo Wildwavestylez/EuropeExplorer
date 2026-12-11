@@ -1,5 +1,5 @@
 {
-  "registry_version": 299,
+  "registry_version": 300,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-11",
   "supported_languages": [
@@ -11372,6 +11372,49 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-lanskroun",
+      "name": "Lanškroun",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/lanskroun",
+      "source_file": "functions/[lang]/places/czechia/lanskroun.js",
+      "coordinates": {
+        "lat": 49.9120097,
+        "lon": 16.6115542
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lanškroun",
+        "de": "Landskron",
+        "en": "Lanškroun",
+        "es": "Lanškroun",
+        "fr": "Lanškroun",
+        "it": "Lanškroun",
+        "nl": "Lanškroun"
+      },
+      "aliases": [
+        "Landskron",
+        "Landeskrone",
+        "Landeskrone in Böhmen"
+      ],
+      "editorial_notes": "Město v Pardubickém kraji založené ve druhé polovině 13. století za vlády Přemysla Otakara II.; první písemná zmínka pochází z roku 1285. Pravidelné středověké jádro tvoří čtvercové náměstí Jana Marka Marků s renesanční radnicí z let 1581–1582, postavenou za Vratislava z Pernštejna. Roku 1371 založil Petr Jelito augustiniánský klášter; jeho pozdější stavební vývoj souvisí s dnešním zámkem a městským muzeem. Město se rozvíjelo díky obchodu, řemeslům a textilní výrobě, železniční spojení získalo roku 1885. Lanškroun je rodištěm učence Jana Marka Marciho (1595–1667), který se zabýval matematikou, fyzikou, astronomií a lékařstvím. Reprezentativní bod i mapový výřez míří na historické náměstí Jana Marka Marků; mapa je popsána jako částečně doplňovaná.",
+      "created_from": "city_landing_page"
     }
   ],
   "version": 297

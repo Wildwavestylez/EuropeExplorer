@@ -6,6 +6,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  * contract. Legacy pages remain publishable while they are migrated.
  */
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'czechia/lanskroun.js', slug: '/places/czechia/lanskroun', name: 'Lanškroun', lat: '49.9120097', lon: '16.6115542', mapLat: '49.9120097', mapLon: '16.6115542', entityType: 'City' },
   { file: 'czechia/bezdez.js', slug: '/places/czechia/bezdez', name: 'Hrad Bezděz', lat: '50.5390411', lon: '14.7198908', entityType: 'TouristAttraction' },
   { file: 'czechia/hrensko.js', slug: '/places/czechia/hrensko', name: 'Hřensko', lat: '50.8744056', lon: '14.2425028', mapLat: '50.8744056', mapLon: '14.2425028', entityType: 'Place' },
   { file: 'czechia/pravcicka-brana.js', slug: '/places/czechia/pravcicka-brana', name: 'Pravčická brána', lat: '50.883978', lon: '14.281381', mapLat: '50.883978', mapLon: '14.281381', entityType: 'Landform' },
