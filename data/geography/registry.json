@@ -1,5 +1,5 @@
 {
-  "registry_version": 293,
+  "registry_version": 294,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-11",
   "supported_languages": [
@@ -11244,7 +11244,49 @@
       "editorial_notes": "Samostatná globální městská destinace ve Východních Čechách, bez rodičovské vazby. Středověké město na křižovatce obchodních cest, nejstarší písemná zpráva z roku 1320; po požáru roku 1565 získalo renesanční podobu s radnicí uprostřed náměstí F. L. Věka. Věž radnice je vysoká přibližně 45 metrů. Dobruška je spojena s národním obrozením a Františkem Vladislavem Hekem, předobrazem Jiráskova F. L. Věka; mládí zde prožil také František Kupka. Muzeum uchovává expozici dějin města, synagogu a mikve. Reprezentativní bod: náměstí F. L. Věka, 50.29216, 16.16056. Hero fotografie: Aleš Moravec a Pavla Žďárková / Vlastivědné muzeum Dobruška, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mestodobruska.cz/mesto/historie-a-soucasnost/ ; https://www.kulturadobruska.cz/informacni-centrum/turisticke-cile/vyznamna-mista-dobrusky/ ; https://commons.wikimedia.org/wiki/File:N%C3%A1m%C4%9Bst%C3%AD_F._L._V%C4%9Bka_s_renesan%C4%8Dn%C3%AD_radnic%C3%AD_v_Dobru%C5%A1ce.jpg",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "cz-kostelec-nad-orlici",
+      "name": "Kostelec nad Orlicí",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kostelec-nad-orlici",
+      "source_file": "functions/[lang]/places/czechia/kostelec-nad-orlici.js",
+      "coordinates": {
+        "lat": 50.1226656,
+        "lon": 16.2131833
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kostelec nad Orlicí",
+        "de": "Kostelec nad Orlicí",
+        "en": "Kostelec nad Orlicí",
+        "es": "Kostelec nad Orlicí",
+        "fr": "Kostelec nad Orlicí",
+        "it": "Kostelec nad Orlicí",
+        "nl": "Kostelec nad Orlicí"
+      },
+      "aliases": [
+        "Adlerkosteletz"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace ve Východních Čechách, bez rodičovské vazby. Město nad údolím Divoké Orlice; nejstarší písemná zmínka se váže k události z roku 1316, jako městečko je doloženo roku 1341 a přívlastek nad Orlicí od roku 1568. Panství roku 1454 koupil Jiří z Poděbrad, roku 1796 kníže Josef Kinský. Dominantou je Nový zámek v empírovém stylu podle Heinricha Kocha, budovaný v letech 1829–1833, obklopený anglickým parkem o rozloze přes 30 ha; dále Starý zámek a barokní kostel sv. Jiří (1769–1773). Reprezentativní bod: centrum / Palackého náměstí, 50.1226656, 16.2131833. Mapový výřez: historické centrum, zoom 16. Hero fotografie: Nový zámek Kostelec nad Orlicí, autor Stanislav Dusík, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.kostelecno.cz/file/1213059 ; https://www.rtic.cz/o-kostelci-nad-orlici ; https://www.zamekkostelecno.cz/ ; https://www.mojeorlickehory.cz/en/new-chateau-kostelec-nad-orlici ; https://commons.wikimedia.org/wiki/File:Kostelec_nad_Orlic%C3%AD,_Nov%C3%BD_z%C3%A1mek.jpg",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     }
   ],
-  "version": 293
+  "version": 294
 }
