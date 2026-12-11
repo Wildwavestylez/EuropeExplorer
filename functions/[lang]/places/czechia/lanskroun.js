@@ -1,3 +1,4 @@
+// Europe-wide nearest-eight cards are generated from the shared destination registry.
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/czechia/lanskroun',CENTER={lat:'49.9120097',lon:'16.6115542',zoom:'16'},SUPPORTED=['cs','de','en','es','fr','it','nl']
 const PHOTO={"src":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Lan%C5%A1kroun_%284%29.jpg/960px-Lan%C5%A1kroun_%284%29.jpg","filePage":"https://commons.wikimedia.org/wiki/File:Lan%C5%A1kroun_(4).jpg","author":"Vlach Pavel","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"}
