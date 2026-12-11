@@ -25,7 +25,7 @@ První společně potvrzené destinace v pořadí výroby:
 8. Dolní Morava — HOTOVO (CI PASS; deployment not independently verified)
 9. Kladruby nad Labem — HOTOVO (CI PASS; deployment not verified)
 10. Adršpašské skály — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
-11. Prachovské skály
+11. Prachovské skály — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
 12. Teplické skály
 13. Krkonoše
 14. Sněžka (samostatná stránka mimo stránku Krkonoš)
