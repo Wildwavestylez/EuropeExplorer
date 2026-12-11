@@ -173,4 +173,7 @@ První společně potvrzené destinace v pořadí výroby:
 156. Zvolen
 157. Žarnovica
 158. Žiar nad Hronom
+159. Kremnica
+160. Nová Baňa
+161. Hriňová
 <!-- SEQUENCE_END -->
