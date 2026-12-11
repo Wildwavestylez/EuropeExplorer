@@ -242,4 +242,18 @@ První společně potvrzené destinace v pořadí výroby:
 225. Dobšiná
 226. Veľké Kapušany
 227. Čierna nad Tisou
+228. Jeskyně Aggteleckého a Slovenského krasu – společná destinace UNESCO
+229. Vihorlatský prales – UNESCO
+230. Dřevěný chrám sv. Mikuláše v Ruské Bystrej – UNESCO
+231. Hrad Krásna Hôrka
+232. Kaštieľ Betliar
+233. Premonstrátský klášter v Jasově
+234. Turnianský hrad
+235. Hrad Slanec
+236. Slovenský ráj
+237. Zádielska tiesňava
+238. Zemplínska šírava
+239. Slovenský Tokaj
+240. Herliansky gejzír
+241. Morské oko
 <!-- SEQUENCE_END -->
