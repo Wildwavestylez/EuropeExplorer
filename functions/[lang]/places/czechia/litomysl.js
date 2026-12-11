@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org',SLUG='/places/czechia/litomysl',CENTER={lat:'49.87361',lon:'16.31444',zoom:'16'},SUPPORTED=['cs','de','en','es','fr','it','nl']
-const PHOTO={src:'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Litomy%C5%A1l%2C_z%C3%A1mek_Litomy%C5%A1l%2C_unik%C3%A1tn%C3%AD_sgrafita_na_fas%C3%A1d%C4%9B.jpg/1024px-Litomy%C5%A1l%2C_z%C3%A1mek_Litomy%C5%A1l%2C_unik%C3%A1tn%C3%AD_sgrafita_na_fas%C3%A1d%C4%9B.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Litomy%C5%A1l,_z%C3%A1mek_Litomy%C5%A1l,_unik%C3%A1tn%C3%AD_sgrafita_na_fas%C3%A1d%C4%9B.jpg',author:'Kristýna Kysilková / Wikimedia Commons',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
+const PHOTO={src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Z%C3%A1mek_Litomy%C5%A1l%2C_Ark%C3%A1dy_na_n%C3%A1dvo%C5%99%C3%AD.jpg/1280px-Z%C3%A1mek_Litomy%C5%A1l%2C_Ark%C3%A1dy_na_n%C3%A1dvo%C5%99%C3%AD.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Z%C3%A1mek_Litomy%C5%A1l,_Ark%C3%A1dy_na_n%C3%A1dvo%C5%99%C3%AD.jpg',author:'Vojtasekd / Wikimedia Commons',license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/'}
 const COUNTRY={cs:'Česká republika',de:'Tschechien',en:'Czechia',es:'Chequia',fr:'Tchéquie',it:'Cechia',nl:'Tsjechië'},LANGS={
   "cs": {
     "locale": "cs_CZ",
@@ -14,7 +14,7 @@ const COUNTRY={cs:'Česká republika',de:'Tschechien',en:'Czechia',es:'Chequia',
     "story": "Litomyšl vyrostla na důležité cestě mezi Čechami a Moravou, ale její dnešní podobu nejvýrazněji utvářela renesance. Vratislav II. z Pernštejna nechal v letech 1568–1581 vystavět zámek s arkádovým nádvořím a fasádami pokrytými tisíci sgrafitových motivů. Roku 1999 se areál dostal na seznam UNESCO; výjimečně si uchoval také zámecké divadlo z let 1796–1797 včetně původní jevištní techniky a dekorací. V zámeckém pivovaru se roku 1824 narodil Bedřich Smetana; jeho jméno nese téměř půlkilometrové náměstí i hudební festival. Jako šestiletý tu poprvé veřejně vystoupil jako klavírista. Klášterní zahrady, otevřené roku 2000, lákají sochami Olbrama a Jasana Zoubkových. Portmoneum pak ukrývá Váchalovu osobitou výmalbu z počátku 20. let.",
     "factLabel": "Věděli jste?",
     "fact": "Zámecké divadlo si zachovalo původní malovanou výzdobu, jevištní dekorace i technické zařízení z konce 18. století.",
-    "imageAlt": "Renesanční zámek Litomyšl se sgrafitovou výzdobou fasád",
+    "imageAlt": "Renesanční arkádové nádvoří zámku Litomyšl",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -29,7 +29,7 @@ const COUNTRY={cs:'Česká republika',de:'Tschechien',en:'Czechia',es:'Chequia',
     "story": "Litomyšl lag an einer Verbindung zwischen Böhmen und Mähren; die Renaissance prägt sein Gesicht. Vratislav II. von Pernstein ließ zwischen 1568 und 1581 ein Schloss mit Arkadenhof und Tausenden Sgraffito-Motiven errichten. Seit 1999 gehört die Anlage zum UNESCO-Welterbe. Bemerkenswert ist das Schlosstheater von 1796–1797, dessen ursprüngliche Bühnentechnik und Dekorationen erhalten blieben. Im Schlossbrauhaus wurde 1824 Bedřich Smetana geboren; sein Name steht für den fast einen halben Kilometer langen Marktplatz und das Musikfestival. Schon als Sechsjähriger trat er hier erstmals öffentlich als Pianist auf. Die 2000 eröffneten Klostergärten zeigen Skulpturen von Olbram und Jasan Zoubek. Das Portmoneum bewahrt Josef Váchals eigenwillige Wandmalereien.",
     "factLabel": "Schon gewusst?",
     "fact": "Das Schlosstheater bewahrt seine originale gemalte Ausstattung, die Bühnenbilder und die Bühnentechnik aus dem späten 18. Jahrhundert.",
-    "imageAlt": "Das Renaissance-Schloss Litomyšl mit verzierten Sgraffito-Fassaden",
+    "imageAlt": "Der Renaissance-Arkadenhof des Schlosses Litomyšl",
     "back": "Zurück zu Europe Explorer"
   },
   "en": {
@@ -44,7 +44,7 @@ const COUNTRY={cs:'Česká republika',de:'Tschechien',en:'Czechia',es:'Chequia',
     "story": "Litomyšl grew along an important route between Bohemia and Moravia, but the Renaissance shaped its present character. Between 1568 and 1581, Vratislav of Pernštejn commissioned an arcaded château covered with thousands of sgraffito patterns. The complex joined the UNESCO World Heritage List in 1999. It also preserves a theatre from 1796–97, with original stage machinery and painted scenery. Bedřich Smetana was born in the château brewery in 1824; his name lives on in the nearly half-kilometre-long square and the town’s music festival. At six, he gave his first public piano performance here. The Monastery Gardens, opened in 2000, display sculptures by Olbram and Jasan Zoubek. Nearby, the Portmoneum preserves Josef Váchal’s vivid painted interiors.",
     "factLabel": "Did you know?",
     "fact": "The château theatre retains its original painted decoration, stage scenery and machinery from the late eighteenth century.",
-    "imageAlt": "The Renaissance château of Litomyšl with richly decorated sgraffito façades",
+    "imageAlt": "The Renaissance arcaded courtyard of Litomyšl Castle",
     "back": "Back to Europe Explorer"
   },
   "es": {
@@ -59,7 +59,7 @@ const COUNTRY={cs:'Česká republika',de:'Tschechien',en:'Czechia',es:'Chequia',
     "story": "Litomyšl creció junto a una ruta entre Bohemia y Moravia, aunque el Renacimiento definió buena parte de su aspecto actual. Entre 1568 y 1581, Vratislav de Pernštejn hizo construir un castillo con patio porticado y fachadas cubiertas de motivos esgrafiados. Desde 1999 figura en la lista de la UNESCO. Conserva también un teatro palaciego de 1796–1797, con su maquinaria escénica y decorados originales. Bedřich Smetana nació en 1824 en la cervecería del castillo; su nombre vive en la plaza principal, de casi medio kilómetro, y en el festival musical. A los seis años ofreció aquí su primera actuación pública al piano. Los Jardines del Monasterio, abiertos en 2000, muestran esculturas de Olbram y Jasan Zoubek. El Portmoneum conserva las pinturas singulares de Josef Váchal.",
     "factLabel": "¿Sabías que…?",
     "fact": "El teatro del castillo conserva su decoración pintada, los decorados escénicos y la maquinaria originales de finales del siglo XVIII.",
-    "imageAlt": "El castillo renacentista de Litomyšl con fachadas decoradas con esgrafiados",
+    "imageAlt": "El patio porticado renacentista del castillo de Litomyšl",
     "back": "Volver a Europe Explorer"
   },
   "fr": {
@@ -74,7 +74,7 @@ const COUNTRY={cs:'Česká republika',de:'Tschechien',en:'Czechia',es:'Chequia',
     "story": "Litomyšl s’est développée entre la Bohême et la Moravie, mais la Renaissance a profondément marqué son visage. Entre 1568 et 1581, Vratislav de Pernštejn fit édifier un château à arcades dont les façades se couvrent de motifs en sgraffite. L’ensemble est inscrit au patrimoine mondial de l’UNESCO depuis 1999. Il conserve aussi un théâtre de 1796–1797, avec ses décors peints et sa machinerie d’origine. Bedřich Smetana naquit en 1824 dans la brasserie du château ; son nom est lié à la grande place, longue de près d’un demi-kilomètre, et au festival musical. À six ans, il y donna son premier récital public au piano. Les jardins du monastère, ouverts en 2000, accueillent des sculptures d’Olbram et Jasan Zoubek. Le Portmoneum conserve les décors peints singuliers de Josef Váchal.",
     "factLabel": "Le saviez-vous ?",
     "fact": "Le théâtre du château a conservé ses décors peints, ses éléments de scène et sa machinerie d’origine de la fin du XVIIIe siècle.",
-    "imageAlt": "Le château Renaissance de Litomyšl et ses façades ornées de sgraffites",
+    "imageAlt": "La cour à arcades Renaissance du château de Litomyšl",
     "back": "Retour à Europe Explorer"
   },
   "it": {
@@ -89,7 +89,7 @@ const COUNTRY={cs:'Česká republika',de:'Tschechien',en:'Czechia',es:'Chequia',
     "story": "Litomyšl crebbe lungo un’importante via tra Boemia e Moravia, ma fu il Rinascimento a definirne il volto. Tra il 1568 e il 1581 Vratislav di Pernštejn fece costruire un castello con cortile porticato e facciate decorate da motivi a sgraffito. Dal 1999 il complesso è patrimonio mondiale UNESCO. Conserva inoltre un teatro del 1796–1797, con macchinari scenici e fondali dipinti originali. Nel birrificio del castello nacque nel 1824 Bedřich Smetana; il suo nome è legato alla piazza principale, lunga quasi mezzo chilometro, e al festival musicale. A sei anni vi tenne la sua prima esibizione pubblica al pianoforte. I Giardini del Monastero, aperti nel 2000, ospitano sculture di Olbram e Jasan Zoubek. Il Portmoneum conserva le originali decorazioni di Josef Váchal.",
     "factLabel": "Lo sapevi?",
     "fact": "Il teatro del castello conserva le decorazioni dipinte, le scenografie e i macchinari originali della fine del Settecento.",
-    "imageAlt": "Il castello rinascimentale di Litomyšl con facciate decorate a sgraffito",
+    "imageAlt": "Il cortile rinascimentale porticato del castello di Litomyšl",
     "back": "Torna a Europe Explorer"
   },
   "nl": {
@@ -104,7 +104,7 @@ const COUNTRY={cs:'Česká republika',de:'Tschechien',en:'Czechia',es:'Chequia',
     "story": "Litomyšl groeide aan een route tussen Bohemen en Moravië, maar de renaissance bepaalde sterk het huidige stadsbeeld. Tussen 1568 en 1581 liet Vratislav van Pernštejn een kasteel met arcadenhof bouwen, versierd met duizenden sgraffitomotieven. Sinds 1999 staat het complex op de UNESCO-Werelderfgoedlijst. Ook het kasteeltheater uit 1796–1797 bleef bewaard, inclusief de oorspronkelijke toneeltechniek en geschilderde decors. In de brouwerij bij het kasteel werd in 1824 Bedřich Smetana geboren; zijn naam leeft voort op het bijna halve kilometer lange plein en in het muziekfestival. Op zijn zesde trad hij hier voor het eerst openbaar op als pianist. De kloostertuinen, geopend in 2000, tonen beelden van Olbram en Jasan Zoubek. Het Portmoneum bewaart de muurschilderingen van Josef Váchal.",
     "factLabel": "Wist je dat?",
     "fact": "Het kasteeltheater heeft zijn oorspronkelijke schilderingen, toneeldecors en technische inrichting uit de late achttiende eeuw behouden.",
-    "imageAlt": "Het renaissancekasteel van Litomyšl met rijk versierde sgraffitogevels",
+    "imageAlt": "De renaissancistische binnenplaats met arcaden van kasteel Litomyšl",
     "back": "Terug naar Europe Explorer"
   }
 }
@@ -133,7 +133,7 @@ export async function onRequestGet({params}){
 @media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.languages{justify-content:flex-start}.hero{padding:30px 22px 34px}.hero h1{letter-spacing:-1.8px}.lead{font-size:16px;line-height:1.65}.cta{width:100%}.story{padding:34px 22px 42px}.foot{align-items:flex-start;flex-direction:column}}
 </style></head><body><div class="shell"><header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
 <main><section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">Litomyšl</span></nav><div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Litomyšl</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1024" height="768" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></section>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="721" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>${await destinationDiscoveryHtml(lang,'cz-litomysl')}</main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia">${escapeHtml(t.back)} ↗</a></footer></div></body></html>`
  return new Response(html,{headers:{'content-type':'text/html; charset=utf-8','cache-control':'public, max-age=300, s-maxage=1800','x-content-type-options':'nosniff'}})
