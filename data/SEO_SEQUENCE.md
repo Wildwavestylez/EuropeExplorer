@@ -107,4 +107,7 @@ První společně potvrzené destinace v pořadí výroby:
 90. Sĺňava
 91. Malý Dunaj a jeho vodní mlýny – společná destinace
 92. Hrad Dobrá Voda
+93. Bánovce nad Bebravou
+94. Partizánske
+95. Púchov
 <!-- SEQUENCE_END -->
