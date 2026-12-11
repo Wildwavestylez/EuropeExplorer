@@ -80,4 +80,5 @@ První společně potvrzené destinace v pořadí výroby:
 63. Muzeum nákladních automobilů Tatra
 64. Karlova Studánka
 65. Praděd
+66. Areál československého opevnění Hlučín-Darkovičky
 <!-- SEQUENCE_END -->
