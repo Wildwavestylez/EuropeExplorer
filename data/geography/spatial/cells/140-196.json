@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-adrspasske-skaly",
+      "name": "Adršpašské skály",
+      "route": "/places/czechia/adrspasske-skaly",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 50.615375,
+        "lon": 16.122862
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Adršpašské skály",
+        "de": "Adersbacher Felsen",
+        "en": "Adršpach Rocks",
+        "es": "Rocas de Adršpach",
+        "fr": "Rochers d’Adršpach",
+        "it": "Rocce di Adršpach",
+        "nl": "Rotsen van Adršpach"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-broumov",
       "name": "Broumov",
       "route": "/places/czechia/broumov",
