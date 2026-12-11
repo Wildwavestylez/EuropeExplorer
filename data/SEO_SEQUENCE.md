@@ -82,7 +82,7 @@ První společně potvrzené destinace v pořadí výroby:
 65. Zámek Milotice
 66. Slovanské hradiště Mikulčice
 67. Bratislava – přepracovat na hlavní městskou stránku s podstránkami po vzoru Říma a Prahy
-68. Bratislavský hrad – podstránka Bratislavy (přepracovat existující stránku)
+68. Bratislavský hrad – podstránka Bratislavy; použít a přepracovat existující soubor functions/[lang]/places/slovakia/bratislava/castle.js, nevytvářet duplicitní soubor ani URL
 69. Dóm sv. Martina – podstránka Bratislavy
 70. Stará radnica – podstránka Bratislavy
 71. Primaciální palác – podstránka Bratislavy
