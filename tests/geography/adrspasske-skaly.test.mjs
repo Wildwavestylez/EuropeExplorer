@@ -24,7 +24,7 @@ test('Adršpašské skály renders a complete localized destination page in all 
       entityType: 'Landform'
     })
     assert.deepEqual(failures, [], locale + ': shared destination page contract')
-    assert.ok(html.toLowerCase().includes('adršpach') || html.toLowerCase().includes('adrspach'), locale + ': destination story')
+    assert.ok(html.toLowerCase().includes('goethe'), locale + ': destination story')
     assert.ok(html.includes('BKaroli'), locale + ': image attribution')
     assert.ok(html.includes('CC BY-SA 4.0'), locale + ': image license')
     assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'), locale + ': license URL')
