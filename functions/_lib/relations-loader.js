@@ -116,6 +116,7 @@ const loaders = {
   "cz-neratovice": () => import("../../data/geography/relations/cz-neratovice.json", { assert: { type: "json" } }),
   "cz-nova-paka": () => import("../../data/geography/relations/cz-nova-paka.json", { assert: { type: "json" } }),
   "cz-nove-mesto-na-morave": () => import("../../data/geography/relations/cz-nove-mesto-na-morave.json", { assert: { type: "json" } }),
+  "cz-nove-mesto-nad-metuji": () => import("../../data/geography/relations/cz-nove-mesto-nad-metuji.json", { assert: { type: "json" } }),
   "cz-novy-bor": () => import("../../data/geography/relations/cz-novy-bor.json", { assert: { type: "json" } }),
   "cz-novy-bydzov": () => import("../../data/geography/relations/cz-novy-bydzov.json", { assert: { type: "json" } }),
   "cz-novy-jicin": () => import("../../data/geography/relations/cz-novy-jicin.json", { assert: { type: "json" } }),
