@@ -103,4 +103,8 @@ První společně potvrzené destinace v pořadí výroby:
 86. Smolenice – zámek Smolenice a jeskyně Driny jako jeden celek
 87. Šaštín-Stráže
 88. Veľký Meder
+89. Vodní dílo Gabčíkovo
+90. Sĺňava
+91. Malý Dunaj a jeho vodní mlýny – společná destinace
+92. Hrad Dobrá Voda
 <!-- SEQUENCE_END -->
