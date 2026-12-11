@@ -1,5 +1,5 @@
 {
-  "registry_version": 296,
+  "registry_version": 297,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-11",
   "supported_languages": [
@@ -1042,6 +1042,49 @@
       "created_from": "existing_page_inventory"
     },
     {
+      "id": "cz-broumov",
+      "name": "Broumov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/broumov",
+      "source_file": "functions/[lang]/places/czechia/broumov.js",
+      "coordinates": {
+        "lat": 50.58566,
+        "lon": 16.33181
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Broumov",
+        "de": "Braunau in Böhmen",
+        "en": "Broumov",
+        "es": "Broumov",
+        "fr": "Broumov",
+        "it": "Broumov",
+        "nl": "Broumov"
+      },
+      "aliases": [
+        "Braunau in Böhmen",
+        "Broumov"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace na skalním ostrohu nad Stěnavou. Historické centrum s pravidelným středověkým půdorysem a Mírovým náměstím; benediktinské počátky spojené s darem Přemysla Otakara I. z roku 1213; barokní klášter přestavěný podle projektu Kryštofa a Kiliána Ignáce Dientzenhoferů; kostel sv. Vojtěcha s kopií Turínského plátna z roku 1651 znovuobjevenou roku 1999; dřevěný hřbitovní kostel Panny Marie; blízké Broumovské stěny. Reprezentativní bod je Mírové náměstí. Samostatná globální destinace bez rodičovské vazby.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "cz-bruntal",
       "name": "Bruntál",
       "country_code": "CZ",
@@ -1682,6 +1725,49 @@
       "discovery_scope": "global"
     },
     {
+      "id": "cz-dobruska",
+      "name": "Dobruška",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/dobruska",
+      "source_file": "functions/[lang]/places/czechia/dobruska.js",
+      "coordinates": {
+        "lat": 50.29216,
+        "lon": 16.16056
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dobruška",
+        "de": "Dobruška",
+        "en": "Dobruška",
+        "es": "Dobruška",
+        "fr": "Dobruška",
+        "it": "Dobruška",
+        "nl": "Dobruška"
+      },
+      "aliases": [
+        "Dobruska",
+        "Gutenfeld"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace ve Východních Čechách, bez rodičovské vazby. Středověké město na křižovatce obchodních cest, nejstarší písemná zpráva z roku 1320; po požáru roku 1565 získalo renesanční podobu s radnicí uprostřed náměstí F. L. Věka. Věž radnice je vysoká přibližně 45 metrů. Dobruška je spojena s národním obrozením a Františkem Vladislavem Hekem, předobrazem Jiráskova F. L. Věka; mládí zde prožil také František Kupka. Muzeum uchovává expozici dějin města, synagogu a mikve. Reprezentativní bod: náměstí F. L. Věka, 50.29216, 16.16056. Hero fotografie: Aleš Moravec a Pavla Žďárková / Vlastivědné muzeum Dobruška, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mestodobruska.cz/mesto/historie-a-soucasnost/ ; https://www.kulturadobruska.cz/informacni-centrum/turisticke-cile/vyznamna-mista-dobrusky/ ; https://commons.wikimedia.org/wiki/File:N%C3%A1m%C4%9Bst%C3%AD_F._L._V%C4%9Bka_s_renesan%C4%8Dn%C3%AD_radnic%C3%AD_v_Dobru%C5%A1ce.jpg",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
       "id": "cz-domazlice",
       "name": "Domažlice",
       "country_code": "CZ",
@@ -1933,6 +2019,50 @@
       ],
       "editorial_notes": "Historické město pod hradem a renesančním zámkem na čedičové skále nad Smědou; panství Bibrštejnů, Redernů a Albrechta z Valdštejna (Terra Felix), nejstarší hradní muzeum ve střední Evropě zpřístupněné roku 1801. Reprezentativní bod je na náměstí T. G. Masaryka.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-harrachov",
+      "name": "Harrachov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/harrachov",
+      "source_file": "functions/[lang]/places/czechia/harrachov.js",
+      "coordinates": {
+        "lat": 50.7751731,
+        "lon": 15.4254981
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Harrachov",
+        "de": "Harrachsdorf",
+        "en": "Harrachov",
+        "es": "Harrachov",
+        "fr": "Harrachov",
+        "it": "Harrachov",
+        "nl": "Harrachov"
+      },
+      "aliases": [
+        "Harrachsdorf",
+        "Dörfl",
+        "Harrachów"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace v Krkonoších, bez rodičovské vazby. Osada Dörfl je doložena od 17. století a později přijala jméno Harrachov podle šlechtického rodu Harrachů. Sklářská výroba se v okolí rozvíjela od 14. století; dnešní sklárnu založil Antonín Harrach roku 1712. Hrabě Jan Harrach přivezl lyže pro lesní dělníky; první mezinárodní lyžařské závody se v Harrachově konaly roku 1923. Město je známé skokanskými můstky včetně Mamutího můstku postaveného roku 1980. Reprezentativní mapový bod: centrum Harrachova 50.7751731, 15.4254981. Hero fotografie: Ondřej Žváček, pohled na Harrachov z Čertovy hory, Wikimedia Commons, CC BY 4.0. Zdroje: https://www.harrachovcard.cz/en/harrachov/history ; https://commons.wikimedia.org/wiki/File:Harrachov_z_%C4%8Certovy_hory.jpg ; https://commons.wikimedia.org/wiki/Category:Views_of_Harrachov",
+      "created_from": "city_landing_page"
     },
     {
       "id": "cz-havirov",
@@ -2215,6 +2345,50 @@
       ],
       "editorial_notes": "Historické město na Otavě v okrese Klatovy. Roku 1292 získalo městská práva; jeho příběh spojuje Prácheň, zámek přestavěný za Šternberků a umělý chov říčních perlorodek založený Rummerskirchy v 19. století, kterého se podle městské historie účastnil i císař František I. Reprezentativní bod je v městském centru. Samostatná městská destinace, globální nearest-eight scope.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-horice",
+      "name": "Hořice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/horice",
+      "source_file": "functions/[lang]/places/czechia/horice.js",
+      "coordinates": {
+        "lat": 50.368653,
+        "lon": 15.632606
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hořice",
+        "de": "Hořice",
+        "en": "Hořice",
+        "es": "Hořice",
+        "fr": "Hořice",
+        "it": "Hořice",
+        "nl": "Hořice"
+      },
+      "aliases": [
+        "Horice",
+        "Hořice v Podkrkonoší",
+        "Horitz"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Podkrkonoší. Osídlení pod vrchem Gothard navazuje na středověké počátky; Hořice jsou doloženy jako městečko roku 1365. Místní pískovec a kamenolomy ovlivnily rozvoj města zejména po požáru roku 1846. Sochařsko-kamenická škola byla založena roku 1884 a vychovala řadu významných českých sochařů; Galerie plastik a mezinárodní sochařská sympozia (od roku 1966) utvářejí sochařský park na Gothardu. Masarykova věž samostatnosti má základní kámen položený T. G. Masarykem roku 1926. Další místní specialitou jsou ručně stáčené Hořické trubičky. Reprezentativní bod označuje náměstí Jiřího z Poděbrad; mapový výřez zahrnuje historické centrum a přístup k vrchu Gothard. Samostatná globální destinace bez rodičovské vazby. Hero fotografie: Petr1888, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "city_landing_page"
     },
     {
       "id": "cz-horovice",
@@ -3292,6 +3466,48 @@
       ],
       "editorial_notes": "Město v Podbeskydí spojené s automobilkou Tatra. Roku 1850 zde Ignác Šustala zahájil výrobu kočárů; roku 1897 vznikl automobil Präsident. Významné motivy: Technické muzeum Tatra, Muzeum nákladních automobilů Tatra, Slovenská strela (motorový vůz z roku 1936), Muzeum Fojtství, hrad Šostýn, Bílá hora; rodáci Emil Zátopek a Zdeněk Burian. Reprezentativní bod je Masarykovo náměstí.",
       "created_from": "new_destination_page"
+    },
+    {
+      "id": "cz-kostelec-nad-orlici",
+      "name": "Kostelec nad Orlicí",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kostelec-nad-orlici",
+      "source_file": "functions/[lang]/places/czechia/kostelec-nad-orlici.js",
+      "coordinates": {
+        "lat": 50.1226656,
+        "lon": 16.2131833
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kostelec nad Orlicí",
+        "de": "Kostelec nad Orlicí",
+        "en": "Kostelec nad Orlicí",
+        "es": "Kostelec nad Orlicí",
+        "fr": "Kostelec nad Orlicí",
+        "it": "Kostelec nad Orlicí",
+        "nl": "Kostelec nad Orlicí"
+      },
+      "aliases": [
+        "Adlerkosteletz"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace ve Východních Čechách, bez rodičovské vazby. Město nad údolím Divoké Orlice; nejstarší písemná zmínka se váže k události z roku 1316, jako městečko je doloženo roku 1341 a přívlastek nad Orlicí od roku 1568. Panství roku 1454 koupil Jiří z Poděbrad, roku 1796 kníže Josef Kinský. Dominantou je Nový zámek v empírovém stylu podle Heinricha Kocha, budovaný v letech 1829–1833, obklopený anglickým parkem o rozloze přes 30 ha; dále Starý zámek a barokní kostel sv. Jiří (1769–1773). Reprezentativní bod: centrum / Palackého náměstí, 50.1226656, 16.2131833. Mapový výřez: historické centrum, zoom 16. Hero fotografie: Nový zámek Kostelec nad Orlicí, autor Stanislav Dusík, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.kostelecno.cz/file/1213059 ; https://www.rtic.cz/o-kostelci-nad-orlici ; https://www.zamekkostelecno.cz/ ; https://www.mojeorlickehory.cz/en/new-chateau-kostelec-nad-orlici ; https://commons.wikimedia.org/wiki/File:Kostelec_nad_Orlic%C3%AD,_Nov%C3%BD_z%C3%A1mek.jpg Park má přes 30 hektarů a je přírodní rezervací.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     },
     {
       "id": "cz-kralovice",
@@ -4641,6 +4857,49 @@
       "discovery_scope": "global"
     },
     {
+      "id": "cz-nova-paka",
+      "name": "Nová Paka",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/nova-paka",
+      "source_file": "functions/[lang]/places/czechia/nova-paka.js",
+      "coordinates": {
+        "lat": 50.4949,
+        "lon": 15.5154
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nová Paka",
+        "de": "Nová Paka",
+        "en": "Nová Paka",
+        "es": "Nová Paka",
+        "fr": "Nová Paka",
+        "it": "Nová Paka",
+        "nl": "Nová Paka"
+      },
+      "aliases": [
+        "Nova Paka",
+        "Paka Mladá"
+      ],
+      "editorial_notes": "Samostatná městská destinace na rozhraní Českého ráje a Podkrkonoší, doložená v písemných pramenech od roku 1357 jako Paka Mladá. Město je známé novorenesančním Suchardovým domem z roku 1896, uměleckým rodem Suchardů, geologicky bohatým okolím s acháty, minerály a zkamenělinami a místní tradicí spiritismu. Městské muzeum bylo založeno roku 1908; jeho expozice zahrnují Suchardův dům a Klenotnici drahých kamenů. Reprezentativní bod leží na Masarykově náměstí; mapový výřez zahrnuje historické centrum. Samostatná globální destinace bez rodičovské vazby.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "cz-nove-mesto-na-morave",
       "name": "Nové Město na Moravě",
       "country_code": "CZ",
@@ -4685,6 +4944,50 @@
       "created_from": "new_city_landing_page"
     },
     {
+      "id": "cz-nove-mesto-nad-metuji",
+      "name": "Nové Město nad Metují",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/nove-mesto-nad-metuji",
+      "source_file": "functions/[lang]/places/czechia/nove-mesto-nad-metuji.js",
+      "coordinates": {
+        "lat": 50.34455,
+        "lon": 16.15188
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nové Město nad Metují",
+        "de": "Neustadt an der Mettau",
+        "en": "Nové Město nad Metují",
+        "es": "Nové Město nad Metují",
+        "fr": "Nové Město nad Metují",
+        "it": "Nové Město nad Metují",
+        "nl": "Nové Město nad Metují"
+      },
+      "aliases": [
+        "Neustadt an der Mettau",
+        "Nove Mesto nad Metuji",
+        "New Town on the Metuje"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace ve Východních Čechách. Založena Janem Černčickým z Kácova roku 1501 na skalním ostrohu nad Metují; po požáru roku 1526 získalo centrum jednotný renesanční charakter za Pernštejnů. Husovo náměstí lemují měšťanské domy s podloubím a vlaštovčími štíty; za nimi vede Zadomí podél zbytků opevnění. Zámek upravili na počátku 20. století Dušan Jurkovič a Pavel Janák; Jurkovičův krytý dřevěný most propojuje části zámecké zahrady. Reprezentativní bod je Husovo náměstí; mapový výřez zahrnuje historické centrum a zámek.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
       "id": "cz-novy-bor",
       "name": "Nový Bor",
       "country_code": "CZ",
@@ -4724,6 +5027,49 @@
         "Novy Bor"
       ],
       "editorial_notes": "Historické město skla v podhůří Lužických hor; založeno roku 1692, městská práva získalo 26. února 1757 na žádost hraběte Kinského. Sklářské muzeum sídlí v empírové budově z roku 1804 a bylo založeno roku 1893; na náměstí Míru stojí pozdně barokní kostel Nanebevzetí Panny Marie s rokokovými varhanami. Reprezentativní bod je u Sklářského muzea na náměstí Míru. Historický německý název města je Haida.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-novy-bydzov",
+      "name": "Nový Bydžov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/novy-bydzov",
+      "source_file": "functions/[lang]/places/czechia/novy-bydzov.js",
+      "coordinates": {
+        "lat": 50.24144,
+        "lon": 15.49089
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nový Bydžov",
+        "de": "Neubidschow",
+        "en": "Nový Bydžov",
+        "es": "Nový Bydžov",
+        "fr": "Nový Bydžov",
+        "it": "Nový Bydžov",
+        "nl": "Nový Bydžov"
+      },
+      "aliases": [
+        "Novy Bydzov",
+        "Neubidschow"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace bez rodičovské vazby. Královské město doložené roku 1305 na řece Cidlině, s pravidelným středověkým půdorysem. Kostel sv. Vavřince vznikal v letech 1305–1311; roku 1569 se město vykoupilo z poddanství a stalo se královským věnným městem. Historické centrum doplňuje novogotická radnice z let 1862–1865, mariánský morový sloup dokončený roku 1716 a židovský hřbitov založený roku 1520. Reprezentativní bod: Masarykovo náměstí 50.24144, 15.49089. Hero fotografie: Ben Skála, kostel sv. Vavřince, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.vennamesta.cz/vylet/za-historii-i-umeni-v-novem-bydzove ; https://www.hradecko.cz/turisticka-stezka-novy-bydzov ; https://commons.wikimedia.org/wiki/File:Nov%C3%BD-Byd%C5%BEov-kostel-svat%C3%A9ho-Vav%C5%99ince2022.jpg",
       "created_from": "new_city_landing_page"
     },
     {
@@ -8567,6 +8913,48 @@
       "created_from": "city_landing_page_2026"
     },
     {
+      "id": "cz-zamberk",
+      "name": "Žamberk",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zamberk",
+      "source_file": "functions/[lang]/places/czechia/zamberk.js",
+      "coordinates": {
+        "lat": 50.0860106,
+        "lon": 16.4673761
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Žamberk",
+        "de": "Senftenberg in Böhmen",
+        "en": "Žamberk",
+        "es": "Žamberk",
+        "fr": "Žamberk",
+        "it": "Žamberk",
+        "nl": "Žamberk"
+      },
+      "aliases": [
+        "Senftenberg in Böhmen",
+        "Zamberk"
+      ],
+      "editorial_notes": "Historické město v údolí Divoké Orlice, vzniklé ve druhé polovině 13. století a poprvé písemně doložené roku 1332. Historické jádro je městskou památkovou zónou; hlavními motivy jsou Masarykovo náměstí, kostel sv. Václava a renesanční zámek rodu Bubnů z roku 1575. V nedalekých Helvíkovicích se narodil Prokop Diviš. Tyršova rozhledna na vrchu Rozálka byla otevřena roku 1932. Reprezentativní bod města: 50.0860106, 16.4673761; mapový výřez míří na Masarykovo náměstí. Hero fotografie zachycuje Tyršovu rozhlednu.",
+      "created_from": "new_city_landing_page"
+    },
+    {
       "id": "cz-zatec",
       "name": "Žatec",
       "country_code": "CZ",
@@ -10940,353 +11328,7 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-harrachov",
-      "name": "Harrachov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/harrachov",
-      "source_file": "functions/[lang]/places/czechia/harrachov.js",
-      "coordinates": {
-        "lat": 50.7751731,
-        "lon": 15.4254981
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Harrachov",
-        "de": "Harrachsdorf",
-        "en": "Harrachov",
-        "es": "Harrachov",
-        "fr": "Harrachov",
-        "it": "Harrachov",
-        "nl": "Harrachov"
-      },
-      "aliases": [
-        "Harrachsdorf",
-        "Dörfl",
-        "Harrachów"
-      ],
-      "editorial_notes": "Samostatná globální městská destinace v Krkonoších, bez rodičovské vazby. Osada Dörfl je doložena od 17. století a později přijala jméno Harrachov podle šlechtického rodu Harrachů. Sklářská výroba se v okolí rozvíjela od 14. století; dnešní sklárnu založil Antonín Harrach roku 1712. Hrabě Jan Harrach přivezl lyže pro lesní dělníky; první mezinárodní lyžařské závody se v Harrachově konaly roku 1923. Město je známé skokanskými můstky včetně Mamutího můstku postaveného roku 1980. Reprezentativní mapový bod: centrum Harrachova 50.7751731, 15.4254981. Hero fotografie: Ondřej Žváček, pohled na Harrachov z Čertovy hory, Wikimedia Commons, CC BY 4.0. Zdroje: https://www.harrachovcard.cz/en/harrachov/history ; https://commons.wikimedia.org/wiki/File:Harrachov_z_%C4%8Certovy_hory.jpg ; https://commons.wikimedia.org/wiki/Category:Views_of_Harrachov",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "cz-nova-paka",
-      "name": "Nová Paka",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/nova-paka",
-      "source_file": "functions/[lang]/places/czechia/nova-paka.js",
-      "coordinates": {
-        "lat": 50.4949,
-        "lon": 15.5154
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Nová Paka",
-        "de": "Nová Paka",
-        "en": "Nová Paka",
-        "es": "Nová Paka",
-        "fr": "Nová Paka",
-        "it": "Nová Paka",
-        "nl": "Nová Paka"
-      },
-      "aliases": [
-        "Nova Paka",
-        "Paka Mladá"
-      ],
-      "editorial_notes": "Samostatná městská destinace na rozhraní Českého ráje a Podkrkonoší, doložená v písemných pramenech od roku 1357 jako Paka Mladá. Město je známé novorenesančním Suchardovým domem z roku 1896, uměleckým rodem Suchardů, geologicky bohatým okolím s acháty, minerály a zkamenělinami a místní tradicí spiritismu. Městské muzeum bylo založeno roku 1908; jeho expozice zahrnují Suchardův dům a Klenotnici drahých kamenů. Reprezentativní bod leží na Masarykově náměstí; mapový výřez zahrnuje historické centrum. Samostatná globální destinace bez rodičovské vazby.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "cz-horice",
-      "name": "Hořice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/horice",
-      "source_file": "functions/[lang]/places/czechia/horice.js",
-      "coordinates": {
-        "lat": 50.368653,
-        "lon": 15.632606
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hořice",
-        "de": "Hořice",
-        "en": "Hořice",
-        "es": "Hořice",
-        "fr": "Hořice",
-        "it": "Hořice",
-        "nl": "Hořice"
-      },
-      "aliases": [
-        "Horice",
-        "Hořice v Podkrkonoší",
-        "Horitz"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Podkrkonoší. Osídlení pod vrchem Gothard navazuje na středověké počátky; Hořice jsou doloženy jako městečko roku 1365. Místní pískovec a kamenolomy ovlivnily rozvoj města zejména po požáru roku 1846. Sochařsko-kamenická škola byla založena roku 1884 a vychovala řadu významných českých sochařů; Galerie plastik a mezinárodní sochařská sympozia (od roku 1966) utvářejí sochařský park na Gothardu. Masarykova věž samostatnosti má základní kámen položený T. G. Masarykem roku 1926. Další místní specialitou jsou ručně stáčené Hořické trubičky. Reprezentativní bod označuje náměstí Jiřího z Poděbrad; mapový výřez zahrnuje historické centrum a přístup k vrchu Gothard. Samostatná globální destinace bez rodičovské vazby. Hero fotografie: Petr1888, Wikimedia Commons, CC BY-SA 4.0.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "cz-novy-bydzov",
-      "name": "Nový Bydžov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/novy-bydzov",
-      "source_file": "functions/[lang]/places/czechia/novy-bydzov.js",
-      "coordinates": {
-        "lat": 50.24144,
-        "lon": 15.49089
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Nový Bydžov",
-        "de": "Neubidschow",
-        "en": "Nový Bydžov",
-        "es": "Nový Bydžov",
-        "fr": "Nový Bydžov",
-        "it": "Nový Bydžov",
-        "nl": "Nový Bydžov"
-      },
-      "aliases": [
-        "Novy Bydzov",
-        "Neubidschow"
-      ],
-      "editorial_notes": "Samostatná globální městská destinace bez rodičovské vazby. Královské město doložené roku 1305 na řece Cidlině, s pravidelným středověkým půdorysem. Kostel sv. Vavřince vznikal v letech 1305–1311; roku 1569 se město vykoupilo z poddanství a stalo se královským věnným městem. Historické centrum doplňuje novogotická radnice z let 1862–1865, mariánský morový sloup dokončený roku 1716 a židovský hřbitov založený roku 1520. Reprezentativní bod: Masarykovo náměstí 50.24144, 15.49089. Hero fotografie: Ben Skála, kostel sv. Vavřince, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.vennamesta.cz/vylet/za-historii-i-umeni-v-novem-bydzove ; https://www.hradecko.cz/turisticka-stezka-novy-bydzov ; https://commons.wikimedia.org/wiki/File:Nov%C3%BD-Byd%C5%BEov-kostel-svat%C3%A9ho-Vav%C5%99ince2022.jpg",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-broumov",
-      "name": "Broumov",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/broumov",
-      "source_file": "functions/[lang]/places/czechia/broumov.js",
-      "coordinates": {
-        "lat": 50.58566,
-        "lon": 16.33181
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Broumov",
-        "de": "Braunau in Böhmen",
-        "en": "Broumov",
-        "es": "Broumov",
-        "fr": "Broumov",
-        "it": "Broumov",
-        "nl": "Broumov"
-      },
-      "aliases": [
-        "Braunau in Böhmen",
-        "Broumov"
-      ],
-      "editorial_notes": "Samostatná globální městská destinace na skalním ostrohu nad Stěnavou. Historické centrum s pravidelným středověkým půdorysem a Mírovým náměstím; benediktinské počátky spojené s darem Přemysla Otakara I. z roku 1213; barokní klášter přestavěný podle projektu Kryštofa a Kiliána Ignáce Dientzenhoferů; kostel sv. Vojtěcha s kopií Turínského plátna z roku 1651 znovuobjevenou roku 1999; dřevěný hřbitovní kostel Panny Marie; blízké Broumovské stěny. Reprezentativní bod je Mírové náměstí. Samostatná globální destinace bez rodičovské vazby.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "cz-nove-mesto-nad-metuji",
-      "name": "Nové Město nad Metují",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/nove-mesto-nad-metuji",
-      "source_file": "functions/[lang]/places/czechia/nove-mesto-nad-metuji.js",
-      "coordinates": {
-        "lat": 50.34455,
-        "lon": 16.15188
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Nové Město nad Metují",
-        "de": "Neustadt an der Mettau",
-        "en": "Nové Město nad Metují",
-        "es": "Nové Město nad Metují",
-        "fr": "Nové Město nad Metují",
-        "it": "Nové Město nad Metují",
-        "nl": "Nové Město nad Metují"
-      },
-      "aliases": [
-        "Neustadt an der Mettau",
-        "Nove Mesto nad Metuji",
-        "New Town on the Metuje"
-      ],
-      "editorial_notes": "Samostatná globální městská destinace ve Východních Čechách. Založena Janem Černčickým z Kácova roku 1501 na skalním ostrohu nad Metují; po požáru roku 1526 získalo centrum jednotný renesanční charakter za Pernštejnů. Husovo náměstí lemují měšťanské domy s podloubím a vlaštovčími štíty; za nimi vede Zadomí podél zbytků opevnění. Zámek upravili na počátku 20. století Dušan Jurkovič a Pavel Janák; Jurkovičův krytý dřevěný most propojuje části zámecké zahrady. Reprezentativní bod je Husovo náměstí; mapový výřez zahrnuje historické centrum a zámek.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "cz-dobruska",
-      "name": "Dobruška",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/dobruska",
-      "source_file": "functions/[lang]/places/czechia/dobruska.js",
-      "coordinates": {
-        "lat": 50.29216,
-        "lon": 16.16056
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dobruška",
-        "de": "Dobruška",
-        "en": "Dobruška",
-        "es": "Dobruška",
-        "fr": "Dobruška",
-        "it": "Dobruška",
-        "nl": "Dobruška"
-      },
-      "aliases": [
-        "Dobruska",
-        "Gutenfeld"
-      ],
-      "editorial_notes": "Samostatná globální městská destinace ve Východních Čechách, bez rodičovské vazby. Středověké město na křižovatce obchodních cest, nejstarší písemná zpráva z roku 1320; po požáru roku 1565 získalo renesanční podobu s radnicí uprostřed náměstí F. L. Věka. Věž radnice je vysoká přibližně 45 metrů. Dobruška je spojena s národním obrozením a Františkem Vladislavem Hekem, předobrazem Jiráskova F. L. Věka; mládí zde prožil také František Kupka. Muzeum uchovává expozici dějin města, synagogu a mikve. Reprezentativní bod: náměstí F. L. Věka, 50.29216, 16.16056. Hero fotografie: Aleš Moravec a Pavla Žďárková / Vlastivědné muzeum Dobruška, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mestodobruska.cz/mesto/historie-a-soucasnost/ ; https://www.kulturadobruska.cz/informacni-centrum/turisticke-cile/vyznamna-mista-dobrusky/ ; https://commons.wikimedia.org/wiki/File:N%C3%A1m%C4%9Bst%C3%AD_F._L._V%C4%9Bka_s_renesan%C4%8Dn%C3%AD_radnic%C3%AD_v_Dobru%C5%A1ce.jpg",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "cz-kostelec-nad-orlici",
-      "name": "Kostelec nad Orlicí",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/kostelec-nad-orlici",
-      "source_file": "functions/[lang]/places/czechia/kostelec-nad-orlici.js",
-      "coordinates": {
-        "lat": 50.1226656,
-        "lon": 16.2131833
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kostelec nad Orlicí",
-        "de": "Kostelec nad Orlicí",
-        "en": "Kostelec nad Orlicí",
-        "es": "Kostelec nad Orlicí",
-        "fr": "Kostelec nad Orlicí",
-        "it": "Kostelec nad Orlicí",
-        "nl": "Kostelec nad Orlicí"
-      },
-      "aliases": [
-        "Adlerkosteletz"
-      ],
-      "editorial_notes": "Samostatná globální městská destinace ve Východních Čechách, bez rodičovské vazby. Město nad údolím Divoké Orlice; nejstarší písemná zmínka se váže k události z roku 1316, jako městečko je doloženo roku 1341 a přívlastek nad Orlicí od roku 1568. Panství roku 1454 koupil Jiří z Poděbrad, roku 1796 kníže Josef Kinský. Dominantou je Nový zámek v empírovém stylu podle Heinricha Kocha, budovaný v letech 1829–1833, obklopený anglickým parkem o rozloze přes 30 ha; dále Starý zámek a barokní kostel sv. Jiří (1769–1773). Reprezentativní bod: centrum / Palackého náměstí, 50.1226656, 16.2131833. Mapový výřez: historické centrum, zoom 16. Hero fotografie: Nový zámek Kostelec nad Orlicí, autor Stanislav Dusík, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.kostelecno.cz/file/1213059 ; https://www.rtic.cz/o-kostelci-nad-orlici ; https://www.zamekkostelecno.cz/ ; https://www.mojeorlickehory.cz/en/new-chateau-kostelec-nad-orlici ; https://commons.wikimedia.org/wiki/File:Kostelec_nad_Orlic%C3%AD,_Nov%C3%BD_z%C3%A1mek.jpg Park má přes 30 hektarů a je přírodní rezervací.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
     }
   ],
-  "version": 296
+  "version": 297
 }
