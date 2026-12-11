@@ -267,4 +267,25 @@ První společně potvrzené destinace v pořadí výroby:
 250. Musikverein
 251. Vídeňská radnice (Rathaus)
 252. Dolní Rakousko – regionální rozcestník
+253. Amstetten
+254. Baden
+255. Bruck an der Leitha
+256. Gänserndorf
+257. Gmünd
+258. Hollabrunn
+259. Horn
+260. Korneuburg
+261. Krems an der Donau
+262. Lilienfeld
+263. Melk
+264. Mistelbach
+265. Mödling
+266. Neunkirchen
+267. St. Pölten
+268. Scheibbs
+269. Tulln an der Donau
+270. Waidhofen an der Thaya
+271. Wiener Neustadt
+272. Zwettl
+273. Waidhofen an der Ybbs
 <!-- SEQUENCE_END -->
