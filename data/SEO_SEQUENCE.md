@@ -15,7 +15,7 @@ Pořadník výroby SEO landing pages pro Europe Explorer.
 První společně potvrzené destinace v pořadí výroby:
 
 <!-- SEQUENCE_START -->
-1. Lanškroun
+1. Lanškroun — HOTOVO (CI PASS; deployment not independently verified)
 2. Moravská Třebová
 3. Polička
 4. Vysoké Mýto
