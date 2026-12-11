@@ -238,4 +238,8 @@ První společně potvrzené destinace v pořadí výroby:
 221. Sobrance
 222. Spišská Nová Ves
 223. Trebišov
+224. Moldava nad Bodvou
+225. Dobšiná
+226. Veľké Kapušany
+227. Čierna nad Tisou
 <!-- SEQUENCE_END -->
