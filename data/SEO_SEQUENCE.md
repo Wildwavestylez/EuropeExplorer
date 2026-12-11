@@ -161,4 +161,16 @@ První společně potvrzené destinace v pořadí výroby:
 144. Šahy
 145. Nitriansky hrad
 146. Hrad Gýmeš
+147. Banská Štiavnica
+148. Brezno
+149. Detva
+150. Krupina
+151. Lučenec
+152. Poltár
+153. Revúca
+154. Rimavská Sobota
+155. Veľký Krtíš
+156. Zvolen
+157. Žarnovica
+158. Žiar nad Hronom
 <!-- SEQUENCE_END -->
