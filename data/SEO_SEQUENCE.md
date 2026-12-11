@@ -70,4 +70,9 @@ První společně potvrzené destinace v pořadí výroby:
 53. Radhošť
 54. Lysá hora
 55. Štramberk
+56. Hrad Bouzov
+57. Hrad Helfštýn
+58. Kroměříž – zahrady UNESCO
+59. Velehrad
+60. Baťův kanál
 <!-- SEQUENCE_END -->
