@@ -29,6 +29,9 @@ test('Dolní Morava renders a complete localized destination page in all seven l
     assert.ok(html.includes('CC BY-SA 4.0'), locale + ': image license')
     assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'), locale + ': license URL')
     assert.ok(html.includes('class="fact"'), locale + ': local fact')
+    const story = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\\s\\S]*?<\\/h2><p>([\\s\\S]*?)<\\/p>/)
+    assert.ok(story, locale + ': editorial story')
+    assert.ok(story[1].length >= 700 && story[1].length <= 800, locale + ': story length is ' + story[1].length)
   }
 })
 
