@@ -256,4 +256,14 @@ První společně potvrzené destinace v pořadí výroby:
 239. Slovenský Tokaj
 240. Herliansky gejzír
 241. Morské oko
+242. Vídeňská státní opera
+243. Uměleckohistorické muzeum (Kunsthistorisches Museum)
+244. Albertina
+245. Vídeňský Prater a obří ruské kolo
+246. Španělská dvorní jezdecká škola
+247. MuseumsQuartier
+248. Karlskirche (Kostel sv. Karla Boromejského)
+249. Hundertwasserhaus
+250. Musikverein
+251. Vídeňská radnice (Rathaus)
 <!-- SEQUENCE_END -->
