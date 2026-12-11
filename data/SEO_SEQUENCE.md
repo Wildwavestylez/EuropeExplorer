@@ -92,4 +92,8 @@ První společně potvrzené destinace v pořadí výroby:
 75. Slavín – podstránka Bratislavy
 76. Hrad Devín – podstránka Bratislavy
 77. UFO – vyhlídková věž a restaurace, podstránka Bratislavy
+78. Modra
+79. Svätý Jur
+80. Stupava
+81. Hrad Červený Kameň
 <!-- SEQUENCE_END -->
