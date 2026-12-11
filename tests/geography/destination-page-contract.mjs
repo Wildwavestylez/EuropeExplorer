@@ -7,6 +7,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/prachovske-skaly.js', slug: '/places/czechia/prachovske-skaly', name: 'Prachovské skály', lat: '50.4673142', lon: '15.2932228', mapLat: '50.4673142', mapLon: '15.2932228', entityType: 'Landform' },
+  { file: 'czechia/teplicke-skaly.js', slug: '/places/czechia/teplicke-skaly', name: 'Teplické skály', lat: '50.59643', lon: '16.12448', mapLat: '50.59643', mapLon: '16.12448', entityType: 'Landform' },
   { file: 'czechia/adrspasske-skaly.js', slug: '/places/czechia/adrspasske-skaly', name: 'Adršpašské skály', lat: '50.615375', lon: '16.122862', mapLat: '50.615375', mapLon: '16.122862', entityType: 'Landform' },
   { file: 'czechia/moravska-trebova.js', slug: '/places/czechia/moravska-trebova', name: 'Moravská Třebová', lat: '49.7573931', lon: '16.6640139', mapLat: '49.7573931', mapLon: '16.6640139', entityType: 'City' },
   { file: 'czechia/policka.js', slug: '/places/czechia/policka', name: 'Polička', lat: '49.7142', lon: '16.2653', mapLat: '49.7142', mapLon: '16.2653', entityType: 'City' },
