@@ -8,9 +8,9 @@ const REGION_ID = 'cz-east-bohemia'
 const CENTER = { lat: '50.0394989', lon: '15.5613497', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Ob%C4%8Dansk%C3%A1_z%C3%A1lo%C5%BEna_na_Masarykov%C4%9B_n%C3%A1m%C4%9Bst%C3%AD_v_P%C5%99elou%C4%8Di.jpg/960px-Ob%C4%8Dansk%C3%A1_z%C3%A1lo%C5%BEna_na_Masarykov%C4%9B_n%C3%A1m%C4%9Bst%C3%AD_v_P%C5%99elou%C4%8Di.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Ob%C4%8Dansk%C3%A1_z%C3%A1lo%C5%BEna_na_Masarykov%C4%9B_n%C3%A1m%C4%9Bst%C3%AD_v_P%C5%99elou%C4%8Di.jpg',
-  author: 'Jáchym Opavský',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ob%C4%8Dansk%C3%A1_Z%C3%A1lo%C5%BEna_P%C5%99elou%C4%8D.jpg?width=1280',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Ob%C4%8Dansk%C3%A1_Z%C3%A1lo%C5%BEna_P%C5%99elou%C4%8D.jpg',
+  author: 'MooxyCZ',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
