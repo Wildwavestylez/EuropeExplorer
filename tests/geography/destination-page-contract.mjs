@@ -6,6 +6,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  * contract. Legacy pages remain publishable while they are migrated.
  */
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'czechia/adrspasske-skaly.js', slug: '/places/czechia/adrspasske-skaly', name: 'Adršpašské skály', lat: '50.615375', lon: '16.122862', mapLat: '50.615375', mapLon: '16.122862', entityType: 'Landform' },
   { file: 'czechia/moravska-trebova.js', slug: '/places/czechia/moravska-trebova', name: 'Moravská Třebová', lat: '49.7573931', lon: '16.6640139', mapLat: '49.7573931', mapLon: '16.6640139', entityType: 'City' },
   { file: 'czechia/policka.js', slug: '/places/czechia/policka', name: 'Polička', lat: '49.7142', lon: '16.2653', mapLat: '49.7142', mapLon: '16.2653', entityType: 'City' },
   { file: 'czechia/vysoke-myto.js', slug: '/places/czechia/vysoke-myto', name: 'Vysoké Mýto', lat: '49.953525', lon: '16.160725', mapLat: '49.953525', mapLon: '16.160725', entityType: 'City' },
