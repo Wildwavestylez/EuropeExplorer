@@ -1,5 +1,5 @@
 {
-  "registry_version": 300,
+  "registry_version": 301,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-11",
   "supported_languages": [
@@ -11416,6 +11416,48 @@
       ],
       "editorial_notes": "Město v Pardubickém kraji založené ve druhé polovině 13. století za vlády Přemysla Otakara II.; první písemná zmínka pochází z roku 1285. Pravidelné středověké jádro tvoří čtvercové náměstí Jana Marka Marků s renesanční radnicí z let 1581–1582, postavenou za Vratislava z Pernštejna. Roku 1371 založil Petr Jelito augustiniánský klášter; jeho pozdější stavební vývoj souvisí s dnešním zámkem a městským muzeem. Město se rozvíjelo díky obchodu, řemeslům a textilní výrobě, železniční spojení získalo roku 1885. Lanškroun je rodištěm učence Jana Marka Marciho (1595–1667), který se zabýval matematikou, fyzikou, astronomií a lékařstvím. Reprezentativní bod i mapový výřez míří na historické náměstí Jana Marka Marků; mapa je popsána jako částečně doplňovaná.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-moravska-trebova",
+      "name": "Moravská Třebová",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/moravska-trebova",
+      "source_file": "functions/[lang]/places/czechia/moravska-trebova.js",
+      "coordinates": {
+        "lat": 49.7573931,
+        "lon": 16.6640139
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moravská Třebová",
+        "de": "Mährisch Trübau",
+        "en": "Moravská Třebová",
+        "es": "Moravská Třebová",
+        "fr": "Moravská Třebová",
+        "it": "Moravská Třebová",
+        "nl": "Moravská Třebová"
+      },
+      "aliases": [
+        "Mährisch Trübau",
+        "Moravska Trebova",
+        "Moravská Třebová, Czechia"
+      ],
+      "editorial_notes": "Město na česko-moravském pomezí založené ve druhé polovině 13. století Borešem z Rýzmburka; první písemná zmínka 1270. Pravidelný kolonizační půdorys a historické jádro městské památkové rezervace. Původní hrad přestavován na renesanční zámek od konce 15. století za pánů z Boskovic; vstupní portál datovaný 1492 patří k nejstarším renesančním památkám severně od Alp. Za Ladislava Velena ze Žerotína získal zámek v první třetině 17. století manýristické arkády; město se stalo centrem vzdělanosti přezdívaným Moravské Athény. Další dominanty historického jádra: pozdně gotická a renesančně přestavěná radnice, morový sloup z let 1717–1718, kostel Nanebevzetí Panny Marie, latinská škola dokončená 1566 a barokní Kalvárie na Křížovém vrchu. Reprezentativní bod je náměstí T. G. Masaryka / turistické informační centrum; mapový výřez míří na historické centrum."
     }
   ],
   "version": 297
