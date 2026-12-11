@@ -41,6 +41,7 @@ const loaders = {
   "cz-dacice": () => import("../../data/geography/relations/cz-dacice.json", { assert: { type: "json" } }),
   "cz-decin": () => import("../../data/geography/relations/cz-decin.json", { assert: { type: "json" } }),
   "cz-dobris": () => import("../../data/geography/relations/cz-dobris.json", { assert: { type: "json" } }),
+  "cz-dobruska": () => import("../../data/geography/relations/cz-dobruska.json", { assert: { type: "json" } }),
   "cz-domazlice": () => import("../../data/geography/relations/cz-domazlice.json", { assert: { type: "json" } }),
   "cz-duchcov": () => import("../../data/geography/relations/cz-duchcov.json", { assert: { type: "json" } }),
   "cz-dvur-kralove-nad-labem": () => import("../../data/geography/relations/cz-dvur-kralove-nad-labem.json", { assert: { type: "json" } }),

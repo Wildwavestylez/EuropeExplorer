@@ -39,6 +39,37 @@
       "publication_status": "published"
     },
     {
+      "id": "cz-dobruska",
+      "name": "Dobruška",
+      "route": "/places/czechia/dobruska",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.29216,
+        "lon": 16.16056
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dobruška",
+        "de": "Dobruška",
+        "en": "Dobruška",
+        "es": "Dobruška",
+        "fr": "Dobruška",
+        "it": "Dobruška",
+        "nl": "Dobruška"
+      },
+      "record_status": "active",
+      "publication_status": "published"
+    },
+    {
       "id": "cz-nachod",
       "name": "Náchod",
       "route": "/places/czechia/nachod",
