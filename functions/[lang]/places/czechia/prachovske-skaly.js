@@ -3,7 +3,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/prachovske-skaly'
-// Global natural destination: sandstone rock city in the Broumovsko landscape.
+// Global natural destination: sandstone rock city in the Bohemian Paradise.
 // Seven localized variants are checked against the shared editorial contract.
 // Each localized editorial story is kept within the 700–800 character target.
 const DESTINATION_ID = 'cz-prachovske-skaly'
@@ -180,7 +180,7 @@ export async function onRequestGet({ params }) {
       '@context': 'https://schema.org',
       '@type': 'Landform',
       name: 'Prachovské skály',
-      alternateName: ['Prachovské skály', 'Prachov Rocks', 'Prachauer Felsen'],
+      alternateName: ['Prachov Rocks', 'Prachauer Felsen', 'Prachovské skalní město'],
       description: t.description,
       url: canonical,
       geo: { '@type': 'GeoCoordinates', latitude: 50.4673142, longitude: 15.2932228 },
