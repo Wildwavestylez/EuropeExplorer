@@ -210,4 +210,26 @@ První společně potvrzené destinace v pořadí výroby:
 193. Lipany
 194. Podolínec
 195. Spišská Stará Ves
+196. Štrbské pleso
+197. Lomnický štít
+198. Hrebienok
+199. Belianská jeskyně
+200. Popradské pleso a Symbolický cintorín
+201. Spišský hrad a Spišská Kapitula
+202. Ľubovniansky hrad a skanzen
+203. Šarišský hrad
+204. Hrad Zborov
+205. Kapušiansky hrad
+206. Kežmarský hrad
+207. Hrad Jasenov
+208. Dřevěný chrám v Bodružalu
+209. Dřevěný chrám v Ladomirové
+210. Dřevěný kostel v Hervartově
+211. Dřevěný chrám v Topoli
+212. Pieniny a Prielom Dunajca
+213. Poloniny a Karpatské bukové pralesy
+214. Jeskyně Zlá diera
+215. Opálové bane Dubník
+216. Červený kláštor
+217. Duklianske bojiště a památník
 <!-- SEQUENCE_END -->
