@@ -8,6 +8,7 @@ const loaders = {
   "at-schoenbrunn": () => import("../../data/geography/relations/at-schoenbrunn.json", { assert: { type: "json" } }),
   "at-stephansdom": () => import("../../data/geography/relations/at-stephansdom.json", { assert: { type: "json" } }),
   "at-vienna": () => import("../../data/geography/relations/at-vienna.json", { assert: { type: "json" } }),
+  "cz-adrspasske-skaly": () => import("../../data/geography/relations/cz-adrspasske-skaly.json", { assert: { type: "json" } }),
   "cz-as": () => import("../../data/geography/relations/cz-as.json", { assert: { type: "json" } }),
   "cz-bechyne": () => import("../../data/geography/relations/cz-bechyne.json", { assert: { type: "json" } }),
   "cz-benesov": () => import("../../data/geography/relations/cz-benesov.json", { assert: { type: "json" } }),
