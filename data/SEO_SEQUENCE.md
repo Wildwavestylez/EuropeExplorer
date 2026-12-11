@@ -266,4 +266,5 @@ První společně potvrzené destinace v pořadí výroby:
 249. Hundertwasserhaus
 250. Musikverein
 251. Vídeňská radnice (Rathaus)
+252. Dolní Rakousko – regionální rozcestník
 <!-- SEQUENCE_END -->
