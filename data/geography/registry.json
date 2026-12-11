@@ -1,5 +1,5 @@
 {
-  "registry_version": 290,
+  "registry_version": 291,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-11",
   "supported_languages": [
@@ -11157,6 +11157,50 @@
       ],
       "editorial_notes": "Samostatná globální městská destinace na skalním ostrohu nad Stěnavou. Historické centrum s pravidelným středověkým půdorysem a Mírovým náměstím; benediktinské počátky spojené s darem Přemysla Otakara I. z roku 1213; barokní klášter přestavěný podle projektu Kryštofa a Kiliána Ignáce Dientzenhoferů; kostel sv. Vojtěcha s kopií Turínského plátna z roku 1651 znovuobjevenou roku 1999; dřevěný hřbitovní kostel Panny Marie; blízké Broumovské stěny. Reprezentativní bod je Mírové náměstí. Samostatná globální destinace bez rodičovské vazby.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "cz-nove-mesto-nad-metuji",
+      "name": "Nové Město nad Metují",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/nove-mesto-nad-metuji",
+      "source_file": "functions/[lang]/places/czechia/nove-mesto-nad-metuji.js",
+      "coordinates": {
+        "lat": 50.34455,
+        "lon": 16.15188
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nové Město nad Metují",
+        "de": "Neustadt an der Mettau",
+        "en": "Nové Město nad Metují",
+        "es": "Nové Město nad Metují",
+        "fr": "Nové Město nad Metují",
+        "it": "Nové Město nad Metují",
+        "nl": "Nové Město nad Metují"
+      },
+      "aliases": [
+        "Neustadt an der Mettau",
+        "Nove Mesto nad Metuji",
+        "New Town on the Metuje"
+      ],
+      "editorial_notes": "Standalone city destination focused on the Renaissance Hus Square, château and rocky setting above the Metuje.",
+      "created_from": "user_requested_city_landing_page",
+      "discovery_scope": "global"
     }
   ],
   "version": 257
