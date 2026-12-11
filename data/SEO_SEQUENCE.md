@@ -22,7 +22,7 @@ První společně potvrzené destinace v pořadí výroby:
 5. Hlinsko — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
 6. Holice — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
 7. Přelouč — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
-8. Dolní Morava
+8. Dolní Morava — HOTOVO (CI PASS; deployment not independently verified)
 9. Kladruby nad Labem
 10. Adršpašské skály
 11. Prachovské skály
