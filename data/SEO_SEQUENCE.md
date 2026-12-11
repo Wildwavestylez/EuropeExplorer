@@ -147,5 +147,5 @@ První společně potvrzené destinace v pořadí výroby:
 130. Jánošíkovy diery
 131. Hrad Strečno
 132. Hrad Lietava
-133. Budatínský hrad – podstránka Žiliny
+133. Budatínský hrad – samostatná turistická destinace
 <!-- SEQUENCE_END -->
