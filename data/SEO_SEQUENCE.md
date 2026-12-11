@@ -110,4 +110,8 @@ První společně potvrzené destinace v pořadí výroby:
 93. Bánovce nad Bebravou
 94. Partizánske
 95. Púchov
+96. Trenčianske Teplice
+97. Dubnica nad Váhom
+98. Hrad Beckov
+99. Hrad Čachtice
 <!-- SEQUENCE_END -->
