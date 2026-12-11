@@ -1,5 +1,5 @@
 {
-  "registry_version": 291,
+  "registry_version": 292,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-11",
   "supported_languages": [
@@ -11165,8 +11165,8 @@
       "type": "city",
       "significance_tier": "tier_3",
       "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
+      "publication_status": "published",
+      "deployment_verified": true,
       "indexing_status": "unknown",
       "route": "/places/czechia/nove-mesto-nad-metuji",
       "source_file": "functions/[lang]/places/czechia/nove-mesto-nad-metuji.js",
@@ -11198,8 +11198,8 @@
         "Nove Mesto nad Metuji",
         "New Town on the Metuje"
       ],
-      "editorial_notes": "Standalone city destination focused on the Renaissance Hus Square, château and rocky setting above the Metuje.",
-      "created_from": "user_requested_city_landing_page",
+      "editorial_notes": "Samostatná globální městská destinace ve Východních Čechách. Založena Janem Černčickým z Kácova roku 1501 na skalním ostrohu nad Metují; po požáru roku 1526 získalo centrum jednotný renesanční charakter za Pernštejnů. Husovo náměstí lemují měšťanské domy s podloubím a vlaštovčími štíty; za nimi vede Zadomí podél zbytků opevnění. Zámek upravili na počátku 20. století Dušan Jurkovič a Pavel Janák; Jurkovičův krytý dřevěný most propojuje části zámecké zahrady. Reprezentativní bod je Husovo náměstí; mapový výřez zahrnuje historické centrum a zámek.",
+      "created_from": "city_landing_page",
       "discovery_scope": "global"
     }
   ],
