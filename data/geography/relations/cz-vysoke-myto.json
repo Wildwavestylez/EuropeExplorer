@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-vysoke-myto",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-kostelec-nad-orlici",
+        "name": "Kostelec nad Orlicí",
+        "route": "/places/czechia/kostelec-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-zamberk",
+        "name": "Žamberk",
+        "route": "/places/czechia/zamberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-policka",
+        "name": "Polička",
+        "route": "/places/czechia/policka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-litomysl",
+        "name": "Leitomischl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Wildenschwert",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-kostelec-nad-orlici",
+        "name": "Kostelec nad Orlicí",
+        "route": "/places/czechia/kostelec-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Böhmisch Trübau",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Reichenau an der Knieschna",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-zamberk",
+        "name": "Senftenberg in Böhmen",
+        "route": "/places/czechia/zamberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-policka",
+        "name": "Polička",
+        "route": "/places/czechia/policka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-kostelec-nad-orlici",
+        "name": "Kostelec nad Orlicí",
+        "route": "/places/czechia/kostelec-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-zamberk",
+        "name": "Žamberk",
+        "route": "/places/czechia/zamberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-policka",
+        "name": "Polička",
+        "route": "/places/czechia/policka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-kostelec-nad-orlici",
+        "name": "Kostelec nad Orlicí",
+        "route": "/places/czechia/kostelec-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-zamberk",
+        "name": "Žamberk",
+        "route": "/places/czechia/zamberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-policka",
+        "name": "Polička",
+        "route": "/places/czechia/policka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-kostelec-nad-orlici",
+        "name": "Kostelec nad Orlicí",
+        "route": "/places/czechia/kostelec-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-zamberk",
+        "name": "Žamberk",
+        "route": "/places/czechia/zamberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-policka",
+        "name": "Polička",
+        "route": "/places/czechia/policka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-kostelec-nad-orlici",
+        "name": "Kostelec nad Orlicí",
+        "route": "/places/czechia/kostelec-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-zamberk",
+        "name": "Žamberk",
+        "route": "/places/czechia/zamberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-policka",
+        "name": "Polička",
+        "route": "/places/czechia/policka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-litomysl",
+        "name": "Litomyšl",
+        "route": "/places/czechia/litomysl",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-usti-nad-orlici",
+        "name": "Ústí nad Orlicí",
+        "route": "/places/czechia/usti-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-kostelec-nad-orlici",
+        "name": "Kostelec nad Orlicí",
+        "route": "/places/czechia/kostelec-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-ceska-trebova",
+        "name": "Česká Třebová",
+        "route": "/places/czechia/ceska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-rychnov-nad-kneznou",
+        "name": "Rychnov nad Kněžnou",
+        "route": "/places/czechia/rychnov-nad-kneznou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-chrudim",
+        "name": "Chrudim",
+        "route": "/places/czechia/chrudim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-zamberk",
+        "name": "Žamberk",
+        "route": "/places/czechia/zamberk",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-policka",
+        "name": "Polička",
+        "route": "/places/czechia/policka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ]
+  }
+}

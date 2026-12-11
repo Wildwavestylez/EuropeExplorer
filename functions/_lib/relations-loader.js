@@ -200,6 +200,7 @@ const loaders = {
   "cz-vrchlabi": () => import("../../data/geography/relations/cz-vrchlabi.json", { assert: { type: "json" } }),
   "cz-vsetin": () => import("../../data/geography/relations/cz-vsetin.json", { assert: { type: "json" } }),
   "cz-vyskov": () => import("../../data/geography/relations/cz-vyskov.json", { assert: { type: "json" } }),
+  "cz-vysoke-myto": () => import("../../data/geography/relations/cz-vysoke-myto.json", { assert: { type: "json" } }),
   "cz-zabreh": () => import("../../data/geography/relations/cz-zabreh.json", { assert: { type: "json" } }),
   "cz-zamberk": () => import("../../data/geography/relations/cz-zamberk.json", { assert: { type: "json" } }),
   "cz-zatec": () => import("../../data/geography/relations/cz-zatec.json", { assert: { type: "json" } }),
