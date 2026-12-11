@@ -82,6 +82,7 @@ const loaders = {
   "cz-karvina": () => import("../../data/geography/relations/cz-karvina.json", { assert: { type: "json" } }),
   "cz-kasperske-hory": () => import("../../data/geography/relations/cz-kasperske-hory.json", { assert: { type: "json" } }),
   "cz-kladno": () => import("../../data/geography/relations/cz-kladno.json", { assert: { type: "json" } }),
+  "cz-kladruby-nad-labem": () => import("../../data/geography/relations/cz-kladruby-nad-labem.json", { assert: { type: "json" } }),
   "cz-klasterec-nad-ohri": () => import("../../data/geography/relations/cz-klasterec-nad-ohri.json", { assert: { type: "json" } }),
   "cz-klatovy": () => import("../../data/geography/relations/cz-klatovy.json", { assert: { type: "json" } }),
   "cz-kolin": () => import("../../data/geography/relations/cz-kolin.json", { assert: { type: "json" } }),
