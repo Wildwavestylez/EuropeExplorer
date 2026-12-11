@@ -1,5 +1,5 @@
 {
-  "registry_version": 305,
+  "registry_version": 306,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-11",
   "supported_languages": [
@@ -11630,6 +11630,49 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-prelouc",
+      "name": "Přelouč",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prelouc",
+      "source_file": "functions/[lang]/places/czechia/prelouc.js",
+      "coordinates": {
+        "lat": 50.0394989,
+        "lon": 15.5613497
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Přelouč",
+        "de": "Přelouč",
+        "en": "Přelouč",
+        "es": "Přelouč",
+        "fr": "Přelouč",
+        "it": "Přelouč",
+        "nl": "Přelouč"
+      },
+      "aliases": [
+        "Prelouc",
+        "Przelautsch"
+      ],
+      "editorial_notes": "Historické město ve východním Polabí na Labi, první písemná zmínka 1086, kdy je král Vratislav daroval benediktinskému klášteru v Opatovicích. Přemysl Otakar II. povýšil Přelouč na městečko 8. 9. 1261. Poloha u labského brodu podporovala obchodní význam na cestě mezi Kutnou Horou a Hradcem Králové. Roku 1421 bylo město dobyto a zničeno; v roce 1580 Rudolf II. potvrdil privilegia královského komorního města. Významný hospodářský rozvoj přinesla železnice v 19. století. Hlavní architektonické památky: původně románský kostel sv. Jakuba, barokně upravený, a novorenesanční Občanská záložna na Masarykově náměstí, postavená 1899–1901 podle návrhu Rudolfa Kříženeckého. Reprezentativní mapový bod: Občanská záložna, GPS 50.0394989, 15.5613497. Hero fotografie zachycuje Občanskou záložnu; autor Jáchym Opavský, CC BY-SA 4.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     }
   ],
   "version": 297
