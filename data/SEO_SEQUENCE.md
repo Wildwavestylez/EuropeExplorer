@@ -19,7 +19,7 @@ První společně potvrzené destinace v pořadí výroby:
 2. Moravská Třebová — HOTOVO (CI PASS; deployment not independently verified)
 3. Polička — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
 4. Vysoké Mýto — HOTOVO (CI PASS; deployment not independently verified)
-5. Hlinsko
+5. Hlinsko — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
 6. Holice
 7. Přelouč
 8. Dolní Morava
