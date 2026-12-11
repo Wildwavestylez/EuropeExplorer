@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-broumov",
+      "name": "Broumov",
+      "route": "/places/czechia/broumov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.58566,
+        "lon": 16.33181
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Broumov",
+        "de": "Braunau in Böhmen",
+        "en": "Broumov",
+        "es": "Broumov",
+        "fr": "Broumov",
+        "it": "Broumov",
+        "nl": "Broumov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-nachod",
       "name": "Náchod",
       "route": "/places/czechia/nachod",
