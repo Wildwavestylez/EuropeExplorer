@@ -155,4 +155,8 @@ První společně potvrzené destinace v pořadí výroby:
 138. Šaľa
 139. Topoľčany
 140. Zlaté Moravce
+141. Štúrovo
+142. Kolárovo
+143. Šurany
+144. Šahy
 <!-- SEQUENCE_END -->
