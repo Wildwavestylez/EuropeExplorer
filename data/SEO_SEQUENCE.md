@@ -24,7 +24,7 @@ První společně potvrzené destinace v pořadí výroby:
 7. Přelouč — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
 8. Dolní Morava — HOTOVO (CI PASS; deployment not independently verified)
 9. Kladruby nad Labem — HOTOVO (CI PASS; deployment not verified)
-10. Adršpašské skály — SOURCE IMPLEMENTED (CI/deployment pending)
+10. Adršpašské skály — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
 11. Prachovské skály
 12. Teplické skály
 13. Krkonoše
