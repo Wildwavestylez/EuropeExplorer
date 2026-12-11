@@ -192,6 +192,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "cz-zamberk",
+      "name": "Žamberk",
+      "route": "/places/czechia/zamberk",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.0860106,
+        "lon": 16.4673761
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Žamberk",
+        "de": "Senftenberg in Böhmen",
+        "en": "Žamberk",
+        "es": "Žamberk",
+        "fr": "Žamberk",
+        "it": "Žamberk",
+        "nl": "Žamberk"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

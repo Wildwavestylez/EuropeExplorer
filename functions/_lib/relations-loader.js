@@ -197,6 +197,7 @@ const loaders = {
   "cz-vsetin": () => import("../../data/geography/relations/cz-vsetin.json", { assert: { type: "json" } }),
   "cz-vyskov": () => import("../../data/geography/relations/cz-vyskov.json", { assert: { type: "json" } }),
   "cz-zabreh": () => import("../../data/geography/relations/cz-zabreh.json", { assert: { type: "json" } }),
+  "cz-zamberk": () => import("../../data/geography/relations/cz-zamberk.json", { assert: { type: "json" } }),
   "cz-zatec": () => import("../../data/geography/relations/cz-zatec.json", { assert: { type: "json" } }),
   "cz-zdar-nad-sazavou": () => import("../../data/geography/relations/cz-zdar-nad-sazavou.json", { assert: { type: "json" } }),
   "cz-zelena-hora": () => import("../../data/geography/relations/cz-zelena-hora.json", { assert: { type: "json" } }),
