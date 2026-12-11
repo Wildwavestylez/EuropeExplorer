@@ -99,4 +99,8 @@ První společně potvrzené destinace v pořadí výroby:
 82. Dunajská Streda
 83. Galanta
 84. Hlohovec
+85. Holíč
+86. Smolenice – zámek Smolenice a jeskyně Driny jako jeden celek
+87. Šaštín-Stráže
+88. Veľký Meder
 <!-- SEQUENCE_END -->
