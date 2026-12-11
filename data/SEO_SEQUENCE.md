@@ -203,4 +203,11 @@ První společně potvrzené destinace v pořadí výroby:
 186. Stropkov
 187. Svidník
 188. Vranov nad Topľou
+189. Vysoké Tatry
+190. Svit
+191. Spišské Podhradie
+192. Spišská Belá
+193. Lipany
+194. Podolínec
+195. Spišská Stará Ves
 <!-- SEQUENCE_END -->
