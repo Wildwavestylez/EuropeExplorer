@@ -186,6 +186,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-lanskroun",
+      "name": "Lanškroun",
+      "route": "/places/czechia/lanskroun",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9120097,
+        "lon": 16.6115542
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lanškroun",
+        "de": "Landskron",
+        "en": "Lanškroun",
+        "es": "Lanškroun",
+        "fr": "Lanškroun",
+        "it": "Lanškroun",
+        "nl": "Lanškroun"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-litomysl",
       "name": "Litomyšl",
       "route": "/places/czechia/litomysl",
