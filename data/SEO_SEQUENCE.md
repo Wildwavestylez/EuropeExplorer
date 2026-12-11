@@ -137,4 +137,15 @@ První společně potvrzené destinace v pořadí výroby:
 120. Turany
 121. Turzovka
 122. Vrútky
+123. Oravský hrad
+124. Vlkolínec
+125. Roháče a Roháčská plesa – společná destinace
+126. Dřevěný kostel Všech svatých v Tvrdošíně – samostatná stránka po vzoru Žďáru nad Sázavou a Zelené hory
+127. Demänovské jeskyně – jeskyně svobody a ledová jeskyně jako jeden celek
+128. Liptovská Mara
+129. Chopok
+130. Jánošíkovy diery
+131. Hrad Strečno
+132. Hrad Lietava
+133. Budatínský hrad – podstránka Žiliny
 <!-- SEQUENCE_END -->
