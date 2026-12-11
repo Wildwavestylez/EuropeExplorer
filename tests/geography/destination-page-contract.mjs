@@ -11,6 +11,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/pravcicka-brana.js', slug: '/places/czechia/pravcicka-brana', name: 'Pravčická brána', lat: '50.883978', lon: '14.281381', mapLat: '50.883978', mapLon: '14.281381', entityType: 'Landform' },
   { file: 'czechia/broumov.js', slug: '/places/czechia/broumov', name: 'Broumov', lat: '50.58566', lon: '16.33181', mapLat: '50.58566', mapLon: '16.33181', entityType: 'City' },
   { file: 'czechia/nove-mesto-nad-metuji.js', slug: '/places/czechia/nove-mesto-nad-metuji', name: 'Nové Město nad Metují', lat: '50.34455', lon: '16.15188', mapLat: '50.3442', mapLon: '16.1514', entityType: 'City' },
+  { file: 'czechia/kostelec-nad-orlici.js', slug: '/places/czechia/kostelec-nad-orlici', name: 'Kostelec nad Orlicí', lat: '50.1226656', lon: '16.2131833', mapLat: '50.1226656', mapLon: '16.2131833', entityType: 'City' },
   { file: 'czechia/jilemnice.js', slug: '/places/czechia/jilemnice', name: 'Jilemnice', lat: '50.60901', lon: '15.50669' },
   { file: 'czechia/novy-bydzov.js', slug: '/places/czechia/novy-bydzov', name: 'Nový Bydžov', lat: '50.24144', lon: '15.49089' },
   { file: 'czechia/lysa-nad-labem.js', slug: '/places/czechia/lysa-nad-labem', name: 'Lysá nad Labem', lat: '50.201886', lon: '14.839581' },
