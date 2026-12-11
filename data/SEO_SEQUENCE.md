@@ -26,7 +26,7 @@ První společně potvrzené destinace v pořadí výroby:
 9. Kladruby nad Labem — HOTOVO (CI PASS; deployment not verified)
 10. Adršpašské skály — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
 11. Prachovské skály — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
-12. Teplické skály
+12. Teplické skály — HOTOVO (source implemented; CI and deployment pending)
 13. Krkonoše
 14. Sněžka (samostatná stránka mimo stránku Krkonoš)
 15. Kuks
