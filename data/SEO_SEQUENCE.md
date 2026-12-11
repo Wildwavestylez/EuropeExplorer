@@ -70,15 +70,4 @@ První společně potvrzené destinace v pořadí výroby:
 53. Radhošť
 54. Lysá hora
 55. Štramberk
-56. Hrad Hukvaldy
-57. Zámek Hradec nad Moravicí
-58. Zámek Raduň
-59. Šikmý kostel sv. Petra z Alkantary
-60. Osoblažská úzkokolejka
-61. CHKO Poodří
-62. Slezská Harta
-63. Muzeum nákladních automobilů Tatra
-64. Karlova Studánka
-65. Praděd
-66. Areál československého opevnění Hlučín-Darkovičky
 <!-- SEQUENCE_END -->
