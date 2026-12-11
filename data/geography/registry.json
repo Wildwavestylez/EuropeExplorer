@@ -1,5 +1,5 @@
 {
-  "registry_version": 310,
+  "registry_version": 311,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -11805,6 +11805,51 @@
         "Skalní město Adršpach"
       ],
       "editorial_notes": "Významná přírodní destinace v CHKO Broumovsko a Národní přírodní rezervaci Adršpašsko-teplické skály. Pískovcové skalní město vznikalo erozí vrstev usazených na dně křídového moře přibližně před 90 miliony let. První turisté sem přicházeli na počátku 18. století; Johann Wolfgang Goethe navštívil skály roku 1790. Požár v roce 1824 zpřístupnil skalní labyrint. Baron Ludvík Karel Nádherný od roku 1828 podporoval budování turistických cest; Gotická branka vznikla roku 1839. Hlavní okruh vede kolem vodopádů, jezírka s plavbou na pramicích a útvarů Homole cukru, Džbán, Milenci, Starosta a Starostová. Národní přírodní rezervace byla vyhlášena roku 1933, CHKO Broumovsko roku 1991. Reprezentativní bod 50.615375, 16.122862 odpovídá hlavnímu vstupu do skalního města; mapový výřez používá zoom 14 pro přehled vstupu a návštěvnického okruhu. Hero fotografie: BKaroli, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "new_natural_destination_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-prachovske-skaly",
+      "name": "Prachovské skály",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/prachovske-skaly",
+      "source_file": "functions/[lang]/places/czechia/prachovske-skaly.js",
+      "coordinates": {
+        "lat": 50.4673142,
+        "lon": 15.2932228
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prachovské skály",
+        "de": "Prachauer Felsen",
+        "en": "Prachov Rocks",
+        "es": "Rocas de Prachov",
+        "fr": "Rochers de Prachov",
+        "it": "Rocce di Prachov",
+        "nl": "Rotsen van Prachov"
+      },
+      "aliases": [
+        "Prachov Rocks",
+        "Prachauer Felsen",
+        "Prachovské skalní město",
+        "Skalní město Prachov"
+      ],
+      "editorial_notes": "Pískovcové skalní město v CHKO Český ráj, reprezentativní souřadnice 50.4673142, 15.2932228 dle podkladů UNESCO Global Geopark Český ráj. Archeologické nálezy dokládají přítomnost lidí od mladší doby kamenné; Starý hrádek byl osídlen v době bronzové, doloženy jsou i keltské stopy. Slovanské valy a keramika dokládají opevnění a požár v 10. století. Císař František I. navštívil skály 9. června 1813; rokle, kterou prošel, se nazývá Císařská chodba. V roce 1879 navštívil lokalitu Vojta Náprstek, Klub amerických dam a Jaroslav Vrchlický. Vojáci vytesali schody a chodníky na Masarykově cestě v roce 1922; Turistická chata byla postavena roku 1923. Hlavní atrakce zahrnují vyhlídky Českého ráje a Schlikovu, Myší díru, Císařskou chodbu a Šikmou věž. Hero foto: David Roman, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "new_natural_destination_landing_page",
       "discovery_scope": "global"
     }
