@@ -3,6 +3,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/dolni-morava'
+// Global destination: village and mountain-resort hub in East Bohemia.
 const DESTINATION_ID = 'cz-dolni-morava'
 const CENTER = { lat: '50.150536', lon: '16.832428', zoom: '14' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
