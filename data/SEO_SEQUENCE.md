@@ -148,4 +148,11 @@ První společně potvrzené destinace v pořadí výroby:
 131. Hrad Strečno
 132. Hrad Lietava
 133. Budatínský hrad – samostatná turistická destinace
+134. Nitra
+135. Komárno
+136. Levice
+137. Nové Zámky
+138. Šaľa
+139. Topoľčany
+140. Zlaté Moravce
 <!-- SEQUENCE_END -->
