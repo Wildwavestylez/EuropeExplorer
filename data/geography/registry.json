@@ -1,5 +1,5 @@
 {
-  "registry_version": 297,
+  "registry_version": 299,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-11",
   "supported_languages": [
@@ -3506,6 +3506,50 @@
         "Adlerkosteletz"
       ],
       "editorial_notes": "Samostatná globální městská destinace ve Východních Čechách, bez rodičovské vazby. Město nad údolím Divoké Orlice; nejstarší písemná zmínka se váže k události z roku 1316, jako městečko je doloženo roku 1341 a přívlastek nad Orlicí od roku 1568. Panství roku 1454 koupil Jiří z Poděbrad, roku 1796 kníže Josef Kinský. Dominantou je Nový zámek v empírovém stylu podle Heinricha Kocha, budovaný v letech 1829–1833, obklopený anglickým parkem o rozloze přes 30 ha; dále Starý zámek a barokní kostel sv. Jiří (1769–1773). Reprezentativní bod: centrum / Palackého náměstí, 50.1226656, 16.2131833. Mapový výřez: historické centrum, zoom 16. Hero fotografie: Nový zámek Kostelec nad Orlicí, autor Stanislav Dusík, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.kostelecno.cz/file/1213059 ; https://www.rtic.cz/o-kostelci-nad-orlici ; https://www.zamekkostelecno.cz/ ; https://www.mojeorlickehory.cz/en/new-chateau-kostelec-nad-orlici ; https://commons.wikimedia.org/wiki/File:Kostelec_nad_Orlic%C3%AD,_Nov%C3%BD_z%C3%A1mek.jpg Park má přes 30 hektarů a je přírodní rezervací.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-kraliky",
+      "name": "Králíky",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kraliky",
+      "source_file": "functions/[lang]/places/czechia/kraliky.js",
+      "coordinates": {
+        "lat": 50.083843,
+        "lon": 16.760541
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Králíky",
+        "de": "Grulich",
+        "en": "Králíky",
+        "es": "Králíky",
+        "fr": "Králíky",
+        "it": "Králíky",
+        "nl": "Králíky"
+      },
+      "aliases": [
+        "Grulich",
+        "Grulich in Böhmen",
+        "Kraliky"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace ve Východních Čechách, bez rodičovské vazby. Město vzniklo v 16. století; nejstarší věrohodný zápis z roku 1367 se vztahuje k místním horám a dolům, jako městečko je doloženo roku 1568. Roku 1577 je koupil Zdeněk z Valdštejna. Historické jádro má pravidelný půdorys s dvojicí hlavních ulic a obdélnými náměstími; městská památková zóna zahrnuje i poutní osu ke klášteru. Dominantou je Hora Matky Boží: Tobiáš Jan Becker zahájil stavbu kostela roku 1696, kostel byl dokončen roku 1700 a klášter servitů do roku 1710. Lipová alej z roku 1705 s osmi kaplemi propojuje město s poutním areálem. Králíky prosluly řezbářstvím, betlémářstvím a varhanářstvím. Reprezentativní bod: Velké náměstí, 50.083843, 16.760541; mapový výřez míří na historické centrum, zoom 15. Hero fotografie zachycuje vstupní schodiště poutního areálu Hora Matky Boží; autor Olgierd Rudak, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://pamatkovykatalog.cz/kraliky-7664910 ; https://www.kraliky.eu/ ; https://www.vychodni-cechy.info/kraliky/ ; https://muzeumkraliky.cz/historie/ ; https://muzeumkraliky.cz/rezbarstvi-betlemarstvi/ ; https://www.bihk.cz/aktuality/zpravy/hora-matky-bozi-vas-zve-do-sve-naruce-14574 ; https://commons.wikimedia.org/wiki/File:Hora_Matky_Bo%C5%BE%C3%AD_Kr%C3%A1l%C3%ADky_Czech_Republic_(2026-09-20)_1.jpg",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
     },

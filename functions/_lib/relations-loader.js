@@ -84,6 +84,7 @@ const loaders = {
   "cz-kolin": () => import("../../data/geography/relations/cz-kolin.json", { assert: { type: "json" } }),
   "cz-koprivnice": () => import("../../data/geography/relations/cz-koprivnice.json", { assert: { type: "json" } }),
   "cz-kostelec-nad-orlici": () => import("../../data/geography/relations/cz-kostelec-nad-orlici.json", { assert: { type: "json" } }),
+  "cz-kraliky": () => import("../../data/geography/relations/cz-kraliky.json", { assert: { type: "json" } }),
   "cz-kralovice": () => import("../../data/geography/relations/cz-kralovice.json", { assert: { type: "json" } }),
   "cz-kralupy-nad-vltavou": () => import("../../data/geography/relations/cz-kralupy-nad-vltavou.json", { assert: { type: "json" } }),
   "cz-kraslice": () => import("../../data/geography/relations/cz-kraslice.json", { assert: { type: "json" } }),
