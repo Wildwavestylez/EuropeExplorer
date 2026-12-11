@@ -101,6 +101,37 @@
       "publication_status": "published"
     },
     {
+      "id": "cz-kraliky",
+      "name": "Králíky",
+      "route": "/places/czechia/kraliky",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.083843,
+        "lon": 16.760541
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Králíky",
+        "de": "Grulich",
+        "en": "Králíky",
+        "es": "Králíky",
+        "fr": "Králíky",
+        "it": "Králíky",
+        "nl": "Králíky"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-nachod",
       "name": "Náchod",
       "route": "/places/czechia/nachod",
