@@ -50,4 +50,11 @@ První společně potvrzené destinace v pořadí výroby:
 33. Pohořelice
 34. Šlapanice
 35. Veselí nad Moravou
+36. Konice
+37. Lipník nad Bečvou
+38. Mohelnice
+39. Šternberk
+40. Bystřice pod Hostýnem
+41. Otrokovice
+42. Valašské Klobouky
 <!-- SEQUENCE_END -->
