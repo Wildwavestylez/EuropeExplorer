@@ -75,4 +75,10 @@ První společně potvrzené destinace v pořadí výroby:
 58. Kroměříž – zahrady UNESCO
 59. Velehrad
 60. Baťův kanál
+61. Pálava
+62. Hrad Vranov nad Dyjí
+63. Hrad Bítov
+64. Hrad Pernštejn
+65. Zámek Milotice
+66. Slovanské hradiště Mikulčice
 <!-- SEQUENCE_END -->
