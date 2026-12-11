@@ -566,6 +566,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-prachovske-skaly",
+      "name": "Prachovské skály",
+      "route": "/places/czechia/prachovske-skaly",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 50.4673142,
+        "lon": 15.2932228
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prachovské skály",
+        "de": "Prachauer Felsen",
+        "en": "Prachov Rocks",
+        "es": "Rocas de Prachov",
+        "fr": "Rochers de Prachov",
+        "it": "Rocce di Prachov",
+        "nl": "Rotsen van Prachov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-prelouc",
       "name": "Přelouč",
       "route": "/places/czechia/prelouc",

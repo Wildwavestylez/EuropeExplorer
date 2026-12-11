@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-prachovske-skaly",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-jicin",
+        "name": "Gitschin",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnau",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Eisenbrod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Starkenbach",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Münchengrätz",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-jicin",
+        "name": "Jičín",
+        "route": "/places/czechia/jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-semily",
+        "name": "Semily",
+        "route": "/places/czechia/semily",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nova-paka",
+        "name": "Nová Paka",
+        "route": "/places/czechia/nova-paka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-turnov",
+        "name": "Turnov",
+        "route": "/places/czechia/turnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-zelezny-brod",
+        "name": "Železný Brod",
+        "route": "/places/czechia/zelezny-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-jilemnice",
+        "name": "Jilemnice",
+        "route": "/places/czechia/jilemnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-mnichovo-hradiste",
+        "name": "Mnichovo Hradiště",
+        "route": "/places/czechia/mnichovo-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-horice",
+        "name": "Hořice",
+        "route": "/places/czechia/horice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      }
+    ]
+  }
+}
