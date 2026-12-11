@@ -81,4 +81,15 @@ První společně potvrzené destinace v pořadí výroby:
 64. Hrad Pernštejn
 65. Zámek Milotice
 66. Slovanské hradiště Mikulčice
+67. Bratislava – přepracovat na hlavní městskou stránku s podstránkami po vzoru Říma a Prahy
+68. Bratislavský hrad – podstránka Bratislavy (přepracovat existující stránku)
+69. Dóm sv. Martina – podstránka Bratislavy
+70. Stará radnica – podstránka Bratislavy
+71. Primaciální palác – podstránka Bratislavy
+72. Nábrežie Eurovea – podstránka Bratislavy
+73. Grasalkovičův palác – podstránka Bratislavy
+74. Modrý kostolík – podstránka Bratislavy
+75. Slavín – podstránka Bratislavy
+76. Hrad Devín – podstránka Bratislavy
+77. UFO – vyhlídková věž a restaurace, podstránka Bratislavy
 <!-- SEQUENCE_END -->
