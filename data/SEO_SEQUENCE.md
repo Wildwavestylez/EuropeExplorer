@@ -159,4 +159,6 @@ První společně potvrzené destinace v pořadí výroby:
 142. Kolárovo
 143. Šurany
 144. Šahy
+145. Nitriansky hrad
+146. Hrad Gýmeš
 <!-- SEQUENCE_END -->
