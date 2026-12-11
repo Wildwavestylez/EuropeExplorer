@@ -10,6 +10,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/policka.js', slug: '/places/czechia/policka', name: 'Polička', lat: '49.7142', lon: '16.2653', mapLat: '49.7142', mapLon: '16.2653', entityType: 'City' },
   { file: 'czechia/vysoke-myto.js', slug: '/places/czechia/vysoke-myto', name: 'Vysoké Mýto', lat: '49.953525', lon: '16.160725', mapLat: '49.953525', mapLon: '16.160725', entityType: 'City' },
   { file: 'czechia/hlinsko.js', slug: '/places/czechia/hlinsko', name: 'Hlinsko', lat: '49.761', lon: '15.906', mapLat: '49.761', mapLon: '15.906', entityType: 'City' },
+  { file: 'czechia/holice.js', slug: '/places/czechia/holice', name: 'Holice', lat: '50.068306', lon: '15.986417', mapLat: '50.068306', mapLon: '15.986417', entityType: 'City' },
   { file: 'czechia/lanskroun.js', slug: '/places/czechia/lanskroun', name: 'Lanškroun', lat: '49.9120097', lon: '16.6115542', mapLat: '49.9120097', mapLon: '16.6115542', entityType: 'City' },
   { file: 'czechia/bezdez.js', slug: '/places/czechia/bezdez', name: 'Hrad Bezděz', lat: '50.5390411', lon: '14.7198908', entityType: 'TouristAttraction' },
   { file: 'czechia/hrensko.js', slug: '/places/czechia/hrensko', name: 'Hřensko', lat: '50.8744056', lon: '14.2425028', mapLat: '50.8744056', mapLon: '14.2425028', entityType: 'Place' },
