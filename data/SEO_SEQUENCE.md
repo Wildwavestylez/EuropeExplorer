@@ -96,4 +96,7 @@ První společně potvrzené destinace v pořadí výroby:
 79. Svätý Jur
 80. Stupava
 81. Hrad Červený Kameň
+82. Dunajská Streda
+83. Galanta
+84. Hlohovec
 <!-- SEQUENCE_END -->
