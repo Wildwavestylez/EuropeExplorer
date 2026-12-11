@@ -3,7 +3,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/adrspasske-skaly'
-// Global destination: village and mountain-resort hub in East Bohemia.
+// Global natural destination: sandstone rock city in the Broumovsko landscape.
 // Seven localized variants are checked against the shared editorial contract.
 // Each localized editorial story is kept within the 700–800 character target.
 const DESTINATION_ID = 'cz-adrspasske-skaly'
@@ -174,17 +174,17 @@ export async function onRequestGet({ params }) {
     (region
       ? '<a href="/' + lang + region.route + '">' + escapeHtml(regionName) + '</a>'
       : '<span>' + escapeHtml(regionName) + '</span>') +
-    '<span aria-hidden="true">›</span><span aria-current="page">Kladruby nad Labem</span></nav>'
+    '<span aria-hidden="true">›</span><span aria-current="page">Adršpašské skály</span></nav>'
   const jsonLd = [
     {
       '@context': 'https://schema.org',
-      '@type': 'Place',
-      name: 'Kladruby nad Labem',
+      '@type': 'Landform',
+      name: 'Adršpašské skály',
       alternateName: ['Kladruby', 'Kladruby nad der Elbe', 'Kladrub'],
       description: t.description,
       url: canonical,
       geo: { '@type': 'GeoCoordinates', latitude: 50.615375, longitude: 16.122862 },
-      containedInPlace: { '@type': 'AdministrativeArea', name: 'Pardubice Region, Czechia' }
+      containedInPlace: { '@type': 'AdministrativeArea', name: 'Hradec Králové Region, Czechia' }
     },
     {
       '@context': 'https://schema.org',
@@ -192,7 +192,7 @@ export async function onRequestGet({ params }) {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: COUNTRY[lang], item: SITE + '/' + lang + '/places/czechia' },
         { '@type': 'ListItem', position: 2, name: regionName, item: regionUrl },
-        { '@type': 'ListItem', position: 3, name: 'Kladruby nad Labem', item: canonical }
+        { '@type': 'ListItem', position: 3, name: 'Adršpašské skály', item: canonical }
       ]
     }
   ]
@@ -211,7 +211,7 @@ export async function onRequestGet({ params }) {
 @media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}.languages{justify-content:flex-start}.hero{padding:35px 22px 38px}.hero h1{letter-spacing:-1.8px}.lead{font-size:16px;line-height:1.65}.cta{width:100%}.story{padding:34px 22px 42px}.foot{align-items:flex-start;flex-direction:column}}
 </style></head><body><div class="shell">
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
-<main><section class="hero">${breadcrumbHtml}<div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Kladruby nad Labem</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
+<main><section class="hero">${breadcrumbHtml}<div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Adršpašské skály</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
 <figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="851" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 ${await destinationDiscoveryHtml(lang, DESTINATION_ID)}
