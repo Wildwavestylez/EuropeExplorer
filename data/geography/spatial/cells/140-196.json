@@ -70,6 +70,37 @@
       "publication_status": "published"
     },
     {
+      "id": "cz-dolni-morava",
+      "name": "Dolní Morava",
+      "route": "/places/czechia/dolni-morava",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.122063949,
+        "lon": 16.800498962
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dolní Morava",
+        "de": "Dolní Morava",
+        "en": "Dolní Morava",
+        "es": "Dolní Morava",
+        "fr": "Dolní Morava",
+        "it": "Dolní Morava",
+        "nl": "Dolní Morava"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-kostelec-nad-orlici",
       "name": "Kostelec nad Orlicí",
       "route": "/places/czechia/kostelec-nad-orlici",
