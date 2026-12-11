@@ -190,4 +190,17 @@ První společně potvrzené destinace v pořadí výroby:
 173. Harmanecká jeskyně
 174. Bystrianská jeskyně
 175. Donovaly
+176. Bardejov
+177. Humenné
+178. Kežmarok
+179. Levoča
+180. Medzilaborce
+181. Poprad
+182. Prešov
+183. Sabinov
+184. Snina
+185. Stará Ľubovňa
+186. Stropkov
+187. Svidník
+188. Vranov nad Topľou
 <!-- SEQUENCE_END -->
