@@ -114,4 +114,10 @@ První společně potvrzené destinace v pořadí výroby:
 97. Dubnica nad Váhom
 98. Hrad Beckov
 99. Hrad Čachtice
+100. Hrad Vršatec
+101. Hrad Lednica
+102. Hrad Uhrovec
+103. Hrad Tematín
+104. Manínska tiesňava
+105. Mohyla Milana Rastislava Štefánika
 <!-- SEQUENCE_END -->
