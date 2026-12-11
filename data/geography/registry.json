@@ -1,5 +1,5 @@
 {
-  "registry_version": 292,
+  "registry_version": 293,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-11",
   "supported_languages": [
@@ -11201,7 +11201,50 @@
       "editorial_notes": "Samostatná globální městská destinace ve Východních Čechách. Založena Janem Černčickým z Kácova roku 1501 na skalním ostrohu nad Metují; po požáru roku 1526 získalo centrum jednotný renesanční charakter za Pernštejnů. Husovo náměstí lemují měšťanské domy s podloubím a vlaštovčími štíty; za nimi vede Zadomí podél zbytků opevnění. Zámek upravili na počátku 20. století Dušan Jurkovič a Pavel Janák; Jurkovičův krytý dřevěný most propojuje části zámecké zahrady. Reprezentativní bod je Husovo náměstí; mapový výřez zahrnuje historické centrum a zámek.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "cz-dobruska",
+      "name": "Dobruška",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/dobruska",
+      "source_file": "functions/[lang]/places/czechia/dobruska.js",
+      "coordinates": {
+        "lat": 50.29216,
+        "lon": 16.16056
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dobruška",
+        "de": "Dobruška",
+        "en": "Dobruška",
+        "es": "Dobruška",
+        "fr": "Dobruška",
+        "it": "Dobruška",
+        "nl": "Dobruška"
+      },
+      "aliases": [
+        "Dobruska",
+        "Gutenfeld"
+      ],
+      "editorial_notes": "Samostatná globální městská destinace ve Východních Čechách, bez rodičovské vazby. Středověké město na křižovatce obchodních cest, nejstarší písemná zpráva z roku 1320; po požáru roku 1565 získalo renesanční podobu s radnicí uprostřed náměstí F. L. Věka. Věž radnice je vysoká přibližně 45 metrů. Dobruška je spojena s národním obrozením a Františkem Vladislavem Hekem, předobrazem Jiráskova F. L. Věka; mládí zde prožil také František Kupka. Muzeum uchovává expozici dějin města, synagogu a mikve. Reprezentativní bod: náměstí F. L. Věka, 50.29216, 16.16056. Hero fotografie: Aleš Moravec a Pavla Žďárková / Vlastivědné muzeum Dobruška, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mestodobruska.cz/mesto/historie-a-soucasnost/ ; https://www.kulturadobruska.cz/informacni-centrum/turisticke-cile/vyznamna-mista-dobrusky/ ; https://commons.wikimedia.org/wiki/File:N%C3%A1m%C4%9Bst%C3%AD_F._L._V%C4%9Bka_s_renesan%C4%8Dn%C3%AD_radnic%C3%AD_v_Dobru%C5%A1ce.jpg",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     }
   ],
-  "version": 257
+  "version": 293
 }
