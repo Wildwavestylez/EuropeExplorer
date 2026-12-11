@@ -180,7 +180,7 @@ export async function onRequestGet({ params }) {
       '@context': 'https://schema.org',
       '@type': 'Landform',
       name: 'Adršpašské skály',
-      alternateName: ['Kladruby', 'Kladruby nad der Elbe', 'Kladrub'],
+      alternateName: ['Adršpašsko-teplické skály', 'Adršpach Rocks', 'Adersbacher Felsen'],
       description: t.description,
       url: canonical,
       geo: { '@type': 'GeoCoordinates', latitude: 50.615375, longitude: 16.122862 },
