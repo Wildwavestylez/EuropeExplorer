@@ -9,6 +9,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/bezdez.js', slug: '/places/czechia/bezdez', name: 'Hrad Bezděz', lat: '50.5390411', lon: '14.7198908', entityType: 'TouristAttraction' },
   { file: 'czechia/hrensko.js', slug: '/places/czechia/hrensko', name: 'Hřensko', lat: '50.8744056', lon: '14.2425028', mapLat: '50.8744056', mapLon: '14.2425028', entityType: 'Place' },
   { file: 'czechia/pravcicka-brana.js', slug: '/places/czechia/pravcicka-brana', name: 'Pravčická brána', lat: '50.883978', lon: '14.281381', mapLat: '50.883978', mapLon: '14.281381', entityType: 'Landform' },
+  { file: 'czechia/broumov.js', slug: '/places/czechia/broumov', name: 'Broumov', lat: '50.58566', lon: '16.33181', mapLat: '50.58566', mapLon: '16.33181', entityType: 'City' },
   { file: 'czechia/jilemnice.js', slug: '/places/czechia/jilemnice', name: 'Jilemnice', lat: '50.60901', lon: '15.50669' },
   { file: 'czechia/novy-bydzov.js', slug: '/places/czechia/novy-bydzov', name: 'Nový Bydžov', lat: '50.24144', lon: '15.49089' },
   { file: 'czechia/lysa-nad-labem.js', slug: '/places/czechia/lysa-nad-labem', name: 'Lysá nad Labem', lat: '50.201886', lon: '14.839581' },
