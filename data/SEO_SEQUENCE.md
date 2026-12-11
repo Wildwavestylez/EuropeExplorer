@@ -57,4 +57,13 @@ První společně potvrzené destinace v pořadí výroby:
 40. Bystřice pod Hostýnem
 41. Otrokovice
 42. Valašské Klobouky
+43. Bílovec
+44. Frenštát pod Radhoštěm
+45. Hlučín
+46. Jablunkov
+47. Kravaře
+48. Odry
+49. Orlová
+50. Rýmařov
+51. Vítkov
 <!-- SEQUENCE_END -->
