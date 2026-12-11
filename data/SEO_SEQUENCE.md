@@ -44,4 +44,10 @@ První společně potvrzené destinace v pořadí výroby:
 27. Dalešická přehrada
 28. Mohelenská hadcová step
 29. Žďárské vrchy
+30. Bučovice
+31. Kuřim
+32. Moravský Krumlov
+33. Pohořelice
+34. Šlapanice
+35. Veselí nad Moravou
 <!-- SEQUENCE_END -->
