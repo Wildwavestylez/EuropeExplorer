@@ -3,7 +3,7 @@ const SLUG = '/places/czechia/usti-nad-orlici'
 const CENTER = { lat: '49.97363', lon: '16.39391', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/%C3%9Ast%C3%AD_nad_Orlic%C3%AD_-_M%C3%ADrov%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg/960px-%C3%9Ast%C3%AD_nad_Orlic%C3%AD_-_M%C3%ADrov%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg',
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/%C3%9Ast%C3%AD_nad_Orlic%C3%AD_-_M%C3%ADrov%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg?width=1280',
   filePage: 'https://commons.wikimedia.org/wiki/File:%C3%9Ast%C3%AD_nad_Orlic%C3%AD_-_M%C3%ADrov%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg',
   author: 'Fojsinek',
   license: 'CC BY-SA 4.0',
@@ -168,7 +168,7 @@ export async function onRequestGet({ params }) {
 <header class="topbar"><a class="brand" href="/"><span class="mark">✳</span><span>EUROPE EXPLORER<span class="brand-light"> / DISCOVER</span></span></a><nav class="languages" aria-label="Language">${languageLinks}</nav></header>
 <main><section class="hero"><nav class="crumb" aria-label="Breadcrumb"><a href="/${lang}/places/czechia">${escapeHtml(COUNTRY[lang])}</a><span aria-hidden="true">›</span><span aria-current="page">Ústí nad Orlicí</span></nav>
 <div class="hero-grid"><div class="copy"><div class="kicker">${escapeHtml(t.kicker)}</div><h1>Ústí nad Orlicí</h1><p class="lead">${escapeHtml(t.lead)}</p><p class="map-support">${escapeHtml(t.support)}</p><a class="cta" href="${mapUrl(lang)}">${escapeHtml(t.cta)} <span aria-hidden="true">↗</span></a></div>
-<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="960" height="419" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></section>
+<figure class="photo-wrap"><img class="hero-photo" src="${PHOTO.src}" width="1280" height="559" alt="${escapeHtml(t.imageAlt)}" loading="eager" fetchpriority="high" decoding="async"><figcaption class="photo-credit">Photo: ${PHOTO.author} · <a href="${PHOTO.filePage}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> · <a href="${PHOTO.licenseUrl}" target="_blank" rel="license noopener noreferrer">${PHOTO.license}</a></figcaption></figure></div></section>
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.story)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section></main>
 <footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/${lang}/places/czechia">${escapeHtml(t.back)} ↗</a></footer>
 </div></body></html>`

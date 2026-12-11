@@ -44,7 +44,9 @@ test('hero image has Commons attribution and its original aspect ratio', async (
   assert.ok(html.includes('CC BY-SA 4.0'))
   assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'))
   assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:%C3%9Ast%C3%AD_nad_Orlic%C3%AD_-_M%C3%ADrov%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg'))
-  assert.match(html, /class="hero-photo"[^>]+width="960" height="419" alt=/)
+  assert.ok(html.includes('https://commons.wikimedia.org/wiki/Special:FilePath/%C3%9Ast%C3%AD_nad_Orlic%C3%AD_-_M%C3%ADrov%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg?width=1280'))
+  assert.ok(!html.includes('thumb.wikimedia.org'))
+  assert.match(html, /class="hero-photo"[^>]+width="1280" height="559" alt=/)
   assert.match(html, /\.hero-photo\{display:block;width:100%;height:auto;object-fit:contain/)
 })
 
