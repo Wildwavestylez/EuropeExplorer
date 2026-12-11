@@ -232,4 +232,10 @@ První společně potvrzené destinace v pořadí výroby:
 215. Opálové bane Dubník
 216. Červený kláštor
 217. Duklianske bojiště a památník
+218. Gelnica
+219. Michalovce
+220. Rožňava
+221. Sobrance
+222. Spišská Nová Ves
+223. Trebišov
 <!-- SEQUENCE_END -->
