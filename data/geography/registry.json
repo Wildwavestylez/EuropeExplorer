@@ -1,5 +1,5 @@
 {
-  "registry_version": 306,
+  "registry_version": 307,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-11",
   "supported_languages": [
@@ -1722,6 +1722,49 @@
       ],
       "editorial_notes": "Historické město na staré cestě z Prahy k Příbrami, poprvé písemně doložené roku 1252. Středověký hrad Vargač, po požáru roku 1720 přestavěný na sýpku, stojí nad Huťským rybníkem. Zámek získala rodina Mansfeldů roku 1630; po požáru byl v letech 1745–1765 přestavěn do rokokové podoby. Významný areál tvoří francouzská zahrada s oranžerií a anglický park. Dalšími památkami jsou kostel Nejsvětější Trojice z let 1791–1797, kostel Povýšení sv. Kříže a židovský hřbitov založený před polovinou 17. století. Nedaleká Strž ve Staré Huti je spojena s pobytem Karla Čapka a Olgy Scheinpflugové. Reprezentativní bod je v historickém centru mezi Mírovým náměstím a zámkem; hero fotografie zobrazuje zámek Dobříš, autor P.matel, public domain.",
       "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-dolni-morava",
+      "name": "Dolní Morava",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/dolni-morava",
+      "source_file": "functions/[lang]/places/czechia/dolni-morava.js",
+      "coordinates": {
+        "lat": 50.122063949,
+        "lon": 16.800498962
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dolní Morava",
+        "de": "Dolní Morava",
+        "en": "Dolní Morava",
+        "es": "Dolní Morava",
+        "fr": "Dolní Morava",
+        "it": "Dolní Morava",
+        "nl": "Dolní Morava"
+      },
+      "aliases": [
+        "Dolni Morava",
+        "Nieder Mohrau"
+      ],
+      "editorial_notes": "Horská obec v Pardubickém kraji v údolí horní Moravy pod Králickým Sněžníkem. Správní celek vznikl roku 1960 sloučením Dolní Moravy, Horní Moravy a Velké Moravy; moravská část je písemně doložena roku 1564 a česká roku 1577. Horní tok řeky Moravy historicky tvořil zemskou hranici mezi Čechami a Moravou; pod vrcholem Králického Sněžníku (1 424 m) pramení řeka Morava. Ve Velké Moravě stojí klasicistní kostel sv. Aloise dokončený roku 1802. Významné současné atrakce: Stezka v oblacích (1 116 m n. m., konstrukce vysoká 55 m) a visutý most Sky Bridge 721 (délka 721 m, až 95 m nad údolím). Reprezentativní bod obce 50.122063949, 16.800498962; mapový výřez je zaměřen na horský resort a Sky Bridge 721.",
+      "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     },
     {
