@@ -7,7 +7,7 @@ const DESTINATION_ID = 'cz-teplicke-skaly'
 const CENTER = { lat: '50.59643', lon: '16.12448', zoom: '14' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Teplick%C3%A9-sk%C3%A1ly-080606-32.jpg/1280px-Teplick%C3%A9-sk%C3%A1ly-080606-32.jpg',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Teplick%C3%A9-sk%C3%A1ly-080606-32.jpg/1280px-Teplick%C3%A9-sk%C3%A1ly-080606-32.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Teplick%C3%A9-sk%C3%A1ly-080606-32.jpg',
   author: 'Grzegorz W. Tężycki',
   license: 'CC BY-SA 4.0',
