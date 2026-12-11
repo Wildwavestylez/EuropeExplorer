@@ -535,6 +535,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-prelouc",
+      "name": "Přelouč",
+      "route": "/places/czechia/prelouc",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.0394989,
+        "lon": 15.5613497
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Přelouč",
+        "de": "Přelouč",
+        "en": "Přelouč",
+        "es": "Přelouč",
+        "fr": "Přelouč",
+        "it": "Přelouč",
+        "nl": "Přelouč"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-semily",
       "name": "Semily",
       "route": "/places/czechia/semily",

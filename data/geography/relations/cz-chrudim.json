@@ -19,6 +19,14 @@
         "distance_km": 19
       },
       {
+        "id": "cz-prelouc",
+        "name": "Přelouč",
+        "route": "/places/czechia/prelouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
         "id": "cz-hlinsko",
         "name": "Hlinsko",
         "route": "/places/czechia/hlinsko",
@@ -57,14 +65,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-kutna-hora",
-        "name": "Kutná Hora",
-        "route": "/places/czechia/kutna-hora",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
       }
     ],
     "de": [
@@ -80,6 +80,14 @@
         "id": "cz-holice",
         "name": "Holice",
         "route": "/places/czechia/holice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-prelouc",
+        "name": "Přelouč",
+        "route": "/places/czechia/prelouc",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 19
@@ -123,14 +131,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-kutna-hora",
-        "name": "Kuttenberg",
-        "route": "/places/czechia/kutna-hora",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
       }
     ],
     "en": [
@@ -151,6 +151,14 @@
         "distance_km": 19
       },
       {
+        "id": "cz-prelouc",
+        "name": "Přelouč",
+        "route": "/places/czechia/prelouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
         "id": "cz-hlinsko",
         "name": "Hlinsko",
         "route": "/places/czechia/hlinsko",
@@ -189,14 +197,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-kutna-hora",
-        "name": "Kutná Hora",
-        "route": "/places/czechia/kutna-hora",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
       }
     ],
     "es": [
@@ -217,6 +217,14 @@
         "distance_km": 19
       },
       {
+        "id": "cz-prelouc",
+        "name": "Přelouč",
+        "route": "/places/czechia/prelouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
         "id": "cz-hlinsko",
         "name": "Hlinsko",
         "route": "/places/czechia/hlinsko",
@@ -255,14 +263,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-kutna-hora",
-        "name": "Kutná Hora",
-        "route": "/places/czechia/kutna-hora",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
       }
     ],
     "fr": [
@@ -283,6 +283,14 @@
         "distance_km": 19
       },
       {
+        "id": "cz-prelouc",
+        "name": "Přelouč",
+        "route": "/places/czechia/prelouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
         "id": "cz-hlinsko",
         "name": "Hlinsko",
         "route": "/places/czechia/hlinsko",
@@ -321,14 +329,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
-      {
-        "id": "cz-kutna-hora",
-        "name": "Kutná Hora",
-        "route": "/places/czechia/kutna-hora",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
       }
     ],
     "it": [
@@ -349,67 +349,9 @@
         "distance_km": 19
       },
       {
-        "id": "cz-hlinsko",
-        "name": "Hlinsko",
-        "route": "/places/czechia/hlinsko",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "cz-vysoke-myto",
-        "name": "Vysoké Mýto",
-        "route": "/places/czechia/vysoke-myto",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "cz-hradec-kralove",
-        "name": "Hradec Králové",
-        "route": "/places/czechia/hradec-kralove",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
-        "id": "cz-caslav",
-        "name": "Čáslav",
-        "route": "/places/czechia/caslav",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
-        "id": "cz-kostelec-nad-orlici",
-        "name": "Kostelec nad Orlicí",
-        "route": "/places/czechia/kostelec-nad-orlici",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 35
-      },
-      {
-        "id": "cz-kutna-hora",
-        "name": "Kutná Hora",
-        "route": "/places/czechia/kutna-hora",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 38
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-pardubice",
-        "name": "Pardubice",
-        "route": "/places/czechia/pardubice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 10
-      },
-      {
-        "id": "cz-holice",
-        "name": "Holice",
-        "route": "/places/czechia/holice",
+        "id": "cz-prelouc",
+        "name": "Přelouč",
+        "route": "/places/czechia/prelouc",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 19
@@ -453,14 +395,72 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 35
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "cz-kutna-hora",
-        "name": "Kutná Hora",
-        "route": "/places/czechia/kutna-hora",
+        "id": "cz-pardubice",
+        "name": "Pardubice",
+        "route": "/places/czechia/pardubice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 38
+        "distance_km": 10
+      },
+      {
+        "id": "cz-holice",
+        "name": "Holice",
+        "route": "/places/czechia/holice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-prelouc",
+        "name": "Přelouč",
+        "route": "/places/czechia/prelouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-hlinsko",
+        "name": "Hlinsko",
+        "route": "/places/czechia/hlinsko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vysoke-myto",
+        "name": "Vysoké Mýto",
+        "route": "/places/czechia/vysoke-myto",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-hradec-kralove",
+        "name": "Hradec Králové",
+        "route": "/places/czechia/hradec-kralove",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kostelec-nad-orlici",
+        "name": "Kostelec nad Orlicí",
+        "route": "/places/czechia/kostelec-nad-orlici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
       }
     ]
   }
