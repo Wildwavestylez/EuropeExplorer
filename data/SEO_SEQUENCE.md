@@ -17,7 +17,7 @@ První společně potvrzené destinace v pořadí výroby:
 <!-- SEQUENCE_START -->
 1. Lanškroun — HOTOVO (CI PASS; deployment not independently verified)
 2. Moravská Třebová — HOTOVO (CI PASS; deployment not independently verified)
-3. Polička
+3. Polička — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
 4. Vysoké Mýto
 5. Hlinsko
 6. Holice
