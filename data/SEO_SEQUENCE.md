@@ -176,4 +176,18 @@ První společně potvrzené destinace v pořadí výroby:
 159. Kremnica
 160. Nová Baňa
 161. Hriňová
+162. Špania Dolina
+163. Dřevěný artikulární kostel v Hronseku
+164. Ľupčiansky hrad
+165. Vígľašský zámek
+166. Hrad Fiľakovo
+167. Hrad Modrý Kameň
+168. Klášter Bzovík
+169. Hrad Revište
+170. Čiernohronská železnice a lesnický skanzen
+171. Muránská planina
+172. Poľana
+173. Harmanecká jeskyně
+174. Bystrianská jeskyně
+175. Donovaly
 <!-- SEQUENCE_END -->
