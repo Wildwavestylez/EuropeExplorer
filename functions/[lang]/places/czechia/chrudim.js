@@ -3,7 +3,7 @@ const SLUG = '/places/czechia/chrudim'
 const CENTER = { lat: '49.95127', lon: '15.79532', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Chrudim%2C_Resselovo_n%C3%A1m%C4%9Bst%C3%AD_v%C3%BDchod.jpg/960px-Chrudim%2C_Resselovo_n%C3%A1m%C4%9Bst%C3%AD_v%C3%BDchod.jpg',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Chrudim%2C_Resselovo_n%C3%A1m%C4%9Bst%C3%AD_v%C3%BDchod.jpg/960px-Chrudim%2C_Resselovo_n%C3%A1m%C4%9Bst%C3%AD_v%C3%BDchod.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Chrudim,_Resselovo_n%C3%A1m%C4%9Bst%C3%AD_v%C3%BDchod.jpg',
   author: 'Palickap',
   license: 'CC BY-SA 4.0',
