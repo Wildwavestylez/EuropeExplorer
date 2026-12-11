@@ -304,40 +304,50 @@ Každá nová landing page je samostatná destinace. Musí být správně zapsan
 
 ## 8.2 POVINNÁ GITHUB PRE-FLIGHT KONTROLA PŘED KAŽDÝM NOVÝM MĚSTEM
 
-Toto pravidlo je povinné pro ChatGPT i Muse. Nemění způsob tvorby landing pages, obsahové požadavky, pořadí měst ani stávající produkční workflow. Přidává pouze bezpečnostní kontrolní bránu mezi dokončením jednoho města a zahájením dalšího.
+Toto pravidlo je závazné pro ChatGPT při každém zpracování města. Nemění způsob tvorby landing pages, obsahové požadavky ani stávající produkční workflow. Přidává pouze bezpečnostní kontrolní bránu mezi dokončením jednoho města a zahájením dalšího.
 
-### Povinný postup před zahájením práce
+### Rozdělení rolí
 
-1. **Před každým novým městem** nejprve zkontroluj stav předchozího města na GitHubu. Kontrola se provádí znovu i tehdy, když předchozí město bylo v konverzaci označeno jako dokončené. Nikdy automaticky nepředpokládej, že poslední zápis nebo CI uspěly.
-2. Ověř správný repozitář a cílovou větev projektu, poslední commit obsahující předchozí práci a skutečný stav příslušného GitHub Actions / CI běhu pro tento commit.
-3. Zkontroluj všechny povinné CI kontroly relevantní pro změněné soubory. Za PASS lze označit pouze dokončený běh, ve kterém všechny povinné kontroly skončily úspěšně. Pouhá existence commitu, zahájený běh, zelený lokální build nebo úspěšná část workflow nestačí.
-4. Pokud CI stále běží, výsledek chybí, GitHub není dostupný nebo nelze jednoznačně přiřadit výsledek k poslednímu relevantnímu commitu, stav je **UNKNOWN / NOT VERIFIED**. Další město se nesmí začít.
-5. Pokud je některá povinná kontrola neúspěšná, stav je **FAIL**. Další město se nesmí začít, dokud není problém diagnostikován a opraven.
+- **Muse je dispečer.** Řídí pořadí měst podle SEO sekvence a předává ChatGPT pokyn, které konkrétní město má zpracovat jako další. Muse neurčuje obsah měst, neprovádí za ChatGPT jeho produkční práci a nemění pravidla tohoto promptu.
+- **ChatGPT je vykonavatel.** Zpracovává každé zadané město kompletně podle tohoto produkčního promptu a ostatních závazných standardů projektu. Samostatně kontroluje GitHub a odpovídá za ověření předchozího zápisu před zahájením dalšího města.
+- Pokyn Muse určuje cílové město, ale sám o sobě není povolením zahájit práci. O zahájení rozhoduje výsledek povinné GitHub PRE-FLIGHT kontroly.
+
+### Povinný postup před zahájením každého města
+
+1. Jakmile ChatGPT obdrží od Muse pokyn ke zpracování dalšího města, nejprve zkontroluje GitHub stav předchozího zápisu. Tuto kontrolu provede před výzkumem, editací nebo jinou produkční prací na novém městě.
+2. Ověří správný repozitář a cílovou větev, nejnovější relevantní commit předchozí práce a skutečný stav GitHub Actions / CI běhu přiřazeného k tomuto commitu.
+3. Zkontroluje všechny povinné CI kontroly relevantní pro změněné soubory. PASS lze označit pouze tehdy, když všechny povinné kontroly pro nejnovější relevantní commit doběhly úspěšně. Samotná existence commitu, běžící workflow, zelený lokální build ani úspěšná část workflow nestačí.
+4. Pokud CI stále běží, výsledek chybí, GitHub není dostupný nebo nelze výsledek jednoznačně přiřadit k nejnovějšímu relevantnímu commitu, stav je **UNKNOWN / NOT VERIFIED**. ChatGPT nesmí začít zpracovávat nové město.
+5. Pokud některá povinná kontrola selhala, stav je **FAIL**. ChatGPT nesmí začít nové město, dokud problém neidentifikuje, neopraví a znovu neověří.
 
 ### Rozhodovací brána
 
-- **PASS / ✅:** předchozí práce je na správné větvi a všechny povinné CI kontroly pro příslušný commit jsou dokončené a zelené. Lze převzít další položku od Muse a zahájit nové město podle tohoto promptu.
-- **FAIL / ❌:** alespoň jedna povinná kontrola selhala. Zastav postup, stručně oznam uživateli, že je problém na GitHubu/CI, zjisti konkrétní příčinu, oprav ji v nejmenším nutném rozsahu a znovu spusť odpovídající kontroly. Pokračuj až po potvrzeném PASS.
-- **UNKNOWN / NOT VERIFIED:** výsledek nelze zjistit nebo CI ještě nedoběhlo. Nepokračuj, neoznačuj stav jako zelený a nevydávej předpoklad za ověření. Upozorni uživatele a vyžádej/obnov možnost ověření.
+- **PASS / ✅:** předchozí zápis je na správné větvi a všechny povinné CI kontroly pro nejnovější relevantní commit jsou dokončené a zelené. ChatGPT oznámí, že předchozí zápis je v pořádku, a pokračuje městem zadaným Muse podle tohoto promptu.
+- **FAIL / ❌:** alespoň jedna povinná kontrola selhala. ChatGPT se zastaví před novým městem, oznámí uživateli konkrétní problém a rovnou zahájí jeho diagnostiku a opravu v nejmenším nutném rozsahu. Po opravě vytvoří nový commit, ověří nový CI běh a oznámí výsledek. K městu zadanému Muse pokračuje teprve po potvrzeném PASS.
+- **UNKNOWN / NOT VERIFIED:** výsledek nelze zjistit nebo CI ještě nedoběhlo. ChatGPT se zastaví, oznámí, co brání ověření, a nepokračuje v novém městě, dokud nelze stav spolehlivě ověřit.
 
 ### Oprava selhání CI
 
 - Nejprve otevři konkrétní neúspěšný CI job a jeho logy; identifikuj skutečnou příčinu. Neprováděj naslepo opakované commity ani opakování celého workflow bez diagnostiky.
-- Oprav pouze příčinu selhání a nezaváděj nesouvisející změny ani preventivní refaktoring.
+- Oprav pouze příčinu selhání. Nezaváděj nesouvisející změny ani preventivní refaktoring.
 - Po opravě ověř nový commit a nový CI běh. PASS musí patřit k nejnovějšímu relevantnímu commitu, nikoli ke staršímu commitu před opravou.
 - Pokud selhání pochází z nesouvisejícího historického testu nebo sdílené infrastruktury, nezamlčuj ho ani jej neoznačuj za PASS. Zjisti, zda podle skutečné konfigurace blokuje povinnou CI bránu; pokud ano, pozastav postup a problém oznam uživateli. Nepřepisuj ani nevypínej testy jen proto, aby kontrola zezelenala.
 - Po opravě znovu ověř všechny povinné kontroly, které se vztahují k novému commitu. Stejné úspěšné kontroly neopakuj bez důvodu.
 
-### Povinnosti Muse při předávání dalšího města
+### Průběžný cyklus předávání měst
 
-- Muse může předat další město podle data/SEO_SEQUENCE.md, ale předání samo o sobě není povolením zahájit práci.
-- Muse i ChatGPT musí respektovat stejnou GitHub PRE-FLIGHT bránu. ChatGPT ji provádí bezprostředně před zahájením každého nového města, i když Muse již další položku předala.
-- Při FAIL nebo UNKNOWN se pořadí v data/SEO_SEQUENCE.md neposouvá, další město se nezpracovává a aktuální položka zůstává čekající/blokovaná podle skutečného stavu.
-- Po potvrzeném PASS pokračuje ChatGPT beze změny dosavadním způsobem podle produkčního promptu. Žádná část tvorby, obsahu, SEO, jazyků ani publikačního postupu se touto kontrolní bránou nemění.
+1. Muse předá ChatGPT další město podle SEO sekvence.
+2. ChatGPT provede GitHub PRE-FLIGHT kontrolu předchozího zápisu.
+3. Při PASS oznámí, že předchozí zápis je v pořádku, a začne město zadané Muse.
+4. Při FAIL oznámí problém a rovnou ho opraví. Po úspěšném ověření oznámí, že je vše v pořádku, a pokračuje stále tím městem, které zadala Muse.
+5. Při UNKNOWN oznámí, že stav nelze ověřit, a čeká; nové město nezačne.
+6. Po dokončení aktuálního města se stejný cyklus zopakuje před dalším městem.
+
+ChatGPT nesmí sám přeskočit město, změnit pořadí SEO sekvence ani si vybrat jiné město místo položky předané Muse. Pokud je nutné pořadí změnit kvůli chybě nebo blokaci, oznámí důvod a vyžádá si nové zadání dispečera.
 
 ### Povinný záznam v pracovním souhrnu
 
-Před zahájením každého města stručně uveď: kontrolovaný předchozí záznam/město, větev, poslední relevantní commit (SHA), stav CI a výsledek **PASS / FAIL / UNKNOWN**. Při PASS pokračuj. Při FAIL nebo UNKNOWN se zastav a informuj uživatele. Nikdy netvrď, že GitHub nebo CI byly zkontrolovány, pokud se kontrola skutečně neprovedla.
+Před zahájením každého města stručně uveď: město zadané Muse, kontrolovaný předchozí zápis/město, větev, nejnovější relevantní commit (SHA), stav CI a výsledek **PASS / FAIL / UNKNOWN**. Při PASS pokračuj. Při FAIL nebo UNKNOWN se zastav a informuj uživatele. Nikdy netvrď, že GitHub nebo CI byly zkontrolovány, pokud se kontrola skutečně neprovedla.
 
 ## 9. KONTROLA A DOKONČENÍ
 
