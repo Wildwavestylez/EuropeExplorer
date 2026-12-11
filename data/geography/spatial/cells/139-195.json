@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-hlinsko",
+      "name": "Hlinsko",
+      "route": "/places/czechia/hlinsko",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.761,
+        "lon": 15.906
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hlinsko",
+        "de": "Hlinsko",
+        "en": "Hlinsko",
+        "es": "Hlinsko",
+        "fr": "Hlinsko",
+        "it": "Hlinsko",
+        "nl": "Hlinsko"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-humpolec",
       "name": "Humpolec",
       "route": "/places/czechia/humpolec",
