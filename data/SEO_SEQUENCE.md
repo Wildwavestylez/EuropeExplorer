@@ -129,4 +129,12 @@ První společně potvrzené destinace v pořadí výroby:
 112. Ružomberok
 113. Turčianske Teplice
 114. Tvrdošín
+115. Krásno nad Kysucou
+116. Liptovský Hrádok
+117. Rajec
+118. Rajecké Teplice
+119. Trstená
+120. Turany
+121. Turzovka
+122. Vrútky
 <!-- SEQUENCE_END -->
