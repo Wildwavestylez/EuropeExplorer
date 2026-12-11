@@ -4,9 +4,9 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/zamberk'
 const CENTER = { lat: '50.0872', lon: '16.4659', zoom: '16' }
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/3/3d/%C5%BDamberk_Tyr%C5%A1ova_rozhledna.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:%C5%BDamberk_Tyr%C5%A1ova_rozhledna.jpg',
-  author: 'Miroslav Kočí', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_v_%C5%BDamberku_02.jpg/1280px-Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_v_%C5%BDamberku_02.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Masarykovo_n%C3%A1m%C4%9Bst%C3%AD_v_%C5%BDamberku_02.jpg',
+  author: 'Petr1888', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const COUNTRY = { cs: 'Česká republika', de: 'Tschechien', en: 'Czechia', es: 'Chequia', fr: 'Tchéquie', it: 'Cechia', nl: 'Tsjechië' }
@@ -24,7 +24,7 @@ const LANGS = {
     "story": "Žamberk vznikl ve druhé polovině 13. století v údolí Divoké Orlice, při staré cestě spojující Čechy s Kladskem a Moravou. Nejstarší písemná zmínka pochází z roku 1332; město však navázalo na starší slovanské osídlení. Historické jádro je městskou památkovou zónou kolem Masarykova náměstí s radnicí, kašnou a kostelem sv. Václava. Výraznou stopu zanechal rod Bubnů: Mikuláš z Bubna nechal roku 1575 vystavět renesanční zámek s přilehlým parkem. V nedalekých Helvíkovicích se narodil Prokop Diviš, kněz a přírodovědec spojovaný s ranými pokusy o ochranu před bleskem. Nad městem na vrchu Rozálka stojí Tyršova rozhledna. Otevřena byla roku 1932 a její silueta se stala jedním ze symbolů Žamberka, města na prahu podhůří Orlických hor.",
     "factLabel": "Věděli jste?",
     "fact": "Tyršova rozhledna na vrchu Rozálka byla slavnostně otevřena 28. října 1932. Její návrh vychází z podoby rozhledny Hýlačka u Tábora.",
-    "imageAlt": "Tyršova rozhledna na vrchu Rozálka nad Žamberkem",
+    "imageAlt": "Masarykovo náměstí s kostelem sv. Václava v Žamberku",
     "back": "Zpět na Europe Explorer"
   },
   "de": {
@@ -39,7 +39,7 @@ const LANGS = {
     "story": "Žamberk entstand in der zweiten Hälfte des 13. Jahrhunderts im Tal der Wilden Adler an einem alten Handelsweg zwischen Böhmen, Glatz und Mähren. Die älteste schriftliche Erwähnung stammt aus dem Jahr 1332. Der historische Kern ist eine Denkmalschutzzone rund um den Masaryk-Platz mit Rathaus, Brunnen und Wenzelskirche. 1575 ließ Mikuláš von Bubna ein Renaissance-Schloss mit Park errichten. Im nahen Helvíkovice wurde Prokop Diviš geboren, ein Prämonstratenser und Naturforscher, der mit frühen Versuchen zum Blitzschutz verbunden ist. Über der Stadt erhebt sich auf Rozálka der Tyrš-Aussichtsturm. Er wurde 1932 eröffnet und ist bis heute ein weithin sichtbares Wahrzeichen. Platz, Schloss und Aussichtspunkt verbinden die Geschichte der Stadt mit der Landschaft am Übergang zum Adlergebirge.",
     "factLabel": "Schon gewusst?",
     "fact": "Der Tyrš-Aussichtsturm auf Rozálka wurde am 28. Oktober 1932 feierlich eröffnet. Sein Entwurf orientiert sich am Aussichtsturm Hýlačka bei Tábor.",
-    "imageAlt": "Tyrš-Aussichtsturm auf dem Hügel Rozálka über Žamberk",
+    "imageAlt": "Masaryk-Platz mit der Wenzelskirche in Žamberk",
     "back": "Zurück zu Europe Explorer"
   },
   "en": {
@@ -54,7 +54,7 @@ const LANGS = {
     "story": "Žamberk developed in the second half of the 13th century in the valley of the Divoká Orlice, beside an old route linking Bohemia with Kłodzko and Moravia. Its earliest mention dates from 1332. The historic centre is a protected conservation zone around Masaryk Square, with the town hall and Church of St Wenceslas. In 1575, Mikuláš of Bubna built a Renaissance château with a park. Nearby Helvíkovice was the birthplace of Prokop Diviš, a Premonstratensian priest and natural philosopher associated with early lightning-protection experiments. Above Žamberk, the Tyrš Lookout Tower crowns Rozálka Hill. Opened in 1932, it has become one of the town’s best-known landmarks. The square, château and hilltop view connect local history with the gateway landscape of the Orlické Mountains.",
     "factLabel": "Did you know?",
     "fact": "The Tyrš Lookout Tower on Rozálka Hill officially opened on 28 October 1932. Its design was based on the Hýlačka lookout near Tábor.",
-    "imageAlt": "Tyrš Lookout Tower on Rozálka Hill above Žamberk",
+    "imageAlt": "Masaryk Square and the Church of St Wenceslas in Žamberk",
     "back": "Back to Europe Explorer"
   },
   "es": {
@@ -69,7 +69,7 @@ const LANGS = {
     "story": "Žamberk se desarrolló en la segunda mitad del siglo XIII en el valle del río Divoká Orlice, junto a una antigua ruta entre Bohemia, Kłodzko y Moravia. Su primera mención escrita data de 1332. El centro histórico está protegido como zona de conservación alrededor de la plaza Masaryk, con el ayuntamiento, una fuente y la iglesia de San Wenceslao. En 1575, Mikuláš de Bubna mandó construir un palacio renacentista con parque en las afueras. En la cercana Helvíkovice nació Prokop Diviš, sacerdote premonstratense y naturalista vinculado a los primeros experimentos de protección contra los rayos. Sobre la ciudad, la torre panorámica Tyrš domina la colina Rozálka. Inaugurada en 1932, es uno de los símbolos de Žamberk y de su paisaje, puerta de entrada a las estribaciones de los montes Orlické.",
     "factLabel": "¿Sabías que…?",
     "fact": "La torre panorámica Tyrš, en la colina Rozálka, se inauguró oficialmente el 28 de octubre de 1932. Su diseño se inspiró en la torre Hýlačka, cerca de Tábor.",
-    "imageAlt": "Torre panorámica Tyrš en la colina Rozálka sobre Žamberk",
+    "imageAlt": "Plaza Masaryk y la iglesia de San Wenceslao en Žamberk",
     "back": "Volver a Europe Explorer"
   },
   "fr": {
@@ -84,7 +84,7 @@ const LANGS = {
     "story": "Žamberk s’est développé dans la seconde moitié du XIIIe siècle, dans la vallée de la Divoká Orlice, le long d’une ancienne route reliant la Bohême à Kłodzko et à la Moravie. Sa première mention écrite connue date de 1332. Le centre historique est une zone de conservation autour de la place Masaryk, avec l’hôtel de ville, une fontaine et l’église Saint-Venceslas. En 1575, Mikuláš de Bubna fit construire un château Renaissance avec un parc en bordure de la ville. À Helvíkovice, tout près, naquit Prokop Diviš, prêtre prémontré et naturaliste associé aux premières expériences de protection contre la foudre. Au-dessus de Žamberk, la tour d’observation Tyrš domine la colline de Rozálka. Inaugurée en 1932, elle est devenue un repère familier aux portes des monts Orlické.",
     "factLabel": "Le saviez-vous ?",
     "fact": "La tour d’observation Tyrš, sur la colline de Rozálka, fut inaugurée le 28 octobre 1932. Son architecture reprend le modèle du belvédère Hýlačka, près de Tábor.",
-    "imageAlt": "Tour d’observation Tyrš sur la colline de Rozálka au-dessus de Žamberk",
+    "imageAlt": "Place Masaryk et église Saint-Venceslas à Žamberk",
     "back": "Retour à Europe Explorer"
   },
   "it": {
@@ -99,7 +99,7 @@ const LANGS = {
     "story": "Žamberk si sviluppò nella seconda metà del XIII secolo nella valle della Divoká Orlice, lungo un’antica via tra Boemia, Kłodzko e Moravia. La prima menzione scritta conosciuta risale al 1332. Il centro storico è tutelato come zona di conservazione attorno a piazza Masaryk, con il municipio, una fontana e la chiesa di San Venceslao. Nel 1575 Mikuláš di Bubna fece costruire un castello rinascimentale con parco ai margini della città. Nella vicina Helvíkovice nacque Prokop Diviš, sacerdote premonstratense e naturalista legato ai primi esperimenti di protezione dai fulmini. Sopra Žamberk, la torre panoramica Tyrš domina la collina di Rozálka. Inaugurata nel 1932, è uno dei simboli della città alle porte dei monti Orlické.",
     "factLabel": "Lo sapevi?",
     "fact": "La torre panoramica Tyrš sulla collina di Rozálka fu inaugurata il 28 ottobre 1932. Il progetto riprende il modello della torre Hýlačka, vicino a Tábor.",
-    "imageAlt": "Torre panoramica Tyrš sulla collina di Rozálka sopra Žamberk",
+    "imageAlt": "Piazza Masaryk e chiesa di San Venceslao a Žamberk",
     "back": "Torna a Europe Explorer"
   },
   "nl": {
@@ -114,7 +114,7 @@ const LANGS = {
     "story": "Žamberk ontwikkelde zich in de tweede helft van de dertiende eeuw in het dal van de Divoká Orlice, aan een oude route tussen Bohemen, Kłodzko en Moravië. De oudste bekende schriftelijke vermelding dateert uit 1332. De historische kern is beschermd als monumentenzone rond het Masarykplein, met het stadhuis, een fontein en de Sint-Wenceslauskerk. In 1575 liet Mikuláš van Bubna aan de rand van de stad een renaissancekasteel met park bouwen. In het nabijgelegen Helvíkovice werd Prokop Diviš geboren, een premonstratenzer priester en natuuronderzoeker die verbonden is met vroege proeven met bliksembeveiliging. Boven Žamberk staat op de heuvel Rozálka de Tyrš-uitkijktoren. Die werd in 1932 geopend en is een herkenbaar symbool van de stad aan de poort van het Adelaarsgebergte.",
     "factLabel": "Wist je dat?",
     "fact": "De Tyrš-uitkijktoren op de heuvel Rozálka werd officieel geopend op 28 oktober 1932. Het ontwerp was gebaseerd op de uitkijktoren Hýlačka bij Tábor.",
-    "imageAlt": "Tyrš-uitkijktoren op de heuvel Rozálka boven Žamberk",
+    "imageAlt": "Masarykplein met de Sint-Wenceslauskerk in Žamberk",
     "back": "Terug naar Europe Explorer"
   }
 }

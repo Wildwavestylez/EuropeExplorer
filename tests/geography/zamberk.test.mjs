@@ -16,7 +16,7 @@ test('Žamberk renders a complete localized destination page in all seven locale
     const html = await response.text()
     const failures = inspectDestinationHtml(html, { locale, slug: '/places/czechia/zamberk', name: 'Žamberk', lat: '50.0872', lon: '16.4659' })
     assert.deepEqual(failures, [], locale + ': shared destination page contract')
-    assert.ok(html.includes('Miroslav Kočí'), locale + ': image attribution')
+    assert.ok(html.includes('Petr1888'), locale + ': image attribution')
     assert.ok(html.includes('CC BY-SA 4.0'), locale + ': image license')
     assert.ok(html.includes('Prokop Diviš'), locale + ': localized editorial story')
     assert.ok(!html.includes('PSČ'), locale + ': no internal postal data')
