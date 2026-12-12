@@ -27,6 +27,14 @@
         "distance_km": 18
       },
       {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
         "id": "cz-cesky-tesin",
         "name": "Český Těšín",
         "route": "/places/czechia/cesky-tesin",
@@ -57,14 +65,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 24
-      },
-      {
-        "id": "cz-bilovec",
-        "name": "Bílovec",
-        "route": "/places/czechia/bilovec",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 25
       }
     ],
     "de": [
@@ -88,6 +88,14 @@
         "id": "cz-koprivnice",
         "name": "Nesselsdorf",
         "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 18
@@ -123,14 +131,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 24
-      },
-      {
-        "id": "cz-bilovec",
-        "name": "Bílovec",
-        "route": "/places/czechia/bilovec",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 25
       }
     ],
     "en": [
@@ -159,6 +159,14 @@
         "distance_km": 18
       },
       {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
         "id": "cz-cesky-tesin",
         "name": "Český Těšín",
         "route": "/places/czechia/cesky-tesin",
@@ -189,14 +197,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 24
-      },
-      {
-        "id": "cz-bilovec",
-        "name": "Bílovec",
-        "route": "/places/czechia/bilovec",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 25
       }
     ],
     "es": [
@@ -225,6 +225,14 @@
         "distance_km": 18
       },
       {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
         "id": "cz-cesky-tesin",
         "name": "Český Těšín",
         "route": "/places/czechia/cesky-tesin",
@@ -255,14 +263,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 24
-      },
-      {
-        "id": "cz-bilovec",
-        "name": "Bílovec",
-        "route": "/places/czechia/bilovec",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 25
       }
     ],
     "fr": [
@@ -291,6 +291,14 @@
         "distance_km": 18
       },
       {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
         "id": "cz-cesky-tesin",
         "name": "Český Těšín",
         "route": "/places/czechia/cesky-tesin",
@@ -321,14 +329,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 24
-      },
-      {
-        "id": "cz-bilovec",
-        "name": "Bílovec",
-        "route": "/places/czechia/bilovec",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 25
       }
     ],
     "it": [
@@ -357,67 +357,9 @@
         "distance_km": 18
       },
       {
-        "id": "cz-cesky-tesin",
-        "name": "Český Těšín",
-        "route": "/places/czechia/cesky-tesin",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 21
-      },
-      {
-        "id": "cz-karvina",
-        "name": "Karviná",
-        "route": "/places/czechia/karvina",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "cz-trinec",
-        "name": "Třinec",
-        "route": "/places/czechia/trinec",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "cz-bohumin",
-        "name": "Bohumín",
-        "route": "/places/czechia/bohumin",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "cz-bilovec",
-        "name": "Bílovec",
-        "route": "/places/czechia/bilovec",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 25
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-havirov",
-        "name": "Havířov",
-        "route": "/places/czechia/havirov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "cz-ostrava",
-        "name": "Ostrava",
-        "route": "/places/czechia/ostrava",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "cz-koprivnice",
-        "name": "Kopřivnice",
-        "route": "/places/czechia/koprivnice",
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 18
@@ -453,14 +395,72 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 24
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "cz-bilovec",
-        "name": "Bílovec",
-        "route": "/places/czechia/bilovec",
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 25
+        "distance_km": 12
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-cesky-tesin",
+        "name": "Český Těšín",
+        "route": "/places/czechia/cesky-tesin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-karvina",
+        "name": "Karviná",
+        "route": "/places/czechia/karvina",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-bohumin",
+        "name": "Bohumín",
+        "route": "/places/czechia/bohumin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
       }
     ]
   }
