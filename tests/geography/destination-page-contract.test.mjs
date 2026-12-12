@@ -450,3 +450,30 @@ if (!requested || requested.includes('*') || requested.includes('/places/slovaki
     }
   })
 }
+
+
+if (!requested || requested.includes('*') || requested.includes('/places/slovakia/smolenice')) {
+  test('Smolenice Castle and Driny Cave combined destination satisfies the seven-locale contract', async () => {
+    const route = await import(new URL('../../functions/[lang]/places/slovakia/smolenice.js', import.meta.url))
+    const { onRequest } = await import(new URL('../../functions/[lang]/places/_middleware.js', import.meta.url))
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+      const response = await route.onRequestGet({ params: { lang: locale } })
+      assert.equal(response.status, 200, 'Smolenice page returns HTTP 200 for ' + locale)
+      const html = await response.text()
+      assert.ok(html.includes('1280px-Smolenice_Castle.jpg'), 'Smolenice Castle photo is present for ' + locale)
+      assert.ok(html.includes('Ingo Mehling'), 'photo author attribution is present for ' + locale)
+      assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
+      assert.ok(html.includes('"@type":"TouristAttraction"'), 'combined destination is structured as a tourist attraction for ' + locale)
+      assert.ok(html.includes('lat=48.5070') && html.includes('lon=17.4173') && html.includes('zoom=14'), 'map deep link frames castle and cave together for ' + locale)
+      const rendered = await onRequest({
+        request: new Request('https://europe-explorer.org/' + locale + '/places/slovakia/smolenice'),
+        next: async () => new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8' } })
+      })
+      const page = await rendered.text()
+      assert.ok(page.includes('id="destination-discovery"'), 'Europe-wide discovery section is rendered for ' + locale)
+      assert.equal((page.match(/class="destination-discovery-card"/g) || []).length, 8, 'Smolenice shows exactly eight generated nearest destinations for ' + locale)
+      const story = extractStory(html, 'Smolenice', locale)
+      assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+    }
+  })
+}
