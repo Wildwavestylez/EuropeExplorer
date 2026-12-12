@@ -411,6 +411,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-kuks",
+      "name": "Kuks",
+      "route": "/places/czechia/kuks",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 50.3978323,
+        "lon": 15.8898261
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kuks",
+        "de": "Kuks",
+        "en": "Kuks",
+        "es": "Kuks",
+        "fr": "Kuks",
+        "it": "Kuks",
+        "nl": "Kuks"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-liberec",
       "name": "Liberec",
       "route": "/places/czechia/liberec",
