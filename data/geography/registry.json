@@ -1,7 +1,7 @@
 {
-  "registry_version": 455,
+  "registry_version": 456,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "supported_languages": [
     "cs",
     "de",
@@ -16375,6 +16375,52 @@
         "Námestovo"
       ],
       "editorial_notes": "Samostatná městská destinace Žilinského kraje v historické Oravě. Oficiální městská historie uvádí zakládací listinu z roku 1557 vydanou Františkem Thurzou, polohu na solné obchodní cestě do Polska, tržní privilegia udělená Marií Terezií 14. června 1776, význam výroby a obchodu s plátnem a zničení města při bojích 2. dubna 1945, při nichž zahynulo 64 obyvatel. Oravská přehrada byla dokončena roku 1953 a změnila podobu města i okolí. Z někdejší Slanice zůstalo návrší s barokním kostelem a kalvárií – Slanický ostrov umění; expozice Oravské galerie prezentují tradiční lidové umění a historii zatopených obcí. Reprezentativní souřadnice města 49.408333, 19.483333 vycházejí z oficiálního městského údaje 49°24'30 N, 19°29'00 E. Mapový výřez míří na historické jádro/Hviezdoslavovo námestie u kostela sv. Šimona a Júdu (49.4051, 19.4809; zoom 17). Hero fotografie Slanický ostrov umenia, Oravská priehrada.jpg, Oravská galéria v Dolnom Kubíne, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.namestovo.sk/sk/historia-mesta ; https://www.oravskagaleria.sk/oravska-galeria/priestory-oravska-galeria/slanicky-ostrov-umenia-namestovo/ ; https://slovakia.travel/slanicky-ostrov-umenia ; https://commons.wikimedia.org/wiki/File:Slanick%C3%BD_ostrov_umenia,_Oravsk%C3%A1_priehrada.jpg",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-ruzomberok",
+      "name": "Ružomberok",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/ruzomberok",
+      "source_file": "functions/[lang]/places/slovakia/ruzomberok.js",
+      "coordinates": {
+        "lat": 49.0815,
+        "lon": 19.30345
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ružomberok",
+        "de": "Ružomberok",
+        "en": "Ružomberok",
+        "es": "Ružomberok",
+        "fr": "Ružomberok",
+        "it": "Ružomberok",
+        "nl": "Ružomberok"
+      },
+      "aliases": [
+        "Rózsahegy",
+        "Rosenberg",
+        "Rozumberg",
+        "Ruzomberok",
+        "Ružomberok"
+      ],
+      "editorial_notes": "Samostatná městská destinace Žilinského kraje v historickém Liptově. Oficiální městské zdroje uvádějí první písemnou zmínku o osídlení z roku 1233 a udělení městských privilegií roku 1318, potvrzených a rozšířených roku 1340. Město leží na soutoku Revúce a Váhu mezi Velkou Fatrou, Chočskými vrchy a Nízkými Tatrami. Papírenská výroba je doložena před rokem 1725; v 19. století se rozvíjela celulózka a textilní průmysl. Historické jádro tvoří náměstí Andreje Hlinky s kostelem sv. Ondřeje a novobarokní radnicí; nedaleko stojí mauzoleum Andreje Hlinky. Součástí města je Vlkolínec, horská osada s 45 zachovalými stavbami, zapsaná na seznam UNESCO roku 1993. Reprezentativní souřadnice 49.081500, 19.303450 odpovídají poloze historické radnice na náměstí Andreje Hlinky; mapový výřez míří na náměstí (49.0813, 19.3034; zoom 17). Hero fotografie Radnica Ružomberok 1.jpg, autor xabeldiz, Wikimedia Commons, CC BY 2.0. Zdroje: https://www.ruzomberok.sk/zivot-v-meste/o-meste/zakladne-informacie/ ; https://www.ruzomberok.sk/zivot-v-meste/o-meste/historia-mesta/ ; https://slovakia.travel/en/ruzomberok ; https://whc.unesco.org/en/list/622 ; https://commons.wikimedia.org/wiki/File:Radnica_Ru%C5%BEomberok_1.jpg",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     }

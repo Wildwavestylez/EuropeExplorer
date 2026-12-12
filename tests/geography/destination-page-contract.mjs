@@ -17,6 +17,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/liptovsky-mikulas.js', slug: '/places/slovakia/liptovsky-mikulas', name: 'Liptovský Mikuláš', lat: '49.083333', lon: '19.6125', mapLat: '49.084414', mapLon: '19.613536', entityType: 'City' },
   { file: 'slovakia/martin.js', slug: '/places/slovakia/martin', name: 'Martin', lat: '49.065278', lon: '18.921944', mapLat: '49.0631', mapLon: '18.9214', entityType: 'City' },
   { file: 'slovakia/namestovo.js', slug: '/places/slovakia/namestovo', name: 'Námestovo', lat: '49.408333', lon: '19.483333', mapLat: '49.4051', mapLon: '19.4809', entityType: 'City' },
+  { file: 'slovakia/ruzomberok.js', slug: '/places/slovakia/ruzomberok', name: 'Ružomberok', lat: '49.081500', lon: '19.303450', mapLat: '49.0813', mapLon: '19.3034', entityType: 'City' },
   { file: 'slovakia/partizanske.js', slug: '/places/slovakia/partizanske', name: 'Partizánske', lat: '48.622758', lon: '18.379440', mapLat: '48.622758', mapLon: '18.379440', entityType: 'City' },
   { file: 'slovakia/banovce-nad-bebravou.js', slug: '/places/slovakia/banovce-nad-bebravou', name: 'Bánovce nad Bebravou', lat: '48.7191', lon: '18.2582', mapLat: '48.7191', mapLon: '18.2582', entityType: 'City' },
   { file: 'slovakia/hrad-dobra-voda.js', slug: '/places/slovakia/hrad-dobra-voda', name: 'Hrad Dobrá Voda', lat: '48.609547', lon: '17.528934', mapLat: '48.609547', mapLon: '17.528934', entityType: 'TouristAttraction' },
