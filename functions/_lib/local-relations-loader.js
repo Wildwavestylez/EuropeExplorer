@@ -17,6 +17,7 @@ const loaders = {
   "cz-prague-strahov-monastery": () => import("../../data/geography/local-relations/cz-prague-strahov-monastery.json", { assert: { type: "json" } }),
   "cz-prague-vysehrad": () => import("../../data/geography/local-relations/cz-prague-vysehrad.json", { assert: { type: "json" } }),
   "cz-prague-wenceslas-square": () => import("../../data/geography/local-relations/cz-prague-wenceslas-square.json", { assert: { type: "json" } }),
+  "cz-rostejn": () => import("../../data/geography/local-relations/cz-rostejn.json", { assert: { type: "json" } }),
   "it-castel-sant-angelo": () => import("../../data/geography/local-relations/it-castel-sant-angelo.json", { assert: { type: "json" } }),
   "it-colosseum": () => import("../../data/geography/local-relations/it-colosseum.json", { assert: { type: "json" } }),
   "it-pantheon": () => import("../../data/geography/local-relations/it-pantheon.json", { assert: { type: "json" } }),
