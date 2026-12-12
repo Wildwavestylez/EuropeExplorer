@@ -15,7 +15,7 @@ const lon = '18.1185847'
 const imageUrl = 'https://upload.wikimedia.org/wikipedia/commons/7/78/%C5%A0tramberk_%28CZE%29_-_general_view_of_the_town.jpg'
 
 function storyText(html) {
-  const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\\s\\S]*?<\\/h2><p>([\\s\\S]*?)<\\/p>/)
+  const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
   assert.ok(match, 'editorial story is rendered')
   return match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
 }
@@ -62,7 +62,7 @@ test('Štramberk uses the verified, credited and licensed town panorama', async 
   assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/2.5/'))
   assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:%C5%A0tramberk_%28CZE%29_-_general_view_of_the_town.jpg'))
   assert.match(html, /class="hero-photo"[^>]+width="1280" height="960" alt=/)
-  assert.match(html, /\\.hero-photo\\{display:block;width:100%;height:auto;object-fit:contain/)
+  assert.match(html, /\.hero-photo\{display:block;width:100%;height:auto;object-fit:contain/)
 })
 
 test('Štramberk participates in the automatic Europe-wide nearest-eight network', async () => {
