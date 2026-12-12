@@ -456,3 +456,7 @@
   transform-origin:50% 85%;
 }
 .fact-pin-icon:hover .fact-pin-image{transform:scale(1.12)}
+
+/* SEO destination markers share the existing fact cluster group. */
+.seo-destination-pin{background:transparent;border:0;display:flex;align-items:flex-start;justify-content:center;overflow:visible}
+.seo-destination-pin img{display:block;width:38px;height:48px;max-width:none;filter:drop-shadow(0 2px 3px #101c2bcc)}
