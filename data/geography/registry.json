@@ -1,5 +1,5 @@
 {
-  "registry_version": 384,
+  "registry_version": 385,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -14224,6 +14224,56 @@
         "Château de Pernštejn"
       ],
       "editorial_notes": "Samostatná landmark destinace s parent_id null a globálním objevováním; bez mateřské stránky obce Nedvědice. Hrad založili páni z Medlova mezi lety 1270 a 1285 na skalním hřebeni nad údolím Nedvědičky. Ve 14. a 15. století se rozvíjel jeho obranný systém, za Viléma z Pernštejna vznikly plášťové hradby, předhradí, brány a věž Čtyř ročních období. V letech 1510–1522 vznikl Rytířský sál se sklípkovou klenbou. Roku 1596 Pernštejnové hrad prodali; řada gotických a renesančních interiérů se zachovala. Hrad je částečně postaven z bílého nedvědického mramoru. Reprezentativní souřadnice areálu 49.4513703,16.3178244 dle Archeologického atlasu státního hradu Pernštejn (NPÚ, Petr Vitula, 2023); mapa zoom 16. Fotografie Pernštejn Castle.jpg, autor Андрей Романенко, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.hrad-pernstejn.cz/cs/o-hradu/historie ; https://www.hrad-pernstejn.cz/en/about/history ; https://www.hrad-pernstejn.cz/cs/jak-se-k-nam-dostanete ; https://iispp.npu.cz/mistest_public/documentDetail.htm?d-3225783-o=2&d-3225783-p=1&d-3225783-s=1&id=1793490 ; https://commons.wikimedia.org/wiki/File:Pern%C5%A1tejn_Castle.jpg",
+      "created_from": "new_destination_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-zamek-milotice",
+      "name": "Zámek Milotice",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zamek-milotice",
+      "source_file": "functions/[lang]/places/czechia/zamek-milotice.js",
+      "coordinates": {
+        "lat": 48.9547708,
+        "lon": 17.1429634
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zámek Milotice",
+        "de": "Schloss Milotice",
+        "en": "Milotice Chateau",
+        "es": "Palacio de Milotice",
+        "fr": "Château de Milotice",
+        "it": "Castello di Milotice",
+        "nl": "Kasteel Milotice"
+      },
+      "aliases": [
+        "Milotice",
+        "Zámek Milotice",
+        "Milotice Chateau",
+        "Milotitz",
+        "Schloss Milotice",
+        "Palacio de Milotice",
+        "Château de Milotice",
+        "Castello di Milotice",
+        "Kasteel Milotice"
+      ],
+      "editorial_notes": "Samostatná landmark destinace s parent_id null a globálním objevováním; bez mateřské stránky obce Milotice. Předchůdcem zámku byla vodní tvrz s dochovaným reliktem vodního příkopu. Bernard Ludvík Tovar z Enzesfeldu ji na konci 16. století přestavěl na renesanční čtyřkřídlý zámek. Po požáru roku 1663 následovala obnova s nárožními věžemi a dalším patrem. Karel Antonín Serényi uskutečnil barokní přestavbu ve dvou etapách 1719–1725 a 1738–1743; areál zahrnuje sallou terrenu, reprezentační prostory, most, jízdárnu, konírnu a oranžerie. Francouzská barokní zahrada byla založena roku 1716. Zámek byl zpřístupněn veřejnosti v roce 1948. Souřadnice areálu 48.9547708,17.1429634 dle Archeologického atlasu státního zámku Milotice (NPÚ, Petr Vitula, 2020). Fotografie Zámek Milotice.JPG, autor Jan Vykopal, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.zamek-milotice.cz/cs/o-zamkku/historie-a-majitele ; https://www.zamek-milotice.cz/en/about/history ; https://iispp.npu.cz/mistest_public/documentDetail.htm?id=1414850 ; https://commons.wikimedia.org/wiki/File:Z%C3%A1mek_Milotice.JPG",
       "created_from": "new_destination_page",
       "discovery_scope": "global"
     }
