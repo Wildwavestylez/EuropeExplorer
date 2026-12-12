@@ -434,5 +434,4 @@ První společně potvrzené destinace v pořadí výroby:
 416. Bad Gleichenberg
 417. Straden
 418. Burg Riegersburg
-419. Zotter Schokoladenmanufaktur
 <!-- SEQUENCE_END -->
