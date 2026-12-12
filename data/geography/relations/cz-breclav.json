@@ -27,6 +27,14 @@
         "distance_km": 21
       },
       {
+        "id": "cz-palava",
+        "name": "Pálava",
+        "route": "/places/czechia/palava",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
         "id": "cz-hustopece",
         "name": "Hustopeče",
         "route": "/places/czechia/hustopece",
@@ -57,14 +65,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 36
-      },
-      {
-        "id": "cz-zidlochovice",
-        "name": "Židlochovice",
-        "route": "/places/czechia/zidlochovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
       }
     ],
     "de": [
@@ -90,6 +90,14 @@
         "route": "/places/czechia/hodonin",
         "country_code": "CZ",
         "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-palava",
+        "name": "Pálava",
+        "route": "/places/czechia/palava",
+        "country_code": "CZ",
+        "type": "destination_cluster",
         "distance_km": 21
       },
       {
@@ -123,14 +131,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 36
-      },
-      {
-        "id": "cz-zidlochovice",
-        "name": "Seelowitz",
-        "route": "/places/czechia/zidlochovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
       }
     ],
     "en": [
@@ -156,6 +156,14 @@
         "route": "/places/czechia/hodonin",
         "country_code": "CZ",
         "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-palava",
+        "name": "Pálava",
+        "route": "/places/czechia/palava",
+        "country_code": "CZ",
+        "type": "destination_cluster",
         "distance_km": 21
       },
       {
@@ -186,14 +194,6 @@
         "id": "cz-pohorelice",
         "name": "Pohořelice",
         "route": "/places/czechia/pohorelice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "cz-zidlochovice",
-        "name": "Židlochovice",
-        "route": "/places/czechia/zidlochovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 36
@@ -225,6 +225,14 @@
         "distance_km": 21
       },
       {
+        "id": "cz-palava",
+        "name": "Pálava",
+        "route": "/places/czechia/palava",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
         "id": "cz-hustopece",
         "name": "Hustopeče",
         "route": "/places/czechia/hustopece",
@@ -252,14 +260,6 @@
         "id": "cz-pohorelice",
         "name": "Pohořelice",
         "route": "/places/czechia/pohorelice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "cz-zidlochovice",
-        "name": "Židlochovice",
-        "route": "/places/czechia/zidlochovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 36
@@ -291,6 +291,14 @@
         "distance_km": 21
       },
       {
+        "id": "cz-palava",
+        "name": "Pálava",
+        "route": "/places/czechia/palava",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
         "id": "cz-hustopece",
         "name": "Hustopeče",
         "route": "/places/czechia/hustopece",
@@ -318,14 +326,6 @@
         "id": "cz-pohorelice",
         "name": "Pohořelice",
         "route": "/places/czechia/pohorelice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "cz-zidlochovice",
-        "name": "Židlochovice",
-        "route": "/places/czechia/zidlochovice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 36
@@ -357,69 +357,11 @@
         "distance_km": 21
       },
       {
-        "id": "cz-hustopece",
-        "name": "Hustopeče",
-        "route": "/places/czechia/hustopece",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "sk-skalica",
-        "name": "Skalica",
-        "route": "/places/slovakia/skalica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "cz-kyjov",
-        "name": "Kyjov",
-        "route": "/places/czechia/kyjov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 33
-      },
-      {
-        "id": "cz-pohorelice",
-        "name": "Pohořelice",
-        "route": "/places/czechia/pohorelice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
-      },
-      {
-        "id": "cz-zidlochovice",
-        "name": "Židlochovice",
-        "route": "/places/czechia/zidlochovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-lednicko-valticky-areal",
-        "name": "Cultuurlandschap Lednice-Valtice",
-        "route": "/places/czechia/lednicko-valticky-areal",
+        "id": "cz-palava",
+        "name": "Pálava",
+        "route": "/places/czechia/palava",
         "country_code": "CZ",
         "type": "destination_cluster",
-        "distance_km": 7
-      },
-      {
-        "id": "cz-mikulov",
-        "name": "Mikulov",
-        "route": "/places/czechia/mikulov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "cz-hodonin",
-        "name": "Hodonín",
-        "route": "/places/czechia/hodonin",
-        "country_code": "CZ",
-        "type": "city",
         "distance_km": 21
       },
       {
@@ -453,11 +395,69 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 36
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Cultuurlandschap Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 7
       },
       {
-        "id": "cz-zidlochovice",
-        "name": "Židlochovice",
-        "route": "/places/czechia/zidlochovice",
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-palava",
+        "name": "Pálava",
+        "route": "/places/czechia/palava",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pohorelice",
+        "name": "Pohořelice",
+        "route": "/places/czechia/pohorelice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 36

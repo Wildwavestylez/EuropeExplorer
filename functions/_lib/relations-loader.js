@@ -166,6 +166,7 @@ const loaders = {
   "cz-ostrov": () => import("../../data/geography/relations/cz-ostrov.json", { assert: { type: "json" } }),
   "cz-otrokovice": () => import("../../data/geography/relations/cz-otrokovice.json", { assert: { type: "json" } }),
   "cz-pacov": () => import("../../data/geography/relations/cz-pacov.json", { assert: { type: "json" } }),
+  "cz-palava": () => import("../../data/geography/relations/cz-palava.json", { assert: { type: "json" } }),
   "cz-pardubice": () => import("../../data/geography/relations/cz-pardubice.json", { assert: { type: "json" } }),
   "cz-pelhrimov": () => import("../../data/geography/relations/cz-pelhrimov.json", { assert: { type: "json" } }),
   "cz-pisek": () => import("../../data/geography/relations/cz-pisek.json", { assert: { type: "json" } }),

@@ -287,6 +287,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-palava",
+      "name": "Pálava",
+      "route": "/places/czechia/palava",
+      "country_code": "CZ",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 48.86944,
+        "lon": 16.65024
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pálava",
+        "de": "Pálava",
+        "en": "Pálava",
+        "es": "Pálava",
+        "fr": "Pálava",
+        "it": "Pálava",
+        "nl": "Pálava"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-pohorelice",
       "name": "Pohořelice",
       "route": "/places/czechia/pohorelice",
