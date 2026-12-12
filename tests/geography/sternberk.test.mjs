@@ -56,6 +56,7 @@ test('Šternberk renders seven localized SSR pages and credited castle photograp
   const failures=inspectDestinationHtml(html,{locale,slug,name:'Šternberk',lat,lon,mapLat:lat,mapLon:lon,entityType:'City'})
   assert.deepEqual(failures,[],locale+': shared destination contract')
   assert.ok(html.indexOf('class="cta"')<html.indexOf('class="hero-photo"'),locale+': CTA precedes hero photo')
+  assert.ok(html.includes('width="1280" height="1920"'),locale+': full portrait image is not cropped')
  }
 })
 
