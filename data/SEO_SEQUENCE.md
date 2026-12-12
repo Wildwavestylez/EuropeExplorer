@@ -411,4 +411,12 @@ První společně potvrzené destinace v pořadí výroby:
 393. Mariazell
 394. Mürzzuschlag
 395. Frohnleiten
+396. Bad Blumau
+397. Bad Loipersdorf
+398. Bad Waltersdorf
+399. Friedberg
+400. Fürstenfeld
+401. Pöllau
+402. Stubenberg am See
+403. Vorau
 <!-- SEQUENCE_END -->
