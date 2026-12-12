@@ -290,9 +290,5 @@ První společně potvrzené destinace v pořadí výroby:
 273. Waidhofen an der Ybbs
 274. Haag
 275. St. Valentin
-276. Klášter Seitenstetten a historická zahrada
-277. Bazilika Sonntagberg
-278. Zámek Salaberg a Tierpark Haag
-279. Ybbsitz – historické kovářské městečko a FeRRUM
-280. Museum Ostarrichi v Neuhofenu an der Ybbs
+276. Bazilika Sonntagberg
 <!-- SEQUENCE_END -->
