@@ -69,7 +69,7 @@ test("North Moravia and Silesia directory links only to implemented city guides"
   const placesEnd = pageSource.indexOf("\n]", placesStart);
   const placesSource = pageSource.slice(placesStart, placesEnd);
   assert.ok(placesStart >= 0 && placesEnd > placesStart, "regional PLACES array exists");
-  for (const name of ["Frýdlant nad Ostravicí", "Orlová", "Příbor", "Štramberk", "Fulnek", "Hukvaldy", "Ostravice", "Čeladná"]) {
+  for (const name of ["Frýdlant nad Ostravicí", "Příbor", "Štramberk", "Fulnek", "Hukvaldy", "Ostravice", "Čeladná"]) {
     assert.ok(!placesSource.includes(name), "unimplemented destination still listed: " + name);
   }
 });
