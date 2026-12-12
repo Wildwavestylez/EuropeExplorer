@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-valasske-klobouky",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-vizovice",
+        "name": "Wisowitz",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Wsetin",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Illau",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlin",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trentschin",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Ungarisch Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Waagbistritz",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      }
+    ]
+  }
+}
