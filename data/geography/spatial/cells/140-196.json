@@ -287,6 +287,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-teplicke-skaly",
+      "name": "Teplické skály",
+      "route": "/places/czechia/teplicke-skaly",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 50.59643,
+        "lon": 16.12448
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Teplické skály",
+        "de": "Teplické Felsen",
+        "en": "Teplice Rocks",
+        "es": "Rocas de Teplice",
+        "fr": "Rochers de Teplice",
+        "it": "Rocce di Teplice",
+        "nl": "Rotsen van Teplice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-zamberk",
       "name": "Žamberk",
       "route": "/places/czechia/zamberk",

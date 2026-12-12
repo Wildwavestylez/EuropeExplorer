@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-teplicke-skaly",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Adršpašské skály",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-broumov",
+        "name": "Broumov",
+        "route": "/places/czechia/broumov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Adersbacher Felsen",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-broumov",
+        "name": "Braunau in Böhmen",
+        "route": "/places/czechia/broumov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trautenau",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Nachod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Neustadt an der Mettau",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Königinhof an der Elbe",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Adršpach Rocks",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-broumov",
+        "name": "Broumov",
+        "route": "/places/czechia/broumov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Rocas de Adršpach",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-broumov",
+        "name": "Broumov",
+        "route": "/places/czechia/broumov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Rochers d’Adršpach",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-broumov",
+        "name": "Broumov",
+        "route": "/places/czechia/broumov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Rocce di Adršpach",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-broumov",
+        "name": "Broumov",
+        "route": "/places/czechia/broumov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-adrspasske-skaly",
+        "name": "Rotsen van Adršpach",
+        "route": "/places/czechia/adrspasske-skaly",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-broumov",
+        "name": "Broumov",
+        "route": "/places/czechia/broumov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-trutnov",
+        "name": "Trutnov",
+        "route": "/places/czechia/trutnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-nachod",
+        "name": "Náchod",
+        "route": "/places/czechia/nachod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-nove-mesto-nad-metuji",
+        "name": "Nové Město nad Metují",
+        "route": "/places/czechia/nove-mesto-nad-metuji",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-dvur-kralove-nad-labem",
+        "name": "Dvůr Králové nad Labem",
+        "route": "/places/czechia/dvur-kralove-nad-labem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-jaromer",
+        "name": "Jaroměř",
+        "route": "/places/czechia/jaromer",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-dobruska",
+        "name": "Dobruška",
+        "route": "/places/czechia/dobruska",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ]
+  }
+}

@@ -380,6 +380,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-krkonose",
+      "name": "Krkonoše",
+      "route": "/places/czechia/krkonose",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 50.7,
+        "lon": 15.65
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krkonoše",
+        "de": "Riesengebirge",
+        "en": "Krkonoše Mountains",
+        "es": "Montes Krkonoše",
+        "fr": "Monts des Krkonoše",
+        "it": "Monti Krkonoše",
+        "nl": "Reuzengebergte"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-liberec",
       "name": "Liberec",
       "route": "/places/czechia/liberec",
