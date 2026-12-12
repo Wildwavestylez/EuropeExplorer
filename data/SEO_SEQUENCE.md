@@ -451,4 +451,7 @@ První společně potvrzené destinace v pořadí výroby:
 433. Villach
 434. Völkermarkt
 435. Wolfsberg
+436. Ossiacher See a Stift Ossiach – společná destinace
+437. Turracher Höhe
+438. Hochrindl
 <!-- SEQUENCE_END -->
