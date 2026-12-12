@@ -28,7 +28,7 @@ test("St Martin's Cathedral satisfies the shared destination-page contract in al
     assert.ok(html.includes("Arne Müseler"), "photo author is credited for " + locale);
     assert.ok(html.includes("CC BY-SA 4.0"), "photo licence is credited for " + locale);
     assert.ok(html.includes("/" + locale + PARENT), "localized parent-city breadcrumb is present for " + locale);
-    assert.ok(html.includes("view=map&amp;country=SK&amp;lat=48.1421&amp;lon=17.1047&amp;zoom=17&amp;lang=" + locale), "localized map deep link targets the cathedral for " + locale);
+    assert.ok(html.includes("view=map&country=SK&lat=48.1421&lon=17.1047&zoom=17&lang=" + locale), "localized map deep link targets the cathedral for " + locale);
     assert.ok(html.includes("twitter:image:alt"), "localized Twitter image alt is present for " + locale);
     assert.ok(html.includes("og:image:width"), "Open Graph image dimensions are present for " + locale);
     assert.ok(html.includes("https://www.visitbratislava.com/sights-attractions/st-martins-cathedral/"), "official Visit Bratislava reference is present in structured data for " + locale);
@@ -38,7 +38,7 @@ test("St Martin's Cathedral satisfies the shared destination-page contract in al
 
     const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/);
     assert.ok(match, "cathedral story is rendered for " + locale);
-    const story = match[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+    const story = match[1].replace(/&/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
     assert.ok(story.length >= 950 && story.length <= 1300, locale + " story length is " + story.length);
 
     const middlewareResponse = await onRequest({
