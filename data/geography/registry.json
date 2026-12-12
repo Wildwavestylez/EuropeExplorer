@@ -1,5 +1,5 @@
 {
-  "registry_version": 415,
+  "registry_version": 416,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15064,7 +15064,52 @@
       ],
       "editorial_notes": "Město v severní části Podunajské nížiny mezi Váhem a Dudváhem v Trnavském kraji. První písemná zmínka pochází z roku 1237; v 17. století získalo tržní privilegia. S městem je spojen rod Esterházyů, který zde zanechal dva významné kaštiele: renesanční sídlo Františka Esterházyho z přelomu 16. a 17. století a opevněný objekt z roku 1633, později přestavěný v romantickém neogotickém tudorovském stylu. Renesanční kaštieľ po obnově znovu otevřel 22. dubna 2026. Kostel sv. Štěpána na Hlavní ulici pochází z roku 1805 a uchovává oltář z roku 1741. Železnice dorazila do Galanty roku 1850. Reprezentativní souřadnice města 48.1894444444, 17.7266666667 vycházejí z oficiálního turistického portálu Slovakia.travel; mapový výřez je vystředěn na renesanční kaštieľ na souřadnicích 48.195227, 17.733342. Hlavní fotografie zachycuje renesanční kaštieľ; autor Pudelek, Wikimedia Commons, CC BY-SA 4.0. Vlastivedné múzeum má v súčasnosti sídlo na Hlavnej ulici 976/8.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "sk-hlohovec",
+      "name": "Hlohovec",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hlohovec",
+      "source_file": "functions/[lang]/places/slovakia/hlohovec.js",
+      "coordinates": {
+        "lat": 48.4302778,
+        "lon": 17.7994444
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hlohovec",
+        "de": "Hlohovec",
+        "en": "Hlohovec",
+        "es": "Hlohovec",
+        "fr": "Hlohovec",
+        "it": "Hlohovec",
+        "nl": "Hlohovec"
+      },
+      "aliases": [
+        "Golguz",
+        "Galgócz",
+        "Frašták",
+        "Freistadt"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Trnavském kraji na řece Váh, bez mateřské stránky. První důvěryhodná písemná zmínka je v Zoborské listině z roku 1113 pod jménem Golguz; dokument zmiňuje královský hrad nad osadou. Středověký hrad byl postupně přestavěn na sídlo rodu Erdődyů. Na přelomu 18. a 19. století vznikl šestnáctihektarový zámecký park s terasami, platanovým hájem a jezírkem. Empírové divadlo z roku 1802 je nejstarší dochovanou divadelní budovou na Slovensku; při slavnostním otevření vystoupil Ludwig van Beethoven. V centru stojí kostel sv. Michala s gotickými kořeny; bývalý františkánský klášter dnes hostí Vlastivědné múzeum. Hlohovec je známý jako město růží. Reprezentativní souřadnice města 48.4302778,17.7994444 odpovídají GPS uvedeným na Slovakia.travel (N48°25'49'' E17°47'58''); mapový výřez je vystředěn na zámek na souřadnicích 48.4191,17.7882. Hlavní fotografie zachycuje obnovené východní křídlo zámku; autor Ľuboš Repta, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/hlohovec ; https://www.hlohovec.sk/informacie-o-meste.html ; https://www.hlohovec.sk/historia.html ; https://commons.wikimedia.org/wiki/File:Hlohovec_z%C3%A1mok_18_03.jpg.",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
     }
   ],
-  "version": 388
+  "version": 389
 }
