@@ -25,9 +25,11 @@ test('Bouzov renders seven localized landmark pages with verified image and map 
   assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/3.0/'),locale+': license URL')
   assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Bouzov_Castle.jpg'),locale+': image source')
   assert.ok(html.includes('"latitude":49.705048,"longitude":16.889503'),locale+': structured coordinates')
-  const match=html.match(/<section class="story"[^>]*>[\\s\\S]*?<p>([\\s\\S]*?)<\\/p>/)
-  assert.ok(match,locale+': story')
-  const story=match[1].replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>')
+  const storyStart=html.indexOf('<section class="story"')
+  const paragraphStart=html.indexOf('<p>',storyStart)+3
+  const paragraphEnd=html.indexOf('</p>',paragraphStart)
+  assert.ok(storyStart>=0&&paragraphStart>=3&&paragraphEnd>paragraphStart,locale+': story')
+  const story=html.slice(paragraphStart,paragraphEnd).replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>')
   assert.ok(story.length>=700&&story.length<=800,locale+': story length '+story.length)
   assert.deepEqual(inspectDestinationHtml(html,{locale,slug,name:'Hrad Bouzov',lat,lon,entityType:'TouristAttraction'}),[],locale)
  }
