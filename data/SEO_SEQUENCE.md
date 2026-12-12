@@ -322,4 +322,11 @@ První společně potvrzené destinace v pořadí výroby:
 305. Stockerau
 306. Gerasdorf bei Wien
 307. Leobendorf – Burg Kreuzenstein
+308. Dürnstein
+309. Weißenkirchen in der Wachau
+310. Mautern an der Donau
+311. Spitz an der Donau
+312. Wachau – kulturní krajina UNESCO
+313. Stift Göttweig
+314. Schloss Grafenegg
 <!-- SEQUENCE_END -->
