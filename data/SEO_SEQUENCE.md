@@ -454,4 +454,10 @@ První společně potvrzené destinace v pořadí výroby:
 436. Ossiacher See a Stift Ossiach – společná destinace
 437. Turracher Höhe
 438. Hochrindl
+439. Nassfeld
+440. Lesachtal
+441. Garnitzenklamm
+442. Mauthner Klamm
+443. Kötschach-Mauthen
+444. Geopark Karnische Alpen
 <!-- SEQUENCE_END -->
