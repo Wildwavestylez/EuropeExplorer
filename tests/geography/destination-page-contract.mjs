@@ -7,6 +7,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'slovakia/mohyla-milana-rastislava-stefanika.js', slug: '/places/slovakia/mohyla-milana-rastislava-stefanika', name: 'Mohyla Milana Rastislava Štefánika', lat: '48.679444', lon: '17.563333', mapLat: '48.679444', mapLon: '17.563333', entityType: 'TouristAttraction' },
   { file: 'slovakia/dubnica-nad-vahom.js', slug: '/places/slovakia/dubnica-nad-vahom', name: 'Dubnica nad Váhom', lat: '48.962822', lon: '18.168372', mapLat: '48.962822', mapLon: '18.168372', entityType: 'City' },
   { file: 'slovakia/trencianske-teplice.js', slug: '/places/slovakia/trencianske-teplice', name: 'Trenčianske Teplice', lat: '48.909131', lon: '18.172845', mapLat: '48.909131', mapLon: '18.172845', entityType: 'City' },
   { file: 'slovakia/puchov.js', slug: '/places/slovakia/puchov', name: 'Púchov', lat: '49.119800', lon: '18.325230', mapLat: '49.119800', mapLon: '18.325230', entityType: 'City' },
