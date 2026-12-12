@@ -319,4 +319,7 @@ První společně potvrzené destinace v pořadí výroby:
 302. Drosendorf-Zissersdorf
 303. Geras
 304. Gars am Kamp
+305. Stockerau
+306. Gerasdorf bei Wien
+307. Leobendorf – Burg Kreuzenstein
 <!-- SEQUENCE_END -->
