@@ -410,4 +410,5 @@ První společně potvrzené destinace v pořadí výroby:
 392. Kapfenberg
 393. Mariazell
 394. Mürzzuschlag
+395. Frohnleiten
 <!-- SEQUENCE_END -->
