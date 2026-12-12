@@ -131,6 +131,7 @@ const loaders = {
   "cz-moravian-karst": () => import("../../data/geography/relations/cz-moravian-karst.json", { assert: { type: "json" } }),
   "cz-moravska-trebova": () => import("../../data/geography/relations/cz-moravska-trebova.json", { assert: { type: "json" } }),
   "cz-moravske-budejovice": () => import("../../data/geography/relations/cz-moravske-budejovice.json", { assert: { type: "json" } }),
+  "cz-moravsky-krumlov": () => import("../../data/geography/relations/cz-moravsky-krumlov.json", { assert: { type: "json" } }),
   "cz-most": () => import("../../data/geography/relations/cz-most.json", { assert: { type: "json" } }),
   "cz-nachod": () => import("../../data/geography/relations/cz-nachod.json", { assert: { type: "json" } }),
   "cz-namest-nad-oslavou": () => import("../../data/geography/relations/cz-namest-nad-oslavou.json", { assert: { type: "json" } }),

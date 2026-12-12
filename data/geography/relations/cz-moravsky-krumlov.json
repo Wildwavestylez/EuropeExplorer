@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-moravsky-krumlov",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-mohelenska-hadcova-step",
+        "name": "Mohelenská hadcová step",
+        "route": "/places/czechia/mohelenska-hadcova-step",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-dalesicka-prehrada",
+        "name": "Dalešická přehrada",
+        "route": "/places/czechia/dalesicka-prehrada",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-mohelenska-hadcova-step",
+        "name": "Mohelno-Serpentinensteppe",
+        "route": "/places/czechia/mohelenska-hadcova-step",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Namiest an der Oslawa",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-dalesicka-prehrada",
+        "name": "Dalešice-Stausee",
+        "route": "/places/czechia/dalesicka-prehrada",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-zidlochovice",
+        "name": "Seelowitz",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-mohelenska-hadcova-step",
+        "name": "Mohelno Serpentine Steppe",
+        "route": "/places/czechia/mohelenska-hadcova-step",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-dalesicka-prehrada",
+        "name": "Dalešice Reservoir",
+        "route": "/places/czechia/dalesicka-prehrada",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-mohelenska-hadcova-step",
+        "name": "Estepa serpentina de Mohelno",
+        "route": "/places/czechia/mohelenska-hadcova-step",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-dalesicka-prehrada",
+        "name": "Embalse de Dalešice",
+        "route": "/places/czechia/dalesicka-prehrada",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-mohelenska-hadcova-step",
+        "name": "Steppe serpentine de Mohelno",
+        "route": "/places/czechia/mohelenska-hadcova-step",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-dalesicka-prehrada",
+        "name": "Réservoir de Dalešice",
+        "route": "/places/czechia/dalesicka-prehrada",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-mohelenska-hadcova-step",
+        "name": "Steppa serpentinica di Mohelno",
+        "route": "/places/czechia/mohelenska-hadcova-step",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-dalesicka-prehrada",
+        "name": "Bacino di Dalešice",
+        "route": "/places/czechia/dalesicka-prehrada",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-mohelenska-hadcova-step",
+        "name": "Serpentijnsteppe van Mohelno",
+        "route": "/places/czechia/mohelenska-hadcova-step",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-dalesicka-prehrada",
+        "name": "Stuwmeer van Dalešice",
+        "route": "/places/czechia/dalesicka-prehrada",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      }
+    ]
+  }
+}
