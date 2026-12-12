@@ -100,7 +100,7 @@ První společně potvrzené destinace v pořadí výroby:
 83. Galanta — HOTOVO (CI #4536 spatial/source-index verification, global nearest-eight regeneration, discovery tests, photo index and production build PASS; CI #4537 seven-language page contract and story/photo/Nearest 8 tests 7/7 PASS; Cloudflare Pages deploy #4536 and #4537 PASS; page source c18e59c0; registry e3d8ed0; generated shards 1d442b0; live URL not independently verified)
 84. Hlohovec — HOTOVO (CI #4544 global spatial/source-index synchronization, nearest-eight regeneration, destination photo index, production build and Cloudflare Pages deploy PASS; CI #4547 seven-language Hlohovec story/photo/map/Nearest 8 test PASS; page source d522bd0b; registry 90f9ddb6; generated shards ad9e60ac; live URL not independently verified)
 85. Holíč — HOTOVO (CI #4554 spatial/source-index synchronization, global nearest-eight regeneration, destination photo index, focused seven-language contract and production build PASS; Cloudflare Pages deploy PASS; page source 69c33108; registry b44de0d1; generated shards from CI #4554; live URL not independently verified)
-86. Smolenice – zámek Smolenice a jeskyně Driny jako jeden celek
+86. Smolenice – zámek Smolenice a jeskyně Driny jako jeden celek — HOTOVO (CI #4567 spatial/source-index synchronization, global nearest-eight regeneration, destination photo index, focused registry tests and production build PASS; CI #4568 seven-language page contract 279/279 PASS; CI #4569 production build and Cloudflare Pages deploy PASS; page commit 8ff11175; registry 0375bb21; generated shards committed; live URL not independently verified)
 87. Šaštín-Stráže
 88. Veľký Meder
 89. Vodní dílo Gabčíkovo
