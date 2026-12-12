@@ -391,4 +391,7 @@ První společně potvrzené destinace v pořadí výroby:
 373. Podersdorf am See
 374. Lockenhaus
 375. Lutzmannsburg
+376. Bad Tatzmannsdorf
+377. Pinkafeld
+378. Stadtschlaining
 <!-- SEQUENCE_END -->
