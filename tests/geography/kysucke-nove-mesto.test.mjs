@@ -5,7 +5,7 @@ import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestin
 
 const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/slovakia/kysucke-nove-mesto')
 
-test('Kysucké Nové Mesto renders seven localized SSR pages with its verified historic-square photograph', async () => {
+test('Kysucké Nové Mesto renders seven localized SSR pages with historic-square photo and global discovery', async () => {
   assert.ok(page, 'Kysucké Nové Mesto is included in the shared destination contract')
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await onRequestGet({ params: { lang: locale } })
