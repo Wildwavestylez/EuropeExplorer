@@ -30,7 +30,7 @@ test('Chotěboř renders seven localized SSR pages, map links, stories and eight
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale)
     const html = await response.text()
-    assert.ok(html.includes('lat=49.7200&lon=15.6700&zoom=16&lang=' + locale), locale)
+    assert.ok(html.includes('lat=49.72&lon=15.67&zoom=16&lang=' + locale), locale)
     const start = html.indexOf('<section class="story"')
     const storyStart = html.indexOf('<p>', start) + 3
     const storyEnd = html.indexOf('</p>', storyStart)
