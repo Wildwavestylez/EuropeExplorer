@@ -16,8 +16,8 @@ test('Polička satisfies the shared destination contract in all seven locales', 
       lon: '16.2653'
     })
     assert.deepEqual(failures, [], 'Polička (' + locale + ') violates the shared contract: ' + failures.join(', '))
-    assert.ok(html.includes('Poli%C4%8Dka%2C_m%C4%9Bstsk%C3%A9_hradby_%283%29.jpg'), 'verified city-walls photo is present for ' + locale)
-    assert.ok(html.includes('Vlach Pavel') && html.includes('CC BY-SA 4.0'), 'photo attribution and licence are present for ' + locale)
+    assert.ok(html.includes('Poli%C4%8Dka_radnice_-_4.JPG'), 'verified city-walls photo is present for ' + locale)
+    assert.ok(html.includes('Fojsinek') && html.includes('CC BY-SA 3.0'), 'photo attribution and licence are present for ' + locale)
     const storyMatch = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
     assert.ok(storyMatch, 'Polička story is rendered for ' + locale)
     const story = storyMatch[1]
