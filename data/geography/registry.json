@@ -1,5 +1,5 @@
 {
-  "registry_version": 388,
+  "registry_version": 389,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -13038,6 +13038,53 @@
         "Bratislava Castle"
       ],
       "editorial_notes": "Samostatná památková podstránka Bratislavy v lokální skupině landmarks; není kandidátem evropské globální sítě. Městský hub zobrazuje všechny publikované bratislavské památkové stránky v samostatném přehledu.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "sk-bratislava-st-martins-cathedral",
+      "name": "Dóm sv. Martina",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/bratislava/st-martins-cathedral",
+      "source_file": "functions/[lang]/places/slovakia/bratislava/st-martins-cathedral.js",
+      "coordinates": {
+        "lat": 48.1421,
+        "lon": 17.1047
+      },
+      "parent_id": "sk-bratislava",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dóm sv. Martina",
+        "de": "St.-Martins-Dom",
+        "en": "St Martin’s Cathedral",
+        "es": "Catedral de San Martín",
+        "fr": "Cathédrale Saint-Martin",
+        "it": "Cattedrale di San Martino",
+        "nl": "Sint-Martinuskathedraal"
+      },
+      "aliases": [
+        "Katedrála svätého Martina",
+        "St Martin's Cathedral",
+        "St Martinsdom",
+        "St Martin's Minster"
+      ],
+      "editorial_notes": "Samostatná památková podstránka Bratislavy v lokální skupině landmarks. Gotická trojlodní katedrála vznikala od 14. století; korunovační chrám uherských panovníků v letech 1563–1830, celkem 19 korunovací včetně Marie Terezie roku 1741. Věž po požáru způsobeném bleskem roku 1833 získala novogotickou podobu a nese pozlacenou repliku uherské koruny na polštáři. Reprezentativní bod: 48.1421, 17.1047. Fotografie Arne Müseler, Wikimedia Commons, CC BY-SA 4.0. Zdroje: Visit Bratislava, Slovakia.travel a oficiální stránka katedrály. Městský hub zobrazuje všechny publikované bratislavské památkové stránky v lokálním přehledu.",
       "created_from": "landmark_landing_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
