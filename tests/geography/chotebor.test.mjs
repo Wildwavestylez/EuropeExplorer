@@ -19,6 +19,7 @@ test('Chotěboř is registered at the verified town-centre coordinates and belon
   assert.deepEqual(item.coordinates, { lat: Number(lat), lon: Number(lon) })
   assert.equal(item.publication_status, 'source_implemented')
   assert.equal(item.deployment_verified, false)
+  assert.ok(!item.editorial_notes.includes('městským muzeem'))
   assert.deepEqual(item.supported_languages, locales)
   const region = regionRegistry.regions.find(entry => entry.id === 'cz-vysocina')
   assert.ok(region)
@@ -45,6 +46,8 @@ test('Chotěboř renders seven localized SSR pages, map links, stories and eight
 test('Chotěboř uses the verified castle photograph with complete attribution', async () => {
   const html = await (await onRequestGet({ params: { lang: 'cs' } })).text()
   assert.ok(html.includes('MartinVeselka'))
+  assert.ok(html.includes('veřejnosti nepřístupný'))
+  assert.ok(!html.includes('městské muzeum'))
   assert.ok(html.includes('CC BY-SA 4.0'))
   assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'))
   assert.ok(html.includes('https://commons.wikimedia.org/wiki/File:Chot%C4%9Bbo%C5%99_-_z%C3%A1mek_%281%29.JPG'))
