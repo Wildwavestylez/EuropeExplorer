@@ -292,6 +292,7 @@ const loaders = {
   "sk-bytca": () => import("../../data/geography/relations/sk-bytca.json", { assert: { type: "json" } }),
   "sk-cadca": () => import("../../data/geography/relations/sk-cadca.json", { assert: { type: "json" } }),
   "sk-cerveny-kamen": () => import("../../data/geography/relations/sk-cerveny-kamen.json", { assert: { type: "json" } }),
+  "sk-dolny-kubin": () => import("../../data/geography/relations/sk-dolny-kubin.json", { assert: { type: "json" } }),
   "sk-dubnica-nad-vahom": () => import("../../data/geography/relations/sk-dubnica-nad-vahom.json", { assert: { type: "json" } }),
   "sk-dunajska-streda": () => import("../../data/geography/relations/sk-dunajska-streda.json", { assert: { type: "json" } }),
   "sk-galanta": () => import("../../data/geography/relations/sk-galanta.json", { assert: { type: "json" } }),

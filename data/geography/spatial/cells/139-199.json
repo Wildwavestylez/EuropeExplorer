@@ -1,0 +1,42 @@
+{
+  "cell_id": "139-199",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 19,
+    "maxLon": 20
+  },
+  "destinations": [
+    {
+      "id": "sk-dolny-kubin",
+      "name": "Dolný Kubín",
+      "route": "/places/slovakia/dolny-kubin",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.208889,
+        "lon": 19.295278
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dolný Kubín",
+        "de": "Dolný Kubín",
+        "en": "Dolný Kubín",
+        "es": "Dolný Kubín",
+        "fr": "Dolný Kubín",
+        "it": "Dolný Kubín",
+        "nl": "Dolný Kubín"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
