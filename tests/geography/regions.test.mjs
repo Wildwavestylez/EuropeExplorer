@@ -54,7 +54,7 @@ test("North Moravia and Silesia directory links only to implemented city guides"
   const pageSource = readFileSync(new URL("../../functions/[lang]/places/czechia/north-moravia-silesia.js", import.meta.url), "utf8");
   const region = regions.regions.find(entry => entry.id === "cz-north-moravia-silesia");
   const expected = region.destination_ids.map(id => destinations.destinations.find(entry => entry.id === id));
-  assert.equal(expected.length, 16);
+  assert.equal(expected.length, 18);
   for (const item of expected) {
     assert.ok(item, "missing destination record");
     assert.equal(item.record_status, "active", item.id);
@@ -69,7 +69,7 @@ test("North Moravia and Silesia directory links only to implemented city guides"
   const placesEnd = pageSource.indexOf("\n]", placesStart);
   const placesSource = pageSource.slice(placesStart, placesEnd);
   assert.ok(placesStart >= 0 && placesEnd > placesStart, "regional PLACES array exists");
-  for (const name of ["Frýdlant nad Ostravicí", "Orlová", "Příbor", "Štramberk", "Fulnek", "Odry", "Hukvaldy", "Ostravice", "Čeladná"]) {
+  for (const name of ["Frýdlant nad Ostravicí", "Orlová", "Příbor", "Štramberk", "Fulnek", "Hukvaldy", "Ostravice", "Čeladná"]) {
     assert.ok(!placesSource.includes(name), "unimplemented destination still listed: " + name);
   }
 });

@@ -225,8 +225,10 @@ const PLACES = [
   ['Jablunkov', '/places/czechia/jablunkov'],
   ['Karviná', '/places/czechia/karvina'],
   ['Kopřivnice', '/places/czechia/koprivnice'],
+  ['Kravaře', '/places/czechia/kravare'],
   ['Krnov', '/places/czechia/krnov'],
   ['Nový Jičín', '/places/czechia/novy-jicin'],
+  ['Odry', '/places/czechia/odry'],
   ['Opava', '/places/czechia/opava'],
   ['Ostrava', '/places/czechia/ostrava'],
   ['Třinec', '/places/czechia/trinec']
