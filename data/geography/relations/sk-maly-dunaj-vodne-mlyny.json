@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-maly-dunaj-vodne-mlyny",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-dunajska-streda",
+        "name": "Dunajská Streda",
+        "route": "/places/slovakia/dunajska-streda",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-galanta",
+        "name": "Galanta",
+        "route": "/places/slovakia/galanta",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-velky-meder",
+        "name": "Veľký Meder",
+        "route": "/places/slovakia/velky-meder",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-vodne-dielo-gabcikovo",
+        "name": "Vodní dílo Gabčíkovo",
+        "route": "/places/slovakia/vodne-dielo-gabcikovo",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-senec",
+        "name": "Senec",
+        "route": "/places/slovakia/senec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-hlohovec",
+        "name": "Hlohovec",
+        "route": "/places/slovakia/hlohovec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-dunajska-streda",
+        "name": "Dunajská Streda",
+        "route": "/places/slovakia/dunajska-streda",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-galanta",
+        "name": "Galanta",
+        "route": "/places/slovakia/galanta",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-velky-meder",
+        "name": "Veľký Meder",
+        "route": "/places/slovakia/velky-meder",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-vodne-dielo-gabcikovo",
+        "name": "Wasserkraftwerk Gabčíkovo",
+        "route": "/places/slovakia/vodne-dielo-gabcikovo",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-senec",
+        "name": "Senec",
+        "route": "/places/slovakia/senec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Tyrnau",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Bösing",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-hlohovec",
+        "name": "Hlohovec",
+        "route": "/places/slovakia/hlohovec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-dunajska-streda",
+        "name": "Dunajská Streda",
+        "route": "/places/slovakia/dunajska-streda",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-galanta",
+        "name": "Galanta",
+        "route": "/places/slovakia/galanta",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-velky-meder",
+        "name": "Veľký Meder",
+        "route": "/places/slovakia/velky-meder",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-vodne-dielo-gabcikovo",
+        "name": "Gabčíkovo Waterworks",
+        "route": "/places/slovakia/vodne-dielo-gabcikovo",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-senec",
+        "name": "Senec",
+        "route": "/places/slovakia/senec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-hlohovec",
+        "name": "Hlohovec",
+        "route": "/places/slovakia/hlohovec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-dunajska-streda",
+        "name": "Dunajská Streda",
+        "route": "/places/slovakia/dunajska-streda",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-galanta",
+        "name": "Galanta",
+        "route": "/places/slovakia/galanta",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-velky-meder",
+        "name": "Veľký Meder",
+        "route": "/places/slovakia/velky-meder",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-vodne-dielo-gabcikovo",
+        "name": "Complejo hidráulico de Gabčíkovo",
+        "route": "/places/slovakia/vodne-dielo-gabcikovo",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-senec",
+        "name": "Senec",
+        "route": "/places/slovakia/senec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-hlohovec",
+        "name": "Hlohovec",
+        "route": "/places/slovakia/hlohovec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-dunajska-streda",
+        "name": "Dunajská Streda",
+        "route": "/places/slovakia/dunajska-streda",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-galanta",
+        "name": "Galanta",
+        "route": "/places/slovakia/galanta",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-velky-meder",
+        "name": "Veľký Meder",
+        "route": "/places/slovakia/velky-meder",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-vodne-dielo-gabcikovo",
+        "name": "Aménagement hydroélectrique de Gabčíkovo",
+        "route": "/places/slovakia/vodne-dielo-gabcikovo",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-senec",
+        "name": "Senec",
+        "route": "/places/slovakia/senec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-hlohovec",
+        "name": "Hlohovec",
+        "route": "/places/slovakia/hlohovec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-dunajska-streda",
+        "name": "Dunajská Streda",
+        "route": "/places/slovakia/dunajska-streda",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-galanta",
+        "name": "Galanta",
+        "route": "/places/slovakia/galanta",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-velky-meder",
+        "name": "Veľký Meder",
+        "route": "/places/slovakia/velky-meder",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-vodne-dielo-gabcikovo",
+        "name": "Impianto idroelettrico di Gabčíkovo",
+        "route": "/places/slovakia/vodne-dielo-gabcikovo",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-senec",
+        "name": "Senec",
+        "route": "/places/slovakia/senec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-hlohovec",
+        "name": "Hlohovec",
+        "route": "/places/slovakia/hlohovec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 44
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-dunajska-streda",
+        "name": "Dunajská Streda",
+        "route": "/places/slovakia/dunajska-streda",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-galanta",
+        "name": "Galanta",
+        "route": "/places/slovakia/galanta",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-velky-meder",
+        "name": "Veľký Meder",
+        "route": "/places/slovakia/velky-meder",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-vodne-dielo-gabcikovo",
+        "name": "Waterwerken van Gabčíkovo",
+        "route": "/places/slovakia/vodne-dielo-gabcikovo",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-senec",
+        "name": "Senec",
+        "route": "/places/slovakia/senec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 43
+      },
+      {
+        "id": "sk-hlohovec",
+        "name": "Hlohovec",
+        "route": "/places/slovakia/hlohovec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 44
+      }
+    ]
+  }
+}
