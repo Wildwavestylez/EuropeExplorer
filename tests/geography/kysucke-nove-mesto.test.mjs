@@ -12,7 +12,7 @@ test('Kysucké Nové Mesto renders seven localized SSR pages with its verified h
     assert.equal(response.status, 200, locale)
     const html = await response.text()
     assert.deepEqual(inspectDestinationHtml(html, { ...page, locale }), [], locale + ' destination contract')
-    assert.ok(html.includes('Kysuck%C3%A9%20Nov%C3%A9%20Mesto%2C%20Hlavn%C3%AD%20n%C3%A1m%C4%9Bst%C3%AD.jpg'), locale + ' historic-square photograph')
+    assert.ok(html.includes('Kysuck%C3%A9_Nov%C3%A9_Mesto%2C_Hlavn%C3%AD_n%C3%A1m%C4%9Bst%C3%AD.jpg'), locale + ' historic-square photograph')
     assert.ok(html.includes('Vojtěch Dočkal') && html.includes('CC BY-SA 4.0'), locale + ' photo attribution')
     assert.ok(html.includes('width="3264" height="2176"'), locale + ' uncropped landscape image dimensions')
     assert.ok(html.includes('country=SK') && html.includes('lat=49.30515') && html.includes('lon=18.78811') && html.includes('zoom=17'), locale + ' map deep link')
