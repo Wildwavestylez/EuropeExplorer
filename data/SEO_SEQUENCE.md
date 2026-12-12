@@ -519,4 +519,6 @@ První společně potvrzené destinace v pořadí výroby:
 501. Aschach an der Donau
 502. Schlögener Schlinge
 503. Schloss Hartheim
+504. Pregarten
+505. Bad Zell
 <!-- SEQUENCE_END -->
