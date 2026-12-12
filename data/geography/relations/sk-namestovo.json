@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-namestovo",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-dolny-kubin",
+        "name": "Dolný Kubín",
+        "route": "/places/slovakia/dolny-kubin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-cadca",
+        "name": "Čadca",
+        "route": "/places/slovakia/cadca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-jablunkov",
+        "name": "Jablunkov",
+        "route": "/places/czechia/jablunkov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-dolny-kubin",
+        "name": "Dolný Kubín",
+        "route": "/places/slovakia/dolny-kubin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-cadca",
+        "name": "Čadca",
+        "route": "/places/slovakia/cadca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-jablunkov",
+        "name": "Jablunkau",
+        "route": "/places/czechia/jablunkov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "cz-trinec",
+        "name": "Trzynietz",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-dolny-kubin",
+        "name": "Dolný Kubín",
+        "route": "/places/slovakia/dolny-kubin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-cadca",
+        "name": "Čadca",
+        "route": "/places/slovakia/cadca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-jablunkov",
+        "name": "Jablunkov",
+        "route": "/places/czechia/jablunkov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-dolny-kubin",
+        "name": "Dolný Kubín",
+        "route": "/places/slovakia/dolny-kubin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-cadca",
+        "name": "Čadca",
+        "route": "/places/slovakia/cadca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-jablunkov",
+        "name": "Jablunkov",
+        "route": "/places/czechia/jablunkov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-dolny-kubin",
+        "name": "Dolný Kubín",
+        "route": "/places/slovakia/dolny-kubin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-cadca",
+        "name": "Čadca",
+        "route": "/places/slovakia/cadca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-jablunkov",
+        "name": "Jablunkov",
+        "route": "/places/czechia/jablunkov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-dolny-kubin",
+        "name": "Dolný Kubín",
+        "route": "/places/slovakia/dolny-kubin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-cadca",
+        "name": "Čadca",
+        "route": "/places/slovakia/cadca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-jablunkov",
+        "name": "Jablunkov",
+        "route": "/places/czechia/jablunkov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-dolny-kubin",
+        "name": "Dolný Kubín",
+        "route": "/places/slovakia/dolny-kubin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-cadca",
+        "name": "Čadca",
+        "route": "/places/slovakia/cadca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 50
+      },
+      {
+        "id": "sk-kysucke-nove-mesto",
+        "name": "Kysucké Nové Mesto",
+        "route": "/places/slovakia/kysucke-nove-mesto",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "cz-jablunkov",
+        "name": "Jablunkov",
+        "route": "/places/czechia/jablunkov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 55
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 56
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "cz-trinec",
+        "name": "Třinec",
+        "route": "/places/czechia/trinec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 66
+      }
+    ]
+  }
+}

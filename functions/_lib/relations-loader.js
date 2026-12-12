@@ -316,6 +316,7 @@ const loaders = {
   "sk-modra": () => import("../../data/geography/relations/sk-modra.json", { assert: { type: "json" } }),
   "sk-mohyla-milana-rastislava-stefanika": () => import("../../data/geography/relations/sk-mohyla-milana-rastislava-stefanika.json", { assert: { type: "json" } }),
   "sk-myjava": () => import("../../data/geography/relations/sk-myjava.json", { assert: { type: "json" } }),
+  "sk-namestovo": () => import("../../data/geography/relations/sk-namestovo.json", { assert: { type: "json" } }),
   "sk-nove-mesto-nad-vahom": () => import("../../data/geography/relations/sk-nove-mesto-nad-vahom.json", { assert: { type: "json" } }),
   "sk-partizanske": () => import("../../data/geography/relations/sk-partizanske.json", { assert: { type: "json" } }),
   "sk-pezinok": () => import("../../data/geography/relations/sk-pezinok.json", { assert: { type: "json" } }),

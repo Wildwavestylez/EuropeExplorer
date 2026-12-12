@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-namestovo",
+      "name": "Námestovo",
+      "route": "/places/slovakia/namestovo",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.408333,
+        "lon": 19.483333
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Námestovo",
+        "de": "Námestovo",
+        "en": "Námestovo",
+        "es": "Námestovo",
+        "fr": "Námestovo",
+        "it": "Námestovo",
+        "nl": "Námestovo"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
