@@ -386,4 +386,7 @@ První společně potvrzené destinace v pořadí výroby:
 368. Sankt Margarethen im Burgenland
 369. Stegersbach
 370. Burg Forchtenstein
+371. Frauenkirchen
+372. Illmitz
+373. Podersdorf am See
 <!-- SEQUENCE_END -->
