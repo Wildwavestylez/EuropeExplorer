@@ -1,5 +1,5 @@
 {
-  "registry_version": 320,
+  "registry_version": 321,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12193,6 +12193,49 @@
         "Moravske Budejovice"
       ],
       "editorial_notes": "Historické město na jihozápadě Kraje Vysočina, poprvé písemně doložené roku 1231. Vzniklo u brodu přes Rokytku na Haberské stezce; historické jádro tvoří dvě pravoúhle navazující náměstí. Zámek vznikl v letech 1666–1672 přestavbou měšťanských domů a bývalé radnice; dnes v něm sídlí Muzeum řemesel Moravské Budějovice. Se sousedním kostelem sv. Jiljí jej spojuje krytá vyvýšená chodba. K nejstarším památkám patří románský karner sv. Michala. Historické jádro je městskou památkovou zónou od roku 1990.",
+      "created_from": "user_requested_city_landing_page"
+    },
+    {
+      "id": "cz-namest-nad-oslavou",
+      "name": "Náměšť nad Oslavou",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/namest-nad-oslavou",
+      "source_file": "functions/[lang]/places/czechia/namest-nad-oslavou.js",
+      "coordinates": {
+        "lat": 49.2072639,
+        "lon": 16.1584861
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Náměšť nad Oslavou",
+        "de": "Namiest an der Oslawa",
+        "en": "Náměšť nad Oslavou",
+        "es": "Náměšť nad Oslavou",
+        "fr": "Náměšť nad Oslavou",
+        "it": "Náměšť nad Oslavou",
+        "nl": "Náměšť nad Oslavou"
+      },
+      "aliases": [
+        "Namest nad Oslavou",
+        "Namiest an der Oslawa",
+        "Namiest"
+      ],
+      "editorial_notes": "Historické město v údolí Oslavy. První písemná zmínka pochází z roku 1234; Žerotínové přestavěli původní hrad v letech 1565–1578 na renesanční zámek. Barokní kamenný most přes Oslavu se sedmi oblouky a dvaceti sochami byl dokončen roku 1744. Za Haugwitzů se město stalo významným centrem hudebního života. Mapa je vystředěna na most a historické jádro; hero fotografie zobrazuje renesanční zámek.",
       "created_from": "user_requested_city_landing_page"
     }
   ],
