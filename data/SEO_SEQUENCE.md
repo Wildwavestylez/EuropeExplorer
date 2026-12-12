@@ -366,4 +366,7 @@ První společně potvrzené destinace v pořadí výroby:
 349. Bad Schönau
 350. Myrafälle
 351. Naturpark Hohe Wand
+352. Groß Gerungs
+353. Burg Rappottenstein
+272. Zwettl – včetně Stift Zwettl (klášter zahrnout do městské landing page)
 <!-- SEQUENCE_END -->
