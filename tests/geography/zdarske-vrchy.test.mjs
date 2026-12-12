@@ -12,7 +12,7 @@ const slug = '/places/czechia/zdarske-vrchy'
 const lat = '49.659183055556'
 const lon = '15.997618888889'
 
-test('Žďárské vrchy is an independent global natural-place destination across two tourism regions', () => {
+test('Žďárské vrchy is an independent global natural-place destination in its primary Vysočina region', () => {
   const item = registry.destinations.find(entry => entry.id === 'cz-zdarske-vrchy')
   assert.ok(item)
   assert.equal(item.type, 'natural_place')
@@ -23,11 +23,10 @@ test('Žďárské vrchy is an independent global natural-place destination acros
   assert.equal(item.deployment_verified, false)
   assert.deepEqual(item.coordinates, { lat: Number(lat), lon: Number(lon) })
   assert.deepEqual(item.supported_languages, SUPPORTED_DESTINATION_LOCALES)
-  for (const id of ['cz-vysocina', 'cz-east-bohemia']) {
-    const region = regions.regions.find(entry => entry.id === id)
-    assert.ok(region, id)
-    assert.ok(region.destination_ids.includes(item.id), id + ': region membership')
-  }
+  const region = regions.regions.find(entry => entry.id === 'cz-vysocina')
+  assert.ok(region)
+  assert.ok(region.destination_ids.includes(item.id), 'Vysočina: primary region membership')
+  assert.match(item.editorial_notes, /Pardubickém kraji/, 'editorial scope acknowledges the protected area crosses the regional border')
 })
 
 test('Žďárské vrchy renders complete localized SSR pages in all seven locales', async () => {
