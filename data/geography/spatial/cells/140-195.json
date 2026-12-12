@@ -690,6 +690,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-snezka",
+      "name": "Sněžka",
+      "route": "/places/czechia/snezka",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 50.7359658,
+        "lon": 15.7396608
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sněžka",
+        "de": "Schneekoppe",
+        "en": "Sněžka",
+        "es": "Monte Sněžka",
+        "fr": "Mont Sněžka",
+        "it": "Monte Sněžka",
+        "nl": "Sněžka"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-tanvald",
       "name": "Tanvald",
       "route": "/places/czechia/tanvald",

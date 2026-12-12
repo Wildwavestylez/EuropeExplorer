@@ -169,6 +169,7 @@ const loaders = {
   "cz-slany": () => import("../../data/geography/relations/cz-slany.json", { assert: { type: "json" } }),
   "cz-slavkov-u-brna": () => import("../../data/geography/relations/cz-slavkov-u-brna.json", { assert: { type: "json" } }),
   "cz-slavonice": () => import("../../data/geography/relations/cz-slavonice.json", { assert: { type: "json" } }),
+  "cz-snezka": () => import("../../data/geography/relations/cz-snezka.json", { assert: { type: "json" } }),
   "cz-sobeslav": () => import("../../data/geography/relations/cz-sobeslav.json", { assert: { type: "json" } }),
   "cz-sokolov": () => import("../../data/geography/relations/cz-sokolov.json", { assert: { type: "json" } }),
   "cz-spilberk": () => import("../../data/geography/relations/cz-spilberk.json", { assert: { type: "json" } }),
