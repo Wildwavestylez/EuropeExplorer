@@ -120,7 +120,7 @@ První společně potvrzené destinace v pořadí výroby:
 103. Hrad Tematín — HOTOVO (CI #4647 PASS: sedmijazyčný SSR/SEO/map/photo contract PASS; cílené landmark testy PASS; prostorová/source-index synchronizace PASS; inkrementální přidání do spatial network PASS; globální Nearest 8 regenerace PASS; relation shards 8/8 ve všech sedmi jazycích; destination photo index PASS; produkční build PASS; Cloudflare Pages production deployment PASS; page commit fc5f27b4; registry scope fix dca37d15; generated geography commit 5d8731a4; veřejná URL nebyla nezávisle HTTP ověřena)
 104. Manínska tiesňava — HOTOVO (CI #4663: spatial/source-index synchronizace PASS; globální Nearest 8 regenerace PASS; destination photo index PASS; cílené testy PASS; produkční build PASS; Cloudflare Pages deploy PASS)
 105. Mohyla Milana Rastislava Štefánika — HOTOVO (CI #4669 PASS; produkční build PASS; Cloudflare Pages production deploy PASS; commit 8d7bf9da)
-106. Čadca
+106. Čadca — HOTOVO (CI #4676 PASS: prostorové a source-index shardy synchronizovány; globální Nearest 8 regenerace PASS; destination photo index PASS; cílené testy PASS; produkční build PASS; Cloudflare Pages production deploy PASS; page commit f092a76f; generated geography commit e94d8feb; veřejná URL nebyla nezávisle HTTP ověřena)
 107. Dolný Kubín
 108. Kysucké Nové Mesto
 109. Liptovský Mikuláš
