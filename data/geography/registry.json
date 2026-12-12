@@ -1,5 +1,5 @@
 {
-  "registry_version": 373,
+  "registry_version": 374,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -13850,7 +13850,52 @@
       "editorial_notes": "Samostatná městská destinace v podhůří Beskyd, bez mateřské stránky malé obce. Hrad je písemně doložen roku 1211; markrabě Jan Jindřich povýšil podhradí na město 4. prosince 1359. Dominantou je válcová věž Trúba, upravená na rozhlednu na počátku 20. století. Historické centrum tvoří svažité náměstí, úzké uličky a roubené domy z 18. a 19. století. V jeskyni Šipka na Kotouči objevil K. J. Maška roku 1880 část čelisti neandertálského dítěte. Městská památková rezervace od roku 1969. Reprezentativní souřadnice: 49.591325, 18.1185847 (Náměstí). Hero fotografie: panorama města s věží Trúba z pohledu od jeskyně Šipka; autor David Paloch (Caroig), Wikimedia Commons, CC BY-SA 2.5. Zdroje: https://www.stramberk.cz/o-meste/z-historie/ ; https://www.stramberk.info/turistika-cykloturistika/pesi-turistika/mestske-informacni-centrum-namesti-strambersky-hrad-52cs.html ; https://www.visitczechia.com/en-us/things-to-do/places/landmarks/cities/t-stramberk",
       "created_from": "city_landing_page_2026",
       "discovery_scope": "global"
+    },
+    {
+      "id": "cz-bouzov",
+      "name": "Hrad Bouzov",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/bouzov",
+      "source_file": "functions/[lang]/places/czechia/bouzov.js",
+      "coordinates": {
+        "lat": 49.705048,
+        "lon": 16.889503
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Bouzov",
+        "de": "Burg Bouzov",
+        "en": "Bouzov Castle",
+        "es": "Castillo de Bouzov",
+        "fr": "Château de Bouzov",
+        "it": "Castello di Bouzov",
+        "nl": "Kasteel Bouzov"
+      },
+      "aliases": [
+        "Bouzov Castle",
+        "Burg Bouzov",
+        "Hrad Bouzov",
+        "Schloss Bouzov"
+      ],
+      "editorial_notes": "Samostatná globální památková destinace bez mateřské stránky obce Bouzov. Hrad vznikl na přelomu 13. a 14. století; Búz z Búzova je doložen roku 1317. Střežil obchodní cestu z Olomouce údolím Třebůvky k Jevíčku. Roku 1558 vyhořel; v roce 1695 jej získal Řád německých rytířů. Romantickou podobu získal přestavbou v letech 1895–1910 financovanou arcivévodou Evženem a navrženou Georgem von Hauberisserem. Má dva funkční padací mosty a padací mříž; je známý také z filmových pohádek. Od roku 1945 státní majetek, národní kulturní památka od roku 1999. Souřadnice z karty přístupnosti NPÚ: 49.705048, 16.889503. Hero fotografie: Radek Bartoš, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.hrad-bouzov.cz/cs/o-hradu/historie ; https://www.npu.cz/cs/hrady-a-zamky/tipy-na-vylet/9023-statni-hrad-bouzov ; https://www.tourism-pl-cz.eu/gallery/page/28HradBouzovCZ.pdf ; https://commons.wikimedia.org/wiki/File:Bouzov_Castle.jpg",
+      "created_from": "user_approved_standalone_global_landmark",
+      "discovery_scope": "global"
     }
   ],
-  "version": 373
+  "version": 374
 }
