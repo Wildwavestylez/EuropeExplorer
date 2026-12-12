@@ -25,6 +25,8 @@ test('Kroměříž renders a complete localized destination page in all seven lo
     assert.ok(html.includes('CC BY-SA 3.0'), locale + ': image license')
     assert.ok(html.includes('Květná zahrada') || html.includes('Flower Garden') || html.includes('Blumengarten') || html.includes('Jardín de las Flores') || html.includes('Jardin des Fleurs') || html.includes('Giardino dei Fiori') || html.includes('Bloementuin'), locale + ': localized landmark story')
     assert.ok(!html.includes('PSČ'), locale + ': no internal postal data')
+    const inscriptionDates = { cs: '5. prosince 1998', de: '5. Dezember 1998', en: '5 December 1998', es: '5 de diciembre de 1998', fr: '5 décembre 1998', it: '5 dicembre 1998', nl: '5 december 1998' }
+    assert.ok(html.includes(inscriptionDates[locale]), locale + ': UNESCO inscription date')
     const story = html.match(/<section class="story"[^>]*>[\s\S]*?<p>([\s\S]*?)<\/p>/)
     assert.ok(story, locale + ': editorial story')
     assert.ok(story[1].length >= 700 && story[1].length <= 800, locale + ': story length')
