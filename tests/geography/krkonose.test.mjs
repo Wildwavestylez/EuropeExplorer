@@ -24,7 +24,7 @@ test('Krkonoše renders a complete localized destination page in all seven local
       entityType: 'Landform'
     })
     assert.deepEqual(failures, [], locale + ': shared destination page contract')
-    assert.ok(html.toLowerCase().includes('tundra') || html.toLowerCase().includes('tundra'), locale + ': destination-specific story')
+    assert.ok(/tundra|toundra/i.test(html), locale + ': destination-specific story')
     assert.ok(html.includes('Mike-fiesta'), locale + ': image attribution')
     assert.ok(html.includes('CC BY-SA 4.0'), locale + ': image license')
     assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'), locale + ': license URL')
