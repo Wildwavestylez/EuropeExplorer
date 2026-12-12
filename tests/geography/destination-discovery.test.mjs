@@ -256,6 +256,7 @@ test("Colosseum has seven valid localized SSR pages and joins only the Rome land
 test("Bratislava is a global city hub with a separate localized index of its implemented landmarks",async()=>{
  const city=registry.destinations.find(d=>d.id==="sk-bratislava");
  const castle=registry.destinations.find(d=>d.id==="sk-bratislava-castle");
+ const ufo=registry.destinations.find(d=>d.id==="sk-bratislava-ufo");
  assert.ok(city,"Bratislava city hub exists");
  assert.equal(city.type,"city");
  assert.equal(city.discovery_scope,"global");
@@ -266,6 +267,11 @@ test("Bratislava is a global city hub with a separate localized index of its imp
  assert.equal(castle.discovery_scope,"local_cluster");
  assert.equal(castle.local_discovery_mode,"nearest_eight");
  assert.equal(castle.local_discovery_group,"landmarks");
+ assert.ok(ufo,"UFO observation tower is registered as a Bratislava landmark");
+ assert.equal(ufo.parent_id,city.id);
+ assert.equal(ufo.discovery_scope,"local_cluster");
+ assert.equal(ufo.local_discovery_mode,"nearest_eight");
+ assert.equal(ufo.local_discovery_group,"landmarks");
  for(const lang of locales){
   const source=await bratislavaRoute.onRequestGet({params:{lang}});
   assert.equal(source.status,200,lang);
@@ -283,5 +289,6 @@ test("Bratislava is a global city hub with a separate localized index of its imp
   assert.match(html,/id="destination-discovery"/,lang+" global nearest-eight remains");
   assert.ok(html.indexOf('id="destination-local-landmarks"')<html.indexOf('id="destination-discovery"'),lang+" local index precedes global nearest-eight");
   assert.ok(html.includes('href="/'+lang+castle.route+'"'),lang+" city links to Bratislava Castle");
+  assert.ok(html.includes('href="/'+lang+ufo.route+'"'),lang+" city links to the UFO observation tower");
  }
 });
