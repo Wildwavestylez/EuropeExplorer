@@ -389,4 +389,6 @@ První společně potvrzené destinace v pořadí výroby:
 371. Frauenkirchen
 372. Illmitz
 373. Podersdorf am See
+374. Lockenhaus
+375. Lutzmannsburg
 <!-- SEQUENCE_END -->
