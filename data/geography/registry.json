@@ -1,5 +1,5 @@
 {
-  "registry_version": 323,
+  "registry_version": 324,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12280,6 +12280,47 @@
       ],
       "editorial_notes": "Historické město na soutoku Oslavy a Balinky. První spolehlivá písemná zmínka pochází z roku 1281; kamenný hrad stál nad řekou již kolem roku 1230. Městská práva získalo roku 1408, renesanční jádro zahrnuje sgrafitové domy, radnici a kostel sv. Mikuláše. Hrad byl v 16. století přestavěn na zámek a po požáru roku 1723 získal barokní podobu. Město má také historickou židovskou čtvrť a v blízkosti se klene dálniční most Vysočina, vysoký 77 metrů.",
       "created_from": "user_requested_city_landing_page"
+    },
+    {
+      "id": "cz-bystrice-nad-pernstejnem",
+      "name": "Bystřice nad Pernštejnem",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/bystrice-nad-pernstejnem",
+      "source_file": "functions/[lang]/places/czechia/bystrice-nad-pernstejnem.js",
+      "coordinates": {
+        "lat": 49.523208,
+        "lon": 16.260633
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bystřice nad Pernštejnem",
+        "de": "Bystřice nad Pernštejnem",
+        "en": "Bystřice nad Pernštejnem",
+        "es": "Bystřice nad Pernštejnem",
+        "fr": "Bystřice nad Pernštejnem",
+        "it": "Bystřice nad Pernštejnem",
+        "nl": "Bystřice nad Pernštejnem"
+      },
+      "aliases": [
+        "Bystrice nad Pernstejnem",
+        "Bistritz ob Pernstein"
+      ],
+      "editorial_notes": "Historické město na Vysočině, založené ve 13. století jako správní středisko pánů z Medlova, pozdějších Pernštejnů. Listina známá z opisu z konce 13. století zmiňuje zdejší kostel už k roku 1238. Městečko bylo obchodním centrem panství; roku 1403 získalo právo odúmrti a 11. dubna 1580 bylo Rudolfem II. povýšeno na město. Po požáru roku 1841, který zničil 116 domů, kostel i radnici, byla radnice obnovena v podobě z roku 1808; dnes slouží jako městské muzeum. Hero fotografie zachycuje kostel sv. Vavřince na Masarykově náměstí."
     }
   ],
   "version": 297
