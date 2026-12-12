@@ -1,0 +1,86 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { onRequestGet } from '../../functions/[lang]/places/czechia/mohelnice.js'
+import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
+import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
+
+const registry=JSON.parse(readFileSync(new URL('../../data/geography/registry.json',import.meta.url),'utf8'))
+const regions=JSON.parse(readFileSync(new URL('../../data/geography/regions.json',import.meta.url),'utf8'))
+const sitemap=readFileSync(new URL('../../public/sitemap.xml',import.meta.url),'utf8')
+const relationShard=JSON.parse(readFileSync(new URL('../../data/geography/relations/cz-mohelnice.json',import.meta.url),'utf8'))
+const photoIndex=JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json',import.meta.url),'utf8'))
+const slug='/places/czechia/mohelnice'
+const lat='49.77668',lon='16.91867'
+const photoFile='Mohelnice_-_Square_of_Freedom.jpg'
+
+function extractStory(html){
+ const start=html.indexOf('<section class="story"')
+ const headingEnd=html.indexOf('</h2>',start)
+ const paragraphStart=html.indexOf('<p>',headingEnd)
+ const paragraphEnd=html.indexOf('</p>',paragraphStart)
+ assert.ok(start>=0&&headingEnd>=0&&paragraphStart>=0&&paragraphEnd>paragraphStart,'Mohelnice editorial story is rendered')
+ return html.slice(paragraphStart+3,paragraphEnd).replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>')
+}
+
+test('Mohelnice is an independent global city in Central Moravia',()=>{
+ const item=registry.destinations.find(entry=>entry.id==='cz-mohelnice')
+ assert.ok(item)
+ assert.equal(item.type,'city')
+ assert.equal(item.route,slug)
+ assert.equal(item.parent_id,null)
+ assert.equal(item.discovery_scope,'global')
+ assert.equal(item.publication_status,'source_implemented')
+ assert.equal(item.deployment_verified,false)
+ assert.deepEqual(item.coordinates,{lat:Number(lat),lon:Number(lon)})
+ assert.deepEqual(item.supported_languages,SUPPORTED_DESTINATION_LOCALES)
+ const region=regions.regions.find(entry=>entry.id==='cz-central-moravia')
+ assert.ok(region)
+ assert.ok(region.destination_ids.includes(item.id))
+})
+
+test('Mohelnice renders seven localized SSR pages and credited square photography',async()=>{
+ for(const locale of SUPPORTED_DESTINATION_LOCALES){
+  const response=await onRequestGet({params:{lang:locale}})
+  assert.equal(response.status,200,locale)
+  const html=await response.text()
+  const story=extractStory(html)
+  assert.ok(story.length>=700&&story.length<=800,locale+': story length '+story.length)
+  assert.ok(html.includes(photoFile),locale+': Freedom Square photo URL')
+  assert.ok(html.includes('Martina Pauerová (Power)'),locale+': photo author')
+  assert.ok(html.includes('CC BY-SA 3.0'),locale+': photo license')
+  assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/3.0/'),locale+': license URL')
+  assert.ok(html.includes('"latitude":49.77668,"longitude":16.91867'),locale+': structured coordinates')
+  assert.ok(html.includes('lat=49.77668')&&html.includes('lon=16.91867')&&html.includes('zoom=17'),locale+': map deep link')
+  const failures=inspectDestinationHtml(html,{locale,slug,name:'Mohelnice',lat,lon,mapLat:lat,mapLon:lon,entityType:'City'})
+  assert.deepEqual(failures,[],locale+': shared destination contract')
+  assert.ok(html.indexOf('class="cta"')<html.indexOf('class="hero-photo"'),locale+': CTA precedes hero photo')
+ }
+})
+
+test('Mohelnice has eight generated nearest destinations in all seven locales',async()=>{
+ assert.equal(relationShard.destination_id,'cz-mohelnice')
+ for(const locale of SUPPORTED_DESTINATION_LOCALES){
+  const nearby=relationShard.locales[locale]
+  assert.equal(nearby.length,8,locale+': exactly eight nearest destinations')
+  assert.equal(new Set(nearby.map(item=>item.id)).size,8,locale+': no duplicates')
+  assert.ok(nearby.every(item=>item.id!=='cz-mohelnice'),locale+': source destination excluded')
+  assert.deepEqual(nearby.map(item=>item.distance_km),[...nearby.map(item=>item.distance_km)].sort((a,b)=>a-b),locale+': nearest-first order')
+  const html=await destinationDiscoveryHtml(locale,'cz-mohelnice')
+  assert.equal((html.match(/class="destination-discovery-card"/g)||[]).length,8,locale+': eight rendered cards')
+ }
+})
+
+test('Mohelnice photo metadata is present in the generated destination photo index',()=>{
+ const photo=photoIndex.photos['cz-mohelnice']
+ assert.ok(photo)
+ assert.equal(photo.author,'Martina Pauerová (Power)')
+ assert.equal(photo.license,'CC BY-SA 3.0')
+ assert.equal(photo.filePage,'https://commons.wikimedia.org/wiki/File:Mohelnice_-_Square_of_Freedom.jpg')
+})
+
+test('Mohelnice is included in all seven sitemap locales',()=>{
+ for(const locale of SUPPORTED_DESTINATION_LOCALES){
+  assert.ok(sitemap.includes('https://europe-explorer.org/'+locale+slug),locale+': sitemap entry')
+ }
+})
