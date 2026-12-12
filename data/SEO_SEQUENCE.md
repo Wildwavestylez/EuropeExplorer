@@ -81,7 +81,7 @@ První společně potvrzené destinace v pořadí výroby:
 64. Hrad Pernštejn — HOTOVO (CI #4371 PASS; Cloudflare deploy PASS; live URL not independently verified)
 65. Zámek Milotice — HOTOVO (CI #4378 registry/geography/build PASS; CI #4380 focused page contract/tests/build PASS; Cloudflare deploy step PASS; live URL not independently verified)
 66. Slovanské hradiště Mikulčice — HOTOVO (CI #4392 PASS; spatial shards/nearest-eight PASS; production build PASS; Cloudflare Pages deploy PASS)
-67. Bratislava – přepracovat na hlavní městskou stránku s podstránkami po vzoru Říma a Prahy
+67. Bratislava – přepracovat na hlavní městskou stránku s podstránkami po vzoru Říma a Prahy — HOTOVO (CI #4395 localized page contract/tests/build PASS; CI #4396 global/local relation generation, build and Cloudflare Pages deploy PASS; live URL not independently verified)
 68. Bratislavský hrad – podstránka Bratislavy; použít a přepracovat existující soubor functions/[lang]/places/slovakia/bratislava/castle.js, nevytvářet duplicitní soubor ani URL
 69. Dóm sv. Martina – podstránka Bratislavy
 70. Stará radnica – podstránka Bratislavy
