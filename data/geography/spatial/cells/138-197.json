@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-zamek-milotice",
+      "name": "Zámek Milotice",
+      "route": "/places/czechia/zamek-milotice",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.9547708,
+        "lon": 17.1429634
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zámek Milotice",
+        "de": "Schloss Milotice",
+        "en": "Milotice Chateau",
+        "es": "Palacio de Milotice",
+        "fr": "Château de Milotice",
+        "it": "Castello di Milotice",
+        "nl": "Kasteel Milotice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-bratislava",
       "name": "Bratislava",
       "route": "/places/slovakia/bratislava",
