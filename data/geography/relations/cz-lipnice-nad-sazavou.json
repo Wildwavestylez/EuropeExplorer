@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-lipnice-nad-sazavou",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-chotebor",
+        "name": "Chotěboř",
+        "route": "/places/czechia/chotebor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Swietla an der Sasau",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-humpolec",
+        "name": "Humpoletz",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Deutschbrod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-chotebor",
+        "name": "Chotěboř",
+        "route": "/places/czechia/chotebor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pilgrams",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Iglau",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Tschaslau",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-chotebor",
+        "name": "Chotěboř",
+        "route": "/places/czechia/chotebor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-chotebor",
+        "name": "Chotěboř",
+        "route": "/places/czechia/chotebor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-chotebor",
+        "name": "Chotěboř",
+        "route": "/places/czechia/chotebor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-chotebor",
+        "name": "Chotěboř",
+        "route": "/places/czechia/chotebor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 12
+      },
+      {
+        "id": "cz-chotebor",
+        "name": "Chotěboř",
+        "route": "/places/czechia/chotebor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      }
+    ]
+  }
+}
