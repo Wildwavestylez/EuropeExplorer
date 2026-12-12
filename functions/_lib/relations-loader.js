@@ -92,6 +92,7 @@ const loaders = {
   "cz-klasterec-nad-ohri": () => import("../../data/geography/relations/cz-klasterec-nad-ohri.json", { assert: { type: "json" } }),
   "cz-klatovy": () => import("../../data/geography/relations/cz-klatovy.json", { assert: { type: "json" } }),
   "cz-kolin": () => import("../../data/geography/relations/cz-kolin.json", { assert: { type: "json" } }),
+  "cz-konice": () => import("../../data/geography/relations/cz-konice.json", { assert: { type: "json" } }),
   "cz-koprivnice": () => import("../../data/geography/relations/cz-koprivnice.json", { assert: { type: "json" } }),
   "cz-kostelec-nad-orlici": () => import("../../data/geography/relations/cz-kostelec-nad-orlici.json", { assert: { type: "json" } }),
   "cz-kraliky": () => import("../../data/geography/relations/cz-kraliky.json", { assert: { type: "json" } }),
