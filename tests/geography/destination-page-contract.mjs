@@ -266,6 +266,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/galanta.js', slug: '/places/slovakia/galanta', name: 'Galanta', lat: '48.189444', lon: '17.726667', mapLat: '48.195227', mapLon: '17.733342', entityType: 'City' },
   { file: 'slovakia/hlohovec.js', slug: '/places/slovakia/hlohovec', name: 'Hlohovec', lat: '48.430278', lon: '17.799444', mapLat: '48.4191', mapLon: '17.7882', entityType: 'City' },
   { file: 'slovakia/holic.js', slug: '/places/slovakia/holic', name: 'Holíč', lat: '48.807433', lon: '17.162617', mapLat: '48.8086', mapLon: '17.1567', entityType: 'City' },
+  { file: 'slovakia/sastin-straze.js', slug: '/places/slovakia/sastin-straze', name: 'Šaštín-Stráže', lat: '48.63681', lon: '17.14535', mapLat: '48.6388', mapLon: '17.1429', entityType: 'City' },
   { file: 'slovakia/smolenice.js', slug: '/places/slovakia/smolenice', name: 'Smolenice – zámek a jeskyně Driny', lat: '48.513611', lon: '17.4325', mapLat: '48.5070', mapLon: '17.4173', entityType: 'TouristAttraction' },
 ])
 

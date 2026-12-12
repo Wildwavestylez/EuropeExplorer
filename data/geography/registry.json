@@ -1,5 +1,5 @@
 {
-  "registry_version": 422,
+  "registry_version": 423,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15199,7 +15199,51 @@
       "editorial_notes": "Jedna společná turistická destinace zahrnující Smolenický zámek a jeskyni Driny; nejde o městskou mateřskou stránku ani o dvě samostatné landing pages. Zámek stojí na místě středověké pevnosti ze 14. století; současnou romantickou podobu začal budovat Jozef Pálffy na konci 19. století, stavbu přerušila první světová válka a po roce 1945 byla dokončena. Roku 1953 byl zámek předán Slovenské akademii věd. Jeskyně Driny je jedinou veřejnosti zpřístupněnou jeskyní západního Slovenska; prozkoumána 1929, otevřena 1935, turistická trasa 450 m. Reprezentativní souřadnice destinace odpovídají oficiálním GPS zámku 48°30′49″N 17°25′57″E (48.513611,17.4325); mapový výřez je vystředěn mezi zámkem a jeskyní (48.5070,17.4173; zoom 14), aby zachytil oba cíle jako jeden výlet. Hlavní fotografie Smolenice Castle.jpg, autor Ingo Mehling, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://smolenickyzamok.sav.sk/en/information/history/ ; https://www.ssj.sk/en/jaskyna/8-driny-cave ; https://slovakia.travel/en/smolenicky-zamok-chateau ; https://commons.wikimedia.org/wiki/File:Smolenice_Castle.jpg.",
       "created_from": "landmark_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-sastin-straze",
+      "name": "Šaštín-Stráže",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/sastin-straze",
+      "source_file": "functions/[lang]/places/slovakia/sastin-straze.js",
+      "coordinates": {
+        "lat": 48.63681,
+        "lon": 17.14535
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Šaštín-Stráže",
+        "de": "Šaštín-Stráže",
+        "en": "Šaštín-Stráže",
+        "es": "Šaštín-Stráže",
+        "fr": "Šaštín-Stráže",
+        "it": "Šaštín-Stráže",
+        "nl": "Šaštín-Stráže"
+      },
+      "aliases": [
+        "Šaštín",
+        "Stráže nad Myjavou",
+        "Saswar"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Trnavském kraji na Záhoří, bez mateřské stránky. Šaštín je písemně doložen roku 1218 jako Saswar; kostel ve Strážích nese letopočet 1339 a osada historicky střežila přístup ke královskému hradu v Šaštíně. Poutní tradice se váže k soše Sedmibolestné Panny Marie, kterou nechala roku 1564 zhotovit Angelika Bakičová. Pauláni získali sochu roku 1733; základní kámen poutního chrámu a kláštera byl položen roku 1736 a chrám byl vysvěcen 15. srpna 1764 za účasti Marie Terezie. Roku 1964 povýšil Pavel VI. chrám na baziliku minor, první na Slovensku. Šaštín a Stráže se spojily roku 1960. Reprezentativní souřadnice města 48.63681,17.14535; mapový výřez je vystředěn na baziliku na 48.6388,17.1429. Hlavní fotografie zachycuje baziliku s klášterem; autor Qwerty Qwertik, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mestosastinstraze.sk/mesto/o-meste/ ; https://www.mestosastinstraze.sk/mesto/o-meste/historia/ ; https://slovakia.travel/en/places-to-go/on-wanderings-through-slovakia/monastery-and-basilica-of-our-lady-of-sorrows-in-sastin-straze ; https://commons.wikimedia.org/wiki/File:Bazilika_v_%C5%A0a%C5%A1t%C3%ADne-Str%C3%A1%C5%BEach.jpg ; https://www.geonames.org/12057098/sastin-straze.html.",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
     }
   ],
-  "version": 395
+  "version": 396
 }
