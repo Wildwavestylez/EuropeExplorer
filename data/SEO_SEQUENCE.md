@@ -70,7 +70,7 @@ První společně potvrzené destinace v pořadí výroby:
 53. Radhošť — HOTOVO (CI #4324 PASS; Cloudflare deploy PASS; live URL not independently verified)
 54. Lysá hora — HOTOVO (CI #4331 PASS; Cloudflare deploy PASS; live URL not independently verified)
 55. Štramberk — HOTOVO (CI #4336 PASS; Cloudflare deploy PASS; live URL not independently verified)
-56. Hrad Bouzov
+56. Hrad Bouzov — HOTOVO (CI #4342 PASS; Cloudflare deploy PASS; live URL not independently verified)
 57. Hrad Helfštýn
 58. Kroměříž – zahrady UNESCO
 59. Velehrad
