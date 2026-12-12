@@ -369,4 +369,13 @@ První společně potvrzené destinace v pořadí výroby:
 352. Groß Gerungs
 353. Burg Rappottenstein
 272. Zwettl – včetně Stift Zwettl (klášter zahrnout do městské landing page)
+354. Burgenland – regionální rozcestník
+355. Neusiedl am See
+356. Eisenstadt
+357. Mattersburg
+358. Oberpullendorf
+359. Oberwart
+360. Güssing
+361. Jennersdorf
+362. Rust
 <!-- SEQUENCE_END -->
