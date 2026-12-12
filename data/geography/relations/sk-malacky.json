@@ -19,14 +19,6 @@
         "distance_km": 33
       },
       {
-        "id": "sk-bratislava-castle",
-        "name": "Bratislavský hrad",
-        "route": "/places/slovakia/bratislava/castle",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 33
-      },
-      {
         "id": "sk-senec",
         "name": "Senec",
         "route": "/places/slovakia/senec",
@@ -65,6 +57,14 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 42
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednicko-valtický areál",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
       }
     ],
     "de": [
@@ -82,14 +82,6 @@
         "route": "/places/slovakia/bratislava",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 33
-      },
-      {
-        "id": "sk-bratislava-castle",
-        "name": "Burg Bratislava",
-        "route": "/places/slovakia/bratislava/castle",
-        "country_code": "SK",
-        "type": "landmark",
         "distance_km": 33
       },
       {
@@ -131,6 +123,14 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 42
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Kulturlandschaft Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
       }
     ],
     "en": [
@@ -148,14 +148,6 @@
         "route": "/places/slovakia/bratislava",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 33
-      },
-      {
-        "id": "sk-bratislava-castle",
-        "name": "Bratislava Castle",
-        "route": "/places/slovakia/bratislava/castle",
-        "country_code": "SK",
-        "type": "landmark",
         "distance_km": 33
       },
       {
@@ -197,6 +189,14 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 42
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Lednice-Valtice Cultural Landscape",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
       }
     ],
     "es": [
@@ -214,14 +214,6 @@
         "route": "/places/slovakia/bratislava",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 33
-      },
-      {
-        "id": "sk-bratislava-castle",
-        "name": "Castillo de Bratislava",
-        "route": "/places/slovakia/bratislava/castle",
-        "country_code": "SK",
-        "type": "landmark",
         "distance_km": 33
       },
       {
@@ -263,6 +255,14 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 42
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paisaje cultural de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
       }
     ],
     "fr": [
@@ -280,14 +280,6 @@
         "route": "/places/slovakia/bratislava",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 33
-      },
-      {
-        "id": "sk-bratislava-castle",
-        "name": "Château de Bratislava",
-        "route": "/places/slovakia/bratislava/castle",
-        "country_code": "SK",
-        "type": "landmark",
         "distance_km": 33
       },
       {
@@ -329,6 +321,14 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 42
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paysage culturel de Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
       }
     ],
     "it": [
@@ -346,14 +346,6 @@
         "route": "/places/slovakia/bratislava",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 33
-      },
-      {
-        "id": "sk-bratislava-castle",
-        "name": "Castello di Bratislava",
-        "route": "/places/slovakia/bratislava/castle",
-        "country_code": "SK",
-        "type": "landmark",
         "distance_km": 33
       },
       {
@@ -395,6 +387,14 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 42
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Paesaggio culturale di Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
       }
     ],
     "nl": [
@@ -412,14 +412,6 @@
         "route": "/places/slovakia/bratislava",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 33
-      },
-      {
-        "id": "sk-bratislava-castle",
-        "name": "Kasteel van Bratislava",
-        "route": "/places/slovakia/bratislava/castle",
-        "country_code": "SK",
-        "type": "landmark",
         "distance_km": 33
       },
       {
@@ -461,6 +453,14 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 42
+      },
+      {
+        "id": "cz-lednicko-valticky-areal",
+        "name": "Cultuurlandschap Lednice-Valtice",
+        "route": "/places/czechia/lednicko-valticky-areal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 43
       }
     ]
   }

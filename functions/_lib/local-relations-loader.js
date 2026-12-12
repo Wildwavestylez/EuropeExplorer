@@ -32,6 +32,7 @@ const loaders = {
   "it-st-peters-square": () => import("../../data/geography/local-relations/it-st-peters-square.json", { assert: { type: "json" } }),
   "it-trevi-fountain": () => import("../../data/geography/local-relations/it-trevi-fountain.json", { assert: { type: "json" } }),
   "it-vatican-museums": () => import("../../data/geography/local-relations/it-vatican-museums.json", { assert: { type: "json" } }),
+  "sk-bratislava-castle": () => import("../../data/geography/local-relations/sk-bratislava-castle.json", { assert: { type: "json" } }),
 };
 
 export async function getLocalLandmarkRelations(id) {

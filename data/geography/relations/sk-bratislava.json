@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "sk-bratislava-castle",
-        "name": "Bratislavský hrad",
-        "route": "/places/slovakia/bratislava/castle",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 1
-      },
-      {
         "id": "sk-pezinok",
         "name": "Pezinok",
         "route": "/places/slovakia/pezinok",
@@ -65,17 +57,17 @@
         "country_code": "AT",
         "type": "landmark",
         "distance_km": 55
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 56
       }
     ],
     "de": [
-      {
-        "id": "sk-bratislava-castle",
-        "name": "Burg Bratislava",
-        "route": "/places/slovakia/bratislava/castle",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 1
-      },
       {
         "id": "sk-pezinok",
         "name": "Bösing",
@@ -131,17 +123,17 @@
         "country_code": "AT",
         "type": "landmark",
         "distance_km": 55
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 56
       }
     ],
     "en": [
-      {
-        "id": "sk-bratislava-castle",
-        "name": "Bratislava Castle",
-        "route": "/places/slovakia/bratislava/castle",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 1
-      },
       {
         "id": "sk-pezinok",
         "name": "Pezinok",
@@ -197,17 +189,17 @@
         "country_code": "AT",
         "type": "landmark",
         "distance_km": 55
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 56
       }
     ],
     "es": [
-      {
-        "id": "sk-bratislava-castle",
-        "name": "Castillo de Bratislava",
-        "route": "/places/slovakia/bratislava/castle",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 1
-      },
       {
         "id": "sk-pezinok",
         "name": "Pezinok",
@@ -263,17 +255,17 @@
         "country_code": "AT",
         "type": "landmark",
         "distance_km": 55
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Palacio de Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 56
       }
     ],
     "fr": [
-      {
-        "id": "sk-bratislava-castle",
-        "name": "Château de Bratislava",
-        "route": "/places/slovakia/bratislava/castle",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 1
-      },
       {
         "id": "sk-pezinok",
         "name": "Pezinok",
@@ -329,17 +321,17 @@
         "country_code": "AT",
         "type": "landmark",
         "distance_km": 55
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 56
       }
     ],
     "it": [
-      {
-        "id": "sk-bratislava-castle",
-        "name": "Castello di Bratislava",
-        "route": "/places/slovakia/bratislava/castle",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 1
-      },
       {
         "id": "sk-pezinok",
         "name": "Pezinok",
@@ -395,17 +387,17 @@
         "country_code": "AT",
         "type": "landmark",
         "distance_km": 55
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 56
       }
     ],
     "nl": [
-      {
-        "id": "sk-bratislava-castle",
-        "name": "Kasteel van Bratislava",
-        "route": "/places/slovakia/bratislava/castle",
-        "country_code": "SK",
-        "type": "landmark",
-        "distance_km": 1
-      },
       {
         "id": "sk-pezinok",
         "name": "Pezinok",
@@ -461,6 +453,14 @@
         "country_code": "AT",
         "type": "landmark",
         "distance_km": 55
+      },
+      {
+        "id": "at-hofburg",
+        "name": "Hofburg",
+        "route": "/places/austria/hofburg",
+        "country_code": "AT",
+        "type": "landmark",
+        "distance_km": 56
       }
     ]
   }
