@@ -1,5 +1,5 @@
 {
-  "registry_version": 326,
+  "registry_version": 327,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12406,6 +12406,54 @@
         "Lipnitzer Burg"
       ],
       "editorial_notes": "Mohutný šlechtický hrad založený kolem roku 1310 Lichtenburky na skalnatém hřebeni nad Havlíčkobrodskem. První přímá písemná zmínka pochází z roku 1314. Hrad byl v 15. století spojen s Trčky z Lípy a na počátku 16. století přestavěn na pozdně gotickou rezidenci s pozdějšími renesančními úpravami. Za třicetileté války jej obsadili Švédové; roku 1646 jej dobylo císařské vojsko. Požár 19. září 1869 z něj učinil zříceninu. Záchrana začala roku 1913, roku 1924 jej získal Klub československých turistů. Je členem lokálního památkového clusteru Lipnice nad Sázavou a nesmí vstupovat do globální sítě měst. Hero fotografie od ŠJů je licencována CC BY 4.0.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "created_from": "user_requested_landmark_landing_page"
+    },
+    {
+      "id": "cz-rostejn",
+      "name": "Hrad Roštejn",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/rostejn",
+      "source_file": "functions/[lang]/places/czechia/rostejn.js",
+      "coordinates": {
+        "lat": 49.2519644,
+        "lon": 15.4261217
+      },
+      "parent_id": "cz-telc",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Roštejn",
+        "de": "Burg Roštejn",
+        "en": "Roštejn Castle",
+        "es": "Castillo de Roštejn",
+        "fr": "Château de Roštejn",
+        "it": "Castello di Roštejn",
+        "nl": "Kasteel Roštejn"
+      },
+      "aliases": [
+        "Roštejn",
+        "Roštýn",
+        "Rosenstein",
+        "Roštejn Castle",
+        "Burg Roštejn"
+      ],
+      "editorial_notes": "Pozdně gotický hrad na skalnatém vrchu v Javořických vrších, vybudovaný pány z Hradce v první polovině 14. století; první písemná zmínka o hradu pochází z roku 1353. V druhé polovině 16. století jej Zachariáš z Hradce přestavěl na renesanční lovecké sídlo s rozsáhlou oborou. Název Rosenstein odkazuje na zlatou pětilistou růži v erbu zakladatelského rodu. Roku 1915 hrad po zásahu bleskem vyhořel; opravy začaly roku 1958, část areálu byla zpřístupněna roku 1969 a interiéry roku 1982. Rekonstrukce 2017–2020 obnovila expozice. Reprezentativní souřadnice: 49.2519644, 15.4261217; mapa zaměřena na hrad, zoom 16. Hero fotografie: 04 0007-rostejn.jpg, autor Zuzana Bínová, CC0 1.0. Zdroje: https://hrad-rostejn.cz/o-nas/historie-a-povesti/ ; https://mvji.cz/pobocky/hrad-rostejn ; https://www.vysocina.eu/turisticke-cile/hrad-rostejn ; https://commons.wikimedia.org/wiki/File:04_0007-rostejn.jpg",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks",
