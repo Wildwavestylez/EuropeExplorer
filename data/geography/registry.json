@@ -1,5 +1,5 @@
 {
-  "registry_version": 337,
+  "registry_version": 338,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12858,6 +12858,49 @@
         "Kurim"
       ],
       "editorial_notes": "Město severně od Brna s písemnou zmínkou z roku 1226 v zakládací listině kostela sv. Maří Magdalény. Renesanční zámek vznikl přestavbou tvrze v letech 1592–1594 a sloužil jako správní sídlo brněnských statků. Kostel byl v letech 1766–1772 přestavěn v pozdně barokní podobě. Kuřim byla zpustošena švédským vojskem roku 1645 a statut města získala v roce 1964. Mapa je zaměřena na náměstí 1. května, které leží mezi historickým centrem, zámkem a kostelem; střed 49.29868, 16.53124, zoom 16. Zdroje: https://www.kurim.cz/filemanager/files/26738.pdf ; https://www.kulturakurim.cz/zamek-kurim ; https://www.kulturakurim.cz/kostel-sv-mari-magdaleny ; https://www.kulturakurim.cz/vodni-kaple-sv-jana-nepomuckeho .",
+      "discovery_scope": "global",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-moravsky-krumlov",
+      "name": "Moravský Krumlov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/moravsky-krumlov",
+      "source_file": "functions/[lang]/places/czechia/moravsky-krumlov.js",
+      "coordinates": {
+        "lat": 49.049289,
+        "lon": 16.30855
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moravský Krumlov",
+        "de": "Mährisch Kromau",
+        "en": "Moravský Krumlov",
+        "es": "Moravský Krumlov",
+        "fr": "Moravský Krumlov",
+        "it": "Moravský Krumlov",
+        "nl": "Moravský Krumlov"
+      },
+      "aliases": [
+        "Mährisch Kromau",
+        "Moravsky Krumlov"
+      ],
+      "editorial_notes": "Historické město na skalnatém ostrohu nad meandrující Rokytnou. Dominantou je renesanční zámek na místě raně gotického hradu doloženého roku 1289; páni z Lipé jej přestavěli v letech 1557–1562 podle návrhu Leonarda Gara da Bissono. Dvě nádvoří a vysoké arkády. Později panství drželi Lichtenštejnové; na zámku žila kněžna Eleonora, dvorní dáma Marie Terezie. Město získalo zámek roku 2016, opravené interiéry a věž otevřelo 2022. V zámku je vystaveno 20 pláten Muchovy Slovanské epopeje. Další dominantou je kaple sv. Floriána nad městem. Reprezentativní bod a mapový střed: zámek, 49.049289, 16.308550, zoom 16. Zdroje: https://www.npu.cz/cs/ohrozene-pamatky/5690-zamek-moravsky-krumlov ; https://www.mucha-epopej.cz/zamek/ ; https://www.visitczechia.com/en-us/things-to-do/places/landmarks/cities/t-moravsky-krumlov . Hlavní foto: Ben Skála (Benfoto), Wikimedia Commons, CC BY 4.0.",
       "discovery_scope": "global",
       "created_from": "new_city_landing_page"
     }
