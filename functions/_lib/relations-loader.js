@@ -38,6 +38,7 @@ const loaders = {
   "cz-cesky-tesin": () => import("../../data/geography/relations/cz-cesky-tesin.json", { assert: { type: "json" } }),
   "cz-cheb": () => import("../../data/geography/relations/cz-cheb.json", { assert: { type: "json" } }),
   "cz-chomutov": () => import("../../data/geography/relations/cz-chomutov.json", { assert: { type: "json" } }),
+  "cz-chotebor": () => import("../../data/geography/relations/cz-chotebor.json", { assert: { type: "json" } }),
   "cz-chrudim": () => import("../../data/geography/relations/cz-chrudim.json", { assert: { type: "json" } }),
   "cz-dacice": () => import("../../data/geography/relations/cz-dacice.json", { assert: { type: "json" } }),
   "cz-decin": () => import("../../data/geography/relations/cz-decin.json", { assert: { type: "json" } }),
