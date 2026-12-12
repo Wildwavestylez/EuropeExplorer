@@ -1,5 +1,5 @@
 {
-  "registry_version": 413,
+  "registry_version": 414,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15023,7 +15023,48 @@
       ],
       "editorial_notes": "Město v srdci Žitného ostrova v Trnavském kraji na jihozápadě Slovenska. První písemná zmínka pochází z roku 1250; název odkazuje na historické tržní privilegium umožňující konání trhu každou středu. Podle městské kroniky vznikl dnešní městský celek roku 1874 spojením původní osady a okolních sídel. V historickém centru stojí původně gotický kostel Nanebevzetí Panny Marie ze 14. století, barokní Žlutý kaštieľ z první poloviny 18. století (dnes Žitnoostrovské muzeum) a Vermesova vila z přelomu 19. a 20. století. První městské koupaliště bylo otevřeno roku 1930; termální pramen byl navrtán roku 1971. Reprezentativní souřadnice 47.9927, 17.618872 odpovídají městskému centru u radnice; mapový výřez je vystředěn na historické jádro. Hlavní fotografie zachycuje Žlutý kaštieľ; autor Ľuboš Repta, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "sk-galanta",
+      "name": "Galanta",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/galanta",
+      "source_file": "functions/[lang]/places/slovakia/galanta.js",
+      "coordinates": {
+        "lat": 48.189444,
+        "lon": 17.726667
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Galanta",
+        "de": "Galanta",
+        "en": "Galanta",
+        "es": "Galanta",
+        "fr": "Galanta",
+        "it": "Galanta",
+        "nl": "Galanta"
+      },
+      "aliases": [
+        "Galánta"
+      ],
+      "editorial_notes": "Město v severní části Podunajské nížiny mezi Váhem a Dudváhem v Trnavském kraji. První písemná zmínka pochází z roku 1237; v 17. století získalo tržní privilegia. S městem je spojen rod Esterházyů, který zde zanechal dva významné kaštiele: renesanční sídlo Františka Esterházyho z přelomu 16. a 17. století a opevněný objekt z roku 1633, později přestavěný v romantickém neogotickém tudorovském stylu. Renesanční kaštieľ po obnově znovu otevřel 22. dubna 2026. Kostel sv. Štěpána na Hlavní ulici pochází z roku 1805 a uchovává oltář z roku 1741. Železnice dorazila do Galanty roku 1850. Reprezentativní souřadnice města 48.189444, 17.726667 vycházejí z oficiálního turistického portálu Slovakia.travel; mapový výřez je vystředěn na renesanční kaštieľ na souřadnicích 48.195227, 17.733342. Hlavní fotografie zachycuje renesanční kaštieľ; autor Pudelek, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "new_city_landing_page"
     }
   ],
-  "version": 386
+  "version": 387
 }
