@@ -1,0 +1,42 @@
+{
+  "cell_id": "137-197",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 17,
+    "maxLon": 18
+  },
+  "destinations": [
+    {
+      "id": "sk-dunajska-streda",
+      "name": "Dunajská Streda",
+      "route": "/places/slovakia/dunajska-streda",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.9927,
+        "lon": 17.618872
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dunajská Streda",
+        "de": "Dunajská Streda",
+        "en": "Dunajská Streda",
+        "es": "Dunajská Streda",
+        "fr": "Dunajská Streda",
+        "it": "Dunajská Streda",
+        "nl": "Dunajská Streda"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
