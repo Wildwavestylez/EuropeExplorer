@@ -17,6 +17,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/moravske-budejovice.js', slug: '/places/czechia/moravske-budejovice', name: 'Moravské Budějovice', lat: '49.05209', lon: '15.80864', mapLat: '49.0522', mapLon: '15.8090', entityType: 'City' },
   { file: 'czechia/namest-nad-oslavou.js', slug: '/places/czechia/namest-nad-oslavou', name: 'Náměšť nad Oslavou', lat: '49.2072639', lon: '16.1584861', mapLat: '49.2073', mapLon: '16.1585', entityType: 'City' },
   { file: 'czechia/velke-mezirici.js', slug: '/places/czechia/velke-mezirici', name: 'Velké Meziříčí', lat: '49.355', lon: '16.0116667', mapLat: '49.3549', mapLon: '16.0127', entityType: 'City' },
+  { file: 'czechia/bystrice-nad-pernstejnem.js', slug: '/places/czechia/bystrice-nad-pernstejnem', name: 'Bystřice nad Pernštejnem', lat: '49.523208', lon: '16.260633', mapLat: '49.523208', mapLon: '16.260633', entityType: 'City' },
   { file: 'czechia/svetla-nad-sazavou.js', slug: '/places/czechia/svetla-nad-sazavou', name: 'Světlá nad Sázavou', lat: '49.6677', lon: '15.4042', mapLat: '49.6677', mapLon: '15.4042', entityType: 'City' },
   { file: 'czechia/holice.js', slug: '/places/czechia/holice', name: 'Holice', lat: '50.068306', lon: '15.986417', mapLat: '50.068306', mapLon: '15.986417', entityType: 'City' },
   { file: 'czechia/prelouc.js', slug: '/places/czechia/prelouc', name: 'Přelouč', lat: '50.0394989', lon: '15.5613497', mapLat: '50.0394989', mapLon: '15.5613497', entityType: 'City' },
