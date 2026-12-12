@@ -1,5 +1,5 @@
 {
-  "registry_version": 383,
+  "registry_version": 384,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -14175,6 +14175,55 @@
         "Château de Bítov"
       ],
       "editorial_notes": "Samostatná památková destinace typu landmark s parent_id null a discovery_scope global; bez mateřské stránky malé obce Bítov. Hrad stojí na skalnatém ostrohu nad Želetavkou před jejím soutokem s Dyjí. Vznikl v 11. století jako přemyslovská pohraniční pevnost; první zmínka se tradičně spojuje s listinou z roku 1046, jejíž dochované znění je pozdější falzum. Ve 13. století se stal kamenným správním a obranným centrem Bítovské provincie. Lichtenburkové hrad rozšířili, Jankovští z Vlašimi přinesli renesanční úpravy a zbrojnici, za Daunů získal v 19. století novogotickou podobu. Poslední soukromý majitel Jiří Haas z Hasenfelsu shromáždil neobvyklou sbírku vycpaných psů. Reprezentativní souřadnice 48.943649,15.700588 odpovídají GPS hradu; mapa zoom 16. Hlavní fotografie: Hrad bitov.JPG, autor Lubor Kemza, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.hrad-bitov.cz/cs/o-hradu/historie ; https://www.hrad-bitov.cz/en/about/history ; https://www.hrad-bitov.cz/cs/informace-pro-navstevniky/jak-se-k-nam-dostanete ; https://commons.wikimedia.org/wiki/File:Hrad_bitov.JPG",
+      "created_from": "new_destination_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-hrad-pernstejn",
+      "name": "Hrad Pernštejn",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/hrad-pernstejn",
+      "source_file": "functions/[lang]/places/czechia/hrad-pernstejn.js",
+      "coordinates": {
+        "lat": 49.4513703,
+        "lon": 16.3178244
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Pernštejn",
+        "de": "Burg Pernštejn",
+        "en": "Pernštejn Castle",
+        "es": "Castillo de Pernštejn",
+        "fr": "Château de Pernštejn",
+        "it": "Castello di Pernštejn",
+        "nl": "Kasteel Pernštejn"
+      },
+      "aliases": [
+        "Pernštejn",
+        "Pernstein",
+        "Pernstein Castle",
+        "Pernštejn Castle",
+        "Burg Pernstein",
+        "Schloss Pernstein",
+        "Castillo de Pernštejn",
+        "Château de Pernštejn"
+      ],
+      "editorial_notes": "Samostatná landmark destinace s parent_id null a globálním objevováním; bez mateřské stránky obce Nedvědice. Hrad založili páni z Medlova mezi lety 1270 a 1285 na skalním hřebeni nad údolím Nedvědičky. Ve 14. a 15. století se rozvíjel jeho obranný systém, za Viléma z Pernštejna vznikly plášťové hradby, předhradí, brány a věž Čtyř ročních období. V letech 1510–1522 vznikl Rytířský sál se sklípkovou klenbou. Roku 1596 Pernštejnové hrad prodali; řada gotických a renesančních interiérů se zachovala. Hrad je částečně postaven z bílého nedvědického mramoru. Reprezentativní souřadnice areálu 49.4513703,16.3178244 dle Archeologického atlasu státního hradu Pernštejn (NPÚ, Petr Vitula, 2023); mapa zoom 16. Fotografie Pernštejn Castle.jpg, autor Андрей Романенко, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.hrad-pernstejn.cz/cs/o-hradu/historie ; https://www.hrad-pernstejn.cz/en/about/history ; https://www.hrad-pernstejn.cz/cs/jak-se-k-nam-dostanete ; https://iispp.npu.cz/mistest_public/documentDetail.htm?d-3225783-o=2&d-3225783-p=1&d-3225783-s=1&id=1793490 ; https://commons.wikimedia.org/wiki/File:Pern%C5%A1tejn_Castle.jpg",
       "created_from": "new_destination_page",
       "discovery_scope": "global"
     }
