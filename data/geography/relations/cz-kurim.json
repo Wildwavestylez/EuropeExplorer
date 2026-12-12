@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-kurim",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-blansko",
+        "name": "Blansko",
+        "route": "/places/czechia/blansko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-moravian-karst",
+        "name": "Moravský kras",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-boskovice",
+        "name": "Boskovice",
+        "route": "/places/czechia/boskovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-blansko",
+        "name": "Blansko",
+        "route": "/places/czechia/blansko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-moravian-karst",
+        "name": "Mährischer Karst",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-boskovice",
+        "name": "Boskovice",
+        "route": "/places/czechia/boskovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-blansko",
+        "name": "Blansko",
+        "route": "/places/czechia/blansko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-moravian-karst",
+        "name": "Moravian Karst",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-boskovice",
+        "name": "Boskovice",
+        "route": "/places/czechia/boskovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-blansko",
+        "name": "Blansko",
+        "route": "/places/czechia/blansko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-moravian-karst",
+        "name": "Karst de Moravia",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-boskovice",
+        "name": "Boskovice",
+        "route": "/places/czechia/boskovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-blansko",
+        "name": "Blansko",
+        "route": "/places/czechia/blansko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-moravian-karst",
+        "name": "Karst morave",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-boskovice",
+        "name": "Boskovice",
+        "route": "/places/czechia/boskovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-blansko",
+        "name": "Blansko",
+        "route": "/places/czechia/blansko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-moravian-karst",
+        "name": "Carso moravo",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-boskovice",
+        "name": "Boskovice",
+        "route": "/places/czechia/boskovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-blansko",
+        "name": "Blansko",
+        "route": "/places/czechia/blansko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-moravian-karst",
+        "name": "Moravische Karst",
+        "route": "/places/czechia/moravsky-kras",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-boskovice",
+        "name": "Boskovice",
+        "route": "/places/czechia/boskovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ]
+  }
+}

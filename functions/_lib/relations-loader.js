@@ -103,6 +103,7 @@ const loaders = {
   "cz-krnov": () => import("../../data/geography/relations/cz-krnov.json", { assert: { type: "json" } }),
   "cz-kromeriz": () => import("../../data/geography/relations/cz-kromeriz.json", { assert: { type: "json" } }),
   "cz-kuks": () => import("../../data/geography/relations/cz-kuks.json", { assert: { type: "json" } }),
+  "cz-kurim": () => import("../../data/geography/relations/cz-kurim.json", { assert: { type: "json" } }),
   "cz-kutna-hora": () => import("../../data/geography/relations/cz-kutna-hora.json", { assert: { type: "json" } }),
   "cz-kyjov": () => import("../../data/geography/relations/cz-kyjov.json", { assert: { type: "json" } }),
   "cz-lanskroun": () => import("../../data/geography/relations/cz-lanskroun.json", { assert: { type: "json" } }),

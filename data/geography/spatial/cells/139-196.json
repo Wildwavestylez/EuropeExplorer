@@ -248,6 +248,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-kurim",
+      "name": "Kuřim",
+      "route": "/places/czechia/kurim",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.29868,
+        "lon": 16.53124
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kuřim",
+        "de": "Kuřim",
+        "en": "Kuřim",
+        "es": "Kuřim",
+        "fr": "Kuřim",
+        "it": "Kuřim",
+        "nl": "Kuřim"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-lanskroun",
       "name": "Lanškroun",
       "route": "/places/czechia/lanskroun",
