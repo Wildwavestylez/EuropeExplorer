@@ -47,6 +47,7 @@ test('Otrokovice renders seven localized SSR pages and credited Social House pho
   const html=await response.text()
   const story=extractStory(html)
   assert.ok(story.length>=700&&story.length<=800,locale+': story length '+story.length)
+  assert.ok(story.includes('Baťov'),locale+': editorial story identifies the Baťa town')
   assert.ok(html.includes(photoFile),locale+': Social House photo URL')
   assert.ok(html.includes('Palickap'),locale+': photo author')
   assert.ok(html.includes('CC BY-SA 4.0'),locale+': photo license')
