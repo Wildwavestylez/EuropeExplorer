@@ -19,6 +19,14 @@
         "distance_km": 14
       },
       {
+        "id": "cz-batuv-kanal",
+        "name": "Baťův kanál",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 14
+      },
+      {
         "id": "cz-uhersky-brod",
         "name": "Uherský Brod",
         "route": "/places/czechia/uhersky-brod",
@@ -57,14 +65,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 25
-      },
-      {
-        "id": "cz-kromeriz",
-        "name": "Kroměříž",
-        "route": "/places/czechia/kromeriz",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 26
       }
     ],
     "de": [
@@ -82,6 +82,14 @@
         "route": "/places/czechia/veseli-nad-moravou",
         "country_code": "CZ",
         "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-batuv-kanal",
+        "name": "Baťa-Kanal",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
         "distance_km": 14
       },
       {
@@ -123,14 +131,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 25
-      },
-      {
-        "id": "cz-kromeriz",
-        "name": "Kremsier",
-        "route": "/places/czechia/kromeriz",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 26
       }
     ],
     "en": [
@@ -151,6 +151,14 @@
         "distance_km": 14
       },
       {
+        "id": "cz-batuv-kanal",
+        "name": "Baťa Canal",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 14
+      },
+      {
         "id": "cz-uhersky-brod",
         "name": "Uherský Brod",
         "route": "/places/czechia/uhersky-brod",
@@ -189,14 +197,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 25
-      },
-      {
-        "id": "cz-kromeriz",
-        "name": "Kroměříž",
-        "route": "/places/czechia/kromeriz",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 26
       }
     ],
     "es": [
@@ -217,6 +217,14 @@
         "distance_km": 14
       },
       {
+        "id": "cz-batuv-kanal",
+        "name": "Canal Baťa",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 14
+      },
+      {
         "id": "cz-uhersky-brod",
         "name": "Uherský Brod",
         "route": "/places/czechia/uhersky-brod",
@@ -255,14 +263,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 25
-      },
-      {
-        "id": "cz-kromeriz",
-        "name": "Kroměříž",
-        "route": "/places/czechia/kromeriz",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 26
       }
     ],
     "fr": [
@@ -283,6 +283,14 @@
         "distance_km": 14
       },
       {
+        "id": "cz-batuv-kanal",
+        "name": "Canal Baťa",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 14
+      },
+      {
         "id": "cz-uhersky-brod",
         "name": "Uherský Brod",
         "route": "/places/czechia/uhersky-brod",
@@ -321,14 +329,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 25
-      },
-      {
-        "id": "cz-kromeriz",
-        "name": "Kroměříž",
-        "route": "/places/czechia/kromeriz",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 26
       }
     ],
     "it": [
@@ -349,69 +349,11 @@
         "distance_km": 14
       },
       {
-        "id": "cz-uhersky-brod",
-        "name": "Uherský Brod",
-        "route": "/places/czechia/uhersky-brod",
+        "id": "cz-batuv-kanal",
+        "name": "Canale Baťa",
+        "route": "/places/czechia/batuv-kanal",
         "country_code": "CZ",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
-        "id": "cz-otrokovice",
-        "name": "Otrokovice",
-        "route": "/places/czechia/otrokovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "cz-luhacovice",
-        "name": "Luhačovice",
-        "route": "/places/czechia/luhacovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "cz-zlin",
-        "name": "Zlín",
-        "route": "/places/czechia/zlin",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "cz-kyjov",
-        "name": "Kyjov",
-        "route": "/places/czechia/kyjov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 25
-      },
-      {
-        "id": "cz-kromeriz",
-        "name": "Kroměříž",
-        "route": "/places/czechia/kromeriz",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 26
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-velehrad",
-        "name": "Velehrad",
-        "route": "/places/czechia/velehrad",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "cz-veseli-nad-moravou",
-        "name": "Veselí nad Moravou",
-        "route": "/places/czechia/veseli-nad-moravou",
-        "country_code": "CZ",
-        "type": "city",
+        "type": "destination_cluster",
         "distance_km": 14
       },
       {
@@ -453,14 +395,72 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 25
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "cz-kromeriz",
-        "name": "Kroměříž",
-        "route": "/places/czechia/kromeriz",
+        "id": "cz-velehrad",
+        "name": "Velehrad",
+        "route": "/places/czechia/velehrad",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 26
+        "distance_km": 6
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-batuv-kanal",
+        "name": "Baťa-kanaal",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-otrokovice",
+        "name": "Otrokovice",
+        "route": "/places/czechia/otrokovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
       }
     ]
   }

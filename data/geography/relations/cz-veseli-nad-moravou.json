@@ -3,6 +3,14 @@
   "locales": {
     "cs": [
       {
+        "id": "cz-batuv-kanal",
+        "name": "Baťův kanál",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 0
+      },
+      {
         "id": "cz-uherske-hradiste",
         "name": "Uherské Hradiště",
         "route": "/places/czechia/uherske-hradiste",
@@ -57,17 +65,17 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "sk-senica",
-        "name": "Senica",
-        "route": "/places/slovakia/senica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 30
       }
     ],
     "de": [
+      {
+        "id": "cz-batuv-kanal",
+        "name": "Baťa-Kanal",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 0
+      },
       {
         "id": "cz-uherske-hradiste",
         "name": "Uherské Hradiště",
@@ -123,18 +131,18 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "sk-senica",
-        "name": "Senica",
-        "route": "/places/slovakia/senica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 30
       }
     ],
     "en": [
       {
+        "id": "cz-batuv-kanal",
+        "name": "Baťa Canal",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 0
+      },
+      {
         "id": "cz-uherske-hradiste",
         "name": "Uherské Hradiště",
         "route": "/places/czechia/uherske-hradiste",
@@ -189,18 +197,18 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "sk-senica",
-        "name": "Senica",
-        "route": "/places/slovakia/senica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 30
       }
     ],
     "es": [
       {
+        "id": "cz-batuv-kanal",
+        "name": "Canal Baťa",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 0
+      },
+      {
         "id": "cz-uherske-hradiste",
         "name": "Uherské Hradiště",
         "route": "/places/czechia/uherske-hradiste",
@@ -255,18 +263,18 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "sk-senica",
-        "name": "Senica",
-        "route": "/places/slovakia/senica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 30
       }
     ],
     "fr": [
       {
+        "id": "cz-batuv-kanal",
+        "name": "Canal Baťa",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 0
+      },
+      {
         "id": "cz-uherske-hradiste",
         "name": "Uherské Hradiště",
         "route": "/places/czechia/uherske-hradiste",
@@ -321,18 +329,18 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "sk-senica",
-        "name": "Senica",
-        "route": "/places/slovakia/senica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 30
       }
     ],
     "it": [
       {
+        "id": "cz-batuv-kanal",
+        "name": "Canale Baťa",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 0
+      },
+      {
         "id": "cz-uherske-hradiste",
         "name": "Uherské Hradiště",
         "route": "/places/czechia/uherske-hradiste",
@@ -387,18 +395,18 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "sk-senica",
-        "name": "Senica",
-        "route": "/places/slovakia/senica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 30
       }
     ],
     "nl": [
       {
+        "id": "cz-batuv-kanal",
+        "name": "Baťa-kanaal",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 0
+      },
+      {
         "id": "cz-uherske-hradiste",
         "name": "Uherské Hradiště",
         "route": "/places/czechia/uherske-hradiste",
@@ -453,14 +461,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "sk-senica",
-        "name": "Senica",
-        "route": "/places/slovakia/senica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 30
       }
     ]
   }

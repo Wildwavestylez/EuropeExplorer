@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-batuv-kanal",
+      "name": "Baťův kanál",
+      "route": "/places/czechia/batuv-kanal",
+      "country_code": "CZ",
+      "type": "destination_cluster",
+      "coordinates": {
+        "lat": 48.9539,
+        "lon": 17.37298
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Baťův kanál",
+        "de": "Baťa-Kanal",
+        "en": "Baťa Canal",
+        "es": "Canal Baťa",
+        "fr": "Canal Baťa",
+        "it": "Canale Baťa",
+        "nl": "Baťa-kanaal"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-hodonin",
       "name": "Hodonín",
       "route": "/places/czechia/hodonin",

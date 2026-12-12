@@ -10,6 +10,7 @@ const loaders = {
   "at-vienna": () => import("../../data/geography/relations/at-vienna.json", { assert: { type: "json" } }),
   "cz-adrspasske-skaly": () => import("../../data/geography/relations/cz-adrspasske-skaly.json", { assert: { type: "json" } }),
   "cz-as": () => import("../../data/geography/relations/cz-as.json", { assert: { type: "json" } }),
+  "cz-batuv-kanal": () => import("../../data/geography/relations/cz-batuv-kanal.json", { assert: { type: "json" } }),
   "cz-bechyne": () => import("../../data/geography/relations/cz-bechyne.json", { assert: { type: "json" } }),
   "cz-benesov": () => import("../../data/geography/relations/cz-benesov.json", { assert: { type: "json" } }),
   "cz-beroun": () => import("../../data/geography/relations/cz-beroun.json", { assert: { type: "json" } }),
