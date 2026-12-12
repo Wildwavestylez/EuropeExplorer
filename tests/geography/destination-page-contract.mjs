@@ -6,6 +6,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  * contract. Legacy pages remain publishable while they are migrated; every new city or landmark page is added here before release and verified across all seven locales.
  */
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'czechia/pohorelice.js', slug: '/places/czechia/pohorelice', name: 'Pohořelice', lat: '48.9809', lon: '16.5236', mapLat: '48.9809', mapLon: '16.5236', entityType: 'City' },
   { file: 'czechia/moravsky-krumlov.js', slug: '/places/czechia/moravsky-krumlov', name: 'Moravský Krumlov', lat: '49.049289', lon: '16.308550', mapLat: '49.049289', mapLon: '16.308550', entityType: 'City' },
   { file: 'czechia/kurim.js', slug: '/places/czechia/kurim', name: 'Kuřim', lat: '49.29868', lon: '16.53124', mapLat: '49.29868', mapLon: '16.53124', entityType: 'City' },
   { file: 'czechia/bucovice.js', slug: '/places/czechia/bucovice', name: 'Bučovice', lat: '49.1502586', lon: '17.0030547', mapLat: '49.1502586', mapLon: '17.0030547', entityType: 'City' },
