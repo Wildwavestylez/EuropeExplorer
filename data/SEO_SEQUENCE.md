@@ -394,4 +394,17 @@ První společně potvrzené destinace v pořadí výroby:
 376. Bad Tatzmannsdorf
 377. Pinkafeld
 378. Stadtschlaining
+379. Štýrsko – regionální rozcestník
+380. Bruck an der Mur
+381. Deutschlandsberg
+382. Graz
+383. Hartberg
+384. Judenburg
+385. Leibnitz
+386. Leoben
+387. Liezen
+388. Murau
+389. Feldbach
+390. Voitsberg
+391. Weiz
 <!-- SEQUENCE_END -->
