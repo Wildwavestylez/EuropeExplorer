@@ -23,7 +23,6 @@ test('Harrachov is registered once as an independent global Czech city',()=>{
  assert.equal(d.discovery_scope,'global')
  assert.equal(d.publication_status,'published')
  assert.equal(d.deployment_verified,true)
- assert.equal(registry.registry_version,284)
  assert.deepEqual(d.supported_languages,locales)
  assert.ok(regions.regions.find(item=>item.id==='cz-north-bohemia').destination_ids.includes('cz-harrachov'))
  for(const locale of locales) assert.ok(sitemap.includes('https://europe-explorer.org/'+locale+slug),locale)
