@@ -1,5 +1,5 @@
 {
-  "registry_version": 357,
+  "registry_version": 358,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -13502,6 +13502,41 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-kravare",
+      "name": "Kravaře",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/kravare",
+      "source_file": "functions/[lang]/places/czechia/kravare.js",
+      "coordinates": {
+        "lat": 49.9325,
+        "lon": 18.004166667
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Krawarn"
+      },
+      "aliases": [
+        "Krawarn"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Hlučínsku, v českém Slezsku. První písemná zmínka pochází z roku 1224. Výraznou dominantou je vrcholně barokní zámek přestavěný Janem Rudolfem Eichendorffem v letech 1721–1728; po požáru roku 1937 byla obnovena jeho podoba a zámecká kaple sv. Michaela zůstala téměř nepoškozena. Kostel sv. Bartoloměje má renesanční věž z 1. třetiny 16. století a novogotickou loď z konce 19. století. Reprezentativní souřadnice: 49.9325, 18.004166667. Hero fotografie: nádvoří zámku Kravaře; autor Palickap, Wikimedia Commons, CC BY 4.0. Zdroje: https://www.kravare.cz/mesto/pro-turisty/region/kravare/ ; https://www.kravare.cz/mesto/historie-mesta/historie-kravar-33cs.html ; https://www.zamekkravare.cz/o-zamku/historie/ ; https://www.kravare.cz/mesto/pro-turisty/pamatky-a-zajimava-mista/kostel-sv-bartolomeje-0_248.html",
+      "created_from": "city_landing_page_2026"
     }
   ],
   "version": 352
