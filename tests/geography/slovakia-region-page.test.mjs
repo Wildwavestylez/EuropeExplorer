@@ -66,3 +66,14 @@ test("Slovakia country guide links its Bratislava Region card in all languages",
     }
   }
 });
+
+
+test("Modra is an independent city destination without a parent city page", () => {
+  const modra = destinations.destinations.find(item => item.id === "sk-modra");
+  assert.ok(modra);
+  assert.equal(modra.type, "city");
+  assert.equal(modra.parent_id, null);
+  assert.equal(modra.route, "/places/slovakia/modra");
+  assert.equal(modra.source_file, "functions/[lang]/places/slovakia/modra.js");
+  assert.deepEqual(modra.supported_languages, languages);
+});

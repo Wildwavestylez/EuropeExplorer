@@ -116,6 +116,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/prievidza.js', slug: '/places/slovakia/prievidza', name: 'Prievidza', lat: '48.772653', lon: '18.621214', mapLat: '48.7729', mapLon: '18.6213' },
   { file: 'slovakia/bojnice.js', slug: '/places/slovakia/bojnice', name: 'Bojnice', lat: '48.781129', lon: '18.577720', mapLat: '48.7805', mapLon: '18.5776' },
   { file: 'slovakia/senica.js', slug: '/places/slovakia/senica', name: 'Senica', lat: '48.6800', lon: '17.3675', mapLat: '48.6815', mapLon: '17.3683' },
+  // Modra is a standalone city destination, not a child of a larger city.
   { file: 'slovakia/modra.js', slug: '/places/slovakia/modra', name: 'Modra', lat: '48.334444', lon: '17.307222', mapLat: '48.334444', mapLon: '17.307222', entityType: 'City' },
   { file: 'slovakia/skalica.js', slug: '/places/slovakia/skalica', name: 'Skalica', lat: '48.8428', lon: '17.2258', mapLat: '48.8460', mapLon: '17.2260' },
   { file: 'slovakia/piestany.js', slug: '/places/slovakia/piestany', name: 'Piešťany', lat: '48.5893', lon: '17.8351', mapLat: '48.5890', mapLon: '17.8375' },
