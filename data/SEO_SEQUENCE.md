@@ -341,4 +341,6 @@ První společně potvrzené destinace v pořadí výroby:
 324. Ybbs an der Donau
 325. Pöchlarn
 326. Maria Taferl
+327. Laa an der Thaya
+328. Poysdorf
 <!-- SEQUENCE_END -->
