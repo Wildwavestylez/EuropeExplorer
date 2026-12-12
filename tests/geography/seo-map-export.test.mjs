@@ -66,13 +66,30 @@ test("SEO map export rejects an eligible destination missing a required locale",
   assert.throws(() => buildSeoMapExport(registry([value])), /all seven landing-page locales/);
 });
 
-test("SEO map export rejects an eligible destination missing a localized name", () => {
-  const names = Object.fromEntries(locales.map(locale => [locale, "Example"]));
-  delete names.fr;
-  assert.throws(() => buildSeoMapExport(registry([destination({
+test("SEO map export preserves localized names and falls back to canonical name for missing legacy locales", () => {
+  const names = {cs: "Příklad", en: "Example"};
+  const output = buildSeoMapExport(registry([destination({
     publication_status: "source_implemented",
     localized_names: names
-  })])), /missing a localized name/);
+  })]));
+  const exported = Object.values(output.shards).flatMap(shard => shard.destinations)[0];
+  assert.deepEqual(exported.localized_names, {
+    cs: "Příklad",
+    de: "Example",
+    en: "Example",
+    es: "Example",
+    fr: "Example",
+    it: "Example",
+    nl: "Example"
+  });
+});
+
+test("SEO map export supports legacy destinations with no localized_names object", () => {
+  const legacy = destination({publication_status: "source_implemented"});
+  delete legacy.localized_names;
+  const output = buildSeoMapExport(registry([legacy]));
+  const exported = Object.values(output.shards).flatMap(shard => shard.destinations)[0];
+  assert.deepEqual(exported.localized_names, Object.fromEntries(locales.map(locale => [locale, "Example"])));
 });
 
 test("SEO map export rejects a noncanonical route", () => {
