@@ -1,5 +1,5 @@
 {
-  "registry_version": 342,
+  "registry_version": 343,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -13077,6 +13077,49 @@
       ],
       "editorial_notes": "Město v Drahanské vrchovině s barokním zámkem a kostelem Narození Panny Marie; první písemná zmínka z 1. září 1200. Reprezentativní bod: historické centrum u zámku, 49.5903, 16.8897; mapový výřez zoom 17. Zdroje: https://regionhana.cz/cs/o-regionu-hana/uzemi-mas/obce-regionu-hana/mesto-konice/ ; https://www.turistik.cz/cz/kraje/olomoucky-kraj/okres-prostejov/konice/ ; https://commons.wikimedia.org/wiki/File:Konice,_z%C3%A1mek_a_v%C4%9B%C5%BE_kostela.jpg. Hero foto: Palickap, Wikimedia Commons, CC BY 4.0.",
       "created_from": "new_destination_landing_page"
+    },
+    {
+      "id": "cz-lipnik-nad-becvou",
+      "name": "Lipník nad Bečvou",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/lipnik-nad-becvou",
+      "source_file": "functions/[lang]/places/czechia/lipnik-nad-becvou.js",
+      "coordinates": {
+        "lat": 49.5275,
+        "lon": 17.5862
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lipník nad Bečvou",
+        "de": "Lipník nad Bečvou",
+        "en": "Lipník nad Bečvou",
+        "es": "Lipník nad Bečvou",
+        "fr": "Lipník nad Bečvou",
+        "it": "Lipník nad Bečvou",
+        "nl": "Lipník nad Bečvou"
+      },
+      "aliases": [
+        "Lipnik nad Becvou",
+        "Lipnik"
+      ],
+      "editorial_notes": "Historické město v Moravské bráně; první písemná zmínka z roku 1238 je nejistá, založení městského sídla se obvykle klade do let 1256–1266. Za Pernštejnů na konci 15. a v 16. století vzniklo opevnění s dochovanými částmi hradeb a sedmi baštami. Historické jádro tvoří náměstí T. G. Masaryka s radnicí, pozdně gotickými a renesančními domy a barokními kašnami. Mezi památky patří bývalá synagoga a piaristická kolej, kde v letech 1833–1834 studoval Gregor Johann Mendel. Městská památková rezervace od roku 1989. Reprezentativní bod: radnice a náměstí T. G. Masaryka, 49.5275, 17.5862; mapový výřez zoom 17. Zdroje: https://olomoucky.kraj.cz/encyklopedie/objekty1.phtml?id=16141 ; https://www.cnb.cz/export/sites/cnb/cs/bankovky-a-mince/.galleries/numismatika/plan_emise_2026-2030/zm/lipnik_nad_becvou_pam_rezervace_soutez.pdf ; https://www.farnostlipnik.cz/clanek/historie-lipnika-nad-becvou-5688 ; https://www.mesto-lipnik.cz/assets/File.ashx?id_dokumenty=10433&id_org=8426 ; https://commons.wikimedia.org/wiki/File:Lipn%C3%ADk_nad_Be%C4%8Dvou,_radnice.jpg. Hero foto: Palickap, Wikimedia Commons, CC BY-SA 3.0.",
+      "created_from": "user_requested_city_landing_page",
+      "discovery_scope": "global"
     }
   ],
   "version": 341
