@@ -290,5 +290,25 @@ test("Bratislava is a global city hub with a separate localized index of its imp
   assert.ok(html.indexOf('id="destination-local-landmarks"')<html.indexOf('id="destination-discovery"'),lang+" local index precedes global nearest-eight");
   assert.ok(html.includes('href="/'+lang+castle.route+'"'),lang+" city links to Bratislava Castle");
   assert.ok(html.includes('href="/'+lang+ufo.route+'"'),lang+" city links to the UFO observation tower");
+  const ufoRoute=await import("../../"+ufo.source_file);
+  const ufoSource=await ufoRoute.onRequestGet({params:{lang}});
+  assert.equal(ufoSource.status,200,lang+" UFO route");
+  const ufoHtml=await ufoSource.text();
+  const ufoFailures=inspectDestinationHtml(ufoHtml,{locale:lang,slug:ufo.route,name:ufo.name,lat:"48.13683",lon:"17.10461",mapLat:"48.13683",mapLon:"17.10461",entityType:"TouristAttraction"});
+  assert.deepEqual(ufoFailures,[],lang+" UFO page contract: "+ufoFailures.join(", "));
+  const ufoStory=ufoHtml.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/)?.[1]||"";
+  assert.ok(ufoStory.length>=700&&ufoStory.length<=800,lang+" UFO story length: "+ufoStory.length);
+  assert.ok(ufoHtml.includes("C.Stadler/Bwag"),lang+" UFO photo attribution");
+  assert.ok(ufoHtml.includes("CC BY-SA 4.0"),lang+" UFO photo licence");
+  const ufoResponse=await onRequest({request:new Request("https://europe-explorer.org/"+lang+ufo.route),next:async()=>new Response(ufoHtml,{headers:{"content-type":"text/html; charset=utf-8"}})});
+  const ufoRendered=await ufoResponse.text();
+  assert.ok(ufoRendered.includes('id="destination-local-landmarks"'),lang+" UFO local landmark peers");
+  assert.ok(ufoRendered.includes('href="/'+lang+city.route+'"'),lang+" UFO parent city link");
+  assert.doesNotMatch(ufoRendered,/id="destination-discovery"/,lang+" UFO is excluded from global discovery");
+  const ufoPeers=(await getLocalLandmarkRelations(ufo.id))?.[lang]||[];
+  assert.equal(ufoPeers.length,8,lang+" UFO has eight local landmark peers");
+  const ufoLocal=ufoRendered.match(/<section id="destination-local-landmarks"[\\s\\S]*?<\\/section>/)?.[0]||"";
+  for(const peer of ufoPeers)assert.ok(ufoLocal.includes('href="/'+lang+peer.route+'"'),lang+" UFO links to nearest landmark "+peer.id);
+
  }
 });
