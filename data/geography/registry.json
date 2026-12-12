@@ -1,5 +1,5 @@
 {
-  "registry_version": 316,
+  "registry_version": 317,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12027,6 +12027,47 @@
       "editorial_notes": "Obec v Podkrkonoší na horním Labi, v Královéhradeckém kraji a okrese Trutnov. Reprezentativní bod 50.3978323, 15.8898261 odpovídá areálu hlavního barokního hospitálu. Hrabě František Antonín Špork rozvíjel lázně na levém břehu Labe kolem roku 1695; hospitál s kostelem Nejsvětější Trojice a rodinnou kryptou vznikal na pravém břehu v letech 1707–1715 podle projektu Giovanniho Battisty Alliprandiho. Sochařskou výzdobu Ctností a Neřestí vytvořil Matyáš Bernard Braun. Roku 1743 převzali péči o obyvatele milosrdní bratři. Povodeň roku 1740 poškodila a zničila část lázeňského areálu. Významné prvky: hospitál, kostel, lékárna U Granátového jablka, bylinková zahrada a nedaleký Braunův Betlém. Zdroje: https://www.hospital-kuks.cz/cs/o-hospitalu/historie ; https://www.kuks.cz/ ; https://www.visitczechia.com/en-us/things-to-do/places/landmarks/chateaux/c-kuks-hospital ; https://www.kuks.cz/turistika/informace-pro-turisty/hospital-kuks-1/. Hero photo: Vít Luštinec, Wikipedia, Wikimedia Commons, CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Hospital_Kuks,_letecký_pohled.jpg.",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "cz-chotebor",
+      "name": "Chotěboř",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/chotebor",
+      "source_file": "functions/[lang]/places/czechia/chotebor.js",
+      "coordinates": {
+        "lat": 49.72,
+        "lon": 15.67
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chotěboř",
+        "de": "Chotěboř",
+        "en": "Chotěboř",
+        "es": "Chotěboř",
+        "fr": "Chotěboř",
+        "it": "Chotěboř",
+        "nl": "Chotěboř"
+      },
+      "aliases": [
+        "Chotebor"
+      ],
+      "editorial_notes": "Historické město na severním okraji Vysočiny, spojené se středověkou těžbou stříbra, královskými městskými právy z roku 1331 a barokním zámkem z let 1701–1702. Reprezentativní bod je na náměstí T. G. Masaryka. Významné cíle: zámek s anglickým parkem a městským muzeem, kostel sv. Jakuba a historické centrum; město je výchozím místem k poznávání Železných hor a údolí Doubravy.",
+      "created_from": "user_requested_city_landing_page"
     }
   ],
   "version": 297
