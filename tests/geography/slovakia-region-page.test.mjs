@@ -5,6 +5,8 @@ import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import { onRequestGet as bratislavaRegionRequest } from "../../functions/[lang]/places/slovakia/bratislava-region.js";
 import { onRequestGet as slovakiaCountryRequest } from "../../functions/[lang]/places/slovakia.js";
+import { onRequestGet as modraRequest } from "../../functions/[lang]/places/slovakia/modra.js";
+import { inspectDestinationHtml } from "./destination-page-contract.mjs";
 import { COUNTRY_GUIDES } from "../../functions/_data/country-guides.js";
 
 const readJson = (path) => JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
@@ -76,4 +78,29 @@ test("Modra is an independent city destination without a parent city page", () =
   assert.equal(modra.route, "/places/slovakia/modra");
   assert.equal(modra.source_file, "functions/[lang]/places/slovakia/modra.js");
   assert.deepEqual(modra.supported_languages, languages);
+});
+
+
+test("Modra's seven localized city pages satisfy the shared destination contract", async () => {
+  for (const language of languages) {
+    const response = await modraRequest({ params: { lang: language } });
+    assert.equal(response.status, 200, language);
+    const html = await response.text();
+    const failures = inspectDestinationHtml(html, {
+      locale: language,
+      slug: "/places/slovakia/modra",
+      name: "Modra",
+      lat: "48.334444",
+      lon: "17.307222",
+      mapLat: "48.334444",
+      mapLon: "17.307222",
+      entityType: "City"
+    });
+    assert.deepEqual(failures, [], language + ": " + failures.join(", "));
+    const storyStart = html.indexOf('<section class="story"');
+    const paragraphStart = html.indexOf("<p>", storyStart);
+    const paragraphEnd = html.indexOf("</p>", paragraphStart);
+    const story = paragraphStart >= 0 && paragraphEnd > paragraphStart ? html.slice(paragraphStart + 3, paragraphEnd) : "";
+    assert.ok(story.length >= 700 && story.length <= 800, language + ": story length " + story.length);
+  }
 });
