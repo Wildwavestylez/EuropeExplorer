@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "geography:generate": "node scripts/geography/generate-relations.mjs",
     "geography:generate:spatial": "node scripts/geography/generate-relations.mjs --spatial",
-    "test:geography": "npm run geography:photos:check && node --test tests/geography/*.test.mjs",
+    "test:geography": "npm run geography:photos:check && npm run geography:seo-map:check && node --test tests/geography/*.test.mjs",
     "test:city": "node scripts/geography/test-city.mjs",
     "test:changed-cities": "node scripts/geography/test-city.mjs --changed",
     "geography:spatial:build": "node scripts/geography/build-spatial-shards.mjs",
@@ -17,9 +17,12 @@
     "geography:source-index:build": "node scripts/geography/generate-source-index.mjs",
     "geography:source-index:check": "node scripts/geography/generate-source-index.mjs --check",
     "geography:local:generate": "node scripts/geography/generate-local-relations.mjs",
-    "prebuild": "node scripts/geography/generate-destination-photos.mjs",
+    "prebuild": "node scripts/geography/generate-destination-photos.mjs && node scripts/geography/build-seo-map-export.mjs",
     "geography:photos:generate": "node scripts/geography/generate-destination-photos.mjs",
-    "geography:photos:check": "node scripts/geography/generate-destination-photos.mjs --check"
+    "geography:photos:check": "node scripts/geography/generate-destination-photos.mjs --check",
+    "predev": "node scripts/geography/build-seo-map-export.mjs",
+    "geography:seo-map:build": "node scripts/geography/build-seo-map-export.mjs",
+    "geography:seo-map:check": "node scripts/geography/build-seo-map-export.mjs --check"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
