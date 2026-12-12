@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-bystrice-nad-pernstejnem",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-policka",
+        "name": "Polička",
+        "route": "/places/czechia/policka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-boskovice",
+        "name": "Boskovice",
+        "route": "/places/czechia/boskovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Neustadt in Mähren",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-policka",
+        "name": "Polička",
+        "route": "/places/czechia/policka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Saar",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Grünberg",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Groß Meseritsch",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-boskovice",
+        "name": "Boskovice",
+        "route": "/places/czechia/boskovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Zwittau",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-policka",
+        "name": "Polička",
+        "route": "/places/czechia/policka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-boskovice",
+        "name": "Boskovice",
+        "route": "/places/czechia/boskovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-policka",
+        "name": "Polička",
+        "route": "/places/czechia/policka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-boskovice",
+        "name": "Boskovice",
+        "route": "/places/czechia/boskovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-policka",
+        "name": "Polička",
+        "route": "/places/czechia/policka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-boskovice",
+        "name": "Boskovice",
+        "route": "/places/czechia/boskovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-policka",
+        "name": "Polička",
+        "route": "/places/czechia/policka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-boskovice",
+        "name": "Boskovice",
+        "route": "/places/czechia/boskovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-policka",
+        "name": "Polička",
+        "route": "/places/czechia/policka",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-velke-mezirici",
+        "name": "Velké Meziříčí",
+        "route": "/places/czechia/velke-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-boskovice",
+        "name": "Boskovice",
+        "route": "/places/czechia/boskovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-svitavy",
+        "name": "Svitavy",
+        "route": "/places/czechia/svitavy",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ]
+  }
+}
