@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-hrad-bitov",
+      "name": "Hrad Bítov",
+      "route": "/places/czechia/hrad-bitov",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.943649,
+        "lon": 15.700588
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Bítov",
+        "de": "Burg Bítov",
+        "en": "Bítov Castle",
+        "es": "Castillo de Bítov",
+        "fr": "Château de Bítov",
+        "it": "Castello di Bítov",
+        "nl": "Kasteel Bítov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-hrad-vranov-nad-dyji",
       "name": "Hrad Vranov nad Dyjí",
       "route": "/places/czechia/hrad-vranov-nad-dyji",
