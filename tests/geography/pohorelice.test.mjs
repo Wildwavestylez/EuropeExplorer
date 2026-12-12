@@ -63,6 +63,7 @@ test('Pohořelice participates in the Europe-wide nearest-eight network',async()
 })
 
 test('Pohořelice has eight generated nearest destinations and reusable photo metadata',()=>{
+ assert.equal(relationShard.destination_id,'cz-pohorelice')
  for(const locale of SUPPORTED_DESTINATION_LOCALES){
   const nearby=relationShard.locales[locale]
   assert.equal(nearby.length,8,locale+': exactly eight nearest destinations')
