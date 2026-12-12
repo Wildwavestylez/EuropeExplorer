@@ -38,6 +38,7 @@ export function localClusterDiscoveryHtml(lang,id){
 
 const LANDMARK_PHOTOS={
 "cz-zeliv-klaster":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Kl%C3%A1%C5%A1ter_%C5%BDeliv_%281%29.jpg?width=1280",alt:"Premonstratensian monastery of Želiv seen from the Abbot’s Garden"},
+"cz-zeliv":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Kl%C3%A1%C5%A1ter_%C5%BDeliv_%281%29.jpg?width=1280",alt:"Premonstratensian monastery of Želiv, the defining landmark of the village"},
 "cz-jaromerice-nad-rokytnou":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Z%C3%A1mek_Jarom%C4%9B%C5%99ice_nad_Rokytnou.jpg?width=1280",alt:"Baroque château and gardens in Jaroměřice nad Rokytnou"},
  "cz-jaromerice-zamek":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Z%C3%A1mek_Jarom%C4%9B%C5%99ice_nad_Rokytnou.jpg?width=1280",alt:"Baroque château and gardens in Jaroměřice nad Rokytnou"},
   "cz-lipnice":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Lipnice_nad_S%C3%A1zavou%2C_hrad%2C_p%C5%99es_%C4%8Dp._110_%2801%29.jpg/1280px-Lipnice_nad_S%C3%A1zavou%2C_hrad%2C_p%C5%99es_%C4%8Dp._110_%2801%29.jpg",alt:"Lipnice Castle above the historic town"},
