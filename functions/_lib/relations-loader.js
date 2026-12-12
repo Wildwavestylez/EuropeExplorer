@@ -292,6 +292,7 @@ const loaders = {
   "sk-ilava": () => import("../../data/geography/relations/sk-ilava.json", { assert: { type: "json" } }),
   "sk-kosice": () => import("../../data/geography/relations/sk-kosice.json", { assert: { type: "json" } }),
   "sk-malacky": () => import("../../data/geography/relations/sk-malacky.json", { assert: { type: "json" } }),
+  "sk-modra": () => import("../../data/geography/relations/sk-modra.json", { assert: { type: "json" } }),
   "sk-myjava": () => import("../../data/geography/relations/sk-myjava.json", { assert: { type: "json" } }),
   "sk-nove-mesto-nad-vahom": () => import("../../data/geography/relations/sk-nove-mesto-nad-vahom.json", { assert: { type: "json" } }),
   "sk-pezinok": () => import("../../data/geography/relations/sk-pezinok.json", { assert: { type: "json" } }),
