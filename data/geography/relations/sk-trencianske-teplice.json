@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-trencianske-teplice",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-banovce-nad-bebravou",
+        "name": "Bánovce nad Bebravou",
+        "route": "/places/slovakia/banovce-nad-bebravou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-trencin",
+        "name": "Trentschin",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Illau",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-banovce-nad-bebravou",
+        "name": "Bánovce nad Bebravou",
+        "route": "/places/slovakia/banovce-nad-bebravou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Walachisch Klobouk",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Neustadt an der Waag",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Waagbistritz",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-banovce-nad-bebravou",
+        "name": "Bánovce nad Bebravou",
+        "route": "/places/slovakia/banovce-nad-bebravou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-banovce-nad-bebravou",
+        "name": "Bánovce nad Bebravou",
+        "route": "/places/slovakia/banovce-nad-bebravou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-banovce-nad-bebravou",
+        "name": "Bánovce nad Bebravou",
+        "route": "/places/slovakia/banovce-nad-bebravou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-banovce-nad-bebravou",
+        "name": "Bánovce nad Bebravou",
+        "route": "/places/slovakia/banovce-nad-bebravou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "sk-banovce-nad-bebravou",
+        "name": "Bánovce nad Bebravou",
+        "route": "/places/slovakia/banovce-nad-bebravou",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      }
+    ]
+  }
+}

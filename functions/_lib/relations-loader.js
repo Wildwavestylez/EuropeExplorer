@@ -317,6 +317,7 @@ const loaders = {
   "sk-smolenice": () => import("../../data/geography/relations/sk-smolenice.json", { assert: { type: "json" } }),
   "sk-stupava": () => import("../../data/geography/relations/sk-stupava.json", { assert: { type: "json" } }),
   "sk-svaty-jur": () => import("../../data/geography/relations/sk-svaty-jur.json", { assert: { type: "json" } }),
+  "sk-trencianske-teplice": () => import("../../data/geography/relations/sk-trencianske-teplice.json", { assert: { type: "json" } }),
   "sk-trencin": () => import("../../data/geography/relations/sk-trencin.json", { assert: { type: "json" } }),
   "sk-trnava": () => import("../../data/geography/relations/sk-trnava.json", { assert: { type: "json" } }),
   "sk-velky-meder": () => import("../../data/geography/relations/sk-velky-meder.json", { assert: { type: "json" } }),
