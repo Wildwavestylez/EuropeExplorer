@@ -1,5 +1,5 @@
 {
-  "registry_version": 432,
+  "registry_version": 433,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15616,6 +15616,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez mateřské stránky. Reprezentativní bod je u historického Župného domu (49.119800, 18.325230), barokově-klasicistní budovy z konce 18. století, původně solného skladu a úřadu, dnes sídla expozice Púchovské kultury. První písemná zmínka o městě pochází z roku 1243. Púchovská kultura je doložena archeologickými nálezy z Púchovské skály a její rozkvět spadá do doby laténské. Město je spojeno také s tradicí modrotisku; dílna se do Púchova přestěhovala roku 1898 a modrotisk byl roku 2018 zapsán na seznam nehmotného kulturního dědictví UNESCO. Hero fotografie: Púchov Župný dom.jpg, autor Peter Mikšík, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.puchov.sk/kulturne-a-historicke-pamiatky/ll/0/sm/0/mid/296854/md0/4/md1/2026/.html ; https://www.puchov.sk/historia-mesta-0/mid/296854/md0/6/md1/2024/.html ; https://slovakia.travel/en/puchov ; https://muzeumpb.sk/hlavna-stranka/expozicie-a-dlhodobe-vystavy/puchov-archeologia.html ; https://commons.wikimedia.org/wiki/File:Púchov_Župný_dom.jpg",
       "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-trencianske-teplice",
+      "name": "Trenčianske Teplice",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/trencianske-teplice",
+      "source_file": "functions/[lang]/places/slovakia/trencianske-teplice.js",
+      "coordinates": {
+        "lat": 48.909131,
+        "lon": 18.172845
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trenčianske Teplice",
+        "de": "Trenčianske Teplice",
+        "en": "Trenčianske Teplice",
+        "es": "Trenčianske Teplice",
+        "fr": "Trenčianske Teplice",
+        "it": "Trenčianske Teplice",
+        "nl": "Trenčianske Teplice"
+      },
+      "aliases": [
+        "Trencianske Teplice",
+        "Trenčianske Teplice, Slovakia",
+        "Trencianske Teplice, Slovakia",
+        "Trenčianske Teplice, Slovensko",
+        "Trentschin-Teplitz"
+      ],
+      "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez mateřské stránky. Reprezentativní bod je u historického lázeňského pavilonu Hammam (48.909131, 18.172845), dokončeného roku 1888 podle návrhu Františka Schmoranz ml. na přání Ifigénie de Castries d’Harcourt. První písemný záznam o teplých pramenech pochází z roku 1247. Lázně vlastnila rodina Illésházyů 241 let; roku 1835 je koupil a modernizoval vídeňský finančník Juraj Sina. Hammam v maurském stylu obsahuje více než 1 200 obkladaček s iniciálami mecenášky. Hero fotografie: Trenčianske Teplice, Hammam.jpg, autor Jan Polák, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.teplice.sk/zakladne-informacie-o-meste.html ; https://www.kupele-teplice.sk/o-nas/historia/ ; https://www.kupele-teplice.sk/o-nas/hammam/ ; https://commons.wikimedia.org/wiki/File:Tren%C4%8Dianske_Teplice,_Hammam.jpg",
+      "created_from": "city_landing_page",
       "discovery_scope": "global"
     }
   ],
