@@ -52,7 +52,7 @@ test("St Martin's Cathedral satisfies the shared destination-page contract in al
     assert.ok(rendered.includes('href="/' + locale + PARENT + '"'), locale + " separate parent city link");
     assert.ok(rendered.includes("destination-local-parent"), locale + " parent navigation card");
     assert.ok(rendered.includes("Panoramic_view_from_Bratislava_castle.jpg"), locale + " parent city image");
-    assert.ok(rendered.includes('href="/' + locale + "/places/slovakia/bratislava/castle"'), locale + " nearest local landmark peer is linked");
+    assert.ok(rendered.includes('href="/' + locale + '/places/slovakia/bratislava/castle"'), locale + " nearest local landmark peer is linked");
   }
 });
 
