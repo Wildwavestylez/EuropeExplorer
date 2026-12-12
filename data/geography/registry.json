@@ -1,5 +1,5 @@
 {
-  "registry_version": 331,
+  "registry_version": 332,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12681,7 +12681,51 @@
       "editorial_notes": "Samostatná přírodní a technická destinace na středním toku řeky Jihlavy v Kraji Vysočina. Hlavní nádrž soustavy Dalešice–Mohelno vznikla při stavbě vodního díla v letech 1970–1978; maximální hloubka je 85,5 m, hráz u Kramolína má korunu dlouhou 300 m. Nádrž slouží energetice, technologické vodě pro Dukovany, regulaci průtoku i rekreaci. Výletní loď, zalesněné břehy, Wilsonova skála a zříceniny Kozlova a Holoubka. Reprezentativní bod 49.164569444444, 16.082497222222 podle turistického GPS bodu pro nádrž; mapový výřez zoom 12 pokrývá vodní plochu a okolní břehy. Zdroje: https://www.pmo.cz/cz/o-podniku/vodni-dila/dalesice/ ; https://www.cez.cz/cs/o-cez/vyrobni-zdroje/obnovitelne-zdroje/voda/vodni-elektrarny/ceska-republika/dalesice-58156 ; https://www.visittrebic.eu/prirodni-zajimavosti/dalesicka-prehrada/ . Hero foto: Julian Nyča, Dalešice Reservoir.jpg, Wikimedia Commons, CC BY-SA 3.0.",
       "created_from": "new_natural_destination_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "cz-mohelenska-hadcova-step",
+      "name": "Mohelenská hadcová step",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/mohelenska-hadcova-step",
+      "source_file": "functions/[lang]/places/czechia/mohelenska-hadcova-step.js",
+      "coordinates": {
+        "lat": 49.1094186,
+        "lon": 16.1839006
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mohelenská hadcová step",
+        "de": "Mohelno-Serpentinensteppe",
+        "en": "Mohelno Serpentine Steppe",
+        "es": "Estepa serpentina de Mohelno",
+        "fr": "Steppe serpentine de Mohelno",
+        "it": "Steppa serpentinica di Mohelno",
+        "nl": "Serpentijnsteppe van Mohelno"
+      },
+      "aliases": [
+        "Mohelno Serpentine Steppe",
+        "Mohelno Serpentin-Steppe",
+        "Mohelenská step"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – národní přírodní rezervace v meandru řeky Jihlavy u Mohelna v Kraji Vysočina. Rezervace o rozloze 108,9361 ha byla poprvé vyhlášena 31. 12. 1933. Hadcové (serpentinitové) podloží bohaté na hořčík se silně zahřívá a vytváří specifické teplé a suché mikroklima; na skalních svazích se vyskytují specializované a vzácné druhy rostlin včetně sleziníku hadcového a podmrvky jižní. Výrazným krajinným prvkem je hluboký meandr Jihlavy zvaný Čertův ocas. Reprezentativní souřadnice 49.1094186, 16.1839006 podle GPS Visit Třebíč; mapový výřez zoom 14. Návštěva pouze po značených naučných trasách, mimo stezky je vstup zakázán. Zdroje: https://portal.nature.cz/w/uzemi-167 ; https://www.vysocina.eu/turisticke-cile/narodni-prirodni-rezervace-mohelenska-hadcova-step ; https://www.visittrebic.eu/prirodni-zajimavosti/mohelenska-hadcova-step/ . Hero foto: Palickap, Mohelenská hadcová step (1).jpg, Wikimedia Commons, CC BY 3.0.",
+      "created_from": "new_natural_destination_landing_page",
+      "discovery_scope": "global"
     }
   ],
-  "version": 297
+  "version": 298
 }
