@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-hrad-vranov-nad-dyji",
+      "name": "Hrad Vranov nad Dyjí",
+      "route": "/places/czechia/hrad-vranov-nad-dyji",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 48.892451,
+        "lon": 15.810755
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Vranov nad Dyjí",
+        "de": "Schloss Vranov nad Dyjí",
+        "en": "Vranov nad Dyjí Castle",
+        "es": "Castillo de Vranov nad Dyjí",
+        "fr": "Château de Vranov nad Dyjí",
+        "it": "Castello di Vranov nad Dyjí",
+        "nl": "Kasteel Vranov nad Dyjí"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-slavonice",
       "name": "Slavonice",
       "route": "/places/czechia/slavonice",

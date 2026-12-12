@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-hrad-vranov-nad-dyji",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-jaromerice-nad-rokytnou",
+        "name": "Jaroměřice nad Rokytnou",
+        "route": "/places/czechia/jaromerice-nad-rokytnou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-dalesicka-prehrada",
+        "name": "Dalešická přehrada",
+        "route": "/places/czechia/dalesicka-prehrada",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-mohelenska-hadcova-step",
+        "name": "Mohelenská hadcová step",
+        "route": "/places/czechia/mohelenska-hadcova-step",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 36
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Mährisch-Budwitz",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znaim",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-jaromerice-nad-rokytnou",
+        "name": "Jaroměřice nad Rokytnou",
+        "route": "/places/czechia/jaromerice-nad-rokytnou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Datschitz",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-dalesicka-prehrada",
+        "name": "Dalešice-Stausee",
+        "route": "/places/czechia/dalesicka-prehrada",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Trebitsch",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-mohelenska-hadcova-step",
+        "name": "Mohelno-Serpentinensteppe",
+        "route": "/places/czechia/mohelenska-hadcova-step",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 36
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-jaromerice-nad-rokytnou",
+        "name": "Jaroměřice nad Rokytnou",
+        "route": "/places/czechia/jaromerice-nad-rokytnou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-dalesicka-prehrada",
+        "name": "Dalešice Reservoir",
+        "route": "/places/czechia/dalesicka-prehrada",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-mohelenska-hadcova-step",
+        "name": "Mohelno Serpentine Steppe",
+        "route": "/places/czechia/mohelenska-hadcova-step",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 36
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-jaromerice-nad-rokytnou",
+        "name": "Jaroměřice nad Rokytnou",
+        "route": "/places/czechia/jaromerice-nad-rokytnou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-dalesicka-prehrada",
+        "name": "Embalse de Dalešice",
+        "route": "/places/czechia/dalesicka-prehrada",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-mohelenska-hadcova-step",
+        "name": "Estepa serpentina de Mohelno",
+        "route": "/places/czechia/mohelenska-hadcova-step",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 36
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-jaromerice-nad-rokytnou",
+        "name": "Jaroměřice nad Rokytnou",
+        "route": "/places/czechia/jaromerice-nad-rokytnou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-dalesicka-prehrada",
+        "name": "Réservoir de Dalešice",
+        "route": "/places/czechia/dalesicka-prehrada",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-mohelenska-hadcova-step",
+        "name": "Steppe serpentine de Mohelno",
+        "route": "/places/czechia/mohelenska-hadcova-step",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 36
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-jaromerice-nad-rokytnou",
+        "name": "Jaroměřice nad Rokytnou",
+        "route": "/places/czechia/jaromerice-nad-rokytnou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-dalesicka-prehrada",
+        "name": "Bacino di Dalešice",
+        "route": "/places/czechia/dalesicka-prehrada",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-mohelenska-hadcova-step",
+        "name": "Steppa serpentinica di Mohelno",
+        "route": "/places/czechia/mohelenska-hadcova-step",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 36
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-moravske-budejovice",
+        "name": "Moravské Budějovice",
+        "route": "/places/czechia/moravske-budejovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-znojmo",
+        "name": "Znojmo",
+        "route": "/places/czechia/znojmo",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-jaromerice-nad-rokytnou",
+        "name": "Jaroměřice nad Rokytnou",
+        "route": "/places/czechia/jaromerice-nad-rokytnou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-dalesicka-prehrada",
+        "name": "Stuwmeer van Dalešice",
+        "route": "/places/czechia/dalesicka-prehrada",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 36
+      },
+      {
+        "id": "cz-mohelenska-hadcova-step",
+        "name": "Serpentijnsteppe van Mohelno",
+        "route": "/places/czechia/mohelenska-hadcova-step",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 36
+      }
+    ]
+  }
+}
