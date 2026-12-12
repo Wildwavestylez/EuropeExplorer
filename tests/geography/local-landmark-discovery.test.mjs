@@ -13,6 +13,7 @@ import {onRequestGet as municipalHouseGet} from "../../functions/[lang]/places/c
 import {onRequestGet as klementinumGet} from "../../functions/[lang]/places/czechia/prague/klementinum.js";
 import {onRequestGet as strahovGet} from "../../functions/[lang]/places/czechia/prague/strahov-monastery.js";
 import {onRequestGet as loretaGet} from "../../functions/[lang]/places/czechia/prague/loreta.js";
+import {onRequestGet as devinGet} from "../../functions/[lang]/places/slovakia/bratislava/devin.js";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import geographySchema from "../../data/geography/registry.schema.json" assert {type:"json"};
@@ -372,4 +373,32 @@ test("Prague Loreto renders seven localized landmark pages with verified image a
  const hub=await localLandmarkDiscoveryHtml("cs","cz-prague");
  assert.ok(hub.includes("/cs/places/czechia/prague/loreta"),"Prague hub includes Loreto");
  assert.ok(hub.includes("Loreta_Monastery.png"),"Prague hub card uses Loreto's verified image");
+});
+
+
+test("Bratislava Devín renders a seven-language landmark page and joins the local nearest-eight network",async()=>{
+ const generated=buildLocalLandmarkRelations(realRegistry);
+ const source=realRegistry.destinations.find(item=>item.id==="sk-bratislava-devin");
+ assert.ok(source,"Devín registry entry exists");
+ assert.equal(source.parent_id,"sk-bratislava");
+ assert.equal(source.discovery_scope,"local_cluster");
+ assert.equal(source.local_discovery_group,"landmarks");
+ for(const lang of ["cs","de","en","es","fr","it","nl"]){
+  const response=await devinGet({params:{lang}});
+  assert.equal(response.status,200,lang);
+  const html=await response.text();
+  assert.ok(html.includes("Dev%C3%ADn_Castle%2C_Bratislava.jpg"),lang+": hero photo");
+  assert.ok(html.includes("Bratislavský kraj (BSK)"),lang+": photo author");
+  assert.ok(html.includes("CC BY 2.0"),lang+": photo licence");
+  assert.ok(html.includes("creativecommons.org/licenses/by/2.0/"),lang+": licence URL");
+  assert.ok(html.includes('href="/'+lang+'/places/slovakia/bratislava"'),lang+": parent city route");
+  assert.ok(html.includes("view=map"),lang+": map CTA");
+  const story=html.match(/<section class="story"[^>]*>[\\s\\S]*?<p>([\\s\\S]*?)<\\/p>/)?.[1];
+  assert.ok(story&&story.length>=700&&story.length<=800,lang+": editorial story length "+(story?.length||0));
+  assert.equal(generated.relations["sk-bratislava-devin"][lang].length,8,lang+": eight local peers");
+ }
+ const html=await localLandmarkDiscoveryHtml("cs","sk-bratislava-devin",{loadRelations:async()=>generated.relations["sk-bratislava-devin"]});
+ assert.ok(html.includes('id="destination-local-landmarks"'),"local landmark navigation renders");
+ assert.equal((html.match(/destination-local-landmark-card /g)||[]).length,9,"eight nearby landmarks plus separate parent link");
+ assert.ok(html.includes("Bratislava_Slavin_Memorial.jpg"),"Slavín peer card has its verified image");
 });
