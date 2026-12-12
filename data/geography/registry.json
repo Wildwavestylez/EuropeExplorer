@@ -1,5 +1,5 @@
 {
-  "registry_version": 451,
+  "registry_version": 452,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -16283,6 +16283,52 @@
         "Liptovský Mikuláš, Slovensko"
       ],
       "editorial_notes": "Samostatná městská destinace Žilinského kraje v historickém regionu Liptov; bez mateřské stránky. Oficiální turistický portál uvádí GPS 49°05′00″N, 19°36′45″E (49.083333, 19.6125). Mapový výřez míří na Námestie osloboditeľov (49.084414, 19.613536; zoom 17). První písemná zmínka pochází z roku 1286; tržní právo město získalo roku 1360 a právo výročních jarmarků roku 1424. Dominantou historického centra je raně gotický kostel sv. Mikuláše, vedle něj stojí Pongrácovský kaštieľ a někdejší župní dům. Roku 1713 zde byl souzen Juraj Jánošík. V roce 1848 zde byly formulovány Žádosti slovenského národa a působil spolek Tatrín. Hero fotografie: Liptovský Mikuláš, Náměstí Osvoboditelů (květen 2024).jpg, Vojtasekd, Wikimedia Commons, CC BY 4.0. Zdroje: https://slovakia.travel/en/liptovsky-mikulas ; https://www.mikulas.sk/mesto/historia-mesta ; https://www.mikulas.sk/en/with-historical-compass ; https://commons.wikimedia.org/wiki/File:Liptovsk%C3%BD_Mikul%C3%A1%C5%A1%2C_N%C3%A1m%C4%9Bst%C3%AD_Osvoboditel%C5%AF_%28kv%C4%9Bten_2024%29.jpg Město leží na pravém břehu Váhu v Liptovské kotlině; jeho krajinný rámec tvoří Nízké a Západní Tatry a Chočské vrchy.",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-martin",
+      "name": "Martin",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/martin",
+      "source_file": "functions/[lang]/places/slovakia/martin.js",
+      "coordinates": {
+        "lat": 49.065278,
+        "lon": 18.921944
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Martin",
+        "de": "Martin",
+        "en": "Martin",
+        "es": "Martin",
+        "fr": "Martin",
+        "it": "Martin",
+        "nl": "Martin"
+      },
+      "aliases": [
+        "Turčiansky Svätý Martin",
+        "Turz-Sankt Martin",
+        "Turócszentmárton",
+        "Martin, Slovakia",
+        "Martin, Slovensko"
+      ],
+      "editorial_notes": "Samostatná městská destinace Žilinského kraje v historickém regionu Turiec; bez mateřské stránky. Oficiální turistický portál Slovakia.travel uvádí GPS 49°03′55″N, 18°55′19″E (49.065278, 18.921944). Mapový výřez míří na Námestie SNP (49.0631, 18.9214; zoom 17). První písemná zmínka pochází z roku 1284. Martin se v 19. století stal centrem slovenského národního a kulturního života: roku 1861 zde bylo přijato Memorandum národa slovenského, roku 1863 vznikla Matica slovenská a 30. října 1918 byla přijata Martinská deklarace. Historickému centru dominuje někdejší župní budova z roku 1740, dnes Turčianská galerie; významné jsou také Národní dům, muzea Slovenského národního muzea a Národní hřbitov. Hero fotografie: Martin, náměstí SNP.jpg, Aktron, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/martin ; https://slovakia.travel/en/through-the-cradle-of-the-slovak-nation-martin ; https://www.snm.sk/en/about-us/mission-and-history ; https://commons.wikimedia.org/wiki/File:Martin,_n%C3%A1m%C4%9Bst%C3%AD_SNP.jpg",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     }
