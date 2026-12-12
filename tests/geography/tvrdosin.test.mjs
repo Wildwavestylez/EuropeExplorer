@@ -15,6 +15,7 @@ test('Tvrdošín is registered in the Žilina Region and all seven sitemap local
   assert.equal(destination.type, 'city')
   assert.equal(destination.country_code, 'SK')
   assert.equal(destination.route, '/places/slovakia/tvrdosin')
+  assert.equal(destination.discovery_scope, 'global')
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   assert.deepEqual(destination.coordinates, { lat: 49.333178, lon: 19.554806 })
   const region = regions.regions.find(item => item.id === 'sk-zilina-region')
