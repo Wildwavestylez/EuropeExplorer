@@ -1,5 +1,5 @@
 {
-  "registry_version": 348,
+  "registry_version": 349,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -13247,6 +13247,50 @@
       ],
       "editorial_notes": "Historické město pod Hostýnskými vrchy; první písemná zmínka 1368, tvrz doložená 1440, zámek s gotickými, renesančními, barokními a klasicistními vrstvami. Významné rody Rottalů a Loudonů, platanová alej vysazená Olivierem z Loudonu a průmyslový odkaz Michaela Thoneta, který zde roku 1861 založil továrnu na ohýbaný nábytek. Železnice do města dorazila roku 1882. Reprezentativní bod míří na historické centrum; mapa zahrnuje zámek a Masarykovo náměstí. Sedm jazykových verzí SSR je implementováno; deployment zůstává neověřený do kontroly veřejné URL. V zámku dnes sídlí městské muzeum; tato informace doplňuje návštěvnický kontext historického sídla.",
       "created_from": "landmark_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-otrokovice",
+      "name": "Otrokovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/otrokovice",
+      "source_file": "functions/[lang]/places/czechia/otrokovice.js",
+      "coordinates": {
+        "lat": 49.215397,
+        "lon": 17.513217
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Otrokovice",
+        "de": "Otrokovice",
+        "en": "Otrokovice",
+        "es": "Otrokovice",
+        "fr": "Otrokovice",
+        "it": "Otrokovice",
+        "nl": "Otrokovice"
+      },
+      "aliases": [
+        "Baťov",
+        "Otrokowitz",
+        "Otrokowice"
+      ],
+      "editorial_notes": "Historické město na soutoku Moravy a Dřevnice, písemně doložené roku 1141. Rozhodující proměnu přinesl projekt Tomáše Bati: nákup podmáčených pozemků roku 1929, průmyslový areál a zahradní město Baťov. Dominantou baťovské čtvrti je Společenský dům z roku 1936 podle návrhu Vladimíra Karfíka; Baťov měl také letiště a lodní spojení po Baťově kanálu. Reprezentativní bod globální sítě i mapy je u Společenského domu (49.215397, 17.513217).",
+      "created_from": "city_landing_page",
       "discovery_scope": "global"
     }
   ],
