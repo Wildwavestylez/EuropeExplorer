@@ -171,7 +171,7 @@ const PLACE_DESCRIPTIONS = {
     "sk-pezinok": "Vinohradnické město na úpatí Malých Karpat s někdejším vodním hradem a Malokarpatským muzeem.",
     "sk-senec": "Historické obchodní město s renesančním Tureckým domem a rekreačními Slnečnými jazerami.",
     "sk-modra": "Vinohradnické královské město s Hornou bránou, lidovou majolikou a odkazem Ľudovíta Štúra.",
-    "sk-svaty-jur": "Historické vinařské městečko s gotickým kostelem sv. Jiří, dřevěnou zvonicí, hradbami a rezervací Šúr."
+    "sk-svaty-jur": "Historické vinařské městečko s gotickým kostelem sv. Jiří, dřevěnou zvonicí, hradbami a rezervací Šúr.",
     "sk-stupava": "Stad in Záhorie met het Pálffy-landhuis, een vernieuwd park, Romeins erfgoed en een faience-traditie."
     "sk-stupava": "Città di Záhorie con il palazzo dei Pálffy, un parco restaurato, tracce romane e tradizione della faïence."
     "sk-stupava": "Ville de Záhorie avec le manoir des Pálffy, un parc restauré, un passé romain et une tradition de faïence."
