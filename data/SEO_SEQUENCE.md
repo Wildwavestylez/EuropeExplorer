@@ -52,7 +52,7 @@ První společně potvrzené destinace v pořadí výroby:
 35. Veselí nad Moravou — HOTOVO (CI #4175 PASS; Cloudflare deploy PASS; city test PASS)
 36. Konice — HOTOVO (CI #4178 PASS; Cloudflare deploy PASS)
 37. Lipník nad Bečvou — HOTOVO (CI PASS; Cloudflare deploy PASS)
-38. Mohelnice
+38. Mohelnice — HOTOVO (CI #4196 PASS; Cloudflare deploy PASS)
 39. Šternberk
 40. Bystřice pod Hostýnem
 41. Otrokovice
