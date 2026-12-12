@@ -1,4 +1,3 @@
-import { destinationDiscoveryHtml } from "../../../../_lib/destination-discovery.js";
 const SITE="https://europe-explorer.org",SLUG="/places/slovakia/bratislava/castle";
 const PHOTO={src:"https://commons.wikimedia.org/wiki/Special:FilePath/Slovakia_bratislava_castle.jpg?width=1280",filePage:"https://commons.wikimedia.org/wiki/File:Slovakia_bratislava_castle.jpg",author:"Arne Müseler",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"};
 const COUNTRY={cs:"Slovensko",de:"Slowakei",en:"Slovakia",es:"Eslovaquia",fr:"Slovaquie",it:"Slovacchia",nl:"Slowakije"};
@@ -13,14 +12,13 @@ const t=LANGS[lang],canonical=SITE+"/"+lang+SLUG,locales=Object.keys(LANGS);
 const alternates=locales.map(code=>'<link rel="alternate" hreflang="'+code+'" href="'+SITE+"/"+code+SLUG+'">').join("\n");
 const switcher=locales.map(code=>'<a href="/'+code+SLUG+'" hreflang="'+code+'" lang="'+code+'"'+(code===lang?' class="active" aria-current="page"':'')+'>'+code.toUpperCase()+'</a>').join("");
 const schema=[{"@context":"https://schema.org","@type":"TouristAttraction","name":"Bratislava Castle","alternateName":["Bratislavský hrad","Pressburg Castle"],"containedInPlace":{"@type":"City","name":"Bratislava"},"address":{"@type":"PostalAddress","streetAddress":"Zámocká 2","addressLocality":"Bratislava","postalCode":"811 01","addressCountry":"SK"},"geo":{"@type":"GeoCoordinates","latitude":48.14232,"longitude":17.10014},"description":t.description,"url":canonical,"image":PHOTO.src},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":COUNTRY[lang],"item":SITE+"/"+lang+"/places/slovakia"},{"@type":"ListItem","position":2,"name":REGION[lang],"item":SITE+"/"+lang+"/places/slovakia/bratislava-region"},{"@type":"ListItem","position":3,"name":"Bratislava","item":SITE+"/"+lang+"/places/slovakia/bratislava"},{"@type":"ListItem","position":4,"name":t.h1,"item":canonical}]}];
-const discovery=await destinationDiscoveryHtml(lang,"sk-bratislava-castle");
 const html=[
 "<!doctype html>",'<html lang="'+lang+'">',"<head>",'<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
 "<title>"+esc(t.title)+"</title><meta name=\"description\" content=\""+esc(t.description)+"\">",
 '<link rel="canonical" href="'+canonical+'"><link rel="alternate" hreflang="x-default" href="'+SITE+"/en"+SLUG+'">'+alternates,
 '<meta name="robots" content="index,follow,max-image-preview:large">',
-'<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="'+t.locale+'"><meta property="og:title" content="'+esc(t.title)+'"><meta property="og:description" content="'+esc(t.description)+'"><meta property="og:url" content="'+canonical+'"><meta property="og:image" content="'+PHOTO.src+'"><meta property="og:image:alt" content="'+esc(t.imageAlt)+'">',
-'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="'+PHOTO.src+'">',
+'<meta property="og:type" content="website"><meta property="og:site_name" content="Europe Explorer"><meta property="og:locale" content="'+t.locale+'"><meta property="og:title" content="'+esc(t.title)+'"><meta property="og:description" content="'+esc(t.description)+'"><meta property="og:url" content="'+canonical+'"><meta property="og:image" content="'+PHOTO.src+'"><meta property="og:image:alt" content="'+esc(t.imageAlt)+'"><meta property="og:image:width" content="3790"><meta property="og:image:height" content="2838">',
+'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="'+PHOTO.src+'"><meta name="twitter:image:alt" content="'+esc(t.imageAlt)+'">',
 '<script type="application/ld+json">'+JSON.stringify(schema).replace(/</g,"\\u003c")+"</script>",
 "<style>",
 "@import url(https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap);",

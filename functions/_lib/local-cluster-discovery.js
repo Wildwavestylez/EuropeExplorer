@@ -72,6 +72,8 @@ const LANDMARK_PHOTOS={
  "it-spanish-steps":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Spanish_steps_Rome_Italy.jpg/1280px-Spanish_steps_Rome_Italy.jpg",alt:"The Spanish Steps and Fontana della Barcaccia in Piazza di Spagna"},
  "it-st-peters-basilica":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/01_St_Peter%27s_Basilica_Facade.jpg/1280px-01_St_Peter%27s_Basilica_Facade.jpg",alt:"Facade of St Peter’s Basilica"},
  "it-santa-maria-maggiore":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Santa_Maria_Maggiore_in_Rome.jpg/1280px-Santa_Maria_Maggiore_in_Rome.jpg",alt:"Facade of Santa Maria Maggiore in Rome"},
+  "sk-bratislava": { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Panoramic_view_from_Bratislava_castle.jpg?width=1280", alt: "Panoramic view of Bratislava from the castle hill" },
+  "sk-bratislava-castle": { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Slovakia_bratislava_castle.jpg?width=1280", alt: "Bratislava Castle with its four towers above the Danube" },
 };
 const LANDMARK_COPY={
 cs:{hubTitle:"Objevujte římské památky",hubIntro:"Samostatní průvodci po významných památkách Říma.",memberTitle:"Další blízké římské památky",memberIntro:"Pokračujte k dalším památkám v okolí nebo se vraťte na hlavní průvodce Římem.",parent:"Zpět na průvodce městem",label:"Památka"},
@@ -83,6 +85,15 @@ it:{hubTitle:"Scopri i monumenti di Roma",hubIntro:"Guide dedicate ai monumenti 
 nl:{hubTitle:"Ontdek de bezienswaardigheden van Rome",hubIntro:"Speciale gidsen voor de belangrijkste bezienswaardigheden van Rome.",memberTitle:"Andere bezienswaardigheden in de buurt",memberIntro:"Ontdek andere bezienswaardigheden in de buurt of keer terug naar de hoofdgids van Rome.",parent:"Terug naar de stadsgids",label:"Bezienswaardigheid"}
 };
 
+const BRATISLAVA_LANDMARK_COPY={
+cs:{hubTitle:"Objevujte památky Bratislavy",hubIntro:"Samostatní průvodci po nejvýznamnějších památkách slovenské metropole.",memberTitle:"Další bratislavské památky",memberIntro:"Tato místní síť se bude rozšiřovat s dalšími samostatnými průvodci. Zatím se vraťte k hlavnímu průvodci Bratislavou.",parent:"Zpět na průvodce Bratislavou",label:"Bratislavská památka"},
+de:{hubTitle:"Bratislavas Sehenswürdigkeiten entdecken",hubIntro:"Eigene Reiseführer zu den bedeutendsten Sehenswürdigkeiten der slowakischen Hauptstadt.",memberTitle:"Weitere Sehenswürdigkeiten in Bratislava",memberIntro:"Dieses lokale Netzwerk wächst mit weiteren eigenständigen Reiseführern. Kehren Sie vorerst zum Bratislava-Stadtführer zurück.",parent:"Zurück zum Bratislava-Stadtführer",label:"Sehenswürdigkeit in Bratislava"},
+en:{hubTitle:"Explore Bratislava's landmarks",hubIntro:"Dedicated guides to the Slovak capital's most distinctive landmarks.",memberTitle:"More Bratislava landmarks",memberIntro:"This local network will grow as more dedicated landmark guides are published. For now, return to the main Bratislava city guide.",parent:"Back to the Bratislava city guide",label:"Bratislava landmark"},
+es:{hubTitle:"Descubre los monumentos de Bratislava",hubIntro:"Guías independientes de los monumentos más destacados de la capital eslovaca.",memberTitle:"Otros monumentos de Bratislava",memberIntro:"Esta red local crecerá a medida que se publiquen nuevas guías de monumentos. Por ahora, vuelve a la guía principal de Bratislava.",parent:"Volver a la guía de Bratislava",label:"Monumento de Bratislava"},
+fr:{hubTitle:"Découvrir les monuments de Bratislava",hubIntro:"Des guides dédiés aux monuments les plus remarquables de la capitale slovaque.",memberTitle:"Autres monuments de Bratislava",memberIntro:"Ce réseau local s’enrichira avec la publication d’autres guides dédiés. Pour l’instant, revenez au guide principal de Bratislava.",parent:"Retour au guide de Bratislava",label:"Monument de Bratislava"},
+it:{hubTitle:"Scopri i monumenti di Bratislava",hubIntro:"Guide dedicate ai monumenti più rappresentativi della capitale slovacca.",memberTitle:"Altri monumenti di Bratislava",memberIntro:"Questa rete locale crescerà con la pubblicazione di nuove guide dedicate. Per ora, torna alla guida principale di Bratislava.",parent:"Torna alla guida di Bratislava",label:"Monumento di Bratislava"},
+nl:{hubTitle:"Ontdek de bezienswaardigheden van Bratislava",hubIntro:"Speciale gidsen voor de meest kenmerkende bezienswaardigheden van de Slowaakse hoofdstad.",memberTitle:"Meer bezienswaardigheden in Bratislava",memberIntro:"Dit lokale netwerk groeit wanneer er meer afzonderlijke gidsen verschijnen. Keer voorlopig terug naar de hoofdgids van Bratislava.",parent:"Terug naar de stadsgids van Bratislava",label:"Bezienswaardigheid in Bratislava"}
+};
 const PRAGUE_LANDMARK_COPY={
 cs:{hubTitle:"Objevujte pražské památky",hubIntro:"Samostatní průvodci po významných pražských místech.",memberTitle:"Další pražské památky v okolí",memberIntro:"Pokračujte k dalším památkám v Praze nebo se vraťte na hlavního průvodce městem.",parent:"Zpět na průvodce Prahou",label:"Pražská památka"},
 de:{hubTitle:"Prags Sehenswürdigkeiten entdecken",hubIntro:"Eigene Reiseführer zu bedeutenden Orten der Stadt.",memberTitle:"Weitere Prager Sehenswürdigkeiten in der Nähe",memberIntro:"Entdecke weitere Sehenswürdigkeiten in Prag oder kehre zum Stadtführer zurück.",parent:"Zurück zum Prag-Stadtführer",label:"Prager Sehenswürdigkeit"},
@@ -117,7 +128,7 @@ export async function localLandmarkDiscoveryHtml(lang,id,options={}){
  const current=sourceRegistry.destinations.find(d=>d.id===id&&d.record_status==="active");if(!current)return "";
  const isHub=current.discovery_scope!=="local_cluster";
  const parentId=isHub?current.id:current.parent_id;
- const copy=(parentId==="cz-prague"?PRAGUE_LANDMARK_COPY:parentId==="cz-jaromerice-nad-rokytnou"?JAROMERICE_LANDMARK_COPY:parentId==="cz-zeliv"?ZELIV_LANDMARK_COPY:LANDMARK_COPY)[lang];if(!copy)return "";
+ const copy=(parentId==="sk-bratislava"?BRATISLAVA_LANDMARK_COPY:parentId==="cz-prague"?PRAGUE_LANDMARK_COPY:parentId==="cz-jaromerice-nad-rokytnou"?JAROMERICE_LANDMARK_COPY:parentId==="cz-zeliv"?ZELIV_LANDMARK_COPY:LANDMARK_COPY)[lang];if(!copy)return "";
  let items=[],parent=null;
  if(isHub){
   items=sourceRegistry.destinations.filter(d=>eligibleLandmark(d)&&d.parent_id===current.id&&d.supported_languages.includes(lang)).sort((a,b)=>name(a,lang).localeCompare(name(b,lang)));
