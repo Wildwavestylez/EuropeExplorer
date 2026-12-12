@@ -399,6 +399,7 @@ if (!requested || requested.includes('*') || requested.includes('/places/slovaki
 if (!requested || requested.includes('*') || requested.includes('/places/slovakia/hlohovec')) {
   test('Hlohovec localized stories, castle photo attribution, map focus and Nearest 8 satisfy the destination contract', async () => {
     const route = await import(new URL('../../functions/[lang]/places/slovakia/hlohovec.js', import.meta.url))
+    const { onRequest } = await import(new URL('../../functions/[lang]/places/_middleware.js', import.meta.url))
     for (const locale of SUPPORTED_DESTINATION_LOCALES) {
       const response = await route.onRequestGet({ params: { lang: locale } })
       assert.equal(response.status, 200, 'Hlohovec page returns HTTP 200 for ' + locale)
@@ -408,8 +409,13 @@ if (!requested || requested.includes('*') || requested.includes('/places/slovaki
       assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
       assert.ok(html.includes('country=SK'), 'map deep link targets Slovakia for ' + locale)
       assert.ok(html.includes('lat=48.4191') && html.includes('lon=17.7882') && html.includes('zoom=16'), 'map deep link is centred on Hlohovec Castle for ' + locale)
-      assert.ok(html.includes('id="destination-discovery"'), 'Europe-wide discovery section is rendered for ' + locale)
-      assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, 'Hlohovec shows exactly eight generated nearest destinations for ' + locale)
+      const rendered = await onRequest({
+        request: new Request('https://europe-explorer.org/' + locale + '/places/slovakia/hlohovec'),
+        next: async () => new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8' } })
+      })
+      const page = await rendered.text()
+      assert.ok(page.includes('id="destination-discovery"'), 'Europe-wide discovery section is rendered for ' + locale)
+      assert.equal((page.match(/class="destination-discovery-card"/g) || []).length, 8, 'Hlohovec shows exactly eight generated nearest destinations for ' + locale)
       const hero = html.slice(html.indexOf('<section class="hero"'), html.indexOf('</section>'))
       assert.ok(hero.indexOf('class="cta"') >= 0 && hero.indexOf('class="cta"') < hero.indexOf('class="photo-wrap"'), 'mobile-first hero places the map CTA before the photograph for ' + locale)
       assert.ok(html.includes('og:image:alt') && html.includes('twitter:image:alt'), 'social image accessibility text is present for ' + locale)
