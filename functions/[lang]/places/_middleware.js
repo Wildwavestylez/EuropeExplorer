@@ -21,7 +21,7 @@ export async function onRequest(context){
   if(globalSectionIndex>=0)html=html.slice(0,globalSectionIndex)+localSections.join("")+html.slice(globalSectionIndex);
   else sections.push(...localSections);
  }
- if(!hasGlobal){const section=await destinationDiscoveryHtml(lang,destination.id);if(section)sections.push(section);}
+ if(!hasGlobal&&destination.discovery_scope!=="local_cluster"){const section=await destinationDiscoveryHtml(lang,destination.id);if(section)sections.push(section);}
  if(!sections.length)return htmlResponse(html,response);
  html=html.replace("</main>",sections.join("")+"</main>");return htmlResponse(html,response);
 }
