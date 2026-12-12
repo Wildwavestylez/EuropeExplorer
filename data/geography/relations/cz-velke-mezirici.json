@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-velke-mezirici",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-trebic",
+        "name": "Trebitsch",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Namiest an der Oslawa",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Neustadt in Mähren",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Saar",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Grünberg",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Iglau",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-trebic",
+        "name": "Třebíč",
+        "route": "/places/czechia/trebic",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-namest-nad-oslavou",
+        "name": "Náměšť nad Oslavou",
+        "route": "/places/czechia/namest-nad-oslavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-nove-mesto-na-morave",
+        "name": "Nové Město na Moravě",
+        "route": "/places/czechia/nove-mesto-na-morave",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-tisnov",
+        "name": "Tišnov",
+        "route": "/places/czechia/tisnov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-rosice",
+        "name": "Rosice",
+        "route": "/places/czechia/rosice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ]
+  }
+}

@@ -207,6 +207,7 @@ const loaders = {
   "cz-usti-nad-orlici": () => import("../../data/geography/relations/cz-usti-nad-orlici.json", { assert: { type: "json" } }),
   "cz-valasske-mezirici": () => import("../../data/geography/relations/cz-valasske-mezirici.json", { assert: { type: "json" } }),
   "cz-varnsdorf": () => import("../../data/geography/relations/cz-varnsdorf.json", { assert: { type: "json" } }),
+  "cz-velke-mezirici": () => import("../../data/geography/relations/cz-velke-mezirici.json", { assert: { type: "json" } }),
   "cz-veseli-nad-luznici": () => import("../../data/geography/relations/cz-veseli-nad-luznici.json", { assert: { type: "json" } }),
   "cz-vimperk": () => import("../../data/geography/relations/cz-vimperk.json", { assert: { type: "json" } }),
   "cz-vizovice": () => import("../../data/geography/relations/cz-vizovice.json", { assert: { type: "json" } }),
