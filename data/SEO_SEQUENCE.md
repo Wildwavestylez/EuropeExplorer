@@ -352,4 +352,6 @@ První společně potvrzené destinace v pořadí výroby:
 335. Reichenau an der Rax
 336. Raxalpe
 337. Semmeringbahn – UNESCO
+338. Gaming
+339. Lunz am See
 <!-- SEQUENCE_END -->
