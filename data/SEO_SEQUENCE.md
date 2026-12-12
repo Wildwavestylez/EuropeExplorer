@@ -471,4 +471,12 @@ První společně potvrzené destinace v pořadí výroby:
 453. Althofen
 454. Burg Hochosterwitz
 455. Dom zu Gurk
+456. Millstätter See a Stift Millstatt – společná destinace
+457. Weißensee
+458. Bad Kleinkirchheim
+459. Gmünd in Kärnten
+460. Malta Hochalmstraße a Kölnbreinsperre – společná destinace
+461. Raggaschlucht
+462. Groppensteinschlucht
+463. Heiligenblut am Großglockner
 <!-- SEQUENCE_END -->
