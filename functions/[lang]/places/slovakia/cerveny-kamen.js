@@ -16,6 +16,121 @@ const COUNTRY = { cs: 'Slovensko', de: 'Slowakei', en: 'Slovakia', es: 'Eslovaqu
 const REGION = { cs: 'Bratislavský kraj', de: 'Region Bratislava', en: 'Bratislava Region', es: 'Región de Bratislava', fr: 'Région de Bratislava', it: 'Regione di Bratislava', nl: 'Regio Bratislava' }
 
 
+const LANGS = {
+  "cs": {
+    "locale": "cs_SK",
+    "name": "Hrad Červený Kameň",
+    "title": "Hrad Červený Kameň – renesanční pevnost a sídlo Pálffyů | Europe Explorer",
+    "description": "Objevte Hrad Červený Kameň v Malých Karpatech: mohutnou renesanční pevnost Fuggerů, sídlo Pálffyů a jedinečnou sálu Sala terrena.",
+    "kicker": "Renesanční pevnost ukrytá v Malých Karpatech",
+    "lead": "Nad krajinou Malých Karpat se zvedá mohutný hrad, který spojuje středověké kořeny, vojenskou architekturu Fuggerů a bohatě zdobené šlechtické interiéry Pálffyů.",
+    "support": "Prozkoumejte na mapě hradní areál, bastiony, nádvoří i okolní karpatskou krajinu.",
+    "cta": "Prozkoumat hrad na mapě",
+    "storyTitle": "Od královského hradu k rezidenci Fuggerů a Pálffyů",
+    "factLabel": "Věděli jste?",
+    "fact": "Sala terrena s výzdobou italského mistra J. Tencally vznikla roku 1656 a patří k nejvýznamnějším interiérům hradu.",
+    "imageAlt": "Hrad Červený Kameň nad lesnatým svahem Malých Karpat, pohled od obce Píla",
+    "back": "Zpět na Slovensko",
+    "story": "Červený Kameň vznikl ve 13. století jako královský hrad střežící západní hranici Uherského království. Roku 1535 jej získali a přestavěli augsburští Fuggerové: středověké sídlo nahradila mohutná renesanční pevnost s bastiony a rozsáhlými sklepy, plánovanými pro skladování obchodního zboží. Na konci 16. století přešlo panství k Pálffyům, kteří pevnost postupně proměnili v reprezentativní rezidenci a zůstali jejími vlastníky až do roku 1945. K nejcennějším prostorům patří Sala terrena z roku 1656, jejíž štukovou a malířskou výzdobu vytvořil italský mistr J. Tencalla. Po válce se hrad stal muzeem Slovenského národního muzea. Jeho interiéry dnes přibližují šlechtické bydlení, umění i proměny vojenské techniky."
+  },
+  "de": {
+    "locale": "de_SK",
+    "name": "Burg Červený Kameň",
+    "title": "Burg Červený Kameň – Renaissancefestung und Pálffy-Residenz | Europe Explorer",
+    "description": "Entdecken Sie Burg Červený Kameň in den Kleinen Karpaten: die Renaissancefestung der Fugger, den Adelssitz der Pálffy und die Sala terrena.",
+    "kicker": "Eine Renaissancefestung in den Kleinen Karpaten",
+    "lead": "Über der Landschaft der Kleinen Karpaten erhebt sich eine mächtige Burg, die mittelalterliche Ursprünge, die Wehrarchitektur der Fugger und prächtig ausgestattete Pálffy-Gemächer verbindet.",
+    "support": "Entdecken Sie auf der Karte die Burganlage, Bastionen, Höfe und die umliegende Karpatenlandschaft.",
+    "cta": "Burg auf der Karte entdecken",
+    "storyTitle": "Von der Königsburg zur Residenz der Fugger und Pálffy",
+    "factLabel": "Schon gewusst?",
+    "fact": "Die Sala terrena mit der Ausstattung des italienischen Meisters J. Tencalla entstand 1656 und zählt zu den bedeutendsten Innenräumen der Burg.",
+    "imageAlt": "Burg Červený Kameň über einem bewaldeten Hang der Kleinen Karpaten, Blick von Píla",
+    "back": "Zurück zur Slowakei",
+    "story": "Červený Kameň entstand im 13. Jahrhundert als königliche Burg zur Sicherung der Westgrenze des Königreichs Ungarn. 1535 übernahmen die Augsburger Fugger die Anlage und bauten sie zu einer mächtigen Renaissancefestung mit Bastionen und weitläufigen Kellern für Handelswaren um. Ende des 16. Jahrhunderts ging sie an die Familie Pálffy über. Diese verwandelte die strenge Festung schrittweise in einen repräsentativen Adelssitz und blieb bis 1945 Eigentümerin. Zu den kostbarsten Räumen zählt die Sala terrena von 1656 mit Stuck und Malereien des italienischen Meisters J. Tencalla. Nach dem Zweiten Weltkrieg wurde die Burg zum Museum. Heute zeigt eine Außenstelle des Slowakischen Nationalmuseums die Wohnkultur des Adels, historische Sammlungen und die Entwicklung der Militärtechnik."
+  },
+  "en": {
+    "locale": "en_GB",
+    "name": "Červený Kameň Castle",
+    "title": "Červený Kameň Castle – a Renaissance fortress and Pálffy residence | Europe Explorer",
+    "description": "Discover Červený Kameň Castle in the Little Carpathians: a vast Renaissance fortress, the Pálffy family residence and its remarkable Sala terrena.",
+    "kicker": "A Renaissance fortress in the Little Carpathians",
+    "lead": "Rising above the Little Carpathians, this imposing castle brings together medieval origins, the military architecture of the Fugger family and richly decorated Pálffy interiors.",
+    "support": "Explore the castle grounds, bastions, courtyards and surrounding Carpathian landscape on the map.",
+    "cta": "Explore the castle on the map",
+    "storyTitle": "From royal stronghold to the Fugger and Pálffy residence",
+    "factLabel": "Did you know?",
+    "fact": "The Sala terrena, decorated by the Italian master J. Tencalla, dates to 1656 and is one of the castle’s most remarkable interiors.",
+    "imageAlt": "Červený Kameň Castle above the wooded slopes of the Little Carpathians, viewed from Píla",
+    "back": "Back to Slovakia",
+    "story": "Červený Kameň began in the 13th century as a royal castle guarding the western frontier of the Kingdom of Hungary. In 1535 the Augsburg Fugger family acquired it and rebuilt it as a Renaissance fortress, with bastions and vast cellars intended for storing trade goods. At the end of the 16th century the Pálffy family took ownership. Over generations they transformed the stronghold into a richly appointed residence and remained its owners until 1945. One of the castle’s most remarkable interiors is the Sala terrena, created in 1656 and decorated with stucco and paintings by the Italian master J. Tencalla. After the Second World War the castle became a museum. Today, as part of the Slovak National Museum, it presents aristocratic domestic life, historic collections and military technology."
+  },
+  "es": {
+    "locale": "es_ES",
+    "name": "Castillo de Červený Kameň",
+    "title": "Castillo de Červený Kameň – fortaleza renacentista y residencia Pálffy | Europe Explorer",
+    "description": "Descubre el castillo de Červený Kameň, en los Pequeños Cárpatos: la fortaleza renacentista de los Fugger, la residencia Pálffy y la Sala terrena.",
+    "kicker": "Una fortaleza renacentista en los Pequeños Cárpatos",
+    "lead": "Sobre los Pequeños Cárpatos se alza un castillo imponente que une sus orígenes medievales, la arquitectura militar de los Fugger y los interiores señoriales de los Pálffy.",
+    "support": "Explora en el mapa el recinto, los bastiones, los patios y el paisaje de los Cárpatos.",
+    "cta": "Explorar el castillo en el mapa",
+    "storyTitle": "De fortaleza real a residencia de los Fugger y los Pálffy",
+    "factLabel": "¿Sabías que…?",
+    "fact": "La Sala terrena, decorada por el maestro italiano J. Tencalla, data de 1656 y es uno de los interiores más destacados del castillo.",
+    "imageAlt": "Castillo de Červený Kameň sobre una ladera boscosa de los Pequeños Cárpatos, visto desde Píla",
+    "back": "Volver a Eslovaquia",
+    "story": "Červený Kameň nació en el siglo XIII como castillo real que protegía la frontera occidental del Reino de Hungría. En 1535 pasó a manos de los Fugger de Augsburgo, que lo transformaron en una fortaleza renacentista con bastiones y grandes bodegas concebidas para almacenar mercancías. A fines del siglo XVI pasó a los Pálffy, que la transformaron en residencia señorial y la poseyeron hasta 1945. Entre sus espacios más valiosos destaca la Sala terrena, realizada en 1656 y decorada con estucos y pinturas del maestro italiano J. Tencalla. Tras la Segunda Guerra Mundial, el castillo se convirtió en museo. Hoy forma parte del Museo Nacional Eslovaco y muestra la vida aristocrática, sus colecciones y la historia militar."
+  },
+  "fr": {
+    "locale": "fr_FR",
+    "name": "Château de Červený Kameň",
+    "title": "Château de Červený Kameň – forteresse Renaissance et résidence des Pálffy | Europe Explorer",
+    "description": "Découvrez le château de Červený Kameň dans les Petites Carpates : forteresse Renaissance des Fugger, demeure des Pálffy et remarquable Sala terrena.",
+    "kicker": "Une forteresse Renaissance dans les Petites Carpates",
+    "lead": "Dominant les Petites Carpates, ce puissant château associe des origines médiévales, l’architecture militaire des Fugger et les intérieurs raffinés des Pálffy.",
+    "support": "Explorez sur la carte le domaine, les bastions, les cours et les paysages des Carpates.",
+    "cta": "Explorer le château sur la carte",
+    "storyTitle": "Du château royal à la résidence des Fugger et des Pálffy",
+    "factLabel": "Le saviez-vous ?",
+    "fact": "La Sala terrena, décorée par le maître italien J. Tencalla, date de 1656 et compte parmi les intérieurs les plus remarquables du château.",
+    "imageAlt": "Château de Červený Kameň au-dessus des pentes boisées des Petites Carpates, vu depuis Píla",
+    "back": "Retour en Slovaquie",
+    "story": "Červený Kameň apparaît au XIIIe siècle comme un château royal chargé de défendre la frontière occidentale du royaume de Hongrie. En 1535, les Fugger d’Augsbourg acquièrent le domaine et le transforment en forteresse Renaissance, dotée de bastions et de vastes caves prévues pour les marchandises. À la fin du XVIe siècle, la famille Pálffy en devient propriétaire. Elle transforme la forteresse en résidence seigneuriale richement décorée et la conserve jusqu’en 1945. Parmi les espaces remarquables figure la Sala terrena de 1656, ornée de stucs et de peintures du maître italien J. Tencalla. Après la Seconde Guerre mondiale, le château devient un musée. Aujourd’hui intégré au Musée national slovaque, il présente la vie aristocratique, des collections et les techniques militaires."
+  },
+  "it": {
+    "locale": "it_IT",
+    "name": "Castello di Červený Kameň",
+    "title": "Castello di Červený Kameň – fortezza rinascimentale e residenza dei Pálffy | Europe Explorer",
+    "description": "Scopri il castello di Červený Kameň nei Piccoli Carpazi: la fortezza rinascimentale dei Fugger, la residenza dei Pálffy e la Sala terrena.",
+    "kicker": "Una fortezza rinascimentale nei Piccoli Carpazi",
+    "lead": "Sopra i Piccoli Carpazi si erge un castello imponente che unisce origini medievali, architettura militare dei Fugger e raffinati ambienti signorili dei Pálffy.",
+    "support": "Esplora sulla mappa il complesso, i bastioni, i cortili e il paesaggio dei Carpazi.",
+    "cta": "Esplora il castello sulla mappa",
+    "storyTitle": "Da fortezza reale a residenza dei Fugger e dei Pálffy",
+    "factLabel": "Lo sapevi?",
+    "fact": "La Sala terrena, decorata dal maestro italiano J. Tencalla, risale al 1656 ed è uno degli ambienti più importanti del castello.",
+    "imageAlt": "Castello di Červený Kameň sopra i pendii boscosi dei Piccoli Carpazi, visto da Píla",
+    "back": "Torna in Slovacchia",
+    "story": "Červený Kameň nacque nel XIII secolo come castello reale destinato a difendere il confine occidentale del Regno d’Ungheria. Nel 1535 i Fugger di Augusta acquistarono la tenuta e la trasformarono in una fortezza rinascimentale, con bastioni e vasti sotterranei destinati alle merci commerciali. Alla fine del XVI secolo passò alla famiglia Pálffy, che gradualmente trasformò la fortezza in una residenza signorile riccamente decorata e ne mantenne la proprietà fino al 1945. Tra gli ambienti più preziosi spicca la Sala terrena del 1656, ornata da stucchi e dipinti del maestro italiano J. Tencalla. Dopo la Seconda guerra mondiale il castello divenne un museo. Oggi, come sede del Museo Nazionale Slovacco, racconta la vita aristocratica, le collezioni storiche e la tecnologia militare."
+  },
+  "nl": {
+    "locale": "nl_NL",
+    "name": "Kasteel Červený Kameň",
+    "title": "Kasteel Červený Kameň – renaissancevesting en residentie van de Pálffy’s | Europe Explorer",
+    "description": "Ontdek kasteel Červený Kameň in de Kleine Karpaten: de renaissancevesting van de Fugger, het Pálffy-landgoed en de bijzondere Sala terrena.",
+    "kicker": "Een renaissancevesting in de Kleine Karpaten",
+    "lead": "Boven de Kleine Karpaten rijst een imposant kasteel op dat middeleeuwse wortels, de militaire bouwkunst van de Fugger en rijk versierde Pálffy-interieurs verenigt.",
+    "support": "Ontdek op de kaart het kasteelterrein, de bastions, binnenplaatsen en het omliggende Karpatenlandschap.",
+    "cta": "Ontdek het kasteel op de kaart",
+    "storyTitle": "Van koninklijke burcht tot residentie van Fugger en Pálffy",
+    "factLabel": "Wist je dat?",
+    "fact": "De Sala terrena, versierd door de Italiaanse meester J. Tencalla, dateert uit 1656 en is een van de bijzonderste vertrekken van het kasteel.",
+    "imageAlt": "Kasteel Červený Kameň boven de beboste hellingen van de Kleine Karpaten, gezien vanaf Píla",
+    "back": "Terug naar Slowakije",
+    "story": "Červený Kameň ontstond in de dertiende eeuw als kasteel ter verdediging van de westgrens van het Koninkrijk Hongarije. In 1535 verwierven de Augsburgse Fugger het domein en bouwden het om tot een renaissancevesting met bastions en kelders voor handelswaren. Aan het einde van de zestiende eeuw kwam het in handen van de familie Pálffy. Generaties lang veranderden zij de vesting in een rijk versierde adellijke residentie; de familie bleef eigenaar tot 1945. Een bijzonder vertrek is de Sala terrena uit 1656, met stucwerk en schilderingen van de Italiaanse meester J. Tencalla. Na de Tweede Wereldoorlog werd het kasteel een museum. Tegenwoordig maakt het deel uit van het Slowaaks Nationaal Museum en toont het de adellijke wooncultuur, historische collecties en militaire techniek."
+  }
+};
+
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
 }
@@ -27,9 +142,9 @@ function mapUrl(lang) {
 
 function breadcrumbHtml(lang) {
   return '<nav class="eyebrow breadcrumb" aria-label="Breadcrumb">' +
-    '<a href="/' + lang + '/places/czechia">' + escapeHtml(COUNTRY[lang]) + '</a>' +
+    '<a href="/' + lang + '/places/slovakia">' + escapeHtml(COUNTRY[lang]) + '</a>' +
     '<span aria-hidden="true">›</span>' +
-    '<a href="/' + lang + '/places/czechia/south-moravia">' + escapeHtml(REGION[lang]) + '</a>' +
+    '<a href="/' + lang + '/places/slovakia/bratislava-region">' + escapeHtml(REGION[lang]) + '</a>' +
     '<span aria-hidden="true">›</span>' +
     '<span aria-current="page">' + escapeHtml(LANGS[lang].name) + '</span></nav>'
 }
