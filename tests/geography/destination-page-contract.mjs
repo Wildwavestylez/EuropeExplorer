@@ -8,6 +8,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/bratislava.js', slug: '/places/slovakia/bratislava', name: 'Bratislava', lat: '48.1436', lon: '17.1098', mapLat: '48.1436', mapLon: '17.1098', entityType: 'City' },
   { file: 'slovakia/bratislava/castle.js', slug: '/places/slovakia/bratislava/castle', name: 'Bratislavský hrad', lat: '48.14232', lon: '17.10014', mapLat: '48.14232', mapLon: '17.10014', entityType: 'TouristAttraction' },
+  { file: 'slovakia/bratislava/st-martins-cathedral.js', slug: '/places/slovakia/bratislava/st-martins-cathedral', name: 'Dóm sv. Martina', lat: '48.1421', lon: '17.1047', mapLat: '48.1421', mapLon: '17.1047', entityType: 'Church' },
   { file: 'czechia/slovanske-hradiste-mikulcice.js', slug: '/places/czechia/slovanske-hradiste-mikulcice', name: 'Slovanské hradiště Mikulčice', lat: '48.8044167', lon: '17.0856944', mapLat: '48.8044167', mapLon: '17.0856944', entityType: 'TouristAttraction' },
   { file: 'czechia/zamek-milotice.js', slug: '/places/czechia/zamek-milotice', name: 'Zámek Milotice', lat: '48.9547708', lon: '17.1429634', mapLat: '48.9547708', mapLon: '17.1429634', entityType: 'TouristAttraction' },
   { file: 'czechia/hrad-pernstejn.js', slug: '/places/czechia/hrad-pernstejn', name: 'Hrad Pernštejn', lat: '49.4513703', lon: '16.3178244', mapLat: '49.4513703', mapLon: '16.3178244', entityType: 'TouristAttraction' },
