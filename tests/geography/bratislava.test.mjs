@@ -19,8 +19,10 @@ test("Bratislava satisfies the current destination-page contract in all seven lo
     });
     assert.deepEqual(failures, [], "Bratislava (" + locale + ") violates the shared contract: " + failures.join(", "));
 
-    assert.ok(html.includes("Bratislava_z_Dunaja_5.jpg"), "representative Danube view photo is present for " + locale);
-    assert.ok(html.includes("commons.wikimedia.org/wiki/File:Bratislava_z_Dunaja_5.jpg"), "photo source and reuse information are linked for " + locale);
+    assert.ok(html.includes("Panoramic_view_from_Bratislava_castle.jpg"), "representative Danube view photo is present for " + locale);
+    assert.ok(html.includes("commons.wikimedia.org/wiki/File:Panoramic_view_from_Bratislava_castle.jpg"), "photo source is linked for " + locale);
+    assert.ok(html.includes("Lukáš Perný"), "photo author is credited for " + locale);
+    assert.ok(html.includes("CC BY-SA 4.0"), "photo licence is linked for " + locale);
     assert.ok(html.includes("/" + locale + "/places/slovakia"), "localized Slovakia breadcrumb is present for " + locale);
     assert.ok(html.includes("/" + locale + "/places/slovakia/bratislava-region"), "localized Bratislava Region breadcrumb is present for " + locale);
 
