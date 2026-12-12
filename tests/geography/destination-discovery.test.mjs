@@ -296,7 +296,7 @@ test("Bratislava is a global city hub with a separate localized index of its imp
   const ufoHtml=await ufoSource.text();
   const ufoFailures=inspectDestinationHtml(ufoHtml,{locale:lang,slug:ufo.route,name:ufo.name,lat:"48.13683",lon:"17.10461",mapLat:"48.13683",mapLon:"17.10461",entityType:"TouristAttraction"});
   assert.deepEqual(ufoFailures,[],lang+" UFO page contract: "+ufoFailures.join(", "));
-  const ufoStory=ufoHtml.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\\/h2><p>(.*?)<\\/p>/)?.[1]||"";
+  const ufoStory=ufoHtml.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/)?.[1]||"";
   assert.ok(ufoStory.length>=700&&ufoStory.length<=800,lang+" UFO story length: "+ufoStory.length);
   assert.ok(ufoHtml.includes("C.Stadler/Bwag"),lang+" UFO photo attribution");
   assert.ok(ufoHtml.includes("CC BY-SA 4.0"),lang+" UFO photo licence");
@@ -307,7 +307,7 @@ test("Bratislava is a global city hub with a separate localized index of its imp
   assert.doesNotMatch(ufoRendered,/id="destination-discovery"/,lang+" UFO is excluded from global discovery");
   const ufoPeers=(await getLocalLandmarkRelations(ufo.id))?.[lang]||[];
   assert.equal(ufoPeers.length,8,lang+" UFO has eight local landmark peers");
-  const ufoLocal=ufoRendered.match(/<section id="destination-local-landmarks"[\\s\\S]*?<\\/section>/)?.[0]||"";
+  const ufoLocal=ufoRendered.match(/<section id="destination-local-landmarks"[\s\S]*?<\/section>/)?.[0]||"";
   for(const peer of ufoPeers)assert.ok(ufoLocal.includes('href="/'+lang+peer.route+'"'),lang+" UFO links to nearest landmark "+peer.id);
 
  }
