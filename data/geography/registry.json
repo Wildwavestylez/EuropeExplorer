@@ -1,5 +1,5 @@
 {
-  "registry_version": 313,
+  "registry_version": 314,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -11896,6 +11896,50 @@
       "editorial_notes": "Pískovcové skalní město v NPR Adršpašsko-teplické skály. Reprezentativní souřadnice 50.59643, 16.12448 podle polohy skalního města v mapovém indexu Wikimedia Commons. Modře značený turistický okruh měří přibližně 6 km; vede kolem Ozvěny, skalního hradu Střmen, Chrámových stěn, Amfiteátru a soutěsky Sibiř. Chrámové stěny místy přesahují 70 m; v oblasti hnízdí sokol stěhovavý. Vlčí rokle propojuje Teplické a Adršpašské skály; část tras může být sezoně omezena kvůli ochraně ptáků. Hero fotografie: Grzegorz W. Tężycki, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "new_natural_destination_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "cz-krkonose",
+      "name": "Krkonoše",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/krkonose",
+      "source_file": "functions/[lang]/places/czechia/krkonose.js",
+      "coordinates": {
+        "lat": 50.7,
+        "lon": 15.65
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krkonoše",
+        "de": "Riesengebirge",
+        "en": "Krkonoše Mountains",
+        "es": "Montes Krkonoše",
+        "fr": "Monts des Krkonoše",
+        "it": "Monti Krkonoše",
+        "nl": "Reuzengebergte"
+      },
+      "aliases": [
+        "Giant Mountains",
+        "Riesengebirge",
+        "Karkonosze",
+        "Krkonoše"
+      ],
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná přírodní destinace pokrývající českou i polskou část horského masivu; oddělená od budoucí samostatné stránky Sněžky. Reprezentativní bod 50.70000, 15.65000 slouží pro celkový mapový výřez pohoří, nikoli jako vrcholový bod. Krkonošský národní park vznikl v roce 1963, polský Karkonoski Park Narodowy v roce 1959; přeshraniční biosférická rezervace UNESCO od roku 1992. Charakteristické jsou arkto-alpínská tundra, ledovcové kary, horská rašeliniště, kleč, horské louky a vodopády. Rašeliniště Úpy a Pančavy jsou mokřady Ramsarské úmluvy od roku 1993. Zdroje: https://www.krkonose.eu/krkonossky-narodni-park ; https://www.krnap.cz/en ; https://www.krnap.cz/en/nature/phenomena/peatlands-and-wetlands/ ; https://www.krkonose.tourism.cz/encyklopedie/objekty1.phtml?id=76521&lng=6. Hero foto: Mike-fiesta, Krkonoše.jpg, Wikimedia Commons, CC BY-SA 4.0."
     }
   ],
   "version": 297
