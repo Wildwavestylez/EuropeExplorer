@@ -467,4 +467,8 @@ První společně potvrzené destinace v pořadí výroby:
 449. Maria Saal – poutní areál a katedrála
 450. Ferlach
 451. Wörthersee – korutanské jezero a jeho letoviska
+452. Friesach
+453. Althofen
+454. Burg Hochosterwitz
+455. Dom zu Gurk
 <!-- SEQUENCE_END -->
