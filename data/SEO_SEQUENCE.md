@@ -42,7 +42,7 @@ První společně potvrzené destinace v pořadí výroby:
 25. Zámek Jaroměřice nad Rokytnou — HOTOVO (CI #4105/#4109 PASS; deploy workflow PASS; live URL not independently verified)
 26. Klášter Želiv — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
 27. Dalešická přehrada — HOTOVO (CI #4115 PASS; Cloudflare deploy PASS)
-28. Mohelenská hadcová step
+28. Mohelenská hadcová step — HOTOVO (CI #4124 PASS; Cloudflare deploy PASS)
 29. Žďárské vrchy
 30. Bučovice
 31. Kuřim
