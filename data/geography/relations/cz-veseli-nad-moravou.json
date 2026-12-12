@@ -19,6 +19,14 @@
         "distance_km": 17
       },
       {
+        "id": "cz-velehrad",
+        "name": "Velehrad",
+        "route": "/places/czechia/velehrad",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
         "id": "cz-kyjov",
         "name": "Kyjov",
         "route": "/places/czechia/kyjov",
@@ -57,14 +65,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 30
-      },
-      {
-        "id": "cz-otrokovice",
-        "name": "Otrokovice",
-        "route": "/places/czechia/otrokovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 31
       }
     ],
     "de": [
@@ -81,6 +81,14 @@
         "name": "Skalica",
         "route": "/places/slovakia/skalica",
         "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-velehrad",
+        "name": "Velehrad",
+        "route": "/places/czechia/velehrad",
+        "country_code": "CZ",
         "type": "city",
         "distance_km": 17
       },
@@ -123,14 +131,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 30
-      },
-      {
-        "id": "cz-otrokovice",
-        "name": "Otrokovice",
-        "route": "/places/czechia/otrokovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 31
       }
     ],
     "en": [
@@ -151,6 +151,14 @@
         "distance_km": 17
       },
       {
+        "id": "cz-velehrad",
+        "name": "Velehrad",
+        "route": "/places/czechia/velehrad",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
         "id": "cz-kyjov",
         "name": "Kyjov",
         "route": "/places/czechia/kyjov",
@@ -189,14 +197,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 30
-      },
-      {
-        "id": "cz-otrokovice",
-        "name": "Otrokovice",
-        "route": "/places/czechia/otrokovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 31
       }
     ],
     "es": [
@@ -217,6 +217,14 @@
         "distance_km": 17
       },
       {
+        "id": "cz-velehrad",
+        "name": "Velehrad",
+        "route": "/places/czechia/velehrad",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
         "id": "cz-kyjov",
         "name": "Kyjov",
         "route": "/places/czechia/kyjov",
@@ -255,14 +263,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 30
-      },
-      {
-        "id": "cz-otrokovice",
-        "name": "Otrokovice",
-        "route": "/places/czechia/otrokovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 31
       }
     ],
     "fr": [
@@ -283,6 +283,14 @@
         "distance_km": 17
       },
       {
+        "id": "cz-velehrad",
+        "name": "Velehrad",
+        "route": "/places/czechia/velehrad",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
         "id": "cz-kyjov",
         "name": "Kyjov",
         "route": "/places/czechia/kyjov",
@@ -321,14 +329,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 30
-      },
-      {
-        "id": "cz-otrokovice",
-        "name": "Otrokovice",
-        "route": "/places/czechia/otrokovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 31
       }
     ],
     "it": [
@@ -349,68 +349,10 @@
         "distance_km": 17
       },
       {
-        "id": "cz-kyjov",
-        "name": "Kyjov",
-        "route": "/places/czechia/kyjov",
+        "id": "cz-velehrad",
+        "name": "Velehrad",
+        "route": "/places/czechia/velehrad",
         "country_code": "CZ",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "cz-uhersky-brod",
-        "name": "Uherský Brod",
-        "route": "/places/czechia/uhersky-brod",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 21
-      },
-      {
-        "id": "cz-hodonin",
-        "name": "Hodonín",
-        "route": "/places/czechia/hodonin",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "sk-myjava",
-        "name": "Myjava",
-        "route": "/places/slovakia/myjava",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "sk-senica",
-        "name": "Senica",
-        "route": "/places/slovakia/senica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
-        "id": "cz-otrokovice",
-        "name": "Otrokovice",
-        "route": "/places/czechia/otrokovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 31
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-uherske-hradiste",
-        "name": "Uherské Hradiště",
-        "route": "/places/czechia/uherske-hradiste",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 14
-      },
-      {
-        "id": "sk-skalica",
-        "name": "Skalica",
-        "route": "/places/slovakia/skalica",
-        "country_code": "SK",
         "type": "city",
         "distance_km": 17
       },
@@ -453,14 +395,72 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 30
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "cz-otrokovice",
-        "name": "Otrokovice",
-        "route": "/places/czechia/otrokovice",
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 31
+        "distance_km": 14
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-velehrad",
+        "name": "Velehrad",
+        "route": "/places/czechia/velehrad",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
       }
     ]
   }

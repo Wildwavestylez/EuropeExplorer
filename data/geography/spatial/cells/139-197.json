@@ -697,6 +697,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-velehrad",
+      "name": "Velehrad",
+      "route": "/places/czechia/velehrad",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.103481,
+        "lon": 17.395453
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Velehrad",
+        "de": "Velehrad",
+        "en": "Velehrad",
+        "es": "Velehrad",
+        "fr": "Velehrad",
+        "it": "Velehrad",
+        "nl": "Velehrad"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-vitkov",
       "name": "Vítkov",
       "route": "/places/czechia/vitkov",
