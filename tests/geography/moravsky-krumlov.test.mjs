@@ -68,3 +68,21 @@ test('Moravský Krumlov rejects unsupported locales',async()=>{
  const response=await onRequestGet({params:{lang:'pl'}})
  assert.equal(response.status,404)
 })
+
+const relationShard=JSON.parse(readFileSync(new URL('../../data/geography/relations/cz-moravsky-krumlov.json',import.meta.url),'utf8'))
+const photoIndex=JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json',import.meta.url),'utf8'))
+
+test('Moravský Krumlov has eight generated nearest destinations and reusable photo metadata',()=>{
+ for(const locale of SUPPORTED_DESTINATION_LOCALES){
+  const nearby=relationShard.locales[locale]
+  assert.equal(nearby.length,8,locale+': exactly eight nearest destinations')
+  assert.equal(new Set(nearby.map(item=>item.id)).size,8,locale+': no duplicate destinations')
+  assert.ok(nearby.every(item=>item.id!=='cz-moravsky-krumlov'),locale+': source destination excluded')
+  assert.deepEqual(nearby.map(item=>item.distance_km),[...nearby.map(item=>item.distance_km)].sort((a,b)=>a-b),locale+': nearest-first order')
+ }
+ const photo=photoIndex.photos['cz-moravsky-krumlov']
+ assert.ok(photo)
+ assert.equal(photo.author,'Ben Skála (Benfoto)')
+ assert.equal(photo.license,'CC BY 4.0')
+ assert.equal(photo.filePage,'https://commons.wikimedia.org/wiki/File:Moravsk%C3%BD-Krumlov-z%C3%A1mek2019e_2.jpg')
+})
