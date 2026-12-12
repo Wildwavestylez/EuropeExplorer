@@ -657,6 +657,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "sk-hrad-lednica",
+      "name": "Hrad Lednica",
+      "route": "/places/slovakia/hrad-lednica",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.110556,
+        "lon": 18.211389
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Lednica",
+        "de": "Burg Lednica",
+        "en": "Lednica Castle",
+        "es": "Castillo de Lednica",
+        "fr": "Château de Lednica",
+        "it": "Castello di Lednica",
+        "nl": "Kasteel Lednica"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-hrad-vrsatec",
       "name": "Hrad Vršatec",
       "route": "/places/slovakia/hrad-vrsatec",
