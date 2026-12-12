@@ -1,5 +1,5 @@
 {
-  "registry_version": 379,
+  "registry_version": 380,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -13985,6 +13985,53 @@
       ],
       "editorial_notes": "Samostatná globální destinace pro obec Velehrad; parent_id null, bez mateřské stránky malé obce. Reprezentativní bod 49.103481, 17.395453 odpovídá bazilice Nanebevzetí Panny Marie a sv. Cyrila a Metoděje. Cisterciácký klášter založil moravský markrabě Vladislav Jindřich; první mniši přišli v listopadu 1205. Areál vznikal od počátku 13. století, po požáru 1681 získal barokní podobu, klášter byl zrušen roku 1784 a jezuité se vrátili roku 1890. Papež Jan Pavel II. navštívil Velehrad v roce 1990. Důležité historické rozlišení: velkomoravský Veligrad je archeologicky spojován s dnešním Starým Městem, nikoli přímo s dnešní obcí Velehrad. Další místa: kaple Cyrilka, Velehradský dům sv. Cyrila a Metoděje. Hero fotografie: Cibtom, Wikimedia Commons, Public domain; https://commons.wikimedia.org/wiki/File:Velehrad.JPG. Zdroje: https://www.velehrad.eu/cz/1150-vyroci-c-m/velehrad/ ; https://www.velehradinfo.cz/o-velehradu/ ; https://www.velehradinfo.cz/en/ ; https://www.visitczechia.com/en-us/things-to-do/places/landmarks/religious-monuments/c-velehrad-cistercian-monastery-st-cyril-and-metho ; https://commons.wikimedia.org/wiki/File:Velehrad.JPG.",
       "created_from": "new_destination_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-batuv-kanal",
+      "name": "Baťův kanál",
+      "country_code": "CZ",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/batuv-kanal",
+      "source_file": "functions/[lang]/places/czechia/batuv-kanal.js",
+      "coordinates": {
+        "lat": 48.9539,
+        "lon": 17.37298
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Baťův kanál",
+        "de": "Baťa-Kanal",
+        "en": "Baťa Canal",
+        "es": "Canal Baťa",
+        "fr": "Canal Baťa",
+        "it": "Canale Baťa",
+        "nl": "Baťa-kanaal"
+      },
+      "aliases": [
+        "Baťa Canal",
+        "Bata Canal",
+        "Baťov kanál",
+        "Průplav Otrokovice–Rohatec",
+        "Otrokovice–Rohatec waterway",
+        "Canal de Baťa"
+      ],
+      "editorial_notes": "Samostatná globální destinace typu destination_cluster pro historickou plavební vodní cestu Baťův kanál; parent_id null, bez mateřské stránky malé obce. Historický plavební úsek Otrokovice–Rohatec měří 51,8 km a má 14 plavebních komor; stavba probíhala 1934–1938. Původním účelem byla přeprava lignitu z Ratíškovic do Otrokovic a zavlažování. Nákladní čluny měly nosnost až 150 tun; nákladní provoz skončil na počátku 60. let, turistická obnova začala v 90. letech. Technickou zvláštností jsou Vnorovy, kde kanál kříží Moravu a potrubí pod říčním korytem propojuje hladiny. Reprezentativní bod 48.9539, 17.37298 je veřejný přístav Veselí nad Moravou (km 17,5), hlavní turistický nástupní bod; mapový zoom 10 dává širší přehled vodní cesty. Hero fotografie zachycuje plavební kanál mezi Strážnicí a Vnorovy; autor Fry72, Wikimedia Commons, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Plavebn%C3%AD_kan%C3%A1l,_Str%C3%A1%C5%BEnice_-_Vnorovy.jpg. Zdroje: https://www.batacanal.cz/vodni-cesta/historie.html ; https://www.batacanal.cz/pristav/veseli-nad-moravou.html ; https://batuvkanal.pmo.cz/cz/stranka/historie-plavebniho-kanalu/ ; https://commons.wikimedia.org/wiki/Category:Ba%C5%A5a_Canal.",
+      "created_from": "new_destination_page",
       "discovery_scope": "global"
     }
   ],
