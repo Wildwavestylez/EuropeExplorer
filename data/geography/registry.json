@@ -1,5 +1,5 @@
 {
-  "registry_version": 317,
+  "registry_version": 318,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12067,6 +12067,49 @@
         "Chotebor"
       ],
       "editorial_notes": "Historické město na severním okraji Vysočiny, spojené se středověkou těžbou stříbra, královskými městskými právy z roku 1331 a barokním zámkem z let 1701–1702. Reprezentativní bod je na náměstí T. G. Masaryka. Významné cíle: zámek s anglickým parkem, který je v soukromém vlastnictví a není veřejnosti přístupný, kostel sv. Jakuba a historické centrum; město je výchozím místem k poznávání Železných hor a údolí Doubravy.",
+      "created_from": "user_requested_city_landing_page"
+    },
+    {
+      "id": "cz-svetla-nad-sazavou",
+      "name": "Světlá nad Sázavou",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/svetla-nad-sazavou",
+      "source_file": "functions/[lang]/places/czechia/svetla-nad-sazavou.js",
+      "coordinates": {
+        "lat": 49.6677,
+        "lon": 15.4042
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Světlá nad Sázavou",
+        "de": "Swietla an der Sasau",
+        "en": "Světlá nad Sázavou",
+        "es": "Světlá nad Sázavou",
+        "fr": "Světlá nad Sázavou",
+        "it": "Světlá nad Sázavou",
+        "nl": "Světlá nad Sázavou"
+      },
+      "aliases": [
+        "Svetla nad Sazavou",
+        "Světlá",
+        "Swietla ob der Sasau"
+      ],
+      "editorial_notes": "Historické město na řece Sázavě, doložené v městské historii od roku 1207 jako majetek vilémovského kláštera. Výraznou památkou je zámek s gotickými počátky a renesančními, barokními a empírovými úpravami; město je spojeno s rodem Trčků z Lípy, sklářstvím, broušením českých granátů a kamenictvím. Reprezentativní bod je u náměstí Trčků z Lípy.",
       "created_from": "user_requested_city_landing_page"
     }
   ],
