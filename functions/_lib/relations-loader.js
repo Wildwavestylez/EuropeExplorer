@@ -307,6 +307,7 @@ const loaders = {
   "sk-kosice": () => import("../../data/geography/relations/sk-kosice.json", { assert: { type: "json" } }),
   "sk-malacky": () => import("../../data/geography/relations/sk-malacky.json", { assert: { type: "json" } }),
   "sk-maly-dunaj-vodne-mlyny": () => import("../../data/geography/relations/sk-maly-dunaj-vodne-mlyny.json", { assert: { type: "json" } }),
+  "sk-maninska-tiesnava": () => import("../../data/geography/relations/sk-maninska-tiesnava.json", { assert: { type: "json" } }),
   "sk-modra": () => import("../../data/geography/relations/sk-modra.json", { assert: { type: "json" } }),
   "sk-myjava": () => import("../../data/geography/relations/sk-myjava.json", { assert: { type: "json" } }),
   "sk-nove-mesto-nad-vahom": () => import("../../data/geography/relations/sk-nove-mesto-nad-vahom.json", { assert: { type: "json" } }),
