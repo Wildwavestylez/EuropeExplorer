@@ -93,7 +93,7 @@ První společně potvrzené destinace v pořadí výroby:
 76. Hrad Devín – podstránka Bratislavy — HOTOVO (CI #4463 contract PASS; #4464 page tests PASS; #4465 geography/build PASS; Cloudflare deploy PASS; commit 1f3fbff5)
 77. UFO – vyhlídková věž a restaurace, podstránka Bratislavy — HOTOVO (CI #4479 PASS; Cloudflare deploy PASS; page commit 619549b8; registry/shards d3f76247)
 78. Modra — HOTOVO (CI #4493 geography generation, seven-language page contract, tests/build PASS; Cloudflare deploy PASS; page commit c2e74f90; geography shards 9e2aa1a)
-79. Svätý Jur
+79. Svätý Jur — HOTOVO (CI #4503 geography sync, seven-language page contract/tests/build PASS; Cloudflare deploy PASS; page commit 87e5d611; geography shards 9294a40)
 80. Stupava
 81. Hrad Červený Kameň
 82. Dunajská Streda
