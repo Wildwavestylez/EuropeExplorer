@@ -5,7 +5,7 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/chotebor'
 const DESTINATION_ID = 'cz-chotebor'
 const REGION_ID = 'cz-vysocina'
-const CENTER = { lat: '49.7200', lon: '15.6700', zoom: '16' }
+const CENTER = { lat: '49.72', lon: '15.67', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
   src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Chot%C4%9Bbo%C5%99_-_z%C3%A1mek_%281%29.JPG/1280px-Chot%C4%9Bbo%C5%99_-_z%C3%A1mek_%281%29.JPG',
