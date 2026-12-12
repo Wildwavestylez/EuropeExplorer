@@ -543,6 +543,7 @@ export default function ViewportFactLayer({ onSelectFact, onSourceTiming, lang =
     const scheduleLoad = () => {
       if (timerRef.current) window.clearTimeout(timerRef.current)
       requestIdRef.current += 1
+      seoRequestIdRef.current += 1
       if (abortRef.current) abortRef.current.abort()
       timerRef.current = window.setTimeout(() => { loadViewport(); loadSeoViewport() }, VIEWPORT_DEBOUNCE_MS)
     }
