@@ -87,7 +87,7 @@ První společně potvrzené destinace v pořadí výroby:
 70. Stará radnica – podstránka Bratislavy — HOTOVO (CI #4430 PASS; commit a16f21aa)
 71. Primaciální palác – podstránka Bratislavy — HOTOVO
 72. Nábrežie Eurovea – podstránka Bratislavy — HOTOVO (CI #4436 PASS; Cloudflare deploy PASS; commit 3092c5a5)
-73. Grasalkovičův palác – podstránka Bratislavy
+73. Grasalkovičův palác – podstránka Bratislavy — HOTOVO (CI #4441 PASS; Cloudflare deploy PASS; commit 0618ee0d)
 74. Modrý kostolík – podstránka Bratislavy
 75. Slavín – podstránka Bratislavy
 76. Hrad Devín – podstránka Bratislavy
