@@ -30,6 +30,8 @@ test("Bratislava Castle satisfies the shared destination-page contract in all se
     assert.ok(html.includes("/" + locale + PARENT), "localized parent-city breadcrumb is present for " + locale);
     assert.ok(html.includes("twitter:image:alt"), "localized Twitter image alt is present for " + locale);
     assert.ok(html.includes("og:image:width"), "Open Graph image dimensions are present for " + locale);
+    assert.ok(html.includes("https://www.visitbratislava.com/sights-attractions/bratislava-castle-attraction-landmark/"), "official Visit Bratislava reference is present in structured data for " + locale);
+    assert.ok(html.includes("https://www.snm.sk/en/museums/museum-of-history/museum-of-history"), "official SNM reference is present in structured data for " + locale);
     assert.doesNotMatch(html, /id="destination-discovery"/, "landmark source HTML must not include the global city network");
     assert.doesNotMatch(html, /destination-discovery-card/, "landmark source HTML must not render global destination cards");
 
