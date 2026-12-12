@@ -32,7 +32,7 @@ První společně potvrzené destinace v pořadí výroby:
 15. Kuks — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
 16. Chotěboř — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
 17. Světlá nad Sázavou — HOTOVO (CI #4076 PASS; deploy workflow PASS)
-18. Pacov
+18. Pacov — HOTOVO (CI #4080 PASS; deploy workflow PASS)
 19. Moravské Budějovice
 20. Náměšť nad Oslavou
 21. Velké Meziříčí
