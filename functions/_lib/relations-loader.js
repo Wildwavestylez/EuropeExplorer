@@ -191,6 +191,7 @@ const loaders = {
   "cz-sobeslav": () => import("../../data/geography/relations/cz-sobeslav.json", { assert: { type: "json" } }),
   "cz-sokolov": () => import("../../data/geography/relations/cz-sokolov.json", { assert: { type: "json" } }),
   "cz-spilberk": () => import("../../data/geography/relations/cz-spilberk.json", { assert: { type: "json" } }),
+  "cz-sternberk": () => import("../../data/geography/relations/cz-sternberk.json", { assert: { type: "json" } }),
   "cz-stod": () => import("../../data/geography/relations/cz-stod.json", { assert: { type: "json" } }),
   "cz-strakonice": () => import("../../data/geography/relations/cz-strakonice.json", { assert: { type: "json" } }),
   "cz-stribro": () => import("../../data/geography/relations/cz-stribro.json", { assert: { type: "json" } }),

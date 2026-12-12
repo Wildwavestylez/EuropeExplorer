@@ -399,6 +399,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-sternberk",
+      "name": "Šternberk",
+      "route": "/places/czechia/sternberk",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.7315025,
+        "lon": 17.2998256
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Šternberk",
+        "de": "Sternberg",
+        "en": "Šternberk",
+        "es": "Šternberk",
+        "fr": "Šternberk",
+        "it": "Šternberk",
+        "nl": "Šternberk"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-uherske-hradiste",
       "name": "Uherské Hradiště",
       "route": "/places/czechia/uherske-hradiste",
