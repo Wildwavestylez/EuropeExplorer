@@ -79,7 +79,7 @@ test("Central Moravia hub links all implemented city guides from both administra
   const pageSource = readFileSync(new URL("../../functions/[lang]/places/czechia/central-moravia.js", import.meta.url), "utf8");
   const countrySource = readFileSync(new URL("../../functions/[lang]/places/czechia.js", import.meta.url), "utf8");
   const region = regions.regions.find(entry => entry.id === "cz-central-moravia");
-  const expectedIds = ["cz-olomouc","cz-litovel","cz-unicov","cz-prostejov","cz-prerov","cz-hranice","cz-sumperk","cz-zabreh","cz-jesenik","cz-kromeriz","cz-holesov","cz-zlin","cz-vizovice","cz-luhacovice","cz-uherske-hradiste","cz-uhersky-brod","cz-valasske-mezirici","cz-vsetin","cz-roznov-pod-radhostem","cz-lipnik-nad-becvou","cz-mohelnice"];
+  const expectedIds = ["cz-holesov","cz-hranice","cz-jesenik","cz-kromeriz","cz-lipnik-nad-becvou","cz-litovel","cz-luhacovice","cz-mohelnice","cz-olomouc","cz-prerov","cz-prostejov","cz-roznov-pod-radhostem","cz-sumperk","cz-uherske-hradiste","cz-uhersky-brod","cz-unicov","cz-valasske-mezirici","cz-vizovice","cz-vsetin","cz-zabreh","cz-zlin"];
   assert.ok(region, "Central Moravia region record exists");
   assert.equal(region.route, "/places/czechia/central-moravia");
   assert.equal(region.record_status, "active");
