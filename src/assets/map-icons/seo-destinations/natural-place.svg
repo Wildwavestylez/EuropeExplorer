@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 160" role="img" aria-labelledby="title desc">
+  <title id="title">Natural place map marker</title>
+  <desc id="desc">Gold map pin with golden mountain peaks, green foothills and a small sun on a deep navy field.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff5b5"/>
+      <stop offset=".27" stop-color="#ffdc58"/>
+      <stop offset=".62" stop-color="#efa600"/>
+      <stop offset="1" stop-color="#a95b00"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#15528c"/>
+      <stop offset=".55" stop-color="#062b55"/>
+      <stop offset="1" stop-color="#03152e"/>
+    </linearGradient>
+    <linearGradient id="mountain" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#fff2a3"/>
+      <stop offset=".32" stop-color="#ffd044"/>
+      <stop offset=".72" stop-color="#e99a08"/>
+      <stop offset="1" stop-color="#9d5100"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a5d92c"/>
+      <stop offset=".55" stop-color="#5a9f18"/>
+      <stop offset="1" stop-color="#245b12"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+  </defs>
+
+  <!-- Consistent gold pin silhouette -->
+  <path d="M64 5C31.5 5 7 29.5 7 60c0 39 39 76 54 94 1.7 2 4.3 2 6 0 15-18 54-55 54-94C121 29.5 96.5 5 64 5Z" fill="#000" opacity=".42" filter="url(#shadow)"/>
+  <path d="M64 3C31 3 5 28 5 60c0 39 40 77 55 95 2.2 2.7 6.8 2.7 9 0 15-18 54-56 54-95C123 28 97 3 64 3Z" fill="url(#gold)" stroke="#ffe98a" stroke-width="2"/>
+  <path d="M64 12C36 12 14 33 14 60c0 34 35 68 50 86 15-18 50-52 50-86 0-27-22-48-50-48Z" fill="url(#blue)" stroke="#8b4b00" stroke-width="2"/>
+  <path d="M64 17C38 17 19 36 19 60c0 30 30 61 45 78 15-17 45-48 45-78 0-24-19-43-45-43Z" fill="none" stroke="#4c9bd5" stroke-opacity=".35" stroke-width="1.5"/>
+
+  <!-- Sun -->
+  <circle cx="91" cy="39" r="8" fill="url(#gold)" stroke="#a85b00" stroke-width="1.2"/>
+  <g stroke="#ffd85a" stroke-width="2" stroke-linecap="round">
+    <path d="M91 26v-4M91 56v-4M78 39h-4M108 39h-4M82 30l-3-3M103 51l-3-3"/>
+  </g>
+
+  <!-- Mountain range -->
+  <path d="M21 88 43 57l10 13 14-27 31 45Z" fill="url(#mountain)" stroke="#8c4a00" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="m43 57 10 13-7-2-4 5-6-3Z" fill="#fff5c4" opacity=".95"/>
+  <path d="m67 43 12 18-9-5-7 6-7-3Z" fill="#fff5c4" opacity=".98"/>
+  <path d="m67 43-14 27 9-6 7 5 10-8Z" fill="#d98705" opacity=".65"/>
+  <path d="m53 70 14-27 8 15-8 9-7-3-7 8Z" fill="#ffd95b" opacity=".55"/>
+  <path d="M21 88 43 57l10 13 14-27 31 45" fill="none" stroke="#ffe98a" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Green foothills and valley -->
+  <path d="M19 93c11-15 24-16 34-7 9-11 22-10 29-1 8-7 19-4 27 8l-1 7H20Z" fill="url(#green)" stroke="#1b4a12" stroke-width="1.5"/>
+  <path d="M22 94c10-8 17-8 25-2 8-8 17-7 23-1 8-5 15-2 21 5" fill="none" stroke="#c1ec45" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+
+  <!-- Small winding trail -->
+  <path d="M54 101c-8 4-9 9-2 12 7 3 17 1 19 5 2 4-5 7-11 11" fill="none" stroke="#ffe28a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M54 101c-8 4-9 9-2 12 7 3 17 1 19 5 2 4-5 7-11 11" fill="none" stroke="#fff4bd" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Gold destination star -->
+  <path d="m64 112 3.8 8 8.8.9-6.5 6 1.8 8.7-7.9-4.4-7.9 4.4 1.8-8.7-6.5-6 8.8-.9Z"
+        fill="url(#gold)" stroke="#9b5600" stroke-width="1.1" stroke-linejoin="round"/>
+</svg>
