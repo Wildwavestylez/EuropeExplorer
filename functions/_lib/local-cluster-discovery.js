@@ -74,6 +74,7 @@ const LANDMARK_PHOTOS={
  "it-santa-maria-maggiore":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Santa_Maria_Maggiore_in_Rome.jpg/1280px-Santa_Maria_Maggiore_in_Rome.jpg",alt:"Facade of Santa Maria Maggiore in Rome"},
   "sk-bratislava": { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Panoramic_view_from_Bratislava_castle.jpg?width=1280", alt: "Panoramic view of Bratislava from the castle hill" },
   "sk-bratislava-castle": { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Slovakia_bratislava_castle.jpg?width=1280", alt: "Bratislava Castle with its four towers above the Danube" },
+  "sk-bratislava-st-martins-cathedral": { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Slovakia_bratislava_St_Martin%27s_Cathedral.jpg?width=1280", alt: "Gothic St Martin’s Cathedral in Bratislava with its crowned tower" },
 };
 const LANDMARK_COPY={
 cs:{hubTitle:"Objevujte římské památky",hubIntro:"Samostatní průvodci po významných památkách Říma.",memberTitle:"Další blízké římské památky",memberIntro:"Pokračujte k dalším památkám v okolí nebo se vraťte na hlavní průvodce Římem.",parent:"Zpět na průvodce městem",label:"Památka"},
