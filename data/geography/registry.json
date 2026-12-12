@@ -1,5 +1,5 @@
 {
-  "registry_version": 423,
+  "registry_version": 424,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15243,7 +15243,50 @@
       "editorial_notes": "Samostatná městská destinace v Trnavském kraji na Záhoří, bez mateřské stránky. Šaštín je písemně doložen roku 1218 jako Saswar; kostel ve Strážích nese letopočet 1339 a osada historicky střežila přístup ke královskému hradu v Šaštíně. Poutní tradice se váže k soše Sedmibolestné Panny Marie, kterou nechala roku 1564 zhotovit Angelika Bakičová. Pauláni získali sochu roku 1733; základní kámen poutního chrámu a kláštera byl položen roku 1736 a chrám byl vysvěcen 15. srpna 1764 za účasti Marie Terezie. Roku 1964 povýšil Pavel VI. chrám na baziliku minor, první na Slovensku. Šaštín a Stráže se spojily roku 1960. Reprezentativní souřadnice města 48.63681,17.14535; mapový výřez je vystředěn na baziliku na 48.6388,17.1429. Hlavní fotografie zachycuje baziliku s klášterem; autor Qwerty Qwertik, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mestosastinstraze.sk/mesto/o-meste/ ; https://www.mestosastinstraze.sk/mesto/o-meste/historia/ ; https://slovakia.travel/en/places-to-go/on-wanderings-through-slovakia/monastery-and-basilica-of-our-lady-of-sorrows-in-sastin-straze ; https://commons.wikimedia.org/wiki/File:Bazilika_v_%C5%A0a%C5%A1t%C3%ADne-Str%C3%A1%C5%BEach.jpg ; https://www.geonames.org/12057098/sastin-straze.html.",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-velky-meder",
+      "name": "Veľký Meder",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/velky-meder",
+      "source_file": "functions/[lang]/places/slovakia/velky-meder.js",
+      "coordinates": {
+        "lat": 47.85639,
+        "lon": 17.77028
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Veľký Meder",
+        "de": "Veľký Meder",
+        "en": "Veľký Meder",
+        "es": "Veľký Meder",
+        "fr": "Veľký Meder",
+        "it": "Veľký Meder",
+        "nl": "Veľký Meder"
+      },
+      "aliases": [
+        "Nagymegyer",
+        "Čalovo"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Trnavském kraji na jihovýchodě Žitného ostrova. První písemná zmínka pochází z roku 1268; roku 1466 udělil Matyáš Korvín městská privilegia včetně práva na tři výroční jarmarky. Historické body zahrnují radnici, klasicistní kostel sv. Mikuláše na středověkých základech, kúrii z 19. století a srbský vojenský hřbitov připomínající zajatecký tábor z první světové války. Thermal Corvinus navazuje na městské termální koupaliště založené roku 1973 a otevřené návštěvníkům roku 1974; areál leží u lesoparku. Reprezentativní souřadnice města 47.85639,17.77028 podle Slovakia.travel (N47°51′23″ E17°46′13″); mapový výřez je vystředěn na termální areál podle polohy fotografie Wikimedia Commons 47.846431,17.761395. Hlavní fotografie zachycuje budovu termálních lázní; autor Szeder László, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.velkymeder.sk/nase-mesto/historia-mesta/ ; https://www.velkymeder.sk/nase-mesto/o-meste/ ; https://www.velkymeder.sk/nase-mesto/historia-mesta/pamatihodnosti-mesta/ ; https://slovakia.travel/en/velky-meder ; https://www.thermalcorvinus.eu/sk/velky-meder-termalne-kupalisko/historia/ ; https://commons.wikimedia.org/wiki/File:Nagymegyer137.JPG.",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
     }
   ],
-  "version": 396
+  "version": 397
 }
