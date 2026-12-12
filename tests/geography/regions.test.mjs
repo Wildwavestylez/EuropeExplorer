@@ -79,20 +79,20 @@ test("Central Moravia hub links all implemented city guides from both administra
   const pageSource = readFileSync(new URL("../../functions/[lang]/places/czechia/central-moravia.js", import.meta.url), "utf8");
   const countrySource = readFileSync(new URL("../../functions/[lang]/places/czechia.js", import.meta.url), "utf8");
   const region = regions.regions.find(entry => entry.id === "cz-central-moravia");
-  const expectedIds = ["cz-holesov","cz-hranice","cz-jesenik","cz-kromeriz","cz-lipnik-nad-becvou","cz-litovel","cz-luhacovice","cz-mohelnice","cz-olomouc","cz-prerov","cz-prostejov","cz-roznov-pod-radhostem","cz-sternberk","cz-sumperk","cz-uherske-hradiste","cz-uhersky-brod","cz-unicov","cz-valasske-mezirici","cz-vizovice","cz-vsetin","cz-zabreh","cz-zlin","cz-bystrice-pod-hostynem"];
+  const expectedIds = ["cz-holesov","cz-hranice","cz-jesenik","cz-kromeriz","cz-lipnik-nad-becvou","cz-litovel","cz-luhacovice","cz-mohelnice","cz-olomouc","cz-prerov","cz-prostejov","cz-roznov-pod-radhostem","cz-sternberk","cz-sumperk","cz-uherske-hradiste","cz-uhersky-brod","cz-unicov","cz-valasske-mezirici","cz-vizovice","cz-vsetin","cz-zabreh","cz-zlin","cz-bystrice-pod-hostynem","cz-otrokovice"];
   assert.ok(region, "Central Moravia region record exists");
   assert.equal(region.route, "/places/czechia/central-moravia");
   assert.equal(region.record_status, "active");
   assert.equal(region.publication_status, "source_implemented");
   assert.deepEqual(region.destination_ids, expectedIds);
   assert.ok(region.editorial_notes.includes("Olomoucký a Zlínský kraj"));
-  assert.ok(region.editorial_notes.includes("23 dokončených městských průvodců"));
+  assert.ok(region.editorial_notes.includes("24 dokončených městských průvodců"));
   assert.ok(countrySource.includes("regionCard(t.centralMoravia, '/' + lang + '/places/czechia/central-moravia')"));
   assert.ok(pageSource.includes("const PLACES = REGION.destination_ids"));
   assert.ok(pageSource.includes("destinationRegistry.destinations.find"));
   assert.ok(pageSource.includes(".map(destination => [destination.name, destination.route])"));
   const expected = expectedIds.map(id => destinations.destinations.find(entry => entry.id === id));
-  assert.equal(expected.length, 23);
+  assert.equal(expected.length, 24);
   assert.ok(expectedIds.includes("cz-mohelnice"), "Mohelnice is included in Central Moravia");
   assert.ok(expectedIds.includes("cz-bystrice-pod-hostynem"), "Bystřice pod Hostýnem is included in Central Moravia");
   for (const item of expected) {
