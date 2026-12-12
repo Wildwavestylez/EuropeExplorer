@@ -5,11 +5,11 @@ const SLUG = '/places/czechia/policka'
 const CENTER = { lat: '49.7142', lon: '16.2653', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Poli%C4%8Dka%2C_m%C4%9Bstsk%C3%A9_hradby_%283%29.jpg/960px-Poli%C4%8Dka%2C_m%C4%9Bstsk%C3%A9_hradby_%283%29.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Poli%C4%8Dka,_m%C4%9Bstsk%C3%A9_hradby_(3).jpg',
-  author: 'Vlach Pavel',
-  license: 'CC BY-SA 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Poli%C4%8Dka_radnice_-_4.JPG?width=1280',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Poli%C4%8Dka_radnice_-_4.JPG',
+  author: 'Fojsinek',
+  license: 'CC BY-SA 3.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
 }
 const COUNTRY = {
   cs: 'Česká republika', de: 'Tschechien', en: 'Czechia',
