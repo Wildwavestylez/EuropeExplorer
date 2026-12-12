@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-bouzov",
+      "name": "Hrad Bouzov",
+      "route": "/places/czechia/bouzov",
+      "country_code": "CZ",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.705048,
+        "lon": 16.889503
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Bouzov",
+        "de": "Burg Bouzov",
+        "en": "Bouzov Castle",
+        "es": "Castillo de Bouzov",
+        "fr": "Château de Bouzov",
+        "it": "Castello di Bouzov",
+        "nl": "Kasteel Bouzov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-brno",
       "name": "Brno",
       "route": "/places/czechia/brno",

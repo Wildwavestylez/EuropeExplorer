@@ -22,6 +22,7 @@ const loaders = {
   "cz-blovice": () => import("../../data/geography/relations/cz-blovice.json", { assert: { type: "json" } }),
   "cz-bohumin": () => import("../../data/geography/relations/cz-bohumin.json", { assert: { type: "json" } }),
   "cz-boskovice": () => import("../../data/geography/relations/cz-boskovice.json", { assert: { type: "json" } }),
+  "cz-bouzov": () => import("../../data/geography/relations/cz-bouzov.json", { assert: { type: "json" } }),
   "cz-brandys-nad-labem-stara-boleslav": () => import("../../data/geography/relations/cz-brandys-nad-labem-stara-boleslav.json", { assert: { type: "json" } }),
   "cz-breclav": () => import("../../data/geography/relations/cz-breclav.json", { assert: { type: "json" } }),
   "cz-breznice": () => import("../../data/geography/relations/cz-breznice.json", { assert: { type: "json" } }),
