@@ -233,7 +233,8 @@ const PLACES = [
   ['Opava', '/places/czechia/opava'],
   ['Ostrava', '/places/czechia/ostrava'],
   ['Rýmařov', '/places/czechia/rymarov'],
-  ['Třinec', '/places/czechia/trinec']
+  ['Třinec', '/places/czechia/trinec'],
+  ['Vítkov', '/places/czechia/vitkov']
 ]
 
 function escapeHtml(value = '') {
