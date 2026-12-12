@@ -310,6 +310,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-pacov",
+      "name": "Pacov",
+      "route": "/places/czechia/pacov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.4707639,
+        "lon": 15.0016778
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pacov",
+        "de": "Pacov",
+        "en": "Pacov",
+        "es": "Pacov",
+        "fr": "Pacov",
+        "it": "Pacov",
+        "nl": "Pacov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-pelhrimov",
       "name": "Pelhřimov",
       "route": "/places/czechia/pelhrimov",
