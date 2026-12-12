@@ -279,6 +279,7 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   { file: 'zidlochovice.js', slug: '/places/czechia/zidlochovice', name: 'Židlochovice', lat: '49.03725', lon: '16.61793', mapLat: '49.03725', mapLon: '16.61793', entityType: 'City' },
   { file: 'slovakia/zilina.js', slug: '/places/slovakia/zilina', name: 'Žilina', lat: '49.2231', lon: '18.7394', mapLat: '49.22386', mapLon: '18.739616', entityType: 'City' },
   { file: 'slovakia/bytca.js', slug: '/places/slovakia/bytca', name: 'Bytča', lat: '49.2233', lon: '18.55883', mapLat: '49.2233', mapLon: '18.55883', entityType: 'City' },
+  { file: 'slovakia/dunajska-streda.js', slug: '/places/slovakia/dunajska-streda', name: 'Dunajská Streda', lat: '47.9927', lon: '17.618872', mapLat: '47.993000', mapLon: '17.620000', entityType: 'City' },
   { file: 'czechia/zelezna-ruda.js', slug: '/places/czechia/zelezna-ruda', name: 'Železná Ruda', lat: '49.1375', lon: '13.2337', mapLat: '49.1375', mapLon: '13.2337', entityType: 'City' },
 ]).length
 
