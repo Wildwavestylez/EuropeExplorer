@@ -52,7 +52,7 @@ export function buildSeoMapExport(registry) {
       || REQUIRED_LOCALES.some(locale => typeof destination.localized_names[locale] !== "string" || !destination.localized_names[locale].trim())) {
       throw new Error("Public SEO destination is missing a localized name for one or more required locales: " + destination.id);
     }
-    if (typeof destination.route !== "string" || !/^\\/places\\/[a-z0-9-]+\\/[a-z0-9-]+(?:\\/[a-z0-9-]+)*$/.test(destination.route)) {
+    if (typeof destination.route !== "string" || !/^\/places\/[a-z0-9-]+\/[a-z0-9-]+(?:\/[a-z0-9-]+)*$/.test(destination.route)) {
       throw new Error("Invalid canonical destination route for " + destination.id + ": " + destination.route);
     }
     if (!destination.coordinates
@@ -148,7 +148,7 @@ function write(output) {
   const cellsDirectory = path.join(OUTPUT_DIR, "cells");
   if (fs.existsSync(cellsDirectory)) {
     for (const filename of fs.readdirSync(cellsDirectory)) {
-      if (/^\\d{1,3}-\\d{1,3}\\.json$/.test(filename)
+      if (/^\d{1,3}-\d{1,3}\.json$/.test(filename)
         && !activeFiles.has(path.normalize("cells/" + filename))) {
         fs.unlinkSync(path.join(cellsDirectory, filename));
       }
