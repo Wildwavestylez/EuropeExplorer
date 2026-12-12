@@ -9,7 +9,7 @@ import { readFileSync } from 'node:fs'
 const slug = '/places/slovakia/hrad-vrsatec'
 const lat = '49.064444'
 const lon = '18.153333'
-const photo = 'https://commons.wikimedia.org/wiki/File%3A%C4%8Cachtice%2C_hrad%2C_Slovensko.jpg'
+const photo = 'https://commons.wikimedia.org/wiki/File%3AVr%C5%A1ateck%C3%BD_hrad_%28Vr%C5%A1ateck%C3%A9_Podhradie%29.jpg'
 
 test('Hrad Vršatec is an independent global landmark with no town parent', () => {
   const matches = registry.destinations.filter(item => item.id === 'sk-hrad-vrsatec' || item.route === slug)
