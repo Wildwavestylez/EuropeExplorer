@@ -513,4 +513,7 @@ První společně potvrzené destinace v pořadí výroby:
 495. Rohrbach-Berg
 496. Schärding
 497. Vöcklabruck
+498. Altheim
+499. Mattighofen
+500. Doppelkirche Haigermoos
 <!-- SEQUENCE_END -->
