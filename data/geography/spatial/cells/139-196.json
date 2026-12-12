@@ -589,6 +589,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-slapanice",
+      "name": "Šlapanice",
+      "route": "/places/czechia/slapanice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.169338,
+        "lon": 16.726651
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Šlapanice",
+        "de": "Schlappanitz",
+        "en": "Šlapanice",
+        "es": "Šlapanice",
+        "fr": "Šlapanice",
+        "it": "Šlapanice",
+        "nl": "Šlapanice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-slavkov-u-brna",
       "name": "Slavkov u Brna",
       "route": "/places/czechia/slavkov-u-brna",

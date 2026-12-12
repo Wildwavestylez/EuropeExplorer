@@ -181,6 +181,7 @@ const loaders = {
   "cz-sedlcany": () => import("../../data/geography/relations/cz-sedlcany.json", { assert: { type: "json" } }),
   "cz-semily": () => import("../../data/geography/relations/cz-semily.json", { assert: { type: "json" } }),
   "cz-slany": () => import("../../data/geography/relations/cz-slany.json", { assert: { type: "json" } }),
+  "cz-slapanice": () => import("../../data/geography/relations/cz-slapanice.json", { assert: { type: "json" } }),
   "cz-slavkov-u-brna": () => import("../../data/geography/relations/cz-slavkov-u-brna.json", { assert: { type: "json" } }),
   "cz-slavonice": () => import("../../data/geography/relations/cz-slavonice.json", { assert: { type: "json" } }),
   "cz-snezka": () => import("../../data/geography/relations/cz-snezka.json", { assert: { type: "json" } }),
