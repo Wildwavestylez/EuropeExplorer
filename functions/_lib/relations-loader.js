@@ -291,6 +291,7 @@ const loaders = {
   "sk-bytca": () => import("../../data/geography/relations/sk-bytca.json", { assert: { type: "json" } }),
   "sk-cerveny-kamen": () => import("../../data/geography/relations/sk-cerveny-kamen.json", { assert: { type: "json" } }),
   "sk-dunajska-streda": () => import("../../data/geography/relations/sk-dunajska-streda.json", { assert: { type: "json" } }),
+  "sk-galanta": () => import("../../data/geography/relations/sk-galanta.json", { assert: { type: "json" } }),
   "sk-ilava": () => import("../../data/geography/relations/sk-ilava.json", { assert: { type: "json" } }),
   "sk-kosice": () => import("../../data/geography/relations/sk-kosice.json", { assert: { type: "json" } }),
   "sk-malacky": () => import("../../data/geography/relations/sk-malacky.json", { assert: { type: "json" } }),
