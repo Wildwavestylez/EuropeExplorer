@@ -359,4 +359,11 @@ První společně potvrzené destinace v pořadí výroby:
 342. Klosterneuburg
 343. Raabs an der Thaya
 344. Groß-Siegharts
+345. Ebenfurth
+346. Kirchschlag in der Buckligen Welt
+347. Gutenstein
+348. Bad Fischau-Brunn
+349. Bad Schönau
+350. Myrafälle
+351. Naturpark Hohe Wand
 <!-- SEQUENCE_END -->
