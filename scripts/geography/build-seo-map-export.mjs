@@ -53,7 +53,7 @@ export function buildSeoMapExport(registry) {
       || REQUIRED_LOCALES.some(locale => typeof destination.localized_names[locale] !== "string" || !destination.localized_names[locale].trim())) {
       throw new Error("Public SEO destination is missing a localized name for one or more required locales: " + destination.id);
     }
-    if (typeof destination.route !== "string" || !/^\\/places\\/[a-z0-9-]+\\/[a-z0-9-]+(?:\\/[a-z0-9-]+)*$/.test(destination.route)) {
+    if (typeof destination.route !== "string" || !/^\/places\/[a-z0-9-]+\/[a-z0-9-]+(?:\/[a-z0-9-]+)*$/.test(destination.route)) {
       throw new Error("Invalid canonical destination route for " + destination.id + ": " + destination.route);
     }
     if (!destination.coordinates
