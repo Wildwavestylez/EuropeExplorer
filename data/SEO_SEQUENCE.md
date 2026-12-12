@@ -95,7 +95,7 @@ První společně potvrzené destinace v pořadí výroby:
 78. Modra — HOTOVO (CI #4493 geography generation, seven-language page contract, tests/build PASS; Cloudflare deploy PASS; page commit c2e74f90; geography shards 9e2aa1a)
 79. Svätý Jur — HOTOVO (CI #4503 geography sync, seven-language page contract/tests/build PASS; Cloudflare deploy PASS; page commit 87e5d611; geography shards 9294a40)
 80. Stupava — HOTOVO (CI #4509 seven-language page contract/tests 46/46 PASS; full nearest-eight regeneration and generated photo index PASS; production build PASS; Cloudflare Pages deploy PASS; page commit 31f9509a; registry/shards commit c4fa46d; live URL not independently verified)
-81. Hrad Červený Kameň
+81. Hrad Červený Kameň — HOTOVO (CI #4514 focused tests 37/37 PASS; full nearest-eight regeneration and spatial/source-index verification PASS; production build PASS; Cloudflare Pages deploy PASS; page commit ee1df49c; registry/shards commit f64906c; live URL not independently verified)
 82. Dunajská Streda
 83. Galanta
 84. Hlohovec
