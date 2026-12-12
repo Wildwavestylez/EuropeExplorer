@@ -302,6 +302,7 @@ const loaders = {
   "sk-senec": () => import("../../data/geography/relations/sk-senec.json", { assert: { type: "json" } }),
   "sk-senica": () => import("../../data/geography/relations/sk-senica.json", { assert: { type: "json" } }),
   "sk-skalica": () => import("../../data/geography/relations/sk-skalica.json", { assert: { type: "json" } }),
+  "sk-stupava": () => import("../../data/geography/relations/sk-stupava.json", { assert: { type: "json" } }),
   "sk-svaty-jur": () => import("../../data/geography/relations/sk-svaty-jur.json", { assert: { type: "json" } }),
   "sk-trencin": () => import("../../data/geography/relations/sk-trencin.json", { assert: { type: "json" } }),
   "sk-trnava": () => import("../../data/geography/relations/sk-trnava.json", { assert: { type: "json" } }),
