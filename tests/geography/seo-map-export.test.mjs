@@ -29,33 +29,55 @@ function registry(destinations) {
   };
 }
 
-test("SEO map export includes verified destinations with all seven localized names", () => {
-  const output = buildSeoMapExport(registry([destination()]));
+test("SEO map export includes active implemented and published destinations regardless of deployment verification", () => {
+  const implemented = destination({
+    id: "cz-implemented",
+    publication_status: "source_implemented",
+    deployment_verified: false
+  });
+  const published = destination({
+    id: "cz-published",
+    publication_status: "published",
+    deployment_verified: false,
+    route: "/places/czechia/published"
+  });
+  const output = buildSeoMapExport(registry([implemented, published]));
   assert.equal(output.manifest.schema_version, 2);
   assert.deepEqual(output.manifest.supported_languages, locales);
-  assert.equal(output.manifest.destination_count, 1);
-  const shard = Object.values(output.shards)[0];
-  assert.equal(shard.destinations[0].id, "cz-example");
-  assert.deepEqual(shard.destinations[0].supported_languages, locales);
+  assert.equal(output.manifest.destination_count, 2);
+  const exported = Object.values(output.shards).flatMap(shard => shard.destinations);
+  assert.deepEqual(exported.map(item => item.id).sort(), ["cz-implemented", "cz-published"]);
+  assert.deepEqual(exported[0].supported_languages, locales);
 });
 
-test("SEO map export excludes destinations that are not verified and published", () => {
-  const unpublished = destination({id: "cz-pending", publication_status: "source_implemented", deployment_verified: false});
-  const output = buildSeoMapExport(registry([unpublished]));
+test("SEO map export excludes inactive records and unsupported publication states", () => {
+  const paused = destination({id: "cz-paused", record_status: "paused"});
+  const archived = destination({id: "cz-archived", record_status: "archived"});
+  const candidate = destination({id: "cz-candidate", publication_status: "candidate"});
+  const output = buildSeoMapExport(registry([paused, archived, candidate]));
   assert.equal(output.manifest.destination_count, 0);
 });
 
-test("SEO map export rejects a public destination missing a required locale", () => {
-  const value = destination({supported_languages: locales.filter(locale => locale !== "nl")});
+test("SEO map export rejects an eligible destination missing a required locale", () => {
+  const value = destination({
+    publication_status: "source_implemented",
+    supported_languages: locales.filter(locale => locale !== "nl")
+  });
   assert.throws(() => buildSeoMapExport(registry([value])), /all seven landing-page locales/);
 });
 
-test("SEO map export rejects a public destination missing a localized name", () => {
+test("SEO map export rejects an eligible destination missing a localized name", () => {
   const names = Object.fromEntries(locales.map(locale => [locale, "Example"]));
   delete names.fr;
-  assert.throws(() => buildSeoMapExport(registry([destination({localized_names: names})])), /missing a localized name/);
+  assert.throws(() => buildSeoMapExport(registry([destination({
+    publication_status: "source_implemented",
+    localized_names: names
+  })])), /missing a localized name/);
 });
 
 test("SEO map export rejects a noncanonical route", () => {
-  assert.throws(() => buildSeoMapExport(registry([destination({route: "/example"})])), /Invalid canonical destination route/);
+  assert.throws(() => buildSeoMapExport(registry([destination({
+    publication_status: "source_implemented",
+    route: "/example"
+  })])), /Invalid canonical destination route/);
 });
