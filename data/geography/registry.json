@@ -469,53 +469,6 @@
       "created_from": "new_city_landing_page"
     },
     {
-      "id": "cz-batuv-kanal",
-      "name": "Baťův kanál",
-      "country_code": "CZ",
-      "type": "destination_cluster",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/batuv-kanal",
-      "source_file": "functions/[lang]/places/czechia/batuv-kanal.js",
-      "coordinates": {
-        "lat": 48.9539,
-        "lon": 17.37298
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Baťův kanál",
-        "de": "Baťa-Kanal",
-        "en": "Baťa Canal",
-        "es": "Canal Baťa",
-        "fr": "Canal Baťa",
-        "it": "Canale Baťa",
-        "nl": "Baťa-kanaal"
-      },
-      "aliases": [
-        "Baťa Canal",
-        "Bata Canal",
-        "Baťov kanál",
-        "Průplav Otrokovice–Rohatec",
-        "Otrokovice–Rohatec waterway",
-        "Canal de Baťa"
-      ],
-      "editorial_notes": "Samostatná globální destinace typu destination_cluster pro historickou plavební vodní cestu Baťův kanál; parent_id null, bez mateřské stránky malé obce. Historický plavební úsek Otrokovice–Rohatec měří 51,8 km a má 14 plavebních komor; stavba probíhala 1934–1938. Původním účelem byla přeprava lignitu z Ratíškovic do Otrokovic a zavlažování. Nákladní čluny měly nosnost až 150 tun; nákladní provoz skončil na počátku 60. let, turistická obnova začala v 90. letech. Technickou zvláštností jsou Vnorovy, kde kanál kříží Moravu a potrubí pod říčním korytem propojuje hladiny. Reprezentativní bod 48.9539, 17.37298 je veřejný přístav Veselí nad Moravou (km 17,5), hlavní turistický nástupní bod; mapový zoom 10 dává širší přehled vodní cesty. Hero fotografie zachycuje plavební kanál mezi Strážnicí a Vnorovy; autor Fry72, Wikimedia Commons, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Plavebn%C3%AD_kan%C3%A1l,_Str%C3%A1%C5%BEnice_-_Vnorovy.jpg. Zdroje: https://www.batacanal.cz/vodni-cesta/historie.html ; https://www.batacanal.cz/pristav/veseli-nad-moravou.html ; https://batuvkanal.pmo.cz/cz/stranka/historie-plavebniho-kanalu/ ; https://commons.wikimedia.org/wiki/Category:Ba%C5%A5a_Canal.",
-      "created_from": "new_destination_page",
-      "discovery_scope": "global"
-    },
-    {
       "id": "cz-bechyne",
       "name": "Bechyně",
       "country_code": "CZ",
@@ -1016,51 +969,6 @@
       ],
       "editorial_notes": "Historické město na severu jižní Moravy s mimořádně zachovalou židovskou čtvrtí, synagogou Maior z roku 1639, mikve a rozsáhlým židovským hřbitovem. Nad městem stojí goticko-renesanční hradní zřícenina a v centru empírový zámek spojený s rodem Mensdorff-Pouilly. Reprezentativní bod je u Synagogy Maior a historické židovské čtvrti.",
       "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-bouzov",
-      "name": "Hrad Bouzov",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/bouzov",
-      "source_file": "functions/[lang]/places/czechia/bouzov.js",
-      "coordinates": {
-        "lat": 49.705048,
-        "lon": 16.889503
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hrad Bouzov",
-        "de": "Burg Bouzov",
-        "en": "Bouzov Castle",
-        "es": "Castillo de Bouzov",
-        "fr": "Château de Bouzov",
-        "it": "Castello di Bouzov",
-        "nl": "Kasteel Bouzov"
-      },
-      "aliases": [
-        "Bouzov Castle",
-        "Burg Bouzov",
-        "Hrad Bouzov",
-        "Schloss Bouzov"
-      ],
-      "editorial_notes": "Samostatná globální památková destinace bez mateřské stránky obce Bouzov. Hrad vznikl na přelomu 13. a 14. století; Búz z Búzova je doložen roku 1317. Střežil obchodní cestu z Olomouce údolím Třebůvky k Jevíčku. Roku 1558 vyhořel; v roce 1695 jej získal Řád německých rytířů. Romantickou podobu získal přestavbou v letech 1895–1910 financovanou arcivévodou Evženem a navrženou Georgem von Hauberisserem. Má dva funkční padací mosty a padací mříž; je známý také z filmových pohádek. Od roku 1945 státní majetek, národní kulturní památka od roku 1999. Souřadnice z karty přístupnosti NPÚ: 49.705048, 16.889503. Hero fotografie: Radek Bartoš, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.hrad-bouzov.cz/cs/o-hradu/historie ; https://www.npu.cz/cs/hrady-a-zamky/tipy-na-vylet/9023-statni-hrad-bouzov ; https://www.tourism-pl-cz.eu/gallery/page/28HradBouzovCZ.pdf ; https://commons.wikimedia.org/wiki/File:Bouzov_Castle.jpg Stránka se účastní globální evropské sítě nejbližších destinací; obec Bouzov nemá samostatnou mateřskou landing page.",
-      "created_from": "user_approved_standalone_global_landmark",
-      "discovery_scope": "global"
     },
     {
       "id": "cz-brandys-nad-labem-stara-boleslav",
@@ -2625,52 +2533,6 @@
       "editorial_notes": "Historické město na řece Sázavě při staré Haberské stezce spojující Čechy a Moravu. Reprezentativní bod je na Havlíčkově náměstí. První písemné zmínky pocházejí z počátku 13. století; město vyrostlo díky stříbrným rudám a ve 14. století získalo kamenné opevnění. Hlavní cíle: Havlíčkův dům a památník Karla Havlíčka Borovského, Stará radnice s legendou o hlásném Hnátovi, kostel Nanebevzetí Panny Marie s 24hodinovým ciferníkem, Štáflova chalupa a park Budoucnost. Historické jádro je městskou památkovou zónou od roku 1990."
     },
     {
-      "id": "cz-helfstyn",
-      "name": "Hrad Helfštýn",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/helfstyn",
-      "source_file": "functions/[lang]/places/czechia/helfstyn.js",
-      "coordinates": {
-        "lat": 49.517861,
-        "lon": 17.628139
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hrad Helfštýn",
-        "de": "Burg Helfštýn",
-        "en": "Helfštýn Castle",
-        "es": "Castillo de Helfštýn",
-        "fr": "Château de Helfštýn",
-        "it": "Castello di Helfštýn",
-        "nl": "Kasteel Helfštýn"
-      },
-      "aliases": [
-        "Helfštýn",
-        "Helfštejn",
-        "Helfenstein",
-        "Helfstyn Castle",
-        "Castle Helfštýn"
-      ],
-      "editorial_notes": "Samostatná globální památková destinace bez mateřské stránky obce Týn nad Bečvou. Hrad vznikl pravděpodobně v poslední čtvrtině 13. století; zakladatelem byl slezský šlechtic Friduš z Linavy. Páni z Kravař jej rozšířili ve 14. a 15. století; s jejich érou je spojována husitská věž. Areál má čtyři nádvoří, pět bran, bašty, věže a rozsáhlé opevnění. Obnova hradního paláce byla dokončena roku 2020. Helfštýn hostí mezinárodní setkání uměleckých kovářů Hefaiston. Souřadnice: 49.517861, 17.628139. Hero fotografie: Scotch Mist, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://helfstyn.cz/en/history-of-helfstyn-castle ; https://helfstyn.cz/ ; https://commons.wikimedia.org/wiki/File:Helfstyn_01.jpg. Obec Týn nad Bečvou nemá samostatnou mateřskou landing page; Helfštýn se účastní globální evropské sítě.",
-      "created_from": "user_approved_standalone_global_landmark",
-      "discovery_scope": "global"
-    },
-    {
       "id": "cz-hlinsko",
       "name": "Hlinsko",
       "country_code": "CZ",
@@ -3128,153 +2990,6 @@
       ],
       "editorial_notes": "Historické město na Radbuze s bývalým biskupským hradem z poloviny 13. století, přestavěným po požáru roku 1547 na renesanční zámek. Městská památková rezervace od roku 1953; zámecký areál s téměř čtyřicetihektarovým parkem je národní kulturní památkou od roku 1996. Reprezentativní mapový bod leží na náměstí Republiky. Samostatná městská destinace v globálním nearest-eight systému.",
       "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-hrad-bitov",
-      "name": "Hrad Bítov",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/hrad-bitov",
-      "source_file": "functions/[lang]/places/czechia/hrad-bitov.js",
-      "coordinates": {
-        "lat": 48.943649,
-        "lon": 15.700588
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hrad Bítov",
-        "de": "Burg Bítov",
-        "en": "Bítov Castle",
-        "es": "Castillo de Bítov",
-        "fr": "Château de Bítov",
-        "it": "Castello di Bítov",
-        "nl": "Kasteel Bítov"
-      },
-      "aliases": [
-        "Bítov",
-        "Bitov",
-        "Bítov Castle",
-        "Castle of Bítov",
-        "Burg Bítov",
-        "Burg Vöttau",
-        "Schloss Vöttau",
-        "Vöttau Castle",
-        "Castillo de Bítov",
-        "Château de Bítov"
-      ],
-      "editorial_notes": "Samostatná památková destinace typu landmark s parent_id null a discovery_scope global; bez mateřské stránky malé obce Bítov. Hrad stojí na skalnatém ostrohu nad Želetavkou před jejím soutokem s Dyjí. Vznikl v 11. století jako přemyslovská pohraniční pevnost; první zmínka se tradičně spojuje s listinou z roku 1046, jejíž dochované znění je pozdější falzum. Ve 13. století se stal kamenným správním a obranným centrem Bítovské provincie. Lichtenburkové hrad rozšířili, Jankovští z Vlašimi přinesli renesanční úpravy a zbrojnici, za Daunů získal v 19. století novogotickou podobu. Poslední soukromý majitel Jiří Haas z Hasenfelsu shromáždil neobvyklou sbírku vycpaných psů. Reprezentativní souřadnice 48.943649,15.700588 odpovídají GPS hradu; mapa zoom 16. Hlavní fotografie: Hrad bitov.JPG, autor Lubor Kemza, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.hrad-bitov.cz/cs/o-hradu/historie ; https://www.hrad-bitov.cz/en/about/history ; https://www.hrad-bitov.cz/cs/informace-pro-navstevniky/jak-se-k-nam-dostanete ; https://commons.wikimedia.org/wiki/File:Hrad_bitov.JPG",
-      "created_from": "new_destination_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "cz-hrad-pernstejn",
-      "name": "Hrad Pernštejn",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/hrad-pernstejn",
-      "source_file": "functions/[lang]/places/czechia/hrad-pernstejn.js",
-      "coordinates": {
-        "lat": 49.4513703,
-        "lon": 16.3178244
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hrad Pernštejn",
-        "de": "Burg Pernštejn",
-        "en": "Pernštejn Castle",
-        "es": "Castillo de Pernštejn",
-        "fr": "Château de Pernštejn",
-        "it": "Castello di Pernštejn",
-        "nl": "Kasteel Pernštejn"
-      },
-      "aliases": [
-        "Pernštejn",
-        "Pernstein",
-        "Pernstein Castle",
-        "Pernštejn Castle",
-        "Burg Pernstein",
-        "Schloss Pernstein",
-        "Castillo de Pernštejn",
-        "Château de Pernštejn"
-      ],
-      "editorial_notes": "Samostatná landmark destinace s parent_id null a globálním objevováním; bez mateřské stránky obce Nedvědice. Hrad založili páni z Medlova mezi lety 1270 a 1285 na skalním hřebeni nad údolím Nedvědičky. Ve 14. a 15. století se rozvíjel jeho obranný systém, za Viléma z Pernštejna vznikly plášťové hradby, předhradí, brány a věž Čtyř ročních období. V letech 1510–1522 vznikl Rytířský sál se sklípkovou klenbou. Roku 1596 Pernštejnové hrad prodali; řada gotických a renesančních interiérů se zachovala. Hrad je částečně postaven z bílého nedvědického mramoru. Reprezentativní souřadnice areálu 49.4513703,16.3178244 dle Archeologického atlasu státního hradu Pernštejn (NPÚ, Petr Vitula, 2023); mapa zoom 16. Fotografie Pernštejn Castle.jpg, autor Андрей Романенко, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.hrad-pernstejn.cz/cs/o-hradu/historie ; https://www.hrad-pernstejn.cz/en/about/history ; https://www.hrad-pernstejn.cz/cs/jak-se-k-nam-dostanete ; https://iispp.npu.cz/mistest_public/documentDetail.htm?d-3225783-o=2&d-3225783-p=1&d-3225783-s=1&id=1793490 ; https://commons.wikimedia.org/wiki/File:Pern%C5%A1tejn_Castle.jpg",
-      "created_from": "new_destination_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "cz-hrad-vranov-nad-dyji",
-      "name": "Hrad Vranov nad Dyjí",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/hrad-vranov-nad-dyji",
-      "source_file": "functions/[lang]/places/czechia/hrad-vranov-nad-dyji.js",
-      "coordinates": {
-        "lat": 48.892451,
-        "lon": 15.810755
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hrad Vranov nad Dyjí",
-        "de": "Schloss Vranov nad Dyjí",
-        "en": "Vranov nad Dyjí Castle",
-        "es": "Castillo de Vranov nad Dyjí",
-        "fr": "Château de Vranov nad Dyjí",
-        "it": "Castello di Vranov nad Dyjí",
-        "nl": "Kasteel Vranov nad Dyjí"
-      },
-      "aliases": [
-        "Zámek Vranov nad Dyjí",
-        "Státní zámek Vranov nad Dyjí",
-        "Vranov nad Dyjí Castle",
-        "Vranov Chateau",
-        "Schloss Frain",
-        "Burg Frain"
-      ],
-      "editorial_notes": "Samostatná památková destinace typu landmark s parent_id null a discovery_scope global; bez mateřské stránky městyse Vranov nad Dyjí. Středověký pohraniční hrad, poprvé písemně připomínaný Kosmovou kronikou k roku 1100, byl po požáru roku 1665 přestavěn Althanny na barokní zámek. Michal Jan II. z Althannu pověřil přestavbou Johanna Bernharda Fischera z Erlachu. Monumentální Sál předků vznikal 1687–1695, s kupolovou freskou Johanna Michaela Rottmayra; kaple Nejsvětější Trojice byla postavena 1699–1700. V 19. století patřil panství rodům Mniszků a Stadnických a proslavila jej vranovská kamenina. Souřadnice 48.892451,15.810755 vycházejí z oficiální GPS na webu NPÚ. Mapa zoom 17. Hlavní fotografie: Vranov nad Dyjí Castle 01.jpg, autor Nxr-at, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.zamek-vranov.cz/cs/o-zamku/historie-hradu-a-zamku ; https://www.zamek-vranov.cz/en/about/history ; https://www.zamek-vranov.cz/cs/informace-pro-navstevniky/kontakt ; https://commons.wikimedia.org/wiki/File:Vranov_nad_Dyj%C3%AD_Castle_01.jpg",
-      "created_from": "new_destination_page",
-      "discovery_scope": "global"
     },
     {
       "id": "cz-hradec-kralove",
@@ -5712,51 +5427,6 @@
       "created_from": "new_city_landing_page"
     },
     {
-      "id": "cz-lysa-hora",
-      "name": "Lysá hora",
-      "country_code": "CZ",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/lysa-hora",
-      "source_file": "functions/[lang]/places/czechia/lysa-hora.js",
-      "coordinates": {
-        "lat": 49.5459758,
-        "lon": 18.4472775
-      },
-      "parent_id": null,
-      "discovery_scope": "global",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lysá hora",
-        "de": "Lysá hora",
-        "en": "Lysá hora",
-        "es": "Lysá hora",
-        "fr": "Lysá hora",
-        "it": "Lysá hora",
-        "nl": "Lysá hora"
-      },
-      "aliases": [
-        "Lysa hora",
-        "Lysá hora (Moravskoslezské Beskydy)",
-        "Gigula",
-        "Queen of the Beskids"
-      ],
-      "editorial_notes": "Nejvyšší vrchol Moravskoslezských Beskyd, 1 323 m n. m. Ve starých listinách doložen jako Lissa huera (1261); vrchol je spojen také se jménem Gigula, které připomněl Petr Bezruč. Pravidelná meteorologická pozorování zde začala 15. 7. 1897. Česká turistická chata byla otevřena roku 1935 po položení základního kamene v roce 1933. Vrcholová oblast zahrnuje meteorologickou stanici a televizní vysílač. Souřadnice reprezentují vrcholovou oblast. Samostatná globální přírodní destinace bez mateřské stránky malé obce. Zdroje: Obec Ostravice; oficiální web Lysé hory; Turistická oblast Beskydy Valašsko.",
-      "created_from": "new_natural_place_landing_page"
-    },
-    {
       "id": "cz-lysa-nad-labem",
       "name": "Lysá nad Labem",
       "country_code": "CZ",
@@ -7208,52 +6878,6 @@
       ],
       "editorial_notes": "Historické město na pomezí Českomoravské vrchoviny a jižních Čech, poprvé písemně doložené roku 1316. Dominantou je areál někdejšího hradu a zámku, později spojený s karmelitánským klášterem a kostelem sv. Václava; dnes zde sídlí Městské muzeum Antonína Sovy. Historické centrum doplňuje goticky založený děkanský kostel sv. Michaela. Na Pacovském okruhu se konal mezinárodní motocyklový závod roku 1906 a město patří k raným místům historie mezinárodního motocyklového sportu. Mapový výřez míří na historické centrum a zámecký areál; hlavní fotografie zachycuje panorama centra se zámkem a oběma kostely.",
       "created_from": "user_requested_city_landing_page"
-    },
-    {
-      "id": "cz-palava",
-      "name": "Pálava",
-      "country_code": "CZ",
-      "type": "destination_cluster",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/palava",
-      "source_file": "functions/[lang]/places/czechia/palava.js",
-      "coordinates": {
-        "lat": 48.86944,
-        "lon": 16.65024
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pálava",
-        "de": "Pálava",
-        "en": "Pálava",
-        "es": "Pálava",
-        "fr": "Pálava",
-        "it": "Pálava",
-        "nl": "Pálava"
-      },
-      "aliases": [
-        "Pavlovské vrchy",
-        "Pavlov Hills",
-        "Pollauer Berge",
-        "Pálava Protected Landscape Area",
-        "CHKO Pálava"
-      ],
-      "editorial_notes": "Samostatná globální přírodní a krajinná destinace Pálava, nikoli město ani jednotlivá památka; parent_id null, bez mateřské stránky malé obce. CHKO Pálava byla vyhlášena 3. 5. 1976, má rozlohu přibližně 85 km² a zahrnuje vápencový hřeben Pavlovských vrchů, stepní svahy, lesy, vinice a nivu Dyje. Bílé vápence vznikly přibližně před 150 miliony let. Nejvyšší vrchol Děvín dosahuje přibližně 550 m n. m.; další rozpoznatelné body jsou zříceniny Děvičky a Sirotčí hrádek. Oblast obsahuje 17 maloplošných zvláště chráněných území a 8 evropsky významných lokalit Natura 2000. Roku 1986 se Pálava stala součástí biosférické rezervace UNESCO a od roku 2003 náleží k širší biosférické rezervaci Dolní Morava. Reprezentativní bod 48.86944,16.65024 označuje vrchol Děvína; zoom 11 poskytuje širší přehled Pavlovských vrchů. Hero fotografie: pohled ze Stolové hory na sever se Sirotčím hrádkem v popředí a Děvínem v pozadí; autor Tadeáš Bednarz, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://palava.aopk.gov.cz/charakteristika-oblasti/ ; https://palava.aopk.gov.cz/relief ; https://www.mikulov.cz/turista/sluzby/turisticke-cile/prirodni-zajimavost/chko-palava ; https://www.unesco.org/en/mab/lower-morava ; https://commons.wikimedia.org/wiki/File:View_from_Stolov%C3%A1_hora_to_the_north_in_the_morning.jpg",
-      "created_from": "new_destination_page",
-      "discovery_scope": "global"
     },
     {
       "id": "cz-pardubice",
@@ -8729,94 +8353,6 @@
       "created_from": "new_destination_landing_page"
     },
     {
-      "id": "cz-pustevny",
-      "name": "Pustevny",
-      "country_code": "CZ",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/pustevny",
-      "source_file": "functions/[lang]/places/czechia/pustevny.js",
-      "coordinates": {
-        "lat": 49.4896744,
-        "lon": 18.2654061
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pustevny",
-        "de": "Pustevny",
-        "en": "Pustevny",
-        "es": "Pustevny",
-        "fr": "Pustevny",
-        "it": "Pustevny",
-        "nl": "Pustevny"
-      },
-      "aliases": [
-        "Pustevny mountain saddle",
-        "Pustevny mountain resort",
-        "Pustevny Beskydy",
-        "Libušín and Maměnka"
-      ],
-      "editorial_notes": "Horské sedlo a turistické středisko v Moravskoslezských Beskydech, přibližně 1 018 m n. m., mezi Radhoštěm a Tanečnicí. Název připomíná poustevníky pobývající zde v 18. století. Pohorská jednota Radhošť (založená ve Frenštátě roku 1884) zde vybudovala útulny Pústevňa (1891) a Šumná (1894); Libušín a Maměnka podle návrhů Dušana Jurkoviče byly otevřeny roku 1899. Areál je národní kulturní památkou od roku 1995. Libušín poškodil požár v březnu 2014, obnoven byl tradičními řemeslnými postupy a znovu otevřen v roce 2019. Reprezentativní bod označuje areál Libušína a Maměnky; mapa zahrnuje horské sedlo a začátky hřebenových tras. Samostatná globální přírodní/turistická destinace bez mateřské stránky malé obce.",
-      "created_from": "new_natural_place_landing_page"
-    },
-    {
-      "id": "cz-radhost",
-      "name": "Radhošť",
-      "country_code": "CZ",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/radhost",
-      "source_file": "functions/[lang]/places/czechia/radhost.js",
-      "coordinates": {
-        "lat": 49.491906,
-        "lon": 18.222792
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Radhošť",
-        "de": "Radhošť",
-        "en": "Radhošť",
-        "es": "Radhošť",
-        "fr": "Radhošť",
-        "it": "Radhošť",
-        "nl": "Radhošť"
-      },
-      "aliases": [
-        "Radhost",
-        "Radhošť Mountain",
-        "Mount Radhošť",
-        "Radhošť Beskydy"
-      ],
-      "editorial_notes": "Vrchol Moravskoslezských Beskyd vysoký 1 129 m n. m., významná přírodní a poutní destinace Valašska. Na vrcholu stojí kaple sv. Cyrila a Metoděje: základní kámen byl posvěcen 5. 7. 1896 a kaple vysvěcena 11. 9. 1898. Na hřebeni směrem k Pustevnám stojí socha Radegasta od Albína Poláška; současná socha je kopií z roku 1998. Reprezentativní souřadnice označují vrcholovou oblast u kaple. Samostatná globální přírodní destinace bez mateřské stránky malé obce. Destinace je součástí globální sítě automatického výběru osmi nejbližších míst.",
-      "created_from": "new_natural_place_landing_page"
-    },
-    {
       "id": "cz-rakovnik",
       "name": "Rakovník",
       "country_code": "CZ",
@@ -9578,55 +9114,6 @@
       "created_from": "new_destination_landing_page"
     },
     {
-      "id": "cz-slovanske-hradiste-mikulcice",
-      "name": "Slovanské hradiště Mikulčice",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/slovanske-hradiste-mikulcice",
-      "source_file": "functions/[lang]/places/czechia/slovanske-hradiste-mikulcice.js",
-      "coordinates": {
-        "lat": 48.8044167,
-        "lon": 17.0856944
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Slovanské hradiště Mikulčice",
-        "de": "Slawischer Burgwall Mikulčice",
-        "en": "Mikulčice Slavic Hillfort",
-        "es": "Yacimiento eslavo de Mikulčice",
-        "fr": "Site fortifié slave de Mikulčice",
-        "it": "Insediamento fortificato slavo di Mikulčice",
-        "nl": "Slavische burcht Mikulčice"
-      },
-      "aliases": [
-        "Mikulčice-Valy",
-        "Mikulčice Archaeopark",
-        "Slovanské hradiště Mikulčice-Valy",
-        "Mikulčice Slavic Hillfort",
-        "Slawischer Burgwall Mikulčice",
-        "Slavic Hillfort of Mikulčice",
-        "Mikulčice Archaeological Site",
-        "Velkomoravské Mikulčice"
-      ],
-      "editorial_notes": "Samostatná landmark destinace s parent_id null a discovery_scope global; bez mateřské stránky malé obce Mikulčice. V 8.–9. století významné opevněné mocenské a duchovní centrum Velké Moravy v nivě řeky Moravy. Aglomerace měla přibližně 50 ha, opevněné jádro s akropolí a předhradím asi 10 ha. Archeologicky doloženo 12 kostelů a více než 2 500 hrobů; odkryty pozůstatky knížecího paláce, trojlodní baziliky a dalších sakrálních staveb. Systematický výzkum začal roku 1954 a pokračuje. Souřadnice navigačního bodu vstupu do muzea 48.8044167,17.0856944 podle Archeologického atlasu Čech. Fotografie Mikulčice-Valy, III. kostel (1).jpg, autor Palickap, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.archeologickyatlas.cz/cs/lokace/mikulcice_ho_hradiste ; https://www.masaryk.info/slovanske-hradiste-mikulcice/?cont=130 ; https://isad.npu.cz/valy-31816 ; https://commons.wikimedia.org/wiki/File:Mikul%C4%8Dice-Valy%2C_III._kostel_%281%29.jpg Navigační souřadnice označují vstup do muzea (podle Archeologického atlasu), nikoli geometrický střed celého rozsáhlého areálu.",
-      "created_from": "new_destination_page",
-      "discovery_scope": "global"
-    },
-    {
       "id": "cz-snezka",
       "name": "Sněžka",
       "country_code": "CZ",
@@ -9908,45 +9395,6 @@
       ],
       "editorial_notes": "Historické město na soutoku Otavy a Volyňky; hrad spojený s johanity a maltézskými rytíři a dlouhá dudácká tradice.",
       "created_from": "new_destination_landing_page"
-    },
-    {
-      "id": "cz-stramberk",
-      "name": "Štramberk",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/stramberk",
-      "source_file": "functions/[lang]/places/czechia/stramberk.js",
-      "coordinates": {
-        "lat": 49.591325,
-        "lon": 18.1185847
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "de": "Stramberg",
-        "en": "Stramberk"
-      },
-      "aliases": [
-        "Stramberg",
-        "Moravský Betlém",
-        "Moravian Bethlehem"
-      ],
-      "editorial_notes": "Samostatná městská destinace v podhůří Beskyd, bez mateřské stránky malé obce. Hrad je písemně doložen roku 1211; markrabě Jan Jindřich povýšil podhradí na město 4. prosince 1359. Dominantou je válcová věž Trúba, upravená na rozhlednu na počátku 20. století. Historické centrum tvoří svažité náměstí, úzké uličky a roubené domy z 18. a 19. století. V jeskyni Šipka na Kotouči objevil K. J. Maška roku 1880 část čelisti neandertálského dítěte. Městská památková rezervace od roku 1969. Reprezentativní souřadnice: 49.591325, 18.1185847 (Náměstí). Hero fotografie: panorama města s věží Trúba z pohledu od jeskyně Šipka; autor David Paloch (Caroig), Wikimedia Commons, CC BY-SA 2.5. Zdroje: https://www.stramberk.cz/o-meste/z-historie/ ; https://www.stramberk.info/turistika-cykloturistika/pesi-turistika/mestske-informacni-centrum-namesti-strambersky-hrad-52cs.html ; https://www.visitczechia.com/en-us/things-to-do/places/landmarks/cities/t-stramberk",
-      "created_from": "city_landing_page_2026",
-      "discovery_scope": "global"
     },
     {
       "id": "cz-stribro",
@@ -11094,51 +10542,6 @@
       "created_from": "new_destination_page"
     },
     {
-      "id": "cz-velehrad",
-      "name": "Velehrad",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/velehrad",
-      "source_file": "functions/[lang]/places/czechia/velehrad.js",
-      "coordinates": {
-        "lat": 49.103481,
-        "lon": 17.395453
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Velehrad",
-        "de": "Velehrad",
-        "en": "Velehrad",
-        "es": "Velehrad",
-        "fr": "Velehrad",
-        "it": "Velehrad",
-        "nl": "Velehrad"
-      },
-      "aliases": [
-        "Welgrad",
-        "Welegrad",
-        "Willegrad",
-        "Velehrad pilgrimage site"
-      ],
-      "editorial_notes": "Samostatná globální destinace pro obec Velehrad; parent_id null, bez mateřské stránky malé obce. Reprezentativní bod 49.103481, 17.395453 odpovídá bazilice Nanebevzetí Panny Marie a sv. Cyrila a Metoděje. Cisterciácký klášter založil moravský markrabě Vladislav Jindřich; první mniši přišli v listopadu 1205. Areál vznikal od počátku 13. století, po požáru 1681 získal barokní podobu, klášter byl zrušen roku 1784 a jezuité se vrátili roku 1890. Papež Jan Pavel II. navštívil Velehrad v roce 1990. Důležité historické rozlišení: velkomoravský Veligrad je archeologicky spojován s dnešním Starým Městem, nikoli přímo s dnešní obcí Velehrad. Další místa: kaple Cyrilka, Velehradský dům sv. Cyrila a Metoděje. Hero fotografie: Cibtom, Wikimedia Commons, Public domain; https://commons.wikimedia.org/wiki/File:Velehrad.JPG. Zdroje: https://www.velehrad.eu/cz/1150-vyroci-c-m/velehrad/ ; https://www.velehradinfo.cz/o-velehradu/ ; https://www.velehradinfo.cz/en/ ; https://www.visitczechia.com/en-us/things-to-do/places/landmarks/religious-monuments/c-velehrad-cistercian-monastery-st-cyril-and-metho ; https://commons.wikimedia.org/wiki/File:Velehrad.JPG.",
-      "created_from": "new_destination_landing_page",
-      "discovery_scope": "global"
-    },
-    {
       "id": "cz-velke-mezirici",
       "name": "Velké Meziříčí",
       "country_code": "CZ",
@@ -11764,56 +11167,6 @@
       ],
       "editorial_notes": "Historické město v údolí Divoké Orlice, vzniklé ve druhé polovině 13. století a poprvé písemně doložené roku 1332. Historické jádro je městskou památkovou zónou; hlavními motivy jsou Masarykovo náměstí, kostel sv. Václava a renesanční zámek rodu Bubnů z roku 1575. V nedalekých Helvíkovicích se narodil Prokop Diviš. Tyršova rozhledna na vrchu Rozálka byla otevřena roku 1932. Reprezentativní bod města: 50.0860106, 16.4673761; mapový výřez míří na Masarykovo náměstí. Hero fotografie zachycuje Tyršovu rozhlednu.",
       "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "cz-zamek-milotice",
-      "name": "Zámek Milotice",
-      "country_code": "CZ",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/zamek-milotice",
-      "source_file": "functions/[lang]/places/czechia/zamek-milotice.js",
-      "coordinates": {
-        "lat": 48.9547708,
-        "lon": 17.1429634
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Zámek Milotice",
-        "de": "Schloss Milotice",
-        "en": "Milotice Chateau",
-        "es": "Palacio de Milotice",
-        "fr": "Château de Milotice",
-        "it": "Castello di Milotice",
-        "nl": "Kasteel Milotice"
-      },
-      "aliases": [
-        "Milotice",
-        "Zámek Milotice",
-        "Milotice Chateau",
-        "Milotitz",
-        "Schloss Milotice",
-        "Palacio de Milotice",
-        "Château de Milotice",
-        "Castello di Milotice",
-        "Kasteel Milotice"
-      ],
-      "editorial_notes": "Samostatná landmark destinace s parent_id null a globálním objevováním; bez mateřské stránky obce Milotice. Předchůdcem zámku byla vodní tvrz s dochovaným reliktem vodního příkopu. Bernard Ludvík Tovar z Enzesfeldu ji na konci 16. století přestavěl na renesanční čtyřkřídlý zámek. Po požáru roku 1663 následovala obnova s nárožními věžemi a dalším patrem. Karel Antonín Serényi uskutečnil barokní přestavbu ve dvou etapách 1719–1725 a 1738–1743; ve východním křídle vznikla salla terrena a reprezentační sál; areál dále zahrnuje přístupový most, jízdárnu, konírnu a dvě oranžerie. Francouzská barokní zahrada byla založena roku 1716. Zámek byl zpřístupněn veřejnosti v roce 1948. Souřadnice areálu 48.9547708,17.1429634 dle Archeologického atlasu státního zámku Milotice (NPÚ, Petr Vitula, 2020). Fotografie Zámek Milotice.JPG, autor Jan Vykopal, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.zamek-milotice.cz/cs/o-zamkku/historie-a-majitele ; https://www.zamek-milotice.cz/en/about/history ; https://iispp.npu.cz/mistest_public/documentDetail.htm?id=1414850 ; https://commons.wikimedia.org/wiki/File:Z%C3%A1mek_Milotice.JPG",
-      "created_from": "new_destination_page",
-      "discovery_scope": "global"
     },
     {
       "id": "cz-zatec",
@@ -13691,58 +13044,6 @@
       "local_discovery_group": "landmarks"
     },
     {
-      "id": "sk-bratislava-primatial-palace",
-      "name": "Primaciální palác",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/bratislava/primatial-palace",
-      "source_file": "functions/[lang]/places/slovakia/bratislava/primatial-palace.js",
-      "coordinates": {
-        "lat": 48.14374,
-        "lon": 17.109808
-      },
-      "parent_id": "sk-bratislava",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Primaciální palác",
-        "de": "Primatialpalais",
-        "en": "Primate’s Palace",
-        "es": "Palacio del Primado",
-        "fr": "Palais primatial",
-        "it": "Palazzo Primaziale",
-        "nl": "Primatepaleis"
-      },
-      "aliases": [
-        "Primaciálny palác",
-        "Primaciální palác",
-        "Primate’s Palace",
-        "Primatial Palace",
-        "Palais primatial",
-        "Palazzo Primaziale",
-        "Primatepaleis",
-        "Primate's Palace",
-        "Palace of the Primate"
-      ],
-      "editorial_notes": "Samostatná památková podstránka Bratislavy v lokální skupině landmarks. Klasicistní palác vznikl v letech 1778–1781 jako zimní sídlo ostřihomského arcibiskupa a uherského primase Józsefa Batthyányho podle návrhu vídeňského architekta Melchiora Hefeleho. V Zrcadlovém sále byl 26. prosince 1805 po bitvě u Slavkova podepsán Bratislavský mír mezi Francií a Rakouskem. Palác uchovává šest anglických tapisérií ze 17. století z královské dílny v Mortlake, znovuobjevených při rekonstrukci roku 1903. Od roku 1903 je v majetku města a slouží jako sídlo primátora; návštěvníkům jsou přístupné historické sály a galerie. Reprezentativní bod 48.143740,17.109808, adresa Primaciálne námestie 494/2. Hero fotografie: Wizzard, Wikimedia Commons, public domain.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
       "id": "sk-bratislava-st-martins-cathedral",
       "name": "Dóm sv. Martina",
       "country_code": "SK",
@@ -13784,58 +13085,6 @@
         "St Martin's Minster"
       ],
       "editorial_notes": "Samostatná památková podstránka Bratislavy v lokální skupině landmarks. Gotická trojlodní katedrála vznikala od 14. století; korunovační chrám uherských panovníků v letech 1563–1830, celkem 19 korunovací včetně Marie Terezie roku 1741. Věž po požáru způsobeném bleskem roku 1833 získala novogotickou podobu; dosahuje výšky 85 m a nese pozlacenou repliku uherské koruny na polštáři. Reprezentativní bod: 48.1421, 17.1047. Fotografie Arne Müseler, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.visitbratislava.com/sights-attractions/st-martins-cathedral/ ; https://slovakia.travel/dom-sv-martina-bratislava ; https://katedralabratislava.sk/en. Městský hub zobrazuje všechny publikované bratislavské památkové stránky v lokálním přehledu.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "sk-bratislava-stara-radnica",
-      "name": "Stará radnica",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/bratislava/stara-radnica",
-      "source_file": "functions/[lang]/places/slovakia/bratislava/stara-radnica.js",
-      "coordinates": {
-        "lat": 48.143745,
-        "lon": 17.108836
-      },
-      "parent_id": "sk-bratislava",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Stará radnice",
-        "de": "Altes Rathaus",
-        "en": "Old Town Hall",
-        "es": "Antiguo Ayuntamiento",
-        "fr": "Ancien hôtel de ville",
-        "it": "Antico Municipio",
-        "nl": "Oude Stadhuis"
-      },
-      "aliases": [
-        "Stará radnica",
-        "Old Town Hall",
-        "Altes Rathaus",
-        "Antiguo Ayuntamiento",
-        "Ancien hôtel de ville",
-        "Antico Municipio",
-        "Oude Stadhuis",
-        "Bratislava City Hall",
-        "Rathaus Bratislava"
-      ],
-      "editorial_notes": "Středověký komplex několika měšťanských domů na Hlavním náměstí, jehož nejstarší jádro tvoří dům richtáře Jakuba ze 13. století. Město koupilo první část areálu roku 1387; v průběhu staletí přibyly další domy, renesanční arkády a barokní úpravy. V roce 1867 byl do komplexu začleněn Apponyiho palác. Historická radnice hostí Múzeum mesta Bratislavy s expozicí dějin města a věží s výhledem na Staré Město. Reprezentativní bod 48.143745, 17.108836, adresa Hlavné námestie 501/1. Hero fotografie: Robert von Oliva (naruciakk), Wikimedia Commons, CC0 1.0.",
       "created_from": "landmark_landing_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
@@ -14492,6 +13741,757 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-pustevny",
+      "name": "Pustevny",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/pustevny",
+      "source_file": "functions/[lang]/places/czechia/pustevny.js",
+      "coordinates": {
+        "lat": 49.4896744,
+        "lon": 18.2654061
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pustevny",
+        "de": "Pustevny",
+        "en": "Pustevny",
+        "es": "Pustevny",
+        "fr": "Pustevny",
+        "it": "Pustevny",
+        "nl": "Pustevny"
+      },
+      "aliases": [
+        "Pustevny mountain saddle",
+        "Pustevny mountain resort",
+        "Pustevny Beskydy",
+        "Libušín and Maměnka"
+      ],
+      "editorial_notes": "Horské sedlo a turistické středisko v Moravskoslezských Beskydech, přibližně 1 018 m n. m., mezi Radhoštěm a Tanečnicí. Název připomíná poustevníky pobývající zde v 18. století. Pohorská jednota Radhošť (založená ve Frenštátě roku 1884) zde vybudovala útulny Pústevňa (1891) a Šumná (1894); Libušín a Maměnka podle návrhů Dušana Jurkoviče byly otevřeny roku 1899. Areál je národní kulturní památkou od roku 1995. Libušín poškodil požár v březnu 2014, obnoven byl tradičními řemeslnými postupy a znovu otevřen v roce 2019. Reprezentativní bod označuje areál Libušína a Maměnky; mapa zahrnuje horské sedlo a začátky hřebenových tras. Samostatná globální přírodní/turistická destinace bez mateřské stránky malé obce.",
+      "created_from": "new_natural_place_landing_page"
+    },
+    {
+      "id": "cz-radhost",
+      "name": "Radhošť",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/radhost",
+      "source_file": "functions/[lang]/places/czechia/radhost.js",
+      "coordinates": {
+        "lat": 49.491906,
+        "lon": 18.222792
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Radhošť",
+        "de": "Radhošť",
+        "en": "Radhošť",
+        "es": "Radhošť",
+        "fr": "Radhošť",
+        "it": "Radhošť",
+        "nl": "Radhošť"
+      },
+      "aliases": [
+        "Radhost",
+        "Radhošť Mountain",
+        "Mount Radhošť",
+        "Radhošť Beskydy"
+      ],
+      "editorial_notes": "Vrchol Moravskoslezských Beskyd vysoký 1 129 m n. m., významná přírodní a poutní destinace Valašska. Na vrcholu stojí kaple sv. Cyrila a Metoděje: základní kámen byl posvěcen 5. 7. 1896 a kaple vysvěcena 11. 9. 1898. Na hřebeni směrem k Pustevnám stojí socha Radegasta od Albína Poláška; současná socha je kopií z roku 1998. Reprezentativní souřadnice označují vrcholovou oblast u kaple. Samostatná globální přírodní destinace bez mateřské stránky malé obce. Destinace je součástí globální sítě automatického výběru osmi nejbližších míst.",
+      "created_from": "new_natural_place_landing_page"
+    },
+    {
+      "id": "cz-lysa-hora",
+      "name": "Lysá hora",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/lysa-hora",
+      "source_file": "functions/[lang]/places/czechia/lysa-hora.js",
+      "coordinates": {
+        "lat": 49.5459758,
+        "lon": 18.4472775
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lysá hora",
+        "de": "Lysá hora",
+        "en": "Lysá hora",
+        "es": "Lysá hora",
+        "fr": "Lysá hora",
+        "it": "Lysá hora",
+        "nl": "Lysá hora"
+      },
+      "aliases": [
+        "Lysa hora",
+        "Lysá hora (Moravskoslezské Beskydy)",
+        "Gigula",
+        "Queen of the Beskids"
+      ],
+      "editorial_notes": "Nejvyšší vrchol Moravskoslezských Beskyd, 1 323 m n. m. Ve starých listinách doložen jako Lissa huera (1261); vrchol je spojen také se jménem Gigula, které připomněl Petr Bezruč. Pravidelná meteorologická pozorování zde začala 15. 7. 1897. Česká turistická chata byla otevřena roku 1935 po položení základního kamene v roce 1933. Vrcholová oblast zahrnuje meteorologickou stanici a televizní vysílač. Souřadnice reprezentují vrcholovou oblast. Samostatná globální přírodní destinace bez mateřské stránky malé obce. Zdroje: Obec Ostravice; oficiální web Lysé hory; Turistická oblast Beskydy Valašsko.",
+      "created_from": "new_natural_place_landing_page"
+    },
+    {
+      "id": "cz-stramberk",
+      "name": "Štramberk",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/stramberk",
+      "source_file": "functions/[lang]/places/czechia/stramberk.js",
+      "coordinates": {
+        "lat": 49.591325,
+        "lon": 18.1185847
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Stramberg",
+        "en": "Stramberk"
+      },
+      "aliases": [
+        "Stramberg",
+        "Moravský Betlém",
+        "Moravian Bethlehem"
+      ],
+      "editorial_notes": "Samostatná městská destinace v podhůří Beskyd, bez mateřské stránky malé obce. Hrad je písemně doložen roku 1211; markrabě Jan Jindřich povýšil podhradí na město 4. prosince 1359. Dominantou je válcová věž Trúba, upravená na rozhlednu na počátku 20. století. Historické centrum tvoří svažité náměstí, úzké uličky a roubené domy z 18. a 19. století. V jeskyni Šipka na Kotouči objevil K. J. Maška roku 1880 část čelisti neandertálského dítěte. Městská památková rezervace od roku 1969. Reprezentativní souřadnice: 49.591325, 18.1185847 (Náměstí). Hero fotografie: panorama města s věží Trúba z pohledu od jeskyně Šipka; autor David Paloch (Caroig), Wikimedia Commons, CC BY-SA 2.5. Zdroje: https://www.stramberk.cz/o-meste/z-historie/ ; https://www.stramberk.info/turistika-cykloturistika/pesi-turistika/mestske-informacni-centrum-namesti-strambersky-hrad-52cs.html ; https://www.visitczechia.com/en-us/things-to-do/places/landmarks/cities/t-stramberk",
+      "created_from": "city_landing_page_2026",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-bouzov",
+      "name": "Hrad Bouzov",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/bouzov",
+      "source_file": "functions/[lang]/places/czechia/bouzov.js",
+      "coordinates": {
+        "lat": 49.705048,
+        "lon": 16.889503
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Bouzov",
+        "de": "Burg Bouzov",
+        "en": "Bouzov Castle",
+        "es": "Castillo de Bouzov",
+        "fr": "Château de Bouzov",
+        "it": "Castello di Bouzov",
+        "nl": "Kasteel Bouzov"
+      },
+      "aliases": [
+        "Bouzov Castle",
+        "Burg Bouzov",
+        "Hrad Bouzov",
+        "Schloss Bouzov"
+      ],
+      "editorial_notes": "Samostatná globální památková destinace bez mateřské stránky obce Bouzov. Hrad vznikl na přelomu 13. a 14. století; Búz z Búzova je doložen roku 1317. Střežil obchodní cestu z Olomouce údolím Třebůvky k Jevíčku. Roku 1558 vyhořel; v roce 1695 jej získal Řád německých rytířů. Romantickou podobu získal přestavbou v letech 1895–1910 financovanou arcivévodou Evženem a navrženou Georgem von Hauberisserem. Má dva funkční padací mosty a padací mříž; je známý také z filmových pohádek. Od roku 1945 státní majetek, národní kulturní památka od roku 1999. Souřadnice z karty přístupnosti NPÚ: 49.705048, 16.889503. Hero fotografie: Radek Bartoš, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.hrad-bouzov.cz/cs/o-hradu/historie ; https://www.npu.cz/cs/hrady-a-zamky/tipy-na-vylet/9023-statni-hrad-bouzov ; https://www.tourism-pl-cz.eu/gallery/page/28HradBouzovCZ.pdf ; https://commons.wikimedia.org/wiki/File:Bouzov_Castle.jpg Stránka se účastní globální evropské sítě nejbližších destinací; obec Bouzov nemá samostatnou mateřskou landing page.",
+      "created_from": "user_approved_standalone_global_landmark",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-helfstyn",
+      "name": "Hrad Helfštýn",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/helfstyn",
+      "source_file": "functions/[lang]/places/czechia/helfstyn.js",
+      "coordinates": {
+        "lat": 49.517861,
+        "lon": 17.628139
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Helfštýn",
+        "de": "Burg Helfštýn",
+        "en": "Helfštýn Castle",
+        "es": "Castillo de Helfštýn",
+        "fr": "Château de Helfštýn",
+        "it": "Castello di Helfštýn",
+        "nl": "Kasteel Helfštýn"
+      },
+      "aliases": [
+        "Helfštýn",
+        "Helfštejn",
+        "Helfenstein",
+        "Helfstyn Castle",
+        "Castle Helfštýn"
+      ],
+      "editorial_notes": "Samostatná globální památková destinace bez mateřské stránky obce Týn nad Bečvou. Hrad vznikl pravděpodobně v poslední čtvrtině 13. století; zakladatelem byl slezský šlechtic Friduš z Linavy. Páni z Kravař jej rozšířili ve 14. a 15. století; s jejich érou je spojována husitská věž. Areál má čtyři nádvoří, pět bran, bašty, věže a rozsáhlé opevnění. Obnova hradního paláce byla dokončena roku 2020. Helfštýn hostí mezinárodní setkání uměleckých kovářů Hefaiston. Souřadnice: 49.517861, 17.628139. Hero fotografie: Scotch Mist, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://helfstyn.cz/en/history-of-helfstyn-castle ; https://helfstyn.cz/ ; https://commons.wikimedia.org/wiki/File:Helfstyn_01.jpg. Obec Týn nad Bečvou nemá samostatnou mateřskou landing page; Helfštýn se účastní globální evropské sítě.",
+      "created_from": "user_approved_standalone_global_landmark",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-velehrad",
+      "name": "Velehrad",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/velehrad",
+      "source_file": "functions/[lang]/places/czechia/velehrad.js",
+      "coordinates": {
+        "lat": 49.103481,
+        "lon": 17.395453
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Velehrad",
+        "de": "Velehrad",
+        "en": "Velehrad",
+        "es": "Velehrad",
+        "fr": "Velehrad",
+        "it": "Velehrad",
+        "nl": "Velehrad"
+      },
+      "aliases": [
+        "Welgrad",
+        "Welegrad",
+        "Willegrad",
+        "Velehrad pilgrimage site"
+      ],
+      "editorial_notes": "Samostatná globální destinace pro obec Velehrad; parent_id null, bez mateřské stránky malé obce. Reprezentativní bod 49.103481, 17.395453 odpovídá bazilice Nanebevzetí Panny Marie a sv. Cyrila a Metoděje. Cisterciácký klášter založil moravský markrabě Vladislav Jindřich; první mniši přišli v listopadu 1205. Areál vznikal od počátku 13. století, po požáru 1681 získal barokní podobu, klášter byl zrušen roku 1784 a jezuité se vrátili roku 1890. Papež Jan Pavel II. navštívil Velehrad v roce 1990. Důležité historické rozlišení: velkomoravský Veligrad je archeologicky spojován s dnešním Starým Městem, nikoli přímo s dnešní obcí Velehrad. Další místa: kaple Cyrilka, Velehradský dům sv. Cyrila a Metoděje. Hero fotografie: Cibtom, Wikimedia Commons, Public domain; https://commons.wikimedia.org/wiki/File:Velehrad.JPG. Zdroje: https://www.velehrad.eu/cz/1150-vyroci-c-m/velehrad/ ; https://www.velehradinfo.cz/o-velehradu/ ; https://www.velehradinfo.cz/en/ ; https://www.visitczechia.com/en-us/things-to-do/places/landmarks/religious-monuments/c-velehrad-cistercian-monastery-st-cyril-and-metho ; https://commons.wikimedia.org/wiki/File:Velehrad.JPG.",
+      "created_from": "new_destination_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-batuv-kanal",
+      "name": "Baťův kanál",
+      "country_code": "CZ",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/batuv-kanal",
+      "source_file": "functions/[lang]/places/czechia/batuv-kanal.js",
+      "coordinates": {
+        "lat": 48.9539,
+        "lon": 17.37298
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Baťův kanál",
+        "de": "Baťa-Kanal",
+        "en": "Baťa Canal",
+        "es": "Canal Baťa",
+        "fr": "Canal Baťa",
+        "it": "Canale Baťa",
+        "nl": "Baťa-kanaal"
+      },
+      "aliases": [
+        "Baťa Canal",
+        "Bata Canal",
+        "Baťov kanál",
+        "Průplav Otrokovice–Rohatec",
+        "Otrokovice–Rohatec waterway",
+        "Canal de Baťa"
+      ],
+      "editorial_notes": "Samostatná globální destinace typu destination_cluster pro historickou plavební vodní cestu Baťův kanál; parent_id null, bez mateřské stránky malé obce. Historický plavební úsek Otrokovice–Rohatec měří 51,8 km a má 14 plavebních komor; stavba probíhala 1934–1938. Původním účelem byla přeprava lignitu z Ratíškovic do Otrokovic a zavlažování. Nákladní čluny měly nosnost až 150 tun; nákladní provoz skončil na počátku 60. let, turistická obnova začala v 90. letech. Technickou zvláštností jsou Vnorovy, kde kanál kříží Moravu a potrubí pod říčním korytem propojuje hladiny. Reprezentativní bod 48.9539, 17.37298 je veřejný přístav Veselí nad Moravou (km 17,5), hlavní turistický nástupní bod; mapový zoom 10 dává širší přehled vodní cesty. Hero fotografie zachycuje plavební kanál mezi Strážnicí a Vnorovy; autor Fry72, Wikimedia Commons, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Plavebn%C3%AD_kan%C3%A1l,_Str%C3%A1%C5%BEnice_-_Vnorovy.jpg. Zdroje: https://www.batacanal.cz/vodni-cesta/historie.html ; https://www.batacanal.cz/pristav/veseli-nad-moravou.html ; https://batuvkanal.pmo.cz/cz/stranka/historie-plavebniho-kanalu/ ; https://commons.wikimedia.org/wiki/Category:Ba%C5%A5a_Canal.",
+      "created_from": "new_destination_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-palava",
+      "name": "Pálava",
+      "country_code": "CZ",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/palava",
+      "source_file": "functions/[lang]/places/czechia/palava.js",
+      "coordinates": {
+        "lat": 48.86944,
+        "lon": 16.65024
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pálava",
+        "de": "Pálava",
+        "en": "Pálava",
+        "es": "Pálava",
+        "fr": "Pálava",
+        "it": "Pálava",
+        "nl": "Pálava"
+      },
+      "aliases": [
+        "Pavlovské vrchy",
+        "Pavlov Hills",
+        "Pollauer Berge",
+        "Pálava Protected Landscape Area",
+        "CHKO Pálava"
+      ],
+      "editorial_notes": "Samostatná globální přírodní a krajinná destinace Pálava, nikoli město ani jednotlivá památka; parent_id null, bez mateřské stránky malé obce. CHKO Pálava byla vyhlášena 3. 5. 1976, má rozlohu přibližně 85 km² a zahrnuje vápencový hřeben Pavlovských vrchů, stepní svahy, lesy, vinice a nivu Dyje. Bílé vápence vznikly přibližně před 150 miliony let. Nejvyšší vrchol Děvín dosahuje přibližně 550 m n. m.; další rozpoznatelné body jsou zříceniny Děvičky a Sirotčí hrádek. Oblast obsahuje 17 maloplošných zvláště chráněných území a 8 evropsky významných lokalit Natura 2000. Roku 1986 se Pálava stala součástí biosférické rezervace UNESCO a od roku 2003 náleží k širší biosférické rezervaci Dolní Morava. Reprezentativní bod 48.86944,16.65024 označuje vrchol Děvína; zoom 11 poskytuje širší přehled Pavlovských vrchů. Hero fotografie: pohled ze Stolové hory na sever se Sirotčím hrádkem v popředí a Děvínem v pozadí; autor Tadeáš Bednarz, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://palava.aopk.gov.cz/charakteristika-oblasti/ ; https://palava.aopk.gov.cz/relief ; https://www.mikulov.cz/turista/sluzby/turisticke-cile/prirodni-zajimavost/chko-palava ; https://www.unesco.org/en/mab/lower-morava ; https://commons.wikimedia.org/wiki/File:View_from_Stolov%C3%A1_hora_to_the_north_in_the_morning.jpg",
+      "created_from": "new_destination_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-hrad-vranov-nad-dyji",
+      "name": "Hrad Vranov nad Dyjí",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/hrad-vranov-nad-dyji",
+      "source_file": "functions/[lang]/places/czechia/hrad-vranov-nad-dyji.js",
+      "coordinates": {
+        "lat": 48.892451,
+        "lon": 15.810755
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Vranov nad Dyjí",
+        "de": "Schloss Vranov nad Dyjí",
+        "en": "Vranov nad Dyjí Castle",
+        "es": "Castillo de Vranov nad Dyjí",
+        "fr": "Château de Vranov nad Dyjí",
+        "it": "Castello di Vranov nad Dyjí",
+        "nl": "Kasteel Vranov nad Dyjí"
+      },
+      "aliases": [
+        "Zámek Vranov nad Dyjí",
+        "Státní zámek Vranov nad Dyjí",
+        "Vranov nad Dyjí Castle",
+        "Vranov Chateau",
+        "Schloss Frain",
+        "Burg Frain"
+      ],
+      "editorial_notes": "Samostatná památková destinace typu landmark s parent_id null a discovery_scope global; bez mateřské stránky městyse Vranov nad Dyjí. Středověký pohraniční hrad, poprvé písemně připomínaný Kosmovou kronikou k roku 1100, byl po požáru roku 1665 přestavěn Althanny na barokní zámek. Michal Jan II. z Althannu pověřil přestavbou Johanna Bernharda Fischera z Erlachu. Monumentální Sál předků vznikal 1687–1695, s kupolovou freskou Johanna Michaela Rottmayra; kaple Nejsvětější Trojice byla postavena 1699–1700. V 19. století patřil panství rodům Mniszků a Stadnických a proslavila jej vranovská kamenina. Souřadnice 48.892451,15.810755 vycházejí z oficiální GPS na webu NPÚ. Mapa zoom 17. Hlavní fotografie: Vranov nad Dyjí Castle 01.jpg, autor Nxr-at, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.zamek-vranov.cz/cs/o-zamku/historie-hradu-a-zamku ; https://www.zamek-vranov.cz/en/about/history ; https://www.zamek-vranov.cz/cs/informace-pro-navstevniky/kontakt ; https://commons.wikimedia.org/wiki/File:Vranov_nad_Dyj%C3%AD_Castle_01.jpg",
+      "created_from": "new_destination_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-hrad-bitov",
+      "name": "Hrad Bítov",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/hrad-bitov",
+      "source_file": "functions/[lang]/places/czechia/hrad-bitov.js",
+      "coordinates": {
+        "lat": 48.943649,
+        "lon": 15.700588
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Bítov",
+        "de": "Burg Bítov",
+        "en": "Bítov Castle",
+        "es": "Castillo de Bítov",
+        "fr": "Château de Bítov",
+        "it": "Castello di Bítov",
+        "nl": "Kasteel Bítov"
+      },
+      "aliases": [
+        "Bítov",
+        "Bitov",
+        "Bítov Castle",
+        "Castle of Bítov",
+        "Burg Bítov",
+        "Burg Vöttau",
+        "Schloss Vöttau",
+        "Vöttau Castle",
+        "Castillo de Bítov",
+        "Château de Bítov"
+      ],
+      "editorial_notes": "Samostatná památková destinace typu landmark s parent_id null a discovery_scope global; bez mateřské stránky malé obce Bítov. Hrad stojí na skalnatém ostrohu nad Želetavkou před jejím soutokem s Dyjí. Vznikl v 11. století jako přemyslovská pohraniční pevnost; první zmínka se tradičně spojuje s listinou z roku 1046, jejíž dochované znění je pozdější falzum. Ve 13. století se stal kamenným správním a obranným centrem Bítovské provincie. Lichtenburkové hrad rozšířili, Jankovští z Vlašimi přinesli renesanční úpravy a zbrojnici, za Daunů získal v 19. století novogotickou podobu. Poslední soukromý majitel Jiří Haas z Hasenfelsu shromáždil neobvyklou sbírku vycpaných psů. Reprezentativní souřadnice 48.943649,15.700588 odpovídají GPS hradu; mapa zoom 16. Hlavní fotografie: Hrad bitov.JPG, autor Lubor Kemza, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.hrad-bitov.cz/cs/o-hradu/historie ; https://www.hrad-bitov.cz/en/about/history ; https://www.hrad-bitov.cz/cs/informace-pro-navstevniky/jak-se-k-nam-dostanete ; https://commons.wikimedia.org/wiki/File:Hrad_bitov.JPG",
+      "created_from": "new_destination_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-hrad-pernstejn",
+      "name": "Hrad Pernštejn",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/hrad-pernstejn",
+      "source_file": "functions/[lang]/places/czechia/hrad-pernstejn.js",
+      "coordinates": {
+        "lat": 49.4513703,
+        "lon": 16.3178244
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Pernštejn",
+        "de": "Burg Pernštejn",
+        "en": "Pernštejn Castle",
+        "es": "Castillo de Pernštejn",
+        "fr": "Château de Pernštejn",
+        "it": "Castello di Pernštejn",
+        "nl": "Kasteel Pernštejn"
+      },
+      "aliases": [
+        "Pernštejn",
+        "Pernstein",
+        "Pernstein Castle",
+        "Pernštejn Castle",
+        "Burg Pernstein",
+        "Schloss Pernstein",
+        "Castillo de Pernštejn",
+        "Château de Pernštejn"
+      ],
+      "editorial_notes": "Samostatná landmark destinace s parent_id null a globálním objevováním; bez mateřské stránky obce Nedvědice. Hrad založili páni z Medlova mezi lety 1270 a 1285 na skalním hřebeni nad údolím Nedvědičky. Ve 14. a 15. století se rozvíjel jeho obranný systém, za Viléma z Pernštejna vznikly plášťové hradby, předhradí, brány a věž Čtyř ročních období. V letech 1510–1522 vznikl Rytířský sál se sklípkovou klenbou. Roku 1596 Pernštejnové hrad prodali; řada gotických a renesančních interiérů se zachovala. Hrad je částečně postaven z bílého nedvědického mramoru. Reprezentativní souřadnice areálu 49.4513703,16.3178244 dle Archeologického atlasu státního hradu Pernštejn (NPÚ, Petr Vitula, 2023); mapa zoom 16. Fotografie Pernštejn Castle.jpg, autor Андрей Романенко, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.hrad-pernstejn.cz/cs/o-hradu/historie ; https://www.hrad-pernstejn.cz/en/about/history ; https://www.hrad-pernstejn.cz/cs/jak-se-k-nam-dostanete ; https://iispp.npu.cz/mistest_public/documentDetail.htm?d-3225783-o=2&d-3225783-p=1&d-3225783-s=1&id=1793490 ; https://commons.wikimedia.org/wiki/File:Pern%C5%A1tejn_Castle.jpg",
+      "created_from": "new_destination_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-zamek-milotice",
+      "name": "Zámek Milotice",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zamek-milotice",
+      "source_file": "functions/[lang]/places/czechia/zamek-milotice.js",
+      "coordinates": {
+        "lat": 48.9547708,
+        "lon": 17.1429634
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zámek Milotice",
+        "de": "Schloss Milotice",
+        "en": "Milotice Chateau",
+        "es": "Palacio de Milotice",
+        "fr": "Château de Milotice",
+        "it": "Castello di Milotice",
+        "nl": "Kasteel Milotice"
+      },
+      "aliases": [
+        "Milotice",
+        "Zámek Milotice",
+        "Milotice Chateau",
+        "Milotitz",
+        "Schloss Milotice",
+        "Palacio de Milotice",
+        "Château de Milotice",
+        "Castello di Milotice",
+        "Kasteel Milotice"
+      ],
+      "editorial_notes": "Samostatná landmark destinace s parent_id null a globálním objevováním; bez mateřské stránky obce Milotice. Předchůdcem zámku byla vodní tvrz s dochovaným reliktem vodního příkopu. Bernard Ludvík Tovar z Enzesfeldu ji na konci 16. století přestavěl na renesanční čtyřkřídlý zámek. Po požáru roku 1663 následovala obnova s nárožními věžemi a dalším patrem. Karel Antonín Serényi uskutečnil barokní přestavbu ve dvou etapách 1719–1725 a 1738–1743; ve východním křídle vznikla salla terrena a reprezentační sál; areál dále zahrnuje přístupový most, jízdárnu, konírnu a dvě oranžerie. Francouzská barokní zahrada byla založena roku 1716. Zámek byl zpřístupněn veřejnosti v roce 1948. Souřadnice areálu 48.9547708,17.1429634 dle Archeologického atlasu státního zámku Milotice (NPÚ, Petr Vitula, 2020). Fotografie Zámek Milotice.JPG, autor Jan Vykopal, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.zamek-milotice.cz/cs/o-zamkku/historie-a-majitele ; https://www.zamek-milotice.cz/en/about/history ; https://iispp.npu.cz/mistest_public/documentDetail.htm?id=1414850 ; https://commons.wikimedia.org/wiki/File:Z%C3%A1mek_Milotice.JPG",
+      "created_from": "new_destination_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-slovanske-hradiste-mikulcice",
+      "name": "Slovanské hradiště Mikulčice",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/slovanske-hradiste-mikulcice",
+      "source_file": "functions/[lang]/places/czechia/slovanske-hradiste-mikulcice.js",
+      "coordinates": {
+        "lat": 48.8044167,
+        "lon": 17.0856944
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Slovanské hradiště Mikulčice",
+        "de": "Slawischer Burgwall Mikulčice",
+        "en": "Mikulčice Slavic Hillfort",
+        "es": "Yacimiento eslavo de Mikulčice",
+        "fr": "Site fortifié slave de Mikulčice",
+        "it": "Insediamento fortificato slavo di Mikulčice",
+        "nl": "Slavische burcht Mikulčice"
+      },
+      "aliases": [
+        "Mikulčice-Valy",
+        "Mikulčice Archaeopark",
+        "Slovanské hradiště Mikulčice-Valy",
+        "Mikulčice Slavic Hillfort",
+        "Slawischer Burgwall Mikulčice",
+        "Slavic Hillfort of Mikulčice",
+        "Mikulčice Archaeological Site",
+        "Velkomoravské Mikulčice"
+      ],
+      "editorial_notes": "Samostatná landmark destinace s parent_id null a discovery_scope global; bez mateřské stránky malé obce Mikulčice. V 8.–9. století významné opevněné mocenské a duchovní centrum Velké Moravy v nivě řeky Moravy. Aglomerace měla přibližně 50 ha, opevněné jádro s akropolí a předhradím asi 10 ha. Archeologicky doloženo 12 kostelů a více než 2 500 hrobů; odkryty pozůstatky knížecího paláce, trojlodní baziliky a dalších sakrálních staveb. Systematický výzkum začal roku 1954 a pokračuje. Souřadnice navigačního bodu vstupu do muzea 48.8044167,17.0856944 podle Archeologického atlasu Čech. Fotografie Mikulčice-Valy, III. kostel (1).jpg, autor Palickap, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.archeologickyatlas.cz/cs/lokace/mikulcice_ho_hradiste ; https://www.masaryk.info/slovanske-hradiste-mikulcice/?cont=130 ; https://isad.npu.cz/valy-31816 ; https://commons.wikimedia.org/wiki/File:Mikul%C4%8Dice-Valy%2C_III._kostel_%281%29.jpg Navigační souřadnice označují vstup do muzea (podle Archeologického atlasu), nikoli geometrický střed celého rozsáhlého areálu.",
+      "created_from": "new_destination_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-bratislava-stara-radnica",
+      "name": "Stará radnica",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/bratislava/stara-radnica",
+      "source_file": "functions/[lang]/places/slovakia/bratislava/stara-radnica.js",
+      "coordinates": {
+        "lat": 48.143745,
+        "lon": 17.108836
+      },
+      "parent_id": "sk-bratislava",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stará radnice",
+        "de": "Altes Rathaus",
+        "en": "Old Town Hall",
+        "es": "Antiguo Ayuntamiento",
+        "fr": "Ancien hôtel de ville",
+        "it": "Antico Municipio",
+        "nl": "Oude Stadhuis"
+      },
+      "aliases": [
+        "Stará radnica",
+        "Old Town Hall",
+        "Altes Rathaus",
+        "Antiguo Ayuntamiento",
+        "Ancien hôtel de ville",
+        "Antico Municipio",
+        "Oude Stadhuis",
+        "Bratislava City Hall",
+        "Rathaus Bratislava"
+      ],
+      "editorial_notes": "Středověký komplex několika měšťanských domů na Hlavním náměstí, jehož nejstarší jádro tvoří dům richtáře Jakuba ze 13. století. Město koupilo první část areálu roku 1387; v průběhu staletí přibyly další domy, renesanční arkády a barokní úpravy. V roce 1867 byl do komplexu začleněn Apponyiho palác. Historická radnice hostí Múzeum mesta Bratislavy s expozicí dějin města a věží s výhledem na Staré Město. Reprezentativní bod 48.143745, 17.108836, adresa Hlavné námestie 501/1. Hero fotografie: Robert von Oliva (naruciakk), Wikimedia Commons, CC0 1.0.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "sk-bratislava-primatial-palace",
+      "name": "Primaciální palác",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/bratislava/primatial-palace",
+      "source_file": "functions/[lang]/places/slovakia/bratislava/primatial-palace.js",
+      "coordinates": {
+        "lat": 48.14374,
+        "lon": 17.109808
+      },
+      "parent_id": "sk-bratislava",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Primaciální palác",
+        "de": "Primatialpalais",
+        "en": "Primate’s Palace",
+        "es": "Palacio del Primado",
+        "fr": "Palais primatial",
+        "it": "Palazzo Primaziale",
+        "nl": "Primatepaleis"
+      },
+      "aliases": [
+        "Primaciálny palác",
+        "Primaciální palác",
+        "Primate’s Palace",
+        "Primatial Palace",
+        "Palais primatial",
+        "Palazzo Primaziale",
+        "Primatepaleis",
+        "Primate's Palace",
+        "Palace of the Primate"
+      ],
+      "editorial_notes": "Samostatná památková podstránka Bratislavy v lokální skupině landmarks. Klasicistní palác vznikl v letech 1778–1781 jako zimní sídlo ostřihomského arcibiskupa a uherského primase Józsefa Batthyányho podle návrhu vídeňského architekta Melchiora Hefeleho. V Zrcadlovém sále byl 26. prosince 1805 po bitvě u Slavkova podepsán Bratislavský mír mezi Francií a Rakouskem. Palác uchovává šest anglických tapisérií ze 17. století z královské dílny v Mortlake, znovuobjevených při rekonstrukci roku 1903. Od roku 1903 je v majetku města a slouží jako sídlo primátora; návštěvníkům jsou přístupné historické sály a galerie. Reprezentativní bod 48.143740,17.109808, adresa Primaciálne námestie 494/2. Hero fotografie: Wizzard, Wikimedia Commons, public domain.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 378
