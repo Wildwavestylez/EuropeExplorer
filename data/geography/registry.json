@@ -1,7 +1,7 @@
 {
-  "registry_version": 371,
+  "registry_version": 372,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-12T09:59:47.698Z",
   "supported_languages": [
     "cs",
     "de",
@@ -13811,7 +13811,45 @@
       ],
       "editorial_notes": "Nejvyšší vrchol Moravskoslezských Beskyd, 1 323 m n. m. Ve starých listinách doložen jako Lissa huera (1261); vrchol je spojen také se jménem Gigula, které připomněl Petr Bezruč. Pravidelná meteorologická pozorování zde začala 15. 7. 1897. Česká turistická chata byla otevřena roku 1935 po položení základního kamene v roce 1933. Vrcholová oblast zahrnuje meteorologickou stanici a televizní vysílač. Souřadnice reprezentují vrcholovou oblast. Samostatná globální přírodní destinace bez mateřské stránky malé obce. Zdroje: Obec Ostravice; oficiální web Lysé hory; Turistická oblast Beskydy Valašsko.",
       "created_from": "new_natural_place_landing_page"
+    },
+    {
+      "id": "cz-stramberk",
+      "name": "Štramberk",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/stramberk",
+      "source_file": "functions/[lang]/places/czechia/stramberk.js",
+      "coordinates": {
+        "lat": 49.591325,
+        "lon": 18.1185847
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Stramberg",
+        "en": "Stramberk"
+      },
+      "aliases": [
+        "Stramberg",
+        "Moravský Betlém",
+        "Moravian Bethlehem"
+      ],
+      "editorial_notes": "Samostatná městská destinace v podhůří Beskyd, bez mateřské stránky malé obce. Hrad je písemně doložen roku 1211; markrabě Jan Jindřich povýšil podhradí na město 4. prosince 1359. Dominantou je válcová věž Trúba, upravená na rozhlednu na počátku 20. století. Historické centrum tvoří svažité náměstí, úzké uličky a roubené domy z 18. a 19. století. V jeskyni Šipka na Kotouči objevil K. J. Maška roku 1880 část čelisti neandertálského dítěte. Městská památková rezervace od roku 1969. Reprezentativní souřadnice: 49.591325, 18.1185847 (Náměstí). Hero fotografie: panorama města s věží Trúba z pohledu od jeskyně Šipka; autor David Paloch (Caroig), Wikimedia Commons, CC BY-SA 2.5. Zdroje: https://www.stramberk.cz/o-meste/z-historie/ ; https://www.stramberk.info/turistika-cykloturistika/pesi-turistika/mestske-informacni-centrum-namesti-strambersky-hrad-52cs.html ; https://www.visitczechia.com/en-us/things-to-do/places/landmarks/cities/t-stramberk",
+      "created_from": "city_landing_page_2026"
     }
   ],
-  "version": 371
+  "version": 372
 }
