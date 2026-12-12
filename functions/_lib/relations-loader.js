@@ -126,6 +126,7 @@ const loaders = {
   "cz-moravske-budejovice": () => import("../../data/geography/relations/cz-moravske-budejovice.json", { assert: { type: "json" } }),
   "cz-most": () => import("../../data/geography/relations/cz-most.json", { assert: { type: "json" } }),
   "cz-nachod": () => import("../../data/geography/relations/cz-nachod.json", { assert: { type: "json" } }),
+  "cz-namest-nad-oslavou": () => import("../../data/geography/relations/cz-namest-nad-oslavou.json", { assert: { type: "json" } }),
   "cz-nepomuk": () => import("../../data/geography/relations/cz-nepomuk.json", { assert: { type: "json" } }),
   "cz-neratovice": () => import("../../data/geography/relations/cz-neratovice.json", { assert: { type: "json" } }),
   "cz-nova-paka": () => import("../../data/geography/relations/cz-nova-paka.json", { assert: { type: "json" } }),
