@@ -45,3 +45,4 @@ export async function onRequestGet({params}){
 </div></body></html>`
  return new Response(html,{headers:{'content-type':'text/html; charset=utf-8','cache-control':'public, max-age=300, s-maxage=1800','x-content-type-options':'nosniff'}})
 }
+
