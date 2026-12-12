@@ -76,7 +76,7 @@ První společně potvrzené destinace v pořadí výroby:
 59. Velehrad — HOTOVO (CI #4360 PASS; Cloudflare deploy PASS; live URL not independently verified)
 60. Baťův kanál — HOTOVO (CI #4363 PASS; Cloudflare deploy PASS; live URL not independently verified)
 61. Pálava — HOTOVO (CI #4365 PASS; Cloudflare deploy PASS; live URL not independently verified)
-62. Hrad Vranov nad Dyjí
+62. Hrad Vranov nad Dyjí — HOTOVO (CI #4367 PASS; Cloudflare deploy PASS; live URL not independently verified)
 63. Hrad Bítov
 64. Hrad Pernštejn
 65. Zámek Milotice
