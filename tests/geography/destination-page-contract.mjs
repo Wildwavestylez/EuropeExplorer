@@ -202,6 +202,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/nova-paka.js', slug: '/places/czechia/nova-paka', name: 'Nová Paka', lat: '50.4949', lon: '15.5154' },
   { file: 'czechia/horice.js', slug: '/places/czechia/horice', name: 'Hořice', lat: '50.368653', lon: '15.632606' },
   { file: 'czechia/litomysl.js', slug: '/places/czechia/litomysl', name: 'Litomyšl', lat: '49.87361', lon: '16.31444' },
+  { file: 'czechia/krkonose.js', slug: '/places/czechia/krkonose', name: 'Krkonoše', lat: '50.7', lon: '15.65', mapLat: '50.7', mapLon: '15.65', entityType: 'Landform' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
