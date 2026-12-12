@@ -1,5 +1,5 @@
 {
-  "registry_version": 394,
+  "registry_version": 395,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -14591,7 +14591,59 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "sk-bratislava-modry-kostolik",
+      "name": "Modrý kostolík",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/bratislava/modry-kostolik",
+      "source_file": "functions/[lang]/places/slovakia/bratislava/modry-kostolik.js",
+      "coordinates": {
+        "lat": 48.14334,
+        "lon": 17.11677
+      },
+      "parent_id": "sk-bratislava",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Modrý kostolík",
+        "de": "Blaue Kirche",
+        "en": "Blue Church",
+        "es": "Iglesia Azul",
+        "fr": "Église bleue",
+        "it": "Chiesa Blu",
+        "nl": "Blauwe Kerk"
+      },
+      "aliases": [
+        "Kostol svätej Alžbety",
+        "Kostol sv. Alžbety",
+        "Blue Church",
+        "Church of St Elisabeth",
+        "St. Elisabeth's Church",
+        "Blaue Kirche",
+        "Église bleue",
+        "Chiesa Blu",
+        "Blauwe Kerk"
+      ],
+      "editorial_notes": "Samostatná landmark podstránka Bratislavy v lokálním památkovém clusteru; parent_id odkazuje na Bratislavu, nejde o novou mateřskou stránku. Kostel svaté Alžběty, známý jako Modrý kostolík, je secesní stavba architekta Ödöna Lechnera. Základní kámen původně školní kaple byl položen roku 1909, kostel byl vysvěcen 11. října 1913. Modrobílá keramická výzdoba, zaoblené tvary a glazovaná střecha představují charakteristický projev uherské secese. Dodnes slouží jako farní kostel; interiér je přístupný zejména v čase bohoslužeb. Souřadnice 48.14334,17.11677; adresa Bezručova 2534/2, Bratislava. Hero fotografie: Shesmax, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
-  "version": 378
+  "version": 379
 }

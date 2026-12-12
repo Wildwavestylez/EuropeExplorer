@@ -78,6 +78,7 @@ const LANDMARK_PHOTOS={
   "sk-bratislava-primatial-palace": { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Primaciálny_palác.jpg", alt: "Neoclassical façade of the Primate’s Palace in Bratislava" },
   "sk-bratislava-eurovea-waterfront": { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Bratislava%2C_Eurovea%2C_Danube_promenade.JPG/1280px-Bratislava%2C_Eurovea%2C_Danube_promenade.JPG", alt: "Eurovea promenade with terraces and buildings beside the Danube" },
   "sk-bratislava-grassalkovich-palace": { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Grassalkovich_Palace_or_Presidents_Palace,_Bratislava.JPG?width=1280", alt: "Late-Baroque Grassalkovich Palace on Hodžovo Square in Bratislava" },
+  "sk-bratislava-modry-kostolik": { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Bratislava._Modr%C3%BD_kostol%C3%ADk._2019-06-01_15-41-00.jpg?width=1280", alt: "Blue-and-white Art Nouveau Church of St Elisabeth in Bratislava" },
 };
 const LANDMARK_COPY={
 cs:{hubTitle:"Objevujte římské památky",hubIntro:"Samostatní průvodci po významných památkách Říma.",memberTitle:"Další blízké římské památky",memberIntro:"Pokračujte k dalším památkám v okolí nebo se vraťte na hlavní průvodce Římem.",parent:"Zpět na průvodce městem",label:"Památka"},
