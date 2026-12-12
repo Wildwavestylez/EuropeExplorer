@@ -21,6 +21,7 @@ test("Žilina Region is registered as an active administrative region and links 
   assert.ok(region.destination_ids.includes("sk-martin"));
   assert.ok(region.destination_ids.includes("sk-namestovo"));
   assert.ok(region.destination_ids.includes("sk-ruzomberok"));
+  assert.ok(region.destination_ids.includes("sk-turcianske-teplice"));
   assert.deepEqual(region.supported_languages, locales);
   assert.ok(region.editorial_notes.includes("11 okresy"));
   const zilina = destinations.destinations.find(item => item.id === "sk-zilina");
@@ -65,6 +66,7 @@ test("Žilina Region renders all seven localized pages with five areas, the city
     assert.ok(html.includes('href="/' + locale + '/places/slovakia/martin"'), "Martin city guide link for " + locale);
     assert.ok(html.includes('href="/' + locale + '/places/slovakia/namestovo"'), "Námestovo city guide link for " + locale);
     assert.ok(html.includes('href="/' + locale + '/places/slovakia/ruzomberok"'), "Ružomberok city guide link for " + locale);
+    assert.ok(html.includes('href="/' + locale + '/places/slovakia/turcianske-teplice"'), "Turčianske Teplice city guide link for " + locale);
     assert.ok(html.includes("Žilina"), "Žilina region content for " + locale);
     assert.ok(sitemap.includes("https://europe-explorer.org/" + locale + "/places/slovakia/zilina-region"), "sitemap URL for " + locale);
   }

@@ -1,5 +1,5 @@
 {
-  "registry_version": 456,
+  "registry_version": 457,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -16421,6 +16421,51 @@
         "Ružomberok"
       ],
       "editorial_notes": "Samostatná městská destinace Žilinského kraje v historickém Liptově. Oficiální městské zdroje uvádějí první písemnou zmínku o osídlení z roku 1233 a udělení městských privilegií roku 1318, potvrzených a rozšířených roku 1340. Město leží na soutoku Revúce a Váhu mezi Velkou Fatrou, Chočskými vrchy a Nízkými Tatrami. Papírenská výroba je doložena před rokem 1725; v 19. století se rozvíjela celulózka a textilní průmysl. Historické jádro tvoří náměstí Andreje Hlinky s kostelem sv. Ondřeje a novobarokní radnicí; nedaleko stojí mauzoleum Andreje Hlinky. Součástí města je Vlkolínec, horská osada s 45 zachovalými stavbami, zapsaná na seznam UNESCO roku 1993. Reprezentativní souřadnice 49.081500, 19.303450 odpovídají poloze historické radnice na náměstí Andreje Hlinky; mapový výřez míří na náměstí (49.0813, 19.3034; zoom 17). Hero fotografie Radnica Ružomberok 1.jpg, autor xabeldiz, Wikimedia Commons, CC BY 2.0. Zdroje: https://www.ruzomberok.sk/zivot-v-meste/o-meste/zakladne-informacie/ ; https://www.ruzomberok.sk/zivot-v-meste/o-meste/historia-mesta/ ; https://slovakia.travel/en/ruzomberok ; https://whc.unesco.org/en/list/622 ; https://commons.wikimedia.org/wiki/File:Radnica_Ru%C5%BEomberok_1.jpg",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-turcianske-teplice",
+      "name": "Turčianske Teplice",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/turcianske-teplice",
+      "source_file": "functions/[lang]/places/slovakia/turcianske-teplice.js",
+      "coordinates": {
+        "lat": 48.8625,
+        "lon": 18.853889
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Turčianske Teplice",
+        "de": "Turčianske Teplice",
+        "en": "Turčianske Teplice",
+        "es": "Turčianske Teplice",
+        "fr": "Turčianske Teplice",
+        "it": "Turčianske Teplice",
+        "nl": "Turčianske Teplice"
+      },
+      "aliases": [
+        "Štubnianske Teplice",
+        "Štubňanské Teplice",
+        "Stubnyafürdő",
+        "Turčianske Teplice"
+      ],
+      "editorial_notes": "Samostatná městská destinace Žilinského kraje v historickém Turci. První písemná zmínka o zdejších teplých pramenech pochází z roku 1281, kdy král Ladislav IV. daroval Hájské panství a prameny hraběti Petrovi. Roku 1533 získala území Kremnice a zpřístupnila lázně širším vrstvám návštěvníků. Lázeňský areál se rozvíjel zejména v 19. století; výraznou historickou dominantou je Modrý kúpeľ a součástí lázeňského prostředí je park o rozloze 5,7 ha. Město je rodištěm malíře Mikuláše Galandy, jehož rodný dům slouží jako galerie. Reprezentativní souřadnice města 48.862500, 18.853889 odpovídají GPS uvedeným na portálu Slovakia.travel. Mapový výřez míří na Modrý kúpeľ (48.859748, 18.859773; zoom 16). Hero fotografie Modrý kúpeľ.jpg, autor PosoniumAster, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.turciansketeplice.sk/historia.html ; https://slovakia.travel/en/turcianske-teplice ; https://www.therme.sk/en/about-spa/history-of-the-spa.html ; https://commons.wikimedia.org/wiki/File:Modr%C3%BD_k%C3%BApe%C4%BE.jpg",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     }
