@@ -5,7 +5,7 @@ const ID = 'cz-zamek-milotice'
 const SLUG = '/places/czechia/zamek-milotice'
 const CENTER = { lat: '48.9547708', lon: '17.1429634', zoom: '16' }
 const PHOTO = {
-  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Hrad_bitov.JPG/1280px-Hrad_bitov.JPG",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Z%C3%A1mek_Milotice.JPG/1280px-Z%C3%A1mek_Milotice.JPG",
   "filePage": "https://commons.wikimedia.org/wiki/File:Z%C3%A1mek_Milotice.JPG",
   "author": "Jan Vykopal",
   "license": "CC BY-SA 3.0",
