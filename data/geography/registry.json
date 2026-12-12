@@ -1,5 +1,5 @@
 {
-  "registry_version": 395,
+  "registry_version": 396,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -14643,7 +14643,58 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "sk-bratislava-slavin",
+      "name": "Slavín",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/bratislava/slavin",
+      "source_file": "functions/[lang]/places/slovakia/bratislava/slavin.js",
+      "coordinates": {
+        "lat": 48.153904,
+        "lon": 17.099587
+      },
+      "parent_id": "sk-bratislava",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Slavín",
+        "de": "Slavín",
+        "en": "Slavín",
+        "es": "Slavín",
+        "fr": "Slavín",
+        "it": "Slavín",
+        "nl": "Slavín"
+      },
+      "aliases": [
+        "Pamätník Slavín",
+        "Slavín Memorial",
+        "Slavín War Memorial",
+        "Slavín military cemetery",
+        "Gedenkstätte Slavín",
+        "Mémorial de Slavín",
+        "Memoriale di Slavín",
+        "Slavín-monument"
+      ],
+      "editorial_notes": "Samostatná landmark podstránka Bratislavy v lokálním památkovém clusteru; parent_id odkazuje na Bratislavu, nejde o novou mateřskou stránku. Slavín je památník a vojenský hřbitov věnovaný vojákům Rudé armády padlým při osvobozování Bratislavy v dubnu 1945. Komplex vznikl v letech 1957–1960 podle návrhu architekta Jána Svetlíka, odhalen byl 4. dubna 1960. V areálu je pohřbeno 6 845 vojáků. Dominantou je žulový pylón vysoký přibližně 39,5 m se sochou vojáka s vlajkou od Alexandra Trizuljaka. Souřadnice 48.153904,17.099587; adresa Na Slavíne, Bratislava. Fotografie: Radler59, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
-  "version": 379
+  "version": 380
 }
