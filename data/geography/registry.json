@@ -1,5 +1,5 @@
 {
-  "registry_version": 332,
+  "registry_version": 333,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12726,7 +12726,54 @@
       "editorial_notes": "Samostatná přírodní destinace – národní přírodní rezervace v meandru řeky Jihlavy u Mohelna v Kraji Vysočina. Rezervace o rozloze 108,9361 ha byla poprvé vyhlášena 31. 12. 1933. Hadcové (serpentinitové) podloží bohaté na hořčík se silně zahřívá a vytváří specifické teplé a suché mikroklima; na skalních svazích se vyskytují specializované a vzácné druhy rostlin včetně sleziníku hadcového a podmrvky jižní. Výrazným krajinným prvkem je hluboký meandr Jihlavy zvaný Čertův ocas. Reprezentativní souřadnice 49.1094186, 16.1839006 podle GPS Visit Třebíč; mapový výřez zoom 14. Návštěva pouze po značených naučných trasách, mimo stezky je vstup zakázán. Zdroje: https://portal.nature.cz/w/uzemi-167 ; https://www.vysocina.eu/turisticke-cile/narodni-prirodni-rezervace-mohelenska-hadcova-step ; https://www.visittrebic.eu/prirodni-zajimavosti/mohelenska-hadcova-step/ . Hero foto: Palickap, Mohelenská hadcová step (1).jpg, Wikimedia Commons, CC BY 3.0.",
       "created_from": "new_natural_destination_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "cz-zdarske-vrchy",
+      "name": "Žďárské vrchy",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zdarske-vrchy",
+      "source_file": "functions/[lang]/places/czechia/zdarske-vrchy.js",
+      "coordinates": {
+        "lat": 49.659183055556,
+        "lon": 15.997618888889
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Žďárské vrchy",
+        "de": "Saarer Berge",
+        "en": "Žďár Hills",
+        "es": "Colinas de Žďár",
+        "fr": "Collines de Žďár",
+        "it": "Colli di Žďár",
+        "nl": "Heuvels van Žďár"
+      },
+      "aliases": [
+        "Saarer Berge",
+        "Žďár Hills",
+        "Zdarske vrchy",
+        "CHKO Žďárské vrchy",
+        "Protected Landscape Area Žďárské vrchy",
+        "Žďárské hory"
+      ],
+      "discovery_scope": "global",
+      "created_from": "new_natural_destination_landing_page",
+      "editorial_notes": "Samostatná přírodní destinace – chráněná krajinná oblast a geomorfologická krajina na severovýchodě Českomoravské vrchoviny, rozkládající se v Kraji Vysočina i Pardubickém kraji. CHKO o rozloze 709 km² byla vyhlášena 25. 5. 1970 (účinnost od 30. 7. 1970), zahrnuje nadmořské výšky 490–836,3 m, 50 maloplošných chráněných území a 21 evropsky významných lokalit Natura 2000. Nejvyšším bodem je Devět skal (836,3 m). Krajinu tvoří rulové skalní útvary, lesy, rašeliniště, mokřadní louky a přes 600 rybníků; pramení zde Sázava, Svratka, Oslava, Chrudimka a Doubrava a oblastí prochází evropské rozvodí. Současný kulturní ráz vznikal při středověké kolonizaci ve 13.–14. století, rozvoji sklářství, železářství a rybníkářství. Reprezentativní bod 49.6591831, 15.9976189 slouží pro celkový mapový výřez, nikoli jako vrcholový bod; map zoom 10. Hlavní foto: Josef Kreuz (PEPan), Žďárské vrchy, CZ170702-070.jpg, Wikimedia Commons, CC BY-SA 4.0; pohled z Malinské skály na Borovský les a Milovskou kotlinu. Zdroje: https://aopk.gov.cz/web/chko-zdarske-vrchy/charakteristika-oblasti ; https://aopk.gov.cz/web/chko-zdarske-vrchy/vodstvo ; https://zdarskevrchy.aopk.gov.cz/charakteristika-oblasti/ ; https://www.zdarskevrchy.cz/cz/turisticke-cile/4-devet-skal ."
     }
   ],
-  "version": 298
+  "version": 299
 }
