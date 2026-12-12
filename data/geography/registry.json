@@ -1,5 +1,5 @@
 {
-  "registry_version": 424,
+  "registry_version": 425,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15286,7 +15286,53 @@
       "editorial_notes": "Samostatná městská destinace v Trnavském kraji na jihovýchodě Žitného ostrova. První písemná zmínka pochází z roku 1268; roku 1466 udělil Matyáš Korvín městská privilegia včetně práva na tři výroční jarmarky. Historické body zahrnují radnici, klasicistní kostel sv. Mikuláše na středověkých základech, kúrii z 19. století a srbský vojenský hřbitov připomínající zajatecký tábor z první světové války. Thermal Corvinus navazuje na městské termální koupaliště založené roku 1973 a otevřené návštěvníkům roku 1974; areál leží u lesoparku. Reprezentativní souřadnice města 47.85639,17.77028 podle Slovakia.travel (N47°51′23″ E17°46′13″); mapový výřez je vystředěn na termální areál podle polohy fotografie Wikimedia Commons 47.846431,17.761395. Hlavní fotografie zachycuje budovu termálních lázní; autor Szeder László, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.velkymeder.sk/nase-mesto/historia-mesta/ ; https://www.velkymeder.sk/nase-mesto/o-meste/ ; https://www.velkymeder.sk/nase-mesto/historia-mesta/pamatihodnosti-mesta/ ; https://slovakia.travel/en/velky-meder ; https://www.thermalcorvinus.eu/sk/velky-meder-termalne-kupalisko/historia/ ; https://commons.wikimedia.org/wiki/File:Nagymegyer137.JPG.",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-vodne-dielo-gabcikovo",
+      "name": "Vodní dílo Gabčíkovo",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/vodne-dielo-gabcikovo",
+      "source_file": "functions/[lang]/places/slovakia/vodne-dielo-gabcikovo.js",
+      "coordinates": {
+        "lat": 47.88115,
+        "lon": 17.53964
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vodní dílo Gabčíkovo",
+        "de": "Wasserkraftwerk Gabčíkovo",
+        "en": "Gabčíkovo Waterworks",
+        "es": "Complejo hidráulico de Gabčíkovo",
+        "fr": "Aménagement hydroélectrique de Gabčíkovo",
+        "it": "Impianto idroelettrico di Gabčíkovo",
+        "nl": "Waterwerken van Gabčíkovo"
+      },
+      "aliases": [
+        "Gabčíkovo Dam",
+        "Gabčíkovo–Nagymaros Waterworks",
+        "Vodná elektráreň Gabčíkovo",
+        "Gabčíkovo power station",
+        "Wasserkraftwerk an der Donau"
+      ],
+      "editorial_notes": "Samostatná landmark destinace s parent_id null a globálním discovery scope; nejde o mateřskou stránku města Gabčíkovo. Vodní dílo bylo budováno na základě mezinárodní smlouvy ČSSR a Maďarska z roku 1977; práce na slovenské části začaly roku 1978. Po zastavení maďarské části v roce 1989 pokračovalo Československo náhradním řešením Variant C. Dílo bylo uvedeno do provozu 24. října 1992. Hlavní elektrárna má osm turbín a výkon 720 MW; dvě plavební komory zajišťují překonání výškového rozdílu na dunajské vodní cestě. Stavba slouží výrobě elektřiny, plavbě a protipovodňové ochraně, zároveň však zásadně změnila říční krajinu a vyvolala ekologické i právní spory. Reprezentativní souřadnice 47.88115,17.53964 podle turistického portálu KrásneSlovensko; mapový výřez je vystředěn na stupeň Gabčíkovo. Hlavní fotografie zachycuje vodní dílo z ptačí perspektivy; autor Maksym Kozlenko, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.vvb.sk/en/vodne-diela/svd-gabcikovo-nagymaros/ ; https://www.vvb.sk/en/vodne-diela/gabcikovo-hydroelectric-power-plant/ ; https://slovakia.travel/en/technical-treasures-hidden-in-slovakias-regions ; https://www.gabcikovo.sk/mesto/vodne-dielo/ ; https://commons.wikimedia.org/wiki/File:Gab%C4%8D%C3%ADkovo_-_Vodn%C3%A9_dielo.jpg.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "global"
     }
   ],
-  "version": 397
+  "version": 398
 }

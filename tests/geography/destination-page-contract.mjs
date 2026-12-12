@@ -269,6 +269,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/holic.js', slug: '/places/slovakia/holic', name: 'Holíč', lat: '48.807433', lon: '17.162617', mapLat: '48.8086', mapLon: '17.1567', entityType: 'City' },
   { file: 'slovakia/sastin-straze.js', slug: '/places/slovakia/sastin-straze', name: 'Šaštín-Stráže', lat: '48.63681', lon: '17.14535', mapLat: '48.6388', mapLon: '17.1429', entityType: 'City' },
   { file: 'slovakia/smolenice.js', slug: '/places/slovakia/smolenice', name: 'Smolenice – zámek a jeskyně Driny', lat: '48.513611', lon: '17.4325', mapLat: '48.5070', mapLon: '17.4173', entityType: 'TouristAttraction' },
+  { file: 'slovakia/vodne-dielo-gabcikovo.js', slug: '/places/slovakia/vodne-dielo-gabcikovo', name: 'Vodní dílo Gabčíkovo', lat: '47.88115', lon: '17.53964', mapLat: '47.88115', mapLon: '17.53964', entityType: 'TouristAttraction' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
