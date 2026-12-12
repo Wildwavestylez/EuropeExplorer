@@ -1,5 +1,5 @@
 {
-  "registry_version": 439,
+  "registry_version": 440,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15806,6 +15806,57 @@
         "Čachtický hrad"
       ],
       "editorial_notes": "Samostatná památková destinace na vápencovo-dolomitovém vrchu mezi obcemi Čachtice a Višňové; bez rodičovské městské stránky, proto patří do globální sítě. Pohraniční hrad vznikl v první polovině 13. století; nejstarší jádro se obvykle klade do let 1263–1276. Roku 1392 jej získal Ctibor ze Ctiboríc, později byl spojen s rodem Nádašdyů a Alžbětou Báthoryovou. Roku 1708 byl dobyt a poškozen vojsky Františka II. Rákócziho; další požár nastal roku 1799. Záchranné práce v letech 2012–2014 stabilizovaly nejohroženější části a hrad se znovu otevřel. Oficiální stránka uvádí dočasné uzavření od 5. října 2026 kvůli rekonstrukci; návštěvníci mají ověřit aktuální režim. Souřadnice dle Slovakia.travel: 48°43'27'' N, 17°45'41'' E. Hero foto: Čachtice, hrad, Slovensko.jpg, autor LMih, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://cachtickyhrad.eu/ ; https://www.cachtice.sk/obec/historia-a-pamiatky-obce/ ; https://slovakia.travel/en/the-castle-of-cachtice ; https://visit.trencin.sk/en/cachtice-castle/ ; https://commons.wikimedia.org/wiki/File%3A%C4%8Cachtice%2C_hrad%2C_Slovensko.jpg",
+      "created_from": "new_destination_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-vrsatec",
+      "name": "Hrad Vršatec",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-vrsatec",
+      "source_file": "functions/[lang]/places/slovakia/hrad-vrsatec.js",
+      "coordinates": {
+        "lat": 49.064444,
+        "lon": 18.153333
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Vršatec",
+        "de": "Burg Vršatec",
+        "en": "Vršatec Castle",
+        "es": "Castillo de Vršatec",
+        "fr": "Château de Vršatec",
+        "it": "Castello di Vršatec",
+        "nl": "Kasteel Vršatec"
+      },
+      "aliases": [
+        "Vršatský hrad",
+        "Vršatecký hrad",
+        "Vršatec Castle",
+        "Burg Vršatec",
+        "Castillo de Vršatec",
+        "Château de Vršatec",
+        "Castello di Vršatec",
+        "Kasteel Vršatec",
+        "Oroszlánkő",
+        "Löwenstein"
+      ],
+      "editorial_notes": "Samostatná památková destinace typu landmark bez mateřské městské stránky, proto parent_id null a discovery_scope global. Hrad na vápencovém bradle nad Vršatským Podhradím patřil k pohraniční obranné linii Uherského království. První písemná zmínka 1244; ve 13. století spojen s Matúšem Čákem Trenčianským, roku 1394 jej získal Stibor ze Stiboríc, v 15. století následovala přestavba. Osada Podhradhye doložena 1439. Hrad byl zničen na počátku 18. století během období Rákócziho povstání a nebyl obnoven. Slovakia.travel uvádí GPS N49°3'52'' E18°9'12'' a výšku 805 m; reprezentativní souřadnice 49.064444,18.153333. Oficiální stránka hradu upozorňuje, že vstup do horního hradu je zakázán kvůli nebezpečí padajících částí. Hero foto: Vršatecký hrad (Vršatecké Podhradie).jpg, autor Jaroslav Vyhnička, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/the-vrsatec-castle ; https://visit.trencin.sk/en/cliffs-of-vrsatec-and-the-castle-of-vrsatec/ ; https://www.vrsateckyhrad.sk/?page_id=145 ; https://hrady.sk/vrsatec ; https://commons.wikimedia.org/wiki/File%3AVr%C5%A1ateck%C3%BD_hrad_%28Vr%C5%A1ateck%C3%A9_Podhradie%29.jpg",
       "created_from": "new_destination_landing_page",
       "discovery_scope": "global"
     }
