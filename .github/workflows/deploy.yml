@@ -168,9 +168,9 @@ jobs:
         if: steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
         run: npm run build
 
-      - name: Verify generated destination photo index
+      - name: Verify generated destination and SEO map data
         if: steps.plan.outputs.run_build == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
-        run: npm run geography:photos:check
+        run: npm run geography:photos:check && npm run geography:seo-map:check
 
       - name: Commit generated geography shards
         if: ((steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_local == 'true' || steps.plan.outputs.run_full_geography == 'true' || steps.plan.outputs.run_build == 'true') && github.event_name != 'pull_request') || (github.event_name == 'push' && github.ref != 'refs/heads/main')
