@@ -21,8 +21,8 @@ test("Devín Castle renders a complete localized landmark page in all seven lang
   assert.ok(html.includes("Dev%C3%ADn_Castle%2C_Bratislava.jpg"),lang);
   assert.ok(html.includes("CC BY 2.0"),lang);
   assert.ok(html.includes("creativecommons.org/licenses/by/2.0/"),lang);
-  assert.ok(html.includes("latitude\\\":48.1739"),lang);
-  assert.ok(html.includes("longitude\\\":16.9781"),lang);
+  assert.ok(html.includes('"latitude":48.1739'),lang);
+  assert.ok(html.includes('"longitude":16.9781'),lang);
   assert.ok(html.includes('href="/?view=map&country=SK&lat=48.1739&lon=16.9781&zoom=16&lang='+lang+'"'),lang);
   assert.ok(html.includes("/"+lang+"/places/slovakia/bratislava"),lang);
  }
