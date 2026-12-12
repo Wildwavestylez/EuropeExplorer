@@ -1,5 +1,5 @@
 {
-  "registry_version": 365,
+  "registry_version": 366,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -875,7 +875,8 @@
         "sk-senec",
         "sk-modra",
         "sk-svaty-jur",
-        "sk-stupava"
+        "sk-stupava",
+        "sk-maly-dunaj-vodne-mlyny"
       ],
       "child_region_ids": [],
       "supported_languages": [
@@ -936,7 +937,8 @@
         "sk-sastin-straze",
         "sk-velky-meder",
         "sk-vodne-dielo-gabcikovo",
-        "sk-slnava"
+        "sk-slnava",
+        "sk-maly-dunaj-vodne-mlyny"
       ],
       "child_region_ids": [],
       "supported_languages": [
@@ -1047,7 +1049,9 @@
       "type": "administrative",
       "record_status": "active",
       "publication_status": "source_implemented",
-      "destination_ids": [],
+      "destination_ids": [
+        "sk-maly-dunaj-vodne-mlyny"
+      ],
       "child_region_ids": [],
       "supported_languages": [
         "cs",

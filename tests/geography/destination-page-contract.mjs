@@ -253,6 +253,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/krkonose.js', slug: '/places/czechia/krkonose', name: 'Krkonoše', lat: '50.7', lon: '15.65', mapLat: '50.7', mapLon: '15.65', entityType: 'Landform' },
   { file: 'czechia/dalesicka-prehrada.js', slug: '/places/czechia/dalesicka-prehrada', name: 'Dalešická přehrada', lat: '49.164569444444', lon: '16.082497222222', mapLat: '49.164569444444', mapLon: '16.082497222222', entityType: 'BodyOfWater' },
   { file: 'slovakia/slnava.js', slug: '/places/slovakia/slnava', name: 'Sĺňava', lat: '48.55322713', lon: '17.82585001', mapLat: '48.55322713', mapLon: '17.82585001', entityType: 'BodyOfWater' },
+  { file: 'slovakia/maly-dunaj-vodne-mlyny.js', slug: '/places/slovakia/maly-dunaj-vodne-mlyny', name: 'Malý Dunaj a vodní mlýny', lat: '48.04026', lon: '17.71703', mapLat: '48.04026', mapLon: '17.71703', entityType: 'TouristAttraction' },
   { file: 'czechia/snezka.js', slug: '/places/czechia/snezka', name: 'Sněžka', lat: '50.7359658', lon: '15.7396608', mapLat: '50.7359658', mapLon: '15.7396608', entityType: 'Landform' },
   { file: 'czechia/valasske-klobouky.js', slug: '/places/czechia/valasske-klobouky', name: 'Valašské Klobouky', lat: '49.140181', lon: '18.007964', mapLat: '49.140181', mapLon: '18.007964', entityType: 'City' },
   { file: 'czechia/bilovec.js', slug: '/places/czechia/bilovec', name: 'Bílovec', lat: '49.756267', lon: '18.015792', mapLat: '49.756267', mapLon: '18.015792', entityType: 'City' },

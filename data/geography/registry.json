@@ -1,5 +1,5 @@
 {
-  "registry_version": 426,
+  "registry_version": 427,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15378,6 +15378,54 @@
       ],
       "editorial_notes": "Samostatná přírodní vodní destinace u Piešťan, nikoli město ani podstránka Piešťan; parent_id null a globální discovery scope. Nádrž vznikla na Váhu na konci 50. let 20. století jako součást vodního díla Drahovce–Madunice a sloužila mimo jiné jako zásobní nádrž pro vodní elektrárnu Madunice. Vodní plocha má podle Piešťanského informačního centra přibližně 430 ha. Umělý štěrkový ostrov Čajka vznikl roku 1976, má 2,8 ha a je významným hnízdištěm vodních ptáků; město Piešťany uvádí přibližně 20 hnízdících druhů. Sĺňava byla roku 1980 vyhlášena chráněným územím a je součástí soustavy Natura 2000 / chráněného ptačího území. Ostrov a citlivá hnízdiště jsou uzavřena veřejnosti. Reprezentativní souřadnice 48.55322713,17.82585001 jsou středem chráněného území podle státní databáze biomonitoring.sk; mapový výřez zoom 13 zahrnuje vodní plochu a ptačí ostrov. Hero fotografie: Sĺňava fotografovaná z jihu; autor Szombat78, Wikimedia Commons, CC0 1.0. Zdroje: https://slovakia.travel/en/slnava ; https://www.pic-piestany.sk/en/free-time/nature/lake-slnava/ ; https://www.piestany.sk/info/spravy/slnava-ma-61-rokov-4281sk.html ; https://www.biomonitoring.sk/InternalGeoportal/ProtectedSites/DetailSites/26 ; https://commons.wikimedia.org/wiki/File:Slnava_Piestany.jpg",
       "created_from": "new_natural_destination_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-maly-dunaj-vodne-mlyny",
+      "name": "Malý Dunaj a vodní mlýny",
+      "country_code": "SK",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/maly-dunaj-vodne-mlyny",
+      "source_file": "functions/[lang]/places/slovakia/maly-dunaj-vodne-mlyny.js",
+      "coordinates": {
+        "lat": 48.04026,
+        "lon": 17.71703
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Malý Dunaj a vodní mlýny",
+        "de": "Kleine Donau und Wassermühlen",
+        "en": "Little Danube and its Watermills",
+        "es": "Pequeño Danubio y sus molinos de agua",
+        "fr": "Petit Danube et ses moulins à eau",
+        "it": "Piccolo Danubio e i suoi mulini ad acqua",
+        "nl": "Kleine Donau en zijn watermolens"
+      },
+      "aliases": [
+        "Malý Dunaj",
+        "Little Danube",
+        "Kleine Donau",
+        "Kis-Duna",
+        "Vodné mlyny Malého Dunaja",
+        "Watermills of the Little Danube",
+        "Wassermühlen an der Kleinen Donau"
+      ],
+      "editorial_notes": "Samostatná tematická destination_cluster přes několik administrativních regionů, nikoli město ani podstránka jedné obce; parent_id null a globální discovery scope. Malý Dunaj je nížinná řeka, která se od hlavního toku Dunaje odděluje v Bratislavě a u Kolárova se vlévá do Váhu; délka je v oficiálních turistických zdrojích uváděna přibližně 128 km. Společná destinace propojuje pět zachovaných historických vodních mlýnů: kolové mlýny Jelka, Tomášikovo a Jahodná; mlýn na Klátovském rameni u Dunajského Klátova; plovoucí lodní mlýn v Kolárově. Tomášikovský mlýn postavil János Maticza roku 1893, dochovalo se původní zařízení se spodním náhonem. V Jelce jsou písemné doklady od roku 1894; původně lodní mlýn byl přestavěn na kolový a rekonstruován. Kolárovský lodní mlýn byl zrekonstruován v loděnicích Komárno roku 1982, spočívá na dvou člunech a přístup vede přes 86m krytý dřevěný most. Mlýn v Dunajském Klátově stojí na Klátovském rameni, nikoli přímo na hlavním toku; plavba v tomto chráněném rameni je zakázána. Mlýn v Jahodné není běžně přístupný veřejnosti. Hero fotografie: Vodný kolový mlyn Tomášikovo 01.jpg, autor ŽupaBA VUCBA, Wikimedia Commons, CC BY 2.0. Souřadnice clusteru jsou přibližným geografickým středem pěti mlýnů; mapový výřez zoom 9. Zdroje: https://www.bratislavaregion.travel/poi/6590/rieka-maly-dunaj ; https://www.mapa.bratislavaregion.travel/maly-dunaj/index.php/vodnemlyny/ ; https://www.muzeumgalanta.sk/vystavy-a-podujatia/stale-expozicie/mlyny-a-mlynarske-remeslo/ ; https://www.muzeumgalanta.sk/vystavy-a-podujatia/vysunute-expozicie/vodny-mlyn-v-tomasikove/ ; https://slovakia.travel/en/things-to-see-and-do/admire-slovakia-indoors/boat-mill-and-wooden-bridge-in-kolarovo ; https://slovakia.travel/kolovy-mlyn-v-jahodnej ; https://slovakia.travel/vodny-mlyn-pri-dunajskom-klatove ; https://commons.wikimedia.org/wiki/File:Vodn%C3%BD_kolov%C3%BD_mlyn_Tom%C3%A1%C5%A1ikovo_01.jpg",
+      "created_from": "new_destination_cluster_landing_page",
       "discovery_scope": "global"
     }
   ],
