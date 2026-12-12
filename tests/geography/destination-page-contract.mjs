@@ -280,6 +280,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/vodne-dielo-gabcikovo.js', slug: '/places/slovakia/vodne-dielo-gabcikovo', name: 'Vodní dílo Gabčíkovo', lat: '47.88115', lon: '17.53964', mapLat: '47.88115', mapLon: '17.53964', entityType: 'TouristAttraction' },
   { file: 'slovakia/hrad-beckov.js', slug: '/places/slovakia/hrad-beckov', name: 'Hrad Beckov', lat: '48.7904', lon: '17.8985', mapLat: '48.7904', mapLon: '17.8985', entityType: 'TouristAttraction' },
   { file: 'slovakia/hrad-cachtice.js', slug: '/places/slovakia/hrad-cachtice', name: 'Hrad Čachtice', lat: '48.724167', lon: '17.761389', mapLat: '48.724167', mapLon: '17.761389', entityType: 'TouristAttraction' },
+  { file: 'slovakia/hrad-vrsatec.js', slug: '/places/slovakia/hrad-vrsatec', name: 'Hrad Vršatec', lat: '49.064444', lon: '18.153333', mapLat: '49.064444', mapLon: '18.153333', entityType: 'TouristAttraction' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
@@ -298,7 +299,6 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   { file: 'slovakia/zilina.js', slug: '/places/slovakia/zilina', name: 'Žilina', lat: '49.2231', lon: '18.7394', mapLat: '49.22386', mapLon: '18.739616', entityType: 'City' },
   { file: 'slovakia/bytca.js', slug: '/places/slovakia/bytca', name: 'Bytča', lat: '49.2233', lon: '18.55883', mapLat: '49.2233', mapLon: '18.55883', entityType: 'City' },
   { file: 'czechia/zelezna-ruda.js', slug: '/places/czechia/zelezna-ruda', name: 'Železná Ruda', lat: '49.1375', lon: '13.2337', mapLat: '49.1375', mapLon: '13.2337', entityType: 'City' },
-  { file: 'slovakia/hrad-vrsatec.js', slug: '/places/slovakia/hrad-vrsatec', name: 'Hrad Vršatec', lat: '49.064444', lon: '18.153333', mapLat: '49.064444', mapLon: '18.153333', entityType: 'TouristAttraction' },
 ]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
