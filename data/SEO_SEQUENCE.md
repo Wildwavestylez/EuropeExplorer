@@ -91,7 +91,7 @@ První společně potvrzené destinace v pořadí výroby:
 74. Modrý kostolík – podstránka Bratislavy — HOTOVO (CI #4443 PASS; Cloudflare deploy PASS; commit 80e4908)
 75. Slavín – podstránka Bratislavy — HOTOVO (CI #4448 build PASS; Cloudflare deploy #4449 PASS; commit 95271b53)
 76. Hrad Devín – podstránka Bratislavy — HOTOVO (CI #4463 contract PASS; #4464 page tests PASS; #4465 geography/build PASS; Cloudflare deploy PASS; commit 1f3fbff5)
-77. UFO – vyhlídková věž a restaurace, podstránka Bratislavy
+77. UFO – vyhlídková věž a restaurace, podstránka Bratislavy — HOTOVO (CI #4479 PASS; Cloudflare deploy PASS; page commit 619549b8; registry/shards d3f76247)
 78. Modra
 79. Svätý Jur
 80. Stupava
