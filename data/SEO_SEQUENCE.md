@@ -35,7 +35,7 @@ První společně potvrzené destinace v pořadí výroby:
 18. Pacov — HOTOVO (CI #4080 PASS; deploy workflow PASS)
 19. Moravské Budějovice — HOTOVO (CI #4082 PASS; deploy workflow PASS; live URL not independently verified)
 20. Náměšť nad Oslavou — HOTOVO (CI #4084 PASS; deploy workflow PASS; live URL not independently verified)
-21. Velké Meziříčí
+21. Velké Meziříčí — HOTOVO (CI #4088 PASS; deploy workflow PASS; live URL not independently verified)
 22. Bystřice nad Pernštejnem
 23. Hrad Lipnice nad Sázavou
 24. Hrad Roštejn
