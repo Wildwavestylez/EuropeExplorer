@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { onRequestGet } from '../../functions/[lang]/places/czechia/jaromer.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
+import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
 
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
@@ -43,10 +44,9 @@ test('the page uses exactly eight generated nearest destinations in every locale
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const links = relationShard.locales?.[locale] ?? []
     assert.equal(links.length, 8, locale)
-    const response = await onRequestGet({ params: { lang: locale } })
-    const html = await response.text()
-    assert.equal((html.match(/class="related-card"/g) || []).length, 8, locale)
-    for (const item of links) assert.ok(html.includes('href="/' + locale + item.route + '"'), item.id + ' missing for ' + locale)
+    const discovery = await destinationDiscoveryHtml(locale, id)
+    assert.equal((discovery.match(/class="destination-discovery-card"/g) || []).length, 8, locale)
+    for (const item of links) assert.ok(discovery.includes('href="/' + locale + item.route + '"'), item.id + ' missing for ' + locale)
   }
 })
 
