@@ -20,7 +20,7 @@ test("Primatial Palace satisfies the shared destination-page contract in all sev
   assert.ok(html.includes("/"+locale+PARENT));
   assert.ok(html.includes("view=map&country=SK&lat=48.143740&lon=17.109808&zoom=18&lang="+locale));
   assert.doesNotMatch(html,/id="destination-discovery"/);
-  const match=html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\\/h2><p>([\s\S]*?)<\\/p>/);
+  const match=html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/);
   assert.ok(match);
   assert.ok(match[1].length>=650&&match[1].length<=800,locale+" story length "+match[1].length);
   const middlewareResponse=await onRequest({request:new Request("https://europe-explorer.org/"+locale+SLUG),next:async()=>new Response(html,{headers:{"content-type":"text/html; charset=utf-8"}})});
