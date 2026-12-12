@@ -1,5 +1,5 @@
 {
-  "registry_version": 321,
+  "registry_version": 322,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12236,6 +12236,49 @@
         "Namiest"
       ],
       "editorial_notes": "Historické město v údolí Oslavy. První písemná zmínka pochází z roku 1234; Žerotínové přestavěli původní hrad v letech 1565–1578 na renesanční zámek. Barokní kamenný most přes Oslavu se sedmi oblouky a dvaceti sochami byl dokončen roku 1744. Za Haugwitzů se město stalo významným centrem hudebního života. Mapa je vystředěna na most a historické jádro; hero fotografie zobrazuje renesanční zámek.",
+      "created_from": "user_requested_city_landing_page"
+    },
+    {
+      "id": "cz-velke-mezirici",
+      "name": "Velké Meziříčí",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/velke-mezirici",
+      "source_file": "functions/[lang]/places/czechia/velke-mezirici.js",
+      "coordinates": {
+        "lat": 49.355,
+        "lon": 16.0116667
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Velké Meziříčí",
+        "de": "Groß Meseritsch",
+        "en": "Velké Meziříčí",
+        "es": "Velké Meziříčí",
+        "fr": "Velké Meziříčí",
+        "it": "Velké Meziříčí",
+        "nl": "Velké Meziříčí"
+      },
+      "aliases": [
+        "Velmez",
+        "Groß Meseritsch",
+        "Gross Meseritsch"
+      ],
+      "editorial_notes": "Historické město na soutoku Oslavy a Balinky. První spolehlivá písemná zmínka pochází z roku 1281; kamenný hrad stál nad řekou již kolem roku 1230. Městská práva získalo roku 1408, renesanční jádro zahrnuje sgrafitové domy, radnici a kostel sv. Mikuláše. Hrad byl v 16. století přestavěn na zámek a po požáru roku 1723 získal barokní podobu. Město má také historickou židovskou čtvrť a v blízkosti se klene dálniční most Vysočina, vysoký 77 metrů.",
       "created_from": "user_requested_city_landing_page"
     }
   ],
