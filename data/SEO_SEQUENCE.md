@@ -354,4 +354,6 @@ První společně potvrzené destinace v pořadí výroby:
 337. Semmeringbahn – UNESCO
 338. Gaming
 339. Lunz am See
+340. Herzogenburg
+341. Traismauer
 <!-- SEQUENCE_END -->
