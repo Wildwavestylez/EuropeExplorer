@@ -1,5 +1,5 @@
 {
-  "registry_version": 318,
+  "registry_version": 319,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12110,6 +12110,47 @@
         "Swietla ob der Sasau"
       ],
       "editorial_notes": "Historické město na řece Sázavě, doložené v městské historii od roku 1207 jako majetek vilémovského kláštera. Výraznou památkou je zámek s gotickými počátky a renesančními, barokními a empírovými úpravami; město je spojeno s rodem Trčků z Lípy, sklářstvím, broušením českých granátů a kamenictvím. Reprezentativní bod je u náměstí Trčků z Lípy.",
+      "created_from": "user_requested_city_landing_page"
+    },
+    {
+      "id": "cz-pacov",
+      "name": "Pacov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/pacov",
+      "source_file": "functions/[lang]/places/czechia/pacov.js",
+      "coordinates": {
+        "lat": 49.4707639,
+        "lon": 15.0016778
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pacov",
+        "de": "Pacov",
+        "en": "Pacov",
+        "es": "Pacov",
+        "fr": "Pacov",
+        "it": "Pacov",
+        "nl": "Pacov"
+      },
+      "aliases": [
+        "Pacov"
+      ],
+      "editorial_notes": "Historické město na pomezí Českomoravské vrchoviny a jižních Čech, poprvé písemně doložené roku 1316. Dominantou je areál někdejšího hradu a zámku, později spojený s karmelitánským klášterem a kostelem sv. Václava; dnes zde sídlí Městské muzeum Antonína Sovy. Historické centrum doplňuje goticky založený děkanský kostel sv. Michaela. Pacovský okruh hostil mezinárodní motocyklový závod roku 1906 a město patří k raným místům historie mezinárodního motocyklového sportu. Mapový výřez míří na historické centrum a zámecký areál; hlavní fotografie zachycuje panorama centra se zámkem a oběma kostely.",
       "created_from": "user_requested_city_landing_page"
     }
   ],
