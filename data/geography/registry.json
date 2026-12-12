@@ -1,5 +1,5 @@
 {
-  "registry_version": 361,
+  "registry_version": 362,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -13572,7 +13572,42 @@
       ],
       "editorial_notes": "Samostatná městská destinace, nikoli podřízená stránka jiné obce. Původní slovanská osada Vyhnanov je písemně doložena roku 1234; Odry se rozvinuly jako opevněné město na řece Odře. Historické centrum je městskou památkovou zónou s renesančními domy, kašnou z roku 1897 a polokruhovou baštou. Kostel sv. Bartoloměje má počátky ve 14. století, barokní přestavba proběhla v letech 1691–1692; ve věži je zvon z roku 1374. Odersko má tradici těžby stříbra, olova a břidlice a soukenictví; nedaleký Flascharův důl připomíná břidlicové hornictví. Souřadnice městského centra: 49.6625, 17.83083. Hero fotografie: východní část Masarykova náměstí; autor Palickap, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.icnj.cz/www/stranka/odry.html ; https://www.odersko.cz/clenske-obce/odry/ ; https://severnimorava.travel/zazitky/historicke-centrum-mesta-odry/ ; https://severnimorava.travel/zazitky/kostel-svateho-bartolomeje-v-odrach/ ; https://commons.wikimedia.org/wiki/File:Odry,_n%C3%A1m%C4%9Bst%C3%AD,_v%C3%BDchod.jpg",
       "created_from": "city_landing_page_2026"
+    },
+    {
+      "id": "cz-orlova",
+      "name": "Orlová",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/orlova",
+      "source_file": "functions/[lang]/places/czechia/orlova.js",
+      "coordinates": {
+        "lat": 49.8453,
+        "lon": 18.4295
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Orlau"
+      },
+      "aliases": [
+        "Orlau"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Těšínském Slezsku. První písemná zmínka pochází z roku 1223, název Orlová je doložen roku 1227; benediktinský klášter se stal významným regionálním centrem. Těžba uhlí v 19. století přinesla průmyslový růst, železnici i rozsáhlé poddolování. Dominantou starého centra je novogotický kostel Narození Panny Marie dokončený roku 1905; historická radnice pochází z roku 1928. Barokní zámek z roku 1765 byl kvůli důlním škodám zbourán roku 1980, jeho park byl obnoven. Reprezentativní souřadnice: 49.8453, 18.4295. Hero fotografie: Staré náměstí s kostelem Narození Panny Marie a radnicí; autor MartinVeselka, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mesto-orlova.cz/cz/mesto/historie-a-soucasnost/ ; https://www.mesto-orlova.cz/cz/mesto/historie-v-datech/ ; https://www.lepsi-orlova.cz/cz/strategie-a-rozvoj/turisticke-cile/ ; https://commons.wikimedia.org/wiki/File:Orlov%C3%A1_-_Star%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_s_kostelem_Narozen%C3%AD_Panny_Marie_a_radnic%C3%AD.jpg",
+      "created_from": "city_landing_page_2026"
     }
   ],
-  "version": 352
+  "version": 362
 }
