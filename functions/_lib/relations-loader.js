@@ -113,6 +113,7 @@ const loaders = {
   "cz-lidice-memorial": () => import("../../data/geography/relations/cz-lidice-memorial.json", { assert: { type: "json" } }),
   "cz-lipensko": () => import("../../data/geography/relations/cz-lipensko.json", { assert: { type: "json" } }),
   "cz-lipnice-nad-sazavou": () => import("../../data/geography/relations/cz-lipnice-nad-sazavou.json", { assert: { type: "json" } }),
+  "cz-lipnik-nad-becvou": () => import("../../data/geography/relations/cz-lipnik-nad-becvou.json", { assert: { type: "json" } }),
   "cz-litomerice": () => import("../../data/geography/relations/cz-litomerice.json", { assert: { type: "json" } }),
   "cz-litomysl": () => import("../../data/geography/relations/cz-litomysl.json", { assert: { type: "json" } }),
   "cz-litovel": () => import("../../data/geography/relations/cz-litovel.json", { assert: { type: "json" } }),
