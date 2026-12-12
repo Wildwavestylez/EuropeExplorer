@@ -227,6 +227,7 @@ const loaders = {
   "cz-zamberk": () => import("../../data/geography/relations/cz-zamberk.json", { assert: { type: "json" } }),
   "cz-zatec": () => import("../../data/geography/relations/cz-zatec.json", { assert: { type: "json" } }),
   "cz-zdar-nad-sazavou": () => import("../../data/geography/relations/cz-zdar-nad-sazavou.json", { assert: { type: "json" } }),
+  "cz-zdarske-vrchy": () => import("../../data/geography/relations/cz-zdarske-vrchy.json", { assert: { type: "json" } }),
   "cz-zelena-hora": () => import("../../data/geography/relations/cz-zelena-hora.json", { assert: { type: "json" } }),
   "cz-zelezna-ruda": () => import("../../data/geography/relations/cz-zelezna-ruda.json", { assert: { type: "json" } }),
   "cz-zelezny-brod": () => import("../../data/geography/relations/cz-zelezny-brod.json", { assert: { type: "json" } }),
