@@ -1,5 +1,5 @@
 {
-  "registry_version": 344,
+  "registry_version": 345,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -13118,6 +13118,49 @@
         "Lipnik"
       ],
       "editorial_notes": "Historické město v Moravské bráně; první písemná zmínka z roku 1238 je nejistá, založení městského sídla se obvykle klade do let 1256–1266. Za Pernštejnů na konci 15. a v 16. století vzniklo opevnění s dochovanými částmi hradeb a sedmi baštami. Historické jádro tvoří náměstí T. G. Masaryka s radnicí, pozdně gotickými a renesančními domy a barokními kašnami. Mezi památky patří bývalá synagoga a piaristická kolej, kde v letech 1833–1834 studoval Gregor Johann Mendel. Městská památková rezervace od roku 1989. Reprezentativní bod: radnice a náměstí T. G. Masaryka, 49.5275, 17.5862; mapový výřez zoom 17. Zdroje: https://olomoucky.kraj.cz/encyklopedie/objekty1.phtml?id=16141 ; https://www.cnb.cz/export/sites/cnb/cs/bankovky-a-mince/.galleries/numismatika/plan_emise_2026-2030/zm/lipnik_nad_becvou_pam_rezervace_soutez.pdf ; https://www.farnostlipnik.cz/clanek/historie-lipnika-nad-becvou-5688 ; https://www.mesto-lipnik.cz/assets/File.ashx?id_dokumenty=10433&id_org=8426 ; https://commons.wikimedia.org/wiki/File:Lipn%C3%ADk_nad_Be%C4%8Dvou,_radnice.jpg. Hero foto: Palickap, Wikimedia Commons, CC BY-SA 3.0. Mapové pokrytí destinace je zatím částečné; mapový deep link míří na historické centrum.",
+      "created_from": "user_requested_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-mohelnice",
+      "name": "Mohelnice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/mohelnice",
+      "source_file": "functions/[lang]/places/czechia/mohelnice.js",
+      "coordinates": {
+        "lat": 49.77668,
+        "lon": 16.91867
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mohelnice",
+        "de": "Müglitz",
+        "en": "Mohelnice",
+        "es": "Mohelnice",
+        "fr": "Mohelnice",
+        "it": "Mohelnice",
+        "nl": "Mohelnice"
+      },
+      "aliases": [
+        "Müglitz",
+        "Mohelnice"
+      ],
+      "editorial_notes": "Historické město v Mohelnické brázdě; první písemná zmínka o osadě pochází z roku 1141, městský charakter získalo ve 13. století a roku 1273 je doloženo jako město. Středověké jádro má oválný půdorys s náměstím Svobody a prstencem ulic; ze středověkého opevnění se dochovaly zbytky hradeb a severní brána z roku 1540. Dominantou je kostel sv. Tomáše z Canterbury s gotickým jádrem a městskou věží. Mariánský morový sloup na náměstí pochází z roku 1717. Městská památková zóna byla vyhlášena roku 1992; muzeum bylo otevřeno v roce 1923. Mapový bod: náměstí Svobody, 49.77668, 16.91867, zoom 17. Zdroje: https://www.mohelnice.cz/mestska-pamatkova-zona/d-237483/p1=113249&p2=0 ; https://olomoucky.kraj.cz/encyklopedie/objekty1.phtml?id=95829 ; https://www.mohelnice.cz/sprava-mesta/d-76297/p1=98472&p2=0 ; https://commons.wikimedia.org/wiki/File:Mohelnice_-_Square_of_Freedom.jpg. Hero foto: Martina Pauerová (Power), Wikimedia Commons, CC BY-SA 3.0.",
       "created_from": "user_requested_city_landing_page",
       "discovery_scope": "global"
     }
