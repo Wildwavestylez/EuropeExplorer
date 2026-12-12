@@ -397,14 +397,13 @@ První společně potvrzené destinace v pořadí výroby:
 379. Štýrsko – regionální rozcestník
 380. Bruck an der Mur
 381. Deutschlandsberg
-382. Graz
-383. Hartberg
-384. Judenburg
-385. Leibnitz
-386. Leoben
-387. Liezen
-388. Murau
-389. Feldbach
-390. Voitsberg
-391. Weiz
+382. Hartberg
+383. Judenburg
+384. Leibnitz
+385. Leoben
+386. Liezen
+387. Murau
+388. Feldbach
+389. Voitsberg
+390. Weiz
 <!-- SEQUENCE_END -->
