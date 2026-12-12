@@ -60,7 +60,7 @@ První společně potvrzené destinace v pořadí výroby:
 43. Bílovec — HOTOVO (CI #4238 PASS; Cloudflare deploy PASS; live URL not independently verified)
 44. Frenštát pod Radhoštěm — HOTOVO (CI #4265 PASS; Cloudflare deploy PASS; live URL not independently verified)
 45. Hlučín — HOTOVO (CI #4269 PASS; Cloudflare deploy PASS; live URL not independently verified)
-46. Jablunkov
+46. Jablunkov — HOTOVO (CI #4274 PASS; Cloudflare deploy PASS; live URL not independently verified)
 47. Kravaře
 48. Odry
 49. Orlová
