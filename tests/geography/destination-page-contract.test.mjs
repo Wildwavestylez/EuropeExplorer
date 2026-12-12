@@ -424,3 +424,29 @@ if (!requested || requested.includes('*') || requested.includes('/places/slovaki
     }
   })
 }
+
+
+if (!requested || requested.includes('*') || requested.includes('/places/slovakia/holic')) {
+  test('Holíč localized stories, Habsburg castle photo, map focus and Nearest 8 satisfy the destination contract', async () => {
+    const route = await import(new URL('../../functions/[lang]/places/slovakia/holic.js', import.meta.url))
+    const { onRequest } = await import(new URL('../../functions/[lang]/places/_middleware.js', import.meta.url))
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+      const response = await route.onRequestGet({ params: { lang: locale } })
+      assert.equal(response.status, 200, 'Holíč page returns HTTP 200 for ' + locale)
+      const html = await response.text()
+      assert.ok(html.includes('1280px-Hol%C3%AD%C4%8D_%E2%80%93_manor_house%2C_west_front_with_entrance_bridge.jpg'), 'Holíč Castle photo is present for ' + locale)
+      assert.ok(html.includes('Punteador'), 'photo author attribution is present for ' + locale)
+      assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
+      assert.ok(html.includes('lat=48.8086') && html.includes('lon=17.1567') && html.includes('zoom=16'), 'map deep link is centred on Holíč Castle for ' + locale)
+      const rendered = await onRequest({
+        request: new Request('https://europe-explorer.org/' + locale + '/places/slovakia/holic'),
+        next: async () => new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8' } })
+      })
+      const page = await rendered.text()
+      assert.ok(page.includes('id="destination-discovery"'), 'Europe-wide discovery section is rendered for ' + locale)
+      assert.equal((page.match(/class="destination-discovery-card"/g) || []).length, 8, 'Holíč shows exactly eight generated nearest destinations for ' + locale)
+      const story = extractStory(html, 'Holíč', locale)
+      assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+    }
+  })
+}
