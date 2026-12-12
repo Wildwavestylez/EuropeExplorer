@@ -347,4 +347,9 @@ První společně potvrzené destinace v pořadí výroby:
 330. Schlosspark Laxenburg
 331. Burg Liechtenstein
 332. Seegrotte Hinterbrühl
+333. Semmering
+334. Puchberg am Schneeberg
+335. Reichenau an der Rax
+336. Raxalpe
+337. Semmeringbahn – UNESCO
 <!-- SEQUENCE_END -->
