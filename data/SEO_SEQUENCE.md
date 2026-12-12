@@ -434,4 +434,8 @@ První společně potvrzené destinace v pořadí výroby:
 416. Bad Gleichenberg
 417. Straden
 418. Burg Riegersburg
+419. Köflach
+420. Bärnbach
+421. Ligist
+422. Maria Lankowitz
 <!-- SEQUENCE_END -->
