@@ -1,3 +1,4 @@
+// The nearest-eight section is loaded from the generated global relation shard.
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 
 const SITE = 'https://europe-explorer.org'
