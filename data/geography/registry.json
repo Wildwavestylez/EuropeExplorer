@@ -1,5 +1,5 @@
 {
-  "registry_version": 444,
+  "registry_version": 445,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -16098,6 +16098,55 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "sk-cadca",
+      "name": "Čadca",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/cadca",
+      "source_file": "functions/[lang]/places/slovakia/cadca.js",
+      "coordinates": {
+        "lat": 49.4408191,
+        "lon": 18.788221
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Čadca",
+        "de": "Čadca",
+        "en": "Čadca",
+        "es": "Čadca",
+        "fr": "Čadca",
+        "it": "Čadca",
+        "nl": "Čadca"
+      },
+      "aliases": [
+        "Cadca",
+        "Čaca",
+        "Czacza",
+        "Tschadsa",
+        "Csaca",
+        "Czadca",
+        "Čadca, Slovakia",
+        "Čadca, Slovensko"
+      ],
+      "editorial_notes": "Samostatná městská destinace Žilinského kraje v historickém regionu Kysuce; bez mateřské stránky. Reprezentativní bod města: 49.4408191, 18.788221; mapový výřez míří na kostel sv. Bartoloměje a Náměstí svobody (49.438330, 18.791500). První písemný doklad pochází z roku 1565; dne 9. ledna 1778 povýšila Marie Terezie Čadcu na městečko se čtyřmi výročními jarmarky. V prosinci 1848 zde působili Ľudovít Štúr a Jozef Miloslav Hurban; Slovenská národní rada vydala výzvu k národu a přidalo se třicet dobrovolníků. Barokní kostel sv. Bartoloměje byl postaven roku 1734 na místě staršího dřevěného kostela. Kysucké muzeum bylo založeno roku 1971. Hero fotografie: Cadca kostol sv Bartolomeja.jpg, Samuel Mudrik, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.mestocadca.sk/o-meste-cadca/uvodne-informacie.html ; https://www.mestocadca.sk/o-meste-cadca/historia-mesta.html ; https://www.mestocadca.sk/o-meste-cadca/pamiatky-v-meste-a-okoli.html ; https://slovakia.travel/en/kysuce-museum-cadca ; https://commons.wikimedia.org/wiki/File:Cadca_kostol_sv_Bartolomeja.jpg",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
     }
   ],
   "version": 400

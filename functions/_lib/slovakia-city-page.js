@@ -7,7 +7,7 @@ function mapUrl(page,lang){const p=new URLSearchParams({view:"map",country:"SK",
 export async function renderSlovakiaCityPage({params,page}){
  const lang=String(params.lang||"").toLowerCase();
  if(!SUPPORTED.includes(lang)||!page?.translations?.[lang])return new Response("Not found",{status:404});
- const region=regionRegistry.regions.find(x=>x.id===REGION_ID);
+ const region=regionRegistry.regions.find(x=>x.id===(page.regionId||REGION_ID));
  if(!region||region.record_status!=="active"||!["source_implemented","published"].includes(region.publication_status)||!region.route||!region.source_file||!region.supported_languages?.includes(lang)||!region.destination_ids?.includes(page.id))return new Response("Not found",{status:404});
  const t=page.translations[lang],canonical=SITE+"/"+lang+page.slug,regionUrl=SITE+"/"+lang+region.route;
  const alternates=SUPPORTED.map(code=>'<link rel="alternate" hreflang="'+code+'" href="'+SITE+"/"+code+page.slug+'">').join("\n");
