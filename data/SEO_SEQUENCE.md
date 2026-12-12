@@ -114,7 +114,7 @@ První společně potvrzené destinace v pořadí výroby:
 97. Dubnica nad Váhom — HOTOVO (CI #4603: cílené testy Dubnica nad Váhom a sdílený sedmijazyčný SSR destination contract 64/64 PASS; prostorové a source-index kontroly PASS; Nearest 8 regenerace PASS, osm sousedů pro všech sedm jazyků; destination photo index PASS; produkční build PASS; Cloudflare Pages Git integration production deploy PASS, deployment 4a8894a3-8009-4b7e-965d-3d10eac404fd pro main commit daa1cd7; page commit f5dbb38; generated geography commit daa1cd7; sedm originálních jazykových textů 733–799 znaků; fotografie nádvoří Dubnického kaštela, Punteador, Wikimedia Commons CC BY-SA 4.0; přímé načtení konkrétní URL nebylo možné nezávisle ověřit)
 98. Hrad Beckov — HOTOVO (CI #4614: cílené sedmijazyčné page contract testy PASS; spatial/source-index synchronizace PASS; globální nearest-eight regenerace PASS; destination photo index PASS; produkční build PASS; Cloudflare Pages Git deployment d32347cf PASS; live URL not independently verified)
 99. Hrad Čachtice — HOTOVO (CI #4623 PASS: prostorové/source-index synchronizace PASS; globální Nearest 8 regenerace PASS; destination photo index PASS; cílené testy PASS; produkční build PASS; Cloudflare Pages deploy PASS; commit 16b9b244)
-100. Hrad Vršatec
+100. Hrad Vršatec — HOTOVO (CI #4631 spatial/source-index synchronizace PASS; globální Nearest 8 regenerace PASS; destination photo index PASS; CI #4633 cílené sedmijazyčné SSR/SEO/map/photo testy a shared destination contract 293/293 PASS; produkční build v Cloudflare deploy jobu PASS; Cloudflare Pages deploy PASS; page commit 4e3af0a6; registry v440; generated geography commit 8b9380ea; live URL not independently verified)
 101. Hrad Lednica
 102. Hrad Uhrovec
 103. Hrad Tematín
