@@ -1,5 +1,5 @@
 {
-  "registry_version": 392,
+  "registry_version": 393,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -14537,6 +14537,55 @@
         "Eurovea-Uferpromenade"
       ],
       "editorial_notes": "Samostatná landmark podstránka Bratislavy v lokálním památkovém clusteru. Veřejná promenáda na břehu Dunaje je součástí moderní čtvrti Eurovea City, která navazuje na historické centrum a proměňuje někdejší industriální nábřeží v městský veřejný prostor. Eurovea City uvádí přibližně 25 000 m² nábřežní promenády; v panoramatu se uplatňuje Eurovea Tower, první slovenský mrakodrap. Reprezentativní bod 48.139694,17.122361. Hero fotografie: Dguendel, Wikimedia Commons, CC BY 3.0.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "sk-bratislava-grassalkovich-palace",
+      "name": "Grasalkovičův palác",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/bratislava/grassalkovich-palace",
+      "source_file": "functions/[lang]/places/slovakia/bratislava/grassalkovich-palace.js",
+      "coordinates": {
+        "lat": 48.1491,
+        "lon": 17.1077
+      },
+      "parent_id": "sk-bratislava",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Grasalkovičův palác",
+        "de": "Grassalkovich-Palais",
+        "en": "Grassalkovich Palace",
+        "es": "Palacio Grassalkovich",
+        "fr": "Palais Grassalkovich",
+        "it": "Palazzo Grassalkovich",
+        "nl": "Grassalkovich-paleis"
+      },
+      "aliases": [
+        "Prezidentský palác",
+        "Grassalkovich Palace",
+        "Presidential Palace Bratislava",
+        "Grassalkovich-Palais",
+        "Palais Grassalkovich",
+        "Palazzo Grassalkovich"
+      ],
+      "editorial_notes": "Samostatná landmark podstránka Bratislavy v lokálním památkovém clusteru. Pozdně barokní palác vznikl v 18. století pro uherského šlechtice Antala Grassalkoviche; konaly se zde aristokratické slavnosti a koncerty, vystupoval zde Joseph Haydn. Od roku 1996 je po obnově oficiálním sídlem prezidenta Slovenské republiky. Interiéry nejsou běžně přístupné; návštěvníkům je přístupná francouzsky komponovaná zahrada, znovuotevřená po rekonstrukci na jaře 2024. Souřadnice 48.1491,17.1077. Hero fotografie: Kiwiev, Wikimedia Commons, CC0 1.0.",
       "created_from": "landmark_landing_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
