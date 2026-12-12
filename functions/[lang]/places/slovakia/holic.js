@@ -51,7 +51,7 @@ const LANGS={
     "fact": "Holíč’s 19th-century stone windmill is the only surviving windmill of its kind in Slovakia.",
     "imageAlt": "West façade of Holíč Castle with the bridge across its moat",
     "back": "Back to the Slovakia guide",
-    "story": "Holíč lies in the Záhorie region close to the Moravian border, a position that shaped its story for centuries. A written record from 1205 names the settlement Wywar; its water castle guarded the Bohemian Route. In 1736, Francis Stephen of Lorraine acquired the estate. Between 1749 and 1754 he transformed the castle into a Baroque-Classical summer residence for the Habsburg family, also visited by Maria Theresa and Joseph II. Holíč’s past reaches much further back: its menhirs come from a prehistoric circular sanctuary, or rondel, dating back roughly six millennia. Above the town also stands a stone windmill from the nineteenth century, the only surviving example of its kind in Slovakia."
+    "story": "Holíč lies in the Záhorie region close to the Moravian border, a position that shaped its story for centuries. A written record from 1205 names the settlement Wywar; its water castle guarded the Bohemian Route. In 1736, Francis Stephen of Lorraine acquired the estate. Between 1749 and 1754 he transformed the castle into a Baroque-Classical summer residence for the Habsburg family, also visited by Maria Theresa and Joseph II. Holíč’s past reaches much further back: its menhirs come from a prehistoric circular sanctuary, or rondel, dating back roughly six millennia. Above the town also stands a stone windmill from the nineteenth century, the only surviving example of its kind in Slovakia. Its layers span many eras."
   },
   "es": {
     "locale": "es_SK",
@@ -67,7 +67,7 @@ const LANGS={
     "fact": "El molino de piedra de Holíč, del siglo XIX, es el único molino de viento conservado en Eslovaquia.",
     "imageAlt": "Fachada occidental del castillo de Holíč con el puente sobre el foso",
     "back": "Volver a la guía de Eslovaquia",
-    "story": "Holíč se encuentra en la región de Záhorie, cerca de la frontera con Moravia, y su posición marcó su historia durante siglos. Un documento de 1205 menciona el asentamiento con el nombre de Wywar; su castillo de agua protegía la Ruta de Bohemia. En 1736, Francisco Esteban de Lorena adquirió el señorío. Entre 1749 y 1754 transformó el castillo en una residencia de verano barroco-clasicista de los Habsburgo, que también visitaron María Teresa y José II. El pasado de Holíč es mucho más antiguo: sus menhires proceden de un rondel prehistórico de hace unos seis mil años. Sobre la ciudad se conserva además un molino de piedra del siglo XIX, el único de su tipo que permanece en Eslovaquia."
+    "story": "Holíč se encuentra en la región de Záhorie, cerca de la frontera con Moravia, y su posición marcó su historia durante siglos. Un documento de 1205 menciona el asentamiento con el nombre de Wywar; su castillo de agua protegía la Ruta de Bohemia. En 1736, Francisco Esteban de Lorena adquirió el señorío. Entre 1749 y 1754 transformó el castillo en una residencia de verano barroco-clasicista de los Habsburgo, que también visitaron María Teresa y José II. El pasado de Holíč es mucho más antiguo: sus menhires proceden de un rondel prehistórico de hace unos seis mil años. Sobre la ciudad se conserva además un molino de piedra del siglo XIX, el único de su tipo que permanece en Eslovaquia. Sus épocas conviven aquí."
   },
   "fr": {
     "locale": "fr_SK",
