@@ -422,6 +422,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-pustevny",
+      "name": "Pustevny",
+      "route": "/places/czechia/pustevny",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.4896744,
+        "lon": 18.2654061
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pustevny",
+        "de": "Pustevny",
+        "en": "Pustevny",
+        "es": "Pustevny",
+        "fr": "Pustevny",
+        "it": "Pustevny",
+        "nl": "Pustevny"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-roznov-pod-radhostem",
       "name": "Rožnov pod Radhoštěm",
       "route": "/places/czechia/roznov-pod-radhostem",
