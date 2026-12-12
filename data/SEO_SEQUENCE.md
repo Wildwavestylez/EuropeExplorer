@@ -479,4 +479,11 @@ První společně potvrzené destinace v pořadí výroby:
 461. Raggaschlucht
 462. Groppensteinschlucht
 463. Heiligenblut am Großglockner
+464. Faaker See
+465. Gerlitzen Alpe
+466. Naturpark Dobratsch a Villacher Alpenstraße – společná destinace
+467. Dreiländereck – trojmezí Rakousko–Slovinsko–Itálie
+468. Terra Mystica a Terra Montana – společná destinace
+469. Bunkermuseum Wurzenpass
+470. Rosegg – zámek, Tierpark a labyrint
 <!-- SEQUENCE_END -->
