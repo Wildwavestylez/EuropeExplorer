@@ -1,5 +1,5 @@
 {
-  "registry_version": 330,
+  "registry_version": 331,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12636,6 +12636,51 @@
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks",
       "created_from": "landmark_landing_page"
+    },
+    {
+      "id": "cz-dalesicka-prehrada",
+      "name": "Dalešická přehrada",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/dalesicka-prehrada",
+      "source_file": "functions/[lang]/places/czechia/dalesicka-prehrada.js",
+      "coordinates": {
+        "lat": 49.164569444444,
+        "lon": 16.082497222222
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dalešická přehrada",
+        "de": "Dalešice-Stausee",
+        "en": "Dalešice Reservoir",
+        "es": "Embalse de Dalešice",
+        "fr": "Réservoir de Dalešice",
+        "it": "Bacino di Dalešice",
+        "nl": "Stuwmeer van Dalešice"
+      },
+      "aliases": [
+        "Vodní nádrž Dalešice",
+        "Dalešice Reservoir",
+        "Dalešice-Stausee",
+        "Dalešická přehrada"
+      ],
+      "editorial_notes": "Samostatná přírodní a technická destinace na středním toku řeky Jihlavy v Kraji Vysočina. Hlavní nádrž soustavy Dalešice–Mohelno vznikla při stavbě vodního díla v letech 1970–1978; maximální hloubka je 85,5 m, hráz u Kramolína má korunu dlouhou 300 m. Nádrž slouží energetice, technologické vodě pro Dukovany, regulaci průtoku i rekreaci. Výletní loď, zalesněné břehy, Wilsonova skála a zříceniny Kozlova a Holoubka. Reprezentativní bod 49.164569444444, 16.082497222222 podle turistického GPS bodu pro nádrž; mapový výřez zoom 12 pokrývá vodní plochu a okolní břehy. Zdroje: https://www.pmo.cz/cz/o-podniku/vodni-dila/dalesice/ ; https://www.cez.cz/cs/o-cez/vyrobni-zdroje/obnovitelne-zdroje/voda/vodni-elektrarny/ceska-republika/dalesice-58156 ; https://www.visittrebic.eu/prirodni-zajimavosti/dalesicka-prehrada/ . Hero foto: Julian Nyča, Dalešice Reservoir.jpg, Wikimedia Commons, CC BY-SA 3.0.",
+      "created_from": "new_natural_destination_landing_page",
+      "discovery_scope": "global"
     }
   ],
   "version": 297

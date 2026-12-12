@@ -216,6 +216,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/horice.js', slug: '/places/czechia/horice', name: 'Hořice', lat: '50.368653', lon: '15.632606' },
   { file: 'czechia/litomysl.js', slug: '/places/czechia/litomysl', name: 'Litomyšl', lat: '49.87361', lon: '16.31444' },
   { file: 'czechia/krkonose.js', slug: '/places/czechia/krkonose', name: 'Krkonoše', lat: '50.7', lon: '15.65', mapLat: '50.7', mapLon: '15.65', entityType: 'Landform' },
+  { file: 'czechia/dalesicka-prehrada.js', slug: '/places/czechia/dalesicka-prehrada', name: 'Dalešická přehrada', lat: '49.164569444444', lon: '16.082497222222', mapLat: '49.164569444444', mapLon: '16.082497222222', entityType: 'BodyOfWater' },
   { file: 'czechia/snezka.js', slug: '/places/czechia/snezka', name: 'Sněžka', lat: '50.7359658', lon: '15.7396608', mapLat: '50.7359658', mapLon: '15.7396608', entityType: 'Landform' },
 ])
 
