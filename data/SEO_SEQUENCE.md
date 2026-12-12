@@ -428,4 +428,11 @@ První společně potvrzené destinace v pořadí výroby:
 410. Zeltweg
 411. Seckau
 412. Red Bull Ring
+413. Bad Radkersburg
+414. Fehring
+415. Mureck
+416. Bad Gleichenberg
+417. Straden
+418. Burg Riegersburg
+419. Zotter Schokoladenmanufaktur
 <!-- SEQUENCE_END -->
