@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-bystrice-pod-hostynem",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-holesov",
+        "name": "Holleschau",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Mährisch Weißkirchen",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Prerau",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlin",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Wallachisch Meseritsch",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kremsier",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Wisowitz",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-zlin",
+        "name": "Zlín",
+        "route": "/places/czechia/zlin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-kromeriz",
+        "name": "Kroměříž",
+        "route": "/places/czechia/kromeriz",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      }
+    ]
+  }
+}

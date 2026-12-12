@@ -29,6 +29,7 @@ const loaders = {
   "cz-bruntal": () => import("../../data/geography/relations/cz-bruntal.json", { assert: { type: "json" } }),
   "cz-bucovice": () => import("../../data/geography/relations/cz-bucovice.json", { assert: { type: "json" } }),
   "cz-bystrice-nad-pernstejnem": () => import("../../data/geography/relations/cz-bystrice-nad-pernstejnem.json", { assert: { type: "json" } }),
+  "cz-bystrice-pod-hostynem": () => import("../../data/geography/relations/cz-bystrice-pod-hostynem.json", { assert: { type: "json" } }),
   "cz-caslav": () => import("../../data/geography/relations/cz-caslav.json", { assert: { type: "json" } }),
   "cz-cernosice": () => import("../../data/geography/relations/cz-cernosice.json", { assert: { type: "json" } }),
   "cz-ceska-lipa": () => import("../../data/geography/relations/cz-ceska-lipa.json", { assert: { type: "json" } }),
