@@ -356,4 +356,5 @@ První společně potvrzené destinace v pořadí výroby:
 339. Lunz am See
 340. Herzogenburg
 341. Traismauer
+342. Klosterneuburg
 <!-- SEQUENCE_END -->
