@@ -97,7 +97,7 @@ První společně potvrzené destinace v pořadí výroby:
 80. Stupava — HOTOVO (CI #4509 seven-language page contract/tests 46/46 PASS; full nearest-eight regeneration and generated photo index PASS; production build PASS; Cloudflare Pages deploy PASS; page commit 31f9509a; registry/shards commit c4fa46d; live URL not independently verified)
 81. Hrad Červený Kameň — HOTOVO (CI #4514 focused tests 37/37 PASS; full nearest-eight regeneration and spatial/source-index verification PASS; production build PASS; Cloudflare Pages deploy PASS; page commit ee1df49c; registry/shards commit f64906c; live URL not independently verified)
 82. Dunajská Streda — HOTOVO (CI #4526 geography sync, global nearest-eight regeneration, relation tests and production build PASS; CI #4528 shared seven-language contract 271/271 PASS; Cloudflare Pages deploy #4526 and #4528 PASS; page source 5cfdc57f; registry 8d6e955; generated shards 480297f; live URL not independently verified)
-83. Galanta
+83. Galanta — HOTOVO (CI #4536 spatial/source-index verification, global nearest-eight regeneration, discovery tests, photo index and production build PASS; CI #4537 seven-language page contract and story/photo/Nearest 8 tests 7/7 PASS; Cloudflare Pages deploy #4536 and #4537 PASS; page source c18e59c0; registry e3d8ed0; generated shards 1d442b0; live URL not independently verified)
 84. Hlohovec
 85. Holíč
 86. Smolenice – zámek Smolenice a jeskyně Driny jako jeden celek
