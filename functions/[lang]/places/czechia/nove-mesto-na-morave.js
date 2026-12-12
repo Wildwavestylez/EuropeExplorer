@@ -5,11 +5,11 @@ const SLUG = '/places/czechia/nove-mesto-na-morave'
 const CENTER = { lat: '49.5610313', lon: '16.0739880', zoom: '17' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/NOV%C3%89_M%C4%9ASTO_na_Morav%C4%9B_-_panorama_Vratislavovo_n%C3%A1m%C4%9Bst%C3%AD_s_kostelem_sv_Kunhuty.jpg/1280px-NOV%C3%89_M%C4%9ASTO_na_Morav%C4%9B_-_panorama_Vratislavovo_n%C3%A1m%C4%9Bst%C3%AD_s_kostelem_sv_Kunhuty.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:NOV%C3%89_M%C4%9ASTO_na_Morav%C4%9B_-_panorama_Vratislavovo_n%C3%A1m%C4%9Bst%C3%AD_s_kostelem_sv_Kunhuty.jpg',
-  author: 'Votoja',
-  license: 'CC BY-SA 3.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/'
+  src: 'https://commons.wikimedia.org/wiki/Special:FilePath/NoveMesto_kaple.jpg?width=1280',
+  filePage: 'https://commons.wikimedia.org/wiki/File:NoveMesto_kaple.jpg',
+  author: 'Muselsom',
+  license: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
 const REGION = { cs: 'Vysočina', de: 'Vysočina', en: 'Vysočina', es: 'Vysočina', fr: 'Vysočina', it: 'Vysočina', nl: 'Vysočina' }
 const COUNTRY = {
