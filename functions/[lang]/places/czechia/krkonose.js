@@ -4,7 +4,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/krkonose'
 const DESTINATION_ID = 'cz-krkonose'
-const CENTER = { lat: '50.70000', lon: '15.65000', zoom: '10' }
+const CENTER = { lat: '50.7', lon: '15.65', zoom: '10' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
   src: 'https://commons.wikimedia.org/wiki/Special:FilePath/Krkono%C5%A1e.jpg?width=1280',
