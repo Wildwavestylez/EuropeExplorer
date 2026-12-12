@@ -343,4 +343,8 @@ První společně potvrzené destinace v pořadí výroby:
 326. Maria Taferl
 327. Laa an der Thaya
 328. Poysdorf
+329. Perchtoldsdorf
+330. Schlosspark Laxenburg
+331. Burg Liechtenstein
+332. Seegrotte Hinterbrühl
 <!-- SEQUENCE_END -->
