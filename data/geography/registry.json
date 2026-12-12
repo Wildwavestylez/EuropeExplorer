@@ -1,5 +1,5 @@
 {
-  "registry_version": 389,
+  "registry_version": 390,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -14388,6 +14388,58 @@
       "editorial_notes": "Samostatná landmark destinace s parent_id null a discovery_scope global; bez mateřské stránky malé obce Mikulčice. V 8.–9. století významné opevněné mocenské a duchovní centrum Velké Moravy v nivě řeky Moravy. Aglomerace měla přibližně 50 ha, opevněné jádro s akropolí a předhradím asi 10 ha. Archeologicky doloženo 12 kostelů a více než 2 500 hrobů; odkryty pozůstatky knížecího paláce, trojlodní baziliky a dalších sakrálních staveb. Systematický výzkum začal roku 1954 a pokračuje. Souřadnice navigačního bodu vstupu do muzea 48.8044167,17.0856944 podle Archeologického atlasu Čech. Fotografie Mikulčice-Valy, III. kostel (1).jpg, autor Palickap, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.archeologickyatlas.cz/cs/lokace/mikulcice_ho_hradiste ; https://www.masaryk.info/slovanske-hradiste-mikulcice/?cont=130 ; https://isad.npu.cz/valy-31816 ; https://commons.wikimedia.org/wiki/File:Mikul%C4%8Dice-Valy%2C_III._kostel_%281%29.jpg Navigační souřadnice označují vstup do muzea (podle Archeologického atlasu), nikoli geometrický střed celého rozsáhlého areálu.",
       "created_from": "new_destination_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-bratislava-stara-radnica",
+      "name": "Stará radnica",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/bratislava/stara-radnica",
+      "source_file": "functions/[lang]/places/slovakia/bratislava/stara-radnica.js",
+      "coordinates": {
+        "lat": 48.143745,
+        "lon": 17.108836
+      },
+      "parent_id": "sk-bratislava",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stará radnice",
+        "de": "Altes Rathaus",
+        "en": "Old Town Hall",
+        "es": "Antiguo Ayuntamiento",
+        "fr": "Ancien hôtel de ville",
+        "it": "Antico Municipio",
+        "nl": "Oude Stadhuis"
+      },
+      "aliases": [
+        "Stará radnica",
+        "Old Town Hall",
+        "Altes Rathaus",
+        "Antiguo Ayuntamiento",
+        "Ancien hôtel de ville",
+        "Antico Municipio",
+        "Oude Stadhuis",
+        "Bratislava City Hall",
+        "Rathaus Bratislava"
+      ],
+      "editorial_notes": "Středověký komplex několika měšťanských domů na Hlavním náměstí, jehož nejstarší jádro tvoří dům richtáře Jakuba ze 13. století. Město koupilo první část areálu roku 1387; v průběhu staletí přibyly další domy, renesanční arkády a barokní úpravy. V roce 1867 byl do komplexu začleněn Apponyiho palác. Historická radnice hostí Múzeum mesta Bratislavy s expozicí dějin města a věží s výhledem na Staré Město. Reprezentativní bod 48.143745, 17.108836, adresa Hlavné námestie 501/1. Hero fotografie: Robert von Oliva (naruciakk), Wikimedia Commons, CC0 1.0.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 377
