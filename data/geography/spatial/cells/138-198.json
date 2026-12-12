@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "sk-banovce-nad-bebravou",
+      "name": "Bánovce nad Bebravou",
+      "route": "/places/slovakia/banovce-nad-bebravou",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.7191,
+        "lon": 18.2582
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bánovce nad Bebravou",
+        "de": "Bánovce nad Bebravou",
+        "en": "Bánovce nad Bebravou",
+        "es": "Bánovce nad Bebravou",
+        "fr": "Bánovce nad Bebravou",
+        "it": "Bánovce nad Bebravou",
+        "nl": "Bánovce nad Bebravou"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-bojnice",
       "name": "Bojnice",
       "route": "/places/slovakia/bojnice",
@@ -68,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "published"
+    },
+    {
+      "id": "sk-partizanske",
+      "name": "Partizánske",
+      "route": "/places/slovakia/partizanske",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.622758,
+        "lon": 18.37944
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Partizánske",
+        "de": "Partizánske",
+        "en": "Partizánske",
+        "es": "Partizánske",
+        "fr": "Partizánske",
+        "it": "Partizánske",
+        "nl": "Partizánske"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     },
     {
       "id": "sk-prievidza",
