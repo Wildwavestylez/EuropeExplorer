@@ -225,6 +225,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-jablunkov",
+      "name": "Jablunkov",
+      "route": "/places/czechia/jablunkov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.576883,
+        "lon": 18.764517
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jablunkov",
+        "de": "Jablunkau",
+        "en": "Jablunkov",
+        "es": "Jablunkov",
+        "fr": "Jablunkov",
+        "it": "Jablunkov",
+        "nl": "Jablunkov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-karvina",
       "name": "Karviná",
       "route": "/places/czechia/karvina",
