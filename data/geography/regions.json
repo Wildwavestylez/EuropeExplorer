@@ -1,5 +1,5 @@
 {
-  "registry_version": 342,
+  "registry_version": 343,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -663,26 +663,27 @@
       "route": "/places/czechia/central-moravia",
       "source_file": "functions/[lang]/places/czechia/central-moravia.js",
       "destination_ids": [
-        "cz-olomouc",
-        "cz-litovel",
-        "cz-unicov",
-        "cz-prostejov",
-        "cz-prerov",
+        "cz-holesov",
         "cz-hranice",
-        "cz-sumperk",
-        "cz-zabreh",
         "cz-jesenik",
         "cz-kromeriz",
-        "cz-holesov",
-        "cz-zlin",
-        "cz-vizovice",
+        "cz-lipnik-nad-becvou",
+        "cz-litovel",
         "cz-luhacovice",
+        "cz-mohelnice",
+        "cz-olomouc",
+        "cz-prerov",
+        "cz-prostejov",
+        "cz-roznov-pod-radhostem",
+        "cz-sumperk",
         "cz-uherske-hradiste",
         "cz-uhersky-brod",
+        "cz-unicov",
         "cz-valasske-mezirici",
+        "cz-vizovice",
         "cz-vsetin",
-        "cz-roznov-pod-radhostem",
-        "cz-lipnik-nad-becvou"
+        "cz-zabreh",
+        "cz-zlin"
       ],
       "child_region_ids": [],
       "supported_languages": [
@@ -707,7 +708,7 @@
         "Central Moravia",
         "Mittelmähren"
       ],
-      "editorial_notes": "Redakčně vymezený turisticko-geografický celek zahrnující Olomoucký a Zlínský kraj. Nejde o historickou zemi ani samostatnou správní jednotku. Rozcestník propojuje Hanou, Olomouc, Litovel a Uničov, Prostějov, Přerov a Hranice v Moravské bráně, severní podhůří Jeseníků, Hostýnské vrchy, Valašsko, Slovácko a Bílé Karpaty. Aktuálně odkazuje na všech 20 dokončených městských průvodců z obou krajů; další města lze přidávat podle dokončení jejich samostatných stránek."
+      "editorial_notes": "Redakčně vymezený turisticko-geografický celek zahrnující Olomoucký a Zlínský kraj. Nejde o historickou zemi ani samostatnou správní jednotku. Rozcestník propojuje Hanou, Olomouc, Litovel a Uničov, Prostějov, Přerov a Hranice v Moravské bráně, severní podhůří Jeseníků, Hostýnské vrchy, Valašsko, Slovácko a Bílé Karpaty. Aktuálně odkazuje na všech 21 dokončených městských průvodců z obou krajů; další města lze přidávat podle dokončení jejich samostatných stránek."
     },
     {
       "id": "cz-south-moravia",
