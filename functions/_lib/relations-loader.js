@@ -299,6 +299,7 @@ const loaders = {
   "sk-hrad-beckov": () => import("../../data/geography/relations/sk-hrad-beckov.json", { assert: { type: "json" } }),
   "sk-hrad-cachtice": () => import("../../data/geography/relations/sk-hrad-cachtice.json", { assert: { type: "json" } }),
   "sk-hrad-dobra-voda": () => import("../../data/geography/relations/sk-hrad-dobra-voda.json", { assert: { type: "json" } }),
+  "sk-hrad-vrsatec": () => import("../../data/geography/relations/sk-hrad-vrsatec.json", { assert: { type: "json" } }),
   "sk-ilava": () => import("../../data/geography/relations/sk-ilava.json", { assert: { type: "json" } }),
   "sk-kosice": () => import("../../data/geography/relations/sk-kosice.json", { assert: { type: "json" } }),
   "sk-malacky": () => import("../../data/geography/relations/sk-malacky.json", { assert: { type: "json" } }),

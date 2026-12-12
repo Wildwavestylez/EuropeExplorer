@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-hrad-vrsatec",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-ilava",
+        "name": "Illau",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Walachisch Klobouk",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trentschin",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Waagbistritz",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Wisowitz",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-puchov",
+        "name": "Púchov",
+        "route": "/places/slovakia/puchov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-vizovice",
+        "name": "Vizovice",
+        "route": "/places/czechia/vizovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      }
+    ]
+  }
+}
