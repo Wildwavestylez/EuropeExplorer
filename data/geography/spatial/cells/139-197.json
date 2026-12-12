@@ -312,6 +312,31 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-odry",
+      "name": "Odry",
+      "route": "/places/czechia/odry",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.6625,
+        "lon": 17.83083
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Odrau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-olomouc",
       "name": "Olomouc",
       "route": "/places/czechia/olomouc",

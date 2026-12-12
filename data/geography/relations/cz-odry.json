@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-odry",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-hranice",
+        "name": "Mährisch Weißkirchen",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Neu Titschein",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Wallachisch Meseritsch",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Nesselsdorf",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-opava",
+        "name": "Troppau",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ]
+  }
+}

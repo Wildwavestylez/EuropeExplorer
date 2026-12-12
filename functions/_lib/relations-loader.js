@@ -154,6 +154,7 @@ const loaders = {
   "cz-novy-jicin": () => import("../../data/geography/relations/cz-novy-jicin.json", { assert: { type: "json" } }),
   "cz-nymburk": () => import("../../data/geography/relations/cz-nymburk.json", { assert: { type: "json" } }),
   "cz-nyrany": () => import("../../data/geography/relations/cz-nyrany.json", { assert: { type: "json" } }),
+  "cz-odry": () => import("../../data/geography/relations/cz-odry.json", { assert: { type: "json" } }),
   "cz-olomouc": () => import("../../data/geography/relations/cz-olomouc.json", { assert: { type: "json" } }),
   "cz-opava": () => import("../../data/geography/relations/cz-opava.json", { assert: { type: "json" } }),
   "cz-ostrava": () => import("../../data/geography/relations/cz-ostrava.json", { assert: { type: "json" } }),
