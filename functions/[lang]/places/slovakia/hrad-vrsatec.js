@@ -149,7 +149,7 @@ export async function onRequestGet({ params }) {
   const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\n')
   const languageLinks = SUPPORTED.map(code => '<a href="/' + code + SLUG + '" hreflang="' + code + '" lang="' + code + '"' + (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>').join('')
   const jsonLd = [
-    { '@context': 'https://schema.org', '@type': 'TouristAttraction', name: 'Hrad Vršatec', alternateName: ['Vršatský hrad', 'Vršatecký hrad', 'Vršatec Castle', 'Burg Vršatec', 'Castillo de Vršatec', 'Château de Vršatec', 'Castello di Vršatec', 'Kasteel Vršatec'], containedInPlace: { '@type': 'AdministrativeArea', name: 'Trenčín Region, Slovakia' }, geo: { '@type': 'GeoCoordinates', latitude: 48.7904, longitude: 17.8985 }, description: t.description, url: canonical, image: PHOTO.src },
+    { '@context': 'https://schema.org', '@type': 'TouristAttraction', name: 'Hrad Vršatec', alternateName: ['Vršatský hrad', 'Vršatecký hrad', 'Vršatec Castle', 'Burg Vršatec', 'Castillo de Vršatec', 'Château de Vršatec', 'Castello di Vršatec', 'Kasteel Vršatec'], containedInPlace: { '@type': 'AdministrativeArea', name: 'Trenčín Region, Slovakia' }, geo: { '@type': 'GeoCoordinates', latitude: 49.064444, longitude: 18.153333 }, description: t.description, url: canonical, image: PHOTO.src },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: COUNTRY[lang], item: SITE + '/' + lang + '/places/slovakia' }, { '@type': 'ListItem', position: 2, name: t.name, item: canonical }] }
   ]
   const discovery = await destinationDiscoveryHtml(lang, ID)
