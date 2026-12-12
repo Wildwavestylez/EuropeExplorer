@@ -343,6 +343,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-lysa-hora",
+      "name": "Lysá hora",
+      "route": "/places/czechia/lysa-hora",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.5459758,
+        "lon": 18.4472775
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lysá hora",
+        "de": "Lysá hora",
+        "en": "Lysá hora",
+        "es": "Lysá hora",
+        "fr": "Lysá hora",
+        "it": "Lysá hora",
+        "nl": "Lysá hora"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-novy-jicin",
       "name": "Nový Jičín",
       "route": "/places/czechia/novy-jicin",
