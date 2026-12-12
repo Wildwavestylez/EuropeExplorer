@@ -57,7 +57,7 @@ První společně potvrzené destinace v pořadí výroby:
 40. Bystřice pod Hostýnem — HOTOVO (CI #48942873692/#48942949350 PASS; Cloudflare deploy PASS; live URL not independently verified)
 41. Otrokovice — HOTOVO (CI #48943884816 nearest-eight/build/deploy PASS; #48943981456 region test PASS; #48944068257 city test/build/deploy PASS; live URL not independently verified)
 42. Valašské Klobouky — HOTOVO (CI #4235 PASS; Cloudflare deploy PASS; live URL not independently verified)
-43. Bílovec
+43. Bílovec — HOTOVO (CI #4238 PASS; Cloudflare deploy PASS; live URL not independently verified)
 44. Frenštát pod Radhoštěm
 45. Hlučín
 46. Jablunkov
