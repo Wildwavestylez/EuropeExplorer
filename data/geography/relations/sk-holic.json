@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-holic",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-slovanske-hradiste-mikulcice",
+        "name": "Slovanské hradiště Mikulčice",
+        "route": "/places/czechia/slovanske-hradiste-mikulcice",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-zamek-milotice",
+        "name": "Zámek Milotice",
+        "route": "/places/czechia/zamek-milotice",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-batuv-kanal",
+        "name": "Baťův kanál",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-hodonin",
+        "name": "Göding",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-slovanske-hradiste-mikulcice",
+        "name": "Slawischer Burgwall Mikulčice",
+        "route": "/places/czechia/slovanske-hradiste-mikulcice",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-zamek-milotice",
+        "name": "Schloss Milotice",
+        "route": "/places/czechia/zamek-milotice",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Lundenburg",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-batuv-kanal",
+        "name": "Baťa-Kanal",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Wessely an der March",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-slovanske-hradiste-mikulcice",
+        "name": "Mikulčice Slavic Hillfort",
+        "route": "/places/czechia/slovanske-hradiste-mikulcice",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-zamek-milotice",
+        "name": "Milotice Chateau",
+        "route": "/places/czechia/zamek-milotice",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-batuv-kanal",
+        "name": "Baťa Canal",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-slovanske-hradiste-mikulcice",
+        "name": "Yacimiento eslavo de Mikulčice",
+        "route": "/places/czechia/slovanske-hradiste-mikulcice",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-zamek-milotice",
+        "name": "Palacio de Milotice",
+        "route": "/places/czechia/zamek-milotice",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-batuv-kanal",
+        "name": "Canal Baťa",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-slovanske-hradiste-mikulcice",
+        "name": "Site fortifié slave de Mikulčice",
+        "route": "/places/czechia/slovanske-hradiste-mikulcice",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-zamek-milotice",
+        "name": "Château de Milotice",
+        "route": "/places/czechia/zamek-milotice",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-batuv-kanal",
+        "name": "Canal Baťa",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-slovanske-hradiste-mikulcice",
+        "name": "Insediamento fortificato slavo di Mikulčice",
+        "route": "/places/czechia/slovanske-hradiste-mikulcice",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-zamek-milotice",
+        "name": "Castello di Milotice",
+        "route": "/places/czechia/zamek-milotice",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-batuv-kanal",
+        "name": "Canale Baťa",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 5
+      },
+      {
+        "id": "cz-slovanske-hradiste-mikulcice",
+        "name": "Slavische burcht Mikulčice",
+        "route": "/places/czechia/slovanske-hradiste-mikulcice",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "cz-zamek-milotice",
+        "name": "Kasteel Milotice",
+        "route": "/places/czechia/zamek-milotice",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-breclav",
+        "name": "Břeclav",
+        "route": "/places/czechia/breclav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-batuv-kanal",
+        "name": "Baťa-kanaal",
+        "route": "/places/czechia/batuv-kanal",
+        "country_code": "CZ",
+        "type": "destination_cluster",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-veseli-nad-moravou",
+        "name": "Veselí nad Moravou",
+        "route": "/places/czechia/veseli-nad-moravou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      }
+    ]
+  }
+}
