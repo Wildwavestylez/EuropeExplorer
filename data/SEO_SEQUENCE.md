@@ -89,7 +89,7 @@ První společně potvrzené destinace v pořadí výroby:
 72. Nábrežie Eurovea – podstránka Bratislavy — HOTOVO (CI #4436 PASS; Cloudflare deploy PASS; commit 3092c5a5)
 73. Grasalkovičův palác – podstránka Bratislavy — HOTOVO (CI #4441 PASS; Cloudflare deploy PASS; commit 0618ee0d)
 74. Modrý kostolík – podstránka Bratislavy — HOTOVO (CI #4443 PASS; Cloudflare deploy PASS; commit 80e4908)
-75. Slavín – podstránka Bratislavy
+75. Slavín – podstránka Bratislavy — HOTOVO (CI #4448 PASS; Cloudflare deploy PASS; commit 95271b53)
 76. Hrad Devín – podstránka Bratislavy
 77. UFO – vyhlídková věž a restaurace, podstránka Bratislavy
 78. Modra
