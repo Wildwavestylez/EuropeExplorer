@@ -121,7 +121,7 @@ První společně potvrzené destinace v pořadí výroby:
 104. Manínska tiesňava — HOTOVO (CI #4663: spatial/source-index synchronizace PASS; globální Nearest 8 regenerace PASS; destination photo index PASS; cílené testy PASS; produkční build PASS; Cloudflare Pages deploy PASS)
 105. Mohyla Milana Rastislava Štefánika — HOTOVO (CI #4669 PASS; produkční build PASS; Cloudflare Pages production deploy PASS; commit 8d7bf9da)
 106. Čadca — HOTOVO (CI #4676 PASS: prostorové a source-index shardy synchronizovány; globální Nearest 8 regenerace PASS; destination photo index PASS; cílené testy PASS; produkční build PASS; Cloudflare Pages production deploy PASS; page commit f092a76f; generated geography commit e94d8feb; veřejná URL nebyla nezávisle HTTP ověřena)
-107. Dolný Kubín
+107. Dolný Kubín — HOTOVO (CI #4678 PASS: prostorové a source-index shardy synchronizovány; globální Nearest 8 regenerace PASS; destination photo index PASS; cílené testy PASS; produkční build PASS; Cloudflare Pages production deploy PASS; page commit a3ae3f76; generated geography commit 7b6aeef2; veřejná URL nebyla nezávisle HTTP ověřena)
 108. Kysucké Nové Mesto
 109. Liptovský Mikuláš
 110. Martin
