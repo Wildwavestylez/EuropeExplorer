@@ -1,5 +1,5 @@
 {
-  "registry_version": 368,
+  "registry_version": 369,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -999,7 +999,8 @@
         "sk-myjava",
         "sk-ilava",
         "sk-povazska-bystrica",
-        "sk-banovce-nad-bebravou"
+        "sk-banovce-nad-bebravou",
+        "sk-partizanske"
       ],
       "child_region_ids": [],
       "supported_languages": [
@@ -1035,7 +1036,7 @@
           49.6
         ]
       },
-      "editorial_notes": "Administrativní kraj na severozápadě Slovenska s devíti okresy: Bánovce nad Bebravou, Ilava, Myjava, Nové Mesto nad Váhom, Partizánske, Považská Bystrica, Prievidza, Púchov a Trenčín. Přirozenou osou je údolí Váhu; kraj zahrnuje Bílé Karpaty, Javorníky, Strážovské vrchy i hornonitranskou oblast. Výraznými cíli jsou Trenčín, hrady Beckov a Čachtice, Bojnický zámek, historická Prievidza a lázeňská místa. Sedmijazyčný regionální rozcestník propojuje všech osm dokončených městských průvodců: Trenčín, Nové Mesto nad Váhom, Prievidzu, Bojnice, Myjavu, Ilavu a Považskou Bystrici a Bánovce nad Bebravou. Další města a cíle kraje, například Partizánske a Púchov, zůstávají mimo seznam odkazů, dokud pro ně nevzniknou samostatné průvodce.",
+      "editorial_notes": "Administrativní kraj na severozápadě Slovenska s devíti okresy: Bánovce nad Bebravou, Ilava, Myjava, Nové Mesto nad Váhom, Partizánske, Považská Bystrica, Prievidza, Púchov a Trenčín. Přirozenou osou je údolí Váhu; kraj zahrnuje Bílé Karpaty, Javorníky, Strážovské vrchy i hornonitranskou oblast. Výraznými cíli jsou Trenčín, hrady Beckov a Čachtice, Bojnický zámek, historická Prievidza a lázeňská místa. Sedmijazyčný regionální rozcestník propojuje všech devět dokončených městských průvodců: Trenčín, Nové Mesto nad Váhom, Prievidzu, Bojnice, Myjavu, Ilavu a Považskou Bystrici a Bánovce nad Bebravou a Partizánske. Další města a cíle kraje, například Púchov, zůstávají mimo seznam odkazů, dokud pro ně nevzniknou samostatné průvodce.",
       "created_from": "slovakia_regional_hub",
       "route": "/places/slovakia/trencin-region",
       "source_file": "functions/[lang]/places/slovakia/trencin-region.js",

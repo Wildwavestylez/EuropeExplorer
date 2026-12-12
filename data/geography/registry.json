@@ -1,5 +1,5 @@
 {
-  "registry_version": 429,
+  "registry_version": 430,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15522,6 +15522,52 @@
         "Bánovce nad Bebravou, Slovakia"
       ],
       "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez nové mateřské stránky. Město leží v údolí Bebravy na úpatí Strážovských vrchů, reprezentativní bod je historické centrum na Námestí Ľudovíta Štúra (48.7191, 18.2582); mapový výřez zoom 16. První písemná zmínka o Villa Ben pochází z roku 1232. Město se rozvíjelo obchodem a řemesly; významné památky: kostel Nejsvětější Trojice z počátku 19. století, barokní mariánský sloup, pomník Ľudovíta Štúra, gotický kostel sv. Mikuláše z 15. století a synagoga z 19. století. Janko Jesenský zde působil jako advokát v letech 1905–1914. Hero fotografie: Bánovce nad Bebravou, kostol.jpg, autor Palickap, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.banovce.sk/zakladne-informacie.html ; https://www.banovce.sk/kulturne-pamiatky.html ; https://www.masbebrava.sk/clenovia-mas/banovce-nad-bebravou/ ; https://commons.wikimedia.org/wiki/File:B%C3%A1novce_nad_Bebravou,_kostol.jpg",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-partizanske",
+      "name": "Partizánske",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/partizanske",
+      "source_file": "functions/[lang]/places/slovakia/partizanske.js",
+      "coordinates": {
+        "lat": 48.622758,
+        "lon": 18.37944
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Partizánske",
+        "de": "Partizánske",
+        "en": "Partizánske",
+        "es": "Partizánske",
+        "fr": "Partizánske",
+        "it": "Partizánske",
+        "nl": "Partizánske"
+      },
+      "aliases": [
+        "Partizanske",
+        "Baťovany",
+        "Batovany",
+        "Šimonovany",
+        "Simony"
+      ],
+      "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez mateřské stránky. Město vzniklo od roku 1938 kolem obuvnického závodu firmy Baťa v katastru Šimonovan; původně osada Baťovany získala status města v roce 1948 a 9. února 1949 byla přejmenována na Partizánske. Reprezentativní bod je u kostela Božského Srdce Ježíšova na ose Námestie SNP (48.622758, 18.379440), mapový výřez zoom 16. Městský urbanismus vychází z funkcionalistického plánu Jiřího Voženílka a staveb Vladimíra Karfíka. Hlavní památky: kostel Božského Srdce Ježíšova (1943–1949), baťovská obytná kolonie a Červená ulica, Vodný hrad v Šimonovanoch s kořeny ve 13. století. Hero fotografie: Partizánske – kostol Božského Srdca Ježišovho 1.jpg, autor Mutichou, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.partizanske.sk/module_page/298959_234/2/o-meste-0.html ; https://www.partizanske.sk/pamatihodnosti-a-zaujimavosti.html ; https://www.partizanske.sk/pamatniky.html ; https://commons.wikimedia.org/wiki/File:Partiz%C3%A1nske_-_kostol_Bo%C5%BEsk%C3%A9ho_Srdca_Je%C5%BEi%C5%A1ovho_1.jpg",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     }
