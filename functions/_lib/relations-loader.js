@@ -291,6 +291,7 @@ const loaders = {
   "sk-bratislava": () => import("../../data/geography/relations/sk-bratislava.json", { assert: { type: "json" } }),
   "sk-bytca": () => import("../../data/geography/relations/sk-bytca.json", { assert: { type: "json" } }),
   "sk-cerveny-kamen": () => import("../../data/geography/relations/sk-cerveny-kamen.json", { assert: { type: "json" } }),
+  "sk-dubnica-nad-vahom": () => import("../../data/geography/relations/sk-dubnica-nad-vahom.json", { assert: { type: "json" } }),
   "sk-dunajska-streda": () => import("../../data/geography/relations/sk-dunajska-streda.json", { assert: { type: "json" } }),
   "sk-galanta": () => import("../../data/geography/relations/sk-galanta.json", { assert: { type: "json" } }),
   "sk-hlohovec": () => import("../../data/geography/relations/sk-hlohovec.json", { assert: { type: "json" } }),

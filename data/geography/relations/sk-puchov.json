@@ -27,6 +27,14 @@
         "distance_km": 21
       },
       {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "cz-valasske-klobouky",
         "name": "Valašské Klobouky",
         "route": "/places/czechia/valasske-klobouky",
@@ -57,14 +65,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 33
-      },
-      {
-        "id": "cz-vsetin",
-        "name": "Vsetín",
-        "route": "/places/czechia/vsetin",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 34
       }
     ],
     "de": [
@@ -88,6 +88,14 @@
         "id": "sk-bytca",
         "name": "Bytča",
         "route": "/places/slovakia/bytca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
         "country_code": "SK",
         "type": "city",
         "distance_km": 21
@@ -123,14 +131,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 33
-      },
-      {
-        "id": "cz-vsetin",
-        "name": "Wsetin",
-        "route": "/places/czechia/vsetin",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 34
       }
     ],
     "en": [
@@ -159,6 +159,14 @@
         "distance_km": 21
       },
       {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "cz-valasske-klobouky",
         "name": "Valašské Klobouky",
         "route": "/places/czechia/valasske-klobouky",
@@ -189,14 +197,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 33
-      },
-      {
-        "id": "cz-vsetin",
-        "name": "Vsetín",
-        "route": "/places/czechia/vsetin",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 34
       }
     ],
     "es": [
@@ -225,6 +225,14 @@
         "distance_km": 21
       },
       {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "cz-valasske-klobouky",
         "name": "Valašské Klobouky",
         "route": "/places/czechia/valasske-klobouky",
@@ -255,14 +263,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 33
-      },
-      {
-        "id": "cz-vsetin",
-        "name": "Vsetín",
-        "route": "/places/czechia/vsetin",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 34
       }
     ],
     "fr": [
@@ -291,6 +291,14 @@
         "distance_km": 21
       },
       {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "cz-valasske-klobouky",
         "name": "Valašské Klobouky",
         "route": "/places/czechia/valasske-klobouky",
@@ -321,14 +329,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 33
-      },
-      {
-        "id": "cz-vsetin",
-        "name": "Vsetín",
-        "route": "/places/czechia/vsetin",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 34
       }
     ],
     "it": [
@@ -357,67 +357,9 @@
         "distance_km": 21
       },
       {
-        "id": "cz-valasske-klobouky",
-        "name": "Valašské Klobouky",
-        "route": "/places/czechia/valasske-klobouky",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "sk-trencianske-teplice",
-        "name": "Trenčianske Teplice",
-        "route": "/places/slovakia/trencianske-teplice",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "sk-zilina",
-        "name": "Žilina",
-        "route": "/places/slovakia/zilina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
-        "id": "sk-trencin",
-        "name": "Trenčín",
-        "route": "/places/slovakia/trencin",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 33
-      },
-      {
-        "id": "cz-vsetin",
-        "name": "Vsetín",
-        "route": "/places/czechia/vsetin",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 34
-      }
-    ],
-    "nl": [
-      {
-        "id": "sk-povazska-bystrica",
-        "name": "Považská Bystrica",
-        "route": "/places/slovakia/povazska-bystrica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 9
-      },
-      {
-        "id": "sk-ilava",
-        "name": "Ilava",
-        "route": "/places/slovakia/ilava",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-bytca",
-        "name": "Bytča",
-        "route": "/places/slovakia/bytca",
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
         "country_code": "SK",
         "type": "city",
         "distance_km": 21
@@ -453,14 +395,72 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 33
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
       },
       {
-        "id": "cz-vsetin",
-        "name": "Vsetín",
-        "route": "/places/czechia/vsetin",
+        "id": "sk-ilava",
+        "name": "Ilava",
+        "route": "/places/slovakia/ilava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-bytca",
+        "name": "Bytča",
+        "route": "/places/slovakia/bytca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-dubnica-nad-vahom",
+        "name": "Dubnica nad Váhom",
+        "route": "/places/slovakia/dubnica-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-valasske-klobouky",
+        "name": "Valašské Klobouky",
+        "route": "/places/czechia/valasske-klobouky",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 34
+        "distance_km": 23
+      },
+      {
+        "id": "sk-trencianske-teplice",
+        "name": "Trenčianske Teplice",
+        "route": "/places/slovakia/trencianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-zilina",
+        "name": "Žilina",
+        "route": "/places/slovakia/zilina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-trencin",
+        "name": "Trenčín",
+        "route": "/places/slovakia/trencin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
       }
     ]
   }
