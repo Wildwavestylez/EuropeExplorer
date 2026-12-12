@@ -1,5 +1,5 @@
 {
-  "registry_version": 375,
+  "registry_version": 376,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -13895,7 +13895,53 @@
       "editorial_notes": "Samostatná globální památková destinace bez mateřské stránky obce Bouzov. Hrad vznikl na přelomu 13. a 14. století; Búz z Búzova je doložen roku 1317. Střežil obchodní cestu z Olomouce údolím Třebůvky k Jevíčku. Roku 1558 vyhořel; v roce 1695 jej získal Řád německých rytířů. Romantickou podobu získal přestavbou v letech 1895–1910 financovanou arcivévodou Evženem a navrženou Georgem von Hauberisserem. Má dva funkční padací mosty a padací mříž; je známý také z filmových pohádek. Od roku 1945 státní majetek, národní kulturní památka od roku 1999. Souřadnice z karty přístupnosti NPÚ: 49.705048, 16.889503. Hero fotografie: Radek Bartoš, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.hrad-bouzov.cz/cs/o-hradu/historie ; https://www.npu.cz/cs/hrady-a-zamky/tipy-na-vylet/9023-statni-hrad-bouzov ; https://www.tourism-pl-cz.eu/gallery/page/28HradBouzovCZ.pdf ; https://commons.wikimedia.org/wiki/File:Bouzov_Castle.jpg Stránka se účastní globální evropské sítě nejbližších destinací; obec Bouzov nemá samostatnou mateřskou landing page.",
       "created_from": "user_approved_standalone_global_landmark",
       "discovery_scope": "global"
+    },
+    {
+      "id": "cz-helfstyn",
+      "name": "Hrad Helfštýn",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/helfstyn",
+      "source_file": "functions/[lang]/places/czechia/helfstyn.js",
+      "coordinates": {
+        "lat": 49.517861,
+        "lon": 17.628139
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Helfštýn",
+        "de": "Burg Helfštýn",
+        "en": "Helfštýn Castle",
+        "es": "Castillo de Helfštýn",
+        "fr": "Château de Helfštýn",
+        "it": "Castello di Helfštýn",
+        "nl": "Kasteel Helfštýn"
+      },
+      "aliases": [
+        "Helfštýn",
+        "Helfštejn",
+        "Helfenstein",
+        "Helfstyn Castle",
+        "Castle Helfštýn"
+      ],
+      "editorial_notes": "Samostatná globální památková destinace bez mateřské stránky obce Týn nad Bečvou. Hrad vznikl pravděpodobně v poslední čtvrtině 13. století; zakladatelem byl slezský šlechtic Friduš z Linavy. Páni z Kravař jej rozšířili ve 14. a 15. století; s jejich érou je spojována husitská věž. Areál má čtyři nádvoří, pět bran, bašty, věže a rozsáhlé opevnění. Obnova hradního paláce byla dokončena roku 2020. Helfštýn hostí mezinárodní setkání uměleckých kovářů Hefaiston. Souřadnice: 49.517861, 17.628139. Hero fotografie: Scotch Mist, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://helfstyn.cz/en/history-of-helfstyn-castle ; https://helfstyn.cz/ ; https://commons.wikimedia.org/wiki/File:Helfstyn_01.jpg. Obec Týn nad Bečvou nemá samostatnou mateřskou landing page; Helfštýn se účastní globální evropské sítě.",
+      "created_from": "user_approved_standalone_global_landmark",
+      "discovery_scope": "global"
     }
   ],
-  "version": 375
+  "version": 376
 }
