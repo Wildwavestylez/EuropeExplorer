@@ -37,6 +37,7 @@ const loaders = {
   "sk-bratislava-grassalkovich-palace": () => import("../../data/geography/local-relations/sk-bratislava-grassalkovich-palace.json", { assert: { type: "json" } }),
   "sk-bratislava-modry-kostolik": () => import("../../data/geography/local-relations/sk-bratislava-modry-kostolik.json", { assert: { type: "json" } }),
   "sk-bratislava-primatial-palace": () => import("../../data/geography/local-relations/sk-bratislava-primatial-palace.json", { assert: { type: "json" } }),
+  "sk-bratislava-slavin": () => import("../../data/geography/local-relations/sk-bratislava-slavin.json", { assert: { type: "json" } }),
   "sk-bratislava-st-martins-cathedral": () => import("../../data/geography/local-relations/sk-bratislava-st-martins-cathedral.json", { assert: { type: "json" } }),
   "sk-bratislava-stara-radnica": () => import("../../data/geography/local-relations/sk-bratislava-stara-radnica.json", { assert: { type: "json" } }),
 };
