@@ -52,7 +52,7 @@ test('Chotěboř uses the verified castle photograph with complete attribution',
   assert.match(html, /class="hero-photo"[^>]+width="1280" height="960" alt=/)
 })
 
-test('Chotěboř has seven localized sitemap entries', () => {
+test('Chotěboř is included in all seven localized sitemap entries', () => {
   const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
   for (const locale of locales) assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + slug), locale)
 })
