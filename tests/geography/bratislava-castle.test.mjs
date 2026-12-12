@@ -33,7 +33,7 @@ test("Bratislava Castle satisfies the shared destination-page contract in all se
     assert.doesNotMatch(html, /id="destination-discovery"/, "landmark source HTML must not include the global city network");
     assert.doesNotMatch(html, /destination-discovery-card/, "landmark source HTML must not render global destination cards");
 
-    const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\\s\\S]*?<\\/h2><p>([\\s\\S]*?)<\\/p>/);
+    const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/);
     assert.ok(match, "castle story is rendered for " + locale);
     const story = match[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
     assert.ok(story.length >= 700 && story.length <= 800, locale + " story length is " + story.length);
