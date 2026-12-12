@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-frenstat-pod-radhostem",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-koprivnice",
+        "name": "Nesselsdorf",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Neu Titschein",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Friedeck-Mistek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Wallachisch Meseritsch",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Wsetin",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "cz-bilovec",
+        "name": "Bílovec",
+        "route": "/places/czechia/bilovec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vsetin",
+        "name": "Vsetín",
+        "route": "/places/czechia/vsetin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      }
+    ]
+  }
+}
