@@ -285,6 +285,7 @@ const loaders = {
   "it-rome": () => import("../../data/geography/relations/it-rome.json", { assert: { type: "json" } }),
   "it-santa-marinella": () => import("../../data/geography/relations/it-santa-marinella.json", { assert: { type: "json" } }),
   "it-tivoli": () => import("../../data/geography/relations/it-tivoli.json", { assert: { type: "json" } }),
+  "sk-banovce-nad-bebravou": () => import("../../data/geography/relations/sk-banovce-nad-bebravou.json", { assert: { type: "json" } }),
   "sk-banska-bystrica": () => import("../../data/geography/relations/sk-banska-bystrica.json", { assert: { type: "json" } }),
   "sk-bojnice": () => import("../../data/geography/relations/sk-bojnice.json", { assert: { type: "json" } }),
   "sk-bratislava": () => import("../../data/geography/relations/sk-bratislava.json", { assert: { type: "json" } }),
