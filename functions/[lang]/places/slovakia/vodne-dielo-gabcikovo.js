@@ -1,4 +1,4 @@
-const SITE="https://europe-explorer.org",SLUG="/places/slovakia/smolenice";
+const SITE="https://europe-explorer.org",SLUG="/places/slovakia/vodne-dielo-gabcikovo";
 const CENTER={lat:"47.88115",lon:"17.53964",zoom:"14"};
 const PHOTO={src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Gab%C4%8D%C3%ADkovo_-_Vodn%C3%A9_dielo.jpg/1280px-Gab%C4%8D%C3%ADkovo_-_Vodn%C3%A9_dielo.jpg",filePage:"https://commons.wikimedia.org/wiki/File:Gab%C4%8D%C3%ADkovo_-_Vodn%C3%A9_dielo.jpg",author:"Maksym Kozlenko",license:"CC BY-SA 4.0",licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"};
 const COUNTRY={cs:"Slovensko",de:"Slowakei",en:"Slovakia",es:"Eslovaquia",fr:"Slovaquie",it:"Slovacchia",nl:"Slowakije"};
@@ -41,7 +41,7 @@ const LANGS={
     "locale": "en_SK",
     "h1": "Gabčíkovo Waterworks",
     "title": "Gabčíkovo Waterworks – engineering on the Danube | Europe Explorer",
-    "description": "Explore Gabčíkovo Waterworks: an 720 MW hydroelectric plant, navigation locks and the story of a transformed Danube.",
+    "description": "Explore Gabčíkovo Waterworks: a 720 MW hydroelectric plant, navigation locks and the story of a transformed Danube.",
     "kicker": "The engineering project that reshaped the Danube",
     "lead": "On Žitný ostrov, the Danube becomes a network of canals, embankments and navigation locks. Gabčíkovo links electricity generation with shipping and flood protection.",
     "support": "Explore the power station, navigation locks and the Danube canal landscape on the Europe Explorer map.",
