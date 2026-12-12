@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generation_mode": "full_spatial_index_bootstrap",
+  "generation_mode": "incremental_refresh_requested",
   "source_registry_version": 345,
   "cell_size_degrees": 1,
   "destination_count": 277,
