@@ -6,6 +6,8 @@ import {
   getSpatialCellId
 } from "./spatial-shards.mjs";
 
+const REQUIRED_LOCALES = ["cs", "de", "en", "es", "fr", "it", "nl"];
+
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const OUTPUT_DIR = path.join(ROOT, "public/data/seo-map");
 const MANIFEST_PATH = path.join(OUTPUT_DIR, "manifest.json");
@@ -43,8 +45,16 @@ export function buildSeoMapExport(registry) {
     if (!allowedTypes.has(destination.type)) {
       throw new Error("Unknown destination type for " + destination.id + ": " + destination.type);
     }
-    if (!Array.isArray(destination.supported_languages) || !destination.supported_languages.length) {
-      throw new Error("Missing supported languages for " + destination.id);
+    if (!Array.isArray(destination.supported_languages)
+      || REQUIRED_LOCALES.some(locale => !destination.supported_languages.includes(locale))) {
+      throw new Error("Public SEO destination must support all seven landing-page locales: " + destination.id);
+    }
+    if (!destination.localized_names
+      || REQUIRED_LOCALES.some(locale => typeof destination.localized_names[locale] !== "string" || !destination.localized_names[locale].trim())) {
+      throw new Error("Public SEO destination is missing a localized name for one or more required locales: " + destination.id);
+    }
+    if (typeof destination.route !== "string" || !/^\\/places\\/[a-z0-9-]+\\/[a-z0-9-]+(?:\\/[a-z0-9-]+)*$/.test(destination.route)) {
+      throw new Error("Invalid canonical destination route for " + destination.id + ": " + destination.route);
     }
     if (!destination.coordinates
       || !Number.isFinite(destination.coordinates.lat)
@@ -106,7 +116,8 @@ export function buildSeoMapExport(registry) {
 
   return {
     manifest: {
-      schema_version: 1,
+      schema_version: 2,
+      supported_languages: REQUIRED_LOCALES,
       source: "data/geography/registry.json",
       source_registry_version: registry.registry_version,
       cell_size_degrees: 1,
@@ -179,7 +190,7 @@ if (process.argv.includes("--check")) {
 console.log(
   "SEO map export:",
   output.manifest.destination_count,
-  "published destinations in",
+  "seven-language published destinations in",
   output.manifest.cell_count,
   "cells."
 );
