@@ -4,9 +4,9 @@ const SITE = 'https://europe-explorer.org'
 const SLUG = '/places/czechia/blansko'
 const CENTER = { lat: '49.36175', lon: '16.64461', zoom: '16' }
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Blansko_-_n%C3%A1m%C4%9Bst%C3%AD_Republiky_04.jpg/1280px-Blansko_-_n%C3%A1m%C4%9Bst%C3%AD_Republiky_04.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Blansko_-_n%C3%A1m%C4%9Bst%C3%AD_Republiky_04.jpg',
-  author: 'Petr1888',
+  src: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Blansko%2C_radnice_a_ka%C5%A1na.jpg/1280px-Blansko%2C_radnice_a_ka%C5%A1na.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Blansko,_radnice_a_kašna.jpg',
+  author: 'Palickap',
   license: 'CC BY-SA 4.0',
   licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
