@@ -1,5 +1,5 @@
 {
-  "registry_version": 443,
+  "registry_version": 444,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15955,6 +15955,54 @@
         "Kasteel Uhrovec"
       ],
       "editorial_notes": "Samostatná památková destinace bez mateřské stránky Uhrovské Podhradie; parent_id null a discovery_scope global. Hrad na zalesněném vápencovo-dolomitickém bradle ve Strážovských vrších vznikl v 60. letech 13. století jako útočištný hrad; spojován s Bášem z rodu Hung-Poznanovců, později Matúšem Čákem a rodem Zayů. V 18. století sloužil také jako vězení, roku 1848 byl pravděpodobně vypálen. Dochovala se pozdně románská kaple, věže a rozsáhlý renesanční palác s krby, prevéty a cisternami. Čištění areálu od 1995, systematická obnova OZ Hrad Uhrovec od 2015. Obnova hospodářské budovy získala v roce 2021 cenu Fénix. Přístup pěšky z Uhrovského Podhradí po zelené značce přibližně hodinu; Slovakia.travel uvádí volný vstup. Souřadnice 48.754322, 18.391414 dle objektových souřadnic Wikimedia Commons / chráněná památka 301-269/1. Hero photo: Jesenný Uhrovský hrad.jpg, author Ferko1980, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/the-uhrovec-castle ; https://www.culture.gov.sk/sk/aktualita/pilotny-projekt-zapojenia-nezamestnanych-do-zachrany-kulturneho-dedicstva-hrad-uhrovec ; https://www.nadaciaspp.sk/projekty/hrad-uhrovec/ ; https://www.uhrovec.sk/historia.html ; https://commons.wikimedia.org/wiki/Category:Uhrovec_Castle ; https://commons.wikimedia.org/wiki/File%3AJesenn%C3%BD_Uhrovsk%C3%BD_hrad.jpg"
+    },
+    {
+      "id": "sk-hrad-tematin",
+      "name": "Hrad Tematín",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-tematin",
+      "source_file": "functions/[lang]/places/slovakia/hrad-tematin.js",
+      "coordinates": {
+        "lat": 48.67722,
+        "lon": 17.92944
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Tematín",
+        "de": "Burg Tematín",
+        "en": "Tematín Castle",
+        "es": "Castillo de Tematín",
+        "fr": "Château de Tematín",
+        "it": "Castello di Tematín",
+        "nl": "Kasteel Tematín"
+      },
+      "aliases": [
+        "Tematínsky hrad",
+        "Temetvény vára",
+        "Tematín",
+        "Tematín Castle",
+        "Burg Tematín",
+        "Castillo de Tematín",
+        "Château de Tematín",
+        "Castello di Tematín",
+        "Kasteel Tematín"
+      ],
+      "editorial_notes": "Samostatná památková destinace se scope global a bez mateřské stránky; parent_id null. Hrad stojí na vápencovo-dolomitickém hřebeni Považského Inovce v katastru obce Lúka. Vznik kolem poloviny 13. století; první písemná zmínka 1270. Střežil západní hranici Uherského království a měl vizuální spojení s hrady Beckov a Čachtice, fungoval jako signalizační bod. Nejstarší jádro tvořila hranolová věž a palác, později opevněné předhradí s baštami a skalním příkopem. Vlastníci zahrnovali Matúše Čáka, Ujlakiovce, Thurzovce a Berčéniovce. Císařské vojsko hrad dobylo a zpustošilo roku 1710 po porážce Rákócziho povstání. OZ Hrad Tematín vzniklo 2007, intenzivní čištění areálu od 2008. Hrad je přístupný po značených turistických trasách, vstup na vlastní nebezpečí. Oficiální správce doporučuje pěší přístup z Bezovce, Hrádku nebo Lúky a výslovně varuje před jízdou autem lesní/technickou cestou přímo k hradu. Souřadnice 48.67722,17.92944 dle polohy hradu v kategorii Wikimedia Commons a fotografických GPS. Hero photo: Castle Tematín (8673).jpg, author Tibor Kádek (Kandy Talbot), Wikimedia Commons, CC BY 2.5 (also listed under GFDL 1.2+ and CC BY-SA 3.0). Sources: https://www.tematin.eu/sk/hrad ; https://www.tematin.eu/hrad-pristup ; https://slovakia.travel/tematinsky-hrad ; https://region.nmnv.sk/hrady_tematin.html ; https://www.tematin.eu/blog/post/historia-hradu ; https://commons.wikimedia.org/wiki/Category:Temat%C3%ADn_Castle ; https://commons.wikimedia.org/wiki/File%3ACastle_Temat%C3%ADn_%288673%29.jpg"
     }
   ],
   "version": 400

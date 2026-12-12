@@ -282,6 +282,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/hrad-cachtice.js', slug: '/places/slovakia/hrad-cachtice', name: 'Hrad Čachtice', lat: '48.724167', lon: '17.761389', mapLat: '48.724167', mapLon: '17.761389', entityType: 'TouristAttraction' },
   { file: 'slovakia/hrad-vrsatec.js', slug: '/places/slovakia/hrad-vrsatec', name: 'Hrad Vršatec', lat: '49.064444', lon: '18.153333', mapLat: '49.064444', mapLon: '18.153333', entityType: 'TouristAttraction' },
   { file: 'slovakia/hrad-lednica.js', slug: '/places/slovakia/hrad-lednica', name: 'Hrad Lednica', lat: '49.110556', lon: '18.211389', mapLat: '49.110556', mapLon: '18.211389', entityType: 'TouristAttraction' },
+  { file: 'slovakia/hrad-tematin.js', slug: '/places/slovakia/hrad-tematin', name: 'Hrad Tematín', lat: '48.67722', lon: '17.92944', mapLat: '48.67722', mapLon: '17.92944', entityType: 'TouristAttraction' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
