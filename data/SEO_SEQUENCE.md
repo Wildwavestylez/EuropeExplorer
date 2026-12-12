@@ -116,7 +116,7 @@ První společně potvrzené destinace v pořadí výroby:
 99. Hrad Čachtice — HOTOVO (CI #4623 PASS: prostorové/source-index synchronizace PASS; globální Nearest 8 regenerace PASS; destination photo index PASS; cílené testy PASS; produkční build PASS; Cloudflare Pages deploy PASS; commit 16b9b244)
 100. Hrad Vršatec — HOTOVO (CI #4631 prostorové/source-index synchronizace PASS; globální Nearest 8 regenerace PASS; destination photo index PASS; CI #4633 cílené sedmijazyčné SSR/SEO/map/photo testy a shared destination contract 293/293 PASS; CI #4635 registry v441, spatial/source-index, Nearest 8, photo index a produkční build PASS; Cloudflare Pages API deployment ec2c583b PASS; registry deployment_verified=true, publication_status=published; public route not independently HTTP-checked)
 101. Hrad Lednica — HOTOVO (CI #4637 PASS: cílené SSR/SEO/map/photo testy 48/48; spatial/source-index synchronizace PASS; globální Nearest 8 regenerace PASS; destination photo index PASS; produkční build PASS; Cloudflare Pages production deployment bae353b6 PASS; page commit 3180e9ff; generated geography commit 16e076fa; veřejná URL nebyla nezávisle HTTP ověřena)
-102. Hrad Uhrovec
+102. Hrad Uhrovec — HOTOVO (CI #4642 PASS: cílené sedmijazyčné SSR/SEO/map/photo testy a změnově vybrané kontroly PASS; prostorová/source-index synchronizace PASS; globální Nearest 8 regenerace PASS; destination photo index PASS; produkční build PASS; Cloudflare Pages production deployment PASS; page commit 058b97d3; sedmijazyčné story finalizace 1a99ffa7; registry commit 55ac0846; generated geography commit 18f4356b; veřejná URL nebyla nezávisle HTTP ověřena)
 103. Hrad Tematín
 104. Manínska tiesňava
 105. Mohyla Milana Rastislava Štefánika
