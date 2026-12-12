@@ -78,7 +78,7 @@ První společně potvrzené destinace v pořadí výroby:
 61. Pálava — HOTOVO (CI #4365 PASS; Cloudflare deploy PASS; live URL not independently verified)
 62. Hrad Vranov nad Dyjí — HOTOVO (CI #4367 PASS; Cloudflare deploy PASS; live URL not independently verified)
 63. Hrad Bítov — HOTOVO (CI #4369 PASS; Cloudflare deploy PASS; live URL not independently verified)
-64. Hrad Pernštejn
+64. Hrad Pernštejn — HOTOVO (CI #4371 PASS; Cloudflare deploy PASS; live URL not independently verified)
 65. Zámek Milotice
 66. Slovanské hradiště Mikulčice
 67. Bratislava – přepracovat na hlavní městskou stránku s podstránkami po vzoru Říma a Prahy
