@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {onRequestGet} from "../../functions/[lang]/places/slovakia/bratislava/devin.js";
 
+// Focused checks for the Devín Castle landmark route and localized map deep links.
 const locales=["cs","de","en","es","fr","it","nl"];
 
 test("Devín Castle renders a complete localized landmark page in all seven languages",async()=>{
