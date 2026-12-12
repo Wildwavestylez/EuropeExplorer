@@ -47,7 +47,7 @@ test('Bystřice pod Hostýnem renders seven localized SSR pages and credited cas
   const html=await response.text()
   const story=extractStory(html)
   assert.ok(story.length>=700&&story.length<=800,locale+': story length '+story.length)
-  assert.ok(html.includes('Státní hrad Bystřice pod Hostýnem.jpg')||html.includes(photoFile),locale+': castle photo URL')
+  assert.ok(html.includes(photoFile),locale+': castle photo URL')
   assert.ok(html.includes('V0lkanic'),locale+': photo author')
   assert.ok(html.includes('CC BY 4.0'),locale+': photo license')
   assert.ok(html.includes('https://creativecommons.org/licenses/by/4.0/'),locale+': license URL')
@@ -56,7 +56,7 @@ test('Bystřice pod Hostýnem renders seven localized SSR pages and credited cas
   const failures=inspectDestinationHtml(html,{locale,slug,name:'Bystřice pod Hostýnem',lat,lon,mapLat:lat,mapLon:lon,entityType:'City'})
   assert.deepEqual(failures,[],locale+': shared destination contract')
   assert.ok(html.indexOf('class="cta"')<html.indexOf('class="hero-photo"'),locale+': CTA precedes hero photo')
-  assert.ok(html.includes('width="1280" height="720"'),locale+': full portrait image is not cropped')
+  assert.ok(html.includes('width="1280" height="720"'),locale+': full landscape image retains its aspect ratio')
  }
 })
 
