@@ -15908,7 +15908,54 @@
       ],
       "editorial_notes": "Samostatná památková destinace bez registrované městské mateřské stránky Lednica; parent_id null a discovery_scope global. Hrad na vápencovém bradle nad obcí Lednica střežil obchodní cestu z Pováží na Moravu. První písemná zmínka o hradu i obci 1259. Vstup do vnitřního hradu vede tunelem vytesaným do skály, historicky byly přístupové cesty chráněny padacími mosty. Majitelé zahrnovali Podmanické, Rákóczi a Maťašovské. Roku 1710 hrad vypálilo císařské vojsko po protihabsburském povstání; Maťašovští jej později opravili, v 19. století znovu chátral. Současnou záchranu provádějí dobrovolníci a místní sdružení. Sezónní přístup; ověřit aktuální hodiny u správce. Souřadnice: 49°06′38″N, 18°12′41″E (Wikimedia Commons category map). Hero photo: Lednický hrad nad obcou Lednica.jpg, author Vladimír Ruček, Wikimedia Commons, CC BY-SA 4.0. Sources: https://slovakia.travel/en/places-to-go/charming-slovakia/lednica-castle ; https://www.lednica.eu.sk/obec-2/o-obci-lednica/ ; https://www.lednica.eu.sk/obec-2/historia/ ; https://commons.wikimedia.org/wiki/Category:Lednica_Castle ; https://commons.wikimedia.org/wiki/File%3ALednick%C3%BD_hrad_nad_obcou_Lednica.jpg",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-uhrovec",
+      "name": "Hrad Uhrovec",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-uhrovec",
+      "source_file": "functions/[lang]/places/slovakia/hrad-uhrovec.js",
+      "coordinates": {
+        "lat": 48.754322,
+        "lon": 18.391414
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Uhrovec",
+        "de": "Burg Uhrovec",
+        "en": "Uhrovec Castle",
+        "es": "Castillo de Uhrovec",
+        "fr": "Château d’Uhrovec",
+        "it": "Castello di Uhrovec",
+        "nl": "Kasteel Uhrovec"
+      },
+      "aliases": [
+        "Uhrovský hrad",
+        "Uhrovecký hrad",
+        "Uhrovec Castle",
+        "Burg Uhrovec",
+        "Castillo de Uhrovec",
+        "Château d’Uhrovec",
+        "Castello di Uhrovec",
+        "Kasteel Uhrovec"
+      ],
+      "editorial_notes": "Samostatná památková destinace bez mateřské stránky Uhrovské Podhradie; parent_id null a discovery_scope global. Hrad na zalesněném vápencovo-dolomitickém bradle ve Strážovských vrších vznikl v 60. letech 13. století jako útočištný hrad; spojován s Bášem z rodu Hung-Poznanovců, později Matúšem Čákem a rodem Zayů. V 18. století sloužil také jako vězení, roku 1848 byl pravděpodobně vypálen. Dochovala se pozdně románská kaple, věže a rozsáhlý renesanční palác s krby, prevéty a cisternami. Čištění areálu od 1995, systematická obnova OZ Hrad Uhrovec od 2015. Obnova hospodářské budovy získala v roce 2021 cenu Fénix. Přístup pěšky z Uhrovského Podhradí po zelené značce přibližně hodinu; Slovakia.travel uvádí volný vstup. Souřadnice 48.754322, 18.391414 dle objektových souřadnic Wikimedia Commons / chráněná památka 301-269/1. Hero photo: Jesenný Uhrovský hrad.jpg, author Ferko1980, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/the-uhrovec-castle ; https://www.culture.gov.sk/sk/aktualita/pilotny-projekt-zapojenia-nezamestnanych-do-zachrany-kulturneho-dedicstva-hrad-uhrovec ; https://www.nadaciaspp.sk/projekty/hrad-uhrovec/ ; https://www.uhrovec.sk/historia.html ; https://commons.wikimedia.org/wiki/Category:Uhrovec_Castle ; https://commons.wikimedia.org/wiki/File%3AJesenn%C3%BD_Uhrovsk%C3%BD_hrad.jpg"
     }
   ],
-  "version": 399
+  "version": 400
 }
