@@ -172,12 +172,6 @@ const PLACE_DESCRIPTIONS = {
     "sk-senec": "Historické obchodní město s renesančním Tureckým domem a rekreačními Slnečnými jazerami.",
     "sk-modra": "Vinohradnické královské město s Hornou bránou, lidovou majolikou a odkazem Ľudovíta Štúra.",
     "sk-svaty-jur": "Historické vinařské městečko s gotickým kostelem sv. Jiří, dřevěnou zvonicí, hradbami a rezervací Šúr.",
-    "sk-stupava": "Stad in Záhorie met het Pálffy-landhuis, een vernieuwd park, Romeins erfgoed en een faience-traditie."
-    "sk-stupava": "Città di Záhorie con il palazzo dei Pálffy, un parco restaurato, tracce romane e tradizione della faïence."
-    "sk-stupava": "Ville de Záhorie avec le manoir des Pálffy, un parc restauré, un passé romain et une tradition de faïence."
-    "sk-stupava": "Localidad de Záhorie con mansión de los Pálffy, parque restaurado, pasado romano y tradición ceramista."
-    "sk-stupava": "A Záhorie town with the Pálffy manor, restored park, Roman heritage and a distinctive pottery tradition."
-    "sk-stupava": "Stadt in Záhorie mit Pálffy-Herrenhaus, erneuertem Park, römischer Geschichte und Fayence-Tradition."
     "sk-stupava": "Záhorácké město s Pálffyovským kaštieľem, obnoveným parkem, římskou historií a tradicí fajánse."
   },
   "de": {
@@ -185,42 +179,48 @@ const PLACE_DESCRIPTIONS = {
     "sk-pezinok": "Weinstadt am Fuß der Kleinen Karpaten mit ehemaliger Wasserburg und Museum der Kleinen Karpaten.",
     "sk-senec": "Historische Handelsstadt mit dem befestigten Renaissance-Herrenhaus Türkisches Haus und den Sonnenseen.",
     "sk-modra": "Königliche Weinstadt mit Oberem Tor, Volksmajolika und dem Erbe von Ľudovít Štúr.",
-    "sk-svaty-jur": "Historische Weinstadt mit gotischer St.-Georgs-Kirche, hölzernem Glockenturm, Stadtmauern und Naturreservat Šúr."
+    "sk-svaty-jur": "Historische Weinstadt mit gotischer St.-Georgs-Kirche, hölzernem Glockenturm, Stadtmauern und Naturreservat Šúr.",
+    "sk-stupava": "Stadt in Záhorie mit Pálffy-Herrenhaus, erneuertem Park, römischer Geschichte und Fayence-Tradition."
   },
   "en": {
     "sk-malacky": "A Záhorie town known for its Pálffy manor, Franciscan monastery and Moorish synagogue.",
     "sk-pezinok": "A wine town beneath the Little Carpathians, with a former water castle and regional wine museum.",
     "sk-senec": "A historic market town with the fortified Renaissance Turkish House and the Sunny Lakes.",
     "sk-modra": "A former royal wine town known for its Upper Gate, folk majolica and the legacy of Ľudovít Štúr.",
-    "sk-svaty-jur": "A historic wine town with a Gothic church, wooden belfry, old town walls and Šúr nature reserve."
+    "sk-svaty-jur": "A historic wine town with a Gothic church, wooden belfry, old town walls and Šúr nature reserve.",
+    "sk-stupava": "A Záhorie town with the Pálffy manor, restored park, Roman heritage and a distinctive pottery tradition."
   },
   "es": {
     "sk-malacky": "Ciudad de Záhorie con la mansión de los Pálffy, un monasterio franciscano y una sinagoga morisca.",
     "sk-pezinok": "Ciudad vinícola al pie de los Pequeños Cárpatos, con un antiguo castillo de agua y un museo regional.",
     "sk-senec": "Ciudad histórica de mercados con la Casa Turca renacentista fortificada y los Lagos Soleados.",
     "sk-modra": "Antigua ciudad real del vino, conocida por la Puerta Alta, la mayólica popular y Ľudovít Štúr.",
-    "sk-svaty-jur": "Localidad vinícola histórica con iglesia gótica, campanario de madera, murallas y reserva natural de Šúr."
+    "sk-svaty-jur": "Localidad vinícola histórica con iglesia gótica, campanario de madera, murallas y reserva natural de Šúr.",
+    "sk-stupava": "Localidad de Záhorie con mansión de los Pálffy, parque restaurado, pasado romano y tradición ceramista."
   },
   "fr": {
     "sk-malacky": "Ville de Záhorie avec le manoir des Pálffy, un monastère franciscain et une synagogue mauresque.",
     "sk-pezinok": "Ville viticole au pied des Petites Carpates, avec un ancien château d’eau et un musée régional.",
     "sk-senec": "Ancienne ville de marchés avec la Maison turque fortifiée de la Renaissance et les Lacs ensoleillés.",
     "sk-modra": "Ancienne ville royale viticole, connue pour la Porte supérieure, la majolique et Ľudovít Štúr.",
-    "sk-svaty-jur": "Ancienne ville viticole avec église gothique, clocher en bois, remparts et réserve naturelle de Šúr."
+    "sk-svaty-jur": "Ancienne ville viticole avec église gothique, clocher en bois, remparts et réserve naturelle de Šúr.",
+    "sk-stupava": "Ville de Záhorie avec le manoir des Pálffy, un parc restauré, un passé romain et une tradition de faïence."
   },
   "it": {
     "sk-malacky": "Città di Záhorie con il palazzo dei Pálffy, un monastero francescano e una sinagoga moresca.",
     "sk-pezinok": "Città vinicola ai piedi dei Piccoli Carpazi, con un antico castello d’acqua e un museo regionale.",
     "sk-senec": "Storica città di mercato con la Casa Turca rinascimentale fortificata e i Laghi Solari.",
     "sk-modra": "Antica città regia del vino, nota per la Porta Superiore, la maiolica popolare e Ľudovít Štúr.",
-    "sk-svaty-jur": "Storica città del vino con chiesa gotica, campanile ligneo, mura antiche e riserva naturale di Šúr."
+    "sk-svaty-jur": "Storica città del vino con chiesa gotica, campanile ligneo, mura antiche e riserva naturale di Šúr.",
+    "sk-stupava": "Città di Záhorie con il palazzo dei Pálffy, un parco restaurato, tracce romane e tradizione della faïence."
   },
   "nl": {
     "sk-malacky": "Een stad in Záhorie met het Pálffy-landhuis, een franciscanenklooster en een Moorse synagoge.",
     "sk-pezinok": "Een wijnstad aan de voet van de Kleine Karpaten, met een voormalig waterkasteel en regionaal museum.",
     "sk-senec": "Historische handelsstad met het versterkte renaissance-landhuis Turkse Huis en de Zonnemeren.",
     "sk-modra": "Voormalige koninklijke wijnstad met de Bovenpoort, volksmajolica en het erfgoed van Ľudovít Štúr.",
-    "sk-svaty-jur": "Historische wijnstad met gotische kerk, houten klokkentoren, stadsmuren en natuurreservaat Šúr."
+    "sk-svaty-jur": "Historische wijnstad met gotische kerk, houten klokkentoren, stadsmuren en natuurreservaat Šúr.",
+    "sk-stupava": "Stad in Záhorie met het Pálffy-landhuis, een vernieuwd park, Romeins erfgoed en een faience-traditie."
   }
 }
 
