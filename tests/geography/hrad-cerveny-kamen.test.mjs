@@ -9,7 +9,8 @@ import { readFileSync } from 'node:fs'
 const slug = '/places/slovakia/cerveny-kamen'
 const lat = '48.391944'
 const lon = '17.335'
-const photo = 'https://commons.wikimedia.org/wiki/File:Červený Kameň_nad_Dyj%C3%AD_Castle_01.jpg'
+const mapLon = '17.335000'
+const photo = 'https://commons.wikimedia.org/wiki/File:%C4%8Cerven%C3%BD_Kame%C5%88.JPG'
 
 test('Hrad Červený Kameň is an independent global landmark with no town parent', () => {
   const matches = registry.destinations.filter(item => item.id === 'sk-cerveny-kamen' || item.route === slug)
@@ -32,12 +33,12 @@ test('All seven Červený Kameň landmark pages satisfy localized SSR, SEO, map 
     assert.equal(response.status, 200, locale)
     const html = await response.text()
     assert.deepEqual(inspectDestinationHtml(html, { locale, slug, name: 'Hrad Červený Kameň', lat, lon, entityType: 'TouristAttraction' }), [], locale)
-    assert.ok(html.includes('view=map&country=SK&lat=' + lat + '&lon=' + lon + '&zoom=16&lang=' + locale), locale + ': map deep link')
+    assert.ok(html.includes('view=map&country=SK&lat=' + lat + '&lon=' + mapLon + '&zoom=16&lang=' + locale), locale + ': map deep link')
     assert.ok(html.includes(photo), locale + ': Commons file source')
     assert.ok(html.includes('Feťour') && html.includes('Public domain'), locale + ': photo author and licence')
     assert.ok(html.includes('https://commons.wikimedia.org/wiki/Template:PD-self'), locale + ': licence URL')
     assert.ok(html.includes('"latitude":48.391944,"longitude":17.335'), locale + ': structured coordinates')
-    assert.ok(html.includes('/' + locale + '/places/czechia/bratislava-region'), locale + ': regional breadcrumb without town parent')
+    assert.ok(html.includes('/' + locale + '/places/slovakia/bratislava-region'), locale + ': regional breadcrumb without town parent')
     assert.ok(html.includes('Tencalla'), locale + ': architectural history')
     const match = html.match(/<section class="story"[^>]*>[\s\S]*?<p>([\s\S]*?)<\/p>/)
     assert.ok(match, locale + ': editorial story')
