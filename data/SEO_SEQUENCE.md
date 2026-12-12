@@ -498,4 +498,19 @@ První společně potvrzené destinace v pořadí výroby:
 480. Koralpe
 481. Klippitztörl
 482. Saualpe
+483. Horní Rakousko – regionální rozcestník
+484. Linz
+485. Steyr
+486. Wels
+487. Braunau am Inn
+488. Eferding
+489. Freistadt
+490. Gmunden
+491. Grieskirchen
+492. Kirchdorf an der Krems
+493. Perg
+494. Ried im Innkreis
+495. Rohrbach-Berg
+496. Schärding
+497. Vöcklabruck
 <!-- SEQUENCE_END -->
