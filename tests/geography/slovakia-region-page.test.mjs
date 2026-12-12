@@ -153,7 +153,7 @@ test("Stupava is an independent city destination without a parent city page", ()
   assert.deepEqual(destination.supported_languages, languages);
 });
 
-test("Stupava's seven localized city pages satisfy the shared destination contract", async () => {
+test("Stupava's seven localized city pages satisfy the shared destination contract and editorial requirements", async () => {
   for (const language of languages) {
     const response = await stupavaRequest({ params: { lang: language } });
     assert.equal(response.status, 200, language);
