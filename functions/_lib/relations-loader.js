@@ -236,6 +236,7 @@ const loaders = {
   "cz-veseli-nad-luznici": () => import("../../data/geography/relations/cz-veseli-nad-luznici.json", { assert: { type: "json" } }),
   "cz-veseli-nad-moravou": () => import("../../data/geography/relations/cz-veseli-nad-moravou.json", { assert: { type: "json" } }),
   "cz-vimperk": () => import("../../data/geography/relations/cz-vimperk.json", { assert: { type: "json" } }),
+  "cz-vitkov": () => import("../../data/geography/relations/cz-vitkov.json", { assert: { type: "json" } }),
   "cz-vizovice": () => import("../../data/geography/relations/cz-vizovice.json", { assert: { type: "json" } }),
   "cz-vlasim": () => import("../../data/geography/relations/cz-vlasim.json", { assert: { type: "json" } }),
   "cz-vodnany": () => import("../../data/geography/relations/cz-vodnany.json", { assert: { type: "json" } }),

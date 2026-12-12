@@ -666,6 +666,31 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-vitkov",
+      "name": "Vítkov",
+      "route": "/places/czechia/vitkov",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.774103,
+        "lon": 17.755808
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Wigstadtl"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-vizovice",
       "name": "Vizovice",
       "route": "/places/czechia/vizovice",
