@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-zeliv",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-lipnice-nad-sazavou",
+        "name": "Lipnice nad Sázavou",
+        "route": "/places/czechia/lipnice-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vlasim",
+        "name": "Vlašim",
+        "route": "/places/czechia/vlasim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-humpolec",
+        "name": "Humpoletz",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pilgrams",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-lipnice-nad-sazavou",
+        "name": "Lipnitz an der Sasau",
+        "route": "/places/czechia/lipnice-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Swietla an der Sasau",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Deutschbrod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vlasim",
+        "name": "Wlaschim",
+        "route": "/places/czechia/vlasim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Iglau",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-lipnice-nad-sazavou",
+        "name": "Lipnice nad Sázavou",
+        "route": "/places/czechia/lipnice-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vlasim",
+        "name": "Vlašim",
+        "route": "/places/czechia/vlasim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-lipnice-nad-sazavou",
+        "name": "Lipnice nad Sázavou",
+        "route": "/places/czechia/lipnice-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vlasim",
+        "name": "Vlašim",
+        "route": "/places/czechia/vlasim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-lipnice-nad-sazavou",
+        "name": "Lipnice nad Sázavou",
+        "route": "/places/czechia/lipnice-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vlasim",
+        "name": "Vlašim",
+        "route": "/places/czechia/vlasim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-lipnice-nad-sazavou",
+        "name": "Lipnice nad Sázavou",
+        "route": "/places/czechia/lipnice-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vlasim",
+        "name": "Vlašim",
+        "route": "/places/czechia/vlasim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 11
+      },
+      {
+        "id": "cz-lipnice-nad-sazavou",
+        "name": "Lipnice nad Sázavou",
+        "route": "/places/czechia/lipnice-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-pacov",
+        "name": "Pacov",
+        "route": "/places/czechia/pacov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-vlasim",
+        "name": "Vlašim",
+        "route": "/places/czechia/vlasim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ]
+  }
+}

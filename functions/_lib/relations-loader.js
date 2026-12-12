@@ -228,6 +228,7 @@ const loaders = {
   "cz-zelena-hora": () => import("../../data/geography/relations/cz-zelena-hora.json", { assert: { type: "json" } }),
   "cz-zelezna-ruda": () => import("../../data/geography/relations/cz-zelezna-ruda.json", { assert: { type: "json" } }),
   "cz-zelezny-brod": () => import("../../data/geography/relations/cz-zelezny-brod.json", { assert: { type: "json" } }),
+  "cz-zeliv": () => import("../../data/geography/relations/cz-zeliv.json", { assert: { type: "json" } }),
   "cz-zidlochovice": () => import("../../data/geography/relations/cz-zidlochovice.json", { assert: { type: "json" } }),
   "cz-zlin": () => import("../../data/geography/relations/cz-zlin.json", { assert: { type: "json" } }),
   "cz-znojmo": () => import("../../data/geography/relations/cz-znojmo.json", { assert: { type: "json" } }),
