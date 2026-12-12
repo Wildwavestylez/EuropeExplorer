@@ -460,4 +460,11 @@ První společně potvrzené destinace v pořadí výroby:
 442. Mauthner Klamm
 443. Kötschach-Mauthen
 444. Geopark Karnische Alpen
+445. Pyramidenkogel
+446. Tscheppaschlucht
+447. Maria Wörth
+448. Bodental a Meerauge – společná destinace
+449. Maria Saal – poutní areál a katedrála
+450. Ferlach
+451. Wörthersee – korutanské jezero a jeho letoviska
 <!-- SEQUENCE_END -->
