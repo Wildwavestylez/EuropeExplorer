@@ -312,6 +312,7 @@ const loaders = {
   "sk-malacky": () => import("../../data/geography/relations/sk-malacky.json", { assert: { type: "json" } }),
   "sk-maly-dunaj-vodne-mlyny": () => import("../../data/geography/relations/sk-maly-dunaj-vodne-mlyny.json", { assert: { type: "json" } }),
   "sk-maninska-tiesnava": () => import("../../data/geography/relations/sk-maninska-tiesnava.json", { assert: { type: "json" } }),
+  "sk-martin": () => import("../../data/geography/relations/sk-martin.json", { assert: { type: "json" } }),
   "sk-modra": () => import("../../data/geography/relations/sk-modra.json", { assert: { type: "json" } }),
   "sk-mohyla-milana-rastislava-stefanika": () => import("../../data/geography/relations/sk-mohyla-milana-rastislava-stefanika.json", { assert: { type: "json" } }),
   "sk-myjava": () => import("../../data/geography/relations/sk-myjava.json", { assert: { type: "json" } }),
