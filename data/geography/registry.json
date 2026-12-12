@@ -1,5 +1,5 @@
 {
-  "registry_version": 410,
+  "registry_version": 411,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -14934,6 +14934,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace bez mateřské stránky. Stupava leží na pomezí Záhorské nížiny a Malých Karpat. Za první spolehlivou písemnou zmínku se považuje listina z roku 1271; listina z roku 1269 je podle městského historického rozboru falzum. V římské době zde na Jantarové stezce stála vojenská stanice, jejíž pozůstatky jsou konzervované pod zemí a lokalita je národní kulturní památkou od roku 1963. Kaštieľ byl spojen s rodem Pálffyů a později Károlyiovců; park se po obnově znovu otevřel v dubnu 2026. Město proslavila fajáns rodin Putzovců a Kostkovců, zejména Ferdiš Kostka. Hlavní fotografie: Pálffyovský kaštieľ, Ľuboš Repta, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stupava.sk/mesto/vitajte-v-stupave/ ; https://www.mkic.sk/o-meste/historia-mesta/ ; https://www.mkic.sk/o-meste/pamiatky/ ; https://regionzahorie.sk/en/obce/stupava/ ; https://commons.wikimedia.org/wiki/File:Stupava_ka%C5%A1tie%C4%BE_09.jpg",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-cerveny-kamen",
+      "name": "Hrad Červený Kameň",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/cerveny-kamen",
+      "source_file": "functions/[lang]/places/slovakia/cerveny-kamen.js",
+      "coordinates": {
+        "lat": 48.391944,
+        "lon": 17.335
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Červený Kameň",
+        "de": "Burg Červený Kameň",
+        "en": "Červený Kameň Castle",
+        "es": "Castillo de Červený Kameň",
+        "fr": "Château de Červený Kameň",
+        "it": "Castello di Červený Kameň",
+        "nl": "Kasteel Červený Kameň"
+      },
+      "aliases": [
+        "Červený Kameň",
+        "Červený Kameň Castle",
+        "Hrad Cerveny Kamen",
+        "Burg Bibersburg",
+        "Bibersburg",
+        "Vöröskő vára"
+      ],
+      "editorial_notes": "Samostatná památková destinace typu landmark s parent_id null a discovery_scope global; není podstránkou Bratislavy ani obce Častá. Královský hrad vznikl ve 13. století jako součást západního pohraničního opevnění Uherského království. Roku 1535 jej získali Fuggerové a vybudovali rozsáhlou renesanční pevnost s bastiony a sklepy určenými pro skladování obchodního zboží. Na konci 16. století přešlo panství k Pálffyům, kteří jej přetvořili v reprezentační rezidenci a vlastnili jej do roku 1945. Sala terrena z roku 1656 má výzdobu italského mistra J. Tencally. Po válce se hrad stal muzeem; dnes je součástí Slovenského národního muzea. Oficiální GPS Slovakia.travel: 48.391944,17.335. Hlavní fotografie: Červený Kameň.JPG, autor Feťour, Wikimedia Commons, Public domain (PD-self). Zdroje: https://slovakia.travel/hrad-cerveny-kamen ; https://slovakia.travel/en/the-cerveny-kamen-castle ; https://www.snm.sk/swift_data/source/sidelna_budova/2020/muzea_web/mck/textovy_sprievodca/MCK_Textovy_sprievodca.pdf ; https://www.muzeum.sk/module_page/358530_52071/1/muzeum-cerveny-kamen-snm/mid/548481/ma0/164993/.html ; https://commons.wikimedia.org/wiki/File:%C4%8Cerven%C3%BD_Kame%C5%88.JPG",
+      "created_from": "new_destination_page",
+      "discovery_scope": "global"
     }
   ],
   "version": 385

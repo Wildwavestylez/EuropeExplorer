@@ -261,6 +261,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/lysa-hora.js', slug: '/places/czechia/lysa-hora', name: 'Lysá hora', lat: '49.5459758', lon: '18.4472775', mapLat: '49.5459758', mapLon: '18.4472775', entityType: 'Landform' },
   { file: 'czechia/bouzov.js', slug: '/places/czechia/bouzov', name: 'Hrad Bouzov', lat: '49.705048', lon: '16.889503', mapLat: '49.705048', mapLon: '16.889503', entityType: 'TouristAttraction' },
   { file: 'slovakia/stupava.js', slug: '/places/slovakia/stupava', name: 'Stupava', lat: '48.2743', lon: '17.0328', mapLat: '48.274300', mapLon: '17.032800', entityType: 'City' },
+  { file: 'slovakia/cerveny-kamen.js', slug: '/places/slovakia/cerveny-kamen', name: 'Hrad Červený Kameň', lat: '48.391944', lon: '17.335', mapLat: '48.391944', mapLon: '17.335000', entityType: 'TouristAttraction' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
