@@ -1,5 +1,5 @@
 {
-  "registry_version": 404,
+  "registry_version": 405,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -14848,6 +14848,49 @@
         "Modra, Bratislavský kraj"
       ],
       "editorial_notes": "Samostatná městská destinace bez mateřské stránky; Modra leží na jihovýchodním úpatí Malých Karpat. Rudolf II. jí roku 1607 udělil práva svobodného královského města. Městské opevnění se třemi branami a věžemi vznikalo v letech 1610–1646; dochovala se část hradeb a Horná brána. Habánská keramická tradice se rozvíjela od 17. století; dílna a škola pro výrobu keramiky vznikla roku 1883 a Slovenská ľudová majolika je součástí slovenského nehmotného kulturního dědictví. Modra je spojena s Ľudovítem Štúrem, který zde zemřel 12. ledna 1856. Historické jádro je památkovou zónou od roku 1991. Hlavní fotografie Horná brána: Feťour, Wikimedia Commons, Public domain. Zdroje: https://www.modra.sk/mesto/o-modre/historia/ ; https://www.visitmodra.sk/en/ ; https://slovakia.travel/modra ; https://slovakia.travel/en/manufacture-of-majolica-in-modra ; https://www.museum.sk/muzeum-ludovita-stura-snm-modra.html ; https://commons.wikimedia.org/wiki/File:Modra_tower.JPG",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-svaty-jur",
+      "name": "Svätý Jur",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/svaty-jur",
+      "source_file": "functions/[lang]/places/slovakia/svaty-jur.js",
+      "coordinates": {
+        "lat": 48.256667,
+        "lon": 17.208889
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Svätý Jur",
+        "de": "Svätý Jur",
+        "en": "Svätý Jur",
+        "es": "Svätý Jur",
+        "fr": "Svätý Jur",
+        "it": "Svätý Jur",
+        "nl": "Svätý Jur"
+      },
+      "aliases": [
+        "Svaty Jur",
+        "Sankt Georgen",
+        "Szentgyörgy"
+      ],
+      "editorial_notes": "Samostatná městská destinace bez mateřské stránky. Svätý Jur leží na úpatí Malých Karpat a má více než 700letou vinařskou tradici. Nejstarší písemná zmínka z roku 1209 jej označuje jako svobodné tržní městečko; nejde o datum založení. Gotický kostel sv. Jiří pochází z poslední čtvrtiny 13. století a stojí u něj dřevěná zvonica. Kamenné městské opevnění vznikalo v letech 1603–1664. Historické jádro bylo roku 1990 vyhlášeno městskou památkovou rezervací. V katastru leží také přírodní rezervace Šúr. Hlavní fotografie: dřevěná zvonica u kostela sv. Jiří, Horakvlado, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.svatyjur.sk/5694/historia ; https://www.svatyjur.sk/5692/zakladne-udaje ; https://slovakia.travel/svaety-jur ; https://commons.wikimedia.org/wiki/File:Dreven%C3%A1_zvonica_pri_kostole_sv._Juraja,_Horn%C3%A9_predmestie,_Svätý_Jur,_okres_Pezinok_04.JPG",
       "created_from": "city_landing_page"
     }
   ],
