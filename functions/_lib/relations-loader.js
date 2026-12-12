@@ -324,6 +324,7 @@ const loaders = {
   "sk-povazska-bystrica": () => import("../../data/geography/relations/sk-povazska-bystrica.json", { assert: { type: "json" } }),
   "sk-prievidza": () => import("../../data/geography/relations/sk-prievidza.json", { assert: { type: "json" } }),
   "sk-puchov": () => import("../../data/geography/relations/sk-puchov.json", { assert: { type: "json" } }),
+  "sk-ruzomberok": () => import("../../data/geography/relations/sk-ruzomberok.json", { assert: { type: "json" } }),
   "sk-sastin-straze": () => import("../../data/geography/relations/sk-sastin-straze.json", { assert: { type: "json" } }),
   "sk-senec": () => import("../../data/geography/relations/sk-senec.json", { assert: { type: "json" } }),
   "sk-senica": () => import("../../data/geography/relations/sk-senica.json", { assert: { type: "json" } }),
