@@ -406,4 +406,8 @@ První společně potvrzené destinace v pořadí výroby:
 388. Feldbach
 389. Voitsberg
 390. Weiz
+391. Aflenz
+392. Kapfenberg
+393. Mariazell
+394. Mürzzuschlag
 <!-- SEQUENCE_END -->
