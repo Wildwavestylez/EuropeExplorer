@@ -1,5 +1,5 @@
 {
-  "registry_version": 377,
+  "registry_version": 378,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -13940,6 +13940,51 @@
       ],
       "editorial_notes": "Samostatná globální památková destinace bez mateřské stránky obce Týn nad Bečvou. Hrad vznikl pravděpodobně v poslední čtvrtině 13. století; zakladatelem byl slezský šlechtic Friduš z Linavy. Páni z Kravař jej rozšířili ve 14. a 15. století; s jejich érou je spojována husitská věž. Areál má čtyři nádvoří, pět bran, bašty, věže a rozsáhlé opevnění. Obnova hradního paláce byla dokončena roku 2020. Helfštýn hostí mezinárodní setkání uměleckých kovářů Hefaiston. Souřadnice: 49.517861, 17.628139. Hero fotografie: Scotch Mist, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://helfstyn.cz/en/history-of-helfstyn-castle ; https://helfstyn.cz/ ; https://commons.wikimedia.org/wiki/File:Helfstyn_01.jpg. Obec Týn nad Bečvou nemá samostatnou mateřskou landing page; Helfštýn se účastní globální evropské sítě.",
       "created_from": "user_approved_standalone_global_landmark",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-velehrad",
+      "name": "Velehrad",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/velehrad",
+      "source_file": "functions/[lang]/places/czechia/velehrad.js",
+      "coordinates": {
+        "lat": 49.103481,
+        "lon": 17.395453
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Velehrad",
+        "de": "Velehrad",
+        "en": "Velehrad",
+        "es": "Velehrad",
+        "fr": "Velehrad",
+        "it": "Velehrad",
+        "nl": "Velehrad"
+      },
+      "aliases": [
+        "Welgrad",
+        "Welegrad",
+        "Willegrad",
+        "Velehrad pilgrimage site"
+      ],
+      "editorial_notes": "Samostatná globální destinace pro obec Velehrad; parent_id null, bez mateřské stránky malé obce. Reprezentativní bod 49.103481, 17.395453 odpovídá bazilice Nanebevzetí Panny Marie a sv. Cyrila a Metoděje. Cisterciácký klášter založil moravský markrabě Vladislav Jindřich; první mniši přišli v listopadu 1205. Areál vznikal od počátku 13. století, po požáru 1681 získal barokní podobu, klášter byl zrušen roku 1784 a jezuité se vrátili roku 1890. Papež Jan Pavel II. navštívil Velehrad v roce 1990. Důležité historické rozlišení: velkomoravský Veligrad je archeologicky spojován s dnešním Starým Městem, nikoli přímo s dnešní obcí Velehrad. Další místa: kaple Cyrilka, Velehradský dům sv. Cyrila a Metoděje. Hero fotografie: Cibtom, Wikimedia Commons, Public domain; https://commons.wikimedia.org/wiki/File:Velehrad.JPG. Zdroje: https://www.velehrad.eu/cz/1150-vyroci-c-m/velehrad/ ; https://www.velehradinfo.cz/o-velehradu/ ; https://www.visitczechia.com/en-us/things-to-do/places/landmarks/religious-monuments/c-velehrad-cistercian-monastery-st-cyril-and-metho ; https://commons.wikimedia.org/wiki/File:Velehrad.JPG.",
+      "created_from": "new_destination_landing_page",
       "discovery_scope": "global"
     }
   ],
