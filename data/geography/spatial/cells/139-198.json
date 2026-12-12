@@ -688,6 +688,37 @@
       "publication_status": "published"
     },
     {
+      "id": "sk-puchov",
+      "name": "Púchov",
+      "route": "/places/slovakia/puchov",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1198,
+        "lon": 18.32523
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Púchov",
+        "de": "Púchov",
+        "en": "Púchov",
+        "es": "Púchov",
+        "fr": "Púchov",
+        "it": "Púchov",
+        "nl": "Púchov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-zilina",
       "name": "Žilina",
       "route": "/places/slovakia/zilina",
