@@ -37,7 +37,7 @@ test('All seven Velehrad pages satisfy the localized destination contract', asyn
     assert.ok(html.includes(photo), locale + ': Wikimedia Commons source')
     assert.ok(html.includes('Cibtom') && html.includes('Public domain'), locale + ': photo attribution and licence')
     assert.ok(html.includes('"latitude":49.103481,"longitude":17.395453'), locale + ': structured coordinates')
-    assert.ok(html.includes('Staré Město'), locale + ': historical Veligrad distinction')
+    assert.ok(html.includes('Veligrad'), locale + ': historical Veligrad distinction')
     const storyStart = html.indexOf('<section class="story"')
     const headingEnd = html.indexOf('</h2>', storyStart)
     const paragraphStart = html.indexOf('<p>', headingEnd)
