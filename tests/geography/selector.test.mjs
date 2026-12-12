@@ -374,3 +374,12 @@ test('Černošice route selects its focused test and country-relative shared con
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
 })
+
+
+test('a Slovak city hub in the shared destination contract selects its localized SSR contract', () => {
+  const plan = selectTestPlan(['functions/[lang]/places/slovakia/bratislava.js'])
+  assert.deepEqual(plan.contractSlugs, ['/places/slovakia/bratislava'])
+  assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
+  assert.equal(plan.runFullGeography, false)
+  assert.equal(plan.runBuild, true)
+})

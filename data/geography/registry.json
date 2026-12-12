@@ -1,5 +1,5 @@
 {
-  "registry_version": 386,
+  "registry_version": 387,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12980,10 +12980,23 @@
         "it",
         "nl"
       ],
-      "localized_names": {},
-      "aliases": [],
-      "editorial_notes": "",
-      "created_from": "existing_page_inventory"
+      "localized_names": {
+        "cs": "Bratislava",
+        "de": "Bratislava",
+        "en": "Bratislava",
+        "es": "Bratislava",
+        "fr": "Bratislava",
+        "it": "Bratislava",
+        "nl": "Bratislava"
+      },
+      "aliases": [
+        "Pressburg",
+        "Prešporok",
+        "Pozsony"
+      ],
+      "editorial_notes": "Hlavní městská landing page a globální hub Bratislavy. Publikované samostatné památky pod městem se zobrazují v odděleném lokálním přehledu nad globálním nearest-eight.",
+      "created_from": "existing_page_inventory",
+      "discovery_scope": "global"
     },
     {
       "id": "sk-bratislava-castle",
@@ -13024,8 +13037,11 @@
         "Pressburg Castle",
         "Bratislava Castle"
       ],
-      "editorial_notes": "Samostatná památková destinace na hradním návrší nad Dunajem; historické sídlo, součást Slovenského národního muzea, korunovační tradice a barokní zahrada. Samostatná landing page navazuje na městskou stránku Bratislavy a je samostatným bodem pro evropskou síť souvisejících destinací.",
-      "created_from": "landmark_landing_page"
+      "editorial_notes": "Samostatná památková podstránka Bratislavy v lokální skupině landmarks; není kandidátem evropské globální sítě. Městský hub zobrazuje všechny publikované bratislavské památkové stránky v samostatném přehledu.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "sk-bytca",

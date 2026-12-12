@@ -14,6 +14,7 @@ const colosseumRoute=await import("../../functions/[lang]/places/italy/rome/colo
 const tivoliRoute=await import("../../functions/[lang]/places/italy/tivoli.js");
 const cerveteriRoute=await import("../../functions/[lang]/places/italy/cerveteri.js");
 const pragueRoute=await import("../../functions/[lang]/places/czechia/prague.js");
+const bratislavaRoute=await import("../../functions/[lang]/places/slovakia/bratislava.js");
 const eligible=d=>d.record_status==="active"&&["source_implemented","published"].includes(d.publication_status);
 const global=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope!=="local_cluster");
 const local=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope==="local_cluster");
@@ -249,4 +250,38 @@ test("Colosseum has seven valid localized SSR pages and joins only the Rome land
  const hubHtml=await hubResponse.text();
  assert.ok(hubHtml.includes(destination.route),"Rome hub links to the Colosseum");
  assert.ok(hubHtml.indexOf('id="destination-local-landmarks"')<hubHtml.indexOf('id="destination-discovery"'),"landmark index precedes unchanged global Nearest 8");
+});
+
+
+test("Bratislava is a global city hub with a separate localized index of its implemented landmarks",async()=>{
+ const city=registry.destinations.find(d=>d.id==="sk-bratislava");
+ const castle=registry.destinations.find(d=>d.id==="sk-bratislava-castle");
+ assert.ok(city,"Bratislava city hub exists");
+ assert.equal(city.type,"city");
+ assert.equal(city.discovery_scope,"global");
+ assert.equal(city.parent_id,null);
+ assert.deepEqual(Object.keys(city.localized_names).sort(),locales.slice().sort());
+ assert.ok(castle,"Bratislava Castle is registered");
+ assert.equal(castle.parent_id,city.id);
+ assert.equal(castle.discovery_scope,"local_cluster");
+ assert.equal(castle.local_discovery_mode,"nearest_eight");
+ assert.equal(castle.local_discovery_group,"landmarks");
+ for(const lang of locales){
+  const source=await bratislavaRoute.onRequestGet({params:{lang}});
+  assert.equal(source.status,200,lang);
+  const sourceHtml=await source.text();
+  const failures=inspectDestinationHtml(sourceHtml,{locale:lang,slug:city.route,name:"Bratislava",lat:"48.1436",lon:"17.1098",mapLat:"48.1436",mapLon:"17.1098",entityType:"City"});
+  assert.deepEqual(failures,[],lang+" Bratislava page contract: "+failures.join(", "));
+  assert.ok(sourceHtml.includes("Lukáš Perný"),lang+" hero photo author");
+  assert.ok(sourceHtml.includes("CC BY-SA 4.0"),lang+" hero photo licence");
+  const storyMatch=sourceHtml.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/);
+  assert.ok(storyMatch,lang+" editorial story exists");
+  assert.ok(storyMatch[1].length>=700&&storyMatch[1].length<=800,lang+" story length is "+storyMatch[1].length);
+  const response=await onRequest({request:new Request("https://europe-explorer.org/"+lang+city.route),next:async()=>new Response(sourceHtml,{headers:{"content-type":"text/html; charset=utf-8"}})});
+  const html=await response.text();
+  assert.match(html,/id="destination-local-landmarks"/,lang+" local landmark index");
+  assert.match(html,/id="destination-discovery"/,lang+" global nearest-eight remains");
+  assert.ok(html.indexOf('id="destination-local-landmarks"')<html.indexOf('id="destination-discovery"'),lang+" local index precedes global nearest-eight");
+  assert.ok(html.includes('href="/'+lang+castle.route+'"'),lang+" city links to Bratislava Castle");
+ }
 });
