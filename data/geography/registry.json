@@ -1,5 +1,5 @@
 {
-  "registry_version": 385,
+  "registry_version": 386,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -14274,6 +14274,55 @@
         "Kasteel Milotice"
       ],
       "editorial_notes": "Samostatná landmark destinace s parent_id null a globálním objevováním; bez mateřské stránky obce Milotice. Předchůdcem zámku byla vodní tvrz s dochovaným reliktem vodního příkopu. Bernard Ludvík Tovar z Enzesfeldu ji na konci 16. století přestavěl na renesanční čtyřkřídlý zámek. Po požáru roku 1663 následovala obnova s nárožními věžemi a dalším patrem. Karel Antonín Serényi uskutečnil barokní přestavbu ve dvou etapách 1719–1725 a 1738–1743; ve východním křídle vznikla salla terrena a reprezentační sál; areál dále zahrnuje přístupový most, jízdárnu, konírnu a dvě oranžerie. Francouzská barokní zahrada byla založena roku 1716. Zámek byl zpřístupněn veřejnosti v roce 1948. Souřadnice areálu 48.9547708,17.1429634 dle Archeologického atlasu státního zámku Milotice (NPÚ, Petr Vitula, 2020). Fotografie Zámek Milotice.JPG, autor Jan Vykopal, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.zamek-milotice.cz/cs/o-zamkku/historie-a-majitele ; https://www.zamek-milotice.cz/en/about/history ; https://iispp.npu.cz/mistest_public/documentDetail.htm?id=1414850 ; https://commons.wikimedia.org/wiki/File:Z%C3%A1mek_Milotice.JPG",
+      "created_from": "new_destination_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-slovanske-hradiste-mikulcice",
+      "name": "Slovanské hradiště Mikulčice",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/slovanske-hradiste-mikulcice",
+      "source_file": "functions/[lang]/places/czechia/slovanske-hradiste-mikulcice.js",
+      "coordinates": {
+        "lat": 48.8044167,
+        "lon": 17.0856944
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Slovanské hradiště Mikulčice",
+        "de": "Slawischer Burgwall Mikulčice",
+        "en": "Mikulčice Slavic Hillfort",
+        "es": "Yacimiento eslavo de Mikulčice",
+        "fr": "Site fortifié slave de Mikulčice",
+        "it": "Insediamento fortificato slavo di Mikulčice",
+        "nl": "Slavische burcht Mikulčice"
+      },
+      "aliases": [
+        "Mikulčice-Valy",
+        "Mikulčice Archaeopark",
+        "Slovanské hradiště Mikulčice-Valy",
+        "Mikulčice Slavic Hillfort",
+        "Slawischer Burgwall Mikulčice",
+        "Slavic Hillfort of Mikulčice",
+        "Mikulčice Archaeological Site",
+        "Velkomoravské Mikulčice"
+      ],
+      "editorial_notes": "Samostatná landmark destinace s parent_id null a discovery_scope global; bez mateřské stránky malé obce Mikulčice. V 8.–9. století významné opevněné mocenské a duchovní centrum Velké Moravy v nivě řeky Moravy. Aglomerace měla přibližně 50 ha, opevněné jádro s akropolí a předhradím asi 10 ha. Archeologicky doloženo 12 kostelů a více než 2 500 hrobů; odkryty pozůstatky knížecího paláce, trojlodní baziliky a dalších sakrálních staveb. Systematický výzkum začal roku 1954 a pokračuje. Souřadnice navigačního bodu vstupu do muzea 48.8044167,17.0856944 podle Archeologického atlasu Čech. Fotografie Mikulčice-Valy, III. kostel (1).jpg, autor Palickap, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.archeologickyatlas.cz/cs/lokace/mikulcice_ho_hradiste ; https://www.masaryk.info/slovanske-hradiste-mikulcice/?cont=130 ; https://isad.npu.cz/valy-31816 ; https://commons.wikimedia.org/wiki/File:Mikul%C4%8Dice-Valy%2C_III._kostel_%281%29.jpg",
       "created_from": "new_destination_page",
       "discovery_scope": "global"
     }
