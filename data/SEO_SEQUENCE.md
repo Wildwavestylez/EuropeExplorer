@@ -27,7 +27,7 @@ První společně potvrzené destinace v pořadí výroby:
 10. Adršpašské skály — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
 11. Prachovské skály — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
 12. Teplické skály — HOTOVO
-13. Krkonoše
+13. Krkonoše — HOTOVO (CI PASS; deploy workflow PASS; live URL not independently verified)
 14. Sněžka (samostatná stránka mimo stránku Krkonoš)
 15. Kuks
 16. Chotěboř
