@@ -39,6 +39,7 @@ test('Pacov renders seven localized SSR pages, map links, stories and eight disc
     for (const alternate of locales) assert.ok(html.includes('hreflang="' + alternate + '"'), locale + ': ' + alternate)
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale)
     assert.deepEqual(inspectDestinationHtml(html, { locale, slug, name: 'Pacov', lat, lon }), [])
+    assert.ok(html.indexOf('class="cta"') < html.indexOf('<figure class="photo-wrap">'), locale + ': primary map CTA must precede the hero photograph')
   }
 })
 
