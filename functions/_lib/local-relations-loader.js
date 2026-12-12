@@ -41,6 +41,7 @@ const loaders = {
   "sk-bratislava-slavin": () => import("../../data/geography/local-relations/sk-bratislava-slavin.json", { assert: { type: "json" } }),
   "sk-bratislava-st-martins-cathedral": () => import("../../data/geography/local-relations/sk-bratislava-st-martins-cathedral.json", { assert: { type: "json" } }),
   "sk-bratislava-stara-radnica": () => import("../../data/geography/local-relations/sk-bratislava-stara-radnica.json", { assert: { type: "json" } }),
+  "sk-bratislava-ufo": () => import("../../data/geography/local-relations/sk-bratislava-ufo.json", { assert: { type: "json" } }),
 };
 
 export async function getLocalLandmarkRelations(id) {
