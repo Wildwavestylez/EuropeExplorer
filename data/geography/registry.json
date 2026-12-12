@@ -1,5 +1,5 @@
 {
-  "registry_version": 380,
+  "registry_version": 381,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -14031,6 +14031,52 @@
         "Canal de Baťa"
       ],
       "editorial_notes": "Samostatná globální destinace typu destination_cluster pro historickou plavební vodní cestu Baťův kanál; parent_id null, bez mateřské stránky malé obce. Historický plavební úsek Otrokovice–Rohatec měří 51,8 km a má 14 plavebních komor; stavba probíhala 1934–1938. Původním účelem byla přeprava lignitu z Ratíškovic do Otrokovic a zavlažování. Nákladní čluny měly nosnost až 150 tun; nákladní provoz skončil na počátku 60. let, turistická obnova začala v 90. letech. Technickou zvláštností jsou Vnorovy, kde kanál kříží Moravu a potrubí pod říčním korytem propojuje hladiny. Reprezentativní bod 48.9539, 17.37298 je veřejný přístav Veselí nad Moravou (km 17,5), hlavní turistický nástupní bod; mapový zoom 10 dává širší přehled vodní cesty. Hero fotografie zachycuje plavební kanál mezi Strážnicí a Vnorovy; autor Fry72, Wikimedia Commons, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Plavebn%C3%AD_kan%C3%A1l,_Str%C3%A1%C5%BEnice_-_Vnorovy.jpg. Zdroje: https://www.batacanal.cz/vodni-cesta/historie.html ; https://www.batacanal.cz/pristav/veseli-nad-moravou.html ; https://batuvkanal.pmo.cz/cz/stranka/historie-plavebniho-kanalu/ ; https://commons.wikimedia.org/wiki/Category:Ba%C5%A5a_Canal.",
+      "created_from": "new_destination_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-palava",
+      "name": "Pálava",
+      "country_code": "CZ",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/palava",
+      "source_file": "functions/[lang]/places/czechia/palava.js",
+      "coordinates": {
+        "lat": 48.86944,
+        "lon": 16.65024
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pálava",
+        "de": "Pálava",
+        "en": "Pálava",
+        "es": "Pálava",
+        "fr": "Pálava",
+        "it": "Pálava",
+        "nl": "Pálava"
+      },
+      "aliases": [
+        "Pavlovské vrchy",
+        "Pavlov Hills",
+        "Pollauer Berge",
+        "Pálava Protected Landscape Area",
+        "CHKO Pálava"
+      ],
+      "editorial_notes": "Samostatná globální přírodní a krajinná destinace Pálava, nikoli město ani jednotlivá památka; parent_id null, bez mateřské stránky malé obce. CHKO Pálava byla vyhlášena 3. 5. 1976, má rozlohu přibližně 85 km² a zahrnuje vápencový hřeben Pavlovských vrchů, stepní svahy, lesy, vinice a nivu Dyje. Bílé vápence vznikly přibližně před 150 miliony let. Nejvyšší vrchol Děvín dosahuje přibližně 550 m n. m.; další rozpoznatelné body jsou zříceniny Děvičky a Sirotčí hrádek. Oblast obsahuje 17 maloplošných zvláště chráněných území a 8 evropsky významných lokalit Natura 2000. Roku 1986 se Pálava stala součástí biosférické rezervace UNESCO a od roku 2003 náleží k širší biosférické rezervaci Dolní Morava. Reprezentativní bod 48.86944,16.65024 označuje vrchol Děvína; zoom 11 poskytuje širší přehled Pavlovských vrchů. Hero fotografie: pohled ze Stolové hory na sever se Sirotčím hrádkem v popředí a Děvínem v pozadí; autor Tadeáš Bednarz, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://palava.aopk.gov.cz/charakteristika-oblasti/ ; https://palava.aopk.gov.cz/relief ; https://www.mikulov.cz/turista/sluzby/turisticke-cile/prirodni-zajimavost/chko-palava ; https://www.unesco.org/en/mab/lower-morava ; https://commons.wikimedia.org/wiki/File:View_from_Stolov%C3%A1_hora_to_the_north_in_the_morning.jpg",
       "created_from": "new_destination_page",
       "discovery_scope": "global"
     }
