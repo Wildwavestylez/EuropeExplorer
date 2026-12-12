@@ -218,6 +218,7 @@ const PLACES = [
   ['Bohumín', '/places/czechia/bohumin'],
   ['Bílovec', '/places/czechia/bilovec'],
   ['Český Těšín', '/places/czechia/cesky-tesin'],
+  ['Frenštát pod Radhoštěm', '/places/czechia/frenstat-pod-radhostem'],
   ['Frýdek-Místek', '/places/czechia/frydek-mistek'],
   ['Havířov', '/places/czechia/havirov'],
   ['Karviná', '/places/czechia/karvina'],
