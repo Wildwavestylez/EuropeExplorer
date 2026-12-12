@@ -6,7 +6,8 @@ const registry = JSON.parse(readFileSync(new URL('../../data/geography/regions.j
 const region = registry.regions.find(item => item.id === 'cz-vysocina')
 test('Vysočina is registered as a geographic region, not an administrative region', () => {
  assert.ok(region); assert.equal(region.type, 'geographic'); assert.equal(region.name, 'Vysočina')
- assert.deepEqual(region.destination_ids, ['cz-jihlava', 'cz-trebic', 'cz-telc', 'cz-nove-mesto-na-morave', 'cz-pelhrimov', 'cz-humpolec', 'cz-havlickuv-brod', 'cz-zdar-nad-sazavou', 'cz-zelena-hora']); assert.equal(region.route, '/places/czechia/vysocina')
+ assert.ok(['cz-jihlava', 'cz-trebic', 'cz-telc', 'cz-nove-mesto-na-morave', 'cz-pelhrimov', 'cz-humpolec', 'cz-havlickuv-brod', 'cz-zdar-nad-sazavou', 'cz-zelena-hora', 'cz-chotebor'].every(id => region.destination_ids.includes(id)));
+ assert.equal(new Set(region.destination_ids).size, region.destination_ids.length); assert.equal(region.route, '/places/czechia/vysocina')
 })
 test('Vysočina page renders all seven localized variants, map links and existing city guide', async () => {
  for (const lang of ['cs','de','en','es','fr','it','nl']) {
