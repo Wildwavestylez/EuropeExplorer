@@ -490,5 +490,5 @@ První společně potvrzené destinace v pořadí výroby:
 472. Eberndorf
 473. Bad Eisenkappel (Eisenkappel-Vellach)
 474. Feistritz ob Bleiburg
-475. Burg Griffen
+475. Griffen – městečko, hrad a krápníková jeskyně
 <!-- SEQUENCE_END -->
