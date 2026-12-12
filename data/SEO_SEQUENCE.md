@@ -384,4 +384,5 @@ První společně potvrzené destinace v pořadí výroby:
 366. Neufeld an der Leitha
 367. Purbach am Neusiedler See
 368. Sankt Margarethen im Burgenland
+369. Stegersbach
 <!-- SEQUENCE_END -->
