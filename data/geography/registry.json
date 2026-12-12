@@ -1,5 +1,5 @@
 {
-  "registry_version": 453,
+  "registry_version": 454,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -16329,6 +16329,52 @@
         "Martin, Slovensko"
       ],
       "editorial_notes": "Samostatná městská destinace Žilinského kraje v historickém regionu Turiec; bez mateřské stránky. Oficiální turistický portál Slovakia.travel uvádí GPS 49°03′55″N, 18°55′19″E (49.065278, 18.921944). Mapový výřez míří na Námestie SNP (49.0631, 18.9214; zoom 17). První písemná zmínka pochází z roku 1284. Martin se v 19. století stal centrem slovenského národního a kulturního života: roku 1861 zde bylo přijato Memorandum národa slovenského, roku 1863 vznikla Matica slovenská a 30. října 1918 byla přijata Martinská deklarace. Historickému centru dominuje někdejší župní budova z roku 1740, dnes Turčianská galerie; významné jsou také Národní dům, muzea Slovenského národního muzea a Národní hřbitov. Hero fotografie: Martin, náměstí SNP.jpg, Aktron, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/martin ; https://slovakia.travel/en/through-the-cradle-of-the-slovak-nation-martin ; https://www.snm.sk/en/about-us/mission-and-history ; https://commons.wikimedia.org/wiki/File:Martin,_n%C3%A1m%C4%9Bst%C3%AD_SNP.jpg",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-namestovo",
+      "name": "Námestovo",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/namestovo",
+      "source_file": "functions/[lang]/places/slovakia/namestovo.js",
+      "coordinates": {
+        "lat": 49.408333,
+        "lon": 19.483333
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Námestovo",
+        "de": "Námestovo",
+        "en": "Námestovo",
+        "es": "Námestovo",
+        "fr": "Námestovo",
+        "it": "Námestovo",
+        "nl": "Námestovo"
+      },
+      "aliases": [
+        "Namiestow",
+        "Namiestów",
+        "Námesztó",
+        "Namestovo",
+        "Námestovo"
+      ],
+      "editorial_notes": "Samostatná městská destinace Žilinského kraje v historické Oravě. Oficiální městská historie uvádí zakládací listinu z roku 1557 vydanou Františkem Thurzou, polohu na solné obchodní cestě do Polska, tržní privilegia udělená Marií Terezií 14. června 1776, význam výroby a obchodu s plátnem a zničení města při bojích 2. dubna 1945, při nichž zahynulo 64 obyvatel. Oravská přehrada byla dokončena roku 1953 a změnila podobu města i okolí. Z někdejší Slanice zůstalo návrší s barokním kostelem a kalvárií – Slanický ostrov umění; expozice Oravské galerie prezentují tradiční lidové umění a historii zatopených obcí. Reprezentativní souřadnice města 49.408333, 19.483333 vycházejí z oficiálního městského údaje 49°24'30 N, 19°29'00 E. Mapový výřez míří na historické jádro/Hviezdoslavovo námestie u kostela sv. Šimona a Júdu (49.4051, 19.4809; zoom 17). Hero fotografie Slanický ostrov umenia, Oravská priehrada.jpg, Oravská galéria v Dolnom Kubíne, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.namestovo.sk/sk/historia-mesta ; https://www.oravskagaleria.sk/oravska-galeria/priestory-oravska-galeria/slanicky-ostrov-umenia-namestovo/ ; https://slovakia.travel/slanicky-ostrov-umenia ; https://commons.wikimedia.org/wiki/File:Slanick%C3%BD_ostrov_umenia,_Oravsk%C3%A1_priehrada.jpg",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     }
