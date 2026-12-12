@@ -73,7 +73,7 @@ První společně potvrzené destinace v pořadí výroby:
 56. Hrad Bouzov — HOTOVO (CI #4342 PASS; Cloudflare deploy PASS; live URL not independently verified)
 57. Hrad Helfštýn — HOTOVO (CI #4348 PASS; Cloudflare deploy PASS; live URL not independently verified)
 58. Kroměříž – zahrady UNESCO — HOTOVO (CI #4352 PASS; Cloudflare deploy PASS; live URL not independently verified)
-59. Velehrad
+59. Velehrad — HOTOVO (CI #4360 PASS; Cloudflare deploy PASS; live URL not independently verified)
 60. Baťův kanál
 61. Pálava
 62. Hrad Vranov nad Dyjí
