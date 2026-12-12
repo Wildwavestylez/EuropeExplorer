@@ -1,5 +1,5 @@
 {
-  "registry_version": 435,
+  "registry_version": 436,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15662,6 +15662,52 @@
       ],
       "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez mateřské stránky. Reprezentativní bod je u historického maurského lázeňského pavilonu Hammam (48.909131, 18.172845), dokončeného roku 1888 podle návrhu Františka Schmoranz ml. na přání Ifigénie de Castries d’Harcourt. První písemný záznam o teplých pramenech pochází z roku 1247. Lázně vlastnila rodina Illésházyů 241 let; roku 1835 je koupil a modernizoval vídeňský finančník Juraj Sina. Hammam v maurském stylu obsahuje více než 1 200 obkladaček s iniciálami mecenášky. Hero fotografie: Trenčianske Teplice, Hammam.jpg, autor Jan Polák, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.teplice.sk/zakladne-informacie-o-meste.html ; https://www.kupele-teplice.sk/o-nas/historia/ ; https://www.kupele-teplice.sk/o-nas/hammam/ ; https://commons.wikimedia.org/wiki/File:Tren%C4%8Dianske_Teplice,_Hammam.jpg",
       "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-dubnica-nad-vahom",
+      "name": "Dubnica nad Váhom",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/dubnica-nad-vahom",
+      "source_file": "functions/[lang]/places/slovakia/dubnica-nad-vahom.js",
+      "coordinates": {
+        "lat": 48.962822,
+        "lon": 18.168372
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dubnica nad Váhom",
+        "de": "Dubnica nad Váhom",
+        "en": "Dubnica nad Váhom",
+        "es": "Dubnica nad Váhom",
+        "fr": "Dubnica nad Váhom",
+        "it": "Dubnica nad Váhom",
+        "nl": "Dubnica nad Váhom"
+      },
+      "aliases": [
+        "Dubnica",
+        "Dubnica nad Vahom",
+        "Dubnica nad Váhom, Slovakia",
+        "Dubnica nad Vahom, Slovakia",
+        "Dubnica nad Váhom, Slovensko"
+      ],
+      "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez mateřské stránky. Reprezentativní bod je u nádvoří Dubnického kaštela (48.962822, 18.168372), raně barokního sídla rodu Illésházyů budovaného v letech 1637–1642. První písemná zmínka o Dubnici se vztahuje k roku 1193; listina z roku 1276 uvádí kostel sv. Jakuba. Jozef Illésházy rozšířil kaštel a přilehlou zahradu proměnil ve francouzský park s oranžerií; později Sinaové park upravili v romantickém duchu. Dochovala se grotta, kamenné bludiště a dřevěná vyhlídková věž. V obnovené části sídlí Dubnické muzeum a galerie. Hero fotografie: Dubnica nad Váhom – manor house, courtyard and tower.jpg, autor Punteador, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.dubnica.eu/mesto/historia/ ; https://www.dubnica.eu/mesto/historia/dubnica-do-zaciatku-16-storocia/ ; https://www.kastiel.dubnica.eu/page/18344/historia-muzea ; https://www.dubnica.eu/udalosti-v-meste/aktuality/mesto-zacina-s-rekonstrukciou-kastiela-a-jeho-okolia-v-celkovej-hodnote-presahujucej-26-miliona-eur-4578sk.html ; https://commons.wikimedia.org/wiki/File:Dubnica_nad_V%C3%A1hom_%E2%80%93_manor_house,_courtyard_and_tower.jpg",
+      "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     }
   ],
