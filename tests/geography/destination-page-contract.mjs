@@ -13,6 +13,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/policka.js', slug: '/places/czechia/policka', name: 'Polička', lat: '49.7142', lon: '16.2653', mapLat: '49.7142', mapLon: '16.2653', entityType: 'City' },
   { file: 'czechia/vysoke-myto.js', slug: '/places/czechia/vysoke-myto', name: 'Vysoké Mýto', lat: '49.953525', lon: '16.160725', mapLat: '49.953525', mapLon: '16.160725', entityType: 'City' },
   { file: 'czechia/hlinsko.js', slug: '/places/czechia/hlinsko', name: 'Hlinsko', lat: '49.761', lon: '15.906', mapLat: '49.761', mapLon: '15.906', entityType: 'City' },
+  { file: 'czechia/chotebor.js', slug: '/places/czechia/chotebor', name: 'Chotěboř', lat: '49.72', lon: '15.67', mapLat: '49.72', mapLon: '15.67', entityType: 'City' },
   { file: 'czechia/holice.js', slug: '/places/czechia/holice', name: 'Holice', lat: '50.068306', lon: '15.986417', mapLat: '50.068306', mapLon: '15.986417', entityType: 'City' },
   { file: 'czechia/prelouc.js', slug: '/places/czechia/prelouc', name: 'Přelouč', lat: '50.0394989', lon: '15.5613497', mapLat: '50.0394989', mapLon: '15.5613497', entityType: 'City' },
   { file: 'czechia/dolni-morava.js', slug: '/places/czechia/dolni-morava', name: 'Dolní Morava', lat: '50.122063949', lon: '16.800498962', mapLat: '50.150536', mapLon: '16.832428', entityType: 'Place' },
