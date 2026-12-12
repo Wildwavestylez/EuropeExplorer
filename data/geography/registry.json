@@ -1,7 +1,7 @@
 {
-  "registry_version": 419,
+  "registry_version": 420,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-12T16:21:36.903Z",
   "supported_languages": [
     "cs",
     "de",
@@ -15153,7 +15153,53 @@
       "editorial_notes": "Samostatná městská destinace v Trnavském kraji v oblasti Záhoří, bez mateřské stránky. První písemná zmínka o sídle pochází z roku 1205, kdy je uváděno jako Wywar; středověký vodní hrad střežil Českou cestu mezi Uhrami a českými zeměmi. Roku 1736 koupil panství František Štěpán Lotrinský a v letech 1749–1754 nechal hrad přestavět na barokně-klasicistní letní sídlo Habsburků. V Holíči jsou také menhiry pocházející z pravěkého rondelu starého přibližně 5 500–6 500 let; zachovaný soubor tvoří 22 kamenů z původních 25 a největší měří 6,8 m. Kamenný větrný mlýn z 80. let 19. století je jediným zachovaným větrným mlýnem na Slovensku. Reprezentativní souřadnice města 48.8074333,17.1626167 odpovídají poloze městského úřadu uvedené v městském strategickém dokumentu. Mapový výřez je vystředěn na západní průčelí Holíčského zámku na souřadnicích 48.8086,17.1567. Hlavní fotografie zachycuje západní průčelí zámku s mostem přes příkop; autor Punteador, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.holic.sk/turisticke-centrum/holicsky-zamok/ ; https://www.holic.sk/turisticke-centrum/turisticke-miesta-v-meste/megality-menhiry/ ; https://slovakia.travel/en/slovak-stonehenge-is-in-holic ; https://slovakia.travel/kam-ist/skryte-zakutia-slovenska/veterny-mlyn-v-holici ; https://www.holic.sk/modules/file_storage/download.php?file=5ef800ad%7C533#page=24 ; https://commons.wikimedia.org/wiki/File:Hol%C3%AD%C4%8D_%E2%80%93_manor_house,_west_front_with_entrance_bridge.jpg.",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-smolenice",
+      "name": "Smolenice – zámek a jeskyně Driny",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/smolenice",
+      "source_file": "functions/[lang]/places/slovakia/smolenice.js",
+      "coordinates": {
+        "lat": 48.513611,
+        "lon": 17.4325
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Smolenice – zámek a jeskyně Driny",
+        "de": "Smolenice – Schloss und Höhle Driny",
+        "en": "Smolenice – Castle and Driny Cave",
+        "es": "Smolenice – castillo y cueva Driny",
+        "fr": "Smolenice – château et grotte Driny",
+        "it": "Smolenice – castello e grotta Driny",
+        "nl": "Smolenice – kasteel en grot Driny"
+      },
+      "aliases": [
+        "Smolenický zámok",
+        "Smolenice Castle",
+        "Driny Cave",
+        "Jaskyňa Driny",
+        "Smolenice"
+      ],
+      "editorial_notes": "Jedna společná turistická destinace zahrnující Smolenický zámek a jeskyni Driny; nejde o městskou mateřskou stránku ani o dvě samostatné landing pages. Zámek stojí na místě středověké pevnosti ze 14. století; současnou romantickou podobu začal budovat Jozef Pálffy na konci 19. století, stavbu přerušila první světová válka a po roce 1945 byla dokončena. Roku 1953 byl zámek předán Slovenské akademii věd. Jeskyně Driny je jedinou veřejnosti zpřístupněnou jeskyní západního Slovenska; prozkoumána 1929, otevřena 1935, turistická trasa 450 m. Reprezentativní souřadnice destinace odpovídají oficiálním GPS zámku 48°30′49″N 17°25′57″E (48.513611,17.4325); mapový výřez je vystředěn mezi zámkem a jeskyní (48.5070,17.4173; zoom 14), aby zachytil oba cíle jako jeden výlet. Hlavní fotografie Smolenice Castle.jpg, autor Ingo Mehling, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://smolenickyzamok.sav.sk/en/information/history/ ; https://www.ssj.sk/en/jaskyna/8-driny-cave ; https://slovakia.travel/en/smolenicky-zamok-chateau ; https://commons.wikimedia.org/wiki/File:Smolenice_Castle.jpg.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "global"
     }
   ],
-  "version": 392
+  "version": 393
 }
