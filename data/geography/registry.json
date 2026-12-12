@@ -1,5 +1,5 @@
 {
-  "registry_version": 436,
+  "registry_version": 437,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15708,6 +15708,55 @@
       ],
       "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez mateřské stránky. Reprezentativní bod je u nádvoří Dubnického kaštela (48.962822, 18.168372), raně barokního sídla rodu Illésházyů budovaného v letech 1637–1642. První písemná zmínka o Dubnici se vztahuje k roku 1193; listina z roku 1276 uvádí kostel sv. Jakuba. Jozef Illésházy rozšířil kaštel a přilehlou zahradu proměnil ve francouzský park s oranžerií; později Sinaové park upravili v romantickém duchu. Dochovala se grotta, kamenné bludiště a dřevěná vyhlídková věž. V obnovené části sídlí Dubnické muzeum a galerie. Hero fotografie: Dubnica nad Váhom – manor house, courtyard and tower.jpg, autor Punteador, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.dubnica.eu/mesto/historia/ ; https://www.dubnica.eu/mesto/historia/dubnica-do-zaciatku-16-storocia/ ; https://www.kastiel.dubnica.eu/page/18344/historia-muzea ; https://www.dubnica.eu/udalosti-v-meste/aktuality/mesto-zacina-s-rekonstrukciou-kastiela-a-jeho-okolia-v-celkovej-hodnote-presahujucej-26-miliona-eur-4578sk.html ; https://commons.wikimedia.org/wiki/File:Dubnica_nad_V%C3%A1hom_%E2%80%93_manor_house,_courtyard_and_tower.jpg",
       "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-beckov",
+      "name": "Hrad Beckov",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-beckov",
+      "source_file": "functions/[lang]/places/slovakia/hrad-beckov.js",
+      "coordinates": {
+        "lat": 48.7904,
+        "lon": 17.8985
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Beckov",
+        "de": "Burg Beckov",
+        "en": "Beckov Castle",
+        "es": "Castillo de Beckov",
+        "fr": "Château de Beckov",
+        "it": "Castello di Beckov",
+        "nl": "Kasteel Beckov"
+      },
+      "aliases": [
+        "Beckov Castle",
+        "Burg Beckov",
+        "Beckovský hrad",
+        "Blundus",
+        "Blondóc",
+        "Château de Beckov",
+        "Castello di Beckov",
+        "Kasteel Beckov"
+      ],
+      "editorial_notes": "Samostatná památková destinace na vápencovém bradle nad Váhem. Archeologické nálezy dokládají rané hradiště od 9. století; kamenný hrad se formoval ve 12. století a písemně je doložen roku 1264. Roku 1388 jej Zikmund Lucemburský daroval Stiborovi ze Stiboríc, za něhož vznikla reprezentativní horní a dolní část hradu; gotická kaple byla postavena roku 1410. Bánfiovci přidali renesanční prvky. Požár roku 1728 urychlil zánik rezidenční funkce. Národní kulturní památka od roku 1970, veřejnosti znovu přístupná od roku 1995. Souřadnice míří na hradní areál; sedm lokalizovaných SSR variant.",
+      "created_from": "landmark_landing_page",
       "discovery_scope": "global"
     }
   ],
