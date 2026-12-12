@@ -44,7 +44,7 @@ První společně potvrzené destinace v pořadí výroby:
 27. Dalešická přehrada — HOTOVO (CI #4115 PASS; Cloudflare deploy PASS)
 28. Mohelenská hadcová step — HOTOVO (CI #4124 PASS; Cloudflare deploy PASS)
 29. Žďárské vrchy — HOTOVO (CI #4137 PASS; Cloudflare deploy PASS)
-30. Bučovice
+30. Bučovice — HOTOVO (CI #4141 PASS; Cloudflare deploy PASS)
 31. Kuřim
 32. Moravský Krumlov
 33. Pohořelice
