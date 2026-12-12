@@ -1,5 +1,5 @@
 {
-  "registry_version": 314,
+  "registry_version": 315,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -11940,6 +11940,50 @@
       ],
       "discovery_scope": "global",
       "editorial_notes": "Samostatná přírodní destinace pokrývající českou i polskou část horského masivu; oddělená od budoucí samostatné stránky Sněžky. Reprezentativní bod 50.70000, 15.65000 slouží pro celkový mapový výřez pohoří, nikoli jako vrcholový bod. Krkonošský národní park vznikl v roce 1963 na ploše přibližně 550 km² včetně ochranného pásma, polský Karkonoski Park Narodowy v roce 1959; přeshraniční biosférická rezervace UNESCO od roku 1992. Charakteristické jsou arkto-alpínská tundra, ledovcové kary, horská rašeliniště, kleč, horské louky a vodopády. Rašeliniště Úpy a Pančavy jsou mokřady Ramsarské úmluvy od roku 1993. Zdroje: https://www.krkonose.eu/krkonossky-narodni-park ; https://www.krnap.cz/en ; https://www.krnap.cz/en/nature/phenomena/peatlands-and-wetlands/ ; https://www.krkonose.tourism.cz/encyklopedie/objekty1.phtml?id=76521&lng=6. Hero foto: Mike-fiesta, Krkonoše.jpg, Wikimedia Commons, CC BY-SA 4.0."
+    },
+    {
+      "id": "cz-snezka",
+      "name": "Sněžka",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/snezka",
+      "source_file": "functions/[lang]/places/czechia/snezka.js",
+      "coordinates": {
+        "lat": 50.7359658,
+        "lon": 15.7396608
+      },
+      "parent_id": "cz-krkonose",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sněžka",
+        "de": "Schneekoppe",
+        "en": "Sněžka",
+        "es": "Monte Sněžka",
+        "fr": "Mont Sněžka",
+        "it": "Monte Sněžka",
+        "nl": "Sněžka"
+      },
+      "aliases": [
+        "Schneekoppe",
+        "Śnieżka",
+        "Mount Snezka",
+        "Sněžka"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – nejvyšší hora České republiky, oddělená landing page mimo stránku Krkonoš. Reprezentativní souřadnice vrcholu 50.7359658, 15.7396608 podle oficiálního turistického portálu Krkonoše; mapový výřez používá zoom 15. Nadmořská výška 1 603 m. První doložený výstup se uvádí roku 1456; na vrcholu stojí kaple sv. Vavřince založená v 17. století a meteorologická stanice. Každoroční svatovavřinecká pouť 10. srpna. Lanovka z Pece pod Sněžkou přes Růžovou horu. Zdroje: https://www.krkonose.eu/snezka ; https://www.krkonose.eu/en/chapel-st-lawrence-snezka ; https://www.visitczechia.com/en-us/things-to-do/places/nature/mountains/c-snezka ; https://www.krnap.cz/media/jixjftw1/krnap_vrcholy_krkonoske_tundry_web.pdf. Hero foto: Pudelek, Wikimedia Commons, CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Sn%C4%9B%C5%BEka_(%C5%9Anie%C5%BCka,_Schneekoppe),_Krkono%C5%A1e_mountains.jpg.",
+      "discovery_scope": "global"
     }
   ],
   "version": 297
