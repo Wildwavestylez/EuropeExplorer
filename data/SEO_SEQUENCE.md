@@ -119,7 +119,7 @@ První společně potvrzené destinace v pořadí výroby:
 102. Hrad Uhrovec — HOTOVO (CI #4642 PASS: cílené sedmijazyčné SSR/SEO/map/photo testy a změnově vybrané kontroly PASS; prostorová/source-index synchronizace PASS; globální Nearest 8 regenerace PASS; destination photo index PASS; produkční build PASS; Cloudflare Pages production deployment PASS; page commit 058b97d3; sedmijazyčné story finalizace 1a99ffa7; registry commit 55ac0846; generated geography commit 18f4356b; veřejná URL nebyla nezávisle HTTP ověřena)
 103. Hrad Tematín — HOTOVO (CI #4647 PASS: sedmijazyčný SSR/SEO/map/photo contract PASS; cílené landmark testy PASS; prostorová/source-index synchronizace PASS; inkrementální přidání do spatial network PASS; globální Nearest 8 regenerace PASS; relation shards 8/8 ve všech sedmi jazycích; destination photo index PASS; produkční build PASS; Cloudflare Pages production deployment PASS; page commit fc5f27b4; registry scope fix dca37d15; generated geography commit 5d8731a4; veřejná URL nebyla nezávisle HTTP ověřena)
 104. Manínska tiesňava — HOTOVO (CI #4663: spatial/source-index synchronizace PASS; globální Nearest 8 regenerace PASS; destination photo index PASS; cílené testy PASS; produkční build PASS; Cloudflare Pages deploy PASS)
-105. Mohyla Milana Rastislava Štefánika
+105. Mohyla Milana Rastislava Štefánika — HOTOVO (CI #4669 PASS; produkční build PASS; Cloudflare Pages production deploy PASS; commit 8d7bf9da)
 106. Čadca
 107. Dolný Kubín
 108. Kysucké Nové Mesto
