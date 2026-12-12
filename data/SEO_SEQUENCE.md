@@ -296,4 +296,9 @@ První společně potvrzené destinace v pořadí výroby:
 279. Ebreichsdorf
 280. Traiskirchen
 281. Klášter Heiligenkreuz
+282. Hainburg an der Donau
+283. Schwechat
+284. Fischamend
+285. Mannersdorf am Leithagebirge
+286. Římské město Carnuntum
 <!-- SEQUENCE_END -->
