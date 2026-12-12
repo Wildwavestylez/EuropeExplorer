@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-bilovec",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-bohumin",
+        "name": "Bohumín",
+        "route": "/places/czechia/bohumin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-novy-jicin",
+        "name": "Neu Titschein",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Nesselsdorf",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-opava",
+        "name": "Troppau",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Friedeck-Mistek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-bohumin",
+        "name": "Oderberg",
+        "route": "/places/czechia/bohumin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Mährisch Weißkirchen",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-bohumin",
+        "name": "Bohumín",
+        "route": "/places/czechia/bohumin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-bohumin",
+        "name": "Bohumín",
+        "route": "/places/czechia/bohumin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-bohumin",
+        "name": "Bohumín",
+        "route": "/places/czechia/bohumin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-bohumin",
+        "name": "Bohumín",
+        "route": "/places/czechia/bohumin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-ostrava",
+        "name": "Ostrava",
+        "route": "/places/czechia/ostrava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-opava",
+        "name": "Opava",
+        "route": "/places/czechia/opava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-bohumin",
+        "name": "Bohumín",
+        "route": "/places/czechia/bohumin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-havirov",
+        "name": "Havířov",
+        "route": "/places/czechia/havirov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 31
+      }
+    ]
+  }
+}

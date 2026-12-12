@@ -15,6 +15,7 @@ const loaders = {
   "cz-beroun": () => import("../../data/geography/relations/cz-beroun.json", { assert: { type: "json" } }),
   "cz-bezdez": () => import("../../data/geography/relations/cz-bezdez.json", { assert: { type: "json" } }),
   "cz-bilina": () => import("../../data/geography/relations/cz-bilina.json", { assert: { type: "json" } }),
+  "cz-bilovec": () => import("../../data/geography/relations/cz-bilovec.json", { assert: { type: "json" } }),
   "cz-bitva-u-slavkova": () => import("../../data/geography/relations/cz-bitva-u-slavkova.json", { assert: { type: "json" } }),
   "cz-blansko": () => import("../../data/geography/relations/cz-blansko.json", { assert: { type: "json" } }),
   "cz-blatna": () => import("../../data/geography/relations/cz-blatna.json", { assert: { type: "json" } }),

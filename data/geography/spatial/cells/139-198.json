@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "cz-bilovec",
+      "name": "Bílovec",
+      "route": "/places/czechia/bilovec",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.756267,
+        "lon": 18.015792
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bílovec",
+        "de": "Bílovec",
+        "en": "Bílovec",
+        "es": "Bílovec",
+        "fr": "Bílovec",
+        "it": "Bílovec",
+        "nl": "Bílovec"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-bohumin",
       "name": "Bohumín",
       "route": "/places/czechia/bohumin",
