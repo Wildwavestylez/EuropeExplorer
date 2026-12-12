@@ -37,7 +37,9 @@ export function localClusterDiscoveryHtml(lang,id){
 }
 
 const LANDMARK_PHOTOS={
- "cz-lipnice":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Lipnice_nad_S%C3%A1zavou%2C_hrad%2C_p%C5%99es_%C4%8Dp._110_%2801%29.jpg/1280px-Lipnice_nad_S%C3%A1zavou%2C_hrad%2C_p%C5%99es_%C4%8Dp._110_%2801%29.jpg",alt:"Lipnice Castle above the historic town"},
+"cz-jaromerice-nad-rokytnou":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Z%C3%A1mek_Jarom%C4%9B%C5%99ice_nad_Rokytnou.jpg?width=1280",alt:"Baroque château and gardens in Jaroměřice nad Rokytnou"},
+ "cz-jaromerice-zamek":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Z%C3%A1mek_Jarom%C4%9B%C5%99ice_nad_Rokytnou.jpg?width=1280",alt:"Baroque château and gardens in Jaroměřice nad Rokytnou"},
+  "cz-lipnice":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Lipnice_nad_S%C3%A1zavou%2C_hrad%2C_p%C5%99es_%C4%8Dp._110_%2801%29.jpg/1280px-Lipnice_nad_S%C3%A1zavou%2C_hrad%2C_p%C5%99es_%C4%8Dp._110_%2801%29.jpg",alt:"Lipnice Castle above the historic town"},
  "cz-lipnice-nad-sazavou":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Lipnice_nad_S%C3%A1zavou%2C_hrad%2C_p%C5%99es_%C4%8Dp._110_%2801%29.jpg/1280px-Lipnice_nad_S%C3%A1zavou%2C_hrad%2C_p%C5%99es_%C4%8Dp._110_%2801%29.jpg",alt:"Lipnice Castle above the historic town"},
  "cz-prague-castle":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg/1280px-Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg",alt:"Prague Castle at night above the Vltava"},
  "cz-prague-charles-bridge":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Charles_Bridge_in_Old_Prague.jpg/1280px-Charles_Bridge_in_Old_Prague.jpg",alt:"Charles Bridge in Prague"},
@@ -88,6 +90,15 @@ fr:{hubTitle:"Découvrir les monuments de Prague",hubIntro:"Des guides dédiés 
 it:{hubTitle:"Scopri i monumenti di Praga",hubIntro:"Guide dedicate ai luoghi storici più significativi della città.",memberTitle:"Altri monumenti di Praga nelle vicinanze",memberIntro:"Continua verso altri monumenti di Praga oppure torna alla guida principale della città.",parent:"Torna alla guida di Praga",label:"Monumento di Praga"},
 nl:{hubTitle:"Ontdek de bezienswaardigheden van Praag",hubIntro:"Speciale gidsen voor de belangrijkste historische plekken van de stad.",memberTitle:"Andere bezienswaardigheden in Praag in de buurt",memberIntro:"Ontdek andere bezienswaardigheden in Praag of keer terug naar de stadsgids.",parent:"Terug naar de stadsgids van Praag",label:"Bezienswaardigheid in Praag"}
 };
+const JAROMERICE_LANDMARK_COPY={
+cs:{hubTitle:"Objevujte památky Jaroměřic",hubIntro:"Samostatný průvodce po barokním zámku a dalších významných místech města.",memberTitle:"Další památky Jaroměřic nad Rokytnou",memberIntro:"Pokračujte k dalším památkám v okolí nebo se vraťte na průvodce městem.",parent:"Zpět na průvodce městem",label:"Památka"},
+de:{hubTitle:"Sehenswürdigkeiten in Jaroměřice entdecken",hubIntro:"Ein eigener Führer zum Barockschloss und zu weiteren bedeutenden Orten der Stadt.",memberTitle:"Weitere Sehenswürdigkeiten in Jaroměřice",memberIntro:"Entdecke weitere Sehenswürdigkeiten in der Umgebung oder kehre zum Stadtführer zurück.",parent:"Zurück zum Stadtführer",label:"Sehenswürdigkeit"},
+en:{hubTitle:"Explore Jaroměřice's landmarks",hubIntro:"A dedicated guide to the Baroque château and other notable places in town.",memberTitle:"Other landmarks in Jaroměřice nad Rokytnou",memberIntro:"Continue to other nearby landmarks or return to the town guide.",parent:"Back to the town guide",label:"Landmark"},
+es:{hubTitle:"Descubre los monumentos de Jaroměřice",hubIntro:"Una guía dedicada al palacio barroco y a otros lugares destacados de la localidad.",memberTitle:"Otros monumentos de Jaroměřice nad Rokytnou",memberIntro:"Continúa hacia otros monumentos cercanos o vuelve a la guía de la localidad.",parent:"Volver a la guía de la localidad",label:"Monumento"},
+fr:{hubTitle:"Découvrir les monuments de Jaroměřice",hubIntro:"Un guide consacré au château baroque et aux autres lieux remarquables de la ville.",memberTitle:"Autres monuments de Jaroměřice nad Rokytnou",memberIntro:"Poursuivez vers d’autres monuments proches ou revenez au guide de la ville.",parent:"Retour au guide de la ville",label:"Monument"},
+it:{hubTitle:"Scopri i monumenti di Jaroměřice",hubIntro:"Una guida dedicata al castello barocco e agli altri luoghi importanti della città.",memberTitle:"Altri monumenti di Jaroměřice nad Rokytnou",memberIntro:"Continua verso altri monumenti vicini oppure torna alla guida della città.",parent:"Torna alla guida della città",label:"Monumento"},
+nl:{hubTitle:"Ontdek de bezienswaardigheden van Jaroměřice",hubIntro:"Een speciale gids voor het barokke kasteel en andere bijzondere plekken in de stad.",memberTitle:"Andere bezienswaardigheden in Jaroměřice nad Rokytnou",memberIntro:"Ontdek andere bezienswaardigheden in de buurt of keer terug naar de stadsgids.",parent:"Terug naar de stadsgids",label:"Bezienswaardigheid"}
+};
 export async function localLandmarkDiscoveryHtml(lang,id,options={}){
  const sourceRegistry=options.registry||registry;
  const loadRelations=options.loadRelations||getLocalLandmarkRelations;
@@ -95,7 +106,7 @@ export async function localLandmarkDiscoveryHtml(lang,id,options={}){
  const current=sourceRegistry.destinations.find(d=>d.id===id&&d.record_status==="active");if(!current)return "";
  const isHub=current.discovery_scope!=="local_cluster";
  const parentId=isHub?current.id:current.parent_id;
- const copy=(parentId==="cz-prague"?PRAGUE_LANDMARK_COPY:LANDMARK_COPY)[lang];if(!copy)return "";
+ const copy=(parentId==="cz-prague"?PRAGUE_LANDMARK_COPY:parentId==="cz-jaromerice-nad-rokytnou"?JAROMERICE_LANDMARK_COPY:LANDMARK_COPY)[lang];if(!copy)return "";
  let items=[],parent=null;
  if(isHub){
   items=sourceRegistry.destinations.filter(d=>eligibleLandmark(d)&&d.parent_id===current.id&&d.supported_languages.includes(lang)).sort((a,b)=>name(a,lang).localeCompare(name(b,lang)));
