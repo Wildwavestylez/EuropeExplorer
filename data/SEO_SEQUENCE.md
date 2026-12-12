@@ -486,4 +486,9 @@ První společně potvrzené destinace v pořadí výroby:
 468. Terra Mystica a Terra Montana – společná destinace
 469. Bunkermuseum Wurzenpass
 470. Rosegg – zámek, Tierpark a labyrint
+471. Bleiburg
+472. Eberndorf
+473. Bad Eisenkappel (Eisenkappel-Vellach)
+474. Feistritz ob Bleiburg
+475. Burg Griffen
 <!-- SEQUENCE_END -->
