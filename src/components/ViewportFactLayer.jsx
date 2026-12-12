@@ -46,6 +46,7 @@ const MAX_CACHE_ENTRIES = 24
 const VIEWPORT_BUFFER_RATIO = 0.2
 const VIEWPORT_DEBOUNCE_MS = 300
 const MIN_LIVE_POI_ZOOM = 12
+const MAX_SEO_CACHE_CELLS = 80
 
 const SEO_DESTINATION_ICONS = {
   city: seoCityIcon,
@@ -362,8 +363,14 @@ export default function ViewportFactLayer({ onSelectFact, onSourceTiming, lang =
             })
           seoCacheRef.current.set(cell.id, pending)
         }
-        return seoCacheRef.current.get(cell.id)
+        const cached = seoCacheRef.current.get(cell.id)
+        seoCacheRef.current.delete(cell.id)
+        seoCacheRef.current.set(cell.id, cached)
+        return cached
       }))
+      while (seoCacheRef.current.size > MAX_SEO_CACHE_CELLS) {
+        seoCacheRef.current.delete(seoCacheRef.current.keys().next().value)
+      }
       if (requestId !== seoRequestIdRef.current || !layerRef.current) return
 
       const visibleDestinations = results.flat().filter(destination =>
