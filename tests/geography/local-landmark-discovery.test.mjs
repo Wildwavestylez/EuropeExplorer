@@ -393,7 +393,7 @@ test("Bratislava Devín renders a seven-language landmark page and joins the loc
   assert.ok(html.includes("creativecommons.org/licenses/by/2.0/"),lang+": licence URL");
   assert.ok(html.includes('href="/'+lang+'/places/slovakia/bratislava"'),lang+": parent city route");
   assert.ok(html.includes("view=map"),lang+": map CTA");
-  const story=html.match(/<section class="story"[^>]*>[\\s\\S]*?<p>([\\s\\S]*?)<\\/p>/)?.[1];
+  const story=html.match(/<section class="story"[^>]*>[\s\S]*?<p>([\s\S]*?)<\/p>/)?.[1];
   assert.ok(story&&story.length>=700&&story.length<=800,lang+": editorial story length "+(story?.length||0));
   assert.equal(generated.relations["sk-bratislava-devin"][lang].length,8,lang+": eight local peers");
  }
