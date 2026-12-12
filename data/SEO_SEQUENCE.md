@@ -291,4 +291,9 @@ První společně potvrzené destinace v pořadí výroby:
 274. Haag
 275. St. Valentin
 276. Bazilika Sonntagberg
+277. Bad Vöslau
+278. Berndorf
+279. Ebreichsdorf
+280. Traiskirchen
+281. Klášter Heiligenkreuz
 <!-- SEQUENCE_END -->
