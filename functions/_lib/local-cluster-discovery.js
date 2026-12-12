@@ -81,6 +81,7 @@ const LANDMARK_PHOTOS={
   "sk-bratislava-modry-kostolik": { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Bratislava._Modr%C3%BD_kostol%C3%ADk._2019-06-01_15-41-00.jpg?width=1280", alt: "Blue-and-white Art Nouveau Church of St Elisabeth in Bratislava" },
   "sk-bratislava-slavin": { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Bratislava_Slavin_Memorial.jpg?width=1280", alt: "Slavín war memorial and military cemetery above Bratislava" },
   "sk-bratislava-devin": { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Dev%C3%ADn_Castle%2C_Bratislava.jpg?width=1280", alt: "Devín Castle on the rocky promontory above the Danube and Morava confluence" },
+  "sk-bratislava-ufo": { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Bratislava_-_Most_SNP_%28d%29.JPG?width=1280", alt: "UFO observation tower atop the SNP Bridge above the Danube in Bratislava" },
 };
 const LANDMARK_COPY={
 cs:{hubTitle:"Objevujte římské památky",hubIntro:"Samostatní průvodci po významných památkách Říma.",memberTitle:"Další blízké římské památky",memberIntro:"Pokračujte k dalším památkám v okolí nebo se vraťte na hlavní průvodce Římem.",parent:"Zpět na průvodce městem",label:"Památka"},
