@@ -1,5 +1,5 @@
 {
-  "registry_version": 381,
+  "registry_version": 382,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -14077,6 +14077,53 @@
         "CHKO Pálava"
       ],
       "editorial_notes": "Samostatná globální přírodní a krajinná destinace Pálava, nikoli město ani jednotlivá památka; parent_id null, bez mateřské stránky malé obce. CHKO Pálava byla vyhlášena 3. 5. 1976, má rozlohu přibližně 85 km² a zahrnuje vápencový hřeben Pavlovských vrchů, stepní svahy, lesy, vinice a nivu Dyje. Bílé vápence vznikly přibližně před 150 miliony let. Nejvyšší vrchol Děvín dosahuje přibližně 550 m n. m.; další rozpoznatelné body jsou zříceniny Děvičky a Sirotčí hrádek. Oblast obsahuje 17 maloplošných zvláště chráněných území a 8 evropsky významných lokalit Natura 2000. Roku 1986 se Pálava stala součástí biosférické rezervace UNESCO a od roku 2003 náleží k širší biosférické rezervaci Dolní Morava. Reprezentativní bod 48.86944,16.65024 označuje vrchol Děvína; zoom 11 poskytuje širší přehled Pavlovských vrchů. Hero fotografie: pohled ze Stolové hory na sever se Sirotčím hrádkem v popředí a Děvínem v pozadí; autor Tadeáš Bednarz, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://palava.aopk.gov.cz/charakteristika-oblasti/ ; https://palava.aopk.gov.cz/relief ; https://www.mikulov.cz/turista/sluzby/turisticke-cile/prirodni-zajimavost/chko-palava ; https://www.unesco.org/en/mab/lower-morava ; https://commons.wikimedia.org/wiki/File:View_from_Stolov%C3%A1_hora_to_the_north_in_the_morning.jpg",
+      "created_from": "new_destination_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-hrad-vranov-nad-dyji",
+      "name": "Hrad Vranov nad Dyjí",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/hrad-vranov-nad-dyji",
+      "source_file": "functions/[lang]/places/czechia/hrad-vranov-nad-dyji.js",
+      "coordinates": {
+        "lat": 48.892451,
+        "lon": 15.810755
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Vranov nad Dyjí",
+        "de": "Schloss Vranov nad Dyjí",
+        "en": "Vranov nad Dyjí Castle",
+        "es": "Castillo de Vranov nad Dyjí",
+        "fr": "Château de Vranov nad Dyjí",
+        "it": "Castello di Vranov nad Dyjí",
+        "nl": "Kasteel Vranov nad Dyjí"
+      },
+      "aliases": [
+        "Zámek Vranov nad Dyjí",
+        "Státní zámek Vranov nad Dyjí",
+        "Vranov nad Dyjí Castle",
+        "Vranov Chateau",
+        "Schloss Frain",
+        "Burg Frain"
+      ],
+      "editorial_notes": "Samostatná památková destinace typu landmark s parent_id null a discovery_scope global; bez mateřské stránky městyse Vranov nad Dyjí. Středověký pohraniční hrad, poprvé písemně připomínaný Kosmovou kronikou k roku 1100, byl po požáru roku 1665 přestavěn Althanny na barokní zámek. Michal Jan II. z Althannu pověřil přestavbou Johanna Bernharda Fischera z Erlachu. Monumentální Sál předků vznikal 1687–1695, s kupolovou freskou Johanna Michaela Rottmayra; kaple Nejsvětější Trojice byla postavena 1699–1700. V 19. století patřil panství rodům Mniszků a Stadnických a proslavila jej vranovská kamenina. Souřadnice 48.892451,15.810755 vycházejí z oficiální GPS na webu NPÚ. Mapa zoom 17. Hlavní fotografie: Vranov nad Dyjí Castle 01.jpg, autor Nxr-at, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.zamek-vranov.cz/cs/o-zamku/historie-hradu-a-zamku ; https://www.zamek-vranov.cz/en/about/history ; https://www.zamek-vranov.cz/cs/informace-pro-navstevniky/kontakt ; https://commons.wikimedia.org/wiki/File:Vranov_nad_Dyj%C3%AD_Castle_01.jpg",
       "created_from": "new_destination_page",
       "discovery_scope": "global"
     }

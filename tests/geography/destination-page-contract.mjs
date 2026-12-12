@@ -6,6 +6,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  * contract. Legacy pages remain publishable while they are migrated; every new city or landmark page is added here before release and verified across all seven locales.
  */
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'czechia/hrad-vranov-nad-dyji.js', slug: '/places/czechia/hrad-vranov-nad-dyji', name: 'Hrad Vranov nad Dyjí', lat: '48.892451', lon: '15.810755', mapLat: '48.892451', mapLon: '15.810755', entityType: 'TouristAttraction' },
   { file: 'czechia/palava.js', slug: '/places/czechia/palava', name: 'Pálava', lat: '48.86944', lon: '16.65024', mapLat: '48.86944', mapLon: '16.65024', entityType: 'Place' },
   { file: 'czechia/batuv-kanal.js', slug: '/places/czechia/batuv-kanal', name: 'Baťův kanál', lat: '48.9539', lon: '17.37298', mapLat: '48.9539', mapLon: '17.37298', entityType: 'Place' },
   { file: 'czechia/velehrad.js', slug: '/places/czechia/velehrad', name: 'Velehrad', lat: '49.103481', lon: '17.395453', mapLat: '49.103481', mapLon: '17.395453', entityType: 'Place' },
