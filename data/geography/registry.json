@@ -1,5 +1,5 @@
 {
-  "registry_version": 398,
+  "registry_version": 399,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -14747,7 +14747,59 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "sk-bratislava-ufo",
+      "name": "UFO – vyhlídková věž a restaurace",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/bratislava/ufo",
+      "source_file": "functions/[lang]/places/slovakia/bratislava/ufo.js",
+      "coordinates": {
+        "lat": 48.13683,
+        "lon": 17.10461
+      },
+      "parent_id": "sk-bratislava",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "UFO – vyhlídková věž a restaurace",
+        "de": "UFO – Aussichtsturm und Restaurant",
+        "en": "UFO – Observation Tower and Restaurant",
+        "es": "UFO – torre mirador y restaurante",
+        "fr": "UFO – tour panoramique et restaurant",
+        "it": "UFO – torre panoramica e ristorante",
+        "nl": "UFO – uitkijktoren en restaurant"
+      },
+      "aliases": [
+        "UFO",
+        "UFO Bratislava",
+        "UFO watch.taste.groove.",
+        "UFO Observation Tower",
+        "UFO Observation Deck",
+        "Most SNP UFO",
+        "Vyhliadková veža UFO",
+        "UFO Aussichtsturm",
+        "UFO Tower"
+      ],
+      "editorial_notes": "Samostatná památková podstránka Bratislavy v lokální skupině landmarks; parent_id odkazuje na Bratislavu. UFO je kruhová vyhlídková a restaurační konstrukce na vrcholu pylónu Mostu SNP, přibližně 95 m nad Dunajem; souřadnice 48.13683,17.10461, mapa zoom 17. Most byl navržen architekty Jozefem Lackem, Ladislavem Kušnírem a Ivanem Slameňem ve spolupráci s inženýry Arpádem Tesárem a Jozefem Zvarou, stavba probíhala 1967–1972 a most byl otevřen 26. 8. 1972. Kavárna Bystrica zde fungovala 1974–2003; následovala rekonstrukce. Most SNP je od roku 2018 národní kulturní památkou. Fotografie: C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.u-f-o.sk/history ; https://www.u-f-o.sk/facts ; https://www.visitbratislava.com/sights-attractions/ufo/ ; https://slovakia.travel/en/the-slovak-national-uprising-bridge-in-bratislava ; https://commons.wikimedia.org/wiki/File:Bratislava_-_Most_SNP_(d).JPG",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
-  "version": 382
+  "version": 383
 }
