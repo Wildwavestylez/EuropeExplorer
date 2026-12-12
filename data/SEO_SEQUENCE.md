@@ -84,7 +84,7 @@ První společně potvrzené destinace v pořadí výroby:
 67. Bratislava – přepracovat na hlavní městskou stránku s podstránkami po vzoru Říma a Prahy — HOTOVO (CI #4395 localized page contract/tests/build PASS; CI #4396 global/local relation generation, build and Cloudflare Pages deploy PASS; live URL not independently verified)
 68. Bratislavský hrad – podstránka Bratislavy; použít a přepracovat existující soubor functions/[lang]/places/slovakia/bratislava/castle.js, nevytvářet duplicitní soubor ani URL — HOTOVO (CI #4401 localized SSR contract + castle tests PASS; production build PASS; Cloudflare Pages deploy PASS; live URL not independently verified)
 69. Dóm sv. Martina – podstránka Bratislavy — HOTOVO (CI #4412 local landmark graph + production build PASS; CI #4415 seven-locale SSR/page contract tests PASS; Cloudflare Pages deploy skipped because deployment secrets are unavailable; live URL not independently verified)
-70. Stará radnica – podstránka Bratislavy
+70. Stará radnica – podstránka Bratislavy — HOTOVO (CI #4430 PASS; commit a16f21aa)
 71. Primaciální palác – podstránka Bratislavy
 72. Nábrežie Eurovea – podstránka Bratislavy
 73. Grasalkovičův palác – podstránka Bratislavy
