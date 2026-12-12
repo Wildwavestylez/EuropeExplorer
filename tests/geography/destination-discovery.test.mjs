@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };
 import relations from "./relation-shard-fixture.mjs";
 import {destinationDiscoveryHtml} from "../../functions/_lib/destination-discovery.js";
-import {localClusterDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
+import {localClusterDiscoveryHtml,localLandmarkDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
 import {getLocalLandmarkRelations} from "../../functions/_lib/local-relations-loader.js";
 import ladispoliRelations from "../../data/geography/relations/it-ladispoli.json" with { type: "json" };
 import {onRequest} from "../../functions/[lang]/places/_middleware.js";
@@ -290,6 +290,9 @@ test("Bratislava is a global city hub with a separate localized index of its imp
   assert.ok(html.indexOf('id="destination-local-landmarks"')<html.indexOf('id="destination-discovery"'),lang+" local index precedes global nearest-eight");
   assert.ok(html.includes('href="/'+lang+castle.route+'"'),lang+" city links to Bratislava Castle");
   assert.ok(html.includes('href="/'+lang+ufo.route+'"'),lang+" city links to the UFO observation tower");
+  const bratislavaLandmarkCards=await localLandmarkDiscoveryHtml(lang,city.id);
+  assert.ok(bratislavaLandmarkCards.includes('href="/'+lang+ufo.route+'"'),lang+" UFO appears in the city landmark cards");
+  assert.ok(bratislavaLandmarkCards.includes("Bratislava_-_Most_SNP_%28d%29.JPG"),lang+" UFO card has its verified Wikimedia thumbnail");
   const ufoRoute=await import("../../"+ufo.source_file);
   const ufoSource=await ufoRoute.onRequestGet({params:{lang}});
   assert.equal(ufoSource.status,200,lang+" UFO route");
