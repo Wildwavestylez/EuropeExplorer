@@ -20,6 +20,7 @@ test('Veľký Meder has seven localized stories, licensed Thermal Corvinus photo
     assert.equal(response.status, 200, locale)
     const html = await response.text()
     assert.ok(html.includes('1280px-Nagymegyer137.JPG'), locale + ': Thermal Corvinus image')
+    assert.ok(html.includes('Thermal Corvinus'), locale + ': destination identity is present')
     assert.ok(html.includes('Szeder László'), locale + ': image author')
     assert.ok(html.includes('CC BY-SA 4.0'), locale + ': image licence')
     assert.ok(html.includes('47.846431') && html.includes('17.761395') && html.includes('zoom=16'), locale + ': thermal complex map focus')
