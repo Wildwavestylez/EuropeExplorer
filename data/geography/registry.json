@@ -1,5 +1,5 @@
 {
-  "registry_version": 382,
+  "registry_version": 383,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -14124,6 +14124,57 @@
         "Burg Frain"
       ],
       "editorial_notes": "Samostatná památková destinace typu landmark s parent_id null a discovery_scope global; bez mateřské stránky městyse Vranov nad Dyjí. Středověký pohraniční hrad, poprvé písemně připomínaný Kosmovou kronikou k roku 1100, byl po požáru roku 1665 přestavěn Althanny na barokní zámek. Michal Jan II. z Althannu pověřil přestavbou Johanna Bernharda Fischera z Erlachu. Monumentální Sál předků vznikal 1687–1695, s kupolovou freskou Johanna Michaela Rottmayra; kaple Nejsvětější Trojice byla postavena 1699–1700. V 19. století patřil panství rodům Mniszků a Stadnických a proslavila jej vranovská kamenina. Souřadnice 48.892451,15.810755 vycházejí z oficiální GPS na webu NPÚ. Mapa zoom 17. Hlavní fotografie: Vranov nad Dyjí Castle 01.jpg, autor Nxr-at, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.zamek-vranov.cz/cs/o-zamku/historie-hradu-a-zamku ; https://www.zamek-vranov.cz/en/about/history ; https://www.zamek-vranov.cz/cs/informace-pro-navstevniky/kontakt ; https://commons.wikimedia.org/wiki/File:Vranov_nad_Dyj%C3%AD_Castle_01.jpg",
+      "created_from": "new_destination_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-hrad-bitov",
+      "name": "Hrad Bítov",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/hrad-bitov",
+      "source_file": "functions/[lang]/places/czechia/hrad-bitov.js",
+      "coordinates": {
+        "lat": 48.943649,
+        "lon": 15.700588
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Bítov",
+        "de": "Burg Bítov",
+        "en": "Bítov Castle",
+        "es": "Castillo de Bítov",
+        "fr": "Château de Bítov",
+        "it": "Castello di Bítov",
+        "nl": "Kasteel Bítov"
+      },
+      "aliases": [
+        "Bítov",
+        "Bitov",
+        "Bítov Castle",
+        "Castle of Bítov",
+        "Burg Bítov",
+        "Burg Vöttau",
+        "Schloss Vöttau",
+        "Vöttau Castle",
+        "Castillo de Bítov",
+        "Château de Bítov"
+      ],
+      "editorial_notes": "Samostatná památková destinace typu landmark s parent_id null a discovery_scope global; bez mateřské stránky malé obce Bítov. Hrad stojí na skalnatém ostrohu nad Želetavkou před jejím soutokem s Dyjí. Vznikl v 11. století jako přemyslovská pohraniční pevnost; první zmínka se tradičně spojuje s listinou z roku 1046, jejíž dochované znění je pozdější falzum. Ve 13. století se stal kamenným správním a obranným centrem Bítovské provincie. Lichtenburkové hrad rozšířili, Jankovští z Vlašimi přinesli renesanční úpravy a zbrojnici, za Daunů získal v 19. století novogotickou podobu. Poslední soukromý majitel Jiří Haas z Hasenfelsu shromáždil neobvyklou sbírku vycpaných psů. Reprezentativní souřadnice 48.943649,15.700588 odpovídají GPS hradu; mapa zoom 16. Hlavní fotografie: Hrad bitov.JPG, autor Lubor Kemza, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.hrad-bitov.cz/cs/o-hradu/historie ; https://www.hrad-bitov.cz/en/about/history ; https://www.hrad-bitov.cz/cs/informace-pro-navstevniky/jak-se-k-nam-dostanete ; https://commons.wikimedia.org/wiki/File:Hrad_bitov.JPG",
       "created_from": "new_destination_page",
       "discovery_scope": "global"
     }
