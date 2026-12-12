@@ -235,6 +235,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/valasske-klobouky.js', slug: '/places/czechia/valasske-klobouky', name: 'Valašské Klobouky', lat: '49.140181', lon: '18.007964', mapLat: '49.140181', mapLon: '18.007964', entityType: 'City' },
   { file: 'czechia/bilovec.js', slug: '/places/czechia/bilovec', name: 'Bílovec', lat: '49.756267', lon: '18.015792', mapLat: '49.756267', mapLon: '18.015792', entityType: 'City' },
   { file: 'czechia/frenstat-pod-radhostem.js', slug: '/places/czechia/frenstat-pod-radhostem', name: 'Frenštát pod Radhoštěm', lat: '49.548347', lon: '18.2107806', mapLat: '49.54708', mapLon: '18.21165', entityType: 'City' },
+  { file: 'czechia/pustevny.js', slug: '/places/czechia/pustevny', name: 'Pustevny', lat: '49.4896744', lon: '18.2654061', mapLat: '49.4896744', mapLon: '18.2654061', entityType: 'TouristAttraction' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
