@@ -1,5 +1,5 @@
 {
-  "registry_version": 427,
+  "registry_version": 428,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15426,6 +15426,58 @@
       ],
       "editorial_notes": "Samostatná tematická destination_cluster přes několik administrativních regionů, nikoli město ani podstránka jedné obce; parent_id null a globální discovery scope. Malý Dunaj je nížinná řeka, která se od hlavního toku Dunaje odděluje v Bratislavě a u Kolárova se vlévá do Váhu; délka je v oficiálních turistických zdrojích uváděna přibližně 128 km. Společná destinace propojuje pět zachovaných historických vodních mlýnů: kolové mlýny Jelka, Tomášikovo a Jahodná; mlýn na Klátovském rameni u Dunajského Klátova; plovoucí lodní mlýn v Kolárově. Tomášikovský mlýn postavil János Maticza roku 1893, dochovalo se původní zařízení se spodním náhonem. V Jelce jsou písemné doklady od roku 1894; původně lodní mlýn byl přestavěn na kolový a rekonstruován. Kolárovský lodní mlýn byl zrekonstruován v loděnicích Komárno roku 1982, spočívá na dvou člunech a přístup vede přes 86m krytý dřevěný most. Mlýn v Dunajském Klátově stojí na Klátovském rameni, nikoli přímo na hlavním toku; plavba v tomto chráněném rameni je zakázána. Mlýn v Jahodné není běžně přístupný veřejnosti. Hero fotografie: Vodný kolový mlyn Tomášikovo 01.jpg, autor ŽupaBA VUCBA, Wikimedia Commons, CC BY 2.0. Souřadnice clusteru jsou přibližným geografickým středem pěti mlýnů; mapový výřez zoom 9. Zdroje: https://www.bratislavaregion.travel/poi/6590/rieka-maly-dunaj ; https://www.mapa.bratislavaregion.travel/maly-dunaj/index.php/vodnemlyny/ ; https://www.muzeumgalanta.sk/vystavy-a-podujatia/stale-expozicie/mlyny-a-mlynarske-remeslo/ ; https://www.muzeumgalanta.sk/vystavy-a-podujatia/vysunute-expozicie/vodny-mlyn-v-tomasikove/ ; https://slovakia.travel/en/things-to-see-and-do/admire-slovakia-indoors/boat-mill-and-wooden-bridge-in-kolarovo ; https://slovakia.travel/kolovy-mlyn-v-jahodnej ; https://slovakia.travel/vodny-mlyn-pri-dunajskom-klatove ; https://commons.wikimedia.org/wiki/File:Vodn%C3%BD_kolov%C3%BD_mlyn_Tom%C3%A1%C5%A1ikovo_01.jpg",
       "created_from": "new_destination_cluster_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-dobra-voda",
+      "name": "Hrad Dobrá Voda",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-dobra-voda",
+      "source_file": "functions/[lang]/places/slovakia/hrad-dobra-voda.js",
+      "coordinates": {
+        "lat": 48.609547,
+        "lon": 17.528934
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Dobrá Voda",
+        "de": "Burg Dobrá Voda",
+        "en": "Dobrá Voda Castle",
+        "es": "Castillo de Dobrá Voda",
+        "fr": "Château de Dobrá Voda",
+        "it": "Castello di Dobrá Voda",
+        "nl": "Kasteel Dobrá Voda"
+      },
+      "aliases": [
+        "Dobrovodský hrad",
+        "Dobrá Voda Castle",
+        "Castle Dobrá Voda",
+        "Burg Dobrá Voda",
+        "Guttenstein",
+        "Gutenstein",
+        "Jókő",
+        "Jokw",
+        "Joku",
+        "Bona Aqua",
+        "Dobra Woda"
+      ],
+      "editorial_notes": "Samostatná památková destinace typu landmark s parent_id null a discovery_scope global; bez mateřské stránky malé obce Dobrá Voda. Hrad vznikl na konci 13. století na místě staršího hradiště a střežil cestu přes hřeben Malých Karpat. První písemná zmínka pochází z roku 1316, kdy jej držel Matúš Čák Trenčianský. Ve 14. století přibylo opevnění a kaple, později předhradí a dolní nádvoří s baštami. V 17. století se o obnovu zasloužila Judita Amadeová. Hrad poškodilo Rákócziho povstání; požár roku 1762 urychlil jeho zánik. Koncem 18. století sloužil ještě jako vězení. Zachovaly se zbytky obvodových zdí, věží a opevnění. Reprezentativní souřadnice 48.609547,17.528934; mapový výřez zoom 16. Hlavní fotografie: Castle Dobrá Voda (7209).jpg, autor Kandy Talbot, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.obecdobravoda.eu/organizacie/hrad-dobra-voda/ ; https://slovakia.travel/dobrovodsky-hrad ; https://www.hrady.sk/dobra-voda?castle=40 ; https://commons.wikimedia.org/wiki/File:Castle_Dobr%C3%A1_Voda_%287209%29.jpg",
+      "created_from": "new_destination_page",
       "discovery_scope": "global"
     }
   ],
