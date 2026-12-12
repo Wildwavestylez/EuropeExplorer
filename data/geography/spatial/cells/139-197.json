@@ -33,6 +33,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-bucovice",
+      "name": "Bučovice",
+      "route": "/places/czechia/bucovice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1502586,
+        "lon": 17.0030547
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bučovice",
+        "de": "Bučovice",
+        "en": "Bučovice",
+        "es": "Bučovice",
+        "fr": "Bučovice",
+        "it": "Bučovice",
+        "nl": "Bučovice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-holesov",
       "name": "Holešov",
       "route": "/places/czechia/holesov",

@@ -27,6 +27,7 @@ const loaders = {
   "cz-brno": () => import("../../data/geography/relations/cz-brno.json", { assert: { type: "json" } }),
   "cz-broumov": () => import("../../data/geography/relations/cz-broumov.json", { assert: { type: "json" } }),
   "cz-bruntal": () => import("../../data/geography/relations/cz-bruntal.json", { assert: { type: "json" } }),
+  "cz-bucovice": () => import("../../data/geography/relations/cz-bucovice.json", { assert: { type: "json" } }),
   "cz-bystrice-nad-pernstejnem": () => import("../../data/geography/relations/cz-bystrice-nad-pernstejnem.json", { assert: { type: "json" } }),
   "cz-caslav": () => import("../../data/geography/relations/cz-caslav.json", { assert: { type: "json" } }),
   "cz-cernosice": () => import("../../data/geography/relations/cz-cernosice.json", { assert: { type: "json" } }),

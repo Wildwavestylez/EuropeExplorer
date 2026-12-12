@@ -11,6 +11,14 @@
         "distance_km": 9
       },
       {
+        "id": "cz-bucovice",
+        "name": "Bučovice",
+        "route": "/places/czechia/bucovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "cz-vyskov",
         "name": "Vyškov",
         "route": "/places/czechia/vyskov",
@@ -57,14 +65,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "cz-moravian-karst",
-        "name": "Moravský kras",
-        "route": "/places/czechia/moravsky-kras",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 26
       }
     ],
     "de": [
@@ -74,6 +74,14 @@
         "route": "/places/czechia/bitva-u-slavkova",
         "country_code": "CZ",
         "type": "historic_area",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-bucovice",
+        "name": "Bučovice",
+        "route": "/places/czechia/bucovice",
+        "country_code": "CZ",
+        "type": "city",
         "distance_km": 9
       },
       {
@@ -123,14 +131,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26
-      },
-      {
-        "id": "cz-moravian-karst",
-        "name": "Mährischer Karst",
-        "route": "/places/czechia/moravsky-kras",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 26
       }
     ],
     "en": [
@@ -140,6 +140,14 @@
         "route": "/places/czechia/bitva-u-slavkova",
         "country_code": "CZ",
         "type": "historic_area",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-bucovice",
+        "name": "Bučovice",
+        "route": "/places/czechia/bucovice",
+        "country_code": "CZ",
+        "type": "city",
         "distance_km": 9
       },
       {
@@ -188,14 +196,6 @@
         "route": "/places/czechia/hustopece",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "cz-moravian-karst",
-        "name": "Moravian Karst",
-        "route": "/places/czechia/moravsky-kras",
-        "country_code": "CZ",
-        "type": "destination_cluster",
         "distance_km": 26
       }
     ],
@@ -209,6 +209,14 @@
         "distance_km": 9
       },
       {
+        "id": "cz-bucovice",
+        "name": "Bučovice",
+        "route": "/places/czechia/bucovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "cz-vyskov",
         "name": "Vyškov",
         "route": "/places/czechia/vyskov",
@@ -254,14 +262,6 @@
         "route": "/places/czechia/hustopece",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "cz-moravian-karst",
-        "name": "Karst de Moravia",
-        "route": "/places/czechia/moravsky-kras",
-        "country_code": "CZ",
-        "type": "destination_cluster",
         "distance_km": 26
       }
     ],
@@ -275,6 +275,14 @@
         "distance_km": 9
       },
       {
+        "id": "cz-bucovice",
+        "name": "Bučovice",
+        "route": "/places/czechia/bucovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
         "id": "cz-vyskov",
         "name": "Vyškov",
         "route": "/places/czechia/vyskov",
@@ -320,14 +328,6 @@
         "route": "/places/czechia/hustopece",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "cz-moravian-karst",
-        "name": "Karst morave",
-        "route": "/places/czechia/moravsky-kras",
-        "country_code": "CZ",
-        "type": "destination_cluster",
         "distance_km": 26
       }
     ],
@@ -341,69 +341,11 @@
         "distance_km": 9
       },
       {
-        "id": "cz-vyskov",
-        "name": "Vyškov",
-        "route": "/places/czechia/vyskov",
+        "id": "cz-bucovice",
+        "name": "Bučovice",
+        "route": "/places/czechia/bucovice",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "cz-brno",
-        "name": "Brno",
-        "route": "/places/czechia/brno",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "cz-spilberk",
-        "name": "Špilberk",
-        "route": "/places/czechia/brno/spilberk",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 21
-      },
-      {
-        "id": "cz-zidlochovice",
-        "name": "Židlochovice",
-        "route": "/places/czechia/zidlochovice",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "cz-kyjov",
-        "name": "Kyjov",
-        "route": "/places/czechia/kyjov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "cz-hustopece",
-        "name": "Hustopeče",
-        "route": "/places/czechia/hustopece",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "cz-moravian-karst",
-        "name": "Carso moravo",
-        "route": "/places/czechia/moravsky-kras",
-        "country_code": "CZ",
-        "type": "destination_cluster",
-        "distance_km": 26
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-bitva-u-slavkova",
-        "name": "Slag bij Austerlitz",
-        "route": "/places/czechia/bitva-u-slavkova",
-        "country_code": "CZ",
-        "type": "historic_area",
         "distance_km": 9
       },
       {
@@ -453,13 +395,71 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 26
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Slag bij Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 9
       },
       {
-        "id": "cz-moravian-karst",
-        "name": "Moravische Karst",
-        "route": "/places/czechia/moravsky-kras",
+        "id": "cz-bucovice",
+        "name": "Bučovice",
+        "route": "/places/czechia/bucovice",
         "country_code": "CZ",
-        "type": "destination_cluster",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-vyskov",
+        "name": "Vyškov",
+        "route": "/places/czechia/vyskov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
         "distance_km": 26
       }
     ]
