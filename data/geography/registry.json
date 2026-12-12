@@ -1,5 +1,5 @@
 {
-  "registry_version": 431,
+  "registry_version": 432,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15570,6 +15570,51 @@
         "Partizánske, Slovensko"
       ],
       "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez mateřské stránky. Oficiální datum vzniku města se váže k 8. srpnu 1938, kdy začaly první výkopové práce pro obuvnický závod firmy Baťa v katastru Šimonovan; původně osada Baťovany získala status města v roce 1948 a 9. února 1949 byla přejmenována na Partizánske. Reprezentativní bod je u kostela Božského Srdce Ježíšova na ose Námestie SNP (48.622758, 18.379440), mapový výřez zoom 16. Městský urbanismus vychází z funkcionalistického plánu Jiřího Voženílka a staveb Vladimíra Karfíka. Hlavní památky: kostel Božského Srdce Ježíšova (1943–1949), baťovská obytná kolonie a Červená ulica, Vodný hrad v Šimonovanoch s kořeny ve 13. století. Hero fotografie: Partizánske – kostol Božského Srdca Ježišovho 1.jpg, autor Mutichou, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.partizanske.sk/module_page/298959_234/2/o-meste-0.html ; https://www.partizanske.sk/pamatihodnosti-a-zaujimavosti.html ; https://www.partizanske.sk/pamatniky.html ; https://commons.wikimedia.org/wiki/File:Partiz%C3%A1nske_-_kostol_Bo%C5%BEsk%C3%A9ho_Srdca_Je%C5%BEi%C5%A1ovho_1.jpg",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-puchov",
+      "name": "Púchov",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/puchov",
+      "source_file": "functions/[lang]/places/slovakia/puchov.js",
+      "coordinates": {
+        "lat": 49.1198,
+        "lon": 18.32523
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Púchov",
+        "de": "Púchov",
+        "en": "Púchov",
+        "es": "Púchov",
+        "fr": "Púchov",
+        "it": "Púchov",
+        "nl": "Púchov"
+      },
+      "aliases": [
+        "Puchov",
+        "Púchov, Slovakia",
+        "Puchov, Slovakia",
+        "Púchov, Slovensko"
+      ],
+      "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez mateřské stránky. Reprezentativní bod je u historického Župného domu (49.119800, 18.325230), barokově-klasicistní budovy z konce 18. století, původně solného skladu a úřadu, dnes sídla expozice Púchovské kultury. První písemná zmínka o městě pochází z roku 1243. Púchovská kultura je doložena archeologickými nálezy z Púchovské skály a její rozkvět spadá do doby laténské. Město je spojeno také s tradicí modrotisku; dílna se do Púchova přestěhovala roku 1898 a modrotisk byl roku 2018 zapsán na seznam nehmotného kulturního dědictví UNESCO. Hero fotografie: Púchov Župný dom.jpg, autor Peter Mikšík, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.puchov.sk/kulturne-a-historicke-pamiatky/ll/0/sm/0/mid/296854/md0/4/md1/2026/.html ; https://www.puchov.sk/historia-mesta-0/mid/296854/md0/6/md1/2024/.html ; https://slovakia.travel/en/puchov ; https://muzeumpb.sk/hlavna-stranka/expozicie-a-dlhodobe-vystavy/puchov-archeologia.html ; https://commons.wikimedia.org/wiki/File:Púchov_Župný_dom.jpg",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     }
