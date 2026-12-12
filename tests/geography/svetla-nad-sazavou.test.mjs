@@ -7,16 +7,6 @@ import { onRequestGet } from '../../functions/[lang]/places/czechia/svetla-nad-s
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const slug = '/places/czechia/svetla-nad-sazavou'
-const stories = {
-  cs: 791,
-  de: 753,
-  en: 765,
-  es: 796,
-  fr: 798,
-  it: 796,
-  nl: 794
-}
-
 test('Světlá nad Sázavou is registered as a Vysočina city at its verified centre', () => {
   const item = registry.destinations.find(destination => destination.id === 'cz-svetla-nad-sazavou')
   assert.ok(item)
