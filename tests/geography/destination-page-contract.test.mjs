@@ -347,3 +347,23 @@ if (shouldRunCitySpecific('terezin')) {
     }
   })
 }
+
+
+test('Hlučín localized stories and town-hall photo attribution satisfy the destination contract', async () => {
+  const route = await import(new URL('../../functions/[lang]/places/czechia/hlucin.js', import.meta.url))
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const response = await route.onRequestGet({ params: { lang: locale } })
+    assert.equal(response.status, 200, 'Hlučín page returns HTTP 200 for ' + locale)
+    const html = await response.text()
+    assert.ok(html.includes('Hlu%C4%8D%C3%ADn_radnice.jpg'), 'town hall photo is present for ' + locale)
+    assert.ok(html.includes('Petr Štefek'), 'photo author attribution is present for ' + locale)
+    assert.ok(html.includes('CC BY-SA 3.0 CZ'), 'photo license is present for ' + locale)
+    const start = html.indexOf('<section class="story"')
+    const h2 = html.indexOf('</h2>', start)
+    const p = html.indexOf('<p>', h2)
+    const end = html.indexOf('</p>', p)
+    assert.ok(start >= 0 && h2 >= 0 && p >= 0 && end > p, 'story is rendered for ' + locale)
+    const story = html.slice(p + 3, end).replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+  }
+})

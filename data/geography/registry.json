@@ -1,5 +1,5 @@
 {
-  "registry_version": 353,
+  "registry_version": 354,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -2280,6 +2280,47 @@
       "created_from": "new_destination_landing_page"
     },
     {
+      "id": "cz-frenstat-pod-radhostem",
+      "name": "Frenštát pod Radhoštěm",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/frenstat-pod-radhostem",
+      "source_file": "functions/[lang]/places/czechia/frenstat-pod-radhostem.js",
+      "coordinates": {
+        "lat": 49.548347,
+        "lon": 18.2107806
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Frenštát pod Radhoštěm",
+        "de": "Frenštát pod Radhoštěm",
+        "en": "Frenštát pod Radhoštěm",
+        "es": "Frenštát pod Radhoštěm",
+        "fr": "Frenštát pod Radhoštěm",
+        "it": "Frenštát pod Radhoštěm",
+        "nl": "Frenštát pod Radhoštěm"
+      },
+      "aliases": [
+        "Frankstadt",
+        "Frenštát"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Moravskoslezských Beskydech, v okrese Nový Jičín. První doložená písemná zmínka pochází z roku 1382; městská práva získal Frenštát roku 1781. Od 16. století se rozvíjely trhy a tkalcovství; frenštátské plátno se prodávalo až v Krakově. V 19. století město proměnila mechanická textilní výroba, nábytkářství a železnice (1888). Historické centrum je městskou památkovou zónou; jeho dominantou je radnice z roku 1891 na náměstí Míru a Neptunova kašna z roku 1840. Město je rodištěm olympijského vítěze ve skocích na lyžích Jiřího Rašky (Grenoble 1968). Reprezentativní bod města: 49.548347, 18.2107806; mapový výřez Náměstí Míru: 49.54708, 18.21165. Hero fotografie zachycuje historické náměstí a radnici; autor David Paloch (Caroig), Wikimedia Commons, CC BY-SA 2.5. Zdroje: https://www.mufrenstat.cz/historie-mesta/ms-48491 ; https://www.beskydyportal.cz/cz/objekt/mpz-frenstat-pod-radhostem ; https://commons.wikimedia.org/wiki/File:Fren%C5%A1t%C3%A1t_pod_Radho%C5%A1t%C4%9Bm_%28CZE%29_-_town_hall.jpg"
+    },
+    {
       "id": "cz-frydek-mistek",
       "name": "Frýdek-Místek",
       "country_code": "CZ",
@@ -2564,6 +2605,49 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-hlucin",
+      "name": "Hlučín",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/hlucin",
+      "source_file": "functions/[lang]/places/czechia/hlucin.js",
+      "coordinates": {
+        "lat": 49.8965,
+        "lon": 18.18747
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hlučín",
+        "de": "Hultschin",
+        "en": "Hlučín",
+        "es": "Hlučín",
+        "fr": "Hlučín",
+        "it": "Hlučín",
+        "nl": "Hlučín"
+      },
+      "aliases": [
+        "Hultschin",
+        "Hulczyn"
+      ],
+      "editorial_notes": "Samostatná městská destinace v českém Slezsku a přirozené centrum Hlučínska. Založení se tradičně klade do roku 1256 a spojuje s Přemyslem Otakarem II.; písemné doklady potvrzují město nejpozději roku 1303. Zbytky městského opevnění pocházejí z let 1525–1535; z někdejšího hradu vznikl zámek přestavěný v 16. století na renesanční sídlo, dnes s Muzeem Hlučínska. Nad centrem stojí kostel sv. Jana Křtitele. Hlučínsko připadlo roku 1742 Prusku a roku 1920 se stalo součástí Československa; městské jádro je od roku 1992 městskou památkovou zónou. Reprezentativní mapový bod u radnice: 49.8965, 18.18747; výřez zoom 16 zahrnuje historické jádro. Hero fotografie zachycuje hlučínskou radnici; autor Petr Štefek, Wikimedia Commons, CC BY-SA 3.0 CZ. Zdroje: https://www.ic-hlucin.cz/cs/hlucin/o-meste-hlucin/a-306/ ; https://www.mestaotakarova.cz/cs/fenomen-mest/profily-mest/hlucin/ ; https://www.hlucinske-pamatky.cz/cs/hlucin/a-41/ ; https://commons.wikimedia.org/wiki/File:Hlu%C4%8D%C3%ADn_radnice.jpg",
+      "created_from": "new_city_landing_page"
     },
     {
       "id": "cz-hodonin",
@@ -13375,47 +13459,6 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "cz-frenstat-pod-radhostem",
-      "name": "Frenštát pod Radhoštěm",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/frenstat-pod-radhostem",
-      "source_file": "functions/[lang]/places/czechia/frenstat-pod-radhostem.js",
-      "coordinates": {
-        "lat": 49.548347,
-        "lon": 18.2107806
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Frenštát pod Radhoštěm",
-        "de": "Frenštát pod Radhoštěm",
-        "en": "Frenštát pod Radhoštěm",
-        "es": "Frenštát pod Radhoštěm",
-        "fr": "Frenštát pod Radhoštěm",
-        "it": "Frenštát pod Radhoštěm",
-        "nl": "Frenštát pod Radhoštěm"
-      },
-      "aliases": [
-        "Frankstadt",
-        "Frenštát"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Moravskoslezských Beskydech, v okrese Nový Jičín. První doložená písemná zmínka pochází z roku 1382; městská práva získal Frenštát roku 1781. Od 16. století se rozvíjely trhy a tkalcovství; frenštátské plátno se prodávalo až v Krakově. V 19. století město proměnila mechanická textilní výroba, nábytkářství a železnice (1888). Historické centrum je městskou památkovou zónou; jeho dominantou je radnice z roku 1891 na náměstí Míru a Neptunova kašna z roku 1840. Město je rodištěm olympijského vítěze ve skocích na lyžích Jiřího Rašky (Grenoble 1968). Reprezentativní bod města: 49.548347, 18.2107806; mapový výřez Náměstí Míru: 49.54708, 18.21165. Hero fotografie zachycuje historické náměstí a radnici; autor David Paloch (Caroig), Wikimedia Commons, CC BY-SA 2.5. Zdroje: https://www.mufrenstat.cz/historie-mesta/ms-48491 ; https://www.beskydyportal.cz/cz/objekt/mpz-frenstat-pod-radhostem ; https://commons.wikimedia.org/wiki/File:Fren%C5%A1t%C3%A1t_pod_Radho%C5%A1t%C4%9Bm_%28CZE%29_-_town_hall.jpg"
     }
   ],
   "version": 352
