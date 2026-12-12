@@ -1,5 +1,5 @@
 {
-  "registry_version": 445,
+  "registry_version": 446,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -16145,6 +16145,52 @@
         "Čadca, Slovensko"
       ],
       "editorial_notes": "Samostatná městská destinace Žilinského kraje v historickém regionu Kysuce; bez mateřské stránky. Reprezentativní bod města: 49.4408191, 18.788221; mapový výřez míří na kostel sv. Bartoloměje a Náměstí svobody (49.438330, 18.791500). První písemný doklad pochází z roku 1565; dne 9. ledna 1778 povýšila Marie Terezie Čadcu na městečko se čtyřmi výročními jarmarky. V prosinci 1848 zde působili Ľudovít Štúr a Jozef Miloslav Hurban; Slovenská národní rada vydala výzvu k národu a přidalo se třicet dobrovolníků. Barokní kostel sv. Bartoloměje byl postaven roku 1734 na místě staršího dřevěného kostela. Kysucké muzeum bylo založeno roku 1971. Hero fotografie: Cadca kostol sv Bartolomeja.jpg, Samuel Mudrik, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.mestocadca.sk/o-meste-cadca/uvodne-informacie.html ; https://www.mestocadca.sk/o-meste-cadca/historia-mesta.html ; https://www.mestocadca.sk/o-meste-cadca/pamiatky-v-meste-a-okoli.html ; https://slovakia.travel/en/kysuce-museum-cadca ; https://commons.wikimedia.org/wiki/File:Cadca_kostol_sv_Bartolomeja.jpg",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-dolny-kubin",
+      "name": "Dolný Kubín",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/dolny-kubin",
+      "source_file": "functions/[lang]/places/slovakia/dolny-kubin.js",
+      "coordinates": {
+        "lat": 49.208889,
+        "lon": 19.295278
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dolný Kubín",
+        "de": "Dolný Kubín",
+        "en": "Dolný Kubín",
+        "es": "Dolný Kubín",
+        "fr": "Dolný Kubín",
+        "it": "Dolný Kubín",
+        "nl": "Dolný Kubín"
+      },
+      "aliases": [
+        "Dolny Kubin",
+        "Dolny Kúbin",
+        "Alsókubin",
+        "Dolný Kubín, Slovakia",
+        "Dolný Kubín, Slovensko"
+      ],
+      "editorial_notes": "Samostatná městská destinace Žilinského kraje v historickém regionu Orava; bez mateřské stránky. Reprezentativní bod města: 49.208889, 19.295278; mapový výřez míří na dřevěný kolonádový most přes Oravu (49.210065, 19.291683). Název Kubín je doložen roku 1325; přesnější písemná zmínka o Dolném Kubíně pochází z roku 1381. Roku 1632 získali obyvatelé měšťanská práva; roku 1684 se sem přesunulo sídlo Oravské stolice. Po požáru v roce 1834 byla přestavěna podoba města a Hviezdoslavova náměstí. Město je spojeno s Pavlem Országhem Hviezdoslavem a knihovníkem Vavrincem Čaplovičem. Hero fotografie: Wooden colonnade bridge over the Orava river in Dolný Kubín, Slovakia, March 26, 2022.jpg, Oto Zapletal, Wikimedia Commons, CC BY 4.0. Zdroje: https://www.dolnykubin.sk/historia-mesta.html ; https://www.dolnykubin.sk/pamiatky-a-pamatihodnosti.html ; https://slovakia.travel/en/dolny-kubin ; https://commons.wikimedia.org/wiki/File:Wooden_colonnade_bridge_over_the_Orava_river_in_Doln%C3%BD_Kub%C3%ADn%2C_Slovakia%2C_March_26%2C_2022.jpg",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     }

@@ -12,6 +12,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/trencianske-teplice.js', slug: '/places/slovakia/trencianske-teplice', name: 'Trenčianske Teplice', lat: '48.909131', lon: '18.172845', mapLat: '48.909131', mapLon: '18.172845', entityType: 'City' },
   { file: 'slovakia/puchov.js', slug: '/places/slovakia/puchov', name: 'Púchov', lat: '49.119800', lon: '18.325230', mapLat: '49.119800', mapLon: '18.325230', entityType: 'City' },
   { file: 'slovakia/cadca.js', slug: '/places/slovakia/cadca', name: 'Čadca', lat: '49.4408191', lon: '18.788221', mapLat: '49.438330', mapLon: '18.791500', entityType: 'City' },
+  { file: 'slovakia/dolny-kubin.js', slug: '/places/slovakia/dolny-kubin', name: 'Dolný Kubín', lat: '49.208889', lon: '19.295278', mapLat: '49.210065', mapLon: '19.291683', entityType: 'City' },
   { file: 'slovakia/partizanske.js', slug: '/places/slovakia/partizanske', name: 'Partizánske', lat: '48.622758', lon: '18.379440', mapLat: '48.622758', mapLon: '18.379440', entityType: 'City' },
   { file: 'slovakia/banovce-nad-bebravou.js', slug: '/places/slovakia/banovce-nad-bebravou', name: 'Bánovce nad Bebravou', lat: '48.7191', lon: '18.2582', mapLat: '48.7191', mapLon: '18.2582', entityType: 'City' },
   { file: 'slovakia/hrad-dobra-voda.js', slug: '/places/slovakia/hrad-dobra-voda', name: 'Hrad Dobrá Voda', lat: '48.609547', lon: '17.528934', mapLat: '48.609547', mapLon: '17.528934', entityType: 'TouristAttraction' },
