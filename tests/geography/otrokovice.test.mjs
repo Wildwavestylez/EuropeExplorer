@@ -40,14 +40,14 @@ test('Otrokovice is an independent global city in Central Moravia',()=>{
  assert.ok(region.destination_ids.includes(item.id))
 })
 
-test('Otrokovice renders seven localized SSR pages and credited castle photography',async()=>{
+test('Otrokovice renders seven localized SSR pages and credited Social House photography',async()=>{
  for(const locale of SUPPORTED_DESTINATION_LOCALES){
   const response=await onRequestGet({params:{lang:locale}})
   assert.equal(response.status,200,locale)
   const html=await response.text()
   const story=extractStory(html)
   assert.ok(story.length>=700&&story.length<=800,locale+': story length '+story.length)
-  assert.ok(html.includes(photoFile),locale+': castle photo URL')
+  assert.ok(html.includes(photoFile),locale+': Social House photo URL')
   assert.ok(html.includes('Palickap'),locale+': photo author')
   assert.ok(html.includes('CC BY-SA 4.0'),locale+': photo license')
   assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'),locale+': license URL')
