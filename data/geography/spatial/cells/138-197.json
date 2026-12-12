@@ -473,6 +473,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "sk-svaty-jur",
+      "name": "Svätý Jur",
+      "route": "/places/slovakia/svaty-jur",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.256667,
+        "lon": 17.208889
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Svätý Jur",
+        "de": "Svätý Jur",
+        "en": "Svätý Jur",
+        "es": "Svätý Jur",
+        "fr": "Svätý Jur",
+        "it": "Svätý Jur",
+        "nl": "Svätý Jur"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-trnava",
       "name": "Trnava",
       "route": "/places/slovakia/trnava",
