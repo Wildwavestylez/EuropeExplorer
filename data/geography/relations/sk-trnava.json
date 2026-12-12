@@ -19,6 +19,14 @@
         "distance_km": 19
       },
       {
+        "id": "sk-smolenice",
+        "name": "Smolenice – zámek a jeskyně Driny",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
         "id": "sk-modra",
         "name": "Modra",
         "route": "/places/slovakia/modra",
@@ -57,14 +65,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 30
-      },
-      {
-        "id": "sk-svaty-jur",
-        "name": "Svätý Jur",
-        "route": "/places/slovakia/svaty-jur",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 31
       }
     ],
     "de": [
@@ -80,6 +80,14 @@
         "id": "sk-cerveny-kamen",
         "name": "Burg Červený Kameň",
         "route": "/places/slovakia/cerveny-kamen",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-smolenice",
+        "name": "Smolenice – Schloss und Höhle Driny",
+        "route": "/places/slovakia/smolenice",
         "country_code": "SK",
         "type": "landmark",
         "distance_km": 19
@@ -123,14 +131,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 30
-      },
-      {
-        "id": "sk-svaty-jur",
-        "name": "Svätý Jur",
-        "route": "/places/slovakia/svaty-jur",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 31
       }
     ],
     "en": [
@@ -151,6 +151,14 @@
         "distance_km": 19
       },
       {
+        "id": "sk-smolenice",
+        "name": "Smolenice – Castle and Driny Cave",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
         "id": "sk-modra",
         "name": "Modra",
         "route": "/places/slovakia/modra",
@@ -189,14 +197,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 30
-      },
-      {
-        "id": "sk-svaty-jur",
-        "name": "Svätý Jur",
-        "route": "/places/slovakia/svaty-jur",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 31
       }
     ],
     "es": [
@@ -217,6 +217,14 @@
         "distance_km": 19
       },
       {
+        "id": "sk-smolenice",
+        "name": "Smolenice – castillo y cueva Driny",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
         "id": "sk-modra",
         "name": "Modra",
         "route": "/places/slovakia/modra",
@@ -255,14 +263,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 30
-      },
-      {
-        "id": "sk-svaty-jur",
-        "name": "Svätý Jur",
-        "route": "/places/slovakia/svaty-jur",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 31
       }
     ],
     "fr": [
@@ -283,6 +283,14 @@
         "distance_km": 19
       },
       {
+        "id": "sk-smolenice",
+        "name": "Smolenice – château et grotte Driny",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
         "id": "sk-modra",
         "name": "Modra",
         "route": "/places/slovakia/modra",
@@ -321,14 +329,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 30
-      },
-      {
-        "id": "sk-svaty-jur",
-        "name": "Svätý Jur",
-        "route": "/places/slovakia/svaty-jur",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 31
       }
     ],
     "it": [
@@ -349,67 +349,9 @@
         "distance_km": 19
       },
       {
-        "id": "sk-modra",
-        "name": "Modra",
-        "route": "/places/slovakia/modra",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 21
-      },
-      {
-        "id": "sk-senec",
-        "name": "Senec",
-        "route": "/places/slovakia/senec",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 22
-      },
-      {
-        "id": "sk-galanta",
-        "name": "Galanta",
-        "route": "/places/slovakia/galanta",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 23
-      },
-      {
-        "id": "sk-pezinok",
-        "name": "Pezinok",
-        "route": "/places/slovakia/pezinok",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "sk-piestany",
-        "name": "Piešťany",
-        "route": "/places/slovakia/piestany",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
-        "id": "sk-svaty-jur",
-        "name": "Svätý Jur",
-        "route": "/places/slovakia/svaty-jur",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 31
-      }
-    ],
-    "nl": [
-      {
-        "id": "sk-hlohovec",
-        "name": "Hlohovec",
-        "route": "/places/slovakia/hlohovec",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-cerveny-kamen",
-        "name": "Kasteel Červený Kameň",
-        "route": "/places/slovakia/cerveny-kamen",
+        "id": "sk-smolenice",
+        "name": "Smolenice – castello e grotta Driny",
+        "route": "/places/slovakia/smolenice",
         "country_code": "SK",
         "type": "landmark",
         "distance_km": 19
@@ -453,14 +395,72 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 30
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "sk-svaty-jur",
-        "name": "Svätý Jur",
-        "route": "/places/slovakia/svaty-jur",
+        "id": "sk-hlohovec",
+        "name": "Hlohovec",
+        "route": "/places/slovakia/hlohovec",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 31
+        "distance_km": 17
+      },
+      {
+        "id": "sk-cerveny-kamen",
+        "name": "Kasteel Červený Kameň",
+        "route": "/places/slovakia/cerveny-kamen",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-smolenice",
+        "name": "Smolenice – kasteel en grot Driny",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-modra",
+        "name": "Modra",
+        "route": "/places/slovakia/modra",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-senec",
+        "name": "Senec",
+        "route": "/places/slovakia/senec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-galanta",
+        "name": "Galanta",
+        "route": "/places/slovakia/galanta",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
       }
     ]
   }
