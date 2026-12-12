@@ -1,5 +1,5 @@
 {
-  "registry_version": 438,
+  "registry_version": 439,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15757,6 +15757,55 @@
       ],
       "editorial_notes": "Samostatná památková destinace na vápencovém bradle nad Váhem. Archeologické nálezy dokládají rané hradiště od 9. století; kamenný hrad se formoval ve 12. století a písemně je doložen roku 1264. Roku 1388 jej Zikmund Lucemburský daroval Stiborovi ze Stiboríc, za něhož vznikla reprezentativní horní a dolní část hradu; gotická kaple byla postavena roku 1410. Bánfiovci přidali renesanční prvky. Požár roku 1728 urychlil zánik rezidenční funkce. Národní kulturní památka od roku 1970, veřejnosti znovu přístupná od roku 1995. Souřadnice míří na hradní areál; sedm lokalizovaných SSR variant.",
       "created_from": "landmark_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-cachtice",
+      "name": "Hrad Čachtice",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-cachtice",
+      "source_file": "functions/[lang]/places/slovakia/hrad-cachtice.js",
+      "coordinates": {
+        "lat": 48.724167,
+        "lon": 17.761389
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Čachtice",
+        "de": "Burg Čachtice",
+        "en": "Čachtice Castle",
+        "es": "Castillo de Čachtice",
+        "fr": "Château de Čachtice",
+        "it": "Castello di Čachtice",
+        "nl": "Kasteel Čachtice"
+      },
+      "aliases": [
+        "Čachtice Castle",
+        "Cachtice Castle",
+        "Burg Čachtice",
+        "Csejte vára",
+        "Castillo de Čachtice",
+        "Château de Čachtice",
+        "Castello di Čachtice",
+        "Kasteel Čachtice"
+      ],
+      "editorial_notes": "Samostatná památková destinace na vápencovo-dolomitovém vrchu mezi obcemi Čachtice a Višňové; bez rodičovské městské stránky, proto patří do globální sítě. Pohraniční hrad vznikl v první polovině 13. století; nejstarší jádro se obvykle klade do let 1263–1276. Roku 1392 jej získal Ctibor ze Ctiboríc, později byl spojen s rodem Nádašdyů a Alžbětou Báthoryovou. Roku 1708 byl dobyt a poškozen vojsky Františka II. Rákócziho; další požár nastal roku 1799. Záchranné práce v letech 2012–2014 stabilizovaly nejohroženější části a hrad se znovu otevřel. Oficiální stránka uvádí dočasné uzavření od 5. října 2026 kvůli rekonstrukci; návštěvníci mají ověřit aktuální režim. Souřadnice dle Slovakia.travel: 48°43'27'' N, 17°45'41'' E. Hero foto: Čachtice, hrad, Slovensko.jpg, autor LMih, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://cachtickyhrad.eu/ ; https://www.cachtice.sk/obec/historia-a-pamiatky-obce/ ; https://slovakia.travel/en/the-castle-of-cachtice ; https://visit.trencin.sk/en/cachtice-castle/ ; https://commons.wikimedia.org/wiki/File%3A%C4%8Cachtice%2C_hrad%2C_Slovensko.jpg",
+      "created_from": "new_destination_landing_page",
       "discovery_scope": "global"
     }
   ],
