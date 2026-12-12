@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-stramberk",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-radhost",
+        "name": "Radhošť",
+        "route": "/places/czechia/radhost",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-pustevny",
+        "name": "Pustevny",
+        "route": "/places/czechia/pustevny",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-koprivnice",
+        "name": "Nesselsdorf",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Neu Titschein",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-radhost",
+        "name": "Radhošť",
+        "route": "/places/czechia/radhost",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-pustevny",
+        "name": "Pustevny",
+        "route": "/places/czechia/pustevny",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Wallachisch Meseritsch",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Friedeck-Mistek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-radhost",
+        "name": "Radhošť",
+        "route": "/places/czechia/radhost",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-pustevny",
+        "name": "Pustevny",
+        "route": "/places/czechia/pustevny",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-radhost",
+        "name": "Radhošť",
+        "route": "/places/czechia/radhost",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-pustevny",
+        "name": "Pustevny",
+        "route": "/places/czechia/pustevny",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-radhost",
+        "name": "Radhošť",
+        "route": "/places/czechia/radhost",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-pustevny",
+        "name": "Pustevny",
+        "route": "/places/czechia/pustevny",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-radhost",
+        "name": "Radhošť",
+        "route": "/places/czechia/radhost",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-pustevny",
+        "name": "Pustevny",
+        "route": "/places/czechia/pustevny",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-koprivnice",
+        "name": "Kopřivnice",
+        "route": "/places/czechia/koprivnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 2
+      },
+      {
+        "id": "cz-novy-jicin",
+        "name": "Nový Jičín",
+        "route": "/places/czechia/novy-jicin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-frenstat-pod-radhostem",
+        "name": "Frenštát pod Radhoštěm",
+        "route": "/places/czechia/frenstat-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-radhost",
+        "name": "Radhošť",
+        "route": "/places/czechia/radhost",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 13
+      },
+      {
+        "id": "cz-roznov-pod-radhostem",
+        "name": "Rožnov pod Radhoštěm",
+        "route": "/places/czechia/roznov-pod-radhostem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-pustevny",
+        "name": "Pustevny",
+        "route": "/places/czechia/pustevny",
+        "country_code": "CZ",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-frydek-mistek",
+        "name": "Frýdek-Místek",
+        "route": "/places/czechia/frydek-mistek",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 19
+      }
+    ]
+  }
+}

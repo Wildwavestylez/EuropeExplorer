@@ -207,6 +207,7 @@ const loaders = {
   "cz-sternberk": () => import("../../data/geography/relations/cz-sternberk.json", { assert: { type: "json" } }),
   "cz-stod": () => import("../../data/geography/relations/cz-stod.json", { assert: { type: "json" } }),
   "cz-strakonice": () => import("../../data/geography/relations/cz-strakonice.json", { assert: { type: "json" } }),
+  "cz-stramberk": () => import("../../data/geography/relations/cz-stramberk.json", { assert: { type: "json" } }),
   "cz-stribro": () => import("../../data/geography/relations/cz-stribro.json", { assert: { type: "json" } }),
   "cz-sumperk": () => import("../../data/geography/relations/cz-sumperk.json", { assert: { type: "json" } }),
   "cz-susice": () => import("../../data/geography/relations/cz-susice.json", { assert: { type: "json" } }),

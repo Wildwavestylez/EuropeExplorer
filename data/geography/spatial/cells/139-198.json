@@ -546,6 +546,32 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-stramberk",
+      "name": "Štramberk",
+      "route": "/places/czechia/stramberk",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.591325,
+        "lon": 18.1185847
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Stramberg",
+        "en": "Stramberk"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-trinec",
       "name": "Třinec",
       "route": "/places/czechia/trinec",
