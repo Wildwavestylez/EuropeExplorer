@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-veseli-nad-moravou",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Gaya",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Ungarisch Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Göding",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-uherske-hradiste",
+        "name": "Uherské Hradiště",
+        "route": "/places/czechia/uherske-hradiste",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-skalica",
+        "name": "Skalica",
+        "route": "/places/slovakia/skalica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-kyjov",
+        "name": "Kyjov",
+        "route": "/places/czechia/kyjov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-uhersky-brod",
+        "name": "Uherský Brod",
+        "route": "/places/czechia/uhersky-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-hodonin",
+        "name": "Hodonín",
+        "route": "/places/czechia/hodonin",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-luhacovice",
+        "name": "Luhačovice",
+        "route": "/places/czechia/luhacovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      }
+    ]
+  }
+}
