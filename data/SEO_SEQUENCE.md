@@ -37,7 +37,7 @@ První společně potvrzené destinace v pořadí výroby:
 20. Náměšť nad Oslavou — HOTOVO (CI #4084 PASS; deploy workflow PASS; live URL not independently verified)
 21. Velké Meziříčí — HOTOVO (CI #4088 PASS; deploy workflow PASS; live URL not independently verified)
 22. Bystřice nad Pernštejnem — HOTOVO (CI #4090 PASS; deploy workflow PASS; live URL not independently verified)
-23. Hrad Lipnice nad Sázavou
+23. Hrad Lipnice nad Sázavou — HOTOVO (CI #4093 PASS; deploy workflow PASS; live URL not independently verified)
 24. Hrad Roštejn
 25. Zámek Jaroměřice nad Rokytnou
 26. Klášter Želiv

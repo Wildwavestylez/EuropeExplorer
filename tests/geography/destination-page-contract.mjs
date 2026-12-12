@@ -18,6 +18,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/namest-nad-oslavou.js', slug: '/places/czechia/namest-nad-oslavou', name: 'Náměšť nad Oslavou', lat: '49.2072639', lon: '16.1584861', mapLat: '49.2073', mapLon: '16.1585', entityType: 'City' },
   { file: 'czechia/velke-mezirici.js', slug: '/places/czechia/velke-mezirici', name: 'Velké Meziříčí', lat: '49.355', lon: '16.0116667', mapLat: '49.3549', mapLon: '16.0127', entityType: 'City' },
   { file: 'czechia/bystrice-nad-pernstejnem.js', slug: '/places/czechia/bystrice-nad-pernstejnem', name: 'Bystřice nad Pernštejnem', lat: '49.523208', lon: '16.260633', mapLat: '49.523208', mapLon: '16.260633', entityType: 'City' },
+  { file: 'czechia/lipnice-nad-sazavou.js', slug: '/places/czechia/lipnice-nad-sazavou', name: 'Lipnice nad Sázavou', lat: '49.613025', lon: '15.413564', mapLat: '49.613025', mapLon: '15.413564', entityType: 'City' },
+  { file: 'czechia/lipnice.js', slug: '/places/czechia/lipnice', name: 'Hrad Lipnice nad Sázavou', lat: '49.6141361', lon: '15.4131428', mapLat: '49.6141361', mapLon: '15.4131428', entityType: 'TouristAttraction' },
   { file: 'czechia/svetla-nad-sazavou.js', slug: '/places/czechia/svetla-nad-sazavou', name: 'Světlá nad Sázavou', lat: '49.6677', lon: '15.4042', mapLat: '49.6677', mapLon: '15.4042', entityType: 'City' },
   { file: 'czechia/holice.js', slug: '/places/czechia/holice', name: 'Holice', lat: '50.068306', lon: '15.986417', mapLat: '50.068306', mapLon: '15.986417', entityType: 'City' },
   { file: 'czechia/prelouc.js', slug: '/places/czechia/prelouc', name: 'Přelouč', lat: '50.0394989', lon: '15.5613497', mapLat: '50.0394989', mapLon: '15.5613497', entityType: 'City' },
