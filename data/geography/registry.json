@@ -1,5 +1,5 @@
 {
-  "registry_version": 406,
+  "registry_version": 407,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -14891,6 +14891,48 @@
         "Szentgyörgy"
       ],
       "editorial_notes": "Samostatná městská destinace bez mateřské stránky. Svätý Jur leží na úpatí Malých Karpat a má více než 700letou vinařskou tradici. Nejstarší písemná zmínka z roku 1209 jej označuje jako svobodné tržní městečko; nejde o datum založení. Gotický kostel sv. Jiří pochází z poslední čtvrtiny 13. století a stojí u něj dřevěná zvonica. Kamenné městské opevnění vznikalo v letech 1603–1664. Historické jádro bylo roku 1990 vyhlášeno městskou památkovou rezervací. V katastru leží také přírodní rezervace Šúr. Hlavní fotografie: dřevěná zvonica u kostela sv. Jiří, Horakvlado, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.svatyjur.sk/5694/historia ; https://www.svatyjur.sk/5692/zakladne-udaje ; https://slovakia.travel/svaety-jur ; https://commons.wikimedia.org/wiki/File:Dreven%C3%A1_zvonica_pri_kostole_sv._Juraja,_Horn%C3%A9_predmestie,_Svätý_Jur,_okres_Pezinok_04.JPG",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-stupava",
+      "name": "Stupava",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/stupava",
+      "source_file": "functions/[lang]/places/slovakia/stupava.js",
+      "coordinates": {
+        "lat": 48.2743,
+        "lon": 17.0328
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stupava",
+        "de": "Stupava",
+        "en": "Stupava",
+        "es": "Stupava",
+        "fr": "Stupava",
+        "it": "Stupava",
+        "nl": "Stupava"
+      },
+      "aliases": [
+        "Stampfen",
+        "Stomfa"
+      ],
+      "editorial_notes": "Samostatná městská destinace bez mateřské stránky. Stupava leží na pomezí Záhorské nížiny a Malých Karpat. Za první spolehlivou písemnou zmínku se považuje listina z roku 1271; listina z roku 1269 je podle městského historického rozboru falzum. V římské době zde na Jantarové stezce stála vojenská stanice, jejíž pozůstatky jsou konzervované pod zemí a lokalita je národní kulturní památkou od roku 1963. Kaštieľ byl spojen s rodem Pálffyů a později Károlyiovců; park se po obnově znovu otevřel v dubnu 2026. Město proslavila fajáns rodin Putzovců a Kostkovců, zejména Ferdiš Kostka. Hlavní fotografie: Pálffyovský kaštieľ, Ľuboš Repta, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stupava.sk/mesto/vitajte-v-stupave/ ; https://www.mkic.sk/o-meste/historia-mesta/ ; https://www.mkic.sk/o-meste/pamiatky/ ; https://regionzahorie.sk/en/obce/stupava/ ; https://commons.wikimedia.org/wiki/File:Stupava_ka%C5%A1tie%C4%BE_09.jpg",
       "created_from": "city_landing_page"
     }
   ],

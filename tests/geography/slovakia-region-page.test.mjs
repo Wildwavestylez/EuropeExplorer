@@ -7,6 +7,7 @@ import { onRequestGet as bratislavaRegionRequest } from "../../functions/[lang]/
 import { onRequestGet as slovakiaCountryRequest } from "../../functions/[lang]/places/slovakia.js";
 import { onRequestGet as modraRequest } from "../../functions/[lang]/places/slovakia/modra.js";
 import { onRequestGet as svatyJurRequest } from "../../functions/[lang]/places/slovakia/svaty-jur.js";
+import { onRequestGet as stupavaRequest } from "../../functions/[lang]/places/slovakia/stupava.js";
 import { inspectDestinationHtml } from "./destination-page-contract.mjs";
 import { COUNTRY_GUIDES } from "../../functions/_data/country-guides.js";
 
@@ -26,7 +27,7 @@ test("Bratislava Region is a registered administrative Slovakia guide", () => {
   assert.equal(region.name, "Bratislavský kraj");
   assert.equal(region.type, "administrative");
   assert.equal(region.route, "/places/slovakia/bratislava-region");
-  assert.deepEqual(region.destination_ids, ["sk-bratislava", "sk-malacky", "sk-pezinok", "sk-senec", "sk-modra", "sk-svaty-jur"]);
+  assert.deepEqual(region.destination_ids, ["sk-bratislava", "sk-malacky", "sk-pezinok", "sk-senec", "sk-modra", "sk-svaty-jur", "sk-stupava"]);
   assert.deepEqual(region.supported_languages, languages);
 });
 
@@ -130,6 +131,41 @@ test("Svätý Jur's seven localized city pages satisfy the shared destination co
       lon: "17.208889",
       mapLat: "48.256667",
       mapLon: "17.208889",
+      entityType: "City"
+    });
+    assert.deepEqual(failures, [], language + ": " + failures.join(", "));
+    const storyStart = html.indexOf('<section class="story"');
+    const paragraphStart = html.indexOf("<p>", storyStart);
+    const paragraphEnd = html.indexOf("</p>", paragraphStart);
+    const story = paragraphStart >= 0 && paragraphEnd > paragraphStart ? html.slice(paragraphStart + 3, paragraphEnd) : "";
+    assert.ok(story.length >= 700 && story.length <= 800, language + ": story length " + story.length);
+  }
+});
+
+
+test("Stupava is an independent city destination without a parent city page", () => {
+  const destination = destinations.destinations.find(item => item.id === "sk-stupava");
+  assert.ok(destination);
+  assert.equal(destination.type, "city");
+  assert.equal(destination.parent_id, null);
+  assert.equal(destination.route, "/places/slovakia/stupava");
+  assert.equal(destination.source_file, "functions/[lang]/places/slovakia/stupava.js");
+  assert.deepEqual(destination.supported_languages, languages);
+});
+
+test("Stupava's seven localized city pages satisfy the shared destination contract", async () => {
+  for (const language of languages) {
+    const response = await stupavaRequest({ params: { lang: language } });
+    assert.equal(response.status, 200, language);
+    const html = await response.text();
+    const failures = inspectDestinationHtml(html, {
+      locale: language,
+      slug: "/places/slovakia/stupava",
+      name: "Stupava",
+      lat: "48.2743",
+      lon: "17.0328",
+      mapLat: "48.274300",
+      mapLon: "17.032800",
       entityType: "City"
     });
     assert.deepEqual(failures, [], language + ": " + failures.join(", "));
