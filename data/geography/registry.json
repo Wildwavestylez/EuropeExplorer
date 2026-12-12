@@ -1,5 +1,5 @@
 {
-  "registry_version": 458,
+  "registry_version": 459,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -16466,6 +16466,52 @@
         "Turčianske Teplice"
       ],
       "editorial_notes": "Samostatná městská destinace Žilinského kraje v historickém Turci. První písemná zmínka o zdejších teplých pramenech pochází z roku 1281, kdy král Ladislav IV. daroval Hájské panství a prameny hraběti Petrovi. Roku 1533 získala území Kremnice a zpřístupnila lázně širším vrstvám návštěvníků. Lázeňský areál se rozvíjel zejména v 19. století; výraznou historickou dominantou je Modrý kúpeľ a součástí lázeňského prostředí je park o rozloze 5,7 ha. Město je rodištěm malíře Mikuláše Galandy, jehož rodný dům slouží jako galerie. Reprezentativní souřadnice města 48.862500, 18.853889 odpovídají GPS uvedeným na portálu Slovakia.travel. Mapový výřez míří na Modrý kúpeľ (48.859748, 18.859773; zoom 16). Hero fotografie Modrý kúpeľ.jpg, autor PosoniumAster, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.turciansketeplice.sk/historia.html ; https://slovakia.travel/en/turcianske-teplice ; https://www.therme.sk/en/about-spa/history-of-the-spa.html ; https://commons.wikimedia.org/wiki/File:Modr%C3%BD_k%C3%BApe%C4%BE.jpg",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-tvrdosin",
+      "name": "Tvrdošín",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/tvrdosin",
+      "source_file": "functions/[lang]/places/slovakia/tvrdosin.js",
+      "coordinates": {
+        "lat": 49.333178,
+        "lon": 19.554806
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Tvrdošín",
+        "de": "Tvrdošín",
+        "en": "Tvrdošín",
+        "es": "Tvrdošín",
+        "fr": "Tvrdošín",
+        "it": "Tvrdošín",
+        "nl": "Tvrdošín"
+      },
+      "aliases": [
+        "Turdossin",
+        "Turdoschin",
+        "Tvrdosin",
+        "Tvrdošin",
+        "Tvrdošín"
+      ],
+      "editorial_notes": "Samostatná městská destinace Žilinského kraje v historické Horní Oravě. Město je doloženo roku 1265 jako mýtnice na obchodní cestě mezi Baltským a Jaderským mořem; král Ludvík I. mu roku 1369 udělil městská, jarmareční a tržní práva. Historické centrum se soustředí kolem Trojičného náměstí s kostelem Nejsvětější Trojice a městským domem postaveným v letech 1872–1875. K městu patří také horské Oravice s termálními prameny. Reprezentativní souřadnice 49.333178, 19.554806 odpovídají historickému centru na Trojičném náměstí; mapový výřez míří na stejné náměstí při zoomu 17. Hero fotografie Mestský dom.jpg, autor Cvmu123, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.tvrdosin.sk/mesto/ ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_76c37cb9-212d-4541-bcb4-b04d50f7a922 ; https://www.tvrdosin.sk/mesto/pamiatky/narodne-kulturne-pamiatky/ ; https://commons.wikimedia.org/wiki/File:Mestský_dom.jpg",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     }
