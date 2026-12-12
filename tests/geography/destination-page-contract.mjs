@@ -6,6 +6,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  * contract. Legacy pages remain publishable while they are migrated; every new city or landmark page is added here before release and verified across all seven locales.
  */
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'czechia/mohelenska-hadcova-step.js', slug: '/places/czechia/mohelenska-hadcova-step', name: 'Mohelenská hadcová step', lat: '49.1094186', lon: '16.1839006', mapLat: '49.1094186', mapLon: '16.1839006', entityType: 'Landform' },
   { file: 'czechia/prachovske-skaly.js', slug: '/places/czechia/prachovske-skaly', name: 'Prachovské skály', lat: '50.4673142', lon: '15.2932228', mapLat: '50.4673142', mapLon: '15.2932228', entityType: 'Landform' },
   { file: 'czechia/teplicke-skaly.js', slug: '/places/czechia/teplicke-skaly', name: 'Teplické skály', lat: '50.59643', lon: '16.12448', mapLat: '50.59643', mapLon: '16.12448', entityType: 'Landform' },
   { file: 'czechia/adrspasske-skaly.js', slug: '/places/czechia/adrspasske-skaly', name: 'Adršpašské skály', lat: '50.615375', lon: '16.122862', mapLat: '50.615375', mapLon: '16.122862', entityType: 'Landform' },
