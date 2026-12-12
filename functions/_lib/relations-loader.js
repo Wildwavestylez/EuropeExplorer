@@ -125,6 +125,7 @@ const loaders = {
   "cz-milevsko": () => import("../../data/geography/relations/cz-milevsko.json", { assert: { type: "json" } }),
   "cz-mlada-boleslav": () => import("../../data/geography/relations/cz-mlada-boleslav.json", { assert: { type: "json" } }),
   "cz-mnichovo-hradiste": () => import("../../data/geography/relations/cz-mnichovo-hradiste.json", { assert: { type: "json" } }),
+  "cz-mohelenska-hadcova-step": () => import("../../data/geography/relations/cz-mohelenska-hadcova-step.json", { assert: { type: "json" } }),
   "cz-moravian-karst": () => import("../../data/geography/relations/cz-moravian-karst.json", { assert: { type: "json" } }),
   "cz-moravska-trebova": () => import("../../data/geography/relations/cz-moravska-trebova.json", { assert: { type: "json" } }),
   "cz-moravske-budejovice": () => import("../../data/geography/relations/cz-moravske-budejovice.json", { assert: { type: "json" } }),
