@@ -67,7 +67,7 @@ První společně potvrzené destinace v pořadí výroby:
 50. Rýmařov — HOTOVO (CI #4301 PASS; Cloudflare deploy PASS; live URL not independently verified)
 51. Vítkov — HOTOVO (CI #4306 PASS; Cloudflare deploy PASS; live URL not independently verified)
 52. Pustevny — HOTOVO (CI #4312 PASS; Cloudflare deploy PASS; live URL not independently verified)
-53. Radhošť
+53. Radhošť — HOTOVO (CI #4324 PASS; Cloudflare deploy PASS; live URL not independently verified)
 54. Lysá hora
 55. Štramberk
 56. Hrad Bouzov
