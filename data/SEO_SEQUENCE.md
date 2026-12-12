@@ -308,4 +308,8 @@ První společně potvrzené destinace v pořadí výroby:
 291. Zistersdorf
 292. Zámek Schloss Hof
 293. Zámek Eckartsau
+294. Heidenreichstein
+295. Litschau
+296. Schrems
+297. Weitra
 <!-- SEQUENCE_END -->
