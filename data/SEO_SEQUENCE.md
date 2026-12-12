@@ -54,7 +54,7 @@ První společně potvrzené destinace v pořadí výroby:
 37. Lipník nad Bečvou — HOTOVO (CI PASS; Cloudflare deploy PASS)
 38. Mohelnice — HOTOVO (CI #4196 PASS; Cloudflare deploy PASS)
 39. Šternberk — HOTOVO (CI #4208 PASS; Cloudflare deploy PASS)
-40. Bystřice pod Hostýnem
+40. Bystřice pod Hostýnem — HOTOVO (CI #48942873692/#48942949350 PASS; Cloudflare deploy PASS; live URL not independently verified)
 41. Otrokovice
 42. Valašské Klobouky
 43. Bílovec
