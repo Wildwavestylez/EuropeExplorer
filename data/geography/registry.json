@@ -1,5 +1,5 @@
 {
-  "registry_version": 369,
+  "registry_version": 370,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -13766,7 +13766,52 @@
       ],
       "editorial_notes": "Vrchol Moravskoslezských Beskyd vysoký 1 129 m n. m., významná přírodní a poutní destinace Valašska. Na vrcholu stojí kaple sv. Cyrila a Metoděje: základní kámen byl posvěcen 5. 7. 1896 a kaple vysvěcena 11. 9. 1898. Na hřebeni směrem k Pustevnám stojí socha Radegasta od Albína Poláška; současná socha je kopií z roku 1998. Reprezentativní souřadnice označují vrcholovou oblast u kaple. Samostatná globální přírodní destinace bez mateřské stránky malé obce. Destinace je součástí globální sítě automatického výběru osmi nejbližších míst.",
       "created_from": "new_natural_place_landing_page"
+    },
+    {
+      "id": "cz-lysa-hora",
+      "name": "Lysá hora",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/lysa-hora",
+      "source_file": "functions/[lang]/places/czechia/lysa-hora.js",
+      "coordinates": {
+        "lat": 49.5459758,
+        "lon": 18.4472775
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lysá hora",
+        "de": "Lysá hora",
+        "en": "Lysá hora",
+        "es": "Lysá hora",
+        "fr": "Lysá hora",
+        "it": "Lysá hora",
+        "nl": "Lysá hora"
+      },
+      "aliases": [
+        "Lysa hora",
+        "Lysá hora (Moravskoslezské Beskydy)",
+        "Gigula",
+        "Queen of the Beskids"
+      ],
+      "editorial_notes": "Nejvyšší vrchol Moravskoslezských Beskyd, 1 323 m n. m. Ve starých listinách doložen jako Lissa huera (1261); vrchol je spojen také se jménem Gigula, které připomněl Petr Bezruč. Pravidelná meteorologická pozorování zde začala 15. 7. 1897. Česká turistická chata byla otevřena roku 1935 po položení základního kamene v roce 1933. Vrcholová oblast zahrnuje meteorologickou stanici a televizní vysílač. Souřadnice reprezentují vrcholovou oblast. Samostatná globální přírodní destinace bez mateřské stránky malé obce. Zdroje: Obec Ostravice; oficiální web Lysé hory; Turistická oblast Beskydy Valašsko.",
+      "created_from": "new_natural_place_landing_page"
     }
   ],
-  "version": 369
+  "version": 370
 }
