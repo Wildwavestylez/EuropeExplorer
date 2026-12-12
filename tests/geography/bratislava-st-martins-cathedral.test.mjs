@@ -28,6 +28,7 @@ test("St Martin's Cathedral satisfies the shared destination-page contract in al
     assert.ok(html.includes("Arne Müseler"), "photo author is credited for " + locale);
     assert.ok(html.includes("CC BY-SA 4.0"), "photo licence is credited for " + locale);
     assert.ok(html.includes("/" + locale + PARENT), "localized parent-city breadcrumb is present for " + locale);
+    assert.ok(html.includes("view=map&amp;country=SK&amp;lat=48.1421&amp;lon=17.1047&amp;zoom=17&amp;lang=" + locale), "localized map deep link targets the cathedral for " + locale);
     assert.ok(html.includes("twitter:image:alt"), "localized Twitter image alt is present for " + locale);
     assert.ok(html.includes("og:image:width"), "Open Graph image dimensions are present for " + locale);
     assert.ok(html.includes("https://www.visitbratislava.com/sights-attractions/st-martins-cathedral/"), "official Visit Bratislava reference is present in structured data for " + locale);
@@ -51,6 +52,7 @@ test("St Martin's Cathedral satisfies the shared destination-page contract in al
     assert.ok(rendered.includes('href="/' + locale + PARENT + '"'), locale + " separate parent city link");
     assert.ok(rendered.includes("destination-local-parent"), locale + " parent navigation card");
     assert.ok(rendered.includes("Panoramic_view_from_Bratislava_castle.jpg"), locale + " parent city image");
+    assert.ok(rendered.includes('href="/' + locale + "/places/slovakia/bratislava/castle"'), locale + " nearest local landmark peer is linked");
   }
 });
 
