@@ -1,5 +1,5 @@
 {
-  "registry_version": 355,
+  "registry_version": 356,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -3286,6 +3286,49 @@
         "Jablonec"
       ],
       "editorial_notes": "Historické severočeské centrum sklářství a bižuterie s mezinárodním exportem; Nová radnice na Mírovém náměstí, Státní muzeum skla a bižuterie a přehrada Mšeno (Jablonecké moře). Reprezentativní bod je u Nové radnice na Mírovém náměstí.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-jablunkov",
+      "name": "Jablunkov",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/jablunkov",
+      "source_file": "functions/[lang]/places/czechia/jablunkov.js",
+      "coordinates": {
+        "lat": 49.576883,
+        "lon": 18.764517
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jablunkov",
+        "de": "Jablunkau",
+        "en": "Jablunkov",
+        "es": "Jablunkov",
+        "fr": "Jablunkov",
+        "it": "Jablunkov",
+        "nl": "Jablunkov"
+      },
+      "aliases": [
+        "Jabłonków",
+        "Jablunkau"
+      ],
+      "editorial_notes": "Samostatná městská destinace v historickém Těšínsku, v údolí Olše a Lomné u Jablunkovského průsmyku. První písemná zmínka pochází z roku 1435; městečko dokládá urbář z roku 1518 a privilegia z roku 1560. Hlavními motivy jsou Mariánské náměstí s barokní kašnou Immaculaty, kostel Božího těla, Muzeum Těšínska, goralské slavnosti a arboretum v parku sanatoria. Reprezentativní mapový bod: 49.576883, 18.764517; mapový výřez zoom 16. Hero fotografie zachycuje Mariánské náměstí; autor Hugo, Wikimedia Commons, uvolněno do public domain (PD-self). Zdroje: https://www.jablunkovsko.cz/sdruzeni-2/obce/jablunkov/ ; https://www.jablunkovsko.cz/kultura/muzea/ ; https://www.jablunkovsko.cz/kultura/sochy/ ; https://commons.wikimedia.org/wiki/File:Jablunkov-square2.jpg ; https://zlinsky.kraj.cz/encyklopedie/objekty1.phtml?id=13001&lng=6",
       "created_from": "new_city_landing_page"
     },
     {

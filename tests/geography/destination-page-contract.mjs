@@ -7,6 +7,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/hlucin.js', slug: '/places/czechia/hlucin', name: 'Hlučín', lat: '49.8965', lon: '18.18747', mapLat: '49.8965', mapLon: '18.18747', entityType: 'City' },
+  { file: 'czechia/jablunkov.js', slug: '/places/czechia/jablunkov', name: 'Jablunkov', lat: '49.576883', lon: '18.764517', mapLat: '49.576883', mapLon: '18.764517', entityType: 'City' },
   { file: 'czechia/lipnik-nad-becvou.js', slug: '/places/czechia/lipnik-nad-becvou', name: 'Lipník nad Bečvou', lat: '49.5275', lon: '17.5862', mapLat: '49.5275', mapLon: '17.5862', entityType: 'City' },
   { file: 'czechia/konice.js', slug: '/places/czechia/konice', name: 'Konice', lat: '49.5903', lon: '16.8897', mapLat: '49.5903', mapLon: '16.8897', entityType: 'City' },
   { file: 'czechia/veseli-nad-moravou.js', slug: '/places/czechia/veseli-nad-moravou', name: 'Veselí nad Moravou', lat: '48.953643', lon: '17.378732', mapLat: '48.953643', mapLon: '17.378732', entityType: 'City' },
