@@ -442,4 +442,13 @@ První společně potvrzené destinace v pořadí výroby:
 424. Birkfeld
 425. Sankt Ruprecht an der Raab
 426. Katerloch a Grasslhöhle – společná destinace
+427. Korutany – regionální rozcestník
+428. Feldkirchen in Kärnten
+429. Hermagor-Pressegger See
+430. Klagenfurt am Wörthersee
+431. Sankt Veit an der Glan
+432. Spittal an der Drau
+433. Villach
+434. Völkermarkt
+435. Wolfsberg
 <!-- SEQUENCE_END -->
