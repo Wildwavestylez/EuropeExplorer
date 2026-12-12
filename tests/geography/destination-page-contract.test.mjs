@@ -464,6 +464,7 @@ if (!requested || requested.includes('*') || requested.includes('/places/slovaki
       assert.ok(html.includes('Ingo Mehling'), 'photo author attribution is present for ' + locale)
       assert.ok(html.includes('CC BY-SA 4.0'), 'photo license credit is present for ' + locale)
       assert.ok(html.includes('"@type":"TouristAttraction"'), 'combined destination is structured as a tourist attraction for ' + locale)
+      assert.ok(html.includes('Driny'), 'the shared destination story includes the cave for ' + locale)
       assert.ok(html.includes('lat=48.5070') && html.includes('lon=17.4173') && html.includes('zoom=14'), 'map deep link frames castle and cave together for ' + locale)
       const rendered = await onRequest({
         request: new Request('https://europe-explorer.org/' + locale + '/places/slovakia/smolenice'),
