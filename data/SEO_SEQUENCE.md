@@ -516,4 +516,7 @@ První společně potvrzené destinace v pořadí výroby:
 498. Altheim
 499. Mattighofen
 500. Doppelkirche Haigermoos
+501. Aschach an der Donau
+502. Schlögener Schlinge
+503. Schloss Hartheim
 <!-- SEQUENCE_END -->
