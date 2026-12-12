@@ -3,7 +3,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
 /**
  * Destination pages already aligned with the current editorial/visual contract.
  * Add a route here only after its seven localized SSR variants satisfy the
- * contract. Legacy pages remain publishable while they are migrated; every new city or landmark page is added here before release.
+ * contract. Legacy pages remain publishable while they are migrated; every new city or landmark page is added here before release and verified across all seven locales.
  */
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/prachovske-skaly.js', slug: '/places/czechia/prachovske-skaly', name: 'Prachovské skály', lat: '50.4673142', lon: '15.2932228', mapLat: '50.4673142', mapLon: '15.2932228', entityType: 'Landform' },
