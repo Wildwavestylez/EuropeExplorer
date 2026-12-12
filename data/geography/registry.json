@@ -1,5 +1,5 @@
 {
-  "registry_version": 327,
+  "registry_version": 328,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12454,6 +12454,96 @@
         "Burg Roštejn"
       ],
       "editorial_notes": "Pozdně gotický hrad na skalnatém vrchu v Javořických vrších, vybudovaný pány z Hradce v první polovině 14. století; první písemná zmínka o hradu pochází z roku 1353. V druhé polovině 16. století jej Zachariáš z Hradce přestavěl na renesanční lovecké sídlo s rozsáhlou oborou. Název Rosenstein odkazuje na zlatou pětilistou růži v erbu zakladatelského rodu. Roku 1915 hrad po zásahu bleskem vyhořel; opravy začaly roku 1958, část areálu byla zpřístupněna roku 1969 a interiéry roku 1982. Rekonstrukce 2017–2020 obnovila expozice. Reprezentativní souřadnice: 49.2519644, 15.4261217; mapa zaměřena na hrad, zoom 16. Hero fotografie: 04 0007-rostejn.jpg, autor Zuzana Bínová, CC0 1.0. Zdroje: https://hrad-rostejn.cz/o-nas/historie-a-povesti/ ; https://mvji.cz/pobocky/hrad-rostejn ; https://www.vysocina.eu/turisticke-cile/hrad-rostejn ; https://commons.wikimedia.org/wiki/File:04_0007-rostejn.jpg",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "created_from": "user_requested_landmark_landing_page"
+    },
+    {
+      "id": "cz-jaromerice-nad-rokytnou",
+      "name": "Jaroměřice nad Rokytnou",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/jaromerice-nad-rokytnou",
+      "source_file": "functions/[lang]/places/czechia/jaromerice-nad-rokytnou.js",
+      "coordinates": {
+        "lat": 49.0941,
+        "lon": 15.8931
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jaroměřice nad Rokytnou",
+        "de": "Jaroměřice nad Rokytnou",
+        "en": "Jaroměřice nad Rokytnou",
+        "es": "Jaroměřice nad Rokytnou",
+        "fr": "Jaroměřice nad Rokytnou",
+        "it": "Jaroměřice nad Rokytnou",
+        "nl": "Jaroměřice nad Rokytnou"
+      },
+      "aliases": [
+        "Jaromerice nad Rokytnou",
+        "Jaromerice",
+        "Jaroměřice"
+      ],
+      "editorial_notes": "Město na jihozápadní Moravě při říčce Rokytné, jehož dominantou je rozsáhlý barokní zámecký areál s chrámem sv. Markéty a zahradami. Místní tradice spojuje počátky osady s knížetem Jaromírem a rokem 1131; písemné prameny dokládají tvrz s větším sídlištěm na počátku 14. století. V 18. století se za Jana Adama Questenberga stalo kulturním centrem s knihovnou, galerií, divadlem a hudební kapelou. Zdroje: https://www.vysocina.eu/turisticke-cile/jaromerice-nad-rokytnou ; https://www.zamek-jaromerice.cz/cs/o-zamku/historie ; fotografie: https://commons.wikimedia.org/wiki/File:Z%C3%A1mek_Jarom%C4%9B%C5%99ice_nad_Rokytnou.jpg",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "cz-jaromerice-zamek",
+      "name": "Zámek Jaroměřice nad Rokytnou",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/jaromerice-nad-rokytnou-zamek",
+      "source_file": "functions/[lang]/places/czechia/jaromerice-nad-rokytnou-zamek.js",
+      "coordinates": {
+        "lat": 49.09363,
+        "lon": 15.89221
+      },
+      "parent_id": "cz-jaromerice-nad-rokytnou",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zámek Jaroměřice nad Rokytnou",
+        "de": "Schloss Jaroměřice nad Rokytnou",
+        "en": "Jaroměřice nad Rokytnou Chateau",
+        "es": "Palacio de Jaroměřice nad Rokytnou",
+        "fr": "Château de Jaroměřice nad Rokytnou",
+        "it": "Castello di Jaroměřice nad Rokytnou",
+        "nl": "Kasteel Jaroměřice nad Rokytnou"
+      },
+      "aliases": [
+        "Zámek Jaroměřice",
+        "Jaroměřice Chateau",
+        "Schloss Jaromerice",
+        "Jaromerice Castle"
+      ],
+      "editorial_notes": "Monumentální barokní zámecký areál vznikl přestavbou renesančního sídla za Questenberků v letech 1700–1737; projekt je spojován s rakouským architektem Jakobem Prandtauerem. Zámek tvoří jednotný celek s chrámem sv. Markéty a francouzskou zahradou, která přes Rokytnou přechází do anglického parku. Jan Adam Questenberg zde vybudoval kulturní centrum s knihovnou, galerií, divadlem a kapelou vedenou Františkem Václavem Míčou, autorem opery O založení města Jaroměřic. Lokální památkový cluster města Jaroměřice nad Rokytnou; není součástí globální sítě měst. Zdroje: https://www.zamek-jaromerice.cz/cs/o-zamku/historie ; https://www.zamek-jaromerice.cz/en/about/history ; https://commons.wikimedia.org/wiki/File:Z%C3%A1mek_Jarom%C4%9B%C5%99ice_nad_Rokytnou.jpg",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks",
