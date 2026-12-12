@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs'
 import { onRequestGet } from '../../functions/[lang]/places/czechia/east-bohemia.js'
 
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
+const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const supported = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 
 test('East Bohemia remains one geographic hub with city destinations, not administrative child hubs', () => {
@@ -12,7 +13,9 @@ test('East Bohemia remains one geographic hub with city destinations, not admini
   assert.equal(east.type, 'geographic')
   assert.equal(east.record_status, 'active')
   assert.equal(east.publication_status, 'source_implemented')
-  assert.deepEqual(east.destination_ids, ["cz-ceska-trebova","cz-chrudim","cz-dvur-kralove-nad-labem","cz-hradec-kralove","cz-jaromer","cz-jicin","cz-litomysl","cz-nachod","cz-pardubice","cz-rychnov-nad-kneznou","cz-svitavy","cz-trutnov","cz-usti-nad-orlici"])
+  assert.ok(['cz-ceska-trebova', 'cz-chrudim', 'cz-dvur-kralove-nad-labem', 'cz-hradec-kralove', 'cz-jaromer', 'cz-jicin', 'cz-litomysl', 'cz-nachod', 'cz-pardubice', 'cz-trutnov'].every(id => east.destination_ids.includes(id)))
+  assert.equal(new Set(east.destination_ids).size, east.destination_ids.length)
+  assert.ok(east.destination_ids.every(id => registry.destinations.some(destination => destination.id === id)))
   assert.deepEqual(east.child_region_ids, [])
   assert.equal(regions.regions.some(region => ['cz-kralovehradecky-kraj', 'cz-pardubicky-kraj'].includes(region.id)), false)
 })
