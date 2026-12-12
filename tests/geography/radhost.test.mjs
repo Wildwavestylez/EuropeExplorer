@@ -17,6 +17,7 @@ function storyText(html) {
 }
 
 test('Radhošť is an independent global natural-place destination, not a child of a small municipality', () => {
+  assert.equal(registry.registry_version, registry.version, 'legacy and authoritative registry counters stay synchronized')
   const item = registry.destinations.find(entry => entry.id === 'cz-radhost')
   assert.ok(item)
   assert.equal(item.type, 'natural_place')
