@@ -1,3 +1,4 @@
+// Independent mountain destination; no small-municipality parent page.
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 
 const SITE = 'https://europe-explorer.org'
