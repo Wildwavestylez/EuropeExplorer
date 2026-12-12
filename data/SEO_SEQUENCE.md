@@ -438,4 +438,8 @@ První společně potvrzené destinace v pořadí výroby:
 420. Bärnbach
 421. Ligist
 422. Maria Lankowitz
+423. Gleisdorf
+424. Birkfeld
+425. Sankt Ruprecht an der Raab
+426. Katerloch a Grasslhöhle – společná destinace
 <!-- SEQUENCE_END -->
