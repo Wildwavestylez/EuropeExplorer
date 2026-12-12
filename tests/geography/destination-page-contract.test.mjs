@@ -367,3 +367,30 @@ test('Hlučín localized stories and town-hall photo attribution satisfy the des
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
   }
 })
+
+
+if (!requested || requested.includes('*') || requested.includes('/places/slovakia/galanta')) {
+  test('Galanta localized stories, Renaissance manor photo and generated Nearest 8 satisfy the destination contract', async () => {
+    const route = await import(new URL('../../functions/[lang]/places/slovakia/galanta.js', import.meta.url))
+    const { onRequest } = await import(new URL('../../functions/[lang]/places/_middleware.js', import.meta.url))
+    for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+      const response = await route.onRequestGet({ params: { lang: locale } })
+      assert.equal(response.status, 200, 'Galanta page returns HTTP 200 for ' + locale)
+      const html = await response.text()
+      assert.ok(html.includes('1280px-Manor_in_Galanta_%28Gal%C3%A1nta%29.jpg'), 'Renaissance manor photo is present for ' + locale)
+      assert.ok(html.includes('Pudelek'), 'photo author attribution is present for ' + locale)
+      assert.ok(html.includes('CC BY-SA 4.0'), 'photo license attribution is present for ' + locale)
+      assert.ok(html.includes('lat=48.195227&lon=17.733342&zoom=16&lang=' + locale), 'map deep link is centred on the Renaissance manor for ' + locale)
+      const story = extractStory(html, 'Galanta', locale)
+      assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
+
+      const rendered = await onRequest({
+        request: new Request('https://europe-explorer.org/' + locale + '/places/slovakia/galanta'),
+        next: async () => new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8' } })
+      })
+      const page = await rendered.text()
+      assert.ok(page.includes('id="destination-discovery"'), 'Europe-wide discovery section is rendered for ' + locale)
+      assert.equal((page.match(/class="destination-discovery-card"/g) || []).length, 8, locale + ' shows exactly eight generated nearest destinations')
+    }
+  })
+}
