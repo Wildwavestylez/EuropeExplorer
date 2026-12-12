@@ -221,6 +221,8 @@ const PLACES = [
   ['Frenštát pod Radhoštěm', '/places/czechia/frenstat-pod-radhostem'],
   ['Frýdek-Místek', '/places/czechia/frydek-mistek'],
   ['Havířov', '/places/czechia/havirov'],
+  ['Hlučín', '/places/czechia/hlucin'],
+  ['Jablunkov', '/places/czechia/jablunkov'],
   ['Karviná', '/places/czechia/karvina'],
   ['Kopřivnice', '/places/czechia/koprivnice'],
   ['Krnov', '/places/czechia/krnov'],

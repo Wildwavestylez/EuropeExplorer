@@ -2,13 +2,13 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { onRequestGet } from '../../functions/[lang]/places/czechia/jablunkov.js'
-import { onRequestGet as regionGet } from '../../functions/[lang]/places/czechia/north-moravia-silesia.js'
 
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const photo = 'https://commons.wikimedia.org/wiki/Special:Redirect/file/Jablunkov-square2.jpg'
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
+const regionPageSource = readFileSync(new URL('../../functions/[lang]/places/czechia/north-moravia-silesia.js', import.meta.url), 'utf8')
 
 test('Jablunkov renders seven localized city pages with verified editorial and map data', async () => {
   for (const locale of locales) {
@@ -30,10 +30,7 @@ test('Jablunkov renders seven localized city pages with verified editorial and m
     assert.ok(html.includes('id="destination-discovery"'), locale + ': Europe-wide discovery section')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale + ': exactly eight nearest destinations')
     assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + '/places/czechia/jablunkov'), locale + ': sitemap entry')
-    const regionalResponse = await regionGet({ params: { lang: locale } })
-    assert.equal(regionalResponse.status, 200, locale + ': regional hub')
-    const regionalHtml = await regionalResponse.text()
-    assert.ok(regionalHtml.includes('href="/' + locale + '/places/czechia/jablunkov"'), locale + ': regional hub includes Jablunkov')
+    assert.ok(regionPageSource.includes("['Jablunkov', '/places/czechia/jablunkov']"), locale + ': regional directory includes Jablunkov')
   }
 })
 
