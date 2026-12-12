@@ -2,10 +2,10 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { onRequestGet } from '../../functions/[lang]/places/czechia/dvur-kralove-nad-labem.js'
-import relationsData from './relation-shard-fixture.mjs'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
+const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/cz-dvur-kralove-nad-labem.json', import.meta.url), 'utf8'))
 const id = 'cz-dvur-kralove-nad-labem'
 const page = { slug: '/places/czechia/dvur-kralove-nad-labem', name: 'Dvůr Králové nad Labem', lat: '50.4339', lon: '15.8136' }
 
@@ -36,7 +36,7 @@ test('all seven localized SSR pages satisfy the shared destination contract', as
 
 test('the page uses exactly eight generated nearest destinations in every locale', async () => {
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
-    const links = relationsData.relations?.[id]?.[locale] ?? []
+    const links = relationShard.locales?.[locale] ?? []
     assert.equal(links.length, 8, locale)
     const response = await onRequestGet({ params: { lang: locale } })
     const html = await response.text()
