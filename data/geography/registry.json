@@ -1,5 +1,5 @@
 {
-  "registry_version": 412,
+  "registry_version": 413,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -14981,7 +14981,50 @@
       "editorial_notes": "Samostatná památková destinace typu landmark s parent_id null a discovery_scope global; není podstránkou Bratislavy ani obce Častá. Královský hrad vznikl ve 13. století jako součást západního pohraničního opevnění Uherského království. Roku 1535 jej získali Fuggerové a vybudovali rozsáhlou renesanční pevnost s bastiony a sklepy určenými pro skladování obchodního zboží. Na konci 16. století přešlo panství k Pálffyům, kteří jej přetvořili v reprezentační rezidenci a vlastnili jej do roku 1945. Sala terrena z roku 1656 má výzdobu italského mistra J. Tencally. Po válce se hrad stal muzeem; dnes je součástí Slovenského národního muzea. Oficiální GPS Slovakia.travel: 48.391944,17.335. Hlavní fotografie: Červený Kameň.JPG, autor Feťour, Wikimedia Commons, Public domain (PD-self). Zdroje: https://slovakia.travel/hrad-cerveny-kamen ; https://slovakia.travel/en/the-cerveny-kamen-castle ; https://www.snm.sk/swift_data/source/sidelna_budova/2020/muzea_web/mck/textovy_sprievodca/MCK_Textovy_sprievodca.pdf ; https://www.muzeum.sk/module_page/358530_52071/1/muzeum-cerveny-kamen-snm/mid/548481/ma0/164993/.html ; https://commons.wikimedia.org/wiki/File:%C4%8Cerven%C3%BD_Kame%C5%88.JPG",
       "created_from": "new_destination_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-dunajska-streda",
+      "name": "Dunajská Streda",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/dunajska-streda",
+      "source_file": "functions/[lang]/places/slovakia/dunajska-streda.js",
+      "coordinates": {
+        "lat": 47.9927,
+        "lon": 17.618872
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dunajská Streda",
+        "de": "Dunajská Streda",
+        "en": "Dunajská Streda",
+        "es": "Dunajská Streda",
+        "fr": "Dunajská Streda",
+        "it": "Dunajská Streda",
+        "nl": "Dunajská Streda"
+      },
+      "aliases": [
+        "Dunaszerdahely",
+        "Dunajská Streda",
+        "Niedermarkt"
+      ],
+      "editorial_notes": "Město v srdci Žitného ostrova v Trnavském kraji. První písemná zmínka pochází z roku 1250; název odkazuje na historické tržní privilegium umožňující konání trhu každou středu. Podle městské kroniky vznikl dnešní městský celek roku 1874 spojením původní osady a okolních sídel. V historickém centru stojí původně gotický kostel Nanebevzetí Panny Marie ze 14. století, barokní Žlutý kaštieľ z první poloviny 18. století (dnes Žitnoostrovské muzeum) a Vermesova vila z přelomu 19. a 20. století. První městské koupaliště bylo otevřeno roku 1930; termální pramen byl navrtán roku 1971. Reprezentativní souřadnice 47.9927, 17.618872 odpovídají městskému centru u radnice; mapový výřez je vystředěn na historické jádro. Hlavní fotografie zachycuje Žlutý kaštieľ; autor Ľuboš Repta, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "new_city_landing_page"
     }
   ],
-  "version": 385
+  "version": 386
 }
