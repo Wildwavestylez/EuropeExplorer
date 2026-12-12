@@ -27,6 +27,14 @@
         "distance_km": 21
       },
       {
+        "id": "cz-mohelnice",
+        "name": "Mohelnice",
+        "route": "/places/czechia/mohelnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "cz-unicov",
         "name": "Uničov",
         "route": "/places/czechia/unicov",
@@ -57,14 +65,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 32
-      },
-      {
-        "id": "cz-jesenik",
-        "name": "Jeseník",
-        "route": "/places/czechia/jesenik",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 34
       }
     ],
     "de": [
@@ -88,6 +88,14 @@
         "id": "cz-dolni-morava",
         "name": "Dolní Morava",
         "route": "/places/czechia/dolni-morava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-mohelnice",
+        "name": "Müglitz",
+        "route": "/places/czechia/mohelnice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 21
@@ -123,14 +131,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 32
-      },
-      {
-        "id": "cz-jesenik",
-        "name": "Freiwaldau",
-        "route": "/places/czechia/jesenik",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 34
       }
     ],
     "en": [
@@ -159,6 +159,14 @@
         "distance_km": 21
       },
       {
+        "id": "cz-mohelnice",
+        "name": "Mohelnice",
+        "route": "/places/czechia/mohelnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "cz-unicov",
         "name": "Uničov",
         "route": "/places/czechia/unicov",
@@ -189,14 +197,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 32
-      },
-      {
-        "id": "cz-jesenik",
-        "name": "Jeseník",
-        "route": "/places/czechia/jesenik",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 34
       }
     ],
     "es": [
@@ -225,6 +225,14 @@
         "distance_km": 21
       },
       {
+        "id": "cz-mohelnice",
+        "name": "Mohelnice",
+        "route": "/places/czechia/mohelnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "cz-unicov",
         "name": "Uničov",
         "route": "/places/czechia/unicov",
@@ -255,14 +263,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 32
-      },
-      {
-        "id": "cz-jesenik",
-        "name": "Jeseník",
-        "route": "/places/czechia/jesenik",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 34
       }
     ],
     "fr": [
@@ -291,6 +291,14 @@
         "distance_km": 21
       },
       {
+        "id": "cz-mohelnice",
+        "name": "Mohelnice",
+        "route": "/places/czechia/mohelnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
         "id": "cz-unicov",
         "name": "Uničov",
         "route": "/places/czechia/unicov",
@@ -321,14 +329,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 32
-      },
-      {
-        "id": "cz-jesenik",
-        "name": "Jeseník",
-        "route": "/places/czechia/jesenik",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 34
       }
     ],
     "it": [
@@ -357,67 +357,9 @@
         "distance_km": 21
       },
       {
-        "id": "cz-unicov",
-        "name": "Uničov",
-        "route": "/places/czechia/unicov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "cz-lanskroun",
-        "name": "Lanškroun",
-        "route": "/places/czechia/lanskroun",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 26
-      },
-      {
-        "id": "cz-litovel",
-        "name": "Litovel",
-        "route": "/places/czechia/litovel",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 30
-      },
-      {
-        "id": "cz-moravska-trebova",
-        "name": "Moravská Třebová",
-        "route": "/places/czechia/moravska-trebova",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
-        "id": "cz-jesenik",
-        "name": "Jeseník",
-        "route": "/places/czechia/jesenik",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 34
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-zabreh",
-        "name": "Zábřeh",
-        "route": "/places/czechia/zabreh",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
-        "id": "cz-kraliky",
-        "name": "Králíky",
-        "route": "/places/czechia/kraliky",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 20
-      },
-      {
-        "id": "cz-dolni-morava",
-        "name": "Dolní Morava",
-        "route": "/places/czechia/dolni-morava",
+        "id": "cz-mohelnice",
+        "name": "Mohelnice",
+        "route": "/places/czechia/mohelnice",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 21
@@ -453,14 +395,72 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 32
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "cz-jesenik",
-        "name": "Jeseník",
-        "route": "/places/czechia/jesenik",
+        "id": "cz-zabreh",
+        "name": "Zábřeh",
+        "route": "/places/czechia/zabreh",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 34
+        "distance_km": 12
+      },
+      {
+        "id": "cz-kraliky",
+        "name": "Králíky",
+        "route": "/places/czechia/kraliky",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-dolni-morava",
+        "name": "Dolní Morava",
+        "route": "/places/czechia/dolni-morava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-mohelnice",
+        "name": "Mohelnice",
+        "route": "/places/czechia/mohelnice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-unicov",
+        "name": "Uničov",
+        "route": "/places/czechia/unicov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-lanskroun",
+        "name": "Lanškroun",
+        "route": "/places/czechia/lanskroun",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-litovel",
+        "name": "Litovel",
+        "route": "/places/czechia/litovel",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-moravska-trebova",
+        "name": "Moravská Třebová",
+        "route": "/places/czechia/moravska-trebova",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
       }
     ]
   }

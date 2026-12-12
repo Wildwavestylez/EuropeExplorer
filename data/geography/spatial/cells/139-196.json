@@ -403,6 +403,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-mohelnice",
+      "name": "Mohelnice",
+      "route": "/places/czechia/mohelnice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.77668,
+        "lon": 16.91867
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Mohelnice",
+        "de": "Müglitz",
+        "en": "Mohelnice",
+        "es": "Mohelnice",
+        "fr": "Mohelnice",
+        "it": "Mohelnice",
+        "nl": "Mohelnice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-moravian-karst",
       "name": "Moravský kras",
       "route": "/places/czechia/moravsky-kras",
