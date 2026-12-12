@@ -49,7 +49,7 @@ První společně potvrzené destinace v pořadí výroby:
 32. Moravský Krumlov — HOTOVO (CI #4151 PASS; Cloudflare deploy PASS; city test #4152 PASS)
 33. Pohořelice — HOTOVO (CI #4161 PASS; Cloudflare deploy PASS; city test #4162 PASS)
 34. Šlapanice — HOTOVO (CI #4171 PASS; Cloudflare deploy PASS; city test PASS)
-35. Veselí nad Moravou
+35. Veselí nad Moravou — HOTOVO (CI #4175 PASS; Cloudflare deploy PASS; city test PASS)
 36. Konice
 37. Lipník nad Bečvou
 38. Mohelnice
