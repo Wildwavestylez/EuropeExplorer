@@ -1,5 +1,5 @@
 {
-  "registry_version": 319,
+  "registry_version": 320,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12151,6 +12151,48 @@
         "Pacov"
       ],
       "editorial_notes": "Historické město na pomezí Českomoravské vrchoviny a jižních Čech, poprvé písemně doložené roku 1316. Dominantou je areál někdejšího hradu a zámku, později spojený s karmelitánským klášterem a kostelem sv. Václava; dnes zde sídlí Městské muzeum Antonína Sovy. Historické centrum doplňuje goticky založený děkanský kostel sv. Michaela. Na Pacovském okruhu se konal mezinárodní motocyklový závod roku 1906 a město patří k raným místům historie mezinárodního motocyklového sportu. Mapový výřez míří na historické centrum a zámecký areál; hlavní fotografie zachycuje panorama centra se zámkem a oběma kostely.",
+      "created_from": "user_requested_city_landing_page"
+    },
+    {
+      "id": "cz-moravske-budejovice",
+      "name": "Moravské Budějovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/moravske-budejovice",
+      "source_file": "functions/[lang]/places/czechia/moravske-budejovice.js",
+      "coordinates": {
+        "lat": 49.05209,
+        "lon": 15.80864
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moravské Budějovice",
+        "de": "Mährisch-Budwitz",
+        "en": "Moravské Budějovice",
+        "es": "Moravské Budějovice",
+        "fr": "Moravské Budějovice",
+        "it": "Moravské Budějovice",
+        "nl": "Moravské Budějovice"
+      },
+      "aliases": [
+        "Mährisch-Budwitz",
+        "Moravske Budejovice"
+      ],
+      "editorial_notes": "Historické město na jihozápadě Kraje Vysočina, poprvé písemně doložené roku 1231. Vzniklo u brodu přes Rokytku na Haberské stezce; historické jádro tvoří dvě pravoúhle navazující náměstí. Zámek vznikl v letech 1666–1672 přestavbou měšťanských domů a bývalé radnice; dnes v něm sídlí Muzeum řemesel Moravské Budějovice. Se sousedním kostelem sv. Jiljí jej spojuje krytá vyvýšená chodba. K nejstarším památkám patří románský karner sv. Michala. Historické jádro je městskou památkovou zónou od roku 1990.",
       "created_from": "user_requested_city_landing_page"
     }
   ],
