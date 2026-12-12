@@ -1252,49 +1252,6 @@
       "editorial_notes": "Historické město na Vysočině, založené ve 13. století jako správní středisko pánů z Medlova, pozdějších Pernštejnů. Listina známá z opisu z konce 13. století zmiňuje zdejší kostel už k roku 1238. Městečko bylo obchodním centrem panství; roku 1403 získalo právo odúmrti a 11. dubna 1580 bylo Rudolfem II. povýšeno na město. Po požáru roku 1841, který zničil 116 domů, kostel i radnici, byla radnice obnovena v podobě z roku 1808; dnes slouží jako městské muzeum. Hero fotografie zachycuje kostel sv. Vavřince na Masarykově náměstí."
     },
     {
-      "id": "cz-bystrice-pod-hostynem",
-      "name": "Bystřice pod Hostýnem",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/bystrice-pod-hostynem",
-      "source_file": "functions/[lang]/places/czechia/bystrice-pod-hostynem.js",
-      "coordinates": {
-        "lat": 49.3979,
-        "lon": 17.6743
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bystřice pod Hostýnem",
-        "de": "Bystřice pod Hostýnem",
-        "en": "Bystřice pod Hostýnem",
-        "es": "Bystřice pod Hostýnem",
-        "fr": "Bystřice pod Hostýnem",
-        "it": "Bystřice pod Hostýnem",
-        "nl": "Bystřice pod Hostýnem"
-      },
-      "aliases": [
-        "Bistritz am Hostein",
-        "Bystrice pod Hostynem"
-      ],
-      "editorial_notes": "Historické město pod Hostýnskými vrchy; první písemná zmínka 1368, tvrz doložená 1440, zámek s gotickými, renesančními, barokními a klasicistními vrstvami. Významné rody Rottalů a Loudonů, platanová alej vysazená Olivierem z Loudonu a průmyslový odkaz Michaela Thoneta, který zde roku 1861 založil továrnu na ohýbaný nábytek. Železnice do města dorazila roku 1882. Reprezentativní bod míří na historické centrum; mapa zahrnuje zámek a Masarykovo náměstí. Sedm jazykových verzí SSR je implementováno; deployment zůstává neověřený do kontroly veřejné URL. V zámku dnes sídlí městské muzeum; tato informace doplňuje návštěvnický kontext historického sídla.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "global"
-    },
-    {
       "id": "cz-caslav",
       "name": "Čáslav",
       "country_code": "CZ",
@@ -6521,51 +6478,6 @@
       "created_from": "new_city_landing_page"
     },
     {
-      "id": "cz-otrokovice",
-      "name": "Otrokovice",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/otrokovice",
-      "source_file": "functions/[lang]/places/czechia/otrokovice.js",
-      "coordinates": {
-        "lat": 49.215397,
-        "lon": 17.513217
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Otrokovice",
-        "de": "Otrokovice",
-        "en": "Otrokovice",
-        "es": "Otrokovice",
-        "fr": "Otrokovice",
-        "it": "Otrokovice",
-        "nl": "Otrokovice"
-      },
-      "aliases": [
-        "Baťov",
-        "Otrokowitz",
-        "Otrokowice",
-        "Otrokovice-Baťov"
-      ],
-      "editorial_notes": "Historické město na soutoku Moravy a Dřevnice, písemně doložené roku 1141. Rozhodující proměnu přinesl projekt Tomáše Bati: nákup podmáčených pozemků roku 1929, průmyslový areál a zahradní město Baťov. Dominantou baťovské čtvrti je Společenský dům z roku 1936 podle návrhu Vladimíra Karfíka; Baťov měl také letiště a lodní spojení po Baťově kanálu. Reprezentativní bod globální sítě i mapy je u Společenského domu (49.215397, 17.513217).",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
       "id": "cz-pacov",
       "name": "Pacov",
       "country_code": "CZ",
@@ -10108,48 +10020,6 @@
       "created_from": "new_city_landing_page"
     },
     {
-      "id": "cz-valasske-klobouky",
-      "name": "Valašské Klobouky",
-      "country_code": "CZ",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/czechia/valasske-klobouky",
-      "source_file": "functions/[lang]/places/czechia/valasske-klobouky.js",
-      "coordinates": {
-        "lat": 49.140181,
-        "lon": 18.007964
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Valašské Klobouky",
-        "de": "Walachisch Klobouk",
-        "en": "Valašské Klobouky",
-        "es": "Valašské Klobouky",
-        "fr": "Valašské Klobouky",
-        "it": "Valašské Klobouky",
-        "nl": "Valašské Klobouky"
-      },
-      "aliases": [
-        "Valasske Klobouky",
-        "Walachisch Klobouk",
-        "Walachisch Klobau"
-      ],
-      "editorial_notes": "Samostatná městská destinace na severním okraji CHKO Bílé Karpaty. První písemná zmínka pochází z roku 1341; městská privilegia získaly Klobouky roku 1356 a staly se hospodářským centrem brumovského panství. Významná byla soukenická výroba, plátenictví a barvířství. Požár 29. července 1896 zničil téměř polovinu města; dochovaly se roubené domy z konce 18. a počátku 19. století. Stará radnice hostí městské muzeum a před ní stojí kamenný pranýř ze 16. století; Červený dům z roku 1781 připomíná soukenictví. Secesní architekt Hubert Gessner (1871–1943), rodák z města, navrhl Hornův dům. Reprezentativní bod označuje Masarykovo náměstí, 49.140181, 18.007964; mapový výřez zoom 16. Hero fotografie zachycuje radnici a Mariánský sloup na náměstí; autor Palickap, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.valasskeklobucko.cz/turista/magicka-priroda/tipy-na-vylety/pamatky-valasskych-klobouk-63cs.html ; https://www.muzeum-valasskeklobouky.cz/pruvodce-mestem/ ; https://csu.gov.cz/zlk/charakteristika_so_orp_valasske_klobouky"
-    },
-    {
       "id": "cz-valasske-mezirici",
       "name": "Valašské Meziříčí",
       "country_code": "CZ",
@@ -13335,6 +13205,136 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-bystrice-pod-hostynem",
+      "name": "Bystřice pod Hostýnem",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/bystrice-pod-hostynem",
+      "source_file": "functions/[lang]/places/czechia/bystrice-pod-hostynem.js",
+      "coordinates": {
+        "lat": 49.3979,
+        "lon": 17.6743
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bystřice pod Hostýnem",
+        "de": "Bystřice pod Hostýnem",
+        "en": "Bystřice pod Hostýnem",
+        "es": "Bystřice pod Hostýnem",
+        "fr": "Bystřice pod Hostýnem",
+        "it": "Bystřice pod Hostýnem",
+        "nl": "Bystřice pod Hostýnem"
+      },
+      "aliases": [
+        "Bistritz am Hostein",
+        "Bystrice pod Hostynem"
+      ],
+      "editorial_notes": "Historické město pod Hostýnskými vrchy; první písemná zmínka 1368, tvrz doložená 1440, zámek s gotickými, renesančními, barokními a klasicistními vrstvami. Významné rody Rottalů a Loudonů, platanová alej vysazená Olivierem z Loudonu a průmyslový odkaz Michaela Thoneta, který zde roku 1861 založil továrnu na ohýbaný nábytek. Železnice do města dorazila roku 1882. Reprezentativní bod míří na historické centrum; mapa zahrnuje zámek a Masarykovo náměstí. Sedm jazykových verzí SSR je implementováno; deployment zůstává neověřený do kontroly veřejné URL. V zámku dnes sídlí městské muzeum; tato informace doplňuje návštěvnický kontext historického sídla.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-otrokovice",
+      "name": "Otrokovice",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/otrokovice",
+      "source_file": "functions/[lang]/places/czechia/otrokovice.js",
+      "coordinates": {
+        "lat": 49.215397,
+        "lon": 17.513217
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Otrokovice",
+        "de": "Otrokovice",
+        "en": "Otrokovice",
+        "es": "Otrokovice",
+        "fr": "Otrokovice",
+        "it": "Otrokovice",
+        "nl": "Otrokovice"
+      },
+      "aliases": [
+        "Baťov",
+        "Otrokowitz",
+        "Otrokowice",
+        "Otrokovice-Baťov"
+      ],
+      "editorial_notes": "Historické město na soutoku Moravy a Dřevnice, písemně doložené roku 1141. Rozhodující proměnu přinesl projekt Tomáše Bati: nákup podmáčených pozemků roku 1929, průmyslový areál a zahradní město Baťov. Dominantou baťovské čtvrti je Společenský dům z roku 1936 podle návrhu Vladimíra Karfíka; Baťov měl také letiště a lodní spojení po Baťově kanálu. Reprezentativní bod globální sítě i mapy je u Společenského domu (49.215397, 17.513217).",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "cz-valasske-klobouky",
+      "name": "Valašské Klobouky",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/valasske-klobouky",
+      "source_file": "functions/[lang]/places/czechia/valasske-klobouky.js",
+      "coordinates": {
+        "lat": 49.140181,
+        "lon": 18.007964
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Valašské Klobouky",
+        "de": "Walachisch Klobouk",
+        "en": "Valašské Klobouky",
+        "es": "Valašské Klobouky",
+        "fr": "Valašské Klobouky",
+        "it": "Valašské Klobouky",
+        "nl": "Valašské Klobouky"
+      },
+      "aliases": [
+        "Valasske Klobouky",
+        "Walachisch Klobouk",
+        "Walachisch Klobau"
+      ],
+      "editorial_notes": "Samostatná městská destinace na severním okraji CHKO Bílé Karpaty. První písemná zmínka pochází z roku 1341; městská privilegia získaly Klobouky roku 1356 a staly se hospodářským centrem brumovského panství. Významná byla soukenická výroba, plátenictví a barvířství. Požár 29. července 1896 zničil téměř polovinu města; dochovaly se roubené domy z konce 18. a počátku 19. století. Stará radnice hostí městské muzeum a před ní stojí kamenný pranýř ze 16. století; Červený dům z roku 1781 připomíná soukenictví. Secesní architekt Hubert Gessner (1871–1943), rodák z města, navrhl Hornův dům. Reprezentativní bod označuje Masarykovo náměstí, 49.140181, 18.007964; mapový výřez zoom 16. Hero fotografie zachycuje radnici a Mariánský sloup na náměstí; autor Palickap, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.valasskeklobucko.cz/turista/magicka-priroda/tipy-na-vylety/pamatky-valasskych-klobouk-63cs.html ; https://www.muzeum-valasskeklobouky.cz/pruvodce-mestem/ ; https://csu.gov.cz/zlk/charakteristika_so_orp_valasske_klobouky"
     }
   ],
   "version": 342
