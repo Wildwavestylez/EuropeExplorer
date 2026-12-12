@@ -24,7 +24,7 @@ const LANGS={
     "support": "Na mapě Europe Exploreru prozkoumejte zámecký areál, historické náměstí i další místa v krajině Oderských vrchů.",
     "cta": "Prozkoumat na mapě",
     "storyTitle": "Zámek, náměstí a příběh slezského města",
-    "story": "Bílovec vznikal jako poddanské město na panství pánů z Kravař; jeho počátky se kladou do let 1316 až 1324, kdy panství držel Vok z Kravař. Nad historickým jádrem stojí renesanční zámek, přestavěný Bernardem Pražmou z Bíl(k)ova v letech 1576–1595 na místě staršího panského sídla. Po požáru roku 1729 získal další stavební podobu. Slezskému náměstí vévodí renesanční radnice s gotickými sklepy a kostel sv. Mikuláše, přestavěný do gotické podoby roku 1422. Jeho věž dnes slouží jako vyhlídka. Muzeum sídlí v barokním úřednickém domě z let 1767–1769. Přibližuje dějiny města, textilní výrobu i továrnu Salcher, později známou jako Massag. Bílovec tak propojuje slezskou městskou historii s řemesly a průmyslem.",
+    "story": "Bílovec vznikal jako poddanské město na panství pánů z Kravař; jeho počátky se kladou do let 1316 až 1324, kdy panství držel Vok z Kravař. Nad historickým jádrem stojí renesanční zámek, přestavěný Bernardem Pražmou z Bílkova v letech 1576–1595 na místě staršího panského sídla. Po požáru roku 1729 získal další stavební podobu. Slezskému náměstí vévodí renesanční radnice s gotickými sklepy a kostel sv. Mikuláše, přestavěný do gotické podoby roku 1422. Jeho věž dnes slouží jako vyhlídka. Muzeum sídlí v barokním úřednickém domě z let 1767–1769. Přibližuje dějiny města, textilní výrobu i továrnu Salcher, později známou jako Massag. Bílovec tak propojuje slezskou městskou historii s řemesly a průmyslem.",
     "imageAlt": "Renesanční radnice na Slezském náměstí v Bílovci",
     "back": "Zpět na Europe Explorer"
   },
@@ -118,7 +118,7 @@ export async function onRequestGet({params}){
  const alternates=SUPPORTED.map(code=>'<link rel="alternate" hreflang="'+code+'" href="'+SITE+'/'+code+SLUG+'">').join('\n')
  const languageLinks=SUPPORTED.map(code=>'<a href="/'+code+SLUG+'" hreflang="'+code+'" lang="'+code+'"'+(code===lang?' aria-current="page" class="active"':'')+'>'+code.toUpperCase()+'</a>').join('')
  const jsonLd=[
-  {'@context':'https://schema.org','@type':'City',name:'Bílovec',alternateName:['Walachisch Klobouk','Walachisch Klobau'],geo:{'@type':'GeoCoordinates',latitude:Number(CENTER.lat),longitude:Number(CENTER.lon)},description:t.description,url:canonical,image:PHOTO.src},
+  {'@context':'https://schema.org','@type':'City',name:'Bílovec',alternateName:['Wagstadt'],geo:{'@type':'GeoCoordinates',latitude:Number(CENTER.lat),longitude:Number(CENTER.lon)},description:t.description,url:canonical,image:PHOTO.src},
   {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
    {'@type':'ListItem',position:1,name:COUNTRY[lang],item:SITE+'/'+lang+'/places/czechia'},
    {'@type':'ListItem',position:2,name:REGION[lang],item:SITE+'/'+lang+'/places/czechia/north-moravia-silesia'},
