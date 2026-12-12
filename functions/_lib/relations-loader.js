@@ -104,6 +104,7 @@ const loaders = {
   "cz-kralovice": () => import("../../data/geography/relations/cz-kralovice.json", { assert: { type: "json" } }),
   "cz-kralupy-nad-vltavou": () => import("../../data/geography/relations/cz-kralupy-nad-vltavou.json", { assert: { type: "json" } }),
   "cz-kraslice": () => import("../../data/geography/relations/cz-kraslice.json", { assert: { type: "json" } }),
+  "cz-kravare": () => import("../../data/geography/relations/cz-kravare.json", { assert: { type: "json" } }),
   "cz-krivoklat": () => import("../../data/geography/relations/cz-krivoklat.json", { assert: { type: "json" } }),
   "cz-krkonose": () => import("../../data/geography/relations/cz-krkonose.json", { assert: { type: "json" } }),
   "cz-krnov": () => import("../../data/geography/relations/cz-krnov.json", { assert: { type: "json" } }),

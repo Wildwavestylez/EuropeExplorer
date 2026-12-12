@@ -318,6 +318,31 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-kravare",
+      "name": "Kravaře",
+      "route": "/places/czechia/kravare",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.9325,
+        "lon": 18.004166667
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Krawarn"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-novy-jicin",
       "name": "Nový Jičín",
       "route": "/places/czechia/novy-jicin",
