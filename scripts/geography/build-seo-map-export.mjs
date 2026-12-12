@@ -48,10 +48,17 @@ export function buildSeoMapExport(registry) {
       || REQUIRED_LOCALES.some(locale => !destination.supported_languages.includes(locale))) {
       throw new Error("Public SEO destination must support all seven landing-page locales: " + destination.id);
     }
-    if (!destination.localized_names
-      || REQUIRED_LOCALES.some(locale => typeof destination.localized_names[locale] !== "string" || !destination.localized_names[locale].trim())) {
-      throw new Error("Public SEO destination is missing a localized name for one or more required locales: " + destination.id);
+    if (typeof destination.name !== "string" || !destination.name.trim()) {
+      throw new Error("Public SEO destination is missing its canonical name: " + destination.id);
     }
+    // Older registry entries predate localized_names. Preserve any supplied
+    // translations and use the canonical destination name for missing locales.
+    // This is a map-label compatibility fallback, not a claim that the name
+    // itself has been translated.
+    const localizedNames = Object.fromEntries(REQUIRED_LOCALES.map(locale => {
+      const value = destination.localized_names?.[locale];
+      return [locale, typeof value === "string" && value.trim() ? value : destination.name];
+    }));
     if (typeof destination.route !== "string" || !/^\/places\/[a-z0-9-]+\/[a-z0-9-]+(?:\/[a-z0-9-]+)*$/.test(destination.route)) {
       throw new Error("Invalid canonical destination route for " + destination.id + ": " + destination.route);
     }
@@ -73,7 +80,7 @@ export function buildSeoMapExport(registry) {
     const record = {
       id: destination.id,
       name: destination.name,
-      localized_names: destination.localized_names || {},
+      localized_names: localizedNames,
       country_code: destination.country_code,
       type: destination.type,
       coordinates: destination.coordinates,
