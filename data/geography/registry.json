@@ -13484,6 +13484,51 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "sk-banovce-nad-bebravou",
+      "name": "Bánovce nad Bebravou",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/banovce-nad-bebravou",
+      "source_file": "functions/[lang]/places/slovakia/banovce-nad-bebravou.js",
+      "coordinates": {
+        "lat": 48.7191,
+        "lon": 18.2582
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bánovce nad Bebravou",
+        "de": "Bánovce nad Bebravou",
+        "en": "Bánovce nad Bebravou",
+        "es": "Bánovce nad Bebravou",
+        "fr": "Bánovce nad Bebravou",
+        "it": "Bánovce nad Bebravou",
+        "nl": "Bánovce nad Bebravou"
+      },
+      "aliases": [
+        "Banovce nad Bebravou",
+        "Bánovce",
+        "Villa Ben",
+        "Bánovce nad Bebravou, Slovakia"
+      ],
+      "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez nové mateřské stránky. Město leží v údolí Bebravy na úpatí Strážovských vrchů, reprezentativní bod je historické centrum na Námestí Ľudovíta Štúra (48.7191, 18.2582); mapový výřez zoom 16. První písemná zmínka o Villa Ben pochází z roku 1232. Město se rozvíjelo obchodem a řemesly; významné památky: kostel Nejsvětější Trojice z počátku 19. století, barokní mariánský sloup, pomník Ľudovíta Štúra, gotický kostel sv. Mikuláše z 15. století a synagoga z 19. století. Janko Jesenský zde působil jako advokát v letech 1905–1914. Hero fotografie: Bánovce nad Bebravou, kostol.jpg, autor Palickap, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.banovce.sk/zakladne-informacie.html ; https://www.banovce.sk/kulturne-pamiatky.html ; https://www.masbebrava.sk/clenovia-mas/banovce-nad-bebravou/ ; https://commons.wikimedia.org/wiki/File:B%C3%A1novce_nad_Bebravou,_kostol.jpg",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
       "id": "sk-banska-bystrica",
       "name": "Banská Bystrica",
       "country_code": "SK",
@@ -14097,658 +14142,6 @@
       "local_discovery_group": "landmarks"
     },
     {
-      "id": "sk-bytca",
-      "name": "Bytča",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/bytca",
-      "source_file": "functions/[lang]/places/slovakia/bytca.js",
-      "coordinates": {
-        "lat": 49.2233,
-        "lon": 18.55883
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {},
-      "aliases": [
-        "Biccse",
-        "Nagybiccse",
-        "Bitcha",
-        "Veľká Bytča"
-      ],
-      "editorial_notes": "Město v Horním Pováží a okresní centrum Žilinského kraje. Reprezentativním jádrem příběhu je renesanční kaštieľ postavený v letech 1571–1574 na starších gotických základech a Sobášný palác, který nechal Juraj Thurzo vybudovat roku 1601 pro svatební hostiny svých sedmi dcer. Historické Námestie Slovenskej republiky je městskou památkovou zónou od roku 1991, zachovalo si původní půdorys a protéká jím upravený vodní tok; kostel Všech svatých je písemně doložen od roku 1392. Město je doloženo v pramenech roku 1234 a jako město se samosprávou roku 1378.",
-      "created_from": "city_landing_page_research"
-    },
-    {
-      "id": "sk-ilava",
-      "name": "Ilava",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/ilava",
-      "source_file": "functions/[lang]/places/slovakia/ilava.js",
-      "coordinates": {
-        "lat": 48.997906,
-        "lon": 18.23223
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ilava",
-        "de": "Illau",
-        "en": "Ilava",
-        "es": "Ilava",
-        "fr": "Ilava",
-        "it": "Ilava",
-        "nl": "Ilava"
-      },
-      "aliases": [
-        "Illau",
-        "Illava",
-        "Lewa",
-        "Lewe",
-        "Lewa de circa fluvium Vag"
-      ],
-      "editorial_notes": "Historické okresní město v Ilavské kotlině na středním Pováží. První hodnověrná písemná zmínka pochází z roku 1339; roku 1405 získali měšťané osvobození od některých mýt a hrad je bezpečně doložen roku 1446. Roku 1694 vznikla zakládací listina kláštera trinitářů, řeholníci přišli roku 1695, barokní kostel byl vybudován v letech 1701–1722 a klášter s nemocnicí dokončen roku 1753. Klášter byl zrušen roku 1783; od roku 1856 slouží hradní komplex vězeňským účelům. Reprezentativní bod je u historického hradního a kostelního areálu.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-kosice",
-      "name": "Košice",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/kosice",
-      "source_file": "functions/[lang]/places/slovakia/kosice.js",
-      "coordinates": {
-        "lat": 48.7209,
-        "lon": 21.2577
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {},
-      "aliases": [],
-      "editorial_notes": "",
-      "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "sk-malacky",
-      "name": "Malacky",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/malacky",
-      "source_file": "functions/[lang]/places/slovakia/malacky.js",
-      "coordinates": {
-        "lat": 48.437,
-        "lon": 17.0205
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Malacky",
-        "de": "Malacky",
-        "en": "Malacky",
-        "es": "Malacky",
-        "fr": "Malacky",
-        "it": "Malacky",
-        "nl": "Malacky"
-      },
-      "aliases": [
-        "Malatzka"
-      ],
-      "editorial_notes": "Okresní město na jižním Záhoří; historickou identitu utvářelo panství Pálffyů, Pálffyovský kaštieľ s parkem, františkánský klášter s kaplí Svatých schodů a maurská synagoga. Samostatná sedmijazyčná městská landing page představuje Pálffyovský kaštieľ, františkánský klášter se Svatými schody a maurskou synagogu.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-myjava",
-      "name": "Myjava",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/myjava",
-      "source_file": "functions/[lang]/places/slovakia/myjava.js",
-      "coordinates": {
-        "lat": 48.75056,
-        "lon": 17.56528
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Myjava",
-        "de": "Myjava",
-        "en": "Myjava",
-        "es": "Myjava",
-        "fr": "Myjava",
-        "it": "Myjava",
-        "nl": "Myjava"
-      },
-      "aliases": [
-        "Miava",
-        "Mijava"
-      ],
-      "editorial_notes": "Město založené roku 1586, přirozené centrum kopaničiarského regionu v Myjavské pahorkatině. Dne 19. září 1848 zde byla na veřejném shromáždění vyhlášena Slovenská národní rada. Charakteristickou dominantou centra je evangelický toleranční kostel z roku 1785 s věží dokončenou roku 1856; regionální identitu doplňují rozptýlené kopanice a usedlost Gazdovský dvor v Turej Lúke. Reprezentativní bod a mapový výřez jsou zaměřeny na historické centrum Myjavy. Landing page obsahuje sedm jazykových verzí a používá automaticky generovanou evropskou sekci osmi nejbližších destinací.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-nove-mesto-nad-vahom",
-      "name": "Nové Mesto nad Váhom",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/nove-mesto-nad-vahom",
-      "source_file": "functions/[lang]/places/slovakia/nove-mesto-nad-vahom.js",
-      "coordinates": {
-        "lat": 48.75623,
-        "lon": 17.83283
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Nové Mesto nad Váhom",
-        "de": "Neustadt an der Waag",
-        "en": "Nové Mesto nad Váhom",
-        "es": "Nové Mesto nad Váhom",
-        "fr": "Nové Mesto nad Váhom",
-        "it": "Nové Mesto nad Váhom",
-        "nl": "Nové Mesto nad Váhom"
-      },
-      "aliases": [
-        "Vágujhely",
-        "Wag Neustadt",
-        "Neustadt an der Waag",
-        "Nova Civitas"
-      ],
-      "editorial_notes": "Historické město na Pováží u staré obchodní cesty do Moravy. První autentický písemný doklad pochází z roku 1263; listina z roku 1253, dlouho považovaná za první zmínku, byla odborně vyhodnocena jako nepravá. U Mnešic jsou doloženy paleolitické stopy staré přibližně 240 000 let. Dominantou historického jádra je opevněný kostel Narození Panny Marie s románským jádrem, gotickou přestavbou a barokním trojlodím. Landing page používá fotografii kostela s ověřenou licencí CC BY-SA 3.0 a mapový výřez zaměřený na jeho polohu.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-pezinok",
-      "name": "Pezinok",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/pezinok",
-      "source_file": "functions/[lang]/places/slovakia/pezinok.js",
-      "coordinates": {
-        "lat": 48.28572561,
-        "lon": 17.26947575
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pezinok",
-        "de": "Bösing",
-        "en": "Pezinok",
-        "es": "Pezinok",
-        "fr": "Pezinok",
-        "it": "Pezinok",
-        "nl": "Pezinok"
-      },
-      "aliases": [
-        "Bösing",
-        "Bazin",
-        "Bozin"
-      ],
-      "editorial_notes": "Historické vinohradnické město na úpatí Malých Karpat, poprvé písemně doložené roku 1208 jako terra Bozin. Vinařská tradice je doložena od roku 1295, cech vinařů od roku 1494; svobodná královská privilegia získalo roku 1647. Významné dominanty: Šimák Zámok (středověký vodní hrad), renesanční radnice a Malokarpatské muzeum s evropsky významnou sbírkou historických lisů. Samostatná sedmijazyčná landing page představuje Šimák Zámok, renesanční radnici a Malokarpatské muzeum; mapový výřez je zaměřen na historické centrum.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-piestany",
-      "name": "Piešťany",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/piestany",
-      "source_file": "functions/[lang]/places/slovakia/piestany.js",
-      "coordinates": {
-        "lat": 48.5893,
-        "lon": 17.8351
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Piešťany",
-        "de": "Piestany",
-        "en": "Piešťany",
-        "es": "Piešťany",
-        "fr": "Piešťany",
-        "it": "Piešťany",
-        "nl": "Piešťany"
-      },
-      "aliases": [
-        "Pistyan",
-        "Pistian",
-        "Pescan"
-      ],
-      "editorial_notes": "Významné lázeňské město na řece Váh, poprvé písemně doložené roku 1113 jako Pescan. Lázeňská osada Teplice vznikla v 16. století; rod Erdődyů rozvíjel lázně na ostrově v 18. století a Napoleonské lázně fungují dodnes. Mezinárodní rozmach je spojen s rodinou Winterů po roce 1889. Symbolem města je Barlolámač, jehož motiv navrhl Arthur Heyer roku 1894 a bronzovou sochu vytvořil Robert Kühmayer. Kolonádový most od Emila Belluše spojuje lázeňský ostrov s historickým centrem; po zničení na konci druhé světové války byl obnoven. Reprezentativní bod leží u Náměstí Slobody v historickém centru; mapový výřez je samostatně zaměřen tak, aby spojoval centrum, Kolonádový most a lázeňský ostrov.",
-      "created_from": "new_city_landing_page"
-    },
-    {
-      "id": "sk-povazska-bystrica",
-      "name": "Považská Bystrica",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/povazska-bystrica",
-      "source_file": "functions/[lang]/places/slovakia/povazska-bystrica.js",
-      "coordinates": {
-        "lat": 49.116944,
-        "lon": 18.448333
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Považská Bystrica",
-        "de": "Waagbistritz",
-        "en": "Považská Bystrica",
-        "es": "Považská Bystrica",
-        "fr": "Považská Bystrica",
-        "it": "Považská Bystrica",
-        "nl": "Považská Bystrica"
-      },
-      "aliases": [
-        "Waagbistritz",
-        "Bystrica"
-      ],
-      "editorial_notes": "Okresní město na středním Pováží v údolí Váhu. První písemná zmínka o městě pochází z roku 1330, Bystrický hrad je doložen roku 1316. Hrad na skalním ostrohu souvisel s rodem Podmanických; Ján Podmanický nechal postavit gotický kostel Navštívení Panny Marie s renesančním epitafem Rafaela Podmanického. Hrad po požáru 1543 obnovili, císařské vojsko jej roku 1698 zničilo. Roku 1929 začala výstavba strojírenského závodu Zbrojovka a město se proměnilo v průmyslové centrum. Nedaleká Manínska tiesňava je významnou přírodní lokalitou.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "parent_id": null,
-      "created_from": "city_landing_page",
-      "id": "sk-prievidza",
-      "name": "Prievidza",
-      "route": "/places/slovakia/prievidza",
-      "source_file": "functions/[lang]/places/slovakia/prievidza.js",
-      "coordinates": {
-        "lat": 48.772653,
-        "lon": 18.621214
-      },
-      "localized_names": {
-        "cs": "Prievidza",
-        "de": "Prievidza",
-        "en": "Prievidza",
-        "es": "Prievidza",
-        "fr": "Prievidza",
-        "it": "Prievidza",
-        "nl": "Prievidza"
-      },
-      "aliases": [
-        "Preuigan",
-        "Privitz"
-      ],
-      "editorial_notes": "Historické město Horní Nitry, poprvé písemně doložené roku 1113 v Zoborské listině; královská městská privilegia získalo roku 1383. Piaristé zde působili od roku 1666 a jejich škola ovlivnila kulturní a vzdělávací život. Dominantou centra je barokní kostel Nejsvětější Trojice budovaný v letech 1740–1753. Výraznou událostí byla vzpoura prievidzských žen roku 1771 proti zásahům bojnického panství do městských práv. Samostatná sedmijazyčná landing page se zaměřuje na historické centrum, Mariánský vŕšok a piaristické dědictví. Reprezentativní souřadnice odpovídají poloze piaristického kostela Nejsvětější Trojice na Piaristickém náměstí; mapový výřez je zaměřen na Piaristické náměstí a zahrnuje také Mariánský vŕšok."
-    },
-    {
-      "id": "sk-senec",
-      "name": "Senec",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/senec",
-      "source_file": "functions/[lang]/places/slovakia/senec.js",
-      "coordinates": {
-        "lat": 48.22074,
-        "lon": 17.39967
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Senec",
-        "de": "Senec",
-        "en": "Senec",
-        "es": "Senec",
-        "fr": "Senec",
-        "it": "Senec",
-        "nl": "Senec"
-      },
-      "aliases": [
-        "Zemch",
-        "Szempc",
-        "Wartberg"
-      ],
-      "editorial_notes": "Okresní město v Podunajské nížině, poprvé písemně doložené roku 1252 jako Zemch. Středověké trhy od roku 1333 a mýtní stanice od roku 1412 připomínají jeho obchodní roli. Dominantou centra je renesanční opevněný Turecký dům z let 1556–1560; významný je také kostel svatého Mikuláše a synagoga. Slnečné jazerá vznikla těžbou štěrku pro železnici od roku 1845 a rekreační využití získala roku 1919. Samostatná sedmijazyčná landing page vypráví propojený příběh historického centra a jezer. Souřadnice mapového bodu odpovídají poloze Tureckého domu na Náměstí 1. mája.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-senica",
-      "name": "Senica",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/senica",
-      "source_file": "functions/[lang]/places/slovakia/senica.js",
-      "coordinates": {
-        "lat": 48.68,
-        "lon": 17.3675
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Senica",
-        "de": "Senica",
-        "en": "Senica",
-        "es": "Senica",
-        "fr": "Senica",
-        "it": "Senica",
-        "nl": "Senica"
-      },
-      "aliases": [
-        "Szenice"
-      ],
-      "editorial_notes": "Město na severu Záhoří, jehož první písemná zmínka pochází z roku 1256. Leželo na středověké České cestě mezi Budínem a Prahou. Stibor ze Stiboríc mu 24. června 1396 udělil městské výsady včetně práva volit richtáře a městskou radu; Zikmund Lucemburský roku 1419 potvrdil obchodní privilegia a výroční trhy. Nejstarší dochovaná písemnost Senice je listina z roku 1464 s přepisem původních výsad. Historické centrum připomíná kostel Panny Marie z roku 1631 a gotická kaple svaté Anny. Kaštieľ Machatka z 18. století dnes hostí Záhorskou galerii Jána Mudrocha.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-skalica",
-      "name": "Skalica",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/skalica",
-      "source_file": "functions/[lang]/places/slovakia/skalica.js",
-      "coordinates": {
-        "lat": 48.8428,
-        "lon": 17.2258
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Skalica",
-        "de": "Skalica",
-        "en": "Skalica",
-        "es": "Skalica",
-        "fr": "Skalica",
-        "it": "Skalica",
-        "nl": "Skalica"
-      },
-      "aliases": [
-        "Skalitza",
-        "Szenice"
-      ],
-      "editorial_notes": "Historické město na severu Záhoří při hranici s Moravou. Název Zakolcha se objevuje v listině z roku 1217, která však popisuje území, nikoli jednoznačně město. Král Ludvík I. udělil Skalici 6. října 1372 výsady svobodného královského města včetně práva opevnění a pořádání trhů. Dominantou je románská rotunda sv. Jiří, jedna z nejstarších dochovaných staveb na Slovensku, obvykle datovaná na přelom 12. a 13. století; její spodní část sloužila jako kaple a horní měla obrannou funkci. Město proslulo soukenictvím, vinohradnictvím, červeným vínem a Skalickým trdelníkem spojeným s františkánským klášterem. V listopadu 1918 zde několik dní sídlila Dočasná vláda pro Slovensko.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-trencin",
-      "name": "Trenčín",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/trencin",
-      "source_file": "functions/[lang]/places/slovakia/trencin.js",
-      "coordinates": {
-        "lat": 48.894444,
-        "lon": 18.040833
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Trenčín",
-        "de": "Trentschin",
-        "en": "Trenčín",
-        "es": "Trenčín",
-        "fr": "Trenčín",
-        "it": "Trenčín",
-        "nl": "Trenčín"
-      },
-      "aliases": [
-        "Laugaricio",
-        "Trentschin",
-        "Trencin"
-      ],
-      "editorial_notes": "Historické krajské město v údolí Váhu pod Trenčianským hradem. Římský nápis na hradní skále z roku 179 připomíná přítomnost 855 vojáků druhé pomocné legie v Laugariciu; první písemná zmínka o středověké osadě pochází z roku 1111. Hrad byl na konci 13. století sídlem Matúše Čáka a Trenčín získal roku 1412 privilegia svobodného královského města. Sedmijazyčná landing page představuje hradní dominantu, římský nápis, Mierové námestie a současnou kulturní identitu města.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-trnava",
-      "name": "Trnava",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/trnava",
-      "source_file": "functions/[lang]/places/slovakia/trnava.js",
-      "coordinates": {
-        "lat": 48.3779,
-        "lon": 17.5855
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Trnava",
-        "de": "Tyrnau",
-        "en": "Trnava",
-        "es": "Trnava",
-        "fr": "Trnava",
-        "it": "Trnava",
-        "nl": "Trnava"
-      },
-      "aliases": [
-        "Nagyszombat",
-        "Tyrnau",
-        "Tirnavia"
-      ],
-      "editorial_notes": "Krajské město Trnavského kraje, známé jako Malý Řím. Král Béla IV. udělil Trnavě roku 1238 jako prvnímu městu na území dnešního Slovenska privilegia svobodného královského města. Po přesunu ostřihomského arcibiskupství roku 1543 se na téměř tři století stala významným církevním a kulturním centrem Uherska. Dominantami jsou renesanční městská věž na Trojičném náměstí, gotická bazilika sv. Mikuláše, barokní katedrála sv. Jana Křtitele a dochované městské hradby. Sedmijazyčná landing page je propojena s regionálním rozcestníkem Trnavského kraje. Historické centrum bylo roku 1987 vyhlášeno městskou památkovou rezervací.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-zilina",
-      "name": "Žilina",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/zilina",
-      "source_file": "functions/[lang]/places/slovakia/zilina.js",
-      "coordinates": {
-        "lat": 49.2231,
-        "lon": 18.7394
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {},
-      "aliases": [],
-      "editorial_notes": "",
-      "created_from": "existing_page_inventory"
-    },
-    {
       "id": "sk-bratislava-ufo",
       "name": "UFO – vyhlídková věž a restaurace",
       "country_code": "SK",
@@ -14805,8 +14198,8 @@
       "local_discovery_group": "landmarks"
     },
     {
-      "id": "sk-modra",
-      "name": "Modra",
+      "id": "sk-bytca",
+      "name": "Bytča",
       "country_code": "SK",
       "type": "city",
       "significance_tier": "tier_2",
@@ -14814,11 +14207,11 @@
       "publication_status": "source_implemented",
       "deployment_verified": false,
       "indexing_status": "unknown",
-      "route": "/places/slovakia/modra",
-      "source_file": "functions/[lang]/places/slovakia/modra.js",
+      "route": "/places/slovakia/bytca",
+      "source_file": "functions/[lang]/places/slovakia/bytca.js",
       "coordinates": {
-        "lat": 48.334444,
-        "lon": 17.307222
+        "lat": 49.2233,
+        "lon": 18.55883
       },
       "parent_id": null,
       "supported_languages": [
@@ -14830,110 +14223,15 @@
         "it",
         "nl"
       ],
-      "localized_names": {
-        "cs": "Modra",
-        "de": "Modra",
-        "en": "Modra",
-        "es": "Modra",
-        "fr": "Modra",
-        "it": "Modra",
-        "nl": "Modra"
-      },
+      "localized_names": {},
       "aliases": [
-        "Modor",
-        "Moder",
-        "Modern",
-        "Modorinium",
-        "Modra Slovakia",
-        "Modra, Bratislavský kraj"
+        "Biccse",
+        "Nagybiccse",
+        "Bitcha",
+        "Veľká Bytča"
       ],
-      "editorial_notes": "Samostatná městská destinace bez mateřské stránky; Modra leží na jihovýchodním úpatí Malých Karpat. Rudolf II. jí roku 1607 udělil práva svobodného královského města. Městské opevnění se třemi branami a věžemi vznikalo v letech 1610–1646; dochovala se část hradeb a Horná brána. Habánská keramická tradice se rozvíjela od 17. století; dílna a škola pro výrobu keramiky vznikla roku 1883 a Slovenská ľudová majolika je součástí slovenského nehmotného kulturního dědictví. Modra je spojena s Ľudovítem Štúrem, který zde zemřel 12. ledna 1856. Historické jádro je památkovou zónou od roku 1991. Hlavní fotografie Horná brána: Feťour, Wikimedia Commons, Public domain. Zdroje: https://www.modra.sk/mesto/o-modre/historia/ ; https://www.visitmodra.sk/en/ ; https://slovakia.travel/modra ; https://slovakia.travel/en/manufacture-of-majolica-in-modra ; https://www.museum.sk/muzeum-ludovita-stura-snm-modra.html ; https://commons.wikimedia.org/wiki/File:Modra_tower.JPG",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-svaty-jur",
-      "name": "Svätý Jur",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/svaty-jur",
-      "source_file": "functions/[lang]/places/slovakia/svaty-jur.js",
-      "coordinates": {
-        "lat": 48.256667,
-        "lon": 17.208889
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Svätý Jur",
-        "de": "Svätý Jur",
-        "en": "Svätý Jur",
-        "es": "Svätý Jur",
-        "fr": "Svätý Jur",
-        "it": "Svätý Jur",
-        "nl": "Svätý Jur"
-      },
-      "aliases": [
-        "Svaty Jur",
-        "Sankt Georgen",
-        "Szentgyörgy"
-      ],
-      "editorial_notes": "Samostatná městská destinace bez mateřské stránky. Svätý Jur leží na úpatí Malých Karpat a má více než 700letou vinařskou tradici. Nejstarší písemná zmínka z roku 1209 jej označuje jako svobodné tržní městečko; nejde o datum založení. Gotický kostel sv. Jiří pochází z poslední čtvrtiny 13. století a stojí u něj dřevěná zvonica. Kamenné městské opevnění vznikalo v letech 1603–1664. Historické jádro bylo roku 1990 vyhlášeno městskou památkovou rezervací. V katastru leží také přírodní rezervace Šúr. Hlavní fotografie: dřevěná zvonica u kostela sv. Jiří, Horakvlado, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.svatyjur.sk/5694/historia ; https://www.svatyjur.sk/5692/zakladne-udaje ; https://slovakia.travel/svaety-jur ; https://commons.wikimedia.org/wiki/File:Dreven%C3%A1_zvonica_pri_kostole_sv._Juraja,_Horn%C3%A9_predmestie,_Svätý_Jur,_okres_Pezinok_04.JPG",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-stupava",
-      "name": "Stupava",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/stupava",
-      "source_file": "functions/[lang]/places/slovakia/stupava.js",
-      "coordinates": {
-        "lat": 48.2743,
-        "lon": 17.0328
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Stupava",
-        "de": "Stupava",
-        "en": "Stupava",
-        "es": "Stupava",
-        "fr": "Stupava",
-        "it": "Stupava",
-        "nl": "Stupava"
-      },
-      "aliases": [
-        "Stampfen",
-        "Stomfa"
-      ],
-      "editorial_notes": "Samostatná městská destinace bez mateřské stránky. Stupava leží na pomezí Záhorské nížiny a Malých Karpat. Za první spolehlivou písemnou zmínku se považuje listina z roku 1271; listina z roku 1269 je podle městského historického rozboru falzum. V římské době zde na Jantarové stezce stála vojenská stanice, jejíž pozůstatky jsou konzervované pod zemí a lokalita je národní kulturní památkou od roku 1963. Kaštieľ byl spojen s rodem Pálffyů a později Károlyiovců; park se po obnově znovu otevřel v dubnu 2026. Město proslavila fajáns rodin Putzovců a Kostkovců, zejména Ferdiš Kostka. Hlavní fotografie: Pálffyovský kaštieľ, Ľuboš Repta, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stupava.sk/mesto/vitajte-v-stupave/ ; https://www.mkic.sk/o-meste/historia-mesta/ ; https://www.mkic.sk/o-meste/pamiatky/ ; https://regionzahorie.sk/en/obce/stupava/ ; https://commons.wikimedia.org/wiki/File:Stupava_ka%C5%A1tie%C4%BE_09.jpg",
-      "created_from": "city_landing_page"
+      "editorial_notes": "Město v Horním Pováží a okresní centrum Žilinského kraje. Reprezentativním jádrem příběhu je renesanční kaštieľ postavený v letech 1571–1574 na starších gotických základech a Sobášný palác, který nechal Juraj Thurzo vybudovat roku 1601 pro svatební hostiny svých sedmi dcer. Historické Námestie Slovenskej republiky je městskou památkovou zónou od roku 1991, zachovalo si původní půdorys a protéká jím upravený vodní tok; kostel Všech svatých je písemně doložen od roku 1392. Město je doloženo v pramenech roku 1234 a jako město se samosprávou roku 1378.",
+      "created_from": "city_landing_page_research"
     },
     {
       "id": "sk-cerveny-kamen",
@@ -14980,6 +14278,52 @@
       ],
       "editorial_notes": "Samostatná památková destinace typu landmark s parent_id null a discovery_scope global; není podstránkou Bratislavy ani obce Častá. Královský hrad vznikl ve 13. století jako součást západního pohraničního opevnění Uherského království. Roku 1535 jej získali Fuggerové a vybudovali rozsáhlou renesanční pevnost s bastiony a sklepy určenými pro skladování obchodního zboží. Na konci 16. století přešlo panství k Pálffyům, kteří jej přetvořili v reprezentační rezidenci a vlastnili jej do roku 1945. Sala terrena z roku 1656 má výzdobu italského mistra J. Tencally. Po válce se hrad stal muzeem; dnes je součástí Slovenského národního muzea. Oficiální GPS Slovakia.travel: 48.391944,17.335. Hlavní fotografie: Červený Kameň.JPG, autor Feťour, Wikimedia Commons, Public domain (PD-self). Zdroje: https://slovakia.travel/hrad-cerveny-kamen ; https://slovakia.travel/en/the-cerveny-kamen-castle ; https://www.snm.sk/swift_data/source/sidelna_budova/2020/muzea_web/mck/textovy_sprievodca/MCK_Textovy_sprievodca.pdf ; https://www.muzeum.sk/module_page/358530_52071/1/muzeum-cerveny-kamen-snm/mid/548481/ma0/164993/.html ; https://commons.wikimedia.org/wiki/File:%C4%8Cerven%C3%BD_Kame%C5%88.JPG",
       "created_from": "new_destination_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-dubnica-nad-vahom",
+      "name": "Dubnica nad Váhom",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/dubnica-nad-vahom",
+      "source_file": "functions/[lang]/places/slovakia/dubnica-nad-vahom.js",
+      "coordinates": {
+        "lat": 48.962822,
+        "lon": 18.168372
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dubnica nad Váhom",
+        "de": "Dubnica nad Váhom",
+        "en": "Dubnica nad Váhom",
+        "es": "Dubnica nad Váhom",
+        "fr": "Dubnica nad Váhom",
+        "it": "Dubnica nad Váhom",
+        "nl": "Dubnica nad Váhom"
+      },
+      "aliases": [
+        "Dubnica",
+        "Dubnica nad Vahom",
+        "Dubnica nad Váhom, Slovakia",
+        "Dubnica nad Vahom, Slovakia",
+        "Dubnica nad Váhom, Slovensko"
+      ],
+      "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez mateřské stránky. Reprezentativní bod je u nádvoří Dubnického kaštela (48.962822, 18.168372), raně barokního sídla rodu Illésházyů budovaného v letech 1637–1642. První písemná zmínka o Dubnici se vztahuje k roku 1193; listina z roku 1276 uvádí kostel sv. Jakuba. Jozef Illésházy rozšířil kaštel a přilehlou zahradu proměnil ve francouzský park s oranžerií; později Sinaové park upravili v romantickém duchu. Dochovala se grotta, kamenné bludiště a dřevěná vyhlídková věž. V obnovené části sídlí Dubnické muzeum a galerie. Hero fotografie: Dubnica nad Váhom – manor house, courtyard and tower.jpg, autor Punteador, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.dubnica.eu/mesto/historia/ ; https://www.dubnica.eu/mesto/historia/dubnica-do-zaciatku-16-storocia/ ; https://www.kastiel.dubnica.eu/page/18344/historia-muzea ; https://www.dubnica.eu/udalosti-v-meste/aktuality/mesto-zacina-s-rekonstrukciou-kastiela-a-jeho-okolia-v-celkovej-hodnote-presahujucej-26-miliona-eur-4578sk.html ; https://commons.wikimedia.org/wiki/File:Dubnica_nad_V%C3%A1hom_%E2%80%93_manor_house,_courtyard_and_tower.jpg",
+      "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     },
     {
@@ -15155,562 +14499,6 @@
       "discovery_scope": "global"
     },
     {
-      "id": "sk-smolenice",
-      "name": "Smolenice – zámek a jeskyně Driny",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/smolenice",
-      "source_file": "functions/[lang]/places/slovakia/smolenice.js",
-      "coordinates": {
-        "lat": 48.513611,
-        "lon": 17.4325
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Smolenice – zámek a jeskyně Driny",
-        "de": "Smolenice – Schloss und Höhle Driny",
-        "en": "Smolenice – Castle and Driny Cave",
-        "es": "Smolenice – castillo y cueva Driny",
-        "fr": "Smolenice – château et grotte Driny",
-        "it": "Smolenice – castello e grotta Driny",
-        "nl": "Smolenice – kasteel en grot Driny"
-      },
-      "aliases": [
-        "Smolenický zámok",
-        "Smolenice Castle",
-        "Driny Cave",
-        "Jaskyňa Driny",
-        "Smolenice"
-      ],
-      "editorial_notes": "Jedna společná turistická destinace zahrnující Smolenický zámek a jeskyni Driny; nejde o městskou mateřskou stránku ani o dvě samostatné landing pages. Zámek stojí na místě středověké pevnosti ze 14. století; současnou romantickou podobu začal budovat Jozef Pálffy na konci 19. století, stavbu přerušila první světová válka a po roce 1945 byla dokončena. Roku 1953 byl zámek předán Slovenské akademii věd. Jeskyně Driny je jedinou veřejnosti zpřístupněnou jeskyní západního Slovenska; prozkoumána 1929, otevřena 1935, turistická trasa 450 m. Reprezentativní souřadnice destinace odpovídají oficiálním GPS zámku 48°30′49″N 17°25′57″E (48.513611,17.4325); mapový výřez je vystředěn mezi zámkem a jeskyní (48.5070,17.4173; zoom 14), aby zachytil oba cíle jako jeden výlet. Hlavní fotografie Smolenice Castle.jpg, autor Ingo Mehling, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://smolenickyzamok.sav.sk/en/information/history/ ; https://www.ssj.sk/en/jaskyna/8-driny-cave ; https://slovakia.travel/en/smolenicky-zamok-chateau ; https://commons.wikimedia.org/wiki/File:Smolenice_Castle.jpg.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-sastin-straze",
-      "name": "Šaštín-Stráže",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/sastin-straze",
-      "source_file": "functions/[lang]/places/slovakia/sastin-straze.js",
-      "coordinates": {
-        "lat": 48.63681,
-        "lon": 17.14535
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Šaštín-Stráže",
-        "de": "Šaštín-Stráže",
-        "en": "Šaštín-Stráže",
-        "es": "Šaštín-Stráže",
-        "fr": "Šaštín-Stráže",
-        "it": "Šaštín-Stráže",
-        "nl": "Šaštín-Stráže"
-      },
-      "aliases": [
-        "Šaštín",
-        "Stráže nad Myjavou",
-        "Saswar"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Trnavském kraji na Záhoří, bez mateřské stránky. Šaštín je písemně doložen roku 1218 jako Saswar; kostel ve Strážích nese letopočet 1339 a osada historicky střežila přístup ke královskému hradu v Šaštíně. Poutní tradice se váže k soše Sedmibolestné Panny Marie, kterou nechala roku 1564 zhotovit Angelika Bakičová. Pauláni získali sochu roku 1733; základní kámen poutního chrámu a kláštera byl položen roku 1736 a chrám byl vysvěcen 15. srpna 1764 za účasti Marie Terezie. Roku 1964 povýšil Pavel VI. chrám na baziliku minor, první na Slovensku. Šaštín a Stráže se spojily roku 1960. Reprezentativní souřadnice města 48.63681,17.14535; mapový výřez je vystředěn na baziliku na 48.6388,17.1429. Hlavní fotografie zachycuje baziliku s klášterem; autor Qwerty Qwertik, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mestosastinstraze.sk/mesto/o-meste/ ; https://www.mestosastinstraze.sk/mesto/o-meste/historia/ ; https://slovakia.travel/en/places-to-go/on-wanderings-through-slovakia/monastery-and-basilica-of-our-lady-of-sorrows-in-sastin-straze ; https://commons.wikimedia.org/wiki/File:Bazilika_v_%C5%A0a%C5%A1t%C3%ADne-Str%C3%A1%C5%BEach.jpg ; https://www.geonames.org/12057098/sastin-straze.html.",
-      "created_from": "new_city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-velky-meder",
-      "name": "Veľký Meder",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/velky-meder",
-      "source_file": "functions/[lang]/places/slovakia/velky-meder.js",
-      "coordinates": {
-        "lat": 47.85639,
-        "lon": 17.77028
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Veľký Meder",
-        "de": "Veľký Meder",
-        "en": "Veľký Meder",
-        "es": "Veľký Meder",
-        "fr": "Veľký Meder",
-        "it": "Veľký Meder",
-        "nl": "Veľký Meder"
-      },
-      "aliases": [
-        "Nagymegyer",
-        "Čalovo"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Trnavském kraji na jihovýchodě Žitného ostrova. První písemná zmínka pochází z roku 1268; roku 1466 udělil Matyáš Korvín městská privilegia včetně práva na tři výroční jarmarky. Historické body zahrnují radnici, klasicistní kostel sv. Mikuláše na středověkých základech, kúrii z 19. století a srbský vojenský hřbitov připomínající zajatecký tábor z první světové války. Thermal Corvinus navazuje na městské termální koupaliště založené roku 1973 a otevřené návštěvníkům roku 1974; areál leží u lesoparku. Reprezentativní souřadnice města 47.85639,17.77028 podle Slovakia.travel (N47°51′23″ E17°46′13″); mapový výřez je vystředěn na termální areál podle polohy fotografie Wikimedia Commons 47.846431,17.761395. Hlavní fotografie zachycuje budovu termálních lázní; autor Szeder László, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.velkymeder.sk/nase-mesto/historia-mesta/ ; https://www.velkymeder.sk/nase-mesto/o-meste/ ; https://www.velkymeder.sk/nase-mesto/historia-mesta/pamatihodnosti-mesta/ ; https://slovakia.travel/en/velky-meder ; https://www.thermalcorvinus.eu/sk/velky-meder-termalne-kupalisko/historia/ ; https://commons.wikimedia.org/wiki/File:Nagymegyer137.JPG.",
-      "created_from": "new_city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-vodne-dielo-gabcikovo",
-      "name": "Vodní dílo Gabčíkovo",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/vodne-dielo-gabcikovo",
-      "source_file": "functions/[lang]/places/slovakia/vodne-dielo-gabcikovo.js",
-      "coordinates": {
-        "lat": 47.88115,
-        "lon": 17.53964
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Vodní dílo Gabčíkovo",
-        "de": "Wasserkraftwerk Gabčíkovo",
-        "en": "Gabčíkovo Waterworks",
-        "es": "Complejo hidráulico de Gabčíkovo",
-        "fr": "Aménagement hydroélectrique de Gabčíkovo",
-        "it": "Impianto idroelettrico di Gabčíkovo",
-        "nl": "Waterwerken van Gabčíkovo"
-      },
-      "aliases": [
-        "Gabčíkovo Dam",
-        "Gabčíkovo–Nagymaros Waterworks",
-        "Vodná elektráreň Gabčíkovo",
-        "Gabčíkovo power station",
-        "Wasserkraftwerk an der Donau"
-      ],
-      "editorial_notes": "Samostatná landmark destinace s parent_id null a globálním discovery scope; nejde o mateřskou stránku města Gabčíkovo. Vodní dílo bylo budováno na základě mezinárodní smlouvy ČSSR a Maďarska z roku 1977; práce na slovenské části začaly roku 1978. Po zastavení maďarské části v roce 1989 pokračovalo Československo náhradním řešením Variant C. Dílo bylo uvedeno do provozu 24. října 1992. Hlavní elektrárna má osm turbín a výkon 720 MW; dvě plavební komory zajišťují překonání výškového rozdílu na dunajské vodní cestě. Stavba slouží výrobě elektřiny, plavbě a protipovodňové ochraně, zároveň však zásadně změnila říční krajinu a vyvolala ekologické i právní spory. Reprezentativní souřadnice 47.88115,17.53964 podle turistického portálu KrásneSlovensko; mapový výřez je vystředěn na stupeň Gabčíkovo. Hlavní fotografie zachycuje vodní dílo z ptačí perspektivy; autor Maksym Kozlenko, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.vvb.sk/en/vodne-diela/svd-gabcikovo-nagymaros/ ; https://www.vvb.sk/en/vodne-diela/gabcikovo-hydroelectric-power-plant/ ; https://slovakia.travel/en/technical-treasures-hidden-in-slovakias-regions ; https://www.gabcikovo.sk/mesto/vodne-dielo/ ; https://commons.wikimedia.org/wiki/File:Gab%C4%8D%C3%ADkovo_-_Vodn%C3%A9_dielo.jpg. Mapový výřez je vystředěn na stupeň Gabčíkovo a používá zoom 14.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-slnava",
-      "name": "Sĺňava",
-      "country_code": "SK",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/slnava",
-      "source_file": "functions/[lang]/places/slovakia/slnava.js",
-      "coordinates": {
-        "lat": 48.55322713,
-        "lon": 17.82585001
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Sĺňava",
-        "de": "Stausee Sĺňava",
-        "en": "Sĺňava Reservoir",
-        "es": "Embalse de Sĺňava",
-        "fr": "Réservoir de Sĺňava",
-        "it": "Bacino di Sĺňava",
-        "nl": "Stuwmeer Sĺňava"
-      },
-      "aliases": [
-        "Vodná nádrž Sĺňava",
-        "Nádrž Sĺňava",
-        "Sĺňava Reservoir",
-        "Lake Sĺňava",
-        "Stausee Sĺňava",
-        "Drahovce–Sĺňava"
-      ],
-      "editorial_notes": "Samostatná přírodní vodní destinace u Piešťan, nikoli město ani podstránka Piešťan; parent_id null a globální discovery scope. Nádrž vznikla na Váhu na konci 50. let 20. století jako součást vodního díla Drahovce–Madunice a sloužila mimo jiné jako zásobní nádrž pro vodní elektrárnu Madunice. Vodní plocha má podle Piešťanského informačního centra přibližně 430 ha. Umělý štěrkový ostrov Čajka vznikl roku 1976, má 2,8 ha a je významným hnízdištěm vodních ptáků; město Piešťany uvádí přibližně 20 hnízdících druhů. Sĺňava byla roku 1980 vyhlášena chráněným územím a je součástí soustavy Natura 2000 / chráněného ptačího území. Ostrov a citlivá hnízdiště jsou uzavřena veřejnosti. Reprezentativní souřadnice 48.55322713,17.82585001 jsou středem chráněného území podle státní databáze biomonitoring.sk; mapový výřez zoom 13 zahrnuje vodní plochu a ptačí ostrov. Hero fotografie: Sĺňava fotografovaná z jihu; autor Szombat78, Wikimedia Commons, CC0 1.0. Zdroje: https://slovakia.travel/en/slnava ; https://www.pic-piestany.sk/en/free-time/nature/lake-slnava/ ; https://www.piestany.sk/info/spravy/slnava-ma-61-rokov-4281sk.html ; https://www.biomonitoring.sk/InternalGeoportal/ProtectedSites/DetailSites/26 ; https://commons.wikimedia.org/wiki/File:Slnava_Piestany.jpg",
-      "created_from": "new_natural_destination_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-maly-dunaj-vodne-mlyny",
-      "name": "Malý Dunaj a vodní mlýny",
-      "country_code": "SK",
-      "type": "destination_cluster",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/maly-dunaj-vodne-mlyny",
-      "source_file": "functions/[lang]/places/slovakia/maly-dunaj-vodne-mlyny.js",
-      "coordinates": {
-        "lat": 48.04026,
-        "lon": 17.71703
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Malý Dunaj a vodní mlýny",
-        "de": "Kleine Donau und Wassermühlen",
-        "en": "Little Danube and its Watermills",
-        "es": "Pequeño Danubio y sus molinos de agua",
-        "fr": "Petit Danube et ses moulins à eau",
-        "it": "Piccolo Danubio e i suoi mulini ad acqua",
-        "nl": "Kleine Donau en zijn watermolens"
-      },
-      "aliases": [
-        "Malý Dunaj",
-        "Little Danube",
-        "Kleine Donau",
-        "Kis-Duna",
-        "Vodné mlyny Malého Dunaja",
-        "Watermills of the Little Danube",
-        "Wassermühlen an der Kleinen Donau"
-      ],
-      "editorial_notes": "Samostatná tematická destination_cluster přes několik administrativních regionů, nikoli město ani podstránka jedné obce; parent_id null a globální discovery scope. Malý Dunaj je nížinná řeka, která se od hlavního toku Dunaje odděluje v Bratislavě a u Kolárova se vlévá do Váhu; délka je v oficiálních turistických zdrojích uváděna přibližně 128 km. Společná destinace propojuje pět zachovaných historických vodních mlýnů: kolové mlýny Jelka, Tomášikovo a Jahodná; mlýn na Klátovském rameni u Dunajského Klátova; plovoucí lodní mlýn v Kolárově. Tomášikovský mlýn postavil János Maticza roku 1893, dochovalo se původní zařízení se spodním náhonem. V Jelce jsou písemné doklady od roku 1894; původně lodní mlýn byl přestavěn na kolový a rekonstruován. Kolárovský lodní mlýn byl zrekonstruován v loděnicích Komárno roku 1982, spočívá na dvou člunech a přístup vede přes 86m krytý dřevěný most. Mlýn v Dunajském Klátově stojí na Klátovském rameni, nikoli přímo na hlavním toku; plavba v tomto chráněném rameni je zakázána. Mlýn v Jahodné není běžně přístupný veřejnosti. Hero fotografie: Vodný kolový mlyn Tomášikovo 01.jpg, autor ŽupaBA VUCBA, Wikimedia Commons, CC BY 2.0. Souřadnice clusteru jsou přibližným geografickým středem pěti mlýnů; mapový výřez zoom 9. Zdroje: https://www.bratislavaregion.travel/poi/6590/rieka-maly-dunaj ; https://www.mapa.bratislavaregion.travel/maly-dunaj/index.php/vodnemlyny/ ; https://www.muzeumgalanta.sk/vystavy-a-podujatia/stale-expozicie/mlyny-a-mlynarske-remeslo/ ; https://www.muzeumgalanta.sk/vystavy-a-podujatia/vysunute-expozicie/vodny-mlyn-v-tomasikove/ ; https://slovakia.travel/en/things-to-see-and-do/admire-slovakia-indoors/boat-mill-and-wooden-bridge-in-kolarovo ; https://slovakia.travel/kolovy-mlyn-v-jahodnej ; https://slovakia.travel/vodny-mlyn-pri-dunajskom-klatove ; https://commons.wikimedia.org/wiki/File:Vodn%C3%BD_kolov%C3%BD_mlyn_Tom%C3%A1%C5%A1ikovo_01.jpg",
-      "created_from": "new_destination_cluster_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-hrad-dobra-voda",
-      "name": "Hrad Dobrá Voda",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/hrad-dobra-voda",
-      "source_file": "functions/[lang]/places/slovakia/hrad-dobra-voda.js",
-      "coordinates": {
-        "lat": 48.609547,
-        "lon": 17.528934
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hrad Dobrá Voda",
-        "de": "Burg Dobrá Voda",
-        "en": "Dobrá Voda Castle",
-        "es": "Castillo de Dobrá Voda",
-        "fr": "Château de Dobrá Voda",
-        "it": "Castello di Dobrá Voda",
-        "nl": "Kasteel Dobrá Voda"
-      },
-      "aliases": [
-        "Dobrovodský hrad",
-        "Dobrá Voda Castle",
-        "Castle Dobrá Voda",
-        "Burg Dobrá Voda",
-        "Guttenstein",
-        "Gutenstein",
-        "Jókő",
-        "Jokw",
-        "Joku",
-        "Bona Aqua",
-        "Dobra Woda"
-      ],
-      "editorial_notes": "Samostatná památková destinace typu landmark s parent_id null a discovery_scope global; bez mateřské stránky malé obce Dobrá Voda. Hrad vznikl na konci 13. století na místě staršího hradiště a střežil cestu přes hřeben Malých Karpat. První písemná zmínka pochází z roku 1316, kdy jej držel Matúš Čák Trenčianský. Ve 14. století přibylo opevnění a kaple, později předhradí a dolní nádvoří s baštami. V 17. století se o obnovu zasloužila Judita Amadeová. Hrad poškodilo Rákócziho povstání; požár roku 1762 urychlil jeho zánik. Koncem 18. století sloužil ještě jako vězení. Zachovaly se zbytky obvodových zdí, věží a opevnění. Reprezentativní souřadnice 48.609547,17.528934; mapový výřez zoom 16. Hlavní fotografie: Castle Dobrá Voda (7209).jpg, autor Kandy Talbot, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.obecdobravoda.eu/organizacie/hrad-dobra-voda/ ; https://slovakia.travel/dobrovodsky-hrad ; https://www.hrady.sk/dobra-voda?castle=40 ; https://commons.wikimedia.org/wiki/File:Castle_Dobr%C3%A1_Voda_%287209%29.jpg",
-      "created_from": "new_destination_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-banovce-nad-bebravou",
-      "name": "Bánovce nad Bebravou",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/banovce-nad-bebravou",
-      "source_file": "functions/[lang]/places/slovakia/banovce-nad-bebravou.js",
-      "coordinates": {
-        "lat": 48.7191,
-        "lon": 18.2582
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Bánovce nad Bebravou",
-        "de": "Bánovce nad Bebravou",
-        "en": "Bánovce nad Bebravou",
-        "es": "Bánovce nad Bebravou",
-        "fr": "Bánovce nad Bebravou",
-        "it": "Bánovce nad Bebravou",
-        "nl": "Bánovce nad Bebravou"
-      },
-      "aliases": [
-        "Banovce nad Bebravou",
-        "Bánovce",
-        "Villa Ben",
-        "Bánovce nad Bebravou, Slovakia"
-      ],
-      "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez nové mateřské stránky. Město leží v údolí Bebravy na úpatí Strážovských vrchů, reprezentativní bod je historické centrum na Námestí Ľudovíta Štúra (48.7191, 18.2582); mapový výřez zoom 16. První písemná zmínka o Villa Ben pochází z roku 1232. Město se rozvíjelo obchodem a řemesly; významné památky: kostel Nejsvětější Trojice z počátku 19. století, barokní mariánský sloup, pomník Ľudovíta Štúra, gotický kostel sv. Mikuláše z 15. století a synagoga z 19. století. Janko Jesenský zde působil jako advokát v letech 1905–1914. Hero fotografie: Bánovce nad Bebravou, kostol.jpg, autor Palickap, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.banovce.sk/zakladne-informacie.html ; https://www.banovce.sk/kulturne-pamiatky.html ; https://www.masbebrava.sk/clenovia-mas/banovce-nad-bebravou/ ; https://commons.wikimedia.org/wiki/File:B%C3%A1novce_nad_Bebravou,_kostol.jpg",
-      "created_from": "new_city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-partizanske",
-      "name": "Partizánske",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/partizanske",
-      "source_file": "functions/[lang]/places/slovakia/partizanske.js",
-      "coordinates": {
-        "lat": 48.622758,
-        "lon": 18.37944
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Partizánske",
-        "de": "Partizánske",
-        "en": "Partizánske",
-        "es": "Partizánske",
-        "fr": "Partizánske",
-        "it": "Partizánske",
-        "nl": "Partizánske"
-      },
-      "aliases": [
-        "Partizanske",
-        "Baťovany",
-        "Batovany",
-        "Šimonovany",
-        "Simony",
-        "Partizánske, Slovakia",
-        "Partizánske, Slovensko"
-      ],
-      "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez mateřské stránky. Oficiální datum vzniku města se váže k 8. srpnu 1938, kdy začaly první výkopové práce pro obuvnický závod firmy Baťa v katastru Šimonovan; původně osada Baťovany získala status města v roce 1948 a 9. února 1949 byla přejmenována na Partizánske. Reprezentativní bod je u kostela Božského Srdce Ježíšova na ose Námestie SNP (48.622758, 18.379440), mapový výřez zoom 16. Městský urbanismus vychází z funkcionalistického plánu Jiřího Voženílka a staveb Vladimíra Karfíka. Hlavní památky: kostel Božského Srdce Ježíšova (1943–1949), baťovská obytná kolonie a Červená ulica, Vodný hrad v Šimonovanoch s kořeny ve 13. století. Hero fotografie: Partizánske – kostol Božského Srdca Ježišovho 1.jpg, autor Mutichou, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.partizanske.sk/module_page/298959_234/2/o-meste-0.html ; https://www.partizanske.sk/pamatihodnosti-a-zaujimavosti.html ; https://www.partizanske.sk/pamatniky.html ; https://commons.wikimedia.org/wiki/File:Partiz%C3%A1nske_-_kostol_Bo%C5%BEsk%C3%A9ho_Srdca_Je%C5%BEi%C5%A1ovho_1.jpg",
-      "created_from": "new_city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-puchov",
-      "name": "Púchov",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/puchov",
-      "source_file": "functions/[lang]/places/slovakia/puchov.js",
-      "coordinates": {
-        "lat": 49.1198,
-        "lon": 18.32523
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Púchov",
-        "de": "Púchov",
-        "en": "Púchov",
-        "es": "Púchov",
-        "fr": "Púchov",
-        "it": "Púchov",
-        "nl": "Púchov"
-      },
-      "aliases": [
-        "Puchov",
-        "Púchov, Slovakia",
-        "Puchov, Slovakia",
-        "Púchov, Slovensko"
-      ],
-      "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez mateřské stránky. Reprezentativní bod je u historického Župného domu (49.119800, 18.325230), barokově-klasicistní budovy z konce 18. století, původně solného skladu a úřadu, dnes sídla expozice Púchovské kultury. První písemná zmínka o městě pochází z roku 1243. Púchovská kultura je doložena archeologickými nálezy z Púchovské skály a její rozkvět spadá do doby laténské. Město je spojeno také s tradicí modrotisku; dílna se do Púchova přestěhovala roku 1898 a modrotisk byl roku 2018 zapsán na seznam nehmotného kulturního dědictví UNESCO. Hero fotografie: Púchov Župný dom.jpg, autor Peter Mikšík, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.puchov.sk/kulturne-a-historicke-pamiatky/ll/0/sm/0/mid/296854/md0/4/md1/2026/.html ; https://www.puchov.sk/historia-mesta-0/mid/296854/md0/6/md1/2024/.html ; https://slovakia.travel/en/puchov ; https://muzeumpb.sk/hlavna-stranka/expozicie-a-dlhodobe-vystavy/puchov-archeologia.html ; https://commons.wikimedia.org/wiki/File:Púchov_Župný_dom.jpg",
-      "created_from": "new_city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-trencianske-teplice",
-      "name": "Trenčianske Teplice",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/trencianske-teplice",
-      "source_file": "functions/[lang]/places/slovakia/trencianske-teplice.js",
-      "coordinates": {
-        "lat": 48.909131,
-        "lon": 18.172845
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Trenčianske Teplice",
-        "de": "Trenčianske Teplice",
-        "en": "Trenčianske Teplice",
-        "es": "Trenčianske Teplice",
-        "fr": "Trenčianske Teplice",
-        "it": "Trenčianske Teplice",
-        "nl": "Trenčianske Teplice"
-      },
-      "aliases": [
-        "Trencianske Teplice",
-        "Trenčianske Teplice, Slovakia",
-        "Trencianske Teplice, Slovakia",
-        "Trenčianske Teplice, Slovensko",
-        "Trentschin-Teplitz"
-      ],
-      "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez mateřské stránky. Reprezentativní bod je u historického maurského lázeňského pavilonu Hammam (48.909131, 18.172845), dokončeného roku 1888 podle návrhu Františka Schmoranz ml. na přání Ifigénie de Castries d’Harcourt. První písemný záznam o teplých pramenech pochází z roku 1247. Lázně vlastnila rodina Illésházyů 241 let; roku 1835 je koupil a modernizoval vídeňský finančník Juraj Sina. Hammam v maurském stylu obsahuje více než 1 200 obkladaček s iniciálami mecenášky. Hero fotografie: Trenčianske Teplice, Hammam.jpg, autor Jan Polák, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.teplice.sk/zakladne-informacie-o-meste.html ; https://www.kupele-teplice.sk/o-nas/historia/ ; https://www.kupele-teplice.sk/o-nas/hammam/ ; https://commons.wikimedia.org/wiki/File:Tren%C4%8Dianske_Teplice,_Hammam.jpg",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-dubnica-nad-vahom",
-      "name": "Dubnica nad Váhom",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/dubnica-nad-vahom",
-      "source_file": "functions/[lang]/places/slovakia/dubnica-nad-vahom.js",
-      "coordinates": {
-        "lat": 48.962822,
-        "lon": 18.168372
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dubnica nad Váhom",
-        "de": "Dubnica nad Váhom",
-        "en": "Dubnica nad Váhom",
-        "es": "Dubnica nad Váhom",
-        "fr": "Dubnica nad Váhom",
-        "it": "Dubnica nad Váhom",
-        "nl": "Dubnica nad Váhom"
-      },
-      "aliases": [
-        "Dubnica",
-        "Dubnica nad Vahom",
-        "Dubnica nad Váhom, Slovakia",
-        "Dubnica nad Vahom, Slovakia",
-        "Dubnica nad Váhom, Slovensko"
-      ],
-      "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez mateřské stránky. Reprezentativní bod je u nádvoří Dubnického kaštela (48.962822, 18.168372), raně barokního sídla rodu Illésházyů budovaného v letech 1637–1642. První písemná zmínka o Dubnici se vztahuje k roku 1193; listina z roku 1276 uvádí kostel sv. Jakuba. Jozef Illésházy rozšířil kaštel a přilehlou zahradu proměnil ve francouzský park s oranžerií; později Sinaové park upravili v romantickém duchu. Dochovala se grotta, kamenné bludiště a dřevěná vyhlídková věž. V obnovené části sídlí Dubnické muzeum a galerie. Hero fotografie: Dubnica nad Váhom – manor house, courtyard and tower.jpg, autor Punteador, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.dubnica.eu/mesto/historia/ ; https://www.dubnica.eu/mesto/historia/dubnica-do-zaciatku-16-storocia/ ; https://www.kastiel.dubnica.eu/page/18344/historia-muzea ; https://www.dubnica.eu/udalosti-v-meste/aktuality/mesto-zacina-s-rekonstrukciou-kastiela-a-jeho-okolia-v-celkovej-hodnote-presahujucej-26-miliona-eur-4578sk.html ; https://commons.wikimedia.org/wiki/File:Dubnica_nad_V%C3%A1hom_%E2%80%93_manor_house,_courtyard_and_tower.jpg",
-      "created_from": "new_city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
       "id": "sk-hrad-beckov",
       "name": "Hrad Beckov",
       "country_code": "SK",
@@ -15810,6 +14598,202 @@
       "discovery_scope": "global"
     },
     {
+      "id": "sk-hrad-dobra-voda",
+      "name": "Hrad Dobrá Voda",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-dobra-voda",
+      "source_file": "functions/[lang]/places/slovakia/hrad-dobra-voda.js",
+      "coordinates": {
+        "lat": 48.609547,
+        "lon": 17.528934
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Dobrá Voda",
+        "de": "Burg Dobrá Voda",
+        "en": "Dobrá Voda Castle",
+        "es": "Castillo de Dobrá Voda",
+        "fr": "Château de Dobrá Voda",
+        "it": "Castello di Dobrá Voda",
+        "nl": "Kasteel Dobrá Voda"
+      },
+      "aliases": [
+        "Dobrovodský hrad",
+        "Dobrá Voda Castle",
+        "Castle Dobrá Voda",
+        "Burg Dobrá Voda",
+        "Guttenstein",
+        "Gutenstein",
+        "Jókő",
+        "Jokw",
+        "Joku",
+        "Bona Aqua",
+        "Dobra Woda"
+      ],
+      "editorial_notes": "Samostatná památková destinace typu landmark s parent_id null a discovery_scope global; bez mateřské stránky malé obce Dobrá Voda. Hrad vznikl na konci 13. století na místě staršího hradiště a střežil cestu přes hřeben Malých Karpat. První písemná zmínka pochází z roku 1316, kdy jej držel Matúš Čák Trenčianský. Ve 14. století přibylo opevnění a kaple, později předhradí a dolní nádvoří s baštami. V 17. století se o obnovu zasloužila Judita Amadeová. Hrad poškodilo Rákócziho povstání; požár roku 1762 urychlil jeho zánik. Koncem 18. století sloužil ještě jako vězení. Zachovaly se zbytky obvodových zdí, věží a opevnění. Reprezentativní souřadnice 48.609547,17.528934; mapový výřez zoom 16. Hlavní fotografie: Castle Dobrá Voda (7209).jpg, autor Kandy Talbot, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.obecdobravoda.eu/organizacie/hrad-dobra-voda/ ; https://slovakia.travel/dobrovodsky-hrad ; https://www.hrady.sk/dobra-voda?castle=40 ; https://commons.wikimedia.org/wiki/File:Castle_Dobr%C3%A1_Voda_%287209%29.jpg",
+      "created_from": "new_destination_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-lednica",
+      "name": "Hrad Lednica",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-lednica",
+      "source_file": "functions/[lang]/places/slovakia/hrad-lednica.js",
+      "coordinates": {
+        "lat": 49.110556,
+        "lon": 18.211389
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Lednica",
+        "de": "Burg Lednica",
+        "en": "Lednica Castle",
+        "es": "Castillo de Lednica",
+        "fr": "Château de Lednica",
+        "it": "Castello di Lednica",
+        "nl": "Kasteel Lednica"
+      },
+      "aliases": [
+        "Lednický hrad",
+        "Lednica Castle",
+        "Burg Lednica",
+        "Castillo de Lednica",
+        "Château de Lednica",
+        "Castello di Lednica",
+        "Kasteel Lednica",
+        "Lednický hrad nad obcou Lednica"
+      ],
+      "editorial_notes": "Samostatná památková destinace bez registrované městské mateřské stránky Lednica; parent_id null a discovery_scope global. Hrad na vápencovém bradle nad obcí Lednica střežil obchodní cestu z Pováží na Moravu. První písemná zmínka o hradu i obci 1259. Vstup do vnitřního hradu vede tunelem vytesaným do skály, historicky byly přístupové cesty chráněny padacími mosty. Majitelé zahrnovali Podmanické, Rákóczi a Maťašovské. Roku 1710 hrad vypálilo císařské vojsko po protihabsburském povstání; Maťašovští jej později opravili, v 19. století znovu chátral. Současnou záchranu provádějí dobrovolníci a místní sdružení. Sezónní přístup; ověřit aktuální hodiny u správce. Souřadnice: 49°06′38″N, 18°12′41″E (Wikimedia Commons category map). Hero photo: Lednický hrad nad obcou Lednica.jpg, author Vladimír Ruček, Wikimedia Commons, CC BY-SA 4.0. Sources: https://slovakia.travel/en/places-to-go/charming-slovakia/lednica-castle ; https://www.lednica.eu.sk/obec-2/o-obci-lednica/ ; https://www.lednica.eu.sk/obec-2/historia/ ; https://commons.wikimedia.org/wiki/Category:Lednica_Castle ; https://commons.wikimedia.org/wiki/File%3ALednick%C3%BD_hrad_nad_obcou_Lednica.jpg",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-tematin",
+      "name": "Hrad Tematín",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-tematin",
+      "source_file": "functions/[lang]/places/slovakia/hrad-tematin.js",
+      "coordinates": {
+        "lat": 48.67722,
+        "lon": 17.92944
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Tematín",
+        "de": "Burg Tematín",
+        "en": "Tematín Castle",
+        "es": "Castillo de Tematín",
+        "fr": "Château de Tematín",
+        "it": "Castello di Tematín",
+        "nl": "Kasteel Tematín"
+      },
+      "aliases": [
+        "Tematínsky hrad",
+        "Temetvény vára",
+        "Tematín",
+        "Tematín Castle",
+        "Burg Tematín",
+        "Castillo de Tematín",
+        "Château de Tematín",
+        "Castello di Tematín",
+        "Kasteel Tematín"
+      ],
+      "editorial_notes": "Samostatná památková destinace se scope global a bez mateřské stránky; parent_id null. Hrad stojí na vápencovo-dolomitickém hřebeni Považského Inovce v katastru obce Lúka. Vznik kolem poloviny 13. století; první písemná zmínka 1270. Střežil západní hranici Uherského království a měl vizuální spojení s hrady Beckov a Čachtice, fungoval jako signalizační bod. Nejstarší jádro tvořila hranolová věž a palác, později opevněné předhradí s baštami a skalním příkopem. Vlastníci zahrnovali Matúše Čáka, Ujlakiovce, Thurzovce a Berčéniovce. Císařské vojsko hrad dobylo a zpustošilo roku 1710 po porážce Rákócziho povstání. OZ Hrad Tematín vzniklo 2007, intenzivní čištění areálu od 2008. Hrad je přístupný po značených turistických trasách, vstup na vlastní nebezpečí. Oficiální správce doporučuje pěší přístup z Bezovce, Hrádku nebo Lúky a výslovně varuje před jízdou autem lesní/technickou cestou přímo k hradu. Souřadnice 48.67722,17.92944 dle polohy hradu v kategorii Wikimedia Commons a fotografických GPS. Hero photo: Castle Tematín (8673).jpg, author Tibor Kádek (Kandy Talbot), Wikimedia Commons, CC BY 2.5 (also listed under GFDL 1.2+ and CC BY-SA 3.0). Sources: https://www.tematin.eu/sk/hrad ; https://www.tematin.eu/hrad-pristup ; https://slovakia.travel/tematinsky-hrad ; https://region.nmnv.sk/hrady_tematin.html ; https://www.tematin.eu/blog/post/historia-hradu ; https://commons.wikimedia.org/wiki/Category:Temat%C3%ADn_Castle ; https://commons.wikimedia.org/wiki/File%3ACastle_Temat%C3%ADn_%288673%29.jpg",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-uhrovec",
+      "name": "Hrad Uhrovec",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-uhrovec",
+      "source_file": "functions/[lang]/places/slovakia/hrad-uhrovec.js",
+      "coordinates": {
+        "lat": 48.754322,
+        "lon": 18.391414
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Uhrovec",
+        "de": "Burg Uhrovec",
+        "en": "Uhrovec Castle",
+        "es": "Castillo de Uhrovec",
+        "fr": "Château d’Uhrovec",
+        "it": "Castello di Uhrovec",
+        "nl": "Kasteel Uhrovec"
+      },
+      "aliases": [
+        "Uhrovský hrad",
+        "Uhrovecký hrad",
+        "Uhrovec Castle",
+        "Burg Uhrovec",
+        "Castillo de Uhrovec",
+        "Château d’Uhrovec",
+        "Castello di Uhrovec",
+        "Kasteel Uhrovec"
+      ],
+      "editorial_notes": "Samostatná památková destinace bez mateřské stránky Uhrovské Podhradie; parent_id null a discovery_scope global. Hrad na zalesněném vápencovo-dolomitickém bradle ve Strážovských vrších vznikl v 60. letech 13. století jako útočištný hrad; spojován s Bášem z rodu Hung-Poznanovců, později Matúšem Čákem a rodem Zayů. V 18. století sloužil také jako vězení, roku 1848 byl pravděpodobně vypálen. Dochovala se pozdně románská kaple, věže a rozsáhlý renesanční palác s krby, prevéty a cisternami. Čištění areálu od 1995, systematická obnova OZ Hrad Uhrovec od 2015. Obnova hospodářské budovy získala v roce 2021 cenu Fénix. Přístup pěšky z Uhrovského Podhradí po zelené značce přibližně hodinu; Slovakia.travel uvádí volný vstup. Souřadnice 48.754322, 18.391414 dle objektových souřadnic Wikimedia Commons / chráněná památka 301-269/1. Hero photo: Jesenný Uhrovský hrad.jpg, author Ferko1980, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/the-uhrovec-castle ; https://www.culture.gov.sk/sk/aktualita/pilotny-projekt-zapojenia-nezamestnanych-do-zachrany-kulturneho-dedicstva-hrad-uhrovec ; https://www.nadaciaspp.sk/projekty/hrad-uhrovec/ ; https://www.uhrovec.sk/historia.html ; https://commons.wikimedia.org/wiki/Category:Uhrovec_Castle ; https://commons.wikimedia.org/wiki/File%3AJesenn%C3%BD_Uhrovsk%C3%BD_hrad.jpg"
+    },
+    {
       "id": "sk-hrad-vrsatec",
       "name": "Hrad Vršatec",
       "country_code": "SK",
@@ -15862,20 +14846,20 @@
       "discovery_scope": "global"
     },
     {
-      "id": "sk-hrad-lednica",
-      "name": "Hrad Lednica",
+      "id": "sk-ilava",
+      "name": "Ilava",
       "country_code": "SK",
-      "type": "landmark",
+      "type": "city",
       "significance_tier": "tier_2",
       "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
+      "publication_status": "published",
+      "deployment_verified": true,
       "indexing_status": "unknown",
-      "route": "/places/slovakia/hrad-lednica",
-      "source_file": "functions/[lang]/places/slovakia/hrad-lednica.js",
+      "route": "/places/slovakia/ilava",
+      "source_file": "functions/[lang]/places/slovakia/ilava.js",
       "coordinates": {
-        "lat": 49.110556,
-        "lon": 18.211389
+        "lat": 48.997906,
+        "lon": 18.23223
       },
       "parent_id": null,
       "supported_languages": [
@@ -15888,42 +14872,159 @@
         "nl"
       ],
       "localized_names": {
-        "cs": "Hrad Lednica",
-        "de": "Burg Lednica",
-        "en": "Lednica Castle",
-        "es": "Castillo de Lednica",
-        "fr": "Château de Lednica",
-        "it": "Castello di Lednica",
-        "nl": "Kasteel Lednica"
+        "cs": "Ilava",
+        "de": "Illau",
+        "en": "Ilava",
+        "es": "Ilava",
+        "fr": "Ilava",
+        "it": "Ilava",
+        "nl": "Ilava"
       },
       "aliases": [
-        "Lednický hrad",
-        "Lednica Castle",
-        "Burg Lednica",
-        "Castillo de Lednica",
-        "Château de Lednica",
-        "Castello di Lednica",
-        "Kasteel Lednica",
-        "Lednický hrad nad obcou Lednica"
+        "Illau",
+        "Illava",
+        "Lewa",
+        "Lewe",
+        "Lewa de circa fluvium Vag"
       ],
-      "editorial_notes": "Samostatná památková destinace bez registrované městské mateřské stránky Lednica; parent_id null a discovery_scope global. Hrad na vápencovém bradle nad obcí Lednica střežil obchodní cestu z Pováží na Moravu. První písemná zmínka o hradu i obci 1259. Vstup do vnitřního hradu vede tunelem vytesaným do skály, historicky byly přístupové cesty chráněny padacími mosty. Majitelé zahrnovali Podmanické, Rákóczi a Maťašovské. Roku 1710 hrad vypálilo císařské vojsko po protihabsburském povstání; Maťašovští jej později opravili, v 19. století znovu chátral. Současnou záchranu provádějí dobrovolníci a místní sdružení. Sezónní přístup; ověřit aktuální hodiny u správce. Souřadnice: 49°06′38″N, 18°12′41″E (Wikimedia Commons category map). Hero photo: Lednický hrad nad obcou Lednica.jpg, author Vladimír Ruček, Wikimedia Commons, CC BY-SA 4.0. Sources: https://slovakia.travel/en/places-to-go/charming-slovakia/lednica-castle ; https://www.lednica.eu.sk/obec-2/o-obci-lednica/ ; https://www.lednica.eu.sk/obec-2/historia/ ; https://commons.wikimedia.org/wiki/Category:Lednica_Castle ; https://commons.wikimedia.org/wiki/File%3ALednick%C3%BD_hrad_nad_obcou_Lednica.jpg",
+      "editorial_notes": "Historické okresní město v Ilavské kotlině na středním Pováží. První hodnověrná písemná zmínka pochází z roku 1339; roku 1405 získali měšťané osvobození od některých mýt a hrad je bezpečně doložen roku 1446. Roku 1694 vznikla zakládací listina kláštera trinitářů, řeholníci přišli roku 1695, barokní kostel byl vybudován v letech 1701–1722 a klášter s nemocnicí dokončen roku 1753. Klášter byl zrušen roku 1783; od roku 1856 slouží hradní komplex vězeňským účelům. Reprezentativní bod je u historického hradního a kostelního areálu.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-kosice",
+      "name": "Košice",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/kosice",
+      "source_file": "functions/[lang]/places/slovakia/kosice.js",
+      "coordinates": {
+        "lat": 48.7209,
+        "lon": 21.2577
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "sk-malacky",
+      "name": "Malacky",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/malacky",
+      "source_file": "functions/[lang]/places/slovakia/malacky.js",
+      "coordinates": {
+        "lat": 48.437,
+        "lon": 17.0205
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Malacky",
+        "de": "Malacky",
+        "en": "Malacky",
+        "es": "Malacky",
+        "fr": "Malacky",
+        "it": "Malacky",
+        "nl": "Malacky"
+      },
+      "aliases": [
+        "Malatzka"
+      ],
+      "editorial_notes": "Okresní město na jižním Záhoří; historickou identitu utvářelo panství Pálffyů, Pálffyovský kaštieľ s parkem, františkánský klášter s kaplí Svatých schodů a maurská synagoga. Samostatná sedmijazyčná městská landing page představuje Pálffyovský kaštieľ, františkánský klášter se Svatými schody a maurskou synagogu.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-maly-dunaj-vodne-mlyny",
+      "name": "Malý Dunaj a vodní mlýny",
+      "country_code": "SK",
+      "type": "destination_cluster",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/maly-dunaj-vodne-mlyny",
+      "source_file": "functions/[lang]/places/slovakia/maly-dunaj-vodne-mlyny.js",
+      "coordinates": {
+        "lat": 48.04026,
+        "lon": 17.71703
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Malý Dunaj a vodní mlýny",
+        "de": "Kleine Donau und Wassermühlen",
+        "en": "Little Danube and its Watermills",
+        "es": "Pequeño Danubio y sus molinos de agua",
+        "fr": "Petit Danube et ses moulins à eau",
+        "it": "Piccolo Danubio e i suoi mulini ad acqua",
+        "nl": "Kleine Donau en zijn watermolens"
+      },
+      "aliases": [
+        "Malý Dunaj",
+        "Little Danube",
+        "Kleine Donau",
+        "Kis-Duna",
+        "Vodné mlyny Malého Dunaja",
+        "Watermills of the Little Danube",
+        "Wassermühlen an der Kleinen Donau"
+      ],
+      "editorial_notes": "Samostatná tematická destination_cluster přes několik administrativních regionů, nikoli město ani podstránka jedné obce; parent_id null a globální discovery scope. Malý Dunaj je nížinná řeka, která se od hlavního toku Dunaje odděluje v Bratislavě a u Kolárova se vlévá do Váhu; délka je v oficiálních turistických zdrojích uváděna přibližně 128 km. Společná destinace propojuje pět zachovaných historických vodních mlýnů: kolové mlýny Jelka, Tomášikovo a Jahodná; mlýn na Klátovském rameni u Dunajského Klátova; plovoucí lodní mlýn v Kolárově. Tomášikovský mlýn postavil János Maticza roku 1893, dochovalo se původní zařízení se spodním náhonem. V Jelce jsou písemné doklady od roku 1894; původně lodní mlýn byl přestavěn na kolový a rekonstruován. Kolárovský lodní mlýn byl zrekonstruován v loděnicích Komárno roku 1982, spočívá na dvou člunech a přístup vede přes 86m krytý dřevěný most. Mlýn v Dunajském Klátově stojí na Klátovském rameni, nikoli přímo na hlavním toku; plavba v tomto chráněném rameni je zakázána. Mlýn v Jahodné není běžně přístupný veřejnosti. Hero fotografie: Vodný kolový mlyn Tomášikovo 01.jpg, autor ŽupaBA VUCBA, Wikimedia Commons, CC BY 2.0. Souřadnice clusteru jsou přibližným geografickým středem pěti mlýnů; mapový výřez zoom 9. Zdroje: https://www.bratislavaregion.travel/poi/6590/rieka-maly-dunaj ; https://www.mapa.bratislavaregion.travel/maly-dunaj/index.php/vodnemlyny/ ; https://www.muzeumgalanta.sk/vystavy-a-podujatia/stale-expozicie/mlyny-a-mlynarske-remeslo/ ; https://www.muzeumgalanta.sk/vystavy-a-podujatia/vysunute-expozicie/vodny-mlyn-v-tomasikove/ ; https://slovakia.travel/en/things-to-see-and-do/admire-slovakia-indoors/boat-mill-and-wooden-bridge-in-kolarovo ; https://slovakia.travel/kolovy-mlyn-v-jahodnej ; https://slovakia.travel/vodny-mlyn-pri-dunajskom-klatove ; https://commons.wikimedia.org/wiki/File:Vodn%C3%BD_kolov%C3%BD_mlyn_Tom%C3%A1%C5%A1ikovo_01.jpg",
+      "created_from": "new_destination_cluster_landing_page",
       "discovery_scope": "global"
     },
     {
-      "id": "sk-hrad-uhrovec",
-      "name": "Hrad Uhrovec",
+      "id": "sk-maninska-tiesnava",
+      "name": "Manínska tiesňava",
       "country_code": "SK",
-      "type": "landmark",
+      "type": "natural_place",
       "significance_tier": "tier_2",
       "record_status": "active",
       "publication_status": "source_implemented",
       "deployment_verified": false,
       "indexing_status": "unknown",
-      "route": "/places/slovakia/hrad-uhrovec",
-      "source_file": "functions/[lang]/places/slovakia/hrad-uhrovec.js",
+      "route": "/places/slovakia/maninska-tiesnava",
+      "source_file": "functions/[lang]/places/slovakia/maninska-tiesnava.js",
       "coordinates": {
-        "lat": 48.754322,
-        "lon": 18.391414
+        "lat": 49.13972,
+        "lon": 18.5075
       },
       "parent_id": null,
       "supported_languages": [
@@ -15936,41 +15037,41 @@
         "nl"
       ],
       "localized_names": {
-        "cs": "Hrad Uhrovec",
-        "de": "Burg Uhrovec",
-        "en": "Uhrovec Castle",
-        "es": "Castillo de Uhrovec",
-        "fr": "Château d’Uhrovec",
-        "it": "Castello di Uhrovec",
-        "nl": "Kasteel Uhrovec"
+        "cs": "Manínska tiesňava",
+        "de": "Manínska tiesňava",
+        "en": "Manínska Gorge",
+        "es": "Garganta de Manín",
+        "fr": "Gorges de Manín",
+        "it": "Gola di Manín",
+        "nl": "Manín-kloof"
       },
       "aliases": [
-        "Uhrovský hrad",
-        "Uhrovecký hrad",
-        "Uhrovec Castle",
-        "Burg Uhrovec",
-        "Castillo de Uhrovec",
-        "Château d’Uhrovec",
-        "Castello di Uhrovec",
-        "Kasteel Uhrovec"
+        "Manín Gorge",
+        "Manínská tiesňava",
+        "Manínska úžina",
+        "Manin Gorge",
+        "Gorge de Manín",
+        "Manín-szurdok"
       ],
-      "editorial_notes": "Samostatná památková destinace bez mateřské stránky Uhrovské Podhradie; parent_id null a discovery_scope global. Hrad na zalesněném vápencovo-dolomitickém bradle ve Strážovských vrších vznikl v 60. letech 13. století jako útočištný hrad; spojován s Bášem z rodu Hung-Poznanovců, později Matúšem Čákem a rodem Zayů. V 18. století sloužil také jako vězení, roku 1848 byl pravděpodobně vypálen. Dochovala se pozdně románská kaple, věže a rozsáhlý renesanční palác s krby, prevéty a cisternami. Čištění areálu od 1995, systematická obnova OZ Hrad Uhrovec od 2015. Obnova hospodářské budovy získala v roce 2021 cenu Fénix. Přístup pěšky z Uhrovského Podhradí po zelené značce přibližně hodinu; Slovakia.travel uvádí volný vstup. Souřadnice 48.754322, 18.391414 dle objektových souřadnic Wikimedia Commons / chráněná památka 301-269/1. Hero photo: Jesenný Uhrovský hrad.jpg, author Ferko1980, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/the-uhrovec-castle ; https://www.culture.gov.sk/sk/aktualita/pilotny-projekt-zapojenia-nezamestnanych-do-zachrany-kulturneho-dedicstva-hrad-uhrovec ; https://www.nadaciaspp.sk/projekty/hrad-uhrovec/ ; https://www.uhrovec.sk/historia.html ; https://commons.wikimedia.org/wiki/Category:Uhrovec_Castle ; https://commons.wikimedia.org/wiki/File%3AJesenn%C3%BD_Uhrovsk%C3%BD_hrad.jpg"
+      "editorial_notes": "Samostatná globální přírodní destinace – národní přírodní rezervace v Súľovských vrších nedaleko Považské Bystrice, nikoli podstránka města; parent_id null. Rezervace byla vyhlášena roku 1967 a má rozlohu 117,63 ha (vlastní území; ochranné pásmo 70,49 ha dle ŠOP SR). Manínský potok vytvořil epigenetickou soutěsku proříznutím druhohorních hornin až k odolnému vápencovému podloží mezi Veľkým a Malým Manínem. Skalní stěny dosahují až 400 m, nejužší místo má přibližně 3,7 m; soutěskou vede silnice a naučný chodník. V korytě se vyskytují obří hrnce obroušené vířivým pohybem úlomků. Vlhké mikroklima podporuje výskyt horských druhů v nízké nadmořské výšce, osluněné stěny hostí teplomilnou vápnomilnou flóru. Naučný chodník pokračuje proti proudu k sousední Kostolecké tiesňavě s výrazným skalním převisem. Reprezentativní souřadnice 49.13972,18.50750 odpovídají oficiálním GPS Slovakia.travel; mapový výřez zoom 15. Hero foto: PR Manínska tiesňava (2).jpg, autor Palickap, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://chkostrazovskevrchy.sopsr.sk/priroda/maloplosne-chranene-uzemia/narodne-prirodne-rezervacie/npr-maninska-tiesnava/ ; https://slovakia.travel/maninska-tiesnava-strazovske-vrchy ; https://visithornepovazie.sk/portfolio/maninska-tiesnava/ ; https://commons.wikimedia.org/wiki/File:PR_Man%C3%ADnska_ties%C5%88ava_(2).jpg",
+      "created_from": "new_natural_destination_landing_page",
+      "discovery_scope": "global"
     },
     {
-      "id": "sk-hrad-tematin",
-      "name": "Hrad Tematín",
+      "id": "sk-modra",
+      "name": "Modra",
       "country_code": "SK",
-      "type": "landmark",
+      "type": "city",
       "significance_tier": "tier_2",
       "record_status": "active",
       "publication_status": "source_implemented",
       "deployment_verified": false,
       "indexing_status": "unknown",
-      "route": "/places/slovakia/hrad-tematin",
-      "source_file": "functions/[lang]/places/slovakia/hrad-tematin.js",
+      "route": "/places/slovakia/modra",
+      "source_file": "functions/[lang]/places/slovakia/modra.js",
       "coordinates": {
-        "lat": 48.67722,
-        "lon": 17.92944
+        "lat": 48.334444,
+        "lon": 17.307222
       },
       "parent_id": null,
       "supported_languages": [
@@ -15983,27 +15084,973 @@
         "nl"
       ],
       "localized_names": {
-        "cs": "Hrad Tematín",
-        "de": "Burg Tematín",
-        "en": "Tematín Castle",
-        "es": "Castillo de Tematín",
-        "fr": "Château de Tematín",
-        "it": "Castello di Tematín",
-        "nl": "Kasteel Tematín"
+        "cs": "Modra",
+        "de": "Modra",
+        "en": "Modra",
+        "es": "Modra",
+        "fr": "Modra",
+        "it": "Modra",
+        "nl": "Modra"
       },
       "aliases": [
-        "Tematínsky hrad",
-        "Temetvény vára",
-        "Tematín",
-        "Tematín Castle",
-        "Burg Tematín",
-        "Castillo de Tematín",
-        "Château de Tematín",
-        "Castello di Tematín",
-        "Kasteel Tematín"
+        "Modor",
+        "Moder",
+        "Modern",
+        "Modorinium",
+        "Modra Slovakia",
+        "Modra, Bratislavský kraj"
       ],
-      "editorial_notes": "Samostatná památková destinace se scope global a bez mateřské stránky; parent_id null. Hrad stojí na vápencovo-dolomitickém hřebeni Považského Inovce v katastru obce Lúka. Vznik kolem poloviny 13. století; první písemná zmínka 1270. Střežil západní hranici Uherského království a měl vizuální spojení s hrady Beckov a Čachtice, fungoval jako signalizační bod. Nejstarší jádro tvořila hranolová věž a palác, později opevněné předhradí s baštami a skalním příkopem. Vlastníci zahrnovali Matúše Čáka, Ujlakiovce, Thurzovce a Berčéniovce. Císařské vojsko hrad dobylo a zpustošilo roku 1710 po porážce Rákócziho povstání. OZ Hrad Tematín vzniklo 2007, intenzivní čištění areálu od 2008. Hrad je přístupný po značených turistických trasách, vstup na vlastní nebezpečí. Oficiální správce doporučuje pěší přístup z Bezovce, Hrádku nebo Lúky a výslovně varuje před jízdou autem lesní/technickou cestou přímo k hradu. Souřadnice 48.67722,17.92944 dle polohy hradu v kategorii Wikimedia Commons a fotografických GPS. Hero photo: Castle Tematín (8673).jpg, author Tibor Kádek (Kandy Talbot), Wikimedia Commons, CC BY 2.5 (also listed under GFDL 1.2+ and CC BY-SA 3.0). Sources: https://www.tematin.eu/sk/hrad ; https://www.tematin.eu/hrad-pristup ; https://slovakia.travel/tematinsky-hrad ; https://region.nmnv.sk/hrady_tematin.html ; https://www.tematin.eu/blog/post/historia-hradu ; https://commons.wikimedia.org/wiki/Category:Temat%C3%ADn_Castle ; https://commons.wikimedia.org/wiki/File%3ACastle_Temat%C3%ADn_%288673%29.jpg",
+      "editorial_notes": "Samostatná městská destinace bez mateřské stránky; Modra leží na jihovýchodním úpatí Malých Karpat. Rudolf II. jí roku 1607 udělil práva svobodného královského města. Městské opevnění se třemi branami a věžemi vznikalo v letech 1610–1646; dochovala se část hradeb a Horná brána. Habánská keramická tradice se rozvíjela od 17. století; dílna a škola pro výrobu keramiky vznikla roku 1883 a Slovenská ľudová majolika je součástí slovenského nehmotného kulturního dědictví. Modra je spojena s Ľudovítem Štúrem, který zde zemřel 12. ledna 1856. Historické jádro je památkovou zónou od roku 1991. Hlavní fotografie Horná brána: Feťour, Wikimedia Commons, Public domain. Zdroje: https://www.modra.sk/mesto/o-modre/historia/ ; https://www.visitmodra.sk/en/ ; https://slovakia.travel/modra ; https://slovakia.travel/en/manufacture-of-majolica-in-modra ; https://www.museum.sk/muzeum-ludovita-stura-snm-modra.html ; https://commons.wikimedia.org/wiki/File:Modra_tower.JPG",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-myjava",
+      "name": "Myjava",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/myjava",
+      "source_file": "functions/[lang]/places/slovakia/myjava.js",
+      "coordinates": {
+        "lat": 48.75056,
+        "lon": 17.56528
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Myjava",
+        "de": "Myjava",
+        "en": "Myjava",
+        "es": "Myjava",
+        "fr": "Myjava",
+        "it": "Myjava",
+        "nl": "Myjava"
+      },
+      "aliases": [
+        "Miava",
+        "Mijava"
+      ],
+      "editorial_notes": "Město založené roku 1586, přirozené centrum kopaničiarského regionu v Myjavské pahorkatině. Dne 19. září 1848 zde byla na veřejném shromáždění vyhlášena Slovenská národní rada. Charakteristickou dominantou centra je evangelický toleranční kostel z roku 1785 s věží dokončenou roku 1856; regionální identitu doplňují rozptýlené kopanice a usedlost Gazdovský dvor v Turej Lúke. Reprezentativní bod a mapový výřez jsou zaměřeny na historické centrum Myjavy. Landing page obsahuje sedm jazykových verzí a používá automaticky generovanou evropskou sekci osmi nejbližších destinací.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-nove-mesto-nad-vahom",
+      "name": "Nové Mesto nad Váhom",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/nove-mesto-nad-vahom",
+      "source_file": "functions/[lang]/places/slovakia/nove-mesto-nad-vahom.js",
+      "coordinates": {
+        "lat": 48.75623,
+        "lon": 17.83283
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nové Mesto nad Váhom",
+        "de": "Neustadt an der Waag",
+        "en": "Nové Mesto nad Váhom",
+        "es": "Nové Mesto nad Váhom",
+        "fr": "Nové Mesto nad Váhom",
+        "it": "Nové Mesto nad Váhom",
+        "nl": "Nové Mesto nad Váhom"
+      },
+      "aliases": [
+        "Vágujhely",
+        "Wag Neustadt",
+        "Neustadt an der Waag",
+        "Nova Civitas"
+      ],
+      "editorial_notes": "Historické město na Pováží u staré obchodní cesty do Moravy. První autentický písemný doklad pochází z roku 1263; listina z roku 1253, dlouho považovaná za první zmínku, byla odborně vyhodnocena jako nepravá. U Mnešic jsou doloženy paleolitické stopy staré přibližně 240 000 let. Dominantou historického jádra je opevněný kostel Narození Panny Marie s románským jádrem, gotickou přestavbou a barokním trojlodím. Landing page používá fotografii kostela s ověřenou licencí CC BY-SA 3.0 a mapový výřez zaměřený na jeho polohu.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-partizanske",
+      "name": "Partizánske",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/partizanske",
+      "source_file": "functions/[lang]/places/slovakia/partizanske.js",
+      "coordinates": {
+        "lat": 48.622758,
+        "lon": 18.37944
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Partizánske",
+        "de": "Partizánske",
+        "en": "Partizánske",
+        "es": "Partizánske",
+        "fr": "Partizánske",
+        "it": "Partizánske",
+        "nl": "Partizánske"
+      },
+      "aliases": [
+        "Partizanske",
+        "Baťovany",
+        "Batovany",
+        "Šimonovany",
+        "Simony",
+        "Partizánske, Slovakia",
+        "Partizánske, Slovensko"
+      ],
+      "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez mateřské stránky. Oficiální datum vzniku města se váže k 8. srpnu 1938, kdy začaly první výkopové práce pro obuvnický závod firmy Baťa v katastru Šimonovan; původně osada Baťovany získala status města v roce 1948 a 9. února 1949 byla přejmenována na Partizánske. Reprezentativní bod je u kostela Božského Srdce Ježíšova na ose Námestie SNP (48.622758, 18.379440), mapový výřez zoom 16. Městský urbanismus vychází z funkcionalistického plánu Jiřího Voženílka a staveb Vladimíra Karfíka. Hlavní památky: kostel Božského Srdce Ježíšova (1943–1949), baťovská obytná kolonie a Červená ulica, Vodný hrad v Šimonovanoch s kořeny ve 13. století. Hero fotografie: Partizánske – kostol Božského Srdca Ježišovho 1.jpg, autor Mutichou, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.partizanske.sk/module_page/298959_234/2/o-meste-0.html ; https://www.partizanske.sk/pamatihodnosti-a-zaujimavosti.html ; https://www.partizanske.sk/pamatniky.html ; https://commons.wikimedia.org/wiki/File:Partiz%C3%A1nske_-_kostol_Bo%C5%BEsk%C3%A9ho_Srdca_Je%C5%BEi%C5%A1ovho_1.jpg",
+      "created_from": "new_city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-pezinok",
+      "name": "Pezinok",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/pezinok",
+      "source_file": "functions/[lang]/places/slovakia/pezinok.js",
+      "coordinates": {
+        "lat": 48.28572561,
+        "lon": 17.26947575
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pezinok",
+        "de": "Bösing",
+        "en": "Pezinok",
+        "es": "Pezinok",
+        "fr": "Pezinok",
+        "it": "Pezinok",
+        "nl": "Pezinok"
+      },
+      "aliases": [
+        "Bösing",
+        "Bazin",
+        "Bozin"
+      ],
+      "editorial_notes": "Historické vinohradnické město na úpatí Malých Karpat, poprvé písemně doložené roku 1208 jako terra Bozin. Vinařská tradice je doložena od roku 1295, cech vinařů od roku 1494; svobodná královská privilegia získalo roku 1647. Významné dominanty: Šimák Zámok (středověký vodní hrad), renesanční radnice a Malokarpatské muzeum s evropsky významnou sbírkou historických lisů. Samostatná sedmijazyčná landing page představuje Šimák Zámok, renesanční radnici a Malokarpatské muzeum; mapový výřez je zaměřen na historické centrum.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-piestany",
+      "name": "Piešťany",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/piestany",
+      "source_file": "functions/[lang]/places/slovakia/piestany.js",
+      "coordinates": {
+        "lat": 48.5893,
+        "lon": 17.8351
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Piešťany",
+        "de": "Piestany",
+        "en": "Piešťany",
+        "es": "Piešťany",
+        "fr": "Piešťany",
+        "it": "Piešťany",
+        "nl": "Piešťany"
+      },
+      "aliases": [
+        "Pistyan",
+        "Pistian",
+        "Pescan"
+      ],
+      "editorial_notes": "Významné lázeňské město na řece Váh, poprvé písemně doložené roku 1113 jako Pescan. Lázeňská osada Teplice vznikla v 16. století; rod Erdődyů rozvíjel lázně na ostrově v 18. století a Napoleonské lázně fungují dodnes. Mezinárodní rozmach je spojen s rodinou Winterů po roce 1889. Symbolem města je Barlolámač, jehož motiv navrhl Arthur Heyer roku 1894 a bronzovou sochu vytvořil Robert Kühmayer. Kolonádový most od Emila Belluše spojuje lázeňský ostrov s historickým centrem; po zničení na konci druhé světové války byl obnoven. Reprezentativní bod leží u Náměstí Slobody v historickém centru; mapový výřez je samostatně zaměřen tak, aby spojoval centrum, Kolonádový most a lázeňský ostrov.",
+      "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "sk-povazska-bystrica",
+      "name": "Považská Bystrica",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/povazska-bystrica",
+      "source_file": "functions/[lang]/places/slovakia/povazska-bystrica.js",
+      "coordinates": {
+        "lat": 49.116944,
+        "lon": 18.448333
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Považská Bystrica",
+        "de": "Waagbistritz",
+        "en": "Považská Bystrica",
+        "es": "Považská Bystrica",
+        "fr": "Považská Bystrica",
+        "it": "Považská Bystrica",
+        "nl": "Považská Bystrica"
+      },
+      "aliases": [
+        "Waagbistritz",
+        "Bystrica"
+      ],
+      "editorial_notes": "Okresní město na středním Pováží v údolí Váhu. První písemná zmínka o městě pochází z roku 1330, Bystrický hrad je doložen roku 1316. Hrad na skalním ostrohu souvisel s rodem Podmanických; Ján Podmanický nechal postavit gotický kostel Navštívení Panny Marie s renesančním epitafem Rafaela Podmanického. Hrad po požáru 1543 obnovili, císařské vojsko jej roku 1698 zničilo. Roku 1929 začala výstavba strojírenského závodu Zbrojovka a město se proměnilo v průmyslové centrum. Nedaleká Manínska tiesňava je významnou přírodní lokalitou.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "parent_id": null,
+      "created_from": "city_landing_page",
+      "id": "sk-prievidza",
+      "name": "Prievidza",
+      "route": "/places/slovakia/prievidza",
+      "source_file": "functions/[lang]/places/slovakia/prievidza.js",
+      "coordinates": {
+        "lat": 48.772653,
+        "lon": 18.621214
+      },
+      "localized_names": {
+        "cs": "Prievidza",
+        "de": "Prievidza",
+        "en": "Prievidza",
+        "es": "Prievidza",
+        "fr": "Prievidza",
+        "it": "Prievidza",
+        "nl": "Prievidza"
+      },
+      "aliases": [
+        "Preuigan",
+        "Privitz"
+      ],
+      "editorial_notes": "Historické město Horní Nitry, poprvé písemně doložené roku 1113 v Zoborské listině; královská městská privilegia získalo roku 1383. Piaristé zde působili od roku 1666 a jejich škola ovlivnila kulturní a vzdělávací život. Dominantou centra je barokní kostel Nejsvětější Trojice budovaný v letech 1740–1753. Výraznou událostí byla vzpoura prievidzských žen roku 1771 proti zásahům bojnického panství do městských práv. Samostatná sedmijazyčná landing page se zaměřuje na historické centrum, Mariánský vŕšok a piaristické dědictví. Reprezentativní souřadnice odpovídají poloze piaristického kostela Nejsvětější Trojice na Piaristickém náměstí; mapový výřez je zaměřen na Piaristické náměstí a zahrnuje také Mariánský vŕšok."
+    },
+    {
+      "id": "sk-puchov",
+      "name": "Púchov",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/puchov",
+      "source_file": "functions/[lang]/places/slovakia/puchov.js",
+      "coordinates": {
+        "lat": 49.1198,
+        "lon": 18.32523
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Púchov",
+        "de": "Púchov",
+        "en": "Púchov",
+        "es": "Púchov",
+        "fr": "Púchov",
+        "it": "Púchov",
+        "nl": "Púchov"
+      },
+      "aliases": [
+        "Puchov",
+        "Púchov, Slovakia",
+        "Puchov, Slovakia",
+        "Púchov, Slovensko"
+      ],
+      "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez mateřské stránky. Reprezentativní bod je u historického Župného domu (49.119800, 18.325230), barokově-klasicistní budovy z konce 18. století, původně solného skladu a úřadu, dnes sídla expozice Púchovské kultury. První písemná zmínka o městě pochází z roku 1243. Púchovská kultura je doložena archeologickými nálezy z Púchovské skály a její rozkvět spadá do doby laténské. Město je spojeno také s tradicí modrotisku; dílna se do Púchova přestěhovala roku 1898 a modrotisk byl roku 2018 zapsán na seznam nehmotného kulturního dědictví UNESCO. Hero fotografie: Púchov Župný dom.jpg, autor Peter Mikšík, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.puchov.sk/kulturne-a-historicke-pamiatky/ll/0/sm/0/mid/296854/md0/4/md1/2026/.html ; https://www.puchov.sk/historia-mesta-0/mid/296854/md0/6/md1/2024/.html ; https://slovakia.travel/en/puchov ; https://muzeumpb.sk/hlavna-stranka/expozicie-a-dlhodobe-vystavy/puchov-archeologia.html ; https://commons.wikimedia.org/wiki/File:Púchov_Župný_dom.jpg",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-sastin-straze",
+      "name": "Šaštín-Stráže",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/sastin-straze",
+      "source_file": "functions/[lang]/places/slovakia/sastin-straze.js",
+      "coordinates": {
+        "lat": 48.63681,
+        "lon": 17.14535
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Šaštín-Stráže",
+        "de": "Šaštín-Stráže",
+        "en": "Šaštín-Stráže",
+        "es": "Šaštín-Stráže",
+        "fr": "Šaštín-Stráže",
+        "it": "Šaštín-Stráže",
+        "nl": "Šaštín-Stráže"
+      },
+      "aliases": [
+        "Šaštín",
+        "Stráže nad Myjavou",
+        "Saswar"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Trnavském kraji na Záhoří, bez mateřské stránky. Šaštín je písemně doložen roku 1218 jako Saswar; kostel ve Strážích nese letopočet 1339 a osada historicky střežila přístup ke královskému hradu v Šaštíně. Poutní tradice se váže k soše Sedmibolestné Panny Marie, kterou nechala roku 1564 zhotovit Angelika Bakičová. Pauláni získali sochu roku 1733; základní kámen poutního chrámu a kláštera byl položen roku 1736 a chrám byl vysvěcen 15. srpna 1764 za účasti Marie Terezie. Roku 1964 povýšil Pavel VI. chrám na baziliku minor, první na Slovensku. Šaštín a Stráže se spojily roku 1960. Reprezentativní souřadnice města 48.63681,17.14535; mapový výřez je vystředěn na baziliku na 48.6388,17.1429. Hlavní fotografie zachycuje baziliku s klášterem; autor Qwerty Qwertik, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mestosastinstraze.sk/mesto/o-meste/ ; https://www.mestosastinstraze.sk/mesto/o-meste/historia/ ; https://slovakia.travel/en/places-to-go/on-wanderings-through-slovakia/monastery-and-basilica-of-our-lady-of-sorrows-in-sastin-straze ; https://commons.wikimedia.org/wiki/File:Bazilika_v_%C5%A0a%C5%A1t%C3%ADne-Str%C3%A1%C5%BEach.jpg ; https://www.geonames.org/12057098/sastin-straze.html.",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-senec",
+      "name": "Senec",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/senec",
+      "source_file": "functions/[lang]/places/slovakia/senec.js",
+      "coordinates": {
+        "lat": 48.22074,
+        "lon": 17.39967
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Senec",
+        "de": "Senec",
+        "en": "Senec",
+        "es": "Senec",
+        "fr": "Senec",
+        "it": "Senec",
+        "nl": "Senec"
+      },
+      "aliases": [
+        "Zemch",
+        "Szempc",
+        "Wartberg"
+      ],
+      "editorial_notes": "Okresní město v Podunajské nížině, poprvé písemně doložené roku 1252 jako Zemch. Středověké trhy od roku 1333 a mýtní stanice od roku 1412 připomínají jeho obchodní roli. Dominantou centra je renesanční opevněný Turecký dům z let 1556–1560; významný je také kostel svatého Mikuláše a synagoga. Slnečné jazerá vznikla těžbou štěrku pro železnici od roku 1845 a rekreační využití získala roku 1919. Samostatná sedmijazyčná landing page vypráví propojený příběh historického centra a jezer. Souřadnice mapového bodu odpovídají poloze Tureckého domu na Náměstí 1. mája.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-senica",
+      "name": "Senica",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/senica",
+      "source_file": "functions/[lang]/places/slovakia/senica.js",
+      "coordinates": {
+        "lat": 48.68,
+        "lon": 17.3675
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Senica",
+        "de": "Senica",
+        "en": "Senica",
+        "es": "Senica",
+        "fr": "Senica",
+        "it": "Senica",
+        "nl": "Senica"
+      },
+      "aliases": [
+        "Szenice"
+      ],
+      "editorial_notes": "Město na severu Záhoří, jehož první písemná zmínka pochází z roku 1256. Leželo na středověké České cestě mezi Budínem a Prahou. Stibor ze Stiboríc mu 24. června 1396 udělil městské výsady včetně práva volit richtáře a městskou radu; Zikmund Lucemburský roku 1419 potvrdil obchodní privilegia a výroční trhy. Nejstarší dochovaná písemnost Senice je listina z roku 1464 s přepisem původních výsad. Historické centrum připomíná kostel Panny Marie z roku 1631 a gotická kaple svaté Anny. Kaštieľ Machatka z 18. století dnes hostí Záhorskou galerii Jána Mudrocha.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-skalica",
+      "name": "Skalica",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/skalica",
+      "source_file": "functions/[lang]/places/slovakia/skalica.js",
+      "coordinates": {
+        "lat": 48.8428,
+        "lon": 17.2258
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Skalica",
+        "de": "Skalica",
+        "en": "Skalica",
+        "es": "Skalica",
+        "fr": "Skalica",
+        "it": "Skalica",
+        "nl": "Skalica"
+      },
+      "aliases": [
+        "Skalitza",
+        "Szenice"
+      ],
+      "editorial_notes": "Historické město na severu Záhoří při hranici s Moravou. Název Zakolcha se objevuje v listině z roku 1217, která však popisuje území, nikoli jednoznačně město. Král Ludvík I. udělil Skalici 6. října 1372 výsady svobodného královského města včetně práva opevnění a pořádání trhů. Dominantou je románská rotunda sv. Jiří, jedna z nejstarších dochovaných staveb na Slovensku, obvykle datovaná na přelom 12. a 13. století; její spodní část sloužila jako kaple a horní měla obrannou funkci. Město proslulo soukenictvím, vinohradnictvím, červeným vínem a Skalickým trdelníkem spojeným s františkánským klášterem. V listopadu 1918 zde několik dní sídlila Dočasná vláda pro Slovensko.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-slnava",
+      "name": "Sĺňava",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/slnava",
+      "source_file": "functions/[lang]/places/slovakia/slnava.js",
+      "coordinates": {
+        "lat": 48.55322713,
+        "lon": 17.82585001
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sĺňava",
+        "de": "Stausee Sĺňava",
+        "en": "Sĺňava Reservoir",
+        "es": "Embalse de Sĺňava",
+        "fr": "Réservoir de Sĺňava",
+        "it": "Bacino di Sĺňava",
+        "nl": "Stuwmeer Sĺňava"
+      },
+      "aliases": [
+        "Vodná nádrž Sĺňava",
+        "Nádrž Sĺňava",
+        "Sĺňava Reservoir",
+        "Lake Sĺňava",
+        "Stausee Sĺňava",
+        "Drahovce–Sĺňava"
+      ],
+      "editorial_notes": "Samostatná přírodní vodní destinace u Piešťan, nikoli město ani podstránka Piešťan; parent_id null a globální discovery scope. Nádrž vznikla na Váhu na konci 50. let 20. století jako součást vodního díla Drahovce–Madunice a sloužila mimo jiné jako zásobní nádrž pro vodní elektrárnu Madunice. Vodní plocha má podle Piešťanského informačního centra přibližně 430 ha. Umělý štěrkový ostrov Čajka vznikl roku 1976, má 2,8 ha a je významným hnízdištěm vodních ptáků; město Piešťany uvádí přibližně 20 hnízdících druhů. Sĺňava byla roku 1980 vyhlášena chráněným územím a je součástí soustavy Natura 2000 / chráněného ptačího území. Ostrov a citlivá hnízdiště jsou uzavřena veřejnosti. Reprezentativní souřadnice 48.55322713,17.82585001 jsou středem chráněného území podle státní databáze biomonitoring.sk; mapový výřez zoom 13 zahrnuje vodní plochu a ptačí ostrov. Hero fotografie: Sĺňava fotografovaná z jihu; autor Szombat78, Wikimedia Commons, CC0 1.0. Zdroje: https://slovakia.travel/en/slnava ; https://www.pic-piestany.sk/en/free-time/nature/lake-slnava/ ; https://www.piestany.sk/info/spravy/slnava-ma-61-rokov-4281sk.html ; https://www.biomonitoring.sk/InternalGeoportal/ProtectedSites/DetailSites/26 ; https://commons.wikimedia.org/wiki/File:Slnava_Piestany.jpg",
+      "created_from": "new_natural_destination_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-smolenice",
+      "name": "Smolenice – zámek a jeskyně Driny",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/smolenice",
+      "source_file": "functions/[lang]/places/slovakia/smolenice.js",
+      "coordinates": {
+        "lat": 48.513611,
+        "lon": 17.4325
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Smolenice – zámek a jeskyně Driny",
+        "de": "Smolenice – Schloss und Höhle Driny",
+        "en": "Smolenice – Castle and Driny Cave",
+        "es": "Smolenice – castillo y cueva Driny",
+        "fr": "Smolenice – château et grotte Driny",
+        "it": "Smolenice – castello e grotta Driny",
+        "nl": "Smolenice – kasteel en grot Driny"
+      },
+      "aliases": [
+        "Smolenický zámok",
+        "Smolenice Castle",
+        "Driny Cave",
+        "Jaskyňa Driny",
+        "Smolenice"
+      ],
+      "editorial_notes": "Jedna společná turistická destinace zahrnující Smolenický zámek a jeskyni Driny; nejde o městskou mateřskou stránku ani o dvě samostatné landing pages. Zámek stojí na místě středověké pevnosti ze 14. století; současnou romantickou podobu začal budovat Jozef Pálffy na konci 19. století, stavbu přerušila první světová válka a po roce 1945 byla dokončena. Roku 1953 byl zámek předán Slovenské akademii věd. Jeskyně Driny je jedinou veřejnosti zpřístupněnou jeskyní západního Slovenska; prozkoumána 1929, otevřena 1935, turistická trasa 450 m. Reprezentativní souřadnice destinace odpovídají oficiálním GPS zámku 48°30′49″N 17°25′57″E (48.513611,17.4325); mapový výřez je vystředěn mezi zámkem a jeskyní (48.5070,17.4173; zoom 14), aby zachytil oba cíle jako jeden výlet. Hlavní fotografie Smolenice Castle.jpg, autor Ingo Mehling, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://smolenickyzamok.sav.sk/en/information/history/ ; https://www.ssj.sk/en/jaskyna/8-driny-cave ; https://slovakia.travel/en/smolenicky-zamok-chateau ; https://commons.wikimedia.org/wiki/File:Smolenice_Castle.jpg.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-stupava",
+      "name": "Stupava",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/stupava",
+      "source_file": "functions/[lang]/places/slovakia/stupava.js",
+      "coordinates": {
+        "lat": 48.2743,
+        "lon": 17.0328
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stupava",
+        "de": "Stupava",
+        "en": "Stupava",
+        "es": "Stupava",
+        "fr": "Stupava",
+        "it": "Stupava",
+        "nl": "Stupava"
+      },
+      "aliases": [
+        "Stampfen",
+        "Stomfa"
+      ],
+      "editorial_notes": "Samostatná městská destinace bez mateřské stránky. Stupava leží na pomezí Záhorské nížiny a Malých Karpat. Za první spolehlivou písemnou zmínku se považuje listina z roku 1271; listina z roku 1269 je podle městského historického rozboru falzum. V římské době zde na Jantarové stezce stála vojenská stanice, jejíž pozůstatky jsou konzervované pod zemí a lokalita je národní kulturní památkou od roku 1963. Kaštieľ byl spojen s rodem Pálffyů a později Károlyiovců; park se po obnově znovu otevřel v dubnu 2026. Město proslavila fajáns rodin Putzovců a Kostkovců, zejména Ferdiš Kostka. Hlavní fotografie: Pálffyovský kaštieľ, Ľuboš Repta, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stupava.sk/mesto/vitajte-v-stupave/ ; https://www.mkic.sk/o-meste/historia-mesta/ ; https://www.mkic.sk/o-meste/pamiatky/ ; https://regionzahorie.sk/en/obce/stupava/ ; https://commons.wikimedia.org/wiki/File:Stupava_ka%C5%A1tie%C4%BE_09.jpg",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-svaty-jur",
+      "name": "Svätý Jur",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/svaty-jur",
+      "source_file": "functions/[lang]/places/slovakia/svaty-jur.js",
+      "coordinates": {
+        "lat": 48.256667,
+        "lon": 17.208889
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Svätý Jur",
+        "de": "Svätý Jur",
+        "en": "Svätý Jur",
+        "es": "Svätý Jur",
+        "fr": "Svätý Jur",
+        "it": "Svätý Jur",
+        "nl": "Svätý Jur"
+      },
+      "aliases": [
+        "Svaty Jur",
+        "Sankt Georgen",
+        "Szentgyörgy"
+      ],
+      "editorial_notes": "Samostatná městská destinace bez mateřské stránky. Svätý Jur leží na úpatí Malých Karpat a má více než 700letou vinařskou tradici. Nejstarší písemná zmínka z roku 1209 jej označuje jako svobodné tržní městečko; nejde o datum založení. Gotický kostel sv. Jiří pochází z poslední čtvrtiny 13. století a stojí u něj dřevěná zvonica. Kamenné městské opevnění vznikalo v letech 1603–1664. Historické jádro bylo roku 1990 vyhlášeno městskou památkovou rezervací. V katastru leží také přírodní rezervace Šúr. Hlavní fotografie: dřevěná zvonica u kostela sv. Jiří, Horakvlado, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.svatyjur.sk/5694/historia ; https://www.svatyjur.sk/5692/zakladne-udaje ; https://slovakia.travel/svaety-jur ; https://commons.wikimedia.org/wiki/File:Dreven%C3%A1_zvonica_pri_kostole_sv._Juraja,_Horn%C3%A9_predmestie,_Svätý_Jur,_okres_Pezinok_04.JPG",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-trencianske-teplice",
+      "name": "Trenčianske Teplice",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/trencianske-teplice",
+      "source_file": "functions/[lang]/places/slovakia/trencianske-teplice.js",
+      "coordinates": {
+        "lat": 48.909131,
+        "lon": 18.172845
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trenčianske Teplice",
+        "de": "Trenčianske Teplice",
+        "en": "Trenčianske Teplice",
+        "es": "Trenčianske Teplice",
+        "fr": "Trenčianske Teplice",
+        "it": "Trenčianske Teplice",
+        "nl": "Trenčianske Teplice"
+      },
+      "aliases": [
+        "Trencianske Teplice",
+        "Trenčianske Teplice, Slovakia",
+        "Trencianske Teplice, Slovakia",
+        "Trenčianske Teplice, Slovensko",
+        "Trentschin-Teplitz"
+      ],
+      "editorial_notes": "Samostatná městská destinace Trenčianského kraje; bez mateřské stránky. Reprezentativní bod je u historického maurského lázeňského pavilonu Hammam (48.909131, 18.172845), dokončeného roku 1888 podle návrhu Františka Schmoranz ml. na přání Ifigénie de Castries d’Harcourt. První písemný záznam o teplých pramenech pochází z roku 1247. Lázně vlastnila rodina Illésházyů 241 let; roku 1835 je koupil a modernizoval vídeňský finančník Juraj Sina. Hammam v maurském stylu obsahuje více než 1 200 obkladaček s iniciálami mecenášky. Hero fotografie: Trenčianske Teplice, Hammam.jpg, autor Jan Polák, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.teplice.sk/zakladne-informacie-o-meste.html ; https://www.kupele-teplice.sk/o-nas/historia/ ; https://www.kupele-teplice.sk/o-nas/hammam/ ; https://commons.wikimedia.org/wiki/File:Tren%C4%8Dianske_Teplice,_Hammam.jpg",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-trencin",
+      "name": "Trenčín",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/trencin",
+      "source_file": "functions/[lang]/places/slovakia/trencin.js",
+      "coordinates": {
+        "lat": 48.894444,
+        "lon": 18.040833
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trenčín",
+        "de": "Trentschin",
+        "en": "Trenčín",
+        "es": "Trenčín",
+        "fr": "Trenčín",
+        "it": "Trenčín",
+        "nl": "Trenčín"
+      },
+      "aliases": [
+        "Laugaricio",
+        "Trentschin",
+        "Trencin"
+      ],
+      "editorial_notes": "Historické krajské město v údolí Váhu pod Trenčianským hradem. Římský nápis na hradní skále z roku 179 připomíná přítomnost 855 vojáků druhé pomocné legie v Laugariciu; první písemná zmínka o středověké osadě pochází z roku 1111. Hrad byl na konci 13. století sídlem Matúše Čáka a Trenčín získal roku 1412 privilegia svobodného královského města. Sedmijazyčná landing page představuje hradní dominantu, římský nápis, Mierové námestie a současnou kulturní identitu města.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-trnava",
+      "name": "Trnava",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/trnava",
+      "source_file": "functions/[lang]/places/slovakia/trnava.js",
+      "coordinates": {
+        "lat": 48.3779,
+        "lon": 17.5855
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trnava",
+        "de": "Tyrnau",
+        "en": "Trnava",
+        "es": "Trnava",
+        "fr": "Trnava",
+        "it": "Trnava",
+        "nl": "Trnava"
+      },
+      "aliases": [
+        "Nagyszombat",
+        "Tyrnau",
+        "Tirnavia"
+      ],
+      "editorial_notes": "Krajské město Trnavského kraje, známé jako Malý Řím. Král Béla IV. udělil Trnavě roku 1238 jako prvnímu městu na území dnešního Slovenska privilegia svobodného královského města. Po přesunu ostřihomského arcibiskupství roku 1543 se na téměř tři století stala významným církevním a kulturním centrem Uherska. Dominantami jsou renesanční městská věž na Trojičném náměstí, gotická bazilika sv. Mikuláše, barokní katedrála sv. Jana Křtitele a dochované městské hradby. Sedmijazyčná landing page je propojena s regionálním rozcestníkem Trnavského kraje. Historické centrum bylo roku 1987 vyhlášeno městskou památkovou rezervací.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-velky-meder",
+      "name": "Veľký Meder",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/velky-meder",
+      "source_file": "functions/[lang]/places/slovakia/velky-meder.js",
+      "coordinates": {
+        "lat": 47.85639,
+        "lon": 17.77028
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Veľký Meder",
+        "de": "Veľký Meder",
+        "en": "Veľký Meder",
+        "es": "Veľký Meder",
+        "fr": "Veľký Meder",
+        "it": "Veľký Meder",
+        "nl": "Veľký Meder"
+      },
+      "aliases": [
+        "Nagymegyer",
+        "Čalovo"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Trnavském kraji na jihovýchodě Žitného ostrova. První písemná zmínka pochází z roku 1268; roku 1466 udělil Matyáš Korvín městská privilegia včetně práva na tři výroční jarmarky. Historické body zahrnují radnici, klasicistní kostel sv. Mikuláše na středověkých základech, kúrii z 19. století a srbský vojenský hřbitov připomínající zajatecký tábor z první světové války. Thermal Corvinus navazuje na městské termální koupaliště založené roku 1973 a otevřené návštěvníkům roku 1974; areál leží u lesoparku. Reprezentativní souřadnice města 47.85639,17.77028 podle Slovakia.travel (N47°51′23″ E17°46′13″); mapový výřez je vystředěn na termální areál podle polohy fotografie Wikimedia Commons 47.846431,17.761395. Hlavní fotografie zachycuje budovu termálních lázní; autor Szeder László, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.velkymeder.sk/nase-mesto/historia-mesta/ ; https://www.velkymeder.sk/nase-mesto/o-meste/ ; https://www.velkymeder.sk/nase-mesto/historia-mesta/pamatihodnosti-mesta/ ; https://slovakia.travel/en/velky-meder ; https://www.thermalcorvinus.eu/sk/velky-meder-termalne-kupalisko/historia/ ; https://commons.wikimedia.org/wiki/File:Nagymegyer137.JPG.",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-vodne-dielo-gabcikovo",
+      "name": "Vodní dílo Gabčíkovo",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/vodne-dielo-gabcikovo",
+      "source_file": "functions/[lang]/places/slovakia/vodne-dielo-gabcikovo.js",
+      "coordinates": {
+        "lat": 47.88115,
+        "lon": 17.53964
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vodní dílo Gabčíkovo",
+        "de": "Wasserkraftwerk Gabčíkovo",
+        "en": "Gabčíkovo Waterworks",
+        "es": "Complejo hidráulico de Gabčíkovo",
+        "fr": "Aménagement hydroélectrique de Gabčíkovo",
+        "it": "Impianto idroelettrico di Gabčíkovo",
+        "nl": "Waterwerken van Gabčíkovo"
+      },
+      "aliases": [
+        "Gabčíkovo Dam",
+        "Gabčíkovo–Nagymaros Waterworks",
+        "Vodná elektráreň Gabčíkovo",
+        "Gabčíkovo power station",
+        "Wasserkraftwerk an der Donau"
+      ],
+      "editorial_notes": "Samostatná landmark destinace s parent_id null a globálním discovery scope; nejde o mateřskou stránku města Gabčíkovo. Vodní dílo bylo budováno na základě mezinárodní smlouvy ČSSR a Maďarska z roku 1977; práce na slovenské části začaly roku 1978. Po zastavení maďarské části v roce 1989 pokračovalo Československo náhradním řešením Variant C. Dílo bylo uvedeno do provozu 24. října 1992. Hlavní elektrárna má osm turbín a výkon 720 MW; dvě plavební komory zajišťují překonání výškového rozdílu na dunajské vodní cestě. Stavba slouží výrobě elektřiny, plavbě a protipovodňové ochraně, zároveň však zásadně změnila říční krajinu a vyvolala ekologické i právní spory. Reprezentativní souřadnice 47.88115,17.53964 podle turistického portálu KrásneSlovensko; mapový výřez je vystředěn na stupeň Gabčíkovo. Hlavní fotografie zachycuje vodní dílo z ptačí perspektivy; autor Maksym Kozlenko, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.vvb.sk/en/vodne-diela/svd-gabcikovo-nagymaros/ ; https://www.vvb.sk/en/vodne-diela/gabcikovo-hydroelectric-power-plant/ ; https://slovakia.travel/en/technical-treasures-hidden-in-slovakias-regions ; https://www.gabcikovo.sk/mesto/vodne-dielo/ ; https://commons.wikimedia.org/wiki/File:Gab%C4%8D%C3%ADkovo_-_Vodn%C3%A9_dielo.jpg. Mapový výřez je vystředěn na stupeň Gabčíkovo a používá zoom 14.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-zilina",
+      "name": "Žilina",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/zilina",
+      "source_file": "functions/[lang]/places/slovakia/zilina.js",
+      "coordinates": {
+        "lat": 49.2231,
+        "lon": 18.7394
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
     }
   ],
   "version": 400
