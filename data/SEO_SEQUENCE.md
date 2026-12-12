@@ -419,4 +419,8 @@ První společně potvrzené destinace v pořadí výroby:
 401. Pöllau
 402. Stubenberg am See
 403. Vorau
+404. Stainz
+405. Eibiswald
+406. Bad Schwanberg
+407. Groß Sankt Florian
 <!-- SEQUENCE_END -->
