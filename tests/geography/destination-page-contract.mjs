@@ -5,6 +5,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  * Add a route here only after its seven localized SSR variants satisfy the
  * contract. Legacy pages remain publishable while they are migrated; every new city or landmark page is added here before release and verified across all seven locales.
  */
+// Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/bratislava.js', slug: '/places/slovakia/bratislava', name: 'Bratislava', lat: '48.1436', lon: '17.1098', mapLat: '48.1436', mapLon: '17.1098', entityType: 'City' },
   { file: 'slovakia/bratislava/castle.js', slug: '/places/slovakia/bratislava/castle', name: 'Bratislavský hrad', lat: '48.14232', lon: '17.10014', mapLat: '48.14232', mapLon: '17.10014', entityType: 'TouristAttraction' },
