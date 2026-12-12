@@ -86,7 +86,7 @@ První společně potvrzené destinace v pořadí výroby:
 69. Dóm sv. Martina – podstránka Bratislavy — HOTOVO (CI #4412 local landmark graph + production build PASS; CI #4415 seven-locale SSR/page contract tests PASS; Cloudflare Pages deploy skipped because deployment secrets are unavailable; live URL not independently verified)
 70. Stará radnica – podstránka Bratislavy — HOTOVO (CI #4430 PASS; commit a16f21aa)
 71. Primaciální palác – podstránka Bratislavy — HOTOVO
-72. Nábrežie Eurovea – podstránka Bratislavy
+72. Nábrežie Eurovea – podstránka Bratislavy — HOTOVO (CI #4436 PASS; Cloudflare deploy PASS; commit 3092c5a5)
 73. Grasalkovičův palác – podstránka Bratislavy
 74. Modrý kostolík – podstránka Bratislavy
 75. Slavín – podstránka Bratislavy
