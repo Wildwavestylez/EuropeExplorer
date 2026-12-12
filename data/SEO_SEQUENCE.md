@@ -301,4 +301,11 @@ První společně potvrzené destinace v pořadí výroby:
 284. Fischamend
 285. Mannersdorf am Leithagebirge
 286. Římské město Carnuntum
+287. Deutsch-Wagram
+288. Groß-Enzersdorf
+289. Marchegg
+290. Strasshof an der Nordbahn
+291. Zistersdorf
+292. Zámek Schloss Hof
+293. Zámek Eckartsau
 <!-- SEQUENCE_END -->
