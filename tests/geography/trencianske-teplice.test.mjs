@@ -7,7 +7,7 @@ const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/slova
 
 test('Trenčianske Teplice renders seven localized SSR pages with the verified Hammam photograph', async () => {
   assert.ok(page, 'Trenčianske Teplice is included in the shared destination contract')
-  assert.equal(page.id, 'sk-trencianske-teplice')
+  assert.equal(page.slug, '/places/slovakia/trencianske-teplice')
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale)
