@@ -65,7 +65,7 @@ První společně potvrzené destinace v pořadí výroby:
 48. Odry — HOTOVO (CI #4287 PASS; Cloudflare deploy PASS; live URL not independently verified)
 49. Orlová — HOTOVO (CI PASS)
 50. Rýmařov — HOTOVO (CI #4301 PASS; Cloudflare deploy PASS; live URL not independently verified)
-51. Vítkov — HOTOVO (CI #4304 PASS; Cloudflare deploy PASS; live URL not independently verified)
+51. Vítkov — HOTOVO (CI #4306 PASS; Cloudflare deploy PASS; live URL not independently verified)
 52. Pustevny
 53. Radhošť
 54. Lysá hora
