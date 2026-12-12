@@ -296,6 +296,7 @@ const loaders = {
   "sk-galanta": () => import("../../data/geography/relations/sk-galanta.json", { assert: { type: "json" } }),
   "sk-hlohovec": () => import("../../data/geography/relations/sk-hlohovec.json", { assert: { type: "json" } }),
   "sk-holic": () => import("../../data/geography/relations/sk-holic.json", { assert: { type: "json" } }),
+  "sk-hrad-beckov": () => import("../../data/geography/relations/sk-hrad-beckov.json", { assert: { type: "json" } }),
   "sk-hrad-dobra-voda": () => import("../../data/geography/relations/sk-hrad-dobra-voda.json", { assert: { type: "json" } }),
   "sk-ilava": () => import("../../data/geography/relations/sk-ilava.json", { assert: { type: "json" } }),
   "sk-kosice": () => import("../../data/geography/relations/sk-kosice.json", { assert: { type: "json" } }),
