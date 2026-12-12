@@ -1,5 +1,5 @@
 {
-  "registry_version": 441,
+  "registry_version": 442,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15859,6 +15859,54 @@
       ],
       "editorial_notes": "Samostatná památková destinace typu landmark bez mateřské městské stránky, proto parent_id null a discovery_scope global. Hrad na vápencovém bradle nad Vršatským Podhradím patřil k pohraniční obranné linii Uherského království. První písemná zmínka 1244; ve 13. století spojen s Matúšem Čákem Trenčianským, roku 1394 jej získal Stibor ze Stiboríc, v 15. století následovala přestavba. Osada Podhradhye doložena 1439. Hrad byl zničen na počátku 18. století během období Rákócziho povstání a nebyl obnoven. Slovakia.travel uvádí GPS N49°3'52'' E18°9'12'' a výšku 805 m; reprezentativní souřadnice 49.064444,18.153333. Oficiální stránka hradu upozorňuje, že vstup do horního hradu je zakázán kvůli nebezpečí padajících částí. Hero foto: Vršatecký hrad (Vršatecké Podhradie).jpg, autor Jaroslav Vyhnička, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/the-vrsatec-castle ; https://visit.trencin.sk/en/cliffs-of-vrsatec-and-the-castle-of-vrsatec/ ; https://www.vrsateckyhrad.sk/?page_id=145 ; https://hrady.sk/vrsatec ; https://commons.wikimedia.org/wiki/File%3AVr%C5%A1ateck%C3%BD_hrad_%28Vr%C5%A1ateck%C3%A9_Podhradie%29.jpg Production deployment verified via Cloudflare Pages API on 2026-12-12; deployment 9f2bbbb0-8105-4ebf-8c5f-4849426df7f9, main commit a5971ca99e74f5589087855e254ebc0ae40c16b3.",
       "created_from": "new_destination_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-lednica",
+      "name": "Hrad Lednica",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-lednica",
+      "source_file": "functions/[lang]/places/slovakia/hrad-lednica.js",
+      "coordinates": {
+        "lat": 49.110556,
+        "lon": 18.211389
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Lednica",
+        "de": "Burg Lednica",
+        "en": "Lednica Castle",
+        "es": "Castillo de Lednica",
+        "fr": "Château de Lednica",
+        "it": "Castello di Lednica",
+        "nl": "Kasteel Lednica"
+      },
+      "aliases": [
+        "Lednický hrad",
+        "Lednica Castle",
+        "Burg Lednica",
+        "Castillo de Lednica",
+        "Château de Lednica",
+        "Castello di Lednica",
+        "Kasteel Lednica",
+        "Lednický hrad nad obcou Lednica"
+      ],
+      "editorial_notes": "Samostatná památková destinace bez registrované městské mateřské stránky Lednica; parent_id null a discovery_scope global. Hrad na vápencovém bradle nad obcí Lednica střežil obchodní cestu z Pováží na Moravu. První písemná zmínka o hradu i obci 1259. Vstup do vnitřního hradu vede tunelem vytesaným do skály, historicky byly přístupové cesty chráněny padacími mosty. Majitelé zahrnovali Podmanické, Rákóczi a Maťašovské. Roku 1710 hrad vypálilo císařské vojsko po protihabsburském povstání; Maťašovští jej později opravili, v 19. století znovu chátral. Současnou záchranu provádějí dobrovolníci a místní sdružení. Sezónní přístup; ověřit aktuální hodiny u správce. Souřadnice: 49°06′38″N, 18°12′41″E (Wikimedia Commons category map). Hero photo: Lednický hrad nad obcou Lednica.jpg, author Vladimír Ruček, Wikimedia Commons, CC BY-SA 4.0. Sources: https://slovakia.travel/en/places-to-go/charming-slovakia/lednica-castle ; https://www.lednica.eu.sk/obec-2/o-obci-lednica/ ; https://www.lednica.eu.sk/obec-2/historia/ ; https://commons.wikimedia.org/wiki/Category:Lednica_Castle ; https://commons.wikimedia.org/wiki/File%3ALednick%C3%BD_hrad_nad_obcou_Lednica.jpg",
       "discovery_scope": "global"
     }
   ],
