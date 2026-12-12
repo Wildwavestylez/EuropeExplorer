@@ -423,4 +423,9 @@ První společně potvrzené destinace v pořadí výroby:
 405. Eibiswald
 406. Bad Schwanberg
 407. Groß Sankt Florian
+408. Knittelfeld
+409. Spielberg
+410. Zeltweg
+411. Seckau
+412. Red Bull Ring
 <!-- SEQUENCE_END -->
