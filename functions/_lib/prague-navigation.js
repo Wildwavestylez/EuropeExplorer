@@ -59,5 +59,5 @@ export async function pragueRelated(lang, currentId = 'cz-prague-castle') {
     const type = TYPE[lang][item.type] || TYPE[lang].other
     return '<a href="/' + lang + esc(item.route) + '" class="related-card"><strong>' + esc(item.name) + '</strong><span>' + esc(type) + '</span><small>' + esc(DISTANCE[lang]) + ' ' + item.distance_km + ' km</small></a>'
   }).join('')
-  return '<section id="destination-discovery" class="related" aria-labelledby="related-title"><div class="related-inner"><p class="region-label">' + esc(t.region) + '</p><h2 id="related-title">' + esc(t.heading) + '</h2><p class="related-intro">' + esc(t.intro) + '</p><div class="related-grid">' + cards + '</div><a class="region-link" href="/' + lang + REGION_PATH + '">' + esc(t.back) + ' ↗</a></div></section>'
+  return '<section id="destination-local-landmarks" class="related" aria-labelledby="related-title"><div class="related-inner"><p class="region-label">' + esc(t.region) + '</p><h2 id="related-title">' + esc(t.heading) + '</h2><p class="related-intro">' + esc(t.intro) + '</p><div class="related-grid">' + cards + '</div><a class="region-link" href="/' + lang + REGION_PATH + '">' + esc(t.back) + ' ↗</a></div></section>'
 }
