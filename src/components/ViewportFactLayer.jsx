@@ -21,6 +21,15 @@ import localCultureIcon from '../assets/map-icons/gold-symbols/local-culture.svg
 import scienceSiteIcon from '../assets/map-icons/gold-symbols/science-site.svg'
 import personalityIcon from '../assets/map-icons/gold-symbols/personality.svg'
 import sportsVenueIcon from '../assets/map-icons/gold-symbols/sports-venue.svg'
+import seoCityIcon from '../assets/map-icons/seo-destinations/city.svg'
+import seoLandmarkIcon from '../assets/map-icons/seo-destinations/landmark.svg'
+import seoHistoricAreaIcon from '../assets/map-icons/seo-destinations/historic-area.svg'
+import seoNeighbourhoodIcon from '../assets/map-icons/seo-destinations/neighbourhood.svg'
+import seoDestinationClusterIcon from '../assets/map-icons/seo-destinations/destination-cluster.svg'
+import seoRegionIcon from '../assets/map-icons/seo-destinations/region.svg'
+import seoNaturalPlaceIcon from '../assets/map-icons/seo-destinations/natural-place.svg'
+import seoMuseumIcon from '../assets/map-icons/seo-destinations/museum.svg'
+import seoOtherIcon from '../assets/map-icons/seo-destinations/other.svg'
 
 // Add a country here only when its published source is ready.
 // Broad envelopes decide which country sources may intersect the viewport;
@@ -37,6 +46,50 @@ const MAX_CACHE_ENTRIES = 24
 const VIEWPORT_BUFFER_RATIO = 0.2
 const VIEWPORT_DEBOUNCE_MS = 300
 const MIN_LIVE_POI_ZOOM = 12
+
+const SEO_DESTINATION_ICONS = {
+  city: seoCityIcon,
+  landmark: seoLandmarkIcon,
+  historic_area: seoHistoricAreaIcon,
+  neighbourhood: seoNeighbourhoodIcon,
+  destination_cluster: seoDestinationClusterIcon,
+  region: seoRegionIcon,
+  natural_place: seoNaturalPlaceIcon,
+  museum: seoMuseumIcon,
+  other: seoOtherIcon,
+}
+
+function boundsIntersectCell(bounds, cell) {
+  const latMatch = bounds.getSouth() <= cell.maxLat && bounds.getNorth() >= cell.minLat
+  if (!latMatch) return false
+  const west = bounds.getWest()
+  const east = bounds.getEast()
+  if (west <= east) return west <= cell.maxLon && east >= cell.minLon
+  return cell.minLon <= east || cell.maxLon >= west
+}
+
+function makeSeoDestinationMarker(destination, lang) {
+  const iconSrc = SEO_DESTINATION_ICONS[destination.type] || SEO_DESTINATION_ICONS.other
+  const name = destination.localized_names?.[lang] || destination.name
+  const marker = L.marker(
+    [destination.coordinates.lat, destination.coordinates.lon],
+    {
+      icon: L.divIcon({
+        className: 'seo-destination-pin',
+        html: '<img src="' + iconSrc + '" alt="" />',
+        iconSize: [38, 48],
+        iconAnchor: [19, 46],
+      }),
+      title: name,
+      riseOnHover: true,
+      keyboard: true,
+    }
+  )
+  marker.on('click', () => {
+    window.location.assign('/' + lang + destination.route)
+  })
+  return marker
+}
 
 function getAggregationCellSize(zoom) {
   if (zoom <= 7) return 0.35
@@ -211,6 +264,11 @@ export default function ViewportFactLayer({ onSelectFact, onSourceTiming, lang =
   const timerRef = useRef(null)
   const layerRef = useRef(null)
   const markerByKeyRef = useRef(new Map())
+  const seoCacheRef = useRef(new Map())
+  const seoManifestRef = useRef(null)
+  const seoManifestPromiseRef = useRef(null)
+  const seoMarkerByIdRef = useRef(new Map())
+  const seoRequestIdRef = useRef(0)
   const callbackRef = useRef(onSelectFact)
   const timingCallbackRef = useRef(onSourceTiming)
   callbackRef.current = onSelectFact
@@ -265,6 +323,79 @@ export default function ViewportFactLayer({ onSelectFact, onSourceTiming, lang =
     if (additions.length) layer.addLayers(additions)
   }, [map, lang])
 
+  const loadSeoViewport = useCallback(async () => {
+    const requestId = ++seoRequestIdRef.current
+    try {
+      if (!seoManifestRef.current) {
+        if (!seoManifestPromiseRef.current) {
+          seoManifestPromiseRef.current = fetch('/data/seo-map/manifest.json')
+            .then(response => {
+              if (!response.ok) throw new Error('SEO map manifest request failed: ' + response.status)
+              return response.json()
+            })
+            .then(manifest => {
+              if (!Array.isArray(manifest.cells)) throw new Error('SEO map manifest has no cell index.')
+              seoManifestRef.current = manifest
+              return manifest
+            })
+            .catch(error => {
+              seoManifestPromiseRef.current = null
+              throw error
+            })
+        }
+        await seoManifestPromiseRef.current
+      }
+      const manifest = seoManifestRef.current
+      const bounds = map.getBounds()
+      const cells = manifest.cells.filter(cell => boundsIntersectCell(bounds, cell.bounds))
+      const results = await Promise.all(cells.map(cell => {
+        if (!seoCacheRef.current.has(cell.id)) {
+          const pending = fetch(cell.file)
+            .then(response => {
+              if (!response.ok) throw new Error('SEO map cell request failed: ' + cell.id)
+              return response.json()
+            })
+            .then(payload => payload.destinations || [])
+            .catch(error => {
+              seoCacheRef.current.delete(cell.id)
+              throw error
+            })
+          seoCacheRef.current.set(cell.id, pending)
+        }
+        return seoCacheRef.current.get(cell.id)
+      }))
+      if (requestId !== seoRequestIdRef.current || !layerRef.current) return
+
+      const visibleDestinations = results.flat().filter(destination =>
+        destination.supported_languages?.includes(lang)
+        && typeof destination.localized_names?.[lang] === 'string'
+        && destination.localized_names[lang].trim()
+        && Number.isFinite(destination.coordinates?.lat)
+        && Number.isFinite(destination.coordinates?.lon)
+        && destination.route
+      )
+      const desired = new Map(visibleDestinations.map(destination => [destination.id, destination]))
+      for (const [id, marker] of seoMarkerByIdRef.current) {
+        if (!desired.has(id)) {
+          layerRef.current.removeLayer(marker)
+          seoMarkerByIdRef.current.delete(id)
+        }
+      }
+      const additions = []
+      for (const [id, destination] of desired) {
+        if (seoMarkerByIdRef.current.has(id)) continue
+        const marker = makeSeoDestinationMarker(destination, lang)
+        seoMarkerByIdRef.current.set(id, marker)
+        additions.push(marker)
+      }
+      if (additions.length) layerRef.current.addLayers(additions)
+    } catch (error) {
+      if (requestId === seoRequestIdRef.current) {
+        console.error('[Europe Explorer] SEO destination markers could not be loaded:', error)
+      }
+    }
+  }, [map, lang])
+
   const loadViewport = useCallback(async () => {
     const mapBounds = map.getBounds()
     // Leaflet can return fractional zoom values during touch gestures.
@@ -277,7 +408,9 @@ export default function ViewportFactLayer({ onSelectFact, onSourceTiming, lang =
       requestIdRef.current += 1
       if (abortRef.current) abortRef.current.abort()
       abortRef.current = null
-      layerRef.current?.clearLayers()
+      // Remove only this source's live POI markers. SEO destination markers
+      // share the cluster group but have independent ownership and remain visible.
+      for (const marker of markerByKeyRef.current.values()) layerRef.current?.removeLayer(marker)
       markerByKeyRef.current.clear()
       loadedBoundsRef.current = null
       loadedSourcesRef.current = ''
@@ -411,7 +544,7 @@ export default function ViewportFactLayer({ onSelectFact, onSourceTiming, lang =
       if (timerRef.current) window.clearTimeout(timerRef.current)
       requestIdRef.current += 1
       if (abortRef.current) abortRef.current.abort()
-      timerRef.current = window.setTimeout(() => loadViewport(), VIEWPORT_DEBOUNCE_MS)
+      timerRef.current = window.setTimeout(() => { loadViewport(); loadSeoViewport() }, VIEWPORT_DEBOUNCE_MS)
     }
     map.on('moveend', scheduleLoad)
     map.on('zoomend', scheduleLoad)
@@ -422,17 +555,22 @@ export default function ViewportFactLayer({ onSelectFact, onSourceTiming, lang =
       map.off('zoomend', scheduleLoad)
       if (timerRef.current) window.clearTimeout(timerRef.current)
       requestIdRef.current += 1
+      seoRequestIdRef.current += 1
       if (abortRef.current) abortRef.current.abort()
       map.removeLayer(layer)
       layer.clearLayers()
       markerByKeyRef.current.clear()
+      seoMarkerByIdRef.current.clear()
+      seoCacheRef.current.clear()
+      seoManifestRef.current = null
+      seoManifestPromiseRef.current = null
       layerRef.current = null
       cacheRef.current.clear()
       loadedBoundsRef.current = null
       loadedSourcesRef.current = ''
       loadedZoomRef.current = null
     }
-  }, [map, loadViewport])
+  }, [map, loadViewport, loadSeoViewport])
 
   return null
 }
