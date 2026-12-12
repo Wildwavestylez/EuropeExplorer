@@ -123,6 +123,7 @@ const loaders = {
   "cz-mnichovo-hradiste": () => import("../../data/geography/relations/cz-mnichovo-hradiste.json", { assert: { type: "json" } }),
   "cz-moravian-karst": () => import("../../data/geography/relations/cz-moravian-karst.json", { assert: { type: "json" } }),
   "cz-moravska-trebova": () => import("../../data/geography/relations/cz-moravska-trebova.json", { assert: { type: "json" } }),
+  "cz-moravske-budejovice": () => import("../../data/geography/relations/cz-moravske-budejovice.json", { assert: { type: "json" } }),
   "cz-most": () => import("../../data/geography/relations/cz-most.json", { assert: { type: "json" } }),
   "cz-nachod": () => import("../../data/geography/relations/cz-nachod.json", { assert: { type: "json" } }),
   "cz-nepomuk": () => import("../../data/geography/relations/cz-nepomuk.json", { assert: { type: "json" } }),
