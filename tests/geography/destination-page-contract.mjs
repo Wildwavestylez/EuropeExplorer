@@ -22,6 +22,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/lipnice.js', slug: '/places/czechia/lipnice', name: 'Hrad Lipnice nad Sázavou', lat: '49.6141361', lon: '15.4131428', mapLat: '49.6141361', mapLon: '15.4131428', entityType: 'TouristAttraction' },
   { file: 'czechia/jaromerice-nad-rokytnou.js', slug: '/places/czechia/jaromerice-nad-rokytnou', name: 'Jaroměřice nad Rokytnou', lat: '49.0941', lon: '15.8931', mapLat: '49.0941', mapLon: '15.8931', entityType: 'City' },
   { file: 'czechia/jaromerice-nad-rokytnou-zamek.js', slug: '/places/czechia/jaromerice-nad-rokytnou-zamek', name: 'Zámek Jaroměřice nad Rokytnou', lat: '49.09363', lon: '15.89221', mapLat: '49.09363', mapLon: '15.89221', entityType: 'TouristAttraction' },
+  { file: 'czechia/zeliv.js', slug: '/places/czechia/zeliv', name: 'Želiv', lat: '49.5298363151853', lon: '15.221808837492835', mapLat: '49.5298363151853', mapLon: '15.221808837492835', entityType: 'Place' },
+  { file: 'czechia/zeliv-klaster.js', slug: '/places/czechia/zeliv-klaster', name: 'Klášter Želiv', lat: '49.529780146', lon: '15.214895009', mapLat: '49.529780146', mapLon: '15.214895009', entityType: 'TouristAttraction' },
   { file: 'czechia/svetla-nad-sazavou.js', slug: '/places/czechia/svetla-nad-sazavou', name: 'Světlá nad Sázavou', lat: '49.6677', lon: '15.4042', mapLat: '49.6677', mapLon: '15.4042', entityType: 'City' },
   { file: 'czechia/holice.js', slug: '/places/czechia/holice', name: 'Holice', lat: '50.068306', lon: '15.986417', mapLat: '50.068306', mapLon: '15.986417', entityType: 'City' },
   { file: 'czechia/prelouc.js', slug: '/places/czechia/prelouc', name: 'Přelouč', lat: '50.0394989', lon: '15.5613497', mapLat: '50.0394989', mapLon: '15.5613497', entityType: 'City' },

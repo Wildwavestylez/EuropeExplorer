@@ -37,6 +37,7 @@ export function localClusterDiscoveryHtml(lang,id){
 }
 
 const LANDMARK_PHOTOS={
+"cz-zeliv-klaster":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Kl%C3%A1%C5%A1ter_%C5%BDeliv_%281%29.jpg?width=1280",alt:"Premonstratensian monastery of Želiv seen from the Abbot’s Garden"},
 "cz-jaromerice-nad-rokytnou":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Z%C3%A1mek_Jarom%C4%9B%C5%99ice_nad_Rokytnou.jpg?width=1280",alt:"Baroque château and gardens in Jaroměřice nad Rokytnou"},
  "cz-jaromerice-zamek":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Z%C3%A1mek_Jarom%C4%9B%C5%99ice_nad_Rokytnou.jpg?width=1280",alt:"Baroque château and gardens in Jaroměřice nad Rokytnou"},
   "cz-lipnice":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Lipnice_nad_S%C3%A1zavou%2C_hrad%2C_p%C5%99es_%C4%8Dp._110_%2801%29.jpg/1280px-Lipnice_nad_S%C3%A1zavou%2C_hrad%2C_p%C5%99es_%C4%8Dp._110_%2801%29.jpg",alt:"Lipnice Castle above the historic town"},
@@ -99,6 +100,15 @@ fr:{hubTitle:"Découvrir les monuments de Jaroměřice",hubIntro:"Un guide consa
 it:{hubTitle:"Scopri i monumenti di Jaroměřice",hubIntro:"Una guida dedicata al castello barocco e agli altri luoghi importanti della città.",memberTitle:"Altri monumenti di Jaroměřice nad Rokytnou",memberIntro:"Continua verso altri monumenti vicini oppure torna alla guida della città.",parent:"Torna alla guida della città",label:"Monumento"},
 nl:{hubTitle:"Ontdek de bezienswaardigheden van Jaroměřice",hubIntro:"Een speciale gids voor het barokke kasteel en andere bijzondere plekken in de stad.",memberTitle:"Andere bezienswaardigheden in Jaroměřice nad Rokytnou",memberIntro:"Ontdek andere bezienswaardigheden in de buurt of keer terug naar de stadsgids.",parent:"Terug naar de stadsgids",label:"Bezienswaardigheid"}
 };
+const ZELIV_LANDMARK_COPY={
+cs:{hubTitle:"Objevujte památky Želiva",hubIntro:"Samostatný průvodce po premonstrátském klášteře a jeho dějinách.",memberTitle:"Další památky v okolí Želiva",memberIntro:"Pokračujte k dalším památkám v místním okolí nebo se vraťte na průvodce obcí.",parent:"Zpět na průvodce obcí Želiv",label:"Památka"},
+de:{hubTitle:"Sehenswürdigkeiten in Želiv entdecken",hubIntro:"Ein eigener Führer zum Prämonstratenserkloster und seiner Geschichte.",memberTitle:"Weitere Sehenswürdigkeiten bei Želiv",memberIntro:"Entdecken Sie weitere Orte in der Umgebung oder kehren Sie zum Ortsführer zurück.",parent:"Zurück zum Ortsführer Želiv",label:"Sehenswürdigkeit"},
+en:{hubTitle:"Explore Želiv’s heritage",hubIntro:"A dedicated guide to the Premonstratensian monastery and its history.",memberTitle:"Other landmarks near Želiv",memberIntro:"Continue to other nearby heritage sites or return to the Želiv village guide.",parent:"Back to the Želiv village guide",label:"Landmark"},
+es:{hubTitle:"Descubre el patrimonio de Želiv",hubIntro:"Una guía dedicada al monasterio premonstratense y a su historia.",memberTitle:"Otros monumentos cerca de Želiv",memberIntro:"Continúa hacia otros lugares cercanos o vuelve a la guía del pueblo.",parent:"Volver a la guía de Želiv",label:"Monumento"},
+fr:{hubTitle:"Découvrir le patrimoine de Želiv",hubIntro:"Un guide consacré au monastère des Prémontrés et à son histoire.",memberTitle:"Autres monuments près de Želiv",memberIntro:"Poursuivez vers d’autres lieux proches ou revenez au guide du village.",parent:"Retour au guide du village de Želiv",label:"Monument"},
+it:{hubTitle:"Scopri il patrimonio di Želiv",hubIntro:"Una guida dedicata al monastero dei premostratensi e alla sua storia.",memberTitle:"Altri monumenti vicino a Želiv",memberIntro:"Continua verso altri luoghi vicini oppure torna alla guida del villaggio.",parent:"Torna alla guida del villaggio di Želiv",label:"Monumento"},
+nl:{hubTitle:"Ontdek het erfgoed van Želiv",hubIntro:"Een speciale gids voor het premonstratenzerklooster en zijn geschiedenis.",memberTitle:"Andere bezienswaardigheden bij Želiv",memberIntro:"Ontdek andere plekken in de omgeving of keer terug naar de dorpsgids.",parent:"Terug naar de dorpsgids van Želiv",label:"Bezienswaardigheid"}
+};
 export async function localLandmarkDiscoveryHtml(lang,id,options={}){
  const sourceRegistry=options.registry||registry;
  const loadRelations=options.loadRelations||getLocalLandmarkRelations;
@@ -106,7 +116,7 @@ export async function localLandmarkDiscoveryHtml(lang,id,options={}){
  const current=sourceRegistry.destinations.find(d=>d.id===id&&d.record_status==="active");if(!current)return "";
  const isHub=current.discovery_scope!=="local_cluster";
  const parentId=isHub?current.id:current.parent_id;
- const copy=(parentId==="cz-prague"?PRAGUE_LANDMARK_COPY:parentId==="cz-jaromerice-nad-rokytnou"?JAROMERICE_LANDMARK_COPY:LANDMARK_COPY)[lang];if(!copy)return "";
+ const copy=(parentId==="cz-prague"?PRAGUE_LANDMARK_COPY:parentId==="cz-jaromerice-nad-rokytnou"?JAROMERICE_LANDMARK_COPY:parentId==="cz-zeliv"?ZELIV_LANDMARK_COPY:LANDMARK_COPY)[lang];if(!copy)return "";
  let items=[],parent=null;
  if(isHub){
   items=sourceRegistry.destinations.filter(d=>eligibleLandmark(d)&&d.parent_id===current.id&&d.supported_languages.includes(lang)).sort((a,b)=>name(a,lang).localeCompare(name(b,lang)));

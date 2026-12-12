@@ -1,5 +1,5 @@
 {
-  "registry_version": 328,
+  "registry_version": 329,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12548,6 +12548,94 @@
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks",
       "created_from": "user_requested_landmark_landing_page"
+    },
+    {
+      "id": "cz-zeliv",
+      "name": "Želiv",
+      "country_code": "CZ",
+      "type": "other",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zeliv",
+      "source_file": "functions/[lang]/places/czechia/zeliv.js",
+      "coordinates": {
+        "lat": 49.5298363151853,
+        "lon": 15.221808837492835
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Želiv",
+        "de": "Želiv",
+        "en": "Želiv",
+        "es": "Želiv",
+        "fr": "Želiv",
+        "it": "Želiv",
+        "nl": "Želiv"
+      },
+      "aliases": [
+        "Želiv",
+        "Kloster Želiv",
+        "Želiv Monastery"
+      ],
+      "editorial_notes": "Obec v údolí na soutoku Želivky a Trnavy v okrese Pelhřimov, Kraj Vysočina. Výraznou dominantou je premonstrátský klášter založený roku 1139. Reprezentativní bod označuje obec; samostatná památková stránka kláštera je jeho lokálním potomkem."
+    },
+    {
+      "id": "cz-zeliv-klaster",
+      "name": "Klášter Želiv",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/zeliv-klaster",
+      "source_file": "functions/[lang]/places/czechia/zeliv-klaster.js",
+      "coordinates": {
+        "lat": 49.529780146,
+        "lon": 15.214895009
+      },
+      "parent_id": "cz-zeliv",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klášter Želiv",
+        "de": "Kloster Želiv",
+        "en": "Želiv Monastery",
+        "es": "Monasterio de Želiv",
+        "fr": "Monastère de Želiv",
+        "it": "Monastero di Želiv",
+        "nl": "Klooster Želiv"
+      },
+      "aliases": [
+        "Premonstrátský klášter Želiv",
+        "Kloster Želiv",
+        "Želiv Monastery"
+      ],
+      "editorial_notes": "Premonstrátský klášter v obci Želiv, založený roku 1139 knížetem Soběslavem I. pro benediktiny; roku 1149 je vystřídali premonstráti ze Steinfeldu. Klášterní kostel Narození Panny Marie obnovoval v letech 1714–1720 Jan Blažej Santini-Aichel. Areál je národní kulturní památkou. V roce 1991 se do kláštera vrátili premonstráti.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "created_from": "landmark_landing_page"
     }
   ],
   "version": 297
