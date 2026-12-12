@@ -42,6 +42,7 @@ const loaders = {
   "cz-chotebor": () => import("../../data/geography/relations/cz-chotebor.json", { assert: { type: "json" } }),
   "cz-chrudim": () => import("../../data/geography/relations/cz-chrudim.json", { assert: { type: "json" } }),
   "cz-dacice": () => import("../../data/geography/relations/cz-dacice.json", { assert: { type: "json" } }),
+  "cz-dalesicka-prehrada": () => import("../../data/geography/relations/cz-dalesicka-prehrada.json", { assert: { type: "json" } }),
   "cz-decin": () => import("../../data/geography/relations/cz-decin.json", { assert: { type: "json" } }),
   "cz-dobris": () => import("../../data/geography/relations/cz-dobris.json", { assert: { type: "json" } }),
   "cz-dobruska": () => import("../../data/geography/relations/cz-dobruska.json", { assert: { type: "json" } }),
