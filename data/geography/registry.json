@@ -1,5 +1,5 @@
 {
-  "registry_version": 366,
+  "registry_version": 367,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -13723,6 +13723,50 @@
       "editorial_notes": "Horské sedlo a turistické středisko v Moravskoslezských Beskydech, přibližně 1 018 m n. m., mezi Radhoštěm a Tanečnicí. Název připomíná poustevníky pobývající zde v 18. století. Pohorská jednota Radhošť (založená ve Frenštátě roku 1884) zde vybudovala útulny Pústevňa (1891) a Šumná (1894); Libušín a Maměnka podle návrhů Dušana Jurkoviče byly otevřeny roku 1899. Areál je národní kulturní památkou od roku 1995. Libušín poškodil požár v březnu 2014, obnoven byl tradičními řemeslnými postupy a znovu otevřen v roce 2019. Reprezentativní bod označuje areál Libušína a Maměnky; mapa zahrnuje horské sedlo a začátky hřebenových tras. Samostatná globální přírodní/turistická destinace bez mateřské stránky malé obce.",
       "created_from": "new_natural_place_landing_page",
       "deployment_note": "GitHub Actions CI #4312 and Cloudflare Pages deployment job succeeded on 2026-12-12; live URL not independently verified."
+    },
+    {
+      "id": "cz-radhost",
+      "name": "Radhošť",
+      "country_code": "CZ",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/radhost",
+      "source_file": "functions/[lang]/places/czechia/radhost.js",
+      "coordinates": {
+        "lat": 49.491906,
+        "lon": 18.222792
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Radhošť",
+        "de": "Radhošť",
+        "en": "Radhošť",
+        "es": "Radhošť",
+        "fr": "Radhošť",
+        "it": "Radhošť",
+        "nl": "Radhošť"
+      },
+      "aliases": [
+        "Radhost",
+        "Radhošť Mountain",
+        "Mount Radhošť",
+        "Radhošť Beskydy"
+      ],
+      "editorial_notes": "Vrchol Moravskoslezských Beskyd vysoký 1 129 m n. m., významná přírodní a poutní destinace Valašska. Na vrcholu stojí kaple sv. Cyrila a Metoděje: základní kámen byl posvěcen 5. 7. 1896 a kaple vysvěcena 11. 9. 1898. Na hřebeni směrem k Pustevnám stojí socha Radegasta od Albína Poláška; současná socha je kopií z roku 1998. Reprezentativní souřadnice označují vrcholovou oblast u kaple. Samostatná globální přírodní destinace bez mateřské stránky malé obce.",
+      "created_from": "new_natural_place_landing_page"
     }
   ],
   "version": 366
