@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-hrad-dobra-voda",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-smolenice",
+        "name": "Smolenice – zámek a jeskyně Driny",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-slnava",
+        "name": "Sĺňava",
+        "route": "/places/slovakia/slnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-cerveny-kamen",
+        "name": "Hrad Červený Kameň",
+        "route": "/places/slovakia/cerveny-kamen",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-smolenice",
+        "name": "Smolenice – Schloss und Höhle Driny",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-piestany",
+        "name": "Piestany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-slnava",
+        "name": "Stausee Sĺňava",
+        "route": "/places/slovakia/slnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Tyrnau",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Neustadt an der Waag",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-cerveny-kamen",
+        "name": "Burg Červený Kameň",
+        "route": "/places/slovakia/cerveny-kamen",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-smolenice",
+        "name": "Smolenice – Castle and Driny Cave",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-slnava",
+        "name": "Sĺňava Reservoir",
+        "route": "/places/slovakia/slnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-cerveny-kamen",
+        "name": "Červený Kameň Castle",
+        "route": "/places/slovakia/cerveny-kamen",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-smolenice",
+        "name": "Smolenice – castillo y cueva Driny",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-slnava",
+        "name": "Embalse de Sĺňava",
+        "route": "/places/slovakia/slnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-cerveny-kamen",
+        "name": "Castillo de Červený Kameň",
+        "route": "/places/slovakia/cerveny-kamen",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-smolenice",
+        "name": "Smolenice – château et grotte Driny",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-slnava",
+        "name": "Réservoir de Sĺňava",
+        "route": "/places/slovakia/slnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-cerveny-kamen",
+        "name": "Château de Červený Kameň",
+        "route": "/places/slovakia/cerveny-kamen",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-smolenice",
+        "name": "Smolenice – castello e grotta Driny",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-slnava",
+        "name": "Bacino di Sĺňava",
+        "route": "/places/slovakia/slnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-cerveny-kamen",
+        "name": "Castello di Červený Kameň",
+        "route": "/places/slovakia/cerveny-kamen",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-smolenice",
+        "name": "Smolenice – kasteel en grot Driny",
+        "route": "/places/slovakia/smolenice",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-senica",
+        "name": "Senica",
+        "route": "/places/slovakia/senica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-myjava",
+        "name": "Myjava",
+        "route": "/places/slovakia/myjava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-piestany",
+        "name": "Piešťany",
+        "route": "/places/slovakia/piestany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-slnava",
+        "name": "Stuwmeer Sĺňava",
+        "route": "/places/slovakia/slnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-trnava",
+        "name": "Trnava",
+        "route": "/places/slovakia/trnava",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-nove-mesto-nad-vahom",
+        "name": "Nové Mesto nad Váhom",
+        "route": "/places/slovakia/nove-mesto-nad-vahom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-cerveny-kamen",
+        "name": "Kasteel Červený Kameň",
+        "route": "/places/slovakia/cerveny-kamen",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 28
+      }
+    ]
+  }
+}
