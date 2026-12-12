@@ -3,7 +3,13 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE='https://europe-explorer.org'
 const SLUG='/places/czechia/kurim'
 const CENTER={lat:'49.29868',lon:'16.53124',zoom:'16'}
-const PHOTO={src:'https://upload.wikimedia.org/wikipedia/commons/5/54/Kurim-kostel.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Kurim-kostel.jpg',author:'Hugo',license:'Public domain (PD-self)',licenseUrl:'https://commons.wikimedia.org/wiki/Template:PD-self'}
+const PHOTO = {
+  src: 'https://upload.wikimedia.org/wikipedia/commons/5/54/Kurim-kostel.jpg',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Kurim-kostel.jpg',
+  author: 'Hugo',
+  license: 'Public domain',
+  licenseUrl: 'https://commons.wikimedia.org/wiki/Template:PD-self'
+}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const COUNTRY={cs:'Česká republika',de:'Tschechien',en:'Czechia',es:'Chequia',fr:'Tchéquie',it:'Cechia',nl:'Tsjechië'}
 const REGION={cs:'Jižní Morava',de:'Südmähren',en:'South Moravia',es:'Moravia del Sur',fr:'Moravie du Sud',it:'Moravia meridionale',nl:'Zuid-Moravië'}
