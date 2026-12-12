@@ -94,6 +94,7 @@ test("Central Moravia hub links all implemented city guides from both administra
   const expected = expectedIds.map(id => destinations.destinations.find(entry => entry.id === id));
   assert.equal(expected.length, 23);
   assert.ok(expectedIds.includes("cz-mohelnice"), "Mohelnice is included in Central Moravia");
+  assert.ok(expectedIds.includes("cz-bystrice-pod-hostynem"), "Bystřice pod Hostýnem is included in Central Moravia");
   for (const item of expected) {
     assert.ok(item, "missing regional destination record");
     assert.equal(item.record_status, "active", item.id);
