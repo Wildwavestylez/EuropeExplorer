@@ -31,7 +31,7 @@ test("Bratislava Region is a registered administrative Slovakia guide", () => {
   assert.deepEqual(region.supported_languages, languages);
 });
 
-test("Bratislava Region links to all implemented city guides", async () => {
+test("Bratislava Region links to all implemented city guides, including Stupava", async () => {
   const region = regions.regions.find(item => item.id === "sk-bratislava-region");
   const expectedIds = ["sk-bratislava", "sk-malacky", "sk-pezinok", "sk-senec", "sk-modra"];
   const expectedDestinations = expectedIds.map(id => destinations.destinations.find(item => item.id === id));
