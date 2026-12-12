@@ -16,6 +16,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'czechia/holice.js', slug: '/places/czechia/holice', name: 'Holice', lat: '50.068306', lon: '15.986417', mapLat: '50.068306', mapLon: '15.986417', entityType: 'City' },
   { file: 'czechia/prelouc.js', slug: '/places/czechia/prelouc', name: 'Přelouč', lat: '50.0394989', lon: '15.5613497', mapLat: '50.0394989', mapLon: '15.5613497', entityType: 'City' },
   { file: 'czechia/dolni-morava.js', slug: '/places/czechia/dolni-morava', name: 'Dolní Morava', lat: '50.122063949', lon: '16.800498962', mapLat: '50.150536', mapLon: '16.832428', entityType: 'Place' },
+  { file: 'czechia/kuks.js', slug: '/places/czechia/kuks', name: 'Kuks', lat: '50.3978323', lon: '15.8898261', mapLat: '50.3978323', mapLon: '15.8898261', entityType: 'Place' },
   { file: 'czechia/kladruby-nad-labem.js', slug: '/places/czechia/kladruby-nad-labem', name: 'Kladruby nad Labem', lat: '50.057773', lon: '15.486188', mapLat: '50.057773', mapLon: '15.486188', entityType: 'Place' },
   { file: 'czechia/lanskroun.js', slug: '/places/czechia/lanskroun', name: 'Lanškroun', lat: '49.9120097', lon: '16.6115542', mapLat: '49.9120097', mapLon: '16.6115542', entityType: 'City' },
   { file: 'czechia/bezdez.js', slug: '/places/czechia/bezdez', name: 'Hrad Bezděz', lat: '50.5390411', lon: '14.7198908', entityType: 'TouristAttraction' },
