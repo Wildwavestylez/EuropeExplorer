@@ -329,4 +329,13 @@ První společně potvrzené destinace v pořadí výroby:
 312. Wachau – kulturní krajina UNESCO
 313. Stift Göttweig
 314. Schloss Grafenegg
+315. Hainfeld
+316. Traisen
+317. Annaberg
+318. Mitterbach am Erlaufsee
+319. Zisterzienserstift Lilienfeld
+320. Ötschergräben
+321. Falkenschlucht
+322. Erlaufsee
+323. Muckenkogel a Hinteralm
 <!-- SEQUENCE_END -->
