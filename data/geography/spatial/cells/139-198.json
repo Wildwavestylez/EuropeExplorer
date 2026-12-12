@@ -374,6 +374,31 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-orlova",
+      "name": "Orlová",
+      "route": "/places/czechia/orlova",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.8453,
+        "lon": 18.4295
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "de": "Orlau"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-ostrava",
       "name": "Ostrava",
       "route": "/places/czechia/ostrava",

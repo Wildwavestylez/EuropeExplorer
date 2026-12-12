@@ -157,6 +157,7 @@ const loaders = {
   "cz-odry": () => import("../../data/geography/relations/cz-odry.json", { assert: { type: "json" } }),
   "cz-olomouc": () => import("../../data/geography/relations/cz-olomouc.json", { assert: { type: "json" } }),
   "cz-opava": () => import("../../data/geography/relations/cz-opava.json", { assert: { type: "json" } }),
+  "cz-orlova": () => import("../../data/geography/relations/cz-orlova.json", { assert: { type: "json" } }),
   "cz-ostrava": () => import("../../data/geography/relations/cz-ostrava.json", { assert: { type: "json" } }),
   "cz-ostrov": () => import("../../data/geography/relations/cz-ostrov.json", { assert: { type: "json" } }),
   "cz-otrokovice": () => import("../../data/geography/relations/cz-otrokovice.json", { assert: { type: "json" } }),
