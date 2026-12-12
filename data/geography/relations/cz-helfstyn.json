@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-helfstyn",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-bystrice-pod-hostynem",
+        "name": "Bystřice pod Hostýnem",
+        "route": "/places/czechia/bystrice-pod-hostynem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-odry",
+        "name": "Odry",
+        "route": "/places/czechia/odry",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Mährisch Weißkirchen",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-bystrice-pod-hostynem",
+        "name": "Bystřice pod Hostýnem",
+        "route": "/places/czechia/bystrice-pod-hostynem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Prerau",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-holesov",
+        "name": "Holleschau",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-odry",
+        "name": "Odrau",
+        "route": "/places/czechia/odry",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Wallachisch Meseritsch",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olmütz",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-bystrice-pod-hostynem",
+        "name": "Bystřice pod Hostýnem",
+        "route": "/places/czechia/bystrice-pod-hostynem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-odry",
+        "name": "Odry",
+        "route": "/places/czechia/odry",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-bystrice-pod-hostynem",
+        "name": "Bystřice pod Hostýnem",
+        "route": "/places/czechia/bystrice-pod-hostynem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-odry",
+        "name": "Odry",
+        "route": "/places/czechia/odry",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-bystrice-pod-hostynem",
+        "name": "Bystřice pod Hostýnem",
+        "route": "/places/czechia/bystrice-pod-hostynem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-odry",
+        "name": "Odry",
+        "route": "/places/czechia/odry",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-bystrice-pod-hostynem",
+        "name": "Bystřice pod Hostýnem",
+        "route": "/places/czechia/bystrice-pod-hostynem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-odry",
+        "name": "Odry",
+        "route": "/places/czechia/odry",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-lipnik-nad-becvou",
+        "name": "Lipník nad Bečvou",
+        "route": "/places/czechia/lipnik-nad-becvou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 3
+      },
+      {
+        "id": "cz-hranice",
+        "name": "Hranice",
+        "route": "/places/czechia/hranice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "cz-bystrice-pod-hostynem",
+        "name": "Bystřice pod Hostýnem",
+        "route": "/places/czechia/bystrice-pod-hostynem",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-prerov",
+        "name": "Přerov",
+        "route": "/places/czechia/prerov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "cz-holesov",
+        "name": "Holešov",
+        "route": "/places/czechia/holesov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-odry",
+        "name": "Odry",
+        "route": "/places/czechia/odry",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "cz-valasske-mezirici",
+        "name": "Valašské Meziříčí",
+        "route": "/places/czechia/valasske-mezirici",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "cz-olomouc",
+        "name": "Olomouc",
+        "route": "/places/czechia/olomouc",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      }
+    ]
+  }
+}

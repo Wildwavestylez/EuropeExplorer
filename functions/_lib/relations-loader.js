@@ -61,6 +61,7 @@ const loaders = {
   "cz-harrachov": () => import("../../data/geography/relations/cz-harrachov.json", { assert: { type: "json" } }),
   "cz-havirov": () => import("../../data/geography/relations/cz-havirov.json", { assert: { type: "json" } }),
   "cz-havlickuv-brod": () => import("../../data/geography/relations/cz-havlickuv-brod.json", { assert: { type: "json" } }),
+  "cz-helfstyn": () => import("../../data/geography/relations/cz-helfstyn.json", { assert: { type: "json" } }),
   "cz-hlinsko": () => import("../../data/geography/relations/cz-hlinsko.json", { assert: { type: "json" } }),
   "cz-hluboka-nad-vltavou": () => import("../../data/geography/relations/cz-hluboka-nad-vltavou.json", { assert: { type: "json" } }),
   "cz-hlucin": () => import("../../data/geography/relations/cz-hlucin.json", { assert: { type: "json" } }),
