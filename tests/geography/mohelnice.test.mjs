@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { onRequestGet } from '../../functions/[lang]/places/czechia/mohelnice.js'
+import { onRequestGet as centralMoraviaRequest } from '../../functions/[lang]/places/czechia/central-moravia.js'
 import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
 
@@ -82,5 +83,17 @@ test('Mohelnice photo metadata is present in the generated destination photo ind
 test('Mohelnice is included in all seven sitemap locales',()=>{
  for(const locale of SUPPORTED_DESTINATION_LOCALES){
   assert.ok(sitemap.includes('https://europe-explorer.org/'+locale+slug),locale+': sitemap entry')
+ }
+})
+
+test('Mohelnice appears in the Central Moravia hub in all seven locales',async()=>{
+ const region=regions.regions.find(entry=>entry.id==='cz-central-moravia')
+ assert.equal(region.destination_ids.length,21)
+ for(const locale of SUPPORTED_DESTINATION_LOCALES){
+  const response=await centralMoraviaRequest({params:{lang:locale}})
+  assert.equal(response.status,200,locale)
+  const html=await response.text()
+  assert.ok(html.includes('href="/'+locale+slug+'"'),locale+': Mohelnice regional link')
+  assert.ok(html.includes('Mohelnice'),locale+': Mohelnice regional label')
  }
 })
