@@ -491,4 +491,11 @@ První společně potvrzené destinace v pořadí výroby:
 473. Bad Eisenkappel (Eisenkappel-Vellach)
 474. Feistritz ob Bleiburg
 475. Griffen – městečko, hrad a krápníková jeskyně
+476. Bad St. Leonhard im Lavanttal
+477. St. Andrä im Lavanttal
+478. St. Paul im Lavanttal – včetně kláštera Stift St. Paul
+479. Lavamünd
+480. Koralpe
+481. Klippitztörl
+482. Saualpe
 <!-- SEQUENCE_END -->
