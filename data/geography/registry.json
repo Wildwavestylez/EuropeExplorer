@@ -1,5 +1,5 @@
 {
-  "registry_version": 425,
+  "registry_version": 426,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -15332,7 +15332,54 @@
       "editorial_notes": "Samostatná landmark destinace s parent_id null a globálním discovery scope; nejde o mateřskou stránku města Gabčíkovo. Vodní dílo bylo budováno na základě mezinárodní smlouvy ČSSR a Maďarska z roku 1977; práce na slovenské části začaly roku 1978. Po zastavení maďarské části v roce 1989 pokračovalo Československo náhradním řešením Variant C. Dílo bylo uvedeno do provozu 24. října 1992. Hlavní elektrárna má osm turbín a výkon 720 MW; dvě plavební komory zajišťují překonání výškového rozdílu na dunajské vodní cestě. Stavba slouží výrobě elektřiny, plavbě a protipovodňové ochraně, zároveň však zásadně změnila říční krajinu a vyvolala ekologické i právní spory. Reprezentativní souřadnice 47.88115,17.53964 podle turistického portálu KrásneSlovensko; mapový výřez je vystředěn na stupeň Gabčíkovo. Hlavní fotografie zachycuje vodní dílo z ptačí perspektivy; autor Maksym Kozlenko, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.vvb.sk/en/vodne-diela/svd-gabcikovo-nagymaros/ ; https://www.vvb.sk/en/vodne-diela/gabcikovo-hydroelectric-power-plant/ ; https://slovakia.travel/en/technical-treasures-hidden-in-slovakias-regions ; https://www.gabcikovo.sk/mesto/vodne-dielo/ ; https://commons.wikimedia.org/wiki/File:Gab%C4%8D%C3%ADkovo_-_Vodn%C3%A9_dielo.jpg. Mapový výřez je vystředěn na stupeň Gabčíkovo a používá zoom 14.",
       "created_from": "landmark_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-slnava",
+      "name": "Sĺňava",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/slnava",
+      "source_file": "functions/[lang]/places/slovakia/slnava.js",
+      "coordinates": {
+        "lat": 48.55322713,
+        "lon": 17.82585001
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sĺňava",
+        "de": "Stausee Sĺňava",
+        "en": "Sĺňava Reservoir",
+        "es": "Embalse de Sĺňava",
+        "fr": "Réservoir de Sĺňava",
+        "it": "Bacino di Sĺňava",
+        "nl": "Stuwmeer Sĺňava"
+      },
+      "aliases": [
+        "Vodná nádrž Sĺňava",
+        "Nádrž Sĺňava",
+        "Sĺňava Reservoir",
+        "Lake Sĺňava",
+        "Stausee Sĺňava",
+        "Drahovce–Sĺňava"
+      ],
+      "editorial_notes": "Samostatná přírodní vodní destinace u Piešťan, nikoli město ani podstránka Piešťan; parent_id null a globální discovery scope. Nádrž vznikla na Váhu na konci 50. let 20. století jako součást vodního díla Drahovce–Madunice a sloužila mimo jiné jako zásobní nádrž pro vodní elektrárnu Madunice. Vodní plocha má podle Piešťanského informačního centra přibližně 430 ha. Umělý štěrkový ostrov Čajka vznikl roku 1976, má 2,8 ha a je významným hnízdištěm vodních ptáků; město Piešťany uvádí přibližně 20 hnízdících druhů. Sĺňava byla roku 1980 vyhlášena chráněným územím a je součástí soustavy Natura 2000 / chráněného ptačího území. Ostrov a citlivá hnízdiště jsou uzavřena veřejnosti. Reprezentativní souřadnice 48.55322713,17.82585001 jsou středem chráněného území podle státní databáze biomonitoring.sk; mapový výřez zoom 13 zahrnuje vodní plochu a ptačí ostrov. Hero fotografie: Sĺňava fotografovaná z jihu; autor Szombat78, Wikimedia Commons, CC0 1.0. Zdroje: https://slovakia.travel/en/slnava ; https://www.pic-piestany.sk/en/free-time/nature/lake-slnava/ ; https://www.piestany.sk/info/spravy/slnava-ma-61-rokov-4281sk.html ; https://www.biomonitoring.sk/InternalGeoportal/ProtectedSites/DetailSites/26 ; https://commons.wikimedia.org/wiki/File:Slnava_Piestany.jpg",
+      "created_from": "new_natural_destination_landing_page",
+      "discovery_scope": "global"
     }
   ],
-  "version": 398
+  "version": 399
 }
