@@ -14,6 +14,7 @@ test('Partizánske renders seven localized SSR pages with the verified Baťa-era
     assert.deepEqual(inspectDestinationHtml(html, { ...page, locale }), [], locale + ' destination contract')
     assert.ok(html.includes('Partiz%C3%A1nske%20-%20kostol') || html.includes('Partizánske%20-%20kostol'), locale + ' landmark photograph')
     assert.ok(html.includes('Mutichou') && html.includes('CC BY-SA 3.0'), locale + ' photo attribution')
+    assert.ok(html.includes('width="1536" height="2048"'), locale + ' uncropped portrait image dimensions')
     assert.ok(html.includes('country=SK') && html.includes('lat=48.622758') && html.includes('lon=18.379440') && html.includes('zoom=16'), locale + ' map deep link')
     const story = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)?.[1] || ''
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length: ' + story.length)
