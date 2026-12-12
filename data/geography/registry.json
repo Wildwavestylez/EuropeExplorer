@@ -1,5 +1,5 @@
 {
-  "registry_version": 340,
+  "registry_version": 341,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12992,7 +12992,51 @@
       "editorial_notes": "Historické město v okrese Brno-venkov, necelých 10 km jihovýchodně od Brna. První písemná zmínka pochází z roku 1235 a dokládá zdejšího kněze. Město vyrostlo při starých obchodních cestách; jeho dějiny dlouhodobě ovlivňovala olomoucká scholasterie. Renesanční budova scholasterie na Masarykově náměstí dnes hostí Muzeum Brněnska, které dokumentuje pravěk, historii a tradice východního Brněnska. Dominantou náměstí je kostel Nanebevzetí Panny Marie. Roku 1805 se scholasterie stala velitelstvím francouzského maršála Soulta během tažení k bitvě u Slavkova; ranění byli převáženi do Šlapanic. Místní zámek sloužil jako vojenský lazaret. Mapový bod a střed: kostel Nanebevzetí Panny Marie, 49.169338, 16.726651, zoom 16. Zdroje: https://www.slapanice.cz/o-meste ; https://www.slapanice.cz/historie ; https://www.slapanice.cz/13-az-18-stoleti ; https://slapanice.muzeumbrnenska.cz/cz/o-muzeu ; https://www.austerlitz.org/en/communes-of-the-battlefield/ . Hlavní foto: Martin Strachoň, Wikimedia Commons, CC BY-SA 4.0. Archeologické nálezy dokládají osídlení už od starší doby kamenné a slovanské osídlení v 9.–10. století.",
       "discovery_scope": "global",
       "created_from": "user_requested_city_landing_page"
+    },
+    {
+      "id": "cz-veseli-nad-moravou",
+      "name": "Veselí nad Moravou",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/veseli-nad-moravou",
+      "source_file": "functions/[lang]/places/czechia/veseli-nad-moravou.js",
+      "coordinates": {
+        "lat": 48.953643,
+        "lon": 17.378732
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Veselí nad Moravou",
+        "de": "Wessely an der March",
+        "en": "Veselí nad Moravou",
+        "es": "Veselí nad Moravou",
+        "fr": "Veselí nad Moravou",
+        "it": "Veselí nad Moravou",
+        "nl": "Veselí nad Moravou"
+      },
+      "aliases": [
+        "Veseli nad Moravou",
+        "Wessely",
+        "Wessely an der March"
+      ],
+      "editorial_notes": "Město v okrese Hodonín na řece Moravě, historicky vyrostlé na říčním ostrově před někdejším hradem. První písemná zmínka o hradu pochází z roku 1261, o městě z roku 1397. Hrad nechal vybudovat Sudomír z rodu Tvrdišovců při obchodní cestě podél Moravy. Středověké jádro připomíná kostel sv. Bartoloměje, barokní dominantu tvoří kostel sv. Andělů strážných, vysvěcený roku 1739 jako součást servitského kláštera. V 19. století přinesla železnice nové spojení; název Veselí nad Moravou se poprvé objevil roku 1883 v názvu železniční stanice. Baťův plavební kanál byl uveden do provozu roku 1936. Město je významným přístavem a východiskem vodní turistiky na Baťově kanálu. Mapový střed: Bartolomějské náměstí a kostel sv. Bartoloměje, 48.953643, 17.378732, zoom 16. Zdroje: https://www.tic-veseli.cz/cz/o-meste-a-regionu/veseli-nad-moravou ; https://www.tic-veseli.cz/cz/kam-na-veselsku/pamatky/48-cz/kam-na-veselsku/sportovni-vy ziti/92-fotbalove-hriste-v-zarazicich ; https://www.veseli-nad-moravou.cz/assets/File.ashx?id_dokumenty=616298&id_org=18072 ; https://commons.wikimedia.org/wiki/File:Kostel_sv._Bartolom%C4%9Bje_Vesel%C3%AD_nad_Moravou.jpg. Hero foto: Veselinadmoravou, Wikimedia Commons, CC BY-SA 4.0.",
+      "discovery_scope": "global",
+      "created_from": "user_requested_city_landing_page"
     }
   ],
-  "version": 301
+  "version": 341
 }
