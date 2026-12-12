@@ -5,15 +5,16 @@ import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestin
 
 const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/czechia/lanskroun')
 
-test('Lanškroun renders seven localized SSR pages with its own map focus, story and licensed castle photo', async () => {
+test('Lanškroun renders seven localized SSR pages with its own map focus, story and licensed town hall photo', async () => {
   assert.ok(page, 'Lanškroun is included in the shared destination contract')
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, locale)
     const html = await response.text()
     assert.deepEqual(inspectDestinationHtml(html, { ...page, locale }), [], locale + ' destination contract')
-    assert.ok(html.includes('Lan%C5%A1kroun_%284%29.jpg'), locale + ' castle photo')
-    assert.ok(html.includes('Vlach Pavel') && html.includes('CC BY-SA 4.0'), locale + ' photo attribution')
+    assert.ok(html.includes('Lanskroun-radnice1.jpg'), locale + ' town hall photo')
+    assert.ok(html.includes('Straková Jiřina') && html.includes('CC0 1.0'), locale + ' photo attribution')
+    assert.ok(html.includes('https://creativecommons.org/publicdomain/zero/1.0/'), locale + ' photo license URL')
     assert.ok(html.includes('country=CZ') && html.includes('lat=49.9120097') && html.includes('lon=16.6115542') && html.includes('zoom=16'), locale + ' map deep link')
     assert.ok(html.includes('id="destination-discovery"'), locale + ' generated nearest-eight section')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale + ' nearest-eight count')
