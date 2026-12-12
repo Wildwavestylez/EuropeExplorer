@@ -1,5 +1,5 @@
 {
-  "registry_version": 346,
+  "registry_version": 347,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -13205,6 +13205,49 @@
       "aliases": [],
       "editorial_notes": "",
       "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "cz-bystrice-pod-hostynem",
+      "name": "Bystřice pod Hostýnem",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/bystrice-pod-hostynem",
+      "source_file": "functions/[lang]/places/czechia/bystrice-pod-hostynem.js",
+      "coordinates": {
+        "lat": 49.3979,
+        "lon": 17.6743
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bystřice pod Hostýnem",
+        "de": "Bystřice pod Hostýnem",
+        "en": "Bystřice pod Hostýnem",
+        "es": "Bystřice pod Hostýnem",
+        "fr": "Bystřice pod Hostýnem",
+        "it": "Bystřice pod Hostýnem",
+        "nl": "Bystřice pod Hostýnem"
+      },
+      "aliases": [
+        "Bistritz am Hostein",
+        "Bystrice pod Hostynem"
+      ],
+      "editorial_notes": "Historické město pod Hostýnskými vrchy; první písemná zmínka 1368, tvrz doložená 1440, zámek s gotickými, renesančními, barokními a klasicistními vrstvami. Významné rody Rottalů a Loudonů, platanová alej vysazená Olivierem z Loudonu a průmyslový odkaz Michaela Thoneta, který zde roku 1861 založil továrnu na ohýbaný nábytek. Železnice do města dorazila roku 1882. Reprezentativní bod míří na historické centrum; mapa zahrnuje zámek a Masarykovo náměstí. Sedm jazykových verzí SSR je implementováno; deployment zůstává neověřený do kontroly veřejné URL.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "global"
     }
   ],
   "version": 341
