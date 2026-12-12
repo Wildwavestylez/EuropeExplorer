@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-pohorelice",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-moravsky-krumlov",
+        "name": "Moravský Krumlov",
+        "route": "/places/czechia/moravsky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Bitva u Slavkova",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-zidlochovice",
+        "name": "Seelowitz",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Auspitz",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-moravsky-krumlov",
+        "name": "Mährisch Kromau",
+        "route": "/places/czechia/moravsky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Nikolsburg",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Schlacht bei Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-moravsky-krumlov",
+        "name": "Moravský Krumlov",
+        "route": "/places/czechia/moravsky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Battle of Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-moravsky-krumlov",
+        "name": "Moravský Krumlov",
+        "route": "/places/czechia/moravsky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Batalla de Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-moravsky-krumlov",
+        "name": "Moravský Krumlov",
+        "route": "/places/czechia/moravsky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Bataille d’Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-moravsky-krumlov",
+        "name": "Moravský Krumlov",
+        "route": "/places/czechia/moravsky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Battaglia di Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-zidlochovice",
+        "name": "Židlochovice",
+        "route": "/places/czechia/zidlochovice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "cz-hustopece",
+        "name": "Hustopeče",
+        "route": "/places/czechia/hustopece",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "cz-ivancice",
+        "name": "Ivančice",
+        "route": "/places/czechia/ivancice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-moravsky-krumlov",
+        "name": "Moravský Krumlov",
+        "route": "/places/czechia/moravsky-krumlov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-mikulov",
+        "name": "Mikulov",
+        "route": "/places/czechia/mikulov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "cz-bitva-u-slavkova",
+        "name": "Slag bij Austerlitz",
+        "route": "/places/czechia/bitva-u-slavkova",
+        "country_code": "CZ",
+        "type": "historic_area",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-spilberk",
+        "name": "Špilberk",
+        "route": "/places/czechia/brno/spilberk",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-brno",
+        "name": "Brno",
+        "route": "/places/czechia/brno",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 25
+      }
+    ]
+  }
+}

@@ -287,6 +287,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-pohorelice",
+      "name": "Pohořelice",
+      "route": "/places/czechia/pohorelice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.9809,
+        "lon": 16.5236
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pohořelice",
+        "de": "Pohrlitz",
+        "en": "Pohořelice",
+        "es": "Pohořelice",
+        "fr": "Pohořelice",
+        "it": "Pohořelice",
+        "nl": "Pohořelice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-znojmo",
       "name": "Znojmo",
       "route": "/places/czechia/znojmo",
