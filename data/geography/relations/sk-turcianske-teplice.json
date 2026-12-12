@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-turcianske-teplice",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-hrad-uhrovec",
+        "name": "Hrad Uhrovec",
+        "route": "/places/slovakia/hrad-uhrovec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-maninska-tiesnava",
+        "name": "Manínska tiesňava",
+        "route": "/places/slovakia/maninska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Neusohl",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-hrad-uhrovec",
+        "name": "Burg Uhrovec",
+        "route": "/places/slovakia/hrad-uhrovec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-maninska-tiesnava",
+        "name": "Manínska tiesňava",
+        "route": "/places/slovakia/maninska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Waagbistritz",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-hrad-uhrovec",
+        "name": "Uhrovec Castle",
+        "route": "/places/slovakia/hrad-uhrovec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-maninska-tiesnava",
+        "name": "Manínska Gorge",
+        "route": "/places/slovakia/maninska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-hrad-uhrovec",
+        "name": "Castillo de Uhrovec",
+        "route": "/places/slovakia/hrad-uhrovec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-maninska-tiesnava",
+        "name": "Garganta de Manín",
+        "route": "/places/slovakia/maninska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-hrad-uhrovec",
+        "name": "Château d’Uhrovec",
+        "route": "/places/slovakia/hrad-uhrovec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-maninska-tiesnava",
+        "name": "Gorges de Manín",
+        "route": "/places/slovakia/maninska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-hrad-uhrovec",
+        "name": "Castello di Uhrovec",
+        "route": "/places/slovakia/hrad-uhrovec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-maninska-tiesnava",
+        "name": "Gola di Manín",
+        "route": "/places/slovakia/maninska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-hrad-uhrovec",
+        "name": "Kasteel Uhrovec",
+        "route": "/places/slovakia/hrad-uhrovec",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 36
+      },
+      {
+        "id": "sk-maninska-tiesnava",
+        "name": "Manín-kloof",
+        "route": "/places/slovakia/maninska-tiesnava",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 40
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      },
+      {
+        "id": "sk-povazska-bystrica",
+        "name": "Považská Bystrica",
+        "route": "/places/slovakia/povazska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 41
+      }
+    ]
+  }
+}
