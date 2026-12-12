@@ -2,9 +2,9 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { onRequestGet } from '../../functions/[lang]/places/czechia/vrchlabi.js'
-import relationsData from './relation-shard-fixture.mjs'
 
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
+const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/cz-vrchlabi.json', import.meta.url), 'utf8'))
 const locales = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const id = 'cz-vrchlabi'
 
@@ -42,7 +42,7 @@ test('Vrchlabí renders localized SEO, map CTA, licensed castle image and editor
 
 test('Vrchlabí uses exactly eight generated nearest destinations in all locales', async () => {
   for (const lang of locales) {
-    const links = relationsData.relations?.[id]?.[lang] ?? []
+    const links = relationShard.locales?.[lang] ?? []
     assert.equal(links.length, 8, lang)
     const response = await onRequestGet({ params: { lang } })
     const html = await response.text()
