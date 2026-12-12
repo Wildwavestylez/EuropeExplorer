@@ -216,6 +216,7 @@ const LANGS = {
 const PLACES = [
   ['Bruntál', '/places/czechia/bruntal'],
   ['Bohumín', '/places/czechia/bohumin'],
+  ['Bílovec', '/places/czechia/bilovec'],
   ['Český Těšín', '/places/czechia/cesky-tesin'],
   ['Frýdek-Místek', '/places/czechia/frydek-mistek'],
   ['Havířov', '/places/czechia/havirov'],
