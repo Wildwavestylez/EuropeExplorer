@@ -11,6 +11,14 @@
         "distance_km": 14
       },
       {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "cz-humpolec",
         "name": "Humpolec",
         "route": "/places/czechia/humpolec",
@@ -57,14 +65,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 32
-      },
-      {
-        "id": "cz-nove-mesto-na-morave",
-        "name": "Nové Město na Moravě",
-        "route": "/places/czechia/nove-mesto-na-morave",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
       }
     ],
     "de": [
@@ -72,6 +72,14 @@
         "id": "cz-chotebor",
         "name": "Chotěboř",
         "route": "/places/czechia/chotebor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Swietla an der Sasau",
+        "route": "/places/czechia/svetla-nad-sazavou",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 14
@@ -123,14 +131,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 32
-      },
-      {
-        "id": "cz-nove-mesto-na-morave",
-        "name": "Neustadt in Mähren",
-        "route": "/places/czechia/nove-mesto-na-morave",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
       }
     ],
     "en": [
@@ -143,6 +143,14 @@
         "distance_km": 14
       },
       {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "cz-humpolec",
         "name": "Humpolec",
         "route": "/places/czechia/humpolec",
@@ -189,14 +197,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 32
-      },
-      {
-        "id": "cz-nove-mesto-na-morave",
-        "name": "Nové Město na Moravě",
-        "route": "/places/czechia/nove-mesto-na-morave",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
       }
     ],
     "es": [
@@ -209,6 +209,14 @@
         "distance_km": 14
       },
       {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "cz-humpolec",
         "name": "Humpolec",
         "route": "/places/czechia/humpolec",
@@ -255,14 +263,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 32
-      },
-      {
-        "id": "cz-nove-mesto-na-morave",
-        "name": "Nové Město na Moravě",
-        "route": "/places/czechia/nove-mesto-na-morave",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
       }
     ],
     "fr": [
@@ -275,6 +275,14 @@
         "distance_km": 14
       },
       {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
         "id": "cz-humpolec",
         "name": "Humpolec",
         "route": "/places/czechia/humpolec",
@@ -321,14 +329,6 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 32
-      },
-      {
-        "id": "cz-nove-mesto-na-morave",
-        "name": "Nové Město na Moravě",
-        "route": "/places/czechia/nove-mesto-na-morave",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
       }
     ],
     "it": [
@@ -341,67 +341,9 @@
         "distance_km": 14
       },
       {
-        "id": "cz-humpolec",
-        "name": "Humpolec",
-        "route": "/places/czechia/humpolec",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "cz-jihlava",
-        "name": "Jihlava",
-        "route": "/places/czechia/jihlava",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "cz-zelena-hora",
-        "name": "Zelená hora",
-        "route": "/places/czechia/zelena-hora",
-        "country_code": "CZ",
-        "type": "landmark",
-        "distance_km": 26
-      },
-      {
-        "id": "cz-zdar-nad-sazavou",
-        "name": "Žďár nad Sázavou",
-        "route": "/places/czechia/zdar-nad-sazavou",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 27
-      },
-      {
-        "id": "cz-hlinsko",
-        "name": "Hlinsko",
-        "route": "/places/czechia/hlinsko",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 29
-      },
-      {
-        "id": "cz-pelhrimov",
-        "name": "Pelhřimov",
-        "route": "/places/czechia/pelhrimov",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
-        "id": "cz-nove-mesto-na-morave",
-        "name": "Nové Město na Moravě",
-        "route": "/places/czechia/nove-mesto-na-morave",
-        "country_code": "CZ",
-        "type": "city",
-        "distance_km": 36
-      }
-    ],
-    "nl": [
-      {
-        "id": "cz-chotebor",
-        "name": "Chotěboř",
-        "route": "/places/czechia/chotebor",
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
         "country_code": "CZ",
         "type": "city",
         "distance_km": 14
@@ -453,14 +395,72 @@
         "country_code": "CZ",
         "type": "city",
         "distance_km": 32
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "cz-nove-mesto-na-morave",
-        "name": "Nové Město na Moravě",
-        "route": "/places/czechia/nove-mesto-na-morave",
+        "id": "cz-chotebor",
+        "name": "Chotěboř",
+        "route": "/places/czechia/chotebor",
         "country_code": "CZ",
         "type": "city",
-        "distance_km": 36
+        "distance_km": 14
+      },
+      {
+        "id": "cz-svetla-nad-sazavou",
+        "name": "Světlá nad Sázavou",
+        "route": "/places/czechia/svetla-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "cz-zelena-hora",
+        "name": "Zelená hora",
+        "route": "/places/czechia/zelena-hora",
+        "country_code": "CZ",
+        "type": "landmark",
+        "distance_km": 26
+      },
+      {
+        "id": "cz-zdar-nad-sazavou",
+        "name": "Žďár nad Sázavou",
+        "route": "/places/czechia/zdar-nad-sazavou",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-hlinsko",
+        "name": "Hlinsko",
+        "route": "/places/czechia/hlinsko",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
       }
     ]
   }

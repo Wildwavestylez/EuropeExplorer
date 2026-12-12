@@ -1,0 +1,467 @@
+{
+  "destination_id": "cz-svetla-nad-sazavou",
+  "locales": {
+    "cs": [
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-chotebor",
+        "name": "Chotěboř",
+        "route": "/places/czechia/chotebor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-vlasim",
+        "name": "Vlašim",
+        "route": "/places/czechia/vlasim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "de": [
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Deutschbrod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-humpolec",
+        "name": "Humpoletz",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-chotebor",
+        "name": "Chotěboř",
+        "route": "/places/czechia/chotebor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Tschaslau",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pilgrams",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kuttenberg",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Iglau",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-vlasim",
+        "name": "Wlaschim",
+        "route": "/places/czechia/vlasim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "en": [
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-chotebor",
+        "name": "Chotěboř",
+        "route": "/places/czechia/chotebor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-vlasim",
+        "name": "Vlašim",
+        "route": "/places/czechia/vlasim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "es": [
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-chotebor",
+        "name": "Chotěboř",
+        "route": "/places/czechia/chotebor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-vlasim",
+        "name": "Vlašim",
+        "route": "/places/czechia/vlasim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "fr": [
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-chotebor",
+        "name": "Chotěboř",
+        "route": "/places/czechia/chotebor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-vlasim",
+        "name": "Vlašim",
+        "route": "/places/czechia/vlasim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "it": [
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-chotebor",
+        "name": "Chotěboř",
+        "route": "/places/czechia/chotebor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-vlasim",
+        "name": "Vlašim",
+        "route": "/places/czechia/vlasim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ],
+    "nl": [
+      {
+        "id": "cz-havlickuv-brod",
+        "name": "Havlíčkův Brod",
+        "route": "/places/czechia/havlickuv-brod",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-humpolec",
+        "name": "Humpolec",
+        "route": "/places/czechia/humpolec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-chotebor",
+        "name": "Chotěboř",
+        "route": "/places/czechia/chotebor",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "cz-caslav",
+        "name": "Čáslav",
+        "route": "/places/czechia/caslav",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "cz-pelhrimov",
+        "name": "Pelhřimov",
+        "route": "/places/czechia/pelhrimov",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kutna-hora",
+        "name": "Kutná Hora",
+        "route": "/places/czechia/kutna-hora",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-jihlava",
+        "name": "Jihlava",
+        "route": "/places/czechia/jihlava",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-vlasim",
+        "name": "Vlašim",
+        "route": "/places/czechia/vlasim",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 37
+      }
+    ]
+  }
+}
