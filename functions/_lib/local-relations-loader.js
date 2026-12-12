@@ -33,6 +33,7 @@ const loaders = {
   "it-trevi-fountain": () => import("../../data/geography/local-relations/it-trevi-fountain.json", { assert: { type: "json" } }),
   "it-vatican-museums": () => import("../../data/geography/local-relations/it-vatican-museums.json", { assert: { type: "json" } }),
   "sk-bratislava-castle": () => import("../../data/geography/local-relations/sk-bratislava-castle.json", { assert: { type: "json" } }),
+  "sk-bratislava-eurovea-waterfront": () => import("../../data/geography/local-relations/sk-bratislava-eurovea-waterfront.json", { assert: { type: "json" } }),
   "sk-bratislava-primatial-palace": () => import("../../data/geography/local-relations/sk-bratislava-primatial-palace.json", { assert: { type: "json" } }),
   "sk-bratislava-st-martins-cathedral": () => import("../../data/geography/local-relations/sk-bratislava-st-martins-cathedral.json", { assert: { type: "json" } }),
   "sk-bratislava-stara-radnica": () => import("../../data/geography/local-relations/sk-bratislava-stara-radnica.json", { assert: { type: "json" } }),

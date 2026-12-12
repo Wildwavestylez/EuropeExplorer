@@ -1,5 +1,5 @@
 {
-  "registry_version": 391,
+  "registry_version": 392,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -14488,6 +14488,55 @@
         "Palace of the Primate"
       ],
       "editorial_notes": "Samostatná památková podstránka Bratislavy v lokální skupině landmarks. Klasicistní palác vznikl v letech 1778–1781 jako zimní sídlo ostřihomského arcibiskupa a uherského primase Józsefa Batthyányho podle návrhu vídeňského architekta Melchiora Hefeleho. V Zrcadlovém sále byl 26. prosince 1805 po bitvě u Slavkova podepsán Bratislavský mír mezi Francií a Rakouskem. Palác uchovává šest anglických tapisérií ze 17. století z královské dílny v Mortlake, znovuobjevených při rekonstrukci roku 1903. Od roku 1903 je v majetku města a slouží jako sídlo primátora; návštěvníkům jsou přístupné historické sály a galerie. Reprezentativní bod 48.143740,17.109808, adresa Primaciálne námestie 494/2. Hero fotografie: Wizzard, Wikimedia Commons, public domain.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "sk-bratislava-eurovea-waterfront",
+      "name": "Nábrežie Eurovea",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/bratislava/eurovea-waterfront",
+      "source_file": "functions/[lang]/places/slovakia/bratislava/eurovea-waterfront.js",
+      "coordinates": {
+        "lat": 48.139694,
+        "lon": 17.122361
+      },
+      "parent_id": "sk-bratislava",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nábrežie Eurovea",
+        "de": "Eurovea-Uferpromenade",
+        "en": "Eurovea Waterfront",
+        "es": "Paseo de Eurovea",
+        "fr": "Promenade Eurovea",
+        "it": "Lungofiume Eurovea",
+        "nl": "Eurovea-promenade"
+      },
+      "aliases": [
+        "Nábrežie Eurovea",
+        "Promenáda Eurovea",
+        "Eurovea Waterfront",
+        "Eurovea Promenade",
+        "Promenade Eurovea",
+        "Eurovea-Uferpromenade"
+      ],
+      "editorial_notes": "Samostatná landmark podstránka Bratislavy v lokálním památkovém clusteru. Veřejná promenáda na břehu Dunaje je součástí moderní čtvrti Eurovea City, která navazuje na historické centrum a proměňuje někdejší industriální nábřeží v městský veřejný prostor. Eurovea City uvádí přibližně 25 000 m² nábřežní promenády; v panoramatu se uplatňuje Eurovea Tower, první slovenský mrakodrap. Reprezentativní bod 48.139694,17.122361. Hero fotografie: Dguendel, Wikimedia Commons, CC BY 3.0.",
       "created_from": "landmark_landing_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
