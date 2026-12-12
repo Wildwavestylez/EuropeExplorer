@@ -1,5 +1,5 @@
 {
-  "registry_version": 448,
+  "registry_version": 449,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -16237,6 +16237,52 @@
         "Kysucké Nové Mesto, Slovensko"
       ],
       "editorial_notes": "Samostatná městská destinace Žilinského kraje v historickém regionu Kysuce; bez mateřské stránky. Reprezentativní bod města podle oficiálního webu: 49.305, 18.788; mapový výřez míří na historické Námestie slobody (49.30515, 18.78811; zoom 17). Osada Jesesyn je písemně doložena roku 1254; roku 1321 se zde vybíralo mýto na cestě do Slezska a roku 1325 získala městská práva podle žilinského práva. Město proslulo soukenictvím, obuvnictvím a drotářstvím; právo pořádat jarmarky získalo roku 1666. Historické náměstí se čtvercovým půdorysem, domy ze 17. století, podloubími a renesančním domem č. 164 je podle města jediným dochovaným historickým komplexem na Kysucích. Uprostřed stojí socha sv. Jana Nepomuckého z roku 1761. Velký požár v srpnu 1904 zničil většinu historické zástavby. Hero fotografie: Kysucké Nové Mesto, Hlavní náměstí.jpg, Vojtěch Dočkal, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.kysuckenovemesto.sk/historia.html ; https://www.kysuckenovemesto.sk/navstevnik.html ; https://www.kysuckenovemesto.sk/zakladne-udaje-1.html ; https://commons.wikimedia.org/wiki/File:Kysuck%C3%A9_Nov%C3%A9_Mesto%2C_Hlavn%C3%AD_n%C3%A1m%C4%9Bst%C3%AD.jpg",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-liptovsky-mikulas",
+      "name": "Liptovský Mikuláš",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/liptovsky-mikulas",
+      "source_file": "functions/[lang]/places/slovakia/liptovsky-mikulas.js",
+      "coordinates": {
+        "lat": 49.083333,
+        "lon": 19.6125
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Liptovský Mikuláš",
+        "de": "Liptovský Mikuláš",
+        "en": "Liptovský Mikuláš",
+        "es": "Liptovský Mikuláš",
+        "fr": "Liptovský Mikuláš",
+        "it": "Liptovský Mikuláš",
+        "nl": "Liptovský Mikuláš"
+      },
+      "aliases": [
+        "Liptovsky Mikulas",
+        "Liptovský Svätý Mikuláš",
+        "Sankt Nikolaus in der Liptau",
+        "Liptovský Mikuláš, Slovakia",
+        "Liptovský Mikuláš, Slovensko"
+      ],
+      "editorial_notes": "Samostatná městská destinace Žilinského kraje v historickém regionu Liptov; bez mateřské stránky. Oficiální turistický portál uvádí GPS 49°05′00″N, 19°36′45″E (49.083333, 19.6125). Mapový výřez míří na Námestie osloboditeľov (49.084414, 19.613536; zoom 17). První písemná zmínka pochází z roku 1286; tržní právo město získalo roku 1360 a právo výročních jarmarků roku 1424. Dominantou historického centra je raně gotický kostel sv. Mikuláše, vedle něj stojí Pongrácovský kaštieľ a někdejší župní dům. Roku 1713 zde byl souzen Juraj Jánošík. V roce 1848 zde byly formulovány Žádosti slovenského národa a působil spolek Tatrín. Hero fotografie: Liptovský Mikuláš, Náměstí Osvoboditelů (květen 2024).jpg, Vojtasekd, Wikimedia Commons, CC BY 4.0. Zdroje: https://slovakia.travel/en/liptovsky-mikulas ; https://www.mikulas.sk/mesto/historia-mesta ; https://www.mikulas.sk/en/with-historical-compass ; https://commons.wikimedia.org/wiki/File:Liptovsk%C3%BD_Mikul%C3%A1%C5%A1%2C_N%C3%A1m%C4%9Bst%C3%AD_Osvoboditel%C5%AF_%28kv%C4%9Bten_2024%29.jpg",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     }
