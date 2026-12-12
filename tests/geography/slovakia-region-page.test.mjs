@@ -23,13 +23,13 @@ test("Bratislava Region is a registered administrative Slovakia guide", () => {
   assert.equal(region.name, "Bratislavský kraj");
   assert.equal(region.type, "administrative");
   assert.equal(region.route, "/places/slovakia/bratislava-region");
-  assert.deepEqual(region.destination_ids, ["sk-bratislava", "sk-malacky", "sk-pezinok", "sk-senec"]);
+  assert.deepEqual(region.destination_ids, ["sk-bratislava", "sk-malacky", "sk-pezinok", "sk-senec", "sk-modra"]);
   assert.deepEqual(region.supported_languages, languages);
 });
 
 test("Bratislava Region links to all implemented city guides", async () => {
   const region = regions.regions.find(item => item.id === "sk-bratislava-region");
-  const expectedIds = ["sk-bratislava", "sk-malacky", "sk-pezinok", "sk-senec"];
+  const expectedIds = ["sk-bratislava", "sk-malacky", "sk-pezinok", "sk-senec", "sk-modra"];
   const expectedDestinations = expectedIds.map(id => destinations.destinations.find(item => item.id === id));
   assert.ok(expectedDestinations.every(Boolean));
   for (const destination of expectedDestinations) {
