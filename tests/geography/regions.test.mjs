@@ -86,7 +86,7 @@ test("Central Moravia hub links all implemented city guides from both administra
   assert.equal(region.publication_status, "source_implemented");
   assert.deepEqual(region.destination_ids, expectedIds);
   assert.ok(region.editorial_notes.includes("Olomoucký a Zlínský kraj"));
-  assert.ok(region.editorial_notes.includes("19 dokončených městských průvodců"));
+  assert.ok(region.editorial_notes.includes("20 dokončených městských průvodců"));
   assert.ok(countrySource.includes("regionCard(t.centralMoravia, '/' + lang + '/places/czechia/central-moravia')"));
   assert.ok(pageSource.includes("const PLACES = REGION.destination_ids"));
   assert.ok(pageSource.includes("destinationRegistry.destinations.find"));
