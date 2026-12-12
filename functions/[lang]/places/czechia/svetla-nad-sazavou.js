@@ -210,7 +210,7 @@ export async function onRequestGet({ params }) {
 <section class="story" aria-labelledby="story-title"><article><h2 id="story-title">${escapeHtml(t.storyTitle)}</h2><p>${escapeHtml(t.hook)}</p><div class="fact"><strong>${escapeHtml(t.factLabel)}</strong> ${escapeHtml(t.fact)}</div></article></section>
 ${await destinationDiscoveryHtml(lang, DESTINATION_ID)}
 </main><footer class="foot"><span>EUROPE EXPLORER · BUILT FOR THE CURIOUS</span><a href="/">${escapeHtml(t.back)} ↗</a></footer>
-</div></body></html>\`
+</div></body></html>`
   return new Response(html, {
     headers: {
       'content-type': 'text/html; charset=utf-8',
