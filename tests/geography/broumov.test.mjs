@@ -27,7 +27,7 @@ test('Broumov renders a complete localized page, credited town-square photo and 
     const html = await response.text()
     const failures = inspectDestinationHtml(html, { locale, slug: '/places/czechia/broumov', name: 'Broumov', lat: '50.58566', lon: '16.33181', entityType: 'City' })
     assert.deepEqual(failures, [], locale + ': ' + failures.join(', '))
-    assert.ok(html.includes('Broumov%2C_n%C3%A1m%C4%9Bst%C3%AD'), locale + ': representative Mírové Square photo')
+    assert.ok(html.includes('Broumov,_n%C3%A1m%C4%9Bst%C3%AD,_2017_(01).jpg'), locale + ': representative Mírové Square photo')
     assert.ok(html.includes('Draceane'), locale + ': photographer attribution')
     assert.ok(html.includes('CC BY-SA 4.0'), locale + ': image license')
     const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
