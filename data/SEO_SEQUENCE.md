@@ -39,7 +39,7 @@ První společně potvrzené destinace v pořadí výroby:
 22. Bystřice nad Pernštejnem — HOTOVO (CI #4090 PASS; deploy workflow PASS; live URL not independently verified)
 23. Hrad Lipnice nad Sázavou — HOTOVO (CI #4093 PASS; deploy workflow PASS; live URL not independently verified)
 24. Hrad Roštejn — HOTOVO (CI #4096 PASS; deploy workflow PASS; live URL not independently verified)
-25. Zámek Jaroměřice nad Rokytnou
+25. Zámek Jaroměřice nad Rokytnou — HOTOVO (CI #4105/#4109 PASS; deploy workflow PASS; live URL not independently verified)
 26. Klášter Želiv
 27. Dalešická přehrada
 28. Mohelenská hadcová step
