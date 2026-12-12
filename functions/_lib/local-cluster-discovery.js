@@ -37,6 +37,8 @@ export function localClusterDiscoveryHtml(lang,id){
 }
 
 const LANDMARK_PHOTOS={
+ "cz-lipnice":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Lipnice_nad_S%C3%A1zavou%2C_hrad%2C_p%C5%99es_%C4%8Dp._110_%2801%29.jpg/1280px-Lipnice_nad_S%C3%A1zavou%2C_hrad%2C_p%C5%99es_%C4%8Dp._110_%2801%29.jpg",alt:"Lipnice Castle above the historic town"},
+ "cz-lipnice-nad-sazavou":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Lipnice_nad_S%C3%A1zavou%2C_hrad%2C_p%C5%99es_%C4%8Dp._110_%2801%29.jpg/1280px-Lipnice_nad_S%C3%A1zavou%2C_hrad%2C_p%C5%99es_%C4%8Dp._110_%2801%29.jpg",alt:"Lipnice Castle above the historic town"},
  "cz-prague-castle":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg/1280px-Night_view_of_the_Castle_and_Charles_Bridge%2C_Prague_-_8034.jpg",alt:"Prague Castle at night above the Vltava"},
  "cz-prague-charles-bridge":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Charles_Bridge_in_Old_Prague.jpg/1280px-Charles_Bridge_in_Old_Prague.jpg",alt:"Charles Bridge in Prague"},
  "cz-prague-national-theatre":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/National_Theatre_Prague_2026.JPG?width=1280",alt:"National Theatre in Prague"},

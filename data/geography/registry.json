@@ -1,5 +1,5 @@
 {
-  "registry_version": 324,
+  "registry_version": 325,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-12",
   "supported_languages": [
@@ -12321,6 +12321,95 @@
         "Bistritz ob Pernstein"
       ],
       "editorial_notes": "Historické město na Vysočině, založené ve 13. století jako správní středisko pánů z Medlova, pozdějších Pernštejnů. Listina známá z opisu z konce 13. století zmiňuje zdejší kostel už k roku 1238. Městečko bylo obchodním centrem panství; roku 1403 získalo právo odúmrti a 11. dubna 1580 bylo Rudolfem II. povýšeno na město. Po požáru roku 1841, který zničil 116 domů, kostel i radnici, byla radnice obnovena v podobě z roku 1808; dnes slouží jako městské muzeum. Hero fotografie zachycuje kostel sv. Vavřince na Masarykově náměstí."
+    },
+    {
+      "id": "cz-lipnice-nad-sazavou",
+      "name": "Lipnice nad Sázavou",
+      "country_code": "CZ",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/lipnice-nad-sazavou",
+      "source_file": "functions/[lang]/places/czechia/lipnice-nad-sazavou.js",
+      "coordinates": {
+        "lat": 49.613025,
+        "lon": 15.413564
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lipnice nad Sázavou",
+        "de": "Lipnitz an der Sasau",
+        "en": "Lipnice nad Sázavou",
+        "es": "Lipnice nad Sázavou",
+        "fr": "Lipnice nad Sázavou",
+        "it": "Lipnice nad Sázavou",
+        "nl": "Lipnice nad Sázavou"
+      },
+      "aliases": [
+        "Lipnice",
+        "Lipnitz",
+        "Lipnice nad Sazavou"
+      ],
+      "editorial_notes": "Historické městečko pod hradem Lichtenburků na Vysočině. Písemná zmínka z roku 1226 se vztahuje k původní Lipnici, dnešnímu Dolnímu Městu; horní osada se rozvíjela s hradem založeným na počátku 14. století. Karel IV. udělil Lipnici roku 1370 městská práva a právo vařit a prodávat pivo. Město i hrad poničila třicetiletá válka a požár roku 1869. Lipnice je spojena s Jaroslavem Haškem, který zde v letech 1921–1923 pracoval na Švejkovi, s žulovými lomy a Památníkem národního odposlechu. Hlavní fotografie zachycuje hrad nad historickým městečkem."
+    },
+    {
+      "id": "cz-lipnice",
+      "name": "Hrad Lipnice nad Sázavou",
+      "country_code": "CZ",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/czechia/lipnice",
+      "source_file": "functions/[lang]/places/czechia/lipnice.js",
+      "coordinates": {
+        "lat": 49.6141361,
+        "lon": 15.4131428
+      },
+      "parent_id": "cz-lipnice-nad-sazavou",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Lipnice nad Sázavou",
+        "de": "Burg Lipnice",
+        "en": "Lipnice Castle",
+        "es": "Castillo de Lipnice",
+        "fr": "Château de Lipnice",
+        "it": "Castello di Lipnice",
+        "nl": "Kasteel Lipnice"
+      },
+      "aliases": [
+        "Hrad Lipnice",
+        "Lipnice Castle",
+        "Burg Lipnice",
+        "Lipnitzer Burg"
+      ],
+      "editorial_notes": "Mohutný šlechtický hrad založený kolem roku 1310 Lichtenburky na skalnatém hřebeni nad Havlíčkobrodskem. První přímá písemná zmínka pochází z roku 1314. Hrad byl v 15. století spojen s Trčky z Lípy a na počátku 16. století přestavěn na pozdně gotickou rezidenci s pozdějšími renesančními úpravami. Za třicetileté války jej obsadili Švédové; roku 1646 jej dobylo císařské vojsko. Požár 19. září 1869 z něj učinil zříceninu. Záchrana začala roku 1913, roku 1924 jej získal Klub československých turistů. Je členem lokálního památkového clusteru Lipnice nad Sázavou a nesmí vstupovat do globální sítě měst. Hero fotografie od ŠJů je licencována CC BY 4.0.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "created_from": "user_requested_landmark_landing_page"
     }
   ],
   "version": 297
