@@ -368,6 +368,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "cz-otrokovice",
+      "name": "Otrokovice",
+      "route": "/places/czechia/otrokovice",
+      "country_code": "CZ",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.215397,
+        "lon": 17.513217
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Otrokovice",
+        "de": "Otrokovice",
+        "en": "Otrokovice",
+        "es": "Otrokovice",
+        "fr": "Otrokovice",
+        "it": "Otrokovice",
+        "nl": "Otrokovice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "cz-prerov",
       "name": "Přerov",
       "route": "/places/czechia/prerov",
