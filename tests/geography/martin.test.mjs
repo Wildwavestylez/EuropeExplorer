@@ -34,7 +34,7 @@ test('Martin renders seven localized SSR pages with SNP Square photo and map dis
     const html = await response.text()
     assert.deepEqual(inspectDestinationHtml(html, { ...page, locale }), [], locale + ' destination contract')
     assert.ok(html.includes('Martin%2C_n%C3%A1m%C4%9Bst%C3%AD_SNP.jpg'), locale + ' SNP Square photograph')
-    assert.ok(html.includes('Aktron') && html.includes('CC BY-SA 4.0'), locale + ' photo attribution and license')
+    assert.ok(html.includes('Aktron') && html.includes('CC BY-SA 4.0') && html.includes('https://creativecommons.org/licenses/by-sa/4.0/'), locale + ' photo attribution and license')
     assert.ok(html.includes('width="4770" height="3178"'), locale + ' uncropped landscape image dimensions')
     assert.ok(html.includes('country=SK') && html.includes('lat=49.0631') && html.includes('lon=18.9214') && html.includes('zoom=17'), locale + ' map deep link')
     const storySection = html.split('<section class="story"')[1] || ''
