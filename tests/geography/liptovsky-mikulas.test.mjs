@@ -16,7 +16,8 @@ test('Liptovský Mikuláš renders seven localized SSR pages with historic-squar
     assert.ok(html.includes('Vojtasekd') && html.includes('CC BY 4.0'), locale + ' photo attribution')
     assert.ok(html.includes('width="4080" height="2296"'), locale + ' uncropped landscape image dimensions')
     assert.ok(html.includes('country=SK') && html.includes('lat=49.084414') && html.includes('lon=19.613536') && html.includes('zoom=17'), locale + ' map deep link')
-    const story = html.match(/<section class="story"[^>]*><article><h2[^>]*>[sS]*?</h2><p>([sS]*?)</p>/)?.[1] || ''
+    const storySection = html.split('<section class="story"')[1] || ''
+    const story = storySection.split('<p>')[1]?.split('</p>')[0] || ''
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length: ' + story.length)
     assert.ok(html.includes('id="destination-discovery"'), locale + ' global nearest-eight section')
     assert.ok(html.includes('/' + locale + '/places/slovakia/zilina-region'), locale + ' regional breadcrumb')
