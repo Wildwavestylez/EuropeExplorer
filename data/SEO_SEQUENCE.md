@@ -546,4 +546,9 @@ První společně potvrzené destinace v pořadí výroby:
 528. Traun
 529. St. Florian – včetně Stift St. Florian, Schloss Hohenbrunn a Sumerauerhof
 530. Wilhering – včetně Stift Wilhering
+531. Grein – historické město, Greinburg a Stadttheater
+532. Mauthausen – město a jeho historické centrum
+533. Mauthausen Memorial – samostatná pamětní a vzdělávací destinace
+534. Burg Clam – včetně Klamschlucht
+535. Bad Kreuzen – městečko, Burg Kreuzen a Wolfsschlucht
 <!-- SEQUENCE_END -->
