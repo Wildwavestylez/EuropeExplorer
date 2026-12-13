@@ -1,5 +1,5 @@
 {
-  "registry_version": 526,
+  "registry_version": 527,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -18770,6 +18770,55 @@
         "Hronsecký artikulárny kostol"
       ],
       "editorial_notes": "Dřevěný evangelický artikulární kostel dokončený roku 1726 podle omezení článku 25 Šopronského sněmu z roku 1681. Hrázděná konstrukce ve tvaru kříže, bez kovových prvků a věže, samostatná dřevěná zvonice, 1 100 míst, třicet oken, varhany Martina Podkonického z roku 1764 a šest oltářních obrazů Samuela Mialoviče z roku 1771. Dne 7. července 2008 zapsán jako součást souboru dřevěných kostelů slovenské části Karpat na seznam UNESCO. Mateřské město: Banská Bystrica. Souřadnice převzaty z geotagu ověřené fotografie Ladislava Luppy. Ověřené zdroje: https://www.hronsek.sk/dreveny-artikularny-kostol-unesco.html ; https://slovakia.travel/en/hronsek-articled-church ; fotografie: https://commons.wikimedia.org/wiki/File:Hronsek_-_Dreven%C3%BD_artikul%C3%A1rny_kostol.jpg (Ladislav Luppa, CC BY-SA 4.0).",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "sk-lupciansky-hrad",
+      "name": "Ľupčiansky hrad",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/lupciansky-hrad",
+      "source_file": "functions/[lang]/places/slovakia/lupciansky-hrad.js",
+      "coordinates": {
+        "lat": 48.772737,
+        "lon": 19.280992
+      },
+      "parent_id": "sk-banska-bystrica",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ľupčiansky hrad",
+        "de": "Burg Ľupča",
+        "en": "Ľupča Castle",
+        "es": "Castillo de Ľupča",
+        "fr": "Château de Ľupča",
+        "it": "Castello di Ľupča",
+        "nl": "Kasteel Ľupča"
+      },
+      "aliases": [
+        "Hrad Ľupča",
+        "Ľupčiansky zámok",
+        "Castle of Slovenská Ľupča",
+        "Slovenská Ľupča Castle",
+        "Burg Liptsch",
+        "Château de Ľupča"
+      ],
+      "editorial_notes": "Středověký královský hrad nad obcí Slovenská Ľupča, s počátky ve 13. století a listinnými doklady přítomnosti Bély IV. v Ľupči od roku 1258. Strážil významnou cestu údolím Hronu a sloužil jako lovecké sídlo uherských panovníků. Roku 1424 připadl Barboře Celjské; později prošel gotickými, renesančními, barokními a klasicistními přestavbami. Rubigallovský portál v horním nádvoří je datován rokem 1573. Od roku 1873 zde fungoval sirotčinec, později charitní domov; během SNP hrad sloužil jako vězení. Od roku 2002 probíhá systematická obnova. Umístění: Slovenská Ľupča, přibližně 14 km východně od Banské Bystrice. Zdroje: hradlupca.sk, slovakia.travel, commons.wikimedia.org.",
       "created_from": "landmark_landing_page",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",

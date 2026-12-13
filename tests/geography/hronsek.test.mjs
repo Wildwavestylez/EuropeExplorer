@@ -39,10 +39,12 @@ test("Banská Bystrica hub lists Hronsek and local nearest-eight stays isolated"
  const rendered=await onRequest({request:new Request("https://europe-explorer.org/cs/places/slovakia/banska-bystrica"),next:async()=>new Response(cityHtml,{headers:{"content-type":"text/html; charset=utf-8"}})});
  const finalHtml=await rendered.text();assert.match(finalHtml,/id="destination-local-landmarks"/);
  assert.ok(finalHtml.includes('href="/cs/places/slovakia/hronsek"'));
+ assert.ok(finalHtml.includes('href="/cs/places/slovakia/lupciansky-hrad"'));
+ assert.ok(finalHtml.includes("1280px-Hrad_%C4%BDup%C4%8Da_-_centr%C3%A1lna_%C4%8Das%C5%A5_hradn%C3%A9ho_are%C3%A1lu_-_2021.jpg"));
  assert.ok(finalHtml.includes("Hronsek_-_Dreven%C3%BD_artikul%C3%A1rny_kostol"));
  assert.ok(!finalHtml.includes('id="destination-local-cluster"'));
  assert.ok(finalHtml.includes("Objevujte památky Banské Bystrice"));
  const relations=await getLocalLandmarkRelations("sk-hronsek");assert.deepEqual(relations,localRelations.locales);
- for(const lang of locales)assert.deepEqual(localRelations.locales[lang],[],lang+" no other eligible Hronsek-group landmark yet");
+ for(const lang of locales)assert.deepEqual(localRelations.locales[lang].map(x=>x.id),["sk-lupciansky-hrad"],lang+" nearest same-city landmark");
  assert.match(finalHtml,/id="destination-discovery"/);
 });
