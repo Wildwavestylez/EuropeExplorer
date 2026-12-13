@@ -39,7 +39,8 @@ test("Banská Bystrica hub lists Hronsek and local nearest-eight stays isolated"
  assert.ok(finalHtml.includes('href="/cs/places/slovakia/hronsek"'));
  assert.ok(finalHtml.includes("Hronsek_-_Dreven%C3%BD_artikul%C3%A1rny_kostol"));
  assert.ok(!finalHtml.includes('id="destination-local-cluster"'));
+ assert.ok(finalHtml.includes("Objevujte památky Banské Bystrice"));
  const relations=await getLocalLandmarkRelations("sk-hronsek");assert.deepEqual(relations,localRelations.locales);
  for(const lang of locales)assert.deepEqual(localRelations.locales[lang],[],lang+" no other eligible Hronsek-group landmark yet");
- assert.doesNotMatch(finalHtml,/id="destination-discovery"/);
+ assert.match(finalHtml,/id="destination-discovery"/);
 });
