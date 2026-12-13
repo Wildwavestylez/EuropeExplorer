@@ -668,4 +668,15 @@ První společně potvrzené destinace v pořadí výroby:
 650. St. Anton am Arlberg – alpské horské středisko s historií lyžování a muzeem Arlberg
 651. Kaunertal a Gepatschferner – vysokohorské údolí, ledovec, přehrada Gepatsch a okolní alpské štíty
 652. Paznauntal a Ischgl – společná alpská destinace údolí Paznaun, horských obcí a vysokohorské krajiny
+653. Matrei in Osttirol – historické městečko pod Vysokými Taurami včetně farního kostela sv. Albana a Schloss Weißenstein
+654. Heinfels – historické městečko včetně hradu Burg Heinfels a mostu Punbrugge
+655. Obertilliach – zachovalá historická alpská vesnice s tradičními dřevěnými statky
+656. Anras – historická obec včetně někdejší biskupské rezidence Schloss Anras
+657. Aguntum – archeologický areál římského města u Dölsachu
+658. Lavant a Lavanter Kirchbichl – raně křesťanské archeologické památky a poutní kostely
+659. Virgental a Umbalfälle – vysokohorské údolí, řeka Isel a stupňovité vodopády
+660. Kalser Tal a Großglockner – vysokohorská alpská krajina pod nejvyšší horou Rakouska
+661. Defereggental – tradiční horské údolí s historickým osídlením a alpskou krajinou
+662. Villgratental a Oberstalleralm – horské údolí a historická skupina alpských usedlostí
+663. Lienzer Dolomiten a Tristacher See – vápencové horské masivy, horská jezera a alpská krajina
 <!-- SEQUENCE_END -->
