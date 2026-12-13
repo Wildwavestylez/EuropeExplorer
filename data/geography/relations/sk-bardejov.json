@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-bardejov",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Muránská planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 108
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče a Roháčská plesa",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 112
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "sk-trstena",
+        "name": "Trstená",
+        "route": "/places/slovakia/trstena",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 121
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "sk-dreveny-kostol-vsetkych-svatych",
+        "name": "Dřevěný kostel Všech svatých",
+        "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 125
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Nationalpark Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 108
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče und Roháč-Seen",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 112
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "sk-trstena",
+        "name": "Trstená",
+        "route": "/places/slovakia/trstena",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 121
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "sk-dreveny-kostol-vsetkych-svatych",
+        "name": "Allerheiligen-Holzkirche",
+        "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 125
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Muránska Planina National Park",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 108
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče and Roháč Tarns",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 112
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "sk-trstena",
+        "name": "Trstená",
+        "route": "/places/slovakia/trstena",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 121
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "sk-dreveny-kostol-vsetkych-svatych",
+        "name": "All Saints Wooden Church",
+        "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 125
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Parque nacional Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 108
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče y lagos de Roháče",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 112
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "sk-trstena",
+        "name": "Trstená",
+        "route": "/places/slovakia/trstena",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 121
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "sk-dreveny-kostol-vsetkych-svatych",
+        "name": "Iglesia de madera de Todos los Santos",
+        "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 125
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Parc national de Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 108
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče et lacs de Roháče",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 112
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "sk-trstena",
+        "name": "Trstená",
+        "route": "/places/slovakia/trstena",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 121
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "sk-dreveny-kostol-vsetkych-svatych",
+        "name": "Église en bois de Tous-les-Saints",
+        "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 125
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Parco nazionale di Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 108
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče e laghi di Roháče",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 112
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "sk-trstena",
+        "name": "Trstená",
+        "route": "/places/slovakia/trstena",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 121
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "sk-dreveny-kostol-vsetkych-svatych",
+        "name": "Chiesa lignea di Ognissanti",
+        "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 125
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 64
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Nationaal park Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 108
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 109
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče en de Roháč-meren",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 112
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 117
+      },
+      {
+        "id": "sk-trstena",
+        "name": "Trstená",
+        "route": "/places/slovakia/trstena",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 121
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 123
+      },
+      {
+        "id": "sk-dreveny-kostol-vsetkych-svatych",
+        "name": "Houten Allerheiligenkerk",
+        "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 125
+      }
+    ]
+  }
+}

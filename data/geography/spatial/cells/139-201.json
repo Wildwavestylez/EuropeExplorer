@@ -1,0 +1,42 @@
+{
+  "cell_id": "139-201",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 21,
+    "maxLon": 22
+  },
+  "destinations": [
+    {
+      "id": "sk-bardejov",
+      "name": "Bardejov",
+      "route": "/places/slovakia/bardejov",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.292222,
+        "lon": 21.276389
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bardejov",
+        "de": "Bardejov",
+        "en": "Bardejov",
+        "es": "Bardejov",
+        "fr": "Bardejov",
+        "it": "Bardejov",
+        "nl": "Bardejov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
