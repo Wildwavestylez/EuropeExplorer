@@ -191,7 +191,7 @@ První společně potvrzené destinace v pořadí výroby:
 174. Bystrianská jeskyně — HOTOVO
 175. Donovaly — HOTOVO
 176. Bardejov — HOTOVO
-177. Humenné
+177. Humenné — HOTOVO
 178. Kežmarok
 179. Levoča
 180. Medzilaborce
