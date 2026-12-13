@@ -1,5 +1,5 @@
 {
-  "registry_version": 461,
+  "registry_version": 462,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -16560,6 +16560,52 @@
         "Krásno nad Kysucou, Žilina Region, Slovakia"
       ],
       "editorial_notes": "Samostatná městská destinace historického regionu Kysuce v Žilinském kraji. První písemná zmínka o Krásne pochází z roku 1325; městský statut získalo 1. září 2001. Leží na soutoku Kysuce a Bystrice. Mezi charakteristické památky patří kostel sv. Ondřeje z roku 1789 s pozdně gotickou Madonou s dítětem z konce 15. století, kamenný most U Blažkov z první poloviny 19. století, železobetonový most přes Bystrici z roku 1891 a rozhledna U Jantov otevřená roku 2020 na vrchu Diel. Reprezentativní souřadnice 49.39572, 18.83431 vycházejí z geonames.org/3059289; mapový výřez míří na městské centrum při zoomu 16. Hero fotografie panoramatického pohledu na město z kopce Diel, autor Kuc-kuc-Hm, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mestokrasno.sk/novinky-z-mesta/2026/krasno-oslavilo-25-rokov-mestskeho-pribehu.html ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_d2451872-2c23-4f24-b052-5f741a4bc8ea ; https://www.mestokrasno.sk/o-meste/pamiatky.html ; https://www.mestokrasno.sk/o-meste/rozhladna-u-jantov.html ; https://commons.wikimedia.org/wiki/File:First_View_on_the_town_Krasno_nad_Kysucou,_Slovakia.jpg",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-liptovsky-hradok",
+      "name": "Liptovský Hrádok",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/liptovsky-hradok",
+      "source_file": "functions/[lang]/places/slovakia/liptovsky-hradok.js",
+      "coordinates": {
+        "lat": 49.03725051879883,
+        "lon": 19.720985412597656
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Liptovský Hrádok",
+        "de": "Liptovský Hrádok",
+        "en": "Liptovský Hrádok",
+        "es": "Liptovský Hrádok",
+        "fr": "Liptovský Hrádok",
+        "it": "Liptovský Hrádok",
+        "nl": "Liptovský Hrádok"
+      },
+      "aliases": [
+        "Liptovsky Hradok",
+        "Liptovský Hrádok, Slovakia",
+        "Liptovský Hrádok, Žilina Region, Slovakia",
+        "Liptovský Hrádok, Slovensko",
+        "Hrádok"
+      ],
+      "editorial_notes": "Samostatná městská destinace historického regionu Liptov v Žilinském kraji, bez mateřské stránky. Oficiální městské GPS: 49.0372505, 19.7209854; mapový výřez míří na hradní areál (49.045966, 19.733138; zoom 16). Osada Belsko je doložena roku 1316; kamenný hrad magistra Donče se poprvé připomíná roku 1341 jako Wywar a střežil obchodní cestu Via Magna. Renesanční kaštieľ byl přistavěn na počátku 17. století. Lesnickou a dřevařskou tradici připomíná arboretum, jehož botanický park vznikal v letech 1886–1888. Hero fotografie hradu Liptovský Hrádok, autor Ingo Mehling, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.liptovskyhradok.sk/udaje-o-meste-0/mid/520277/md0/10/md1/2026/.html ; https://www.liptovskyhradok.sk/pamatihodnosti-mesta/ll/0/sm/0/mid/520277/md0/10/md1/2026/.html ; https://www.visitliptov.sk/en/interests/mesto-liptovsky-hradok/ ; https://www.hradliptovskyhradok.sk/historia.html ; https://commons.wikimedia.org/wiki/File:Liptovsky_Hradok_-_Castle.jpg",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     }
