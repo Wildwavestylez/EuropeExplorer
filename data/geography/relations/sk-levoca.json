@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-levoca",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Muránská planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 50
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče a Roháčská plesa",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 65
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Nationalpark Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 50
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče und Roháč-Seen",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 65
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Muránska Planina National Park",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 50
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče and Roháč Tarns",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 65
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Parque nacional Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 50
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče y lagos de Roháče",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 65
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Parc national de Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 50
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče et lacs de Roháče",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 65
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Parco nazionale di Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 50
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče e laghi di Roháče",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 65
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 71
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Nationaal park Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 50
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 58
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 60
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 63
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče en de Roháč-meren",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 65
+      },
+      {
+        "id": "sk-liptovsky-mikulas",
+        "name": "Liptovský Mikuláš",
+        "route": "/places/slovakia/liptovsky-mikulas",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 71
+      }
+    ]
+  }
+}
