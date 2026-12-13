@@ -7,12 +7,15 @@ import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestin
 const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/slovakia/svit')
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
+const destinationPhotos = JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json', import.meta.url), 'utf8'))
 
 test('Svit is registered in the Prešov Region and has a seven-locale destination page', async () => {
   assert.ok(page, 'Svit is included in the shared destination page contract')
   const destination = registry.destinations.find(item => item.id === 'sk-svit')
   assert.ok(destination, 'Svit exists in the destination registry')
   assert.equal(destination.route, '/places/slovakia/svit')
+  assert.equal(destinationPhotos.photos?.['sk-svit']?.author, 'Ing. Mgr. Jozef Kotulič', 'Svit photo is included in the generated discovery photo index')
+  assert.equal(destinationPhotos.photos?.['sk-svit']?.license, 'CC BY-SA 4.0')
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   const region = regions.regions.find(item => item.id === 'sk-presov-region')
   assert.ok(region?.destination_ids.includes('sk-svit'), 'Svit belongs to the implemented Prešov Region')
