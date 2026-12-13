@@ -1,5 +1,5 @@
 {
-  "registry_version": 562,
+  "registry_version": 563,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -19578,6 +19578,50 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace severovýchodního Slovenska. Nejstarší písemná zmínka 1523; město je známé Muzeem moderního umění Andyho Warhola, prvním muzeem světa věnovaným umělci (otevřeno 1991, po rekonstrukci znovuotevřeno v září 2026). Warholovi rodiče pocházeli z nedaleké rusínské obce Miková. Místní kulturní dědictví zahrnuje rusínské a řeckokatolické tradice a chrám sv. Bazila Velikého."
+    },
+    {
+      "id": "sk-poprad",
+      "name": "Poprad",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/poprad",
+      "source_file": "functions/[lang]/places/slovakia/poprad.js",
+      "coordinates": {
+        "lat": 49.05478,
+        "lon": 20.299691
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poprad",
+        "de": "Poprad",
+        "en": "Poprad",
+        "es": "Poprad",
+        "fr": "Poprad",
+        "it": "Poprad",
+        "nl": "Poprad"
+      },
+      "aliases": [
+        "Poprad",
+        "Poprad, Slovakia",
+        "Poprad, Slovensko"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace na Spiši pod Vysokými Tatrami. První písemná zmínka 1256; dnešní město vzniklo roku 1946 spojením šesti historických sídel. Reprezentativní místa: náměstí sv. Egídia s raně gotickým kostelem a renesanční zvonicí, městská památková rezervace Spišská Sobota, Podtatranské múzeum a Tatranská galéria. Rozvoj urychlila Košicko-bohumínská železnice v 19. století. Poprad je přirozenou vstupní branou do Vysokých Tater."
     }
   ],
   "version": 545
