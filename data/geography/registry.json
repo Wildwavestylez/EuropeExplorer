@@ -1,5 +1,5 @@
 {
-  "registry_version": 533,
+  "registry_version": 534,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -18965,6 +18965,50 @@
       "editorial_notes": "Samostatná významná památka v městečku Modrý Kameň, okres Veľký Krtíš, Banskobystrický kraj. Hrad stojí na skalním bradle na úpatí Kalvárskeho vrchu, přibližně 350 m n. m. První písemná zmínka je podle oficiální historie hradu z roku 1285; s hradem je téměř šest století spojován rod Balašovců. Osmané hrad dobyli 15. 7. 1575 po třídenním obléhání; císařská vojska jej znovu obsadila 15. 12. 1593 a ustupující Turci jej poškodili. Po dalším období válek a požáru v roce 1711 zůstala horní gotická část ruinou. V předhradí vznikl barokní kaštieľ, jehož hlavní stavbu dal v roce 1730 postavit Pavol II. Balaša s matkou Máriou Perényi; v roce 1759 přibyla kaple sv. Anny. Od roku 2002 je zde specializované muzeum SNM – Múzeum bábkarských kultúr a hračiek, jediné svého druhu na Slovensku. Souřadnice přesné polohy hradu: 48.243690, 19.333280 (geotag snímku Ladislava Luppy na Wikimedia Commons; Slovakia.travel uvádí zaokrouhlené GPS 48°14'40\"N 19°19'59\"E). Zdroje: https://hradmodrykamen.sk/historia-muzea-a-hradu-modry-kamen/ ; https://slovakia.travel/en/the-modry-kamen-castle ; https://www.snm.sk/muzea-snm/muzeum-babkarskych-kultur-a-hraciek/muzeum-babkarskych-kultur-a-hraciek/o-muzeu. Fotografie: https://commons.wikimedia.org/wiki/File:Modr%C3%BD_Kame%C5%88_-_hrad.jpg (Ladislav Luppa, CC BY-SA 4.0). Samostatná globální destinace, protože v registru není samostatná městská landing page Modrého Kameňa; parent_id null, nevytvářet falešný parent.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-klastor-bzovik",
+      "name": "Klášter Bzovík",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/klastor-bzovik",
+      "source_file": "functions/[lang]/places/slovakia/klastor-bzovik.js",
+      "coordinates": {
+        "lat": 48.315278,
+        "lon": 19.089722
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klášter Bzovík",
+        "de": "Kloster Bzovík",
+        "en": "Bzovík Monastery",
+        "es": "Monasterio de Bzovík",
+        "fr": "Monastère de Bzovík",
+        "it": "Monastero di Bzovík",
+        "nl": "Klooster van Bzovík"
+      },
+      "aliases": [
+        "Bzovícky kláštor",
+        "Bzovík Fortress",
+        "Bzovík Castle",
+        "Bzovícka pevnosť"
+      ],
+      "editorial_notes": "Samostatná landmark destinace bez mateřské stránky; výslovná uživatelská výjimka z lokálního clusteru.",
+      "created_from": "User-approved standalone landmark destination; verified official municipal history, Slovakia.travel, Via Benedictina and Wikimedia Commons."
     }
   ],
   "version": 405
