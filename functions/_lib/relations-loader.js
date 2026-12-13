@@ -320,6 +320,7 @@ const loaders = {
   "sk-hrad-tematin": () => import("../../data/geography/relations/sk-hrad-tematin.json", { assert: { type: "json" } }),
   "sk-hrad-uhrovec": () => import("../../data/geography/relations/sk-hrad-uhrovec.json", { assert: { type: "json" } }),
   "sk-hrad-vrsatec": () => import("../../data/geography/relations/sk-hrad-vrsatec.json", { assert: { type: "json" } }),
+  "sk-hrad-zborov": () => import("../../data/geography/relations/sk-hrad-zborov.json", { assert: { type: "json" } }),
   "sk-hrebienok": () => import("../../data/geography/relations/sk-hrebienok.json", { assert: { type: "json" } }),
   "sk-hrinova": () => import("../../data/geography/relations/sk-hrinova.json", { assert: { type: "json" } }),
   "sk-humenne": () => import("../../data/geography/relations/sk-humenne.json", { assert: { type: "json" } }),
