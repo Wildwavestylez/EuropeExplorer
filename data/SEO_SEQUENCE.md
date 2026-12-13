@@ -663,4 +663,9 @@ První společně potvrzené destinace v pořadí výroby:
 645. Brixlegg – historické hornické městečko s dědictvím těžby mědi a stříbra
 646. Mariastein – poutní areál s opevněnou věží a historickými kaplemi
 647. Kaisertal a Kaisergebirge – alpská horská krajina s vápencovými masivy, vysokohorskými loukami, horskými chatami a údolím Kaisertal
+648. Altfinstermünz – středověká hraniční pevnost a historický přechod přes řeku Inn
+649. Nauders – historické horské městečko na Reschenpassu včetně pevnosti Festung Nauders
+650. St. Anton am Arlberg – alpské horské středisko s historií lyžování a muzeem Arlberg
+651. Kaunertal a Gepatschferner – vysokohorské údolí, ledovec, přehrada Gepatsch a okolní alpské štíty
+652. Paznauntal a Ischgl – společná alpská destinace údolí Paznaun, horských obcí a vysokohorské krajiny
 <!-- SEQUENCE_END -->
