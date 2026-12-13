@@ -1,5 +1,5 @@
 {
-  "registry_version": 595,
+  "registry_version": 596,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -14892,6 +14892,104 @@
       "editorial_notes": "Samostatná horská obec a významné celoroční turistické středisko v sedle mezi Starohorskými vrchy a Nízkými Tatrami, poblíž Velké Fatry, přibližně 960 m n. m. Vznikla z uhlířských osad, které v 17.–18. století dodávaly dřevěné uhlí hutím u Starých Hor; šest historických osad: Bully, Polianka, Mistríky, Mišúty, Hanesy a Sliačany. Během Slovenského národního povstání zde sídlilo vedení povstání, vojenské velení a Slobodný slovenský vysielač. Klasicistní kostel sv. Antonína Paduánského z roku 1825 má varhany z roku 1850. Oficiální geografické souřadnice obce: 48.880122, 19.222458; mapový výřez míří na centrální část obce u kostela (48.8793, 19.2239; zoom 15). Hlavní foto: Aktron, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.donovaly.sk/obec-a-obcan/o-obci/charakteristika/ ; https://www.donovaly.sk/obec-a-obcan/o-obci/geograficke-udaje/ ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_e4b54563-cfd7-4b00-92d7-609bf65710a8 ; https://www.donovaly.sk/turistika-a-priroda/mapy/katalog-bodov/kostol-svantonina-poduanskeho-0_103.html ; https://commons.wikimedia.org/wiki/File:Donovaly,_pohled_na_obec_II.jpg"
     },
     {
+      "id": "sk-dreveny-chram-bodruzal",
+      "name": "Dřevěný chrám v Bodružalu",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/dreveny-chram-bodruzal",
+      "source_file": "functions/[lang]/places/slovakia/dreveny-chram-bodruzal.js",
+      "coordinates": {
+        "lat": 49.35275,
+        "lon": 21.70744
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dřevěný chrám v Bodružalu",
+        "de": "Holzkirche von Bodružal",
+        "en": "Wooden Church of Bodružal",
+        "es": "Iglesia de madera de Bodružal",
+        "fr": "Église en bois de Bodružal",
+        "it": "Chiesa lignea di Bodružal",
+        "nl": "Houten kerk van Bodružal"
+      },
+      "aliases": [
+        "Dřevěný chrám v Bodružalu",
+        "Chrám svatého Mikuláša",
+        "Bodružal wooden church",
+        "Church of St Nicholas, Bodružal",
+        "Holzkirche von Bodružal",
+        "Iglesia de madera de Bodružal",
+        "Église en bois de Bodružal",
+        "Chiesa lignea di Bodružal",
+        "Houten kerk van Bodružal"
+      ],
+      "created_from": "user-approved standalone global landmark destination",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná globální památková destinace bez umělé mateřské stránky malé obce Bodružal. Řeckokatolický chrám svatého Mikuláše byzantského obřadu byl postaven roku 1658 jako trojdílná roubená stavba s trojicí věží a šindelovou střechou. V interiéru se zachovaly zbytky nástěnných maleb z poloviny 18. století; ikonostas a ikony pocházejí z konce 18. století. Nejstarší zvon je datován rokem 1759. Areál byl komplexně rekonstruován roku 2004 a roku 2008 zapsán jako součást sériové památky UNESCO Wooden Churches of the Slovak part of the Carpathian Mountain Area. Souřadnice 49.35275, 21.70744 podle Slovakia.travel a UNESCO. Fotografie Bodruzal - Saint Nicholas Church.jpg, autor Ingo Mehling, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/places-to-go/charming-slovakia/st-nicolas-wooden-church-in-bodruzal ; https://whc.unesco.org/en/list/1273/maps/ ; https://drevenechramy.sk/en/drevene-chramy/svidnik-a-okolie/bodruzal/ ; https://commons.wikimedia.org/wiki/File:Bodruzal_-_Saint_Nicholas_Church.jpg"
+    },
+    {
+      "id": "sk-dreveny-chram-ladomirova",
+      "name": "Dřevěný chrám v Ladomirové",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/dreveny-chram-ladomirova",
+      "source_file": "functions/[lang]/places/slovakia/dreveny-chram-ladomirova.js",
+      "coordinates": {
+        "lat": 49.329722,
+        "lon": 21.624722
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dřevěný chrám v Ladomirové",
+        "de": "Holzkirche von Ladomirová",
+        "en": "Wooden Church of St Michael the Archangel in Ladomirová",
+        "es": "Iglesia de madera de San Miguel Arcángel en Ladomirová",
+        "fr": "Église en bois Saint-Michel-Archange de Ladomirová",
+        "it": "Chiesa lignea di San Michele Arcangelo a Ladomirová",
+        "nl": "Houten kerk van Sint-Michaël de Aartsengel in Ladomirová"
+      },
+      "aliases": [
+        "Chrám sv. Michala Archanjela",
+        "Kostol svätého Michala Archanjela",
+        "Wooden Church of St Michael the Archangel",
+        "St Michael's Church Ladomirová",
+        "Holzkirche von Ladomirová",
+        "Église Saint-Michel de Ladomirová",
+        "Chiesa lignea di San Michele a Ladomirová"
+      ],
+      "editorial_notes": "Samostatná globální památková destinace bez umělé mateřské stránky malé obce Ladomirová. Řeckokatolický dřevěný chrám sv. Michala archanděla vznikl roku 1742 bez použití kovových hřebů. Roubená trojprostorová stavba má výraznou západní věž s barokním zakončením a šindelovou střechu; vedle stojí samostatná zvonice a areál s hřbitovem obepíná dřevěná ohrada. Interiéru dominuje pět řad ikonostasu a oltář z poloviny 18. století. Chrám byl 7. července 2008 zapsán jako součást sériové památky UNESCO Wooden Churches of the Slovak part of the Carpathian Mountain Area. Reprezentativní souřadnice 49.329722, 21.624722 odpovídají GPS uvedenému portálem Slovakia.travel. Fotografie Ladomirová (9).jpg, autor Sebastian Mierzwa, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/places-to-go/breathtaking-slovakia/st-michael-the-archangel-wooden-church-in-ladomirova ; https://whc.unesco.org/en/list/1273/maps/ ; https://www.drevenechramy.sk/en/drevene-chramy/svidnik-a-okolie/ladomirova/ ; https://commons.wikimedia.org/wiki/File:Ladomirová_(9).jpg",
+      "created_from": "user-approved standalone global landmark destination",
+      "discovery_scope": "global"
+    },
+    {
       "id": "sk-dreveny-kostol-vsetkych-svatych",
       "name": "Dřevěný kostel Všech svatých",
       "country_code": "SK",
@@ -20863,56 +20961,6 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "sk-dreveny-chram-bodruzal",
-      "name": "Dřevěný chrám v Bodružalu",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/dreveny-chram-bodruzal",
-      "source_file": "functions/[lang]/places/slovakia/dreveny-chram-bodruzal.js",
-      "coordinates": {
-        "lat": 49.35275,
-        "lon": 21.70744
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dřevěný chrám v Bodružalu",
-        "de": "Holzkirche von Bodružal",
-        "en": "Wooden Church of Bodružal",
-        "es": "Iglesia de madera de Bodružal",
-        "fr": "Église en bois de Bodružal",
-        "it": "Chiesa lignea di Bodružal",
-        "nl": "Houten kerk van Bodružal"
-      },
-      "aliases": [
-        "Dřevěný chrám v Bodružalu",
-        "Chrám svatého Mikuláša",
-        "Bodružal wooden church",
-        "Church of St Nicholas, Bodružal",
-        "Holzkirche von Bodružal",
-        "Iglesia de madera de Bodružal",
-        "Église en bois de Bodružal",
-        "Chiesa lignea di Bodružal",
-        "Houten kerk van Bodružal"
-      ],
-      "created_from": "user-approved standalone global landmark destination",
-      "discovery_scope": "global",
-      "editorial_notes": "Samostatná globální památková destinace bez umělé mateřské stránky malé obce Bodružal. Řeckokatolický chrám svatého Mikuláše byzantského obřadu byl postaven roku 1658 jako trojdílná roubená stavba s trojicí věží a šindelovou střechou. V interiéru se zachovaly zbytky nástěnných maleb z poloviny 18. století; ikonostas a ikony pocházejí z konce 18. století. Nejstarší zvon je datován rokem 1759. Areál byl komplexně rekonstruován roku 2004 a roku 2008 zapsán jako součást sériové památky UNESCO Wooden Churches of the Slovak part of the Carpathian Mountain Area. Souřadnice 49.35275, 21.70744 podle Slovakia.travel a UNESCO. Fotografie Bodruzal - Saint Nicholas Church.jpg, autor Ingo Mehling, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/places-to-go/charming-slovakia/st-nicolas-wooden-church-in-bodruzal ; https://whc.unesco.org/en/list/1273/maps/ ; https://drevenechramy.sk/en/drevene-chramy/svidnik-a-okolie/bodruzal/ ; https://commons.wikimedia.org/wiki/File:Bodruzal_-_Saint_Nicholas_Church.jpg"
     }
   ],
   "version": 552
