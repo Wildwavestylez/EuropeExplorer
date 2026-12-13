@@ -365,6 +365,7 @@ const loaders = {
   "sk-vodne-dielo-gabcikovo": () => import("../../data/geography/relations/sk-vodne-dielo-gabcikovo.json", { assert: { type: "json" } }),
   "sk-vrutky": () => import("../../data/geography/relations/sk-vrutky.json", { assert: { type: "json" } }),
   "sk-zilina": () => import("../../data/geography/relations/sk-zilina.json", { assert: { type: "json" } }),
+  "sk-zlate-moravce": () => import("../../data/geography/relations/sk-zlate-moravce.json", { assert: { type: "json" } }),
 };
 
 export async function getDestinationRelations(id) {
