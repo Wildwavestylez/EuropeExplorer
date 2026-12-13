@@ -521,4 +521,14 @@ První společně potvrzené destinace v pořadí výroby:
 503. Schloss Hartheim
 504. Pregarten
 505. Bad Zell
+506. Bad Ischl
+507. Laakirchen
+508. Hallstatt
+509. Bad Goisern am Hallstättersee
+510. Ebensee am Traunsee
+511. St. Wolfgang im Salzkammergut
+512. Traunkirchen
+513. Dachstein Krippenstein
+514. Gosauseen a Gosaukamm – společná destinace
+515. Almtal – Almsee a Cumberland Wildpark
 <!-- SEQUENCE_END -->
