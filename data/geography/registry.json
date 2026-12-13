@@ -1,5 +1,5 @@
 {
-  "registry_version": 504,
+  "registry_version": 505,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -18306,6 +18306,51 @@
       ],
       "editorial_notes": "Historické centrum Novohradu, poprvé písemně doložené roku 1247. Město vyrostlo na křižovatce obchodních cest; roku 1451 zde vojsko Jana Jiskry porazilo oddíly Jana Hunyadyho. Dominantou je neologická synagoga s kupolí, navržená Lipótem Baumhornem a postavená v letech 1924–1925; po rekonstrukci se znovu otevřela v roce 2016. Historické jádro kolem Kubínyiho náměstí je městskou památkovou zónou. Reprezentativní souřadnice odpovídají centru města, mapový výřez je zaměřen na Kubínyiho náměstí, v pěší vzdálenosti od hlavních památek.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-rimavska-sobota",
+      "name": "Rimavská Sobota",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/rimavska-sobota",
+      "source_file": "functions/[lang]/places/slovakia/rimavska-sobota.js",
+      "coordinates": {
+        "lat": 48.38345,
+        "lon": 20.01775
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rimavská Sobota",
+        "de": "Rimavská Sobota",
+        "en": "Rimavská Sobota",
+        "es": "Rimavská Sobota",
+        "fr": "Rimavská Sobota",
+        "it": "Rimavská Sobota",
+        "nl": "Rimavská Sobota"
+      },
+      "aliases": [
+        "Rimavská Sobota, Slovakia",
+        "Rimavska Sobota, Slovakia",
+        "Rimaszombat",
+        "Rimavská Sobota, Slovensko"
+      ],
+      "editorial_notes": "Historické město na řece Rimavě v oblasti Malohont, součásti širšího Gemeru. Název připomíná středověké sobotní trhy; nejstarší písemná zmínka o Rymoa Zumbota pochází z roku 1270 a městské právo podle vzoru Budína získalo roku 1335. V 16. a 17. století oblast ovládali Osmané a pevnost Sobôtka sloužila jako správní centrum. Historické jádro tvoří Hlavné námestie s měšťanskými domy, radnicí a kostely sv. Jana Křtitele, reformované a evangelické církve. Bývalý župní dům připomíná správní význam města; regionální dějiny uchovává Gemersko-malohontské muzeum. Reprezentativní bod je na Hlavném námestí.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     }
   ],
   "version": 404
