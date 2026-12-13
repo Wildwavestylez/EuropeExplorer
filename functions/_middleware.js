@@ -1,4 +1,6 @@
-const UMAMI_SCRIPT = '<script defer src="https://cloud.umami.is/script.js" data-website-id="a2b9d8bc-8432-479e-9c6c-e7537194aa51"></script>'
+const UMAMI_ID = 'a2b9d8bc-8432-479e-9c6c-e7537194aa51'
+const UMAMI_SCRIPT = `<script defer src="https://cloud.umami.is/script.js" data-website-id="${UMAMI_ID}"></script>`
+const CONTROL_SCRIPT = '<script defer src="/umami-control.js"></script>'
 
 function withHtmlBody(body, response) {
   const headers = new Headers(response.headers)
@@ -20,16 +22,19 @@ export async function onRequest(context) {
     return response
   }
 
-  const html = await response.text()
-
-  // The main SPA already includes Umami in index.html. Avoid duplicate pageviews.
-  if (html.includes('data-website-id="a2b9d8bc-8432-479e-9c6c-e7537194aa51"')) {
-    return withHtmlBody(html, response)
-  }
-
-  const headEnd = html.search(/<\/head\s*>/i)
+  let html = await response.text()
+  const headEnd = html.search(/<\\/head\\s*>/i)
   if (headEnd < 0) return withHtmlBody(html, response)
 
-  const updated = html.slice(0, headEnd) + UMAMI_SCRIPT + html.slice(headEnd)
-  return withHtmlBody(updated, response)
+  const head = html.slice(0, headEnd)
+  const hasUmami = html.includes(`data-website-id="${UMAMI_ID}"`)
+  const hasControl = html.includes('src="/umami-control.js"')
+  let additions = ''
+
+  // Load the preference helper before Umami's deferred tracker.
+  if (!hasControl) additions += CONTROL_SCRIPT
+  if (!hasUmami) additions += UMAMI_SCRIPT
+
+  if (additions) html = html.slice(0, headEnd) + additions + html.slice(headEnd)
+  return withHtmlBody(html, response)
 }
