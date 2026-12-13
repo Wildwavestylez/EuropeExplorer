@@ -154,7 +154,7 @@ const T={
     "fact": "Op de route naar Dobroč loopt het spoor tussen de tribunes en het voetbalveld door, midden over het sportterrein.",
     "imageAlt": "Historische stoomlocomotief in het openluchtmuseum over bosbouw in Vydrovo",
     "visitorTitle": "Actuele bezoekersinformatie",
-    "visitorNote": "Belangrijk voor 2026: volgens de officiële dienstregeling blijft de toegangspoort van het bosbouwmuseum in Vydrovo gesloten. De treinen rijden nog wel het dal in, maar stoppen niet om passagiers bij de tussenliggende museumhaltes te laten in- of uitstappen. Controleer vóór vertrek de actuele informatie van de exploitant. Volgens de exploitant is het spoorwegmuseum bij station Čierny Balog het hele jaar geopend.",
+    "visitorNote": "Belangrijk voor 2026: volgens de officiële dienstregeling is de toegangspoort van het bosbouwmuseum in Vydrovo gesloten en blijft het terrein niet toegankelijk. De treinen rijden nog wel het dal in, maar stoppen niet om passagiers bij de tussenliggende museumhaltes te laten in- of uitstappen. Controleer vóór vertrek de actuele informatie van de exploitant. Volgens de exploitant is het spoorwegmuseum bij station Čierny Balog het hele jaar geopend.",
     "officialLabel": "Officiële dienstregeling en exploitatie",
     "museumLabel": "Museum van de Čierny-Hron-spoorlijn",
     "tourismLabel": "Slovakia.travel – spoorweginformatie",
