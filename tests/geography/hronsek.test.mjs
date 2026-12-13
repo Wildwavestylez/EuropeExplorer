@@ -13,7 +13,8 @@ const sitemap=readFileSync(new URL("../../public/sitemap.xml",import.meta.url),"
 test("Hronsek has seven localized SSR landmark pages",async()=>{
  assert.ok(destination);assert.equal(destination.type,"landmark");assert.equal(destination.parent_id,"sk-banska-bystrica");
  assert.equal(destination.discovery_scope,"local_cluster");assert.equal(destination.local_discovery_mode,"nearest_eight");assert.equal(destination.local_discovery_group,"landmarks");
- assert.equal(destination.route,"/places/slovakia/hronsek");assert.deepEqual(destination.coordinates,{lat:48.64897,lon:19.15491});
+ assert.equal(destination.route,"/places/slovakia/hronsek");
+ assert.ok(destination.aliases.includes("Hronsek Evangelical Wooden Church"));assert.deepEqual(destination.coordinates,{lat:48.64897,lon:19.15491});
  for(const lang of locales){
   const response=await route.onRequestGet({params:{lang}});assert.equal(response.status,200,lang);
   const html=await response.text();
