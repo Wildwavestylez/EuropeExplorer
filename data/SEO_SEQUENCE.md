@@ -150,7 +150,7 @@ První společně potvrzené destinace v pořadí výroby:
 133. Budatínský hrad – samostatná turistická destinace — HOTOVO
 134. Nitra — HOTOVO
 135. Komárno — HOTOVO
-136. Levice
+136. Levice — HOTOVO
 137. Nové Zámky
 138. Šaľa
 139. Topoľčany
