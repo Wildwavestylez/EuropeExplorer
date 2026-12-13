@@ -46,7 +46,7 @@ test('Spiš Castle and Spiš Chapter participates in the Europe-wide nearest-eig
   }
 })
 
-test('The destination is present in all seven sitemap locales exactly once', async () => {
+test('The destination is present in all seven sitemap locales exactly once in the public sitemap', async () => {
   const {readFileSync}=await import('node:fs')
   const sitemap=readFileSync(new URL('../../public/sitemap.xml',import.meta.url),'utf8')
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
