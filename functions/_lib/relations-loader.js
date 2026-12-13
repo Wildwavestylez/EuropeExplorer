@@ -297,6 +297,7 @@ const loaders = {
   "sk-bytca": () => import("../../data/geography/relations/sk-bytca.json", { assert: { type: "json" } }),
   "sk-cadca": () => import("../../data/geography/relations/sk-cadca.json", { assert: { type: "json" } }),
   "sk-cerveny-kamen": () => import("../../data/geography/relations/sk-cerveny-kamen.json", { assert: { type: "json" } }),
+  "sk-cerveny-klastor": () => import("../../data/geography/relations/sk-cerveny-klastor.json", { assert: { type: "json" } }),
   "sk-chopok": () => import("../../data/geography/relations/sk-chopok.json", { assert: { type: "json" } }),
   "sk-ciernohronska-zeleznica": () => import("../../data/geography/relations/sk-ciernohronska-zeleznica.json", { assert: { type: "json" } }),
   "sk-demanovske-jaskyne": () => import("../../data/geography/relations/sk-demanovske-jaskyne.json", { assert: { type: "json" } }),
