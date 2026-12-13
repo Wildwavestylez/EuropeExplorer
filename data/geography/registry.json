@@ -18131,6 +18131,49 @@
       ],
       "editorial_notes": "Město v Podpoľaní založené roku 1638 na panství Vígľaš, pod sopečným masivem Poľany. V roce 1811 získalo právo pořádat trhy a jarmarky; městský statut má od roku 1965. Region je známý vyřezávanými a malovanými dřevěnými kříži, výšivkou, řezbářstvím, fujarou a Folklorními slavnostmi pod Poľanou. V centru stojí klasicistní kostel sv. Františka z Assisi. Podpoľanské muzeum přibližuje místní kulturu; v okolí leží archeologická lokalita Kaľamárka. Reprezentativní souřadnice odpovídají poloze kostela sv. Františka z Assisi v historickém centru.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-krupina",
+      "name": "Krupina",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/krupina",
+      "source_file": "functions/[lang]/places/slovakia/krupina.js",
+      "coordinates": {
+        "lat": 48.354067,
+        "lon": 19.066927
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krupina",
+        "de": "Krupina",
+        "en": "Krupina",
+        "es": "Krupina",
+        "fr": "Krupina",
+        "it": "Krupina",
+        "nl": "Krupina"
+      },
+      "aliases": [
+        "Krupina, Slovakia",
+        "Krupina, Slovensko",
+        "Krupina (Slovakia)"
+      ],
+      "editorial_notes": "Jedno z nejstarších slovenských měst, městská privilegia získalo roku 1238. Středověké jádro se rozvinulo kolem románského kostela Narodenia Panny Márie a Svätotrojičného náměstí. Vartovka, kamenná strážní věž z doby kolem roku 1564, je výraznou připomínkou obrany proti osmanským vpádům a dnes slouží jako rozhledna. Na náměstí stojí barokní morový sloup z roku 1752 a historická radnice. Krupina je rodištěm básníka Andreje Sládkoviče. Reprezentativní souřadnice odpovídají Svätotrojičnému náměstí.",
+      "created_from": "city_landing_page"
     }
   ],
   "version": 404

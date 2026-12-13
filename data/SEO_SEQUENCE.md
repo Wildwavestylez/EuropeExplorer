@@ -164,7 +164,7 @@ První společně potvrzené destinace v pořadí výroby:
 147. Banská Štiavnica — HOTOVO
 148. Brezno — HOTOVO
 149. Detva — HOTOVO
-150. Krupina
+150. Krupina — HOTOVO
 151. Lučenec
 152. Poltár
 153. Revúca
