@@ -1016,4 +1016,11 @@ První společně potvrzené destinace v pořadí výroby:
 999. Kloster Rheinau – barokní klášterní areál na ostrově v Rýnu
 1000. Bundesrepublik Deutschland – hlavní stránka Německa jako evropské země a rozcestník pro německé regiony, města a turistické destinace
 1001. Freistaat Bayern – spolková země Německa s Mnichovem, Alpami, historickými městy, hrady a jezerní krajinou
+1002. Oberbayern – regionální rozcestník (vládní okrsek Bavorska)
+1003. Niederbayern – regionální rozcestník (vládní okrsek Bavorska)
+1004. Oberpfalz – regionální rozcestník (vládní okrsek Bavorska)
+1005. Oberfranken – regionální rozcestník (vládní okrsek Bavorska)
+1006. Mittelfranken – regionální rozcestník (vládní okrsek Bavorska)
+1007. Unterfranken – regionální rozcestník (vládní okrsek Bavorska)
+1008. Schwaben – regionální rozcestník (vládní okrsek Bavorska)
 <!-- SEQUENCE_END -->
