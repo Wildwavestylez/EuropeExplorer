@@ -197,7 +197,7 @@ První společně potvrzené destinace v pořadí výroby:
 180. Medzilaborce — HOTOVO
 181. Poprad — HOTOVO
 182. Prešov — HOTOVO
-183. Sabinov
+183. Sabinov — HOTOVO
 184. Snina
 185. Stará Ľubovňa
 186. Stropkov
