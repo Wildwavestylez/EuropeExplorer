@@ -99,6 +99,68 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-stropkov",
+      "name": "Stropkov",
+      "route": "/places/slovakia/stropkov",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.20178,
+        "lon": 21.65316
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stropkov",
+        "de": "Stropkov",
+        "en": "Stropkov",
+        "es": "Stropkov",
+        "fr": "Stropkov",
+        "it": "Stropkov",
+        "nl": "Stropkov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-svidnik",
+      "name": "Svidník",
+      "route": "/places/slovakia/svidnik",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.30666,
+        "lon": 21.569222
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Svidník",
+        "de": "Svidník",
+        "en": "Svidník",
+        "es": "Svidník",
+        "fr": "Svidník",
+        "it": "Svidník",
+        "nl": "Svidník"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
