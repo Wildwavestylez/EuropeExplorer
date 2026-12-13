@@ -160,7 +160,7 @@ První společně potvrzené destinace v pořadí výroby:
 143. Šurany — HOTOVO
 144. Šahy — HOTOVO
 145. Nitriansky hrad — HOTOVO
-146. Hrad Gýmeš
+146. Hrad Gýmeš — HOTOVO
 147. Banská Štiavnica
 148. Brezno
 149. Detva
