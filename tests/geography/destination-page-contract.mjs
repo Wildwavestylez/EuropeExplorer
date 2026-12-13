@@ -354,6 +354,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/stropkov.js', slug: '/places/slovakia/stropkov', name: 'Stropkov', lat: '49.20178', lon: '21.65316', mapLat: '49.20178', mapLon: '21.65316', entityType: 'City' },
 
   { file: 'slovakia/svidnik.js', slug: '/places/slovakia/svidnik', name: 'Svidník', lat: '49.306660', lon: '21.569222', mapLat: '49.306660', mapLon: '21.569222', entityType: 'City' },
+  { file: 'slovakia/vranov-nad-toplou.js', slug: '/places/slovakia/vranov-nad-toplou', name: 'Vranov nad Topľou', lat: '48.887500', lon: '21.685278', mapLat: '48.892110', mapLon: '21.680580', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
