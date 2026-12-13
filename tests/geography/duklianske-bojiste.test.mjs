@@ -11,8 +11,8 @@ import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from "./destina
 
 const slug = "/places/slovakia/duklianske-bojiste";
 const parentRoute = "/places/slovakia/svidnik";
-const lat = "49.414698";
-const lon = "21.699983";
+const lat = "49.414722";
+const lon = "21.698611";
 const photoPage = "https://commons.wikimedia.org/wiki/File:Dukelsk%C3%BD_pam%C3%A4tn%C3%ADk_(by_Pudelek).jpg";
 const photoSrc = "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Dukelsk%C3%BD_pam%C3%A4tn%C3%ADk_%28by_Pudelek%29.jpg/1280px-Dukelsk%C3%BD_pam%C3%A4tn%C3%ADk_%28by_Pudelek%29.jpg";
 const licenseUrl = "https://creativecommons.org/licenses/by-sa/4.0/";
