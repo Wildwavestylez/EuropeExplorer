@@ -1,5 +1,5 @@
 {
-  "registry_version": 582,
+  "registry_version": 583,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -20469,6 +20469,53 @@
       "discovery_scope": "global",
       "created_from": "new_natural_destination_landing_page",
       "editorial_notes": "Samostatná přírodní turistická destinace, národní přírodní památka v Národní přírodní rezervaci Belianske Tatry na území TANAP, nikoli město ani podstránka Tatranské Kotliny, Spišské Belé či Vysokých Tater. Jeskyně leží na severním svahu Kobylího vrchu ve východní části Belianských Tater; vchod je v nadmořské výšce 890 m. Vstupní části znali zlatokopové již v první polovině 18. století. Do hlubších prostor pronikli horští vůdci Johan Britz a Július Husz 22. července 1881; veřejnosti byla zpřístupněna roku 1882 a elektricky osvětlena roku 1896. Celková délka jeskyně je 3 829 m, prohlídková trasa 1 370 m a trvá přibližně 70 minut. Charakteristické jsou sintrové vodopády, pagodovité stalagmity, jezírka, Palmová síň a Hudební síň. Reprezentativní souřadnice: 49.2288017, 20.3115997 podle Správy slovenských jeskyní; mapový výřez zoom 16. Hero fotografie: Belianska jaskyna Palmova sien stalagmity.jpg, autor Rafał Kozubek, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.ssj.sk/sk/jaskyna/2-belianska-jaskyna ; https://www.ssj.sk/sk/documentloader.php?filename=belj_sk.pdf&id=647 ; https://slovakia.travel/belianska-jaskyna ; https://commons.wikimedia.org/wiki/File:Belianska_jaskyna_Palmova_sien_stalagmity.jpg. Discovery scope: global."
+    },
+    {
+      "id": "sk-popradske-pleso-symbolicky-cintorin",
+      "name": "Popradské pleso a Symbolický cintorín",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/popradske-pleso-symbolicky-cintorin",
+      "source_file": "functions/[lang]/places/slovakia/popradske-pleso-symbolicky-cintorin.js",
+      "coordinates": {
+        "lat": 49.1535602,
+        "lon": 20.0798558
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Popradské pleso a Symbolický cintorín",
+        "de": "Popradské Pleso und der Symbolische Friedhof",
+        "en": "Popradské Pleso and the Symbolic Cemetery",
+        "es": "Popradské pleso y el Cementerio Simbólico",
+        "fr": "Popradské pleso et le cimetière symbolique",
+        "it": "Popradské pleso e il Cimitero simbolico",
+        "nl": "Popradské pleso en de Symbolische Begraafplaats"
+      },
+      "aliases": [
+        "Popradské pleso",
+        "Rybie pleso",
+        "Popradské Pleso",
+        "Symbolický cintorín pod Ostrvou",
+        "Symbolický cintorín pri Popradskom plese",
+        "Popradské Pleso and Symbolic Cemetery"
+      ],
+      "discovery_scope": "global",
+      "created_from": "new_natural_destination_landing_page",
+      "editorial_notes": "Samostatná přírodní turistická destinace spojující ledovcové Popradské pleso a nedaleký Symbolický cintorín pod Ostrvou; nejde o město ani podstránku Popradu, Štrbského Plesa nebo Vysokých Tater. Popradské pleso leží v Mengusovské dolině ve výšce přibližně 1 494,3 m n. m., má rozlohu 6,88 ha a maximální hloubku přibližně 17,6 m. Dříve se nazývalo Rybie pleso; odtéká z něj řeka Poprad. Symbolický cintorín se nachází v limbovém háji pod Ostrvou ve výšce přibližně 1 525 m. Myšlenku pietního místa obětem hor prosazoval český malíř a horolezec Otakar Štáfl spolu s Alojzem Lutonským; první vzpomínková slavnost se konala roku 1936 a areál byl oficiálně otevřen 11. srpna 1940. Nejde o pohřebiště, ale o památník s deskami jmen obětí hor, detvianskými vyřezávanými kříži a kaplí. Reprezentativní souřadnice Popradského plesa: 49.1535602,20.0798558 podle Prešov Region Travel; mapový výřez zoom 15 zahrnuje i cintorín jižně od jezera. Hero fotografie: Popradské pleso, Vysoké Tatry, Slovakia (Unsplash).jpg, autor Marek Levák, Wikimedia Commons, CC0 1.0. Zdroje: https://regiontatry.sk/plesa/popradske-pleso ; https://www.tatry.sk/tipy-na-vylety/muzea-a-galerie/symbolicky-cintorin/ ; https://presovregion.travel/vylet/popradske-pleso/ ; https://commons.wikimedia.org/wiki/File:Popradské_pleso,_Vysoké_Tatry,_Slovakia_(Unsplash).jpg."
     }
   ],
   "version": 550
