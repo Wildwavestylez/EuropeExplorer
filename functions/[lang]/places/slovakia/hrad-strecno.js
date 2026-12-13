@@ -143,7 +143,7 @@ function mapUrl(lang) {
 
 function breadcrumbHtml(lang) {
   return '<nav class="eyebrow breadcrumb" aria-label="Breadcrumb">' +
-    '<a href="/' + lang + '/places/czechia">' + escapeHtml(COUNTRY[lang]) + '</a>' +
+    '<a href="/' + lang + '/places/slovakia">' + escapeHtml(COUNTRY[lang]) + '</a>' +
     '<span aria-hidden="true">›</span>' +
     '<span aria-current="page">' + escapeHtml(LANGS[lang].name) + '</span></nav>'
 }

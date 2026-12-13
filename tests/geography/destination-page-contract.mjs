@@ -306,6 +306,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/hrad-vrsatec.js', slug: '/places/slovakia/hrad-vrsatec', name: 'Hrad Vršatec', lat: '49.064444', lon: '18.153333', mapLat: '49.064444', mapLon: '18.153333', entityType: 'TouristAttraction' },
   { file: 'slovakia/hrad-lednica.js', slug: '/places/slovakia/hrad-lednica', name: 'Hrad Lednica', lat: '49.110556', lon: '18.211389', mapLat: '49.110556', mapLon: '18.211389', entityType: 'TouristAttraction' },
   { file: 'slovakia/hrad-tematin.js', slug: '/places/slovakia/hrad-tematin', name: 'Hrad Tematín', lat: '48.67722', lon: '17.92944', mapLat: '48.67722', mapLon: '17.92944', entityType: 'TouristAttraction' },
+  { file: 'slovakia/hrad-strecno.js', slug: '/places/slovakia/hrad-strecno', name: 'Hrad Strečno', lat: '49.1745631', lon: '18.8621633', mapLat: '49.1745631', mapLon: '18.8621633', entityType: 'TouristAttraction' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
