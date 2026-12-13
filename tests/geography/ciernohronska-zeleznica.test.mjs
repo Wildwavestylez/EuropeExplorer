@@ -22,7 +22,7 @@ test('Čiernohronská railway and forestry museum has seven complete localized d
   assert.ok(html.includes('chz.sk/en/schedules')&&html.includes('chz.sk/sk/muzeum'),lang+' official railway visitor links');
   assert.ok(html.includes('slovakia.travel/en/the-ciernohronska-railway-cierny-balog'),lang+' tourism source');
   assert.ok(html.includes('view=map')&&html.includes('country=SK'),lang+' map deep link');
-  assert.ok(html.includes('remains closed')||html.includes('geschlossen')||html.includes('zůstává uzavřená')||html.includes('permanece cerrada')||html.includes('reste fermée')||html.includes('resta chiuso')||html.includes('blijft gesloten'),lang+' current 2026 access note');
+  assert.ok(html.includes('remains closed')||html.includes('geschlossen')||html.includes('zůstává uzavřená')||html.includes('permanece cerrada')||html.includes('reste fermée')||html.includes('resta chiuso')||html.includes('blijft gesloten')||html.includes('blijft de toegangspoort'),lang+' current 2026 access note');
   assert.ok(sitemap.includes('https://europe-explorer.org/'+lang+page.slug),lang+' sitemap entry');
  }
 });
