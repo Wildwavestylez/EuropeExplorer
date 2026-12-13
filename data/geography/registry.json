@@ -1,5 +1,5 @@
 {
-  "registry_version": 576,
+  "registry_version": 577,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -20184,6 +20184,53 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace v historickém Šariši na horním toku Torysy. První přímá písemná zmínka pochází z roku 1312; název Sedem líp (Sedm lip) připomíná lipový symbol města. Lipany náležely ke kamenickému hradnímu panství a díky obchodní cestě a trhům patřily v 16. století k významným šarišským městečkům. Dominantou historického centra je kostel sv. Martina, jehož počátky sahají na přelom 13. a 14. století; uchovává gotickou Pietu a pozdně gotický hlavní oltář z dílny Mistra Pavla z Levoče z let přibližně 1512–1520. Město postihl velký požár roku 1880. Reprezentativní bod: 49.15453,20.96339; mapový výřez zoom 16 (Námestie sv. Martina). Hero fotografie kostela sv. Martina: Bednarcakovad, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.lipany.sk/10992/historia ; https://www.lipany.sk/11016/dejiny-lipian ; https://www.regionsaris.sk/en/nabozensky-turizmus/kostol-sv-martina-lipany/ ; https://commons.wikimedia.org/wiki/File:Kostol_sv._Martina_z_Tours.jpg Sedmijazyčná landing page představuje obchodní historii města, kostel sv. Martina a jeho gotické umělecké dědictví; fotografie kostela je opatřena atribucí Bednarcakovad a licencí CC BY-SA 4.0."
+    },
+    {
+      "id": "sk-podolinec",
+      "name": "Podolínec",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/podolinec",
+      "source_file": "functions/[lang]/places/slovakia/podolinec.js",
+      "coordinates": {
+        "lat": 49.2575,
+        "lon": 20.53417
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Podolínec",
+        "de": "Podolínec",
+        "en": "Podolínec",
+        "es": "Podolínec",
+        "fr": "Podolínec",
+        "it": "Podolínec",
+        "nl": "Podolínec"
+      },
+      "aliases": [
+        "Podolínec",
+        "Podolinec",
+        "Pudlein",
+        "Podolin",
+        "Podolincz",
+        "Podolínec, Slovakia"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace historického Spiše na levém břehu Popradu, bez umělé nadřazené stránky. Osídlení je doloženo před 12. stoletím; listina z roku 1235 uvádí zdejší farní kostel. Václav II. udělil městu 6. listopadu 1292 rozsáhlá privilegia podle magdeburského práva včetně práva opevnění a skladu; roku 1412 je Zikmund Lucemburský povýšil mezi svobodná královská města. Historické jádro tvoří Mariánské náměstí, měšťanské domy a zbytky hradeb. Kostel Nanebevzetí Panny Marie pochází z konce 13. století; vedle něj stojí renesanční zvonice z roku 1659 se zvonem z roku 1392. Piaristický klášter a kolej byly založeny roku 1642 a dokončeny v polovině 17. století; vzdělanostní tradice dala městu přezdívku Atény nad Popradem. Reprezentativní mapový bod: 49.2575,20.53417; zoom 16 (Mariánské náměstí). Hero fotografie: Mariánské náměstí s kostelem a zvonicí, Andrej Macko, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.podolinec.eu/historia/ ; https://www.podolinec.eu/vzacne-dokumenty/ ; https://slovakia.travel/en/podolinec ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_8c50f5b8-21db-48c4-8925-0cb6676b44cd ; https://commons.wikimedia.org/wiki/File:Podol%C3%ADnec_0111628.jpg"
     }
   ],
   "version": 550
