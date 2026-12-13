@@ -182,7 +182,22 @@ jobs:
             echo "Generated geography shards already match the committed files."
           else
             git commit -m "Regenerate generated geography discovery shards"
-            git push origin HEAD:${GITHUB_REF_NAME}
+            # The branch may advance while geography generation runs. Rebase the
+            # generated commit onto the latest branch before pushing, retrying
+            # if another concurrent commit wins the race.
+            for attempt in 1 2 3; do
+              git fetch origin "${GITHUB_REF_NAME}"
+              if ! git rebase "origin/${GITHUB_REF_NAME}"; then
+                echo "::error::Generated geography changes conflict with newer branch content."
+                exit 1
+              fi
+              if git push origin HEAD:"${GITHUB_REF_NAME}"; then
+                exit 0
+              fi
+              echo "Push attempt ${attempt} lost a branch-update race; retrying."
+            done
+            echo "::error::Could not push generated geography changes after three attempts."
+            exit 1
           fi
 
       - name: Verify local landmark relation artifacts are committed
