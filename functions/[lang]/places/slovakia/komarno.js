@@ -3,8 +3,8 @@ import { destinationDiscoveryHtml } from "../../../_lib/destination-discovery.js
 
 const SITE = "https://europe-explorer.org";
 const SLUG = "/places/slovakia/komarno";
-const CENTER = { lat: "47.75770", lon: "18.12940", zoom: "16" };
-const CITY = { lat: 47.75770, lon: 18.12940 };
+const CENTER = { lat: "47.75709", lon: "18.12950", zoom: "16" };
+const CITY = { lat: 47.75709, lon: 18.12950 };
 const NAME = "Komárno";
 const PHOTO = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Kom%C3%A1rno_Old_Fortress.jpg/1280px-Kom%C3%A1rno_Old_Fortress.jpg",
