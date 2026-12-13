@@ -224,7 +224,7 @@ test('a local-only registry addition rebuilds the isolated landmark graph withou
   assert.equal(plan.runSpatial, false)
   assert.equal(plan.runSpatialTests, false)
   assert.equal(plan.runBuild, true)
-  assert.ok(plan.tests.includes('local-landmark-discovery.test.mjs'))
+  assert.equal(plan.tests.includes('local-landmark-discovery.test.mjs'), false, 'changed local relation shards select only their destination tests')
   assert.equal(plan.tests.includes('destination-discovery.test.mjs'), false)
 })
 
