@@ -679,4 +679,10 @@ První společně potvrzené destinace v pořadí výroby:
 661. Defereggental – tradiční horské údolí s historickým osídlením a alpskou krajinou
 662. Villgratental a Oberstalleralm – horské údolí a historická skupina alpských usedlostí
 663. Lienzer Dolomiten a Tristacher See – vápencové horské masivy, horská jezera a alpská krajina
+664. Burgenwelt Ehrenberg – středověký hradní komplex s pevnostmi, opevněním a historickou celní stanicí
+665. Vils – historické městečko na hranici s hradem Vilsegg a městským jádrem
+666. Elbigenalp – kulturní centrum Lechtalu s řezbářskou tradicí a příběhem Geierwally
+667. Holzgau – historická obec s malovanými domy, kostelem a visutým mostem přes Höhenbachtal
+668. Pinswang a Fürstenweg – historická obec, hradní pozůstatky a stará cesta v pohraniční krajině
+669. Plansee a Heiterwanger See – společná alpská jezerní krajina
 <!-- SEQUENCE_END -->
