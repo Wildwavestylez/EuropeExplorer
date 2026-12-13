@@ -1,5 +1,5 @@
 {
-  "registry_version": 575,
+  "registry_version": 576,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -20137,7 +20137,54 @@
       ],
       "created_from": "city_landing_page",
       "editorial_notes": "Historické město v okrese Kežmarok v Prešovském kraji, na obchodních cestách pod Belianskými Tatrami. Nejstarší dochovaná písemná zmínka pochází z roku 1263; roku 1271 získalo městská práva a stalo se součástí společenství spišských německých měst. Historické centrum zahrnuje kostel sv. Antona Pustovníka ze 13. století, radnici, renesanční zvonici z let 1589–1590 a Mariánský sloup z roku 1729; městská památková zóna byla vyhlášena roku 2005. Rodák Jozef Maximilián Petzval (1807–1891) byl matematik, fyzik a průkopník moderní fotografické optiky; jeho rodný dům hostí muzeum fotografie a optiky. Od 1. ledna 1972 je součástí města Strážky s renesančním kaštieľem z let 1570–1590, anglickým parkem a galerií Slovenské národní galerie věnovanou Ladislavu Mednyánszkému. Spišská Belá získala městská práva roku 1271; roku 1811 měla privilegium pořádat sedm výročních trhů. Reprezentativní mapový bod: 49.185833,20.456667; zoom 16 (historické centrum). Hero fotografie: kostel sv. Antona Pustovníka, Petr Vilgus, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://spisskabela.sk/mesto/ ; https://spisskabela.sk/mesto/historia-mesta/ ; https://spisskabela.sk/historicka-cesta-mestom/renesancna-zvonica/ ; https://spisskabela.sk/navstevnik/galerie-a-muzea/muzeum-jozefa-maximiliana-petzvala/ ; https://spisskabela.sk/navstevnik/galerie-a-muzea/sng-kastiel-strazky/ ; https://commons.wikimedia.org/wiki/File:Spisska_Bela_kostel.JPG. Discovery scope: global. The route exposes reusable hero image metadata as PHOTO for the generated destination discovery index. Sedmijazyčná landing page představuje historické centrum, Petzvalovo muzeum a Strážky; hero fotografie zobrazuje kostel sv. Antona Pustovníka."
+    },
+    {
+      "id": "sk-lipany",
+      "name": "Lipany",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/lipany",
+      "source_file": "functions/[lang]/places/slovakia/lipany.js",
+      "coordinates": {
+        "lat": 49.15453,
+        "lon": 20.96339
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lipany",
+        "de": "Lipany",
+        "en": "Lipany",
+        "es": "Lipany",
+        "fr": "Lipany",
+        "it": "Lipany",
+        "nl": "Lipany"
+      },
+      "aliases": [
+        "Lipany",
+        "Lipany, Slovakia",
+        "Lipany, Slovensko",
+        "Héthárs",
+        "Siebenlinden",
+        "Lipiany"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace v historickém Šariši na horním toku Torysy. První přímá písemná zmínka pochází z roku 1312; název Sedem líp (Sedm lip) připomíná lipový symbol města. Lipany náležely ke kamenickému hradnímu panství a díky obchodní cestě a trhům patřily v 16. století k významným šarišským městečkům. Dominantou historického centra je kostel sv. Martina, jehož počátky sahají na přelom 13. a 14. století; uchovává gotickou Pietu a pozdně gotický hlavní oltář z dílny Mistra Pavla z Levoče z let přibližně 1512–1520. Město postihl velký požár roku 1880. Reprezentativní bod: 49.15453,20.96339; mapový výřez zoom 16 (Námestie sv. Martina). Hero fotografie kostela sv. Martina: Bednarcakovad, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.lipany.sk/10992/historia ; https://www.lipany.sk/11016/dejiny-lipian ; https://www.regionsaris.sk/en/nabozensky-turizmus/kostol-sv-martina-lipany/ ; https://commons.wikimedia.org/wiki/File:Kostol_sv._Martina_z_Tours.jpg"
     }
   ],
-  "version": 549
+  "version": 550
 }
