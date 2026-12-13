@@ -836,4 +836,16 @@ První společně potvrzené destinace v pořadí výroby:
 818. Stopy dinosaurů v Courtedoux – významné paleontologické naleziště
 819. Château de Pleujouse – středověký hrad v krajině Ajoie
 820. Gorges du Pichoux – vápencová soutěska v pohoří Jura
+821. Glarus – hlavní město kantonu, historické centrum, náměstí Landsgemeindeplatz a horská kulisa
+822. Braunwald – bezautomobilové horské středisko s lanovkami a alpskými panoramaty
+823. Elm – horská destinace pod Tschingelhörnern v oblasti UNESCO Sardona
+824. Näfels – historické městečko spojené s bitvou u Näfels a renesančním palácem Freulerpalast
+825. Tektonikarena Sardona – přírodní dědictví UNESCO a jedinečná geologická krajina Alp
+826. Martinsloch a Tschingelhörner – slavné skalní okno a výrazná horská formace nad Elmem
+827. Klöntalersee – ikonické horské jezero v kantonu Glarus
+828. Oberblegisee – vysokohorské jezero s výhledy na masiv Glärnisch
+829. Berglistüber – impozantní vodopád u Linthalu
+830. Mettmen a Freiberg Kärpf – horská oblast s jezerem Garichti a přírodní rezervací
+831. Freulerpalast – renesanční palác a muzeum historie kantonu v Näfels
+832. Landesplattenberg Engi – historický břidlicový důl a průmyslové dědictví regionu
 <!-- SEQUENCE_END -->
