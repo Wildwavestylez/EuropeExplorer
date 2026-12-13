@@ -400,6 +400,7 @@ const loaders = {
   "sk-velky-meder": () => import("../../data/geography/relations/sk-velky-meder.json", { assert: { type: "json" } }),
   "sk-viglassky-zamok": () => import("../../data/geography/relations/sk-viglassky-zamok.json", { assert: { type: "json" } }),
   "sk-vodne-dielo-gabcikovo": () => import("../../data/geography/relations/sk-vodne-dielo-gabcikovo.json", { assert: { type: "json" } }),
+  "sk-vranov-nad-toplou": () => import("../../data/geography/relations/sk-vranov-nad-toplou.json", { assert: { type: "json" } }),
   "sk-vrutky": () => import("../../data/geography/relations/sk-vrutky.json", { assert: { type: "json" } }),
   "sk-zarnovica": () => import("../../data/geography/relations/sk-zarnovica.json", { assert: { type: "json" } }),
   "sk-ziar-nad-hronom": () => import("../../data/geography/relations/sk-ziar-nad-hronom.json", { assert: { type: "json" } }),
