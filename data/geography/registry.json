@@ -1,5 +1,5 @@
 {
-  "registry_version": 508,
+  "registry_version": 509,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -18486,6 +18486,54 @@
         "Žarovnica"
       ],
       "editorial_notes": "Historické město na středním toku Hronu mezi Štiavnickými vrchy, Pohronským Inovcem a Vtáčnikem. První písemná zmínka je z roku 1332; význam sídla posílilo přenesení mýta z Voznice roku 1343. Název se pravděpodobně vztahuje ke kamenným žarnovům, mlýnským kamenům opracovávaným v okolí. Po získání hradu Revište rodem Dóci vznikl v Žarnovici kolem let 1480–1485 pozdně gotický městský zámek. Hrad Revište střežil obchodní cestu údolím Hronu; po vypálení roku 1677 a požáru od blesku roku 1792 z něj zůstala zřícenina. Mapový výřez je zaměřen na historické centrum a náměstí SNP.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-ziar-nad-hronom",
+      "name": "Žiar nad Hronom",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/ziar-nad-hronom",
+      "source_file": "functions/[lang]/places/slovakia/ziar-nad-hronom.js",
+      "coordinates": {
+        "lat": 48.58512,
+        "lon": 18.86318
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Žiar nad Hronom",
+        "de": "Žiar nad Hronom",
+        "en": "Žiar nad Hronom",
+        "es": "Žiar nad Hronom",
+        "fr": "Žiar nad Hronom",
+        "it": "Žiar nad Hronom",
+        "nl": "Žiar nad Hronom"
+      },
+      "aliases": [
+        "Žiar nad Hronom, Slovakia",
+        "Ziar nad Hronom, Slovakia",
+        "Žiar nad Hronom, Slovensko",
+        "Svätý Kríž",
+        "Svätý Kríž nad Hronom",
+        "Heiligenkreuz an der Gran",
+        "Garamszentkereszt"
+      ],
+      "editorial_notes": "Historické město v údolí Hronu, písemně doložené roku 1075 jako Svätý Kríž; roku 1246 získalo městecká privilegia. Dominantou je biskupský kaštieľ, středověká pevnost přestavěná kolem roku 1631 kardinálem Petrem Pázmáněm na sídlo ostřihomských arcibiskupů. V letech 1851–1869 zde žil biskup Štefan Moyses; v jeho prostředí se formovala myšlenka Matice slovenské. Roku 1955 bylo město přejmenováno na Žiar nad Hronom a jeho moderní rozvoj zásadně ovlivnil hliníkářský závod. Katastr zahrnuje také Šášovské Podhradie s hradem Šášov, poprvé písemně doloženým roku 1253. Reprezentativní bod a mapový výřez míří na biskupský kaštieľ a historické centrum.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
     }

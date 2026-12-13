@@ -8,6 +8,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/zarnovica.js', slug: '/places/slovakia/zarnovica', name: 'Žarnovica', lat: '48.48123', lon: '18.71565', mapLat: '48.4830', mapLon: '18.7180', entityType: 'City' },
+  { file: 'slovakia/ziar-nad-hronom.js', slug: '/places/slovakia/ziar-nad-hronom', name: 'Žiar nad Hronom', lat: '48.58512', lon: '18.86318', mapLat: '48.58512', mapLon: '18.86318', entityType: 'City' },
   { file: 'slovakia/zvolen.js', slug: '/places/slovakia/zvolen', name: 'Zvolen', lat: '48.575833', lon: '19.125556', mapLat: '48.5738', mapLon: '19.1263', entityType: 'City' },
   { file: 'slovakia/velky-krtis.js', slug: '/places/slovakia/velky-krtis', name: 'Veľký Krtíš', lat: '48.209083', lon: '19.348999', mapLat: '48.205370', mapLon: '19.344230', entityType: 'City' },
   { file: 'slovakia/rimavska-sobota.js', slug: '/places/slovakia/rimavska-sobota', name: 'Rimavská Sobota', lat: '48.383450', lon: '20.017750', mapLat: '48.383450', mapLon: '20.017750', entityType: 'City' },
