@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
+import bzovikRelations from '../../data/geography/relations/sk-klastor-bzovik.json' with { type: 'json' }
 import { onRequestGet } from '../../functions/[lang]/places/slovakia/klastor-bzovik.js'
 import { destinationDiscoveryHtml } from '../../functions/_lib/destination-discovery.js'
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from './destination-page-contract.mjs'
@@ -50,8 +51,12 @@ test('All seven Bzovík Monastery pages satisfy localized SSR, SEO, map and phot
   }
 })
 
-test('Bzovík Monastery is included in the Europe-wide nearest-eight network in every locale', async () => {
+test('Bzovík Monastery has eight correctly ordered Europe-wide nearest destinations in every locale', async () => {
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    const recommendations = bzovikRelations.locales[locale] ?? []
+    assert.equal(recommendations.length, 8, locale + ': generated relation shard contains eight destinations')
+    const distances = recommendations.map(item => item.distance_km)
+    assert.deepEqual(distances, [...distances].sort((a, b) => a - b), locale + ': recommendations are ordered by distance')
     const html = await destinationDiscoveryHtml(locale, ID)
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale)
     assert.ok(html.includes('href="/' + locale + '/places/slovakia/krupina"'), locale + ': nearest local city is linked')
