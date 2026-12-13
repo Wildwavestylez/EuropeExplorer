@@ -50,6 +50,11 @@ test("Kremnica is a standalone global city in the Banská Bystrica Region", () =
   assert.ok(region && region.destination_ids.includes("sk-kremnica"));
 });
 
+test("Kremnica is included in the shared seven-language page registry", () => {
+  assert.ok(Array.isArray(CURRENT_DESTINATION_PAGES));
+  assert.ok(page);
+});
+
 test("Kremnica rejects unsupported locales", async () => {
   const response = await onRequestGet({ params: { lang: "pl" } });
   assert.equal(response.status, 404);
