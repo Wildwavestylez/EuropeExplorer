@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-nove-zamky",
+      "name": "Nové Zámky",
+      "route": "/places/slovakia/nove-zamky",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.98611,
+        "lon": 18.16417
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nové Zámky",
+        "de": "Nové Zámky",
+        "en": "Nové Zámky",
+        "es": "Nové Zámky",
+        "fr": "Nové Zámky",
+        "it": "Nové Zámky",
+        "nl": "Nové Zámky"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
