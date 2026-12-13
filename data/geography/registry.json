@@ -1,5 +1,5 @@
 {
-  "registry_version": 565,
+  "registry_version": 566,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -19713,7 +19713,53 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace v historickém Šariši. První písemná zmínka 1248; spišská práva získal 1299 a svobodným královským městem se stal 1405. Historické jádro tvoří čočkovité Námestie slobody s gotickým kostelem sv. Jana Křtitele, renesanční zvonicí, bývalým piaristickým gymnáziem a částmi středověkého opevnění. Ve městě se natáčel oscarový film Obchod na korze."
+    },
+    {
+      "id": "sk-snina",
+      "name": "Snina",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/snina",
+      "source_file": "functions/[lang]/places/slovakia/snina.js",
+      "coordinates": {
+        "lat": 48.988566,
+        "lon": 22.150987
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Snina",
+        "de": "Snina",
+        "en": "Snina",
+        "es": "Snina",
+        "fr": "Snina",
+        "it": "Snina",
+        "nl": "Snina"
+      },
+      "aliases": [
+        "Snina",
+        "Snina, Slovakia",
+        "Snina, Slovensko",
+        "Szinna",
+        "Snjina"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace Horního Zemplína na soutoku Cirochy a Pčolinky. První písemná zmínka 1317; klasicistní kaštieľ z roku 1781, historický park a socha Herkula odlitá roku 1841 v železářské slévárně Jozefa Rholla. Výchozí místo pro poznávání Vihorlatu a Polonin."
     }
   ],
-  "version": 547
+  "version": 548
 }
