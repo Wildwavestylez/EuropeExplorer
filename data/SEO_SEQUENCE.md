@@ -565,4 +565,9 @@ První společně potvrzené destinace v pořadí výroby:
 547. Weyer – historické městečko
 548. Losenstein – městečko a hrad
 549. Garsten – bývalý klášter a barokní kostel
+550. Bad Leonfelden – historické lázeňské město
+551. Gallneukirchen
+552. Steyregg – historické město včetně Schloss Steyregg
+553. Ottensheim – historické dunajské městečko
+554. Pesenbachtal a Kerzenstein – společná přírodní destinace
 <!-- SEQUENCE_END -->
