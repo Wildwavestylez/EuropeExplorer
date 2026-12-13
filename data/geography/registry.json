@@ -1,5 +1,5 @@
 {
-  "registry_version": 494,
+  "registry_version": 495,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17854,6 +17854,49 @@
         "Surany"
       ],
       "editorial_notes": "Město na řece Nitře; první písemná zmínka jako villa Suran v listině Bély II. z roku 1138; ve 14. století hradní panství, hrad později zanikl; roku 1832 královská městská práva; v 19. století mlýn a cukrovar. Dominantami centra jsou kostel sv. Štěpána Prvomučedníka a ortodoxní synagoga z roku 1916, dnes městské muzeum. Zdroje: https://surany.sk/index.php/domovska-stranka/mesto-surany/o-meste/historia-mesta/ ; https://surany.sk/index.php/domovska-stranka/mesto-surany/mestske-institucie/mestske-kulturne-stredisko/kulturne-zariadenia/synagoga-muzeum/ ; https://www.slovak-jewish-heritage.org/route-sites/surany-synagogue/ Hlavní fotografie: https://commons.wikimedia.org/wiki/File:%C5%A0urany-synag%C3%B3ga1.jpg (Pogány Péter, CC BY 3.0).",
+      "created_from": "seo_sequence",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-sahy",
+      "name": "Šahy",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/sahy",
+      "source_file": "functions/[lang]/places/slovakia/sahy.js",
+      "coordinates": {
+        "lat": 48.075,
+        "lon": 18.945833
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Šahy",
+        "de": "Šahy",
+        "en": "Šahy",
+        "es": "Šahy",
+        "fr": "Šahy",
+        "it": "Šahy",
+        "nl": "Šahy"
+      },
+      "aliases": [
+        "Ipolyság",
+        "Saag"
+      ],
+      "editorial_notes": "Město v údolí Ipľu na historickém území Hontu; první písemná zmínka o osadě Saag z roku 1237; premonstrátský klášter založen kolem let 1236–1240; od roku 1806 sídlo Hontianské stolice. Dominantami jsou barokní kostel Nanebevzetí Panny Marie s románsko-gotickým portálem ze 13. století (přestavba 1734), synagoga Status Quo Ante z roku 1852 (dnes galerie a kulturní centrum), Hontianské muzeum (tradice od 1902) a kalvárie z roku 1907. Zdroje: https://www.sahy.sk/historia.html ; https://www.sahy.sk/pre-turistov-0.html ; https://slovakia.travel/en/sahy ; https://www.slovak-jewish-heritage.org/sk/pamiatky-cesty/sahy-synagoga/ ; https://opatstvojasov.sk/sahy/ Hlavní fotografie: https://commons.wikimedia.org/wiki/File:Front_Status_Quo_Synagoge_%C5%A0ahy.jpg (Wanfried-Dublin, CC BY-SA 4.0).",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
     }
