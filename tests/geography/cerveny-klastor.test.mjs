@@ -24,6 +24,7 @@ test('Červený kláštor is a standalone global landmark destination',()=>{
  assert.equal(d.country_code,'SK')
  assert.equal(d.parent_id,null)
  assert.equal(d.discovery_scope,'global')
+ // Keep the canonical public route distinct from the source-file path.
  assert.equal(d.route,slug)
  assert.equal(d.source_file,'functions/[lang]/places/slovakia/cerveny-klastor.js')
  assert.equal(d.publication_status,'source_implemented')
