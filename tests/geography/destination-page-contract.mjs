@@ -376,6 +376,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/strbske-pleso.js', slug: '/places/slovakia/strbske-pleso', name: 'Štrbské pleso', lat: '49.12222', lon: '20.05777', mapLat: '49.12222', mapLon: '20.05777', entityType: 'BodyOfWater' },
   { file: 'slovakia/zla-diera.js', slug: '/places/slovakia/zla-diera', name: 'Jeskyně Zlá diera', lat: '49.070092', lon: '20.9403422', mapLat: '49.070092', mapLon: '20.9403422', entityType: 'TouristAttraction', photoPolicy: 'omitted_unlicensed' },
   { file: 'slovakia/opalove-bane-dubnik.js', slug: '/places/slovakia/opalove-bane-dubnik', name: 'Opálové bane Dubník', lat: '48.9040705', lon: '21.4593696', mapLat: '48.9040705', mapLon: '21.4593696', entityType: 'TouristAttraction' },
+  { file: 'slovakia/cerveny-klastor.js', slug: '/places/slovakia/cerveny-klastor', name: 'Červený kláštor', lat: '49.3994', lon: '20.41667', mapLat: '49.3994', mapLon: '20.41667', entityType: 'TouristAttraction' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
