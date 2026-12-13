@@ -19,6 +19,14 @@
         "distance_km": 27
       },
       {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "sk-detva",
         "name": "Detva",
         "route": "/places/slovakia/detva",
@@ -57,14 +65,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 59
-      },
-      {
-        "id": "sk-banska-bystrica",
-        "name": "Banská Bystrica",
-        "route": "/places/slovakia/banska-bystrica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 59
       }
     ],
     "de": [
@@ -80,6 +80,14 @@
         "id": "sk-rimavska-sobota",
         "name": "Rimavská Sobota",
         "route": "/places/slovakia/rimavska-sobota",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
         "country_code": "SK",
         "type": "city",
         "distance_km": 27
@@ -123,14 +131,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 59
-      },
-      {
-        "id": "sk-banska-bystrica",
-        "name": "Neusohl",
-        "route": "/places/slovakia/banska-bystrica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 59
       }
     ],
     "en": [
@@ -146,6 +146,14 @@
         "id": "sk-rimavska-sobota",
         "name": "Rimavská Sobota",
         "route": "/places/slovakia/rimavska-sobota",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
         "country_code": "SK",
         "type": "city",
         "distance_km": 27
@@ -186,14 +194,6 @@
         "id": "sk-banska-stiavnica",
         "name": "Banská Štiavnica",
         "route": "/places/slovakia/banska-stiavnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 59
-      },
-      {
-        "id": "sk-banska-bystrica",
-        "name": "Banská Bystrica",
-        "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
         "type": "city",
         "distance_km": 59
@@ -217,6 +217,14 @@
         "distance_km": 27
       },
       {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "sk-detva",
         "name": "Detva",
         "route": "/places/slovakia/detva",
@@ -252,14 +260,6 @@
         "id": "sk-banska-stiavnica",
         "name": "Banská Štiavnica",
         "route": "/places/slovakia/banska-stiavnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 59
-      },
-      {
-        "id": "sk-banska-bystrica",
-        "name": "Banská Bystrica",
-        "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
         "type": "city",
         "distance_km": 59
@@ -283,6 +283,14 @@
         "distance_km": 27
       },
       {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
         "id": "sk-detva",
         "name": "Detva",
         "route": "/places/slovakia/detva",
@@ -318,14 +326,6 @@
         "id": "sk-banska-stiavnica",
         "name": "Banská Štiavnica",
         "route": "/places/slovakia/banska-stiavnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 59
-      },
-      {
-        "id": "sk-banska-bystrica",
-        "name": "Banská Bystrica",
-        "route": "/places/slovakia/banska-bystrica",
         "country_code": "SK",
         "type": "city",
         "distance_km": 59
@@ -349,67 +349,9 @@
         "distance_km": 27
       },
       {
-        "id": "sk-detva",
-        "name": "Detva",
-        "route": "/places/slovakia/detva",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 32
-      },
-      {
-        "id": "sk-krupina",
-        "name": "Krupina",
-        "route": "/places/slovakia/krupina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 44
-      },
-      {
-        "id": "sk-revuca",
-        "name": "Revúca",
-        "route": "/places/slovakia/revuca",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 52
-      },
-      {
-        "id": "sk-brezno",
-        "name": "Brezno",
-        "route": "/places/slovakia/brezno",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 53
-      },
-      {
-        "id": "sk-banska-stiavnica",
-        "name": "Banská Štiavnica",
-        "route": "/places/slovakia/banska-stiavnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 59
-      },
-      {
-        "id": "sk-banska-bystrica",
-        "name": "Banská Bystrica",
-        "route": "/places/slovakia/banska-bystrica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 59
-      }
-    ],
-    "nl": [
-      {
-        "id": "sk-poltar",
-        "name": "Poltár",
-        "route": "/places/slovakia/poltar",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 15
-      },
-      {
-        "id": "sk-rimavska-sobota",
-        "name": "Rimavská Sobota",
-        "route": "/places/slovakia/rimavska-sobota",
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
         "country_code": "SK",
         "type": "city",
         "distance_km": 27
@@ -453,11 +395,69 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 59
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-poltar",
+        "name": "Poltár",
+        "route": "/places/slovakia/poltar",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
       },
       {
-        "id": "sk-banska-bystrica",
-        "name": "Banská Bystrica",
-        "route": "/places/slovakia/banska-bystrica",
+        "id": "sk-rimavska-sobota",
+        "name": "Rimavská Sobota",
+        "route": "/places/slovakia/rimavska-sobota",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-velky-krtis",
+        "name": "Veľký Krtíš",
+        "route": "/places/slovakia/velky-krtis",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 44
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 52
+      },
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 53
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
         "country_code": "SK",
         "type": "city",
         "distance_km": 59
