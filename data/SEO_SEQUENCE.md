@@ -540,4 +540,10 @@ První společně potvrzené destinace v pořadí výroby:
 522. Stift Schlierbach
 523. Nationalpark Kalkalpen
 524. Spital am Pyhrn
+525. Enns
+526. Ansfelden – včetně odkazu na Antona Brucknera
+527. Leonding
+528. Traun
+529. St. Florian – včetně Stift St. Florian, Schloss Hohenbrunn a Sumerauerhof
+530. Wilhering – včetně Stift Wilhering
 <!-- SEQUENCE_END -->
