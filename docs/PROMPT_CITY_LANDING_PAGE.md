@@ -318,12 +318,12 @@ Toto pravidlo je závazné pro ChatGPT při každém zpracování města. Neměn
 2. Ověří správný repozitář a cílovou větev, nejnovější relevantní commit předchozí práce a skutečný stav GitHub Actions / CI běhu přiřazeného k tomuto commitu.
 3. Zkontroluje všechny povinné CI kontroly relevantní pro změněné soubory. PASS lze označit pouze tehdy, když všechny povinné kontroly pro nejnovější relevantní commit doběhly úspěšně. Samotná existence commitu, běžící workflow, zelený lokální build ani úspěšná část workflow nestačí.
 4. Pokud CI stále běží, výsledek chybí, GitHub není dostupný nebo nelze výsledek jednoznačně přiřadit k nejnovějšímu relevantnímu commitu, stav je **UNKNOWN / NOT VERIFIED**. ChatGPT nesmí začít zpracovávat nové město.
-5. Pokud některá povinná kontrola selhala, stav je **FAIL**. ChatGPT nesmí začít nové město, dokud problém neidentifikuje, neopraví a znovu neověří.
+5. Pokud některá relevantní povinná kontrola aktuální stránky nebo skutečně dotčené sousední destinace selhala, stav je **FAIL**. Historické testy měst mimo tento rozsah nesmějí být součástí CITY MODE brány ani blokovat další město.
 
 ### Rozhodovací brána
 
 - **PASS / ✅:** předchozí zápis je na správné větvi a všechny povinné CI kontroly pro nejnovější relevantní commit jsou dokončené a zelené. ChatGPT oznámí, že předchozí zápis je v pořádku, a pokračuje městem zadaným Muse podle tohoto promptu.
-- **FAIL / ❌:** alespoň jedna povinná kontrola selhala. ChatGPT se zastaví před novým městem, oznámí uživateli konkrétní problém a rovnou zahájí jeho diagnostiku a opravu v nejmenším nutném rozsahu. Po opravě vytvoří nový commit, ověří nový CI běh a oznámí výsledek. K městu zadanému Muse pokračuje teprve po potvrzeném PASS.
+- **FAIL / ❌:** alespoň jedna relevantní kontrola aktuální stránky nebo skutečně dotčeného souseda selhala. ChatGPT se zastaví před novým městem, oznámí uživateli konkrétní problém a rovnou zahájí jeho diagnostiku a opravu v nejmenším nutném rozsahu. Selhání testu nesouvisejícího města se řeší odděleně a nesmí zastavit CITY MODE. Po opravě vytvoří nový commit, ověří nový CI běh a oznámí výsledek. K městu zadanému Muse pokračuje teprve po potvrzeném PASS.
 - **UNKNOWN / NOT VERIFIED:** výsledek nelze zjistit nebo CI ještě nedoběhlo. ChatGPT se zastaví, oznámí, co brání ověření, a nepokračuje v novém městě, dokud nelze stav spolehlivě ověřit.
 
 ### Oprava selhání CI
