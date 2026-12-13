@@ -875,24 +875,27 @@ První společně potvrzené destinace v pořadí výroby:
 857. 7132 Therme Vals – světoznámé termální lázně s architekturou Petera Zumthora
 858. Il Spir – ikonická vyhlídková plošina nad Rýnskou soutěskou
 859. Kreisviadukt Brusio – kruhový železniční viadukt na trase Bernina Express
-860. Heididorf Maienfeld – vesnice spojená s příběhem Heidi
 861. Luzern – přepracovat na hlavní městskou stránku s turisticky nejvýznamnějšími podstránkami
-862. Kapellbrücke a Wasserturm – ikonický krytý dřevěný most a vodárenská věž, podstránka Luzernu
-863. Löwendenkmal – slavný Lví památník, podstránka Luzernu
-864. Museggmauer – středověké městské hradby a věže, podstránka Luzernu
-865. Altstadt Luzern – historické centrum a malované domy, podstránka Luzernu
-866. Jesuitenkirche Luzern – barokní jezuitský kostel, podstránka Luzernu
-867. Verkehrshaus der Schweiz – Švýcarské muzeum dopravy, podstránka Luzernu
-868. Pilatus – ikonický horský masiv a vyhlídková oblast nad Luzernem
-869. Rigi – slavná panoramatická hora nad Lucernským jezerem
-870. Vierwaldstättersee – Lucernské jezero a jeho ikonická jezerní krajina
-871. UNESCO Biosphäre Entlebuch – biosférická rezervace UNESCO s rašeliništi, krasem a horskou krajinou
-872. Sörenberg a Brienzer Rothorn – horská oblast s panoramatickými výhledy a historickou ozubnicovou železnicí
-873. Sempachersee – jezero s historickými sídly a přírodní krajinou
-874. Baldeggersee – chráněná jezerní krajina a významná přírodní oblast
-875. Hallwilersee a Seetal – jezerní kulturní krajina s historickými sídly a zámky
-876. Schloss Heidegg – historický zámek s parkem nad jezerem Baldeggersee
-877. Schloss Meggenhorn – romantický zámek a park na břehu Lucernského jezera
-878. Schloss Wyher – vodní zámek s historickým areálem u Ettiswilu
-879. Wallfahrtskirche Hergiswald – významný poutní kostel s bohatou barokní výzdobou
+862. Willisau – historické město s dochovaným centrem a městskými věžemi
+863. Sursee – historické město na břehu Sempacherského jezera
+864. Sempach – středověké město spojené se slavnou švýcarskou bitvou
+865. Beromünster – historické městečko s významnou kolegiátní kapitulou a kostelem sv. Michala
+866. Kapellbrücke a Wasserturm – ikonický krytý dřevěný most a vodárenská věž, podstránka Luzernu
+867. Löwendenkmal – slavný Lví památník, podstránka Luzernu
+868. Museggmauer – středověké městské hradby a věže, podstránka Luzernu
+869. Altstadt Luzern – historické centrum a malované domy, podstránka Luzernu
+870. Jesuitenkirche Luzern – barokní jezuitský kostel, podstránka Luzernu
+871. Verkehrshaus der Schweiz – Švýcarské muzeum dopravy, podstránka Luzernu
+872. Pilatus – ikonický horský masiv a vyhlídková oblast nad Luzernem
+873. Rigi – slavná panoramatická hora nad Lucernským jezerem
+874. Vierwaldstättersee – Lucernské jezero a jeho ikonická jezerní krajina
+875. UNESCO Biosphäre Entlebuch – biosférická rezervace UNESCO s rašeliništi, krasem a horskou krajinou
+876. Sörenberg a Brienzer Rothorn – horská oblast s panoramatickými výhledy a historickou ozubnicovou železnicí
+877. Sempachersee – jezero s historickými sídly a přírodní krajinou
+878. Baldeggersee – chráněná jezerní krajina a významná přírodní oblast
+879. Hallwilersee a Seetal – jezerní kulturní krajina s historickými sídly a zámky
+880. Schloss Heidegg – historický zámek s parkem nad jezerem Baldeggersee
+881. Schloss Meggenhorn – romantický zámek a park na břehu Lucernského jezera
+882. Schloss Wyher – vodní zámek s historickým areálem u Ettiswilu
+883. Wallfahrtskirche Hergiswald – významný poutní kostel s bohatou barokní výzdobou
 <!-- SEQUENCE_END -->
