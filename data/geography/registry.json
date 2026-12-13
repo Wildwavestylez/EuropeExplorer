@@ -1,5 +1,5 @@
 {
-  "registry_version": 570,
+  "registry_version": 571,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -19948,6 +19948,56 @@
       ],
       "editorial_notes": "Okresní město Horního Zemplína na středním toku Tople, v blízkosti Ondavy a na úpatí Slanských vrchů. První zmínka o osadě pochází z roku 1270 v souvislosti s panstvím hradu Čičva; Vranov je přímo doložen v papežských desátkových soupisech z let 1333–1337 a jako městečko v listině Zikmunda Lucemburského z roku 1410. Hlavní památkou je pozdně gotická Bazilika Narození Panny Marie z roku 1580 s barokním interiérem, freskami J. L. Krackera a řezbami Jozefa Hartmana; přiléhá k ní paulínský klášter ze 17. století. Bazilika minor od roku 2008. Město je přirozeným výchozím bodem k vodní nádrži Domaša a Slanským vrchům. Reprezentativní městský bod 48.887500,21.685278; mapový výřez centra u baziliky 48.892110,21.680580. Hero fotografie baziliky: 3pa3ck3, Wikimedia Commons, public domain. Zdroje: https://slovakia.travel/en/vranov-nad-toplou ; https://www.vranov.sk/O-meste/ ; https://www.vranov.sk/O-meste/Prehliadka-mesta/ ; https://commons.wikimedia.org/wiki/File:Basilica_Vranov_nad_Top%C4%BEou_front_side.JPG ; https://www.pamiatkynaslovensku.sk/vranov-nad-toplou-bazilika-narodenia-panny-marie-a-klastor-pavlinov",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-vysoke-tatry",
+      "name": "Vysoké Tatry",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/vysoke-tatry",
+      "source_file": "functions/[lang]/places/slovakia/vysoke-tatry.js",
+      "coordinates": {
+        "lat": 49.140556,
+        "lon": 20.223611
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vysoké Tatry",
+        "de": "Hohe Tatra",
+        "en": "High Tatras",
+        "es": "Altos Tatras",
+        "fr": "Hautes Tatras",
+        "it": "Alti Tatra",
+        "nl": "Hoge Tatra"
+      },
+      "aliases": [
+        "Vysoké Tatry",
+        "Hohe Tatra",
+        "High Tatras",
+        "Altos Tatras",
+        "Hautes Tatras",
+        "Alti Tatra",
+        "Hoge Tatra",
+        "Vysoké Tatry, Slovakia",
+        "Vysoke Tatry"
+      ],
+      "discovery_scope": "global",
+      "created_from": "user_requested_city_landing_page",
+      "editorial_notes": "Samostatná městská destinace bez mateřské stránky. Město vzniklo roku 1947 a tvoří je 15 původně samostatných tatranských osad na území přibližně 360 km²; administrativním centrem je Starý Smokovec, založený roku 1793 jako nejstarší tatranská osada. Tatranská elektrická železnice začala fungovat v roce 1908 a propojuje hlavní horská střediska. Významné části města zahrnují Starý Smokovec, Tatranskou Lomnici a Štrbské Pleso. Reprezentativní bod a mapový střed: městský úřad ve Starém Smokovci, 49.140556,20.223611, zoom 13. Hero foto: Midnight Runner, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.vysoketatry.sk/o-meste-vysoke-tatry.html ; https://www.vysoketatry.sk/contacts-0.html ; https://regiontatry.sk/en/objekty/high-tatras ; https://regiontatry.sk/en/history-and-culture/history-of-the-region ; https://commons.wikimedia.org/wiki/File:Vysok%C3%A9_Tatry_panorama.jpg"
     }
   ],
   "version": 548
