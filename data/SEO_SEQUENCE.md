@@ -183,7 +183,7 @@ První společně potvrzené destinace v pořadí výroby:
 166. Hrad Fiľakovo — HOTOVO
 167. Hrad Modrý Kameň — HOTOVO
 168. Klášter Bzovík — HOTOVO
-169. Hrad Revište
+169. Hrad Revište — HOTOVO
 170. Čiernohronská železnice a lesnický skanzen
 171. Muránská planina
 172. Poľana
