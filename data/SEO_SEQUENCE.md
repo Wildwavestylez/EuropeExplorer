@@ -535,4 +535,9 @@ První společně potvrzené destinace v pořadí výroby:
 517. Bad Schallerbach
 518. Haag am Hausruck – včetně Luisenhöhe a Schloss Starhemberg
 519. Schloss Aistersheim
+520. Kremsmünster – včetně Stift Kremsmünster
+521. Windischgarsten
+522. Stift Schlierbach
+523. Nationalpark Kalkalpen
+524. Spital am Pyhrn
 <!-- SEQUENCE_END -->
