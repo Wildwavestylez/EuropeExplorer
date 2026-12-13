@@ -601,43 +601,47 @@ První společně potvrzené destinace v pořadí výroby:
 583. Grundlsee – jezero a okolní přírodní krajina
 584. Ramsau am Dachstein – horská kulturní krajina a jižní stěna Dachsteinu
 585. Salcbursko – regionální rozcestník
-586. Salzburg – hlavní město Salcburska
-587. Seekirchen am Wallersee – sídlo okresní správy Salzburg-Umgebung
-588. Hallein – okresní město Tennengau
-589. St. Johann im Pongau – okresní město Pongau
-590. Tamsweg – okresní město Lungau
-591. Zell am See – okresní město Pinzgau
-592. Golling an der Salzach – historické městečko včetně Burg Golling a muzea
-593. Abtenau – historické městečko a kostel sv. Blažeje
-594. St. Gilgen am Wolfgangsee – historické centrum, Mozartova rodina a poutní kostel
-595. Oberndorf bei Salzburg – místo vzniku koledy Tichá noc
-596. Benediktinerabtei Michaelbeuern – benediktinský klášter
-597. Salzburger Freilichtmuseum – Großgmain
-598. Untersberg – horský masiv a krasová krajina
-599. Fuschlsee – jezero a okolní přírodní krajina
-600. Mattsee a Obertrumer See – společná jezerní krajina
-601. Schloss Anif – historický vodní zámek
-602. Radstadt – historické město se středověkým opevněním
-603. Bischofshofen – historické město, kostel sv. Maxmiliána a archeologické dědictví
-604. Werfen – historické městečko včetně pevnosti Hohenwerfen
-605. Eisriesenwelt Werfen – rozsáhlá ledová jeskyně
-606. Mauterndorf – historické městečko včetně Burg Mauterndorf
-607. Mariapfarr – poutní bazilika a kulturní dědictví Josepha Mohra
-608. Ramingstein – historické hornické městečko včetně Burg Finstergrün
-609. Schloss Moosham – historický hradní komplex u Unternbergu
-610. Saalfelden am Steinernen Meer – historické město včetně Schloss Ritzen a regionálního muzea
-611. Mittersill – historické městečko včetně Felberturm a Nationalparkzentrum Hohe Tauern
-612. Krimmler Wasserfälle a Krimmler Achental – společná přírodní destinace
-613. Hochgebirgsstauseen Kaprun – vysokohorské přehrady Mooserboden a Wasserfallboden
-614. Maria Alm am Steinernen Meer – horská obec a poutní kostel
-615. Kaprun – horské a lyžařské středisko včetně Burg Kaprun, Kitzsteinhorn a Maiskogel
-616. Tyrolsko – regionální rozcestník
-617. Innsbruck – hlavní město Tyrolska a sídlo okresní správy Innsbruck-Land
-618. Imst – okresní město
-619. Kitzbühel – okresní město
-620. Kufstein – okresní město
-621. Landeck – okresní město
-622. Lienz – okresní město Východního Tyrolska
-623. Reutte – okresní město
-624. Schwaz – okresní město
+586. Salzburg – hlavní město Salcburska; hlavní stránka se samostatnými podstránkami významných památek
+587. Festung Hohensalzburg – samostatná podstránka Salzburgu
+588. Schloss Hellbrunn – samostatná podstránka Salzburgu
+589. Schloss Mirabell a Mirabellgarten – samostatná podstránka Salzburgu
+590. Salzburger Dom – samostatná podstránka Salzburgu
+591. Seekirchen am Wallersee – sídlo okresní správy Salzburg-Umgebung
+592. Hallein – okresní město Tennengau
+593. St. Johann im Pongau – okresní město Pongau
+594. Tamsweg – okresní město Lungau
+595. Zell am See – okresní město Pinzgau
+596. Golling an der Salzach – historické městečko včetně Burg Golling a muzea
+597. Abtenau – historické městečko a kostel sv. Blažeje
+598. St. Gilgen am Wolfgangsee – historické centrum, Mozartova rodina a poutní kostel
+599. Oberndorf bei Salzburg – místo vzniku koledy Tichá noc
+600. Benediktinerabtei Michaelbeuern – benediktinský klášter
+601. Salzburger Freilichtmuseum – Großgmain
+602. Untersberg – horský masiv a krasová krajina
+603. Fuschlsee – jezero a okolní přírodní krajina
+604. Mattsee a Obertrumer See – společná jezerní krajina
+605. Schloss Anif – historický vodní zámek
+606. Radstadt – historické město se středověkým opevněním
+607. Bischofshofen – historické město, kostel sv. Maxmiliána a archeologické dědictví
+608. Werfen – historické městečko včetně pevnosti Hohenwerfen
+609. Eisriesenwelt Werfen – rozsáhlá ledová jeskyně
+610. Mauterndorf – historické městečko včetně Burg Mauterndorf
+611. Mariapfarr – poutní bazilika a kulturní dědictví Josepha Mohra
+612. Ramingstein – historické hornické městečko včetně Burg Finstergrün
+613. Schloss Moosham – historický hradní komplex u Unternbergu
+614. Saalfelden am Steinernen Meer – historické město včetně Schloss Ritzen a regionálního muzea
+615. Mittersill – historické městečko včetně Felberturm a Nationalparkzentrum Hohe Tauern
+616. Krimmler Wasserfälle a Krimmler Achental – společná přírodní destinace
+617. Hochgebirgsstauseen Kaprun – vysokohorské přehrady Mooserboden a Wasserfallboden
+618. Maria Alm am Steinernen Meer – horská obec a poutní kostel
+619. Kaprun – horské a lyžařské středisko včetně Burg Kaprun, Kitzsteinhorn a Maiskogel
+620. Tyrolsko – regionální rozcestník
+621. Innsbruck – hlavní město Tyrolska a sídlo okresní správy Innsbruck-Land
+622. Imst – okresní město
+623. Kitzbühel – okresní město
+624. Kufstein – okresní město
+625. Landeck – okresní město
+626. Lienz – okresní město Východního Tyrolska
+627. Reutte – okresní město
+628. Schwaz – okresní město
 <!-- SEQUENCE_END -->
