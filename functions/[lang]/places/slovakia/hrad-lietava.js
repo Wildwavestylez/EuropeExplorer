@@ -3,6 +3,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE = 'https://europe-explorer.org'
 const ID = 'sk-hrad-lietava'
 const SLUG = '/places/slovakia/hrad-lietava'
+// Standalone landmark destination; no parent-town page is registered.
 const CENTER = { lat: '49.16076', lon: '18.68481', zoom: '16' }
 const PHOTO = {
   src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Lietava.jpg/1280px-Lietava.jpg',
