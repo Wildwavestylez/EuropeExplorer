@@ -3,6 +3,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE='https://europe-explorer.org'
 const ID='sk-cerveny-klastor'
 const SLUG='/places/slovakia/cerveny-klastor'
+// Official museum entrance coordinates; the view includes the full monastery complex.
 const CENTER={lat:'49.3994',lon:'20.41667',zoom:'17'}
 const PHOTO={src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/%C4%8Cerven%C3%BD_Kl%C3%A1%C5%A1tor_monastery_2019-09-15.jpg/1280px-%C4%8Cerven%C3%BD_Kl%C3%A1%C5%A1tor_monastery_2019-09-15.jpg",filePage:"https://commons.wikimedia.org/wiki/File:%C4%8Cerven%C3%BD_Kl%C3%A1%C5%A1tor_monastery_2019-09-15.jpg",author:'Kamorek',license:'CC BY-SA 4.0',licenseUrl:"https://creativecommons.org/licenses/by-sa/4.0/"}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
