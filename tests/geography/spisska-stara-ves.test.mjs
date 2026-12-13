@@ -16,6 +16,8 @@ test('Spišská Stará Ves is registered in the Prešov Region and satisfies the
   const destination = registry.destinations.find(item => item.id === 'sk-spisska-stara-ves')
   assert.ok(destination, 'Spišská Stará Ves exists in the destination registry')
   assert.equal(destination.route, '/places/slovakia/spisska-stara-ves')
+  assert.equal(destination.parent_id, null, 'the town is an independent page without a parent landing page')
+  assert.equal(destination.discovery_scope, 'global', 'the town belongs to the Europe-wide discovery network')
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   assert.deepEqual(destination.coordinates, { lat: 49.383344, lon: 20.358365 })
   assert.equal(destinationPhotos.photos?.['sk-spisska-stara-ves']?.author, 'Ing.Mgr.Jozef Kotulič')
