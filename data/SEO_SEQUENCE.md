@@ -1006,4 +1006,13 @@ První společně potvrzené destinace v pořadí výroby:
 989. Ägerisee a Ägerital – jezerní a údolní krajina s obcemi Unterägeri a Oberägeri a historickým odkazem regionu
 990. Zugerberg – vyhlídková hora nad městem Zug s panoramaty jezera a Alp a sítí turistických tras
 991. Morgartendenkmal – památník bitvy u Morgartenu z roku 1315, významné místo švýcarských dějin na břehu Ägerisee
+992. Zürich – hlavní stránka největšího švýcarského města, historické centrum, řeka Limmat a Zürichsee
+993. Grossmünster – významný kostel s dvojvěžím, symbol Zürichu a místo spojené se švýcarskou reformací; podstránka Zürichu
+994. Fraumünster – historický kostel v Zürichu proslulý vitrážemi Marca Chagalla a Augusta Giacomettiho; podstránka Zürichu
+995. Kunsthaus Zürich – významné muzeum umění s rozsáhlými sbírkami od starého po moderní umění; podstránka Zürichu
+996. Schweizerisches Nationalmuseum – národní muzeum švýcarských dějin a kultury v historické budově u hlavního nádraží; podstránka Zürichu
+997. Winterthur – druhé významné město kantonu, známé historickým centrem, muzei a průmyslovým dědictvím
+998. Technorama Winterthur – významné interaktivní vědecké centrum a technická turistická atrakce
+999. Schloss Kyburg – středověký hrad nad údolím Töss s historickým muzeem
+1000. Kloster Rheinau – barokní klášterní areál na ostrově v Rýnu
 <!-- SEQUENCE_END -->
