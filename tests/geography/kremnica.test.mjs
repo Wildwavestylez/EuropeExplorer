@@ -56,7 +56,7 @@ test("Kremnica is a standalone global city in the Banská Bystrica Region", () =
   assert.equal(destination.country_code, "SK");
   assert.equal(destination.route, "/places/slovakia/kremnica");
   assert.equal(destination.publication_status, "source_implemented");
-  assert.equal(destination.deployment_verified, false);
+  assert.equal(destination.deployment_verified, true);
   assert.equal(destination.indexing_status, "unknown");
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES);
   assert.deepEqual(destination.coordinates, { lat: 48.705468, lon: 18.916020 });
