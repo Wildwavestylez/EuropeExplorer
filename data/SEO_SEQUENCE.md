@@ -225,7 +225,7 @@ První společně potvrzené destinace v pořadí výroby:
 208. Dřevěný chrám v Bodružalu — HOTOVO
 209. Dřevěný chrám v Ladomirové — HOTOVO
 210. Dřevěný kostel v Hervartově — HOTOVO
-211. Dřevěný chrám v Topoli
+211. Dřevěný chrám v Topoli — HOTOVO
 212. Pieniny a Prielom Dunajca
 213. Poloniny a Karpatské bukové pralesy
 214. Jeskyně Zlá diera

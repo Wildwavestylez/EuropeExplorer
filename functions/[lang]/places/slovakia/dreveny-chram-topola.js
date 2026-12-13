@@ -3,7 +3,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE='https://europe-explorer.org'
 const ID='sk-dreveny-chram-topola'
 const SLUG='/places/slovakia/dreveny-chram-topola'
-// Standalone global landmark: Bodružal is a small village, not a parent-city hub.
+// Standalone global landmark: Topoľa is a small village, not a parent-city hub.
 const CENTER={lat:'49.0442',lon:'22.3567',zoom:'17'}
 const PHOTO={src:'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Dreven%C3%BD_chr%C3%A1m_v_Topoli.jpg/1920px-Dreven%C3%BD_chr%C3%A1m_v_Topoli.jpg',filePage:'https://commons.wikimedia.org/wiki/File:Dreven%C3%BD_chr%C3%A1m_v_Topoli.jpg',author:'Plepo',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
