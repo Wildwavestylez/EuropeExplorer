@@ -305,6 +305,7 @@ const loaders = {
   "sk-donovaly": () => import("../../data/geography/relations/sk-donovaly.json", { assert: { type: "json" } }),
   "sk-dreveny-chram-bodruzal": () => import("../../data/geography/relations/sk-dreveny-chram-bodruzal.json", { assert: { type: "json" } }),
   "sk-dreveny-chram-ladomirova": () => import("../../data/geography/relations/sk-dreveny-chram-ladomirova.json", { assert: { type: "json" } }),
+  "sk-dreveny-chram-topola": () => import("../../data/geography/relations/sk-dreveny-chram-topola.json", { assert: { type: "json" } }),
   "sk-dreveny-kostol-hervartov": () => import("../../data/geography/relations/sk-dreveny-kostol-hervartov.json", { assert: { type: "json" } }),
   "sk-dreveny-kostol-vsetkych-svatych": () => import("../../data/geography/relations/sk-dreveny-kostol-vsetkych-svatych.json", { assert: { type: "json" } }),
   "sk-dubnica-nad-vahom": () => import("../../data/geography/relations/sk-dubnica-nad-vahom.json", { assert: { type: "json" } }),

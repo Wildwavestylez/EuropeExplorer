@@ -1,0 +1,42 @@
+{
+  "cell_id": "139-202",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 22,
+    "maxLon": 23
+  },
+  "destinations": [
+    {
+      "id": "sk-dreveny-chram-topola",
+      "name": "Dřevěný chrám v Topoli",
+      "route": "/places/slovakia/dreveny-chram-topola",
+      "country_code": "SK",
+      "type": "landmark",
+      "coordinates": {
+        "lat": 49.0442,
+        "lon": 22.3567
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dřevěný chrám v Topoli",
+        "de": "Holzkirche von Topoľa",
+        "en": "Wooden Church of Topoľa",
+        "es": "Iglesia de madera de Topoľa",
+        "fr": "Église en bois de Topoľa",
+        "it": "Chiesa lignea di Topoľa",
+        "nl": "Houten kerk van Topoľa"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
