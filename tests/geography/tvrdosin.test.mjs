@@ -62,6 +62,6 @@ test('Tvrdošín source data contains seven complete stories and licensed hero p
   assert.equal(pageData.photo.license, 'CC BY-SA 4.0')
   assert.equal(pageData.photo.width, 5891)
   assert.equal(pageData.photo.height, 3927)
-  assert.equal(pageData.lat, 49.333178)
-  assert.equal(pageData.lon, 19.554806)
+  assert.equal(Number(pageData.lat), 49.333178)
+  assert.equal(Number(pageData.lon), 19.554806)
 })
