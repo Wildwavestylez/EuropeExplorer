@@ -1,5 +1,5 @@
 {
-  "registry_version": 492,
+  "registry_version": 493,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17768,6 +17768,50 @@
       "editorial_notes": "Město na levém břehu Dunaje u slovensko-maďarské hranice. První písemná zmínka o osadě Kakat pochází z roku 1075; v římské době zde stála strážní stanice Anavum. Roku 1724 získalo městečko tržní práva a tradici si udržel jarmark sv. Šimona a Judy. Dominantou je Most Márie Valérie, slavnostně otevřený roku 1895, po válečném zničení obnovený na počátku 21. století. Název Parkan byl změněn na Štúrovo v roce 1948. Mezi památky patří barokní kostel sv. Imricha z roku 1701; známý je také termální areál Vadaš.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-kolarovo",
+      "name": "Kolárovo",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/kolarovo",
+      "source_file": "functions/[lang]/places/slovakia/kolarovo.js",
+      "coordinates": {
+        "lat": 47.9182347,
+        "lon": 17.9966592
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kolárovo",
+        "de": "Kolárovo",
+        "en": "Kolárovo",
+        "es": "Kolárovo",
+        "fr": "Kolárovo",
+        "it": "Kolárovo",
+        "nl": "Kolárovo"
+      },
+      "aliases": [
+        "Gúta",
+        "Gutta",
+        "Guta",
+        "Kis Gúta"
+      ],
+      "editorial_notes": "Město na dolním Žitném ostrově u soutoku Malého Dunaje a Váhu. Osada Gúta je doložena ve 13. století; roku 1349 nechala královna Marie z Anjou vybudovat hrad Békevár (Hrad míru) a roku 1551 získala tržní privilegia. Název Kolárovo se používá od roku 1948, městský status má od roku 1967. Nejvýznamnější památkou je plovoucí lodní mlýn na mrtvém rameni Malého Dunaje, rekonstruovaný v Komárně roku 1982 a přístupný přes 86m krytý dřevěný most. Hero fotografie: Vodný mlyn Kolárovo (Gútai Vizimalom) 02.jpg, autor Marcin Szala, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.kolarovo.sk/mesto/historia/ ; https://slovakia.travel/en/things-to-see-and-do/admire-slovakia-indoors/boat-mill-and-wooden-bridge-in-kolarovo ; https://commons.wikimedia.org/wiki/File:Vodn%C3%BD_mlyn_Kol%C3%A1rovo_(G%C3%BAtai_Vizimalom)_02.jpg",
+      "created_from": "seo_sequence"
     }
   ],
   "version": 404
