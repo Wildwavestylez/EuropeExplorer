@@ -625,4 +625,10 @@ První společně potvrzené destinace v pořadí výroby:
 607. Mariapfarr – poutní bazilika a kulturní dědictví Josepha Mohra
 608. Ramingstein – historické hornické městečko včetně Burg Finstergrün
 609. Schloss Moosham – historický hradní komplex u Unternbergu
+610. Saalfelden am Steinernen Meer – historické město včetně Schloss Ritzen a regionálního muzea
+611. Mittersill – historické městečko včetně Felberturm a Nationalparkzentrum Hohe Tauern
+612. Krimmler Wasserfälle a Krimmler Achental – společná přírodní destinace
+613. Hochgebirgsstauseen Kaprun – vysokohorské přehrady Mooserboden a Wasserfallboden
+614. Maria Alm am Steinernen Meer – horská obec a poutní kostel
+615. Kaprun – horské a lyžařské středisko včetně Burg Kaprun, Kitzsteinhorn a Maiskogel
 <!-- SEQUENCE_END -->
