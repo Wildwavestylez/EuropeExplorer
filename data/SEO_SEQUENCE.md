@@ -1000,4 +1000,10 @@ První společně potvrzené destinace v pořadí výroby:
 983. Lavaux – terasovité vinice nad Ženevským jezerem, kulturní krajina zapsaná na seznamu UNESCO
 984. Château de Chillon – významný středověký hrad na skalnatém ostrůvku u Ženevského jezera
 985. Glacier 3000 – vysokohorská oblast s ledovcem, visutým mostem Peak Walk a panoramaty Alp
+986. Zug – hlavní město kantonu, historické centrum se Zytturm a hradem a jezerní promenáda
+987. Höllgrotten Baar – pozoruhodný jeskynní systém s krápníkovou výzdobou v údolí Lorze
+988. Zugersee – jezero Zug s jezerními městy, promenádami, lodní dopravou a panoramaty Alp
+989. Ägerisee a Ägerital – jezerní a údolní krajina s obcemi Unterägeri a Oberägeri a historickým odkazem regionu
+990. Zugerberg – vyhlídková hora nad městem Zug s panoramaty jezera a Alp a sítí turistických tras
+991. Morgartendenkmal – památník bitvy u Morgartenu z roku 1315, významné místo švýcarských dějin na břehu Ägerisee
 <!-- SEQUENCE_END -->
