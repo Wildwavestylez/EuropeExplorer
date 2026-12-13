@@ -1,5 +1,5 @@
 {
-  "registry_version": 589,
+  "registry_version": 590,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -20662,6 +20662,56 @@
       ],
       "editorial_notes": "Samostatná globální památková destinace bez mateřské městské stránky (parent_id null); zapojená do evropské sítě Nearest 8; SEO sekvence 203. Šarišský hrad stojí na vrchu nad Veľkým Šarišem; hradní vrch byl osídlen již v pravěku. Středověký hrad vznikal ve 13. století a poprvé je písemně doložen roku 1245 jako Sarus. Byl královským sídlem uherských panovníků a správním centrem Šarišské župy. Na počátku 14. století jej ovládli Omodejovci; po bitvě u Rozhanovců roku 1312 se vrátil do královských rukou. V 16. století byl opevňován a rozšiřován, v roce 1660 poškodil část areálu výbuch střelného prachu a roku 1687 hrad vyhořel. Zachované opevnění a bašty doplňuje archeologický park a obnovený Donjon, přibližně patnáctimetrová vyhlídková věž. Reprezentativní souřadnice: 49.051389, 21.176389 (GPS Slovakia.travel). Hero fotografie: Slovakia Castle Saris 1.jpg, autor Jozef Kotulič, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.hradsaris.sk/en/historia/ ; https://www.hradsaris.sk/hradne-objekty/ ; https://slovakia.travel/en/the-sarissky-hrad-castle ; https://www.culture.gov.sk/sk/aktualita/na-zachrane-a-obnove-hradov-budu-pracovat-aj-nezamestnani ; https://commons.wikimedia.org/wiki/File:Slovakia_Castle_Saris_1.jpg.",
       "created_from": "seo_sequence",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-zborov",
+      "name": "Hrad Zborov",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-zborov",
+      "source_file": "functions/[lang]/places/slovakia/hrad-zborov.js",
+      "coordinates": {
+        "lat": 49.353424,
+        "lon": 21.298546
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Zborov",
+        "de": "Burg Zborov",
+        "en": "Zborov Castle",
+        "es": "Castillo de Zborov",
+        "fr": "Château de Zborov",
+        "it": "Castello di Zborov",
+        "nl": "Kasteel Zborov"
+      },
+      "aliases": [
+        "Zborovský hrad",
+        "Makovica",
+        "Makovický hrad",
+        "Zborov Castle",
+        "Burg Zborov",
+        "Castillo de Zborov",
+        "Château de Zborov",
+        "Castello di Zborov",
+        "Kasteel Zborov"
+      ],
+      "editorial_notes": "Samostatná globální památková destinace bez mateřské stránky malé obce Zborov; parent_id null a discovery_scope global. Hrad zvaný také Makovica střežil obchodní cestu mezi Uherským královstvím a Polskem. První bezpečná písemná zmínka 1347; panství získal Peter Cudar 1364. Gašpar Šerédy v 16. století přestavěl starší gotické jádro na rozsáhlou renesanční pevnost s obrannými pásy a baštami. Roku 1601 přešel hrad na Rákócziovce; roku 1666 se zde konala svatba Františka I. Rákócziho a Heleny Zrínské. Císařské vojsko hrad dobylo roku 1684 během povstání Imricha Thökölyho. Zříceninu obnovují dobrovolníci; přístupovou cestu lemují staré duby chráněného hradního vrchu. Souřadnice 49.353424, 21.298546 podle Slovakia.travel a Pamiatky na Slovensku. Hero foto: Zborov castle.png, Terrus38, Wikimedia Commons, CC0 1.0. Zdroje: https://www.zborov.sk/o-zborove/historia/historia-zborovskeho-hradu/ ; https://slovakia.travel/en/the-zborov-castle ; https://www.visitbardejov.sk/hlavne-menu/tipy-na-vylet/zborovsky-hrad ; https://commons.wikimedia.org/wiki/File:Zborov_castle.png",
+      "created_from": "user_approved_standalone_global_landmark",
       "discovery_scope": "global"
     }
   ],
