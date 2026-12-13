@@ -31,6 +31,7 @@ test('Pieniny and the Dunajec Gorge are one standalone global natural destinatio
  assert.deepEqual(d.supported_languages,SUPPORTED_DESTINATION_LOCALES)
  assert.ok(d.aliases.includes('Dunajec Gorge'))
  assert.ok(d.aliases.includes('Pieniny Mountains and Dunajec Gorge'))
+ assert.ok(d.aliases.includes('Pieniny–Dunajec Gorge'))
  const region=regions.regions.find(item=>item.id==='sk-presov-region')
  assert.ok(region&&region.destination_ids.includes(id))
 })
