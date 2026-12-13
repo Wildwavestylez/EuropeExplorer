@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-chopok",
+      "name": "Chopok",
+      "route": "/places/slovakia/chopok",
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 48.94301,
+        "lon": 19.59269
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chopok",
+        "de": "Berg Chopok",
+        "en": "Chopok Mountain",
+        "es": "Monte Chopok",
+        "fr": "Mont Chopok",
+        "it": "Monte Chopok",
+        "nl": "Berg Chopok"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
