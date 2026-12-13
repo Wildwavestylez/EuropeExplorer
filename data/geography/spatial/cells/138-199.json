@@ -254,6 +254,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-zvolen",
+      "name": "Zvolen",
+      "route": "/places/slovakia/zvolen",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.575833,
+        "lon": 19.125556
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zvolen",
+        "de": "Altsohl",
+        "en": "Zvolen",
+        "es": "Zvolen",
+        "fr": "Zvolen",
+        "it": "Zvolen",
+        "nl": "Zvolen"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
