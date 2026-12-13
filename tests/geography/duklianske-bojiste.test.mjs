@@ -46,7 +46,7 @@ test('All seven Dukla pages satisfy localized SSR, SEO, map, photo and story req
     assert.ok(html.includes('href="/' + locale + region.route + '"'), locale + ': region breadcrumb')
     assert.ok(html.includes('https://www.vhu.sk/dukla/'), locale + ': official source')
     assert.ok(!html.includes('/places/slovakia/vysny-komarnik'), locale + ': no artificial parent village')
-    const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\\/h2><p>([\s\S]*?)<\\/p>/)
+    const match = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)
     assert.ok(match, locale + ': editorial story')
     const story = match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
     assert.ok(story.length >= 700 && story.length <= 800, locale + ': story length ' + story.length)
