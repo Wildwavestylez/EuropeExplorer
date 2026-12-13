@@ -21,7 +21,7 @@ const LANGS={
     "cta": "Prozkoumat Poloniny na mapě",
     "storyTitle": "Pralesy, které uchovaly přirozený rytmus Karpat",
     "factLabel": "Věděli jste?",
-    "fact": "Kremenec je místem, kde se setkávají hranice Slovenska, Polska a Ukrajiny.",
+    "fact": "Lokalita Udava byla do světového dědictví UNESCO přidána v roce 2021.",
     "imageAlt": "Původní bukový les Stužica v Národním parku Poloniny na východě Slovenska",
     "back": "Zpět na Slovensko",
     "story": "Poloniny leží na severovýchodě Slovenska v Bukovských vrších, při hranicích s Polskem a Ukrajinou. Národní park tvoří rozsáhlé lesy, horské louky zvané poloniny a hluboká údolí. Jeho nejcennější částí jsou bukové a jedlobukové pralesy, v nichž se přirozeně vyvíjejí staré stromy, vývraty i tlející dřevo. Několik lokalit je součástí přeshraničního světového dědictví UNESCO věnovaného původním bukovým lesům Evropy. Havešová, Rožok a Stužica byly zapsány v roce 2007, Udava se připojila později. Stužica patří k nejpůsobivějším ukázkám přirozeného vývoje karpatského lesa. Z obce Nová Sedlica vedou trasy do hor i k vrcholu Kremenec, kde se setkávají hranice tří států. Poloniny spojují vzácné lesní ekosystémy, tiché horské scenérie a jedinečnou pohraniční polohu."
@@ -37,7 +37,7 @@ const LANGS={
     "cta": "Poloniny auf der Karte entdecken",
     "storyTitle": "Wälder, die den natürlichen Rhythmus der Karpaten bewahren",
     "factLabel": "Schon gewusst?",
-    "fact": "Am Kremenec treffen die Grenzen der Slowakei, Polens und der Ukraine aufeinander.",
+    "fact": "Das Teilgebiet Udava wurde 2021 in das UNESCO-Welterbe aufgenommen.",
     "imageAlt": "Ursprünglicher Buchenwald Stužica im Nationalpark Poloniny im Osten der Slowakei",
     "back": "Zurück zur Slowakei",
     "story": "Die Poloniny liegen im Nordosten der Slowakei, in den Bukovské vrchy nahe Polen und der Ukraine. Besonders wertvoll sind die Buchen- und Buchen-Tannen-Urwälder, in denen alte Bäume, umgestürzte Stämme und Totholz natürliche Kreisläufe bilden. Mehrere Gebiete gehören zum UNESCO-Welterbe der alten und ursprünglichen Buchenwälder Europas. Havešová, Rožok und Stužica wurden 2007 aufgenommen, Udava kam später hinzu. Stužica zeigt eindrucksvoll die natürliche Entwicklung eines Karpatenwaldes. Das abgelegene Dorf Nová Sedlica ist ein Ausgangspunkt für Wanderungen zum Kremenec, wo die Grenzen der Slowakei, Polens und der Ukraine zusammentreffen. Die Poloniny verbinden seltene Wälder und stille Berglandschaften an einer außergewöhnlichen Grenze."
@@ -53,7 +53,7 @@ const LANGS={
     "cta": "Explore Poloniny on the map",
     "storyTitle": "Forests that preserve the Carpathians’ natural rhythm",
     "factLabel": "Did you know?",
-    "fact": "Kremenec is the meeting point of the borders of Slovakia, Poland and Ukraine.",
+    "fact": "The Udava component was added to the UNESCO property in 2021.",
     "imageAlt": "Primeval beech forest in Stužica, within Poloniny National Park in eastern Slovakia",
     "back": "Back to Slovakia",
     "story": "Poloniny lies in north-eastern Slovakia, in the Bukovské vrchy near Poland and Ukraine. Its most valuable areas are beech and beech-fir primeval forests, where old trees, fallen trunks and decaying wood remain part of natural forest cycles. Several sites belong to the UNESCO World Heritage property of Europe’s Ancient and Primeval Beech Forests. Havešová, Rožok and Stužica were inscribed in 2007, with Udava added later. Stužica is a striking example of the natural development of Carpathian woodland. The remote village of Nová Sedlica is a starting point for trails towards Kremenec, where the borders of Slovakia, Poland and Ukraine meet. Poloniny brings together rare forest ecosystems, quiet mountain scenery along a distinctive frontier."
@@ -69,7 +69,7 @@ const LANGS={
     "cta": "Explorar Poloniny en el mapa",
     "storyTitle": "Bosques que conservan el ritmo natural de los Cárpatos",
     "factLabel": "¿Sabías que…?",
-    "fact": "Kremenec es el punto donde se encuentran las fronteras de Eslovaquia, Polonia y Ucrania.",
+    "fact": "El área de Udava se incorporó al bien de la UNESCO en 2021.",
     "imageAlt": "Hayedo primario de Stužica en el Parque Nacional Poloniny, al este de Eslovaquia",
     "back": "Volver a Eslovaquia",
     "story": "Poloniny se encuentra en el noreste de Eslovaquia, en los montes Bukovské vrchy, cerca de Polonia y Ucrania. Su mayor tesoro son los hayedos y hayedo-abetales primarios, donde árboles antiguos, troncos caídos y madera muerta siguen los ciclos naturales del bosque. Varias zonas forman parte del bien de la UNESCO dedicado a los hayedos antiguos y primarios de Europa. Havešová, Rožok y Stužica se inscribieron en 2007; Udava se incorporó más tarde. Stužica muestra la evolución natural de los bosques carpáticos. Nová Sedlica permite iniciar rutas hacia Kremenec, donde confluyen las fronteras de Eslovaquia, Polonia y Ucrania. Poloniny reúne bosques excepcionales, paisajes tranquilos y una singular geografía fronteriza."
@@ -85,7 +85,7 @@ const LANGS={
     "cta": "Explorer Poloniny sur la carte",
     "storyTitle": "Des forêts qui préservent le rythme naturel des Carpates",
     "factLabel": "Le saviez-vous ?",
-    "fact": "Kremenec est le point de rencontre des frontières slovaque, polonaise et ukrainienne.",
+    "fact": "Le secteur d’Udava a rejoint le bien UNESCO en 2021.",
     "imageAlt": "Hêtraie primaire de Stužica dans le parc national de Poloniny, à l’est de la Slovaquie",
     "back": "Retour en Slovaquie",
     "story": "Poloniny se trouve au nord-est de la Slovaquie, dans les monts Bukovské vrchy, près de la Pologne et de l’Ukraine. Ses milieux les plus précieux sont les hêtraies et hêtraies-sapinières anciennes, où arbres âgés, troncs tombés et bois mort suivent les cycles naturels. Plusieurs secteurs appartiennent au bien de l’UNESCO consacré aux forêts anciennes et primaires de hêtres d’Europe. Havešová, Rožok et Stužica ont été inscrits en 2007 ; Udava les a rejoints plus tard. Stužica illustre la dynamique naturelle des forêts des Carpates. Depuis le village de Nová Sedlica, des sentiers mènent à Kremenec, où se rencontrent les frontières slovaque, polonaise et ukrainienne. Poloniny associe forêts rares, reliefs paisibles et paysage frontalier singulier."
@@ -101,7 +101,7 @@ const LANGS={
     "cta": "Esplora Poloniny sulla mappa",
     "storyTitle": "Foreste che conservano il ritmo naturale dei Carpazi",
     "factLabel": "Lo sapevi?",
-    "fact": "Kremenec è il punto d’incontro dei confini di Slovacchia, Polonia e Ucraina.",
+    "fact": "L’area di Udava è stata aggiunta al sito UNESCO nel 2021.",
     "imageAlt": "Foresta primaria di faggi a Stužica, nel Parco Nazionale Poloniny, nella Slovacchia orientale",
     "back": "Torna in Slovacchia",
     "story": "Poloniny si trova nel nord-est della Slovacchia, nei monti Bukovské vrchy, vicino a Polonia e Ucraina. Gli ambienti più preziosi sono le faggete e le faggete miste ad abete di carattere primario, dove alberi vetusti, tronchi caduti e legno morto seguono i ritmi naturali del bosco. Diverse aree fanno parte del sito UNESCO dedicato alle faggete antiche e primordiali d’Europa. Havešová, Rožok e Stužica furono iscritte nel 2007; Udava si è aggiunta in seguito. Stužica mostra la dinamica naturale delle foreste carpatiche. Da Nová Sedlica partono sentieri verso Kremenec, dove si incontrano i confini di Slovacchia, Polonia e Ucraina. Poloniny unisce boschi rari, montagne silenziose e un paesaggio di frontiera."
@@ -117,7 +117,7 @@ const LANGS={
     "cta": "Ontdek Poloniny op de kaart",
     "storyTitle": "Bossen die het natuurlijke ritme van de Karpaten bewaren",
     "factLabel": "Wist je dat?",
-    "fact": "Op de Kremenec komen de grenzen van Slowakije, Polen en Oekraïne samen.",
+    "fact": "Het gebied Udava werd in 2021 aan het UNESCO-werelderfgoed toegevoegd.",
     "imageAlt": "Oeroud beukenbos in Stužica, in Nationaal Park Poloniny in het oosten van Slowakije",
     "back": "Terug naar Slowakije",
     "story": "Poloniny ligt in het noordoosten van Slowakije, in het Bukovské-gebergte bij Polen en Oekraïne. Het meest waardevol zijn de oude beuken- en beuken-sparrenbossen, waar oude bomen, omgevallen stammen en dood hout deel blijven van natuurlijke boscycli. Verschillende gebieden behoren tot het UNESCO-werelderfgoed van oude en oeroude beukenbossen in Europa. Havešová, Rožok en Stužica werden in 2007 ingeschreven; Udava volgde later. Stužica toont de natuurlijke ontwikkeling van Karpatische bossen. Vanuit het afgelegen dorp Nová Sedlica lopen wandelroutes naar Kremenec, waar de grenzen van Slowakije, Polen en Oekraïne samenkomen. Poloniny verenigt zeldzame bosecosystemen, stille berglandschappen en een bijzondere grensligging."
