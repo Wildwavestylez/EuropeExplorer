@@ -1,5 +1,5 @@
 {
-  "registry_version": 559,
+  "registry_version": 560,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -19439,6 +19439,53 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace Horního Zemplína na řece Laborec, jejíž první písemná zmínka pochází z roku 1317 a městská privilegia z roku 1479. Hlavní dominantou je renesanční kaštieľ postavený na místě středověkého vodního hradu, přestavěný roku 1610 a později upravený rodem Andrássyů; dnes sídlí Vihorlatské muzeum. V přilehlém parku je skanzen lidové architektury Horního Zemplína s dřevěným kostelíkem přeneseným z Nové Sedlice. Samostatný sedmijazyčný průvodce představuje historické centrum, gotický kostel Všech svatých a polohu města mezi Laborcem, Cirochou a východními Karpaty."
+    },
+    {
+      "id": "sk-kezmarok",
+      "name": "Kežmarok",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/kezmarok",
+      "source_file": "functions/[lang]/places/slovakia/kezmarok.js",
+      "coordinates": {
+        "lat": 49.1354008,
+        "lon": 20.4303697
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kežmarok",
+        "de": "Kežmarok",
+        "en": "Kežmarok",
+        "es": "Kežmarok",
+        "fr": "Kežmarok",
+        "it": "Kežmarok",
+        "nl": "Kežmarok"
+      },
+      "aliases": [
+        "Kežmarok",
+        "Kezmarok",
+        "Käsmark",
+        "Késmárk",
+        "Kežmarok, Slovakia",
+        "Kežmarok, Slovensko"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace historického Spiše pod Tatrami. Nejstarší písemná zmínka pochází z roku 1251, městská privilegia získal Kežmarok roku 1269 od Bély IV. Historické jádro tvoří měšťanské domy, renesanční radnice, městský hrad přestavovaný v 16. a 17. století, gotická bazilika Povýšení svatého Kříže a evangelické lyceum s historickou knihovnou. Výjimečnou památkou je evangelický artikulární kostel Nejsvětější Trojice z roku 1717, dřevěná stavba bez kovových konstrukčních prvků, součást souboru dřevěných kostelů slovenských Karpat zapsaného na seznam UNESCO v roce 2008. Stránka představuje samostatné město v Prešovském kraji a mapově propojuje historické centrum."
     }
   ],
   "version": 545
