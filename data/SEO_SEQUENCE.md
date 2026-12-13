@@ -650,4 +650,9 @@ První společně potvrzené destinace v pořadí výroby:
 632. Pitztal a Pitztaler Gletscher – společná vysokohorská destinace
 633. Oetz a Piburger See – historická obec a horské jezero
 634. Nassereith – historická obec, poutní kostel Dormitz a tradice Schellerlaufen
+635. Hall in Tirol – historické město včetně Burg Hasegg, Münzerturm a kostela sv. Mikuláše
+636. Seefeld in Tirol – historické horské a poutní středisko včetně Seekirchl a kostela sv. Oswalda
+637. Stubaital – společná horská kulturní krajina včetně Neustiftu a Stubaiského ledovce
+638. Wallfahrtskloster Maria Waldrast – historický poutní klášter pod Serles
+639. Schloss Friedberg – historický hrad u Volders
 <!-- SEQUENCE_END -->
