@@ -216,7 +216,7 @@ První společně potvrzené destinace v pořadí výroby:
 199. Belianská jeskyně — HOTOVO
 200. Popradské pleso a Symbolický cintorín — HOTOVO
 201. Spišský hrad a Spišská Kapitula — HOTOVO
-202. Ľubovniansky hrad a skanzen
+202. Ľubovniansky hrad a skanzen — HOTOVO
 203. Šarišský hrad
 204. Hrad Zborov
 205. Kapušiansky hrad
