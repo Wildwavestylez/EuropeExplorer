@@ -1,5 +1,5 @@
 {
-  "registry_version": 586,
+  "registry_version": 587,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -20564,6 +20564,56 @@
       "discovery_scope": "global",
       "created_from": "new_historic_destination_landing_page",
       "editorial_notes": "Samostatná společná historická destinace Spišského hradu a Spišské Kapituly, dvou hlavních částí kulturní krajiny Spiše zapsané na seznam UNESCO v roce 1993. Spišský hrad vznikl ve 12. století; po tatarském vpádu byl ve 13. století přestavěn, románský palác je doložen roku 1249 a hlavní věž kolem roku 1270. Po požáru roku 1780 zpustl. Spišská Kapitula je opevněné církevní městečko s katedrálou sv. Martina, jejíž románské jádro pochází ze 13. století. Stránka představuje oba areály jako jeden návštěvnický celek a mapový výřez zahrnuje také Spišské Podhradie a zachovává společný pohled na obě hlavní památky. Souřadnice představují orientační střed mezi hradem a Kapitulou; zoom 13 zachovává přehled o obou dominantách. Hero fotografie: Spis Castle 112.jpg, autor Scotch Mist, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/places-to-go/the-best-of-slovakia/spis-castle ; https://slovakia.travel/en/things-to-see-and-do/discovering-slovakia-from-home/the-spis-chapter ; https://whc.unesco.org/en/list/620/ ; https://commons.wikimedia.org/wiki/File:Spis_Castle_112.jpg. Discovery scope: global."
+    },
+    {
+      "id": "sk-lubovniansky-hrad-a-skanzen",
+      "name": "Ľubovniansky hrad a skanzen",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/lubovniansky-hrad-a-skanzen",
+      "source_file": "functions/[lang]/places/slovakia/lubovniansky-hrad-a-skanzen.js",
+      "coordinates": {
+        "lat": 49.315264,
+        "lon": 20.699533
+      },
+      "parent_id": "sk-stara-lubovna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ľubovniansky hrad a skanzen",
+        "de": "Burg Ľubovňa und Freilichtmuseum",
+        "en": "Ľubovňa Castle and Open-Air Museum",
+        "es": "Castillo de Ľubovňa y museo al aire libre",
+        "fr": "Château de Ľubovňa et musée de plein air",
+        "it": "Castello di Ľubovňa e museo all’aperto",
+        "nl": "Kasteel Ľubovňa en openluchtmuseum"
+      },
+      "aliases": [
+        "Ľubovniansky hrad",
+        "Hrad Ľubovňa",
+        "Ľubovňa Castle",
+        "Castle of Ľubovňa",
+        "Ľubovniansky skanzen",
+        "Ľubovňa open-air museum",
+        "Open-air museum of Stará Ľubovňa"
+      ],
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "created_from": "landmark_landing_page",
+      "editorial_notes": "Samostatná společná památková destinace hradu Ľubovňa a Ľubovnianskeho skanzenu pod hradem, navázaná na městskou stránku Stará Ľubovňa. Hrad vznikl na přelomu 13. a 14. století, poprvé se písemně připomíná roku 1311, roku 1412 hostil setkání Zikmunda Lucemburského a Vladislava II. Jagellonského a následně se stal centrem spišské zástavy na 360 let. Za švédsko-polské války zde byly uloženy polské korunovační klenoty; roku 1768 tu byl vězněn Móric Beňovský. Skanzen byl otevřen roku 1985; jeho dominantou je dřevěný řeckokatolický kostel sv. Michaela z Matysové z roku 1833. Hero fotografie zachycuje hrad a roubené stavby skanzenu; autor Kristián Slimák (Kristo), Wikimedia Commons, CC BY-SA 2.5. Zdroje: https://www.hradlubovna.sk/hrad-a-skanzen/ ; https://www.hradlubovna.sk/castle-and-museum/?lang=en ; https://slovakia.travel/en/things-to-see-and-do/discovering-slovakia-from-home/lubovna-castle ; https://commons.wikimedia.org/wiki/File:Castle_of_Lubovna_and_museum_of_slovak_village.jpg. Souřadnice: poloha hradu; mapový střed je posunut tak, aby zahrnul i skanzen pod ním."
     }
   ],
   "version": 550

@@ -37,6 +37,7 @@ export function localClusterDiscoveryHtml(lang,id){
 }
 
 const LANDMARK_PHOTOS={
+"sk-lubovniansky-hrad-a-skanzen":{src:"${photo.src}",alt:"Ľubovňa Castle above the timber buildings of the open-air museum"},
 "sk-hrad-reviste":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Revi%C5%A1te.jpg/1280px-Revi%C5%A1te.jpg",alt:"Revište Castle ruins above the Hron River"},
 "sk-hronsek":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Hronsek_-_Dreven%C3%BD_artikul%C3%A1rny_kostol.jpg/1280px-Hronsek_-_Dreven%C3%BD_artikul%C3%A1rny_kostol.jpg",alt:"Wooden articular church in Hronsek"},
 "sk-harmanecka-jaskyna":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Harmanecka_cave_2.jpg/960px-Harmanecka_cave_2.jpg",alt:"White flowstone formations inside Harmanecká Cave"},
@@ -112,6 +113,16 @@ nl:{hubTitle:"Ontdek de bezienswaardigheden van Rome",hubIntro:"Speciale gidsen 
 };
 
 
+const STARA_LUBOVNA_LANDMARK_COPY={
+cs:{hubTitle:"Památky Staré Ľubovně",hubIntro:"Samostatný průvodce po hlavním hradním areálu a skanzenu nad městem.",memberTitle:"Poznejte také Starou Ľubovňu",memberIntro:"Hrad a skanzen tvoří výraznou součást historického příběhu města v údolí Popradu.",parent:"Zpět na průvodce Starou Ľubovňou",label:"Památka"},
+de:{hubTitle:"Sehenswürdigkeiten von Stará Ľubovňa",hubIntro:"Ein eigener Führer zur Burganlage und zum Freilichtmuseum oberhalb der Stadt.",memberTitle:"Entdecken Sie auch Stará Ľubovňa",memberIntro:"Burg und Freilichtmuseum gehören zur historischen Geschichte der Stadt im Popradtal.",parent:"Zurück zum Stadtführer Stará Ľubovňa",label:"Sehenswürdigkeit"},
+en:{hubTitle:"Explore the landmarks of Stará Ľubovňa",hubIntro:"A dedicated guide to the castle complex and open-air museum above the town.",memberTitle:"Discover Stará Ľubovňa too",memberIntro:"The castle and open-air museum are part of the wider story of this historic town in the Poprad valley.",parent:"Back to the Stará Ľubovňa guide",label:"Landmark"},
+es:{hubTitle:"Descubre los monumentos de Stará Ľubovňa",hubIntro:"Una guía propia del conjunto del castillo y del museo al aire libre sobre la ciudad.",memberTitle:"Descubre también Stará Ľubovňa",memberIntro:"El castillo y el museo al aire libre forman parte de la historia de esta ciudad del valle del Poprad.",parent:"Volver a la guía de Stará Ľubovňa",label:"Monumento"},
+fr:{hubTitle:"Découvrir les monuments de Stará Ľubovňa",hubIntro:"Un guide dédié au château et au musée de plein air au-dessus de la ville.",memberTitle:"Découvrir aussi Stará Ľubovňa",memberIntro:"Le château et le musée de plein air s’inscrivent dans l’histoire de cette ville de la vallée du Poprad.",parent:"Retour au guide de Stará Ľubovňa",label:"Monument"},
+it:{hubTitle:"Scopri i monumenti di Stará Ľubovňa",hubIntro:"Una guida dedicata al castello e al museo all’aperto sopra la città.",memberTitle:"Scopri anche Stará Ľubovňa",memberIntro:"Il castello e il museo all’aperto fanno parte della storia della città nella valle del Poprad.",parent:"Torna alla guida di Stará Ľubovňa",label:"Monumento"},
+nl:{hubTitle:"Ontdek de bezienswaardigheden van Stará Ľubovňa",hubIntro:"Een aparte gids voor het kasteelcomplex en het openluchtmuseum boven de stad.",memberTitle:"Ontdek ook Stará Ľubovňa",memberIntro:"Het kasteel en het openluchtmuseum maken deel uit van de geschiedenis van deze stad in het Poppraddal.",parent:"Terug naar de stadsgids Stará Ľubovňa",label:"Bezienswaardigheid"}
+};
+
 const NITRA_LANDMARK_COPY={
 cs:{hubTitle:"Objevujte památky Nitry",hubIntro:"Samostatní průvodci po významných památkách historického města.",memberTitle:"Další památky Nitry",memberIntro:"Pokračujte k dalším památkám v Nitře nebo se vraťte k hlavnímu průvodci městem.",parent:"Zpět na průvodce Nitrou",label:"Památka"},
 de:{hubTitle:"Nitra und seine Sehenswürdigkeiten",hubIntro:"Eigene Reiseführer zu den bedeutenden historischen Orten der Stadt.",memberTitle:"Weitere Sehenswürdigkeiten in Nitra",memberIntro:"Entdecken Sie weitere Orte in Nitra oder kehren Sie zum Stadtführer zurück.",parent:"Zurück zum Stadtführer Nitra",label:"Sehenswürdigkeit"},
@@ -174,7 +185,7 @@ export async function localLandmarkDiscoveryHtml(lang,id,options={}){
  const current=sourceRegistry.destinations.find(d=>d.id===id&&d.record_status==="active");if(!current)return "";
  const isHub=current.discovery_scope!=="local_cluster";
  const parentId=isHub?current.id:current.parent_id;
- const copy=(parentId==="sk-zarnovica"?ZARNOVICA_LANDMARK_COPY:parentId==="sk-banska-bystrica"?BANSKA_BYSTRICA_LANDMARK_COPY:parentId==="sk-nitra"?NITRA_LANDMARK_COPY:parentId==="sk-bratislava"?BRATISLAVA_LANDMARK_COPY:parentId==="cz-prague"?PRAGUE_LANDMARK_COPY:parentId==="cz-jaromerice-nad-rokytnou"?JAROMERICE_LANDMARK_COPY:parentId==="cz-zeliv"?ZELIV_LANDMARK_COPY:LANDMARK_COPY)[lang];if(!copy)return "";
+ const copy=(parentId==="sk-zarnovica"?ZARNOVICA_LANDMARK_COPY:parentId==="sk-banska-bystrica"?BANSKA_BYSTRICA_LANDMARK_COPY:parentId==="sk-nitra"?NITRA_LANDMARK_COPY:parentId==="sk-stara-lubovna"?STARA_LUBOVNA_LANDMARK_COPY:parentId==="sk-bratislava"?BRATISLAVA_LANDMARK_COPY:parentId==="cz-prague"?PRAGUE_LANDMARK_COPY:parentId==="cz-jaromerice-nad-rokytnou"?JAROMERICE_LANDMARK_COPY:parentId==="cz-zeliv"?ZELIV_LANDMARK_COPY:LANDMARK_COPY)[lang];if(!copy)return "";
  let items=[],parent=null;
  if(isHub){
   items=sourceRegistry.destinations.filter(d=>eligibleLandmark(d)&&d.parent_id===current.id&&d.supported_languages.includes(lang)).sort((a,b)=>name(a,lang).localeCompare(name(b,lang)));

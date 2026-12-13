@@ -14,6 +14,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
 
   { file: 'slovakia/polana.js', slug: '/places/slovakia/polana', name: 'Poľana', lat: '48.64', lon: '19.49', mapLat: '48.64', mapLon: '19.49', entityType: 'Place' },
 
+  { file: 'slovakia/lubovniansky-hrad-a-skanzen.js', slug: '/places/slovakia/lubovniansky-hrad-a-skanzen', name: 'Ľubovniansky hrad a skanzen', lat: '49.315264', lon: '20.699533', mapLat: '49.3161', mapLon: '20.6977', entityType: 'TouristAttraction' },
   { file: 'slovakia/lupciansky-hrad.js', slug: '/places/slovakia/lupciansky-hrad', name: 'Ľupčiansky hrad', lat: '48.772737', lon: '19.280992', mapLat: '48.772737', mapLon: '19.280992', entityType: 'TouristAttraction' },
 
   { file: 'slovakia/spania-dolina.js', slug: '/places/slovakia/spania-dolina', name: 'Špania Dolina', lat: '48.807500', lon: '19.133889', mapLat: '48.807613', mapLon: '19.133416', entityType: 'City' },
