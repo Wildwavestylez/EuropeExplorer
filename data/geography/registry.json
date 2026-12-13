@@ -1,5 +1,5 @@
 {
-  "registry_version": 517,
+  "registry_version": 518,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -18582,6 +18582,53 @@
       "editorial_notes": "Historické královské horní město ve středním Slovensku, jehož privilegium vydal Karel Robert z Anjou 17. listopadu 1328. Královská mincovna zahájila ražbu roku 1329 a jako jedna z nejdéle nepřetržitě fungujících mincoven na světě pracuje dodnes. Dominantou Štefánikova náměstí je městský hrad s gotickým kostelem sv. Kateřiny, dvojitým opevněním a kostnicí sv. Ondřeje; náměstí doplňuje morový sloup a historická budova mincovny. Reprezentativní bod míří na Štefánikovo náměstí.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-nova-bana",
+      "name": "Nová Baňa",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/nova-bana",
+      "source_file": "functions/[lang]/places/slovakia/nova-bana.js",
+      "coordinates": {
+        "lat": 48.423859,
+        "lon": 18.639987
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nová Baňa",
+        "de": "Königsberg (Nová Baňa)",
+        "en": "Nová Baňa",
+        "es": "Nová Baňa",
+        "fr": "Nová Baňa",
+        "it": "Nová Baňa",
+        "nl": "Nová Baňa"
+      },
+      "aliases": [
+        "Nova Bana",
+        "Nová Baňa, Slovakia",
+        "Nova Bana, Slovakia",
+        "Nová Baňa, Slovensko",
+        "Újbánya",
+        "Königsberg"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Historické svobodné královské horní město v údolí Hronu. Osada Seunich je písemně doložena roku 1337; roku 1345 získala městská a horní privilegia. Vedle těžby zlata a stříbra proslula výrobou a vývozem mlýnských kamenů. Roku 1722 zde Isaac Potter postavil atmosférický ohňový stroj k čerpání důlní vody, průkopnické využití parní síly na evropském kontinentu. Historické jádro připomíná gotická radnice z poloviny 14. století, dnes Pohronské muzeum, a kostely sv. Alžběty a Narození Panny Marie. Město leží mezi Pohronským Inovcem a Štiavnickými vrchy."
     }
   ],
   "version": 404
