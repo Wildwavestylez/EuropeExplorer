@@ -1,5 +1,5 @@
 {
-  "registry_version": 506,
+  "registry_version": 507,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -18394,6 +18394,51 @@
         "Veľký Krtíš, Slovensko"
       ],
       "editorial_notes": "Historické město v Novohradu, poprvé písemně doložené roku 1245. Leželo na středověké obchodní cestě; v letech 1554–1593 odvádělo poplatky Osmanům a v polovině 17. století bylo zpustošeno a opuštěno. V 19. století se v okolí rozvíjelo hnědouhelné hornictví; po roce 1945 byla těžba obnovena a od roku 1950 vznikalo hornické sídliště. Roku 1968 se stalo okresním městem. Významnou památkou je evangelický kostel, rokokově-klasicistní stavba z 18. století s věží z roku 1841 a oltářem z roku 1773. Reprezentativní souřadnice odpovídají poloze městského úřadu; mapový výřez je zaměřen na evangelický kostel a faru.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-zvolen",
+      "name": "Zvolen",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/zvolen",
+      "source_file": "functions/[lang]/places/slovakia/zvolen.js",
+      "coordinates": {
+        "lat": 48.575833,
+        "lon": 19.125556
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zvolen",
+        "de": "Altsohl",
+        "en": "Zvolen",
+        "es": "Zvolen",
+        "fr": "Zvolen",
+        "it": "Zvolen",
+        "nl": "Zvolen"
+      },
+      "aliases": [
+        "Zvolen, Slovakia",
+        "Zvolen, Slovensko",
+        "Altsohl",
+        "Zólyom"
+      ],
+      "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
     }
