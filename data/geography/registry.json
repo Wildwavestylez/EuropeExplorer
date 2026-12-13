@@ -1,5 +1,5 @@
 {
-  "registry_version": 482,
+  "registry_version": 483,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17408,6 +17408,50 @@
         "Kasteel Budatín"
       ],
       "editorial_notes": "Samostatná turistická památka v Žilině na soutoku Váhu a Kysuce. Bez rodičovské městské stránky (parent_id null); globální evropská destinace v síti Nearest 8.",
+      "created_from": "seo_sequence",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-nitra",
+      "name": "Nitra",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/nitra",
+      "source_file": "functions/[lang]/places/slovakia/nitra.js",
+      "coordinates": {
+        "lat": 48.31404,
+        "lon": 18.0881
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nitra",
+        "de": "Nitra",
+        "en": "Nitra",
+        "es": "Nitra",
+        "fr": "Nitra",
+        "it": "Nitra",
+        "nl": "Nitra"
+      },
+      "aliases": [
+        "Nyitra",
+        "Neutra",
+        "Nitrava"
+      ],
+      "editorial_notes": "Jedno z nejstarších měst Slovenska, centrum raně středověkého knížectví a Velké Moravy. Historické jádro pod Nitrianským hradem, Horní město a panorama sedmi pahorků se Zoborem.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
     }
