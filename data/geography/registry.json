@@ -1,5 +1,5 @@
 {
-  "registry_version": 528,
+  "registry_version": 529,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -18823,6 +18823,53 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "sk-viglassky-zamok",
+      "name": "Vígľašský zámek",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/viglassky-zamok",
+      "source_file": "functions/[lang]/places/slovakia/viglassky-zamok.js",
+      "coordinates": {
+        "lat": 48.555278,
+        "lon": 19.299444
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vígľašský zámek",
+        "de": "Schloss Vígľaš",
+        "en": "Vígľaš Castle",
+        "es": "Castillo de Vígľaš",
+        "fr": "Château de Vígľaš",
+        "it": "Castello di Vígľaš",
+        "nl": "Kasteel Vígľaš"
+      },
+      "aliases": [
+        "Zámok Vígľaš",
+        "Vígľaš Castle",
+        "Castle Viglas",
+        "Schloss Viglas",
+        "Végles",
+        "Víglašský zámek"
+      ],
+      "editorial_notes": "Samostatná památková destinace nad obcí Vígľaš v okrese Detva. Středověké královské sídlo, později lovecký zámek spojovaný se Zikmundem Lucemburským a Dračí řád založený roku 1408. Poškozen ve druhé světové válce; rekonstrukce dokončena 2013, znovu otevřen 2014. Souřadnice podle Slovakia.travel: 48°33'19'' N, 19°17'58'' E. Zdroje: https://slovakia.travel/zamok-viglas ; https://www.grandviglas.com/zamok-viglas/historia/ ; fotografie Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Z%C3%A1mok_V%C3%ADg%C4%BEa%C5%A1.jpg (Zamok Viglas, CC BY-SA 4.0).",
+      "created_from": "seo_sequence",
+      "discovery_scope": "global"
     }
   ],
   "version": 404
