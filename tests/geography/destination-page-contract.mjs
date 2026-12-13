@@ -357,6 +357,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/vranov-nad-toplou.js', slug: '/places/slovakia/vranov-nad-toplou', name: 'Vranov nad Topľou', lat: '48.887500', lon: '21.685278', mapLat: '48.892110', mapLon: '21.680580', entityType: 'City' },
   { file: 'slovakia/vysoke-tatry.js', slug: '/places/slovakia/vysoke-tatry', name: 'Vysoké Tatry', lat: '49.140556', lon: '20.223611', mapLat: '49.140556', mapLon: '20.223611', entityType: 'City' },
   { file: 'slovakia/svit.js', slug: '/places/slovakia/svit', name: 'Svit', lat: '49.059817', lon: '20.194349', mapLat: '49.059817', mapLon: '20.194349', entityType: 'City' },
+  { file: 'slovakia/spisske-podhradie.js', slug: '/places/slovakia/spisske-podhradie', name: 'Spišské Podhradie', lat: '48.999804', lon: '20.752772', mapLat: '48.999804', mapLon: '20.752772', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
