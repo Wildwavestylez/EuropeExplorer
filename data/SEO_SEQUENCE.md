@@ -175,7 +175,7 @@ První společně potvrzené destinace v pořadí výroby:
 158. Žiar nad Hronom — HOTOVO
 159. Kremnica — HOTOVO
 160. Nová Baňa — HOTOVO
-161. Hriňová
+161. Hriňová — HOTOVO
 162. Špania Dolina
 163. Dřevěný artikulární kostel v Hronseku
 164. Ľupčiansky hrad
