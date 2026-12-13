@@ -163,6 +163,37 @@
       "publication_status": "published"
     },
     {
+      "id": "sk-nitra",
+      "name": "Nitra",
+      "route": "/places/slovakia/nitra",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.31404,
+        "lon": 18.0881
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nitra",
+        "de": "Nitra",
+        "en": "Nitra",
+        "es": "Nitra",
+        "fr": "Nitra",
+        "it": "Nitra",
+        "nl": "Nitra"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-partizanske",
       "name": "Partizánske",
       "route": "/places/slovakia/partizanske",
