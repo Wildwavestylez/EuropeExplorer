@@ -180,7 +180,7 @@ První společně potvrzené destinace v pořadí výroby:
 163. Dřevěný artikulární kostel v Hronseku — HOTOVO
 164. Ľupčiansky hrad — HOTOVO
 165. Vígľašský zámek — HOTOVO
-166. Hrad Fiľakovo
+166. Hrad Fiľakovo — HOTOVO
 167. Hrad Modrý Kameň
 168. Klášter Bzovík
 169. Hrad Revište
