@@ -8,6 +8,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/sarissky-hrad.js', slug: '/places/slovakia/sarissky-hrad', name: 'Šarišský hrad', lat: '49.051389', lon: '21.176389', mapLat: '49.051389', mapLon: '21.176389', entityType: 'TouristAttraction' },
+  { file: 'slovakia/kapusiansky-hrad.js', slug: '/places/slovakia/kapusiansky-hrad', name: 'Kapušiansky hrad', lat: '49.055174', lon: '21.320211', mapLat: '49.055174', mapLon: '21.320211', entityType: 'TouristAttraction' },
   { file: 'slovakia/hrad-zborov.js', slug: '/places/slovakia/hrad-zborov', name: 'Hrad Zborov', lat: '49.353424', lon: '21.298546', mapLat: '49.353424', mapLon: '21.298546', entityType: 'TouristAttraction' },
   { file: 'slovakia/harmanecka-jaskyna.js', slug: '/places/slovakia/harmanecka-jaskyna', name: 'Harmanecká jeskyně', lat: '48.8139000', lon: '19.0401001', mapLat: '48.8139000', mapLon: '19.0401001', entityType: 'TouristAttraction' },
   { file: 'slovakia/bystrianska-jaskyna.js', slug: '/places/slovakia/bystrianska-jaskyna', name: 'Bystrianská jeskyně', lat: '48.8395004', lon: '19.5949001', mapLat: '48.8395004', mapLon: '19.5949001', entityType: 'TouristAttraction' },
