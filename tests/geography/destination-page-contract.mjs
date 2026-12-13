@@ -309,6 +309,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/hrad-strecno.js', slug: '/places/slovakia/hrad-strecno', name: 'Hrad Strečno', lat: '49.1745631', lon: '18.8621633', mapLat: '49.1745631', mapLon: '18.8621633', entityType: 'TouristAttraction' },
   { file: 'slovakia/hrad-lietava.js', slug: '/places/slovakia/hrad-lietava', name: 'Hrad Lietava', lat: '49.16076', lon: '18.68481', mapLat: '49.16076', mapLon: '18.68481', entityType: 'TouristAttraction' },
   { file: 'slovakia/budatinsky-hrad.js', slug: '/places/slovakia/budatinsky-hrad', name: 'Budatínský hrad', lat: '49.2363036', lon: '18.7347203', mapLat: '49.2363036', mapLon: '18.7347203', entityType: 'TouristAttraction' },
+  { file: 'slovakia/nitra.js', slug: '/places/slovakia/nitra', name: 'Nitra', lat: '48.31404', lon: '18.08810', mapLat: '48.31404', mapLon: '18.08810', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
@@ -325,7 +326,6 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   { file: 'litomysl.js', slug: '/places/czechia/litomysl', name: 'Litomyšl', lat: '49.87361', lon: '16.31444' },
   { file: 'zidlochovice.js', slug: '/places/czechia/zidlochovice', name: 'Židlochovice', lat: '49.03725', lon: '16.61793', mapLat: '49.03725', mapLon: '16.61793', entityType: 'City' },
   { file: 'slovakia/zilina.js', slug: '/places/slovakia/zilina', name: 'Žilina', lat: '49.2231', lon: '18.7394', mapLat: '49.22386', mapLon: '18.739616', entityType: 'City' },
-  { file: 'slovakia/nitra.js', slug: '/places/slovakia/nitra', name: 'Nitra', lat: '48.31404', lon: '18.08810', mapLat: '48.31404', mapLon: '18.08810', entityType: 'City' },
   { file: 'slovakia/bytca.js', slug: '/places/slovakia/bytca', name: 'Bytča', lat: '49.2233', lon: '18.55883', mapLat: '49.2233', mapLon: '18.55883', entityType: 'City' },
   { file: 'czechia/zelezna-ruda.js', slug: '/places/czechia/zelezna-ruda', name: 'Železná Ruda', lat: '49.1375', lon: '13.2337', mapLat: '49.1375', mapLon: '13.2337', entityType: 'City' },
 
