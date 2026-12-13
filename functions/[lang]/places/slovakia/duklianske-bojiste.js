@@ -5,7 +5,7 @@ const ID = 'sk-duklianske-bojiste'
 const SLUG = '/places/slovakia/duklianske-bojiste'
 const REGION_ID = 'sk-presov-region'
 const PARENT = { id: 'sk-svidnik', route: '/places/slovakia/svidnik', names: { cs: 'Svidník', de: 'Svidník', en: 'Svidník', es: 'Svidník', fr: 'Svidník', it: 'Svidník', nl: 'Svidník' } }
-const CENTER = { lat: '49.414698', lon: '21.699983', zoom: '16' }
+const CENTER = { lat: '49.414722', lon: '21.698611', zoom: '16' }
 const PHOTO = {
   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Dukelsk%C3%BD_pam%C3%A4tn%C3%ADk_%28by_Pudelek%29.jpg/1280px-Dukelsk%C3%BD_pam%C3%A4tn%C3%ADk_%28by_Pudelek%29.jpg",
   "filePage": "https://commons.wikimedia.org/wiki/File:Dukelsk%C3%BD_pam%C3%A4tn%C3%ADk_(by_Pudelek).jpg",
@@ -35,7 +35,7 @@ const T = {
     "back": "Zpět na průvodce Svidníkem",
     "sourceLabel": "Oficiální informace",
     "tourismLabel": "Turistické informace",
-    "story": "Duklianské bojiště leží v horském pohraničí severovýchodního Slovenska, kde se na podzim 1944 odehrála Karpatsko-dukelská operace. Jejím cílem bylo překonat karpatský průsmyk a otevřít cestu na pomoc Slovenskému národnímu povstání. Boje proměnily okolní svahy, vesnice i lesy v rozsáhlou válečnou krajinu. Dominantou pietního areálu je 28 metrů vysoký památník československého armádního sboru, vybudovaný roku 1949 podle návrhu architekta Jána Gruse. Obklopuje jej vojenský hřbitov a kolonáda s bronzovými deskami se jmény padlých. Širší expozice pokračuje od Kapišové k polské hranici: připomíná ji vojenská technika, obnovená opevnění i bunkry. Dukla proto není jediným pomníkem, ale krajinou paměti, v níž se setkává historie, příroda a tiché připomenutí lidských osudů."
+    "story": "Duklianské bojiště leží v horském pohraničí severovýchodního Slovenska, kde se na podzim 1944 odehrála Karpatsko-dukelská operace. Jejím cílem bylo překonat karpatský průsmyk a otevřít cestu na pomoc Slovenskému národnímu povstání. Boje proměnily okolní svahy, vesnice i lesy v rozsáhlou válečnou krajinu. Dominantou pietního areálu je 28 metrů vysoký památník československého armádního sboru, vybudovaný roku 1949 podle návrhu architekta Jozefa Gruse. Obklopuje jej vojenský hřbitov a kolonáda s bronzovými deskami se jmény padlých. Širší expozice pokračuje od Kapišové k polské hranici: připomíná ji vojenská technika, obnovená opevnění i bunkry. Dukla proto není jediným pomníkem, ale krajinou paměti, v níž se setkává historie, příroda a tiché připomenutí lidských osudů."
   },
   "de": {
     "locale": "de_SK",
@@ -53,7 +53,7 @@ const T = {
     "back": "Zurück zum Stadtführer Svidník",
     "sourceLabel": "Offizielle Informationen",
     "tourismLabel": "Touristische Informationen",
-    "story": "Der Dukla-Schlachtfeldraum liegt im gebirgigen Grenzgebiet im Nordosten der Slowakei. Im Herbst 1944 wurde hier die Karpaten-Dukla-Operation geführt, um den Pass zu überwinden und den Slowakischen Nationalaufstand zu unterstützen. Die Kämpfe prägten Hänge, Dörfer und Wälder. Mittelpunkt der Gedenkstätte ist das 28 Meter hohe Denkmal des 1. Tschechoslowakischen Armeekorps, 1949 nach einem Entwurf des Architekten Ján Grus errichtet. Es steht neben einem Soldatenfriedhof; eine Kolonnade trägt Bronzetafeln mit den Namen der Gefallenen. Die Freilichtausstellung reicht von Kapišová bis zur polnischen Grenze. Militärtechnik, rekonstruierte Stellungen und Bunker zeigen die Geschichte des Ortes. Dukla ist mehr als ein Monument: ein Ort des Erinnerns, an dem Geschichte und Landschaft verbunden sind."
+    "story": "Der Dukla-Schlachtfeldraum liegt im gebirgigen Grenzgebiet im Nordosten der Slowakei. Im Herbst 1944 wurde hier die Karpaten-Dukla-Operation geführt, um den Pass zu überwinden und den Slowakischen Nationalaufstand zu unterstützen. Die Kämpfe prägten Hänge, Dörfer und Wälder. Mittelpunkt der Gedenkstätte ist das 28 Meter hohe Denkmal des 1. Tschechoslowakischen Armeekorps, 1949 nach einem Entwurf des Architekten Jozef Grus errichtet. Es steht neben einem Soldatenfriedhof; eine Kolonnade trägt Bronzetafeln mit den Namen der Gefallenen. Die Freilichtausstellung reicht von Kapišová bis zur polnischen Grenze. Militärtechnik, rekonstruierte Stellungen und Bunker zeigen die Geschichte des Ortes. Dukla ist mehr als ein Monument: ein Ort des Erinnerns, an dem Geschichte und Landschaft verbunden sind."
   },
   "en": {
     "locale": "en_GB",
@@ -71,7 +71,7 @@ const T = {
     "back": "Back to the Svidník city guide",
     "sourceLabel": "Official information",
     "tourismLabel": "Tourism information",
-    "story": "The Dukla battlefield lies in the mountainous borderland of north-eastern Slovakia. In autumn 1944, the Carpathian–Dukla Operation was fought here as forces tried to cross the pass and reach the Slovak National Uprising. The fighting marked the slopes, villages and forests. At the heart of the memorial site stands the 28-metre monument to the 1st Czechoslovak Army Corps, built in 1949 to a design by architect Ján Grus. It stands beside a military cemetery; a colonnade carries bronze plaques bearing the names of fallen soldiers. The open-air exhibition stretches from Kapišová towards the Polish border, with military vehicles, restored defensive positions and bunkers. Dukla is more than a monument: a place of remembrance shaped by the landscape."
+    "story": "The Dukla battlefield lies in the mountainous borderland of north-eastern Slovakia. In autumn 1944, the Carpathian–Dukla Operation was fought here as forces tried to cross the pass and reach the Slovak National Uprising. The fighting marked the slopes, villages and forests. At the heart of the memorial site stands the 28-metre monument to the 1st Czechoslovak Army Corps, built in 1949 to a design by architect Jozef Grus. It stands beside a military cemetery; a colonnade carries bronze plaques bearing the names of fallen soldiers. The open-air exhibition stretches from Kapišová towards the Polish border, with military vehicles, restored defensive positions and bunkers. Dukla is more than a monument: a place of remembrance shaped by the landscape."
   },
   "es": {
     "locale": "es_ES",
@@ -89,7 +89,7 @@ const T = {
     "back": "Volver a la guía de Svidník",
     "sourceLabel": "Información oficial",
     "tourismLabel": "Información turística",
-    "story": "El campo de batalla de Dukla se encuentra en las montañas fronterizas del noreste de Eslovaquia. En otoño de 1944 tuvo lugar aquí la operación de los Cárpatos-Dukla, destinada a cruzar el paso y ayudar al Levantamiento Nacional Eslovaco. Los combates marcaron las laderas, los pueblos y los bosques. El centro del recinto es el monumento de 28 metros al Primer Cuerpo de Ejército Checoslovaco, construido en 1949 según el proyecto del arquitecto Ján Grus. Se alza junto a un cementerio militar y una columnata con placas de bronce que llevan los nombres de los caídos. La exposición se extiende desde Kapišová hasta la frontera polaca e incluye vehículos militares, posiciones restauradas y búnkeres. Dukla es más que un monumento: un paisaje de memoria ligado al territorio."
+    "story": "El campo de batalla de Dukla se encuentra en las montañas fronterizas del noreste de Eslovaquia. En otoño de 1944 tuvo lugar aquí la operación de los Cárpatos-Dukla, destinada a cruzar el paso y ayudar al Levantamiento Nacional Eslovaco. Los combates marcaron las laderas, los pueblos y los bosques. El centro del recinto es el monumento de 28 metros al Primer Cuerpo de Ejército Checoslovaco, construido en 1949 según el proyecto del arquitecto Jozef Grus. Se alza junto a un cementerio militar y una columnata con placas de bronce que llevan los nombres de los caídos. La exposición se extiende desde Kapišová hasta la frontera polaca e incluye vehículos militares, posiciones restauradas y búnkeres. Dukla es más que un monumento: un paisaje de memoria ligado al territorio."
   },
   "fr": {
     "locale": "fr_FR",
@@ -107,7 +107,7 @@ const T = {
     "back": "Retour au guide de Svidník",
     "sourceLabel": "Informations officielles",
     "tourismLabel": "Informations touristiques",
-    "story": "Le champ de bataille de Dukla se trouve dans les montagnes frontalières du nord-est de la Slovaquie. À l’automne 1944, l’opération des Carpates-Dukla s’y déroula pour franchir le col et porter secours au soulèvement national slovaque. Les combats ont marqué les versants et les forêts. Au cœur du lieu de mémoire se dresse le monument de 28 mètres dédié au 1er corps d’armée tchécoslovaque, construit en 1949 d’après le projet de l’architecte Ján Grus. Il se trouve près d’un cimetière militaire et d’une colonnade portant les noms des soldats tombés sur des plaques de bronze. Le musée s’étend de Kapišová jusqu’à la frontière polonaise, avec des véhicules militaires, des positions restaurées et des bunkers. Dukla est plus qu’un site : un paysage de mémoire où l’histoire reste liée au territoire."
+    "story": "Le champ de bataille de Dukla se trouve dans les montagnes frontalières du nord-est de la Slovaquie. À l’automne 1944, l’opération des Carpates-Dukla s’y déroula pour franchir le col et porter secours au soulèvement national slovaque. Les combats ont marqué les versants. Au cœur du lieu de mémoire se dresse le monument de 28 mètres dédié au 1er corps d’armée tchécoslovaque, construit en 1949 d’après le projet de l’architecte Jozef Grus. Il se trouve près d’un cimetière militaire et d’une colonnade portant les noms des soldats tombés sur des plaques de bronze. Le musée s’étend de Kapišová jusqu’à la frontière polonaise, avec des véhicules militaires, des positions restaurées et des bunkers. Dukla est plus qu’un site : un paysage de mémoire où l’histoire reste liée au territoire."
   },
   "it": {
     "locale": "it_IT",
@@ -125,7 +125,7 @@ const T = {
     "back": "Torna alla guida di Svidník",
     "sourceLabel": "Informazioni ufficiali",
     "tourismLabel": "Informazioni turistiche",
-    "story": "Il campo di battaglia di Dukla si trova nelle montagne di confine della Slovacchia nord-orientale. Nell’autunno del 1944 vi si combatté l’operazione dei Carpazi-Dukla, volta a superare il passo e soccorrere l’Insurrezione nazionale slovacca. Gli scontri segnarono i pendii, i villaggi e i boschi. Al centro del luogo della memoria sorge il monumento alto 28 metri dedicato al 1º Corpo d’armata cecoslovacco, costruito nel 1949 su progetto dell’architetto Ján Grus. Accanto si trovano il cimitero militare e un colonnato con targhe bronzee che riportano i nomi dei caduti. Il museo all’aperto si estende da Kapišová verso il confine polacco e comprende mezzi militari, postazioni restaurate e bunker. Dukla è più di un monumento: un paesaggio della memoria in cui la storia resta legata ai luoghi."
+    "story": "Il campo di battaglia di Dukla si trova nelle montagne di confine della Slovacchia nord-orientale. Nell’autunno del 1944 vi si combatté l’operazione dei Carpazi-Dukla, volta a superare il passo e soccorrere l’Insurrezione nazionale slovacca. Gli scontri segnarono i pendii, i villaggi e i boschi. Al centro del luogo della memoria sorge il monumento alto 28 metri dedicato al 1º Corpo d’armata cecoslovacco, costruito nel 1949 su progetto dell’architetto Jozef Grus. Accanto si trovano il cimitero militare e un colonnato con targhe bronzee che riportano i nomi dei caduti. Il museo all’aperto si estende da Kapišová verso il confine polacco e comprende mezzi militari, postazioni restaurate e bunker. Dukla è più di un monumento: un paesaggio della memoria in cui la storia resta legata ai luoghi."
   },
   "nl": {
     "locale": "nl_NL",
@@ -143,7 +143,7 @@ const T = {
     "back": "Terug naar de stadsgids Svidník",
     "sourceLabel": "Officiële informatie",
     "tourismLabel": "Toeristische informatie",
-    "story": "Het slagveld van Dukla ligt in het bergachtige grensgebied van noordoost-Slowakije. In de herfst van 1944 werd hier de Karpaten-Dukla-operatie uitgevochten om de bergpas over te steken en hulp te bieden aan de Slowaakse Nationale Opstand. De gevechten tekenden de hellingen, dorpen en bossen. Centraal staat het 28 meter hoge monument voor het 1e Tsjechoslowaakse Legerkorps, gebouwd in 1949 naar een ontwerp van architect Ján Grus. Het staat naast een militaire begraafplaats; een colonnade draagt bronzen platen met de namen van gesneuvelde soldaten. Het openluchtmuseum strekt zich uit van Kapišová tot de Poolse grens en omvat militair materieel, gerestaureerde stellingen en bunkers. Dukla is meer dan één monument: een landschap van herinnering waar geschiedenis en omgeving verbonden blijven."
+    "story": "Het slagveld van Dukla ligt in het bergachtige grensgebied van noordoost-Slowakije. In de herfst van 1944 werd hier de Karpaten-Dukla-operatie uitgevochten om de bergpas over te steken en hulp te bieden aan de Slowaakse Nationale Opstand. De gevechten tekenden hellingen en dorpen. Centraal staat het 28 meter hoge monument voor het 1e Tsjechoslowaakse Legerkorps, gebouwd in 1949 naar een ontwerp van architect Jozef Grus. Het staat naast een militaire begraafplaats; een colonnade draagt bronzen platen met de namen van gesneuvelde soldaten. Het openluchtmuseum strekt zich uit van Kapišová tot de Poolse grens en omvat militair materieel, gerestaureerde stellingen en bunkers. Dukla is meer dan één monument: een landschap van herinnering waar geschiedenis en omgeving verbonden blijven."
   }
 }
 const REGION = (regionRegistry.regions || []).find(item => item.id === REGION_ID)
