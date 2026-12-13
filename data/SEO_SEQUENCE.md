@@ -212,7 +212,7 @@ První společně potvrzené destinace v pořadí výroby:
 195. Spišská Stará Ves — HOTOVO
 196. Štrbské pleso — HOTOVO
 197. Lomnický štít — HOTOVO
-198. Hrebienok
+198. Hrebienok — HOTOVO
 199. Belianská jeskyně
 200. Popradské pleso a Symbolický cintorín
 201. Spišský hrad a Spišská Kapitula
