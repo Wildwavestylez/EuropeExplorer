@@ -751,4 +751,19 @@ První společně potvrzené destinace v pořadí výroby:
 733. Kanton Neuchâtel – kantonální hub
 734. Kanton Genève – kantonální hub
 735. Kanton Jura – kantonální hub
+736. Aarau – hlavní město kantonu Aargau a historické centrum
+737. Baden (Aargau) – historické lázeňské město na řece Limmat
+738. Bremgarten – středověké město v meandru řeky Reuss
+739. Lenzburg – historické město pod hradem Lenzburg
+740. Rheinfelden (Aargau) – historické město na Rýnu
+741. Zofingen – zachovalé historické město s kašnami a městskými hradbami
+742. Brugg – historické město na řece Aare s římským a habsburským dědictvím
+743. Laufenburg (Aargau) – historické dvojměstí na Rýnu
+744. Aarburg – historické město s dominantní pevností nad řekou Aare
+745. Bad Zurzach – lázeňské město s termálními prameny
+746. Kaiserstuhl (Aargau) – historické městečko na Rýnu
+747. Klingnau – historické městečko u přírodní oblasti Klingnauer Stausee
+748. Mellingen – historické městečko na řece Reuss
+749. Beinwil am See – Ägelmoos – pravěké kůlové stavby na Hallwilersee
+750. Seengen – Riesi – pravěké kůlové stavby na Hallwilersee
 <!-- SEQUENCE_END -->
