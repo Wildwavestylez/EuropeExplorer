@@ -1,5 +1,5 @@
 {
-  "registry_version": 557,
+  "registry_version": 558,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -19394,6 +19394,51 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Historické obchodní město v Šariši na karpatské trase mezi Uherskem a Polskem; první písemná zmínka pochází z roku 1241. Pravidelné Radničné námestie obklopují měšťanské domy, uprostřed stojí radnice z let 1505–1509 a na severní straně gotická bazilika sv. Egídia s jedenácti pozdně gotickými křídlovými oltáři. Zachovalo se středověké opevnění s branami a baštami i židovské suburbium se synagogou z 18. století, rituálními lázněmi a shromažďovacím domem. Historické centrum a židovská čtvrť byly společně zapsány na seznam UNESCO roku 2000. Souřadnice města dle Slovakia.travel: 49°17′32″ N, 21°16′35″ E; mapový výřez míří na Radničné námestie (49.292222, 21.276389; zoom 17). Zdroje: https://whc.unesco.org/en/list/973 ; https://slovakia.travel/en/bardejov-town-monument-reserve ; https://www.visitbardejov.sk/en/monuments ; https://commons.wikimedia.org/wiki/File:Radničné_námestie_Bardejov_(2009).JPG"
+    },
+    {
+      "id": "sk-humenne",
+      "name": "Humenné",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/humenne",
+      "source_file": "functions/[lang]/places/slovakia/humenne.js",
+      "coordinates": {
+        "lat": 48.933889,
+        "lon": 21.910833
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Humenné",
+        "de": "Humenné",
+        "en": "Humenné",
+        "es": "Humenné",
+        "fr": "Humenné",
+        "it": "Humenné",
+        "nl": "Humenné"
+      },
+      "aliases": [
+        "Humenné",
+        "Humenne",
+        "Humenné, Slovakia",
+        "Humenné, Slovensko"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace Horního Zemplína na řece Laborec, jejíž první písemná zmínka pochází z roku 1317 a městská privilegia z roku 1479. Hlavní dominantou je renesanční kaštieľ postavený na místě středověkého vodního hradu, přestavěný roku 1610 a později upravený rodem Andrássyů; dnes sídlí Vihorlatské muzeum. V přilehlém parku je skanzen lidové architektury Horního Zemplína s dřevěným kostelíkem přeneseným z Nové Sedlice. Samostatný sedmijazyčný průvodce představuje historické centrum, gotický kostel Všech svatých a polohu města mezi Laborcem, Cirochou a východními Karpaty."
     }
   ],
   "version": 545
