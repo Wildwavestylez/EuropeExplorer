@@ -1,0 +1,42 @@
+{
+  "cell_id": "139-200",
+  "bounds": {
+    "minLat": 49,
+    "maxLat": 50,
+    "minLon": 20,
+    "maxLon": 21
+  },
+  "destinations": [
+    {
+      "id": "sk-kezmarok",
+      "name": "Kežmarok",
+      "route": "/places/slovakia/kezmarok",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.1354008,
+        "lon": 20.4303697
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kežmarok",
+        "de": "Kežmarok",
+        "en": "Kežmarok",
+        "es": "Kežmarok",
+        "fr": "Kežmarok",
+        "it": "Kežmarok",
+        "nl": "Kežmarok"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
