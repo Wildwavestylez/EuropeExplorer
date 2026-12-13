@@ -1,5 +1,5 @@
 {
-  "registry_version": 469,
+  "registry_version": 470,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -1194,7 +1194,8 @@
       "record_status": "active",
       "publication_status": "source_implemented",
       "destination_ids": [
-        "sk-banska-bystrica"
+        "sk-banska-bystrica",
+        "sk-banska-stiavnica"
       ],
       "child_region_ids": [],
       "supported_languages": [
@@ -1231,7 +1232,7 @@
           49.1
         ]
       },
-      "editorial_notes": "Administrativní kraj ve středním a jižním Slovensku, největší slovenský kraj podle rozlohy (přibližně 9 454 km²), s 13 okresy: Banská Bystrica, Banská Štiavnica, Brezno, Detva, Krupina, Lučenec, Poltár, Revúca, Rimavská Sobota, Veľký Krtíš, Zvolen, Žarnovica a Žiar nad Hronom. Území zahrnuje horní Pohroní a Horehroní, Poľanu a Podpoľanie, historický Gemer a Malohont i jižní Novohrad, Poiplí a Hont. Významné jsou hornické městské dědictví Banské Štiavnice a Kremnice, Nízké Tatry, Muránská planina, dřevěný artikulární kostel v Hronseku zapsaný v UNESCO a geopark Novohrad–Nógrád. Regionální rozcestník je vytvořen v sedmi jazycích; samostatné městské průvodce se připojují po dokončení; aktuálně je zařazena také Banská Bystrica.",
+      "editorial_notes": "Administrativní kraj ve středním a jižním Slovensku, největší slovenský kraj podle rozlohy (přibližně 9 454 km²), s 13 okresy: Banská Bystrica, Banská Štiavnica, Brezno, Detva, Krupina, Lučenec, Poltár, Revúca, Rimavská Sobota, Veľký Krtíš, Zvolen, Žarnovica a Žiar nad Hronom. Území zahrnuje horní Pohroní a Horehroní, Poľanu a Podpoľanie, historický Gemer a Malohont i jižní Novohrad, Poiplí a Hont. Významné jsou hornické městské dědictví Banské Štiavnice a Kremnice, Nízké Tatry, Muránská planina, dřevěný artikulární kostel v Hronseku zapsaný v UNESCO a geopark Novohrad–Nógrád. Regionální rozcestník je vytvořen v sedmi jazycích; samostatné městské průvodce se připojují po dokončení; samostatné průvodce mají také Banská Bystrica a Banská Štiavnica.",
       "created_from": "slovakia_regional_hub",
       "route": "/places/slovakia/banska-bystrica-region",
       "source_file": "functions/[lang]/places/slovakia/banska-bystrica-region.js",
