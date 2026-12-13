@@ -10,7 +10,7 @@ const slug = '/places/slovakia/kapusiansky-hrad'
 const lat = '49.055174'
 const lon = '21.320211'
 const photoPage = 'https://commons.wikimedia.org/wiki/File:Kapu%C5%A1iansky_hrad_19_Slovakia.jpg'
-const photoSrc = 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kapu%C5%A1iansky_hrad_19_Slovakia.jpg/1280px-Kapu%C5%A1iansky_hrad_19_Slovakia.jpg'
+const photoSrc = 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kapu%C5%A1iansky_hrad_19_Slovakia.jpg/1280px-Kapu%C5%A1iansky_hrad_19_Slovakia.jpg'
 
 test('Kapušany Castle is an independent global landmark with no village parent', () => {
   const matches = registry.destinations.filter(item => item.id === 'sk-kapusiansky-hrad' || item.route === slug)
