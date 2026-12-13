@@ -1058,4 +1058,11 @@ První společně potvrzené destinace v pořadí výroby:
 1041. Karlsfeld – největší obec okresu Dachau, významné sídlo na severním okraji Mnichova s rekreačním zázemím
 1042. KZ-Gedenkstätte Dachau – samostatná paměťová a vzdělávací stránka věnovaná místu bývalého nacistického koncentračního tábora a jeho historickému odkazu
 1043. Basilika St. Peter am Petersberg – významná románská bazilika z počátku 12. století na vrchu Petersberg u Erdwegu
+1044. Ebersberg – okresní město s historickým centrem, poutním kostelem sv. Šebestiána a kulturním areálem Klosterbauhof
+1045. Grafing bei München – historické město s tradičním centrem, městským muzeem a významnou polohou východně od Mnichova
+1046. Vaterstetten – největší obec okresu Ebersberg, významné sídlo na východním okraji Mnichova
+1047. Poing – rozvíjející se obec s římskými archeologickými stopami a významným rekreačním zázemím
+1048. Markt Schwaben – historické tržní městečko s dochovaným centrem a kulturní tradicí
+1049. Kirchseeon – významné tržní městečko na železničním spojení Mnichova s jihovýchodním Bavorskem
+1050. Glonn – historické tržní městečko v jižní části okresu, zasazené do podhorské krajiny
 <!-- SEQUENCE_END -->
