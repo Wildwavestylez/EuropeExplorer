@@ -23,6 +23,7 @@ test("Nová Baňa renders seven localized SSR pages with its licensed town hall 
     const html = await response.text();
     assert.deepEqual(inspectDestinationHtml(html, { ...page, locale }), [], locale + " destination contract");
     assert.ok(html.includes(photoSrc), locale + " town hall photograph");
+    assert.ok(html.includes('property="og:image" content="' + photoSrc + '"'), locale + " Open Graph image metadata");
     assert.ok(html.includes("Lure") && html.includes("CC BY-SA 4.0") && html.includes("https://creativecommons.org/licenses/by-sa/4.0/"), locale + " photo attribution and license");
     assert.ok(html.includes('width="2304" height="3456"'), locale + " uncropped portrait image dimensions");
     assert.ok(html.includes("country=SK") && html.includes("lat=48.423859") && html.includes("lon=18.639987") && html.includes("zoom=16"), locale + " map deep link");
