@@ -137,7 +137,7 @@ První společně potvrzené destinace v pořadí výroby:
 120. Turany — HOTOVO
 121. Turzovka — HOTOVO
 122. Vrútky — HOTOVO
-123. Oravský hrad — HOTOVO (CI #4810 PASS: registry v469; sedmijazyčné SSR/SEO/map/photo testy PASS; spatial a source-index shardy synchronizovány; globální Nearest 8 regenerován; destination photo index PASS; produkční build PASS; SEO map export PASS; generated geography commit e6662376; Cloudflare Pages production deployment PASS; veřejné URL nebyly nezávisle HTTP ověřeny)
+123. Oravský hrad — HOTOVO
 124. Vlkolínec
 125. Roháče a Roháčská plesa – společná destinace
 126. Dřevěný kostel Všech svatých v Tvrdošíně – samostatná stránka po vzoru Žďáru nad Sázavou a Zelené hory
