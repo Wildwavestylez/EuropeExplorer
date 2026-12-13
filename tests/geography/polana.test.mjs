@@ -15,6 +15,7 @@ test('Poľana renders seven localized SSR pages with licensed landscape photogra
  for(const locale of SUPPORTED_DESTINATION_LOCALES){
   const response=await onRequestGet({params:{lang:locale}});assert.equal(response.status,200,locale)
   const html=await response.text();assert.deepEqual(inspectDestinationHtml(html,{...page,locale}),[],locale+' destination contract')
+  assert.ok(html.includes('class="map-support"'),locale+' map support sentence check')
   assert.ok(html.includes(photoSrc)&&html.includes(photoPage),locale+' photo source')
   assert.ok(html.includes('Lukáš šovčík')&&html.includes('CC BY-SA 4.0')&&html.includes('https://creativecommons.org/licenses/by-sa/4.0/'),locale+' photo attribution and licence')
   assert.ok(html.includes('width="4160" height="3120"'),locale+' full image dimensions')
