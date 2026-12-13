@@ -578,4 +578,7 @@ První společně potvrzené destinace v pořadí výroby:
 560. Vöcklamarkt
 561. Attersee – jezero a kulturní krajina Attergau
 562. Mondsee – jezero a jeho přírodní krajina
+563. Marchtrenk
+564. Stadl-Paura – včetně Dreifaltigkeitskirche a tradice solné plavby
+565. Lambach – včetně Stift Lambach a románských fresek
 <!-- SEQUENCE_END -->
