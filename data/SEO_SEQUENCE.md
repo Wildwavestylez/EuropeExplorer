@@ -185,7 +185,7 @@ První společně potvrzené destinace v pořadí výroby:
 168. Klášter Bzovík — HOTOVO
 169. Hrad Revište — HOTOVO
 170. Čiernohronská železnice a lesnický skanzen — HOTOVO
-171. Muránská planina
+171. Muránská planina — HOTOVO
 172. Poľana
 173. Harmanecká jeskyně
 174. Bystrianská jeskyně

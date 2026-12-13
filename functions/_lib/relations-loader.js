@@ -339,7 +339,6 @@ const loaders = {
   "sk-martin": () => import("../../data/geography/relations/sk-martin.json", { assert: { type: "json" } }),
   "sk-modra": () => import("../../data/geography/relations/sk-modra.json", { assert: { type: "json" } }),
   "sk-mohyla-milana-rastislava-stefanika": () => import("../../data/geography/relations/sk-mohyla-milana-rastislava-stefanika.json", { assert: { type: "json" } }),
-  "sk-muranska-planina": () => import("../../data/geography/relations/sk-muranska-planina.json", { assert: { type: "json" } }),
   "sk-myjava": () => import("../../data/geography/relations/sk-myjava.json", { assert: { type: "json" } }),
   "sk-namestovo": () => import("../../data/geography/relations/sk-namestovo.json", { assert: { type: "json" } }),
   "sk-nitra": () => import("../../data/geography/relations/sk-nitra.json", { assert: { type: "json" } }),
