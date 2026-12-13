@@ -617,4 +617,8 @@ První společně potvrzené destinace v pořadí výroby:
 599. Fuschlsee – jezero a okolní přírodní krajina
 600. Mattsee a Obertrumer See – společná jezerní krajina
 601. Schloss Anif – historický vodní zámek
+602. Radstadt – historické město se středověkým opevněním
+603. Bischofshofen – historické město, kostel sv. Maxmiliána a archeologické dědictví
+604. Werfen – historické městečko včetně pevnosti Hohenwerfen
+605. Eisriesenwelt Werfen – rozsáhlá ledová jeskyně
 <!-- SEQUENCE_END -->
