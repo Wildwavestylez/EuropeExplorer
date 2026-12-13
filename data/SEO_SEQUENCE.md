@@ -644,4 +644,10 @@ První společně potvrzené destinace v pořadí výroby:
 626. Lienz – okresní město Východního Tyrolska
 627. Reutte – okresní město
 628. Schwaz – okresní město
+629. Stift Stams – cisterciácký klášter s barokním kostelem a císařskou kryptou
+630. Sölden – alpské a lyžařské středisko v Ötztalu
+631. Stuibenfall a Umhausen – vodopád a okolní přírodní krajina
+632. Pitztal a Pitztaler Gletscher – společná vysokohorská destinace
+633. Oetz a Piburger See – historická obec a horské jezero
+634. Nassereith – historická obec, poutní kostel Dormitz a tradice Schellerlaufen
 <!-- SEQUENCE_END -->
