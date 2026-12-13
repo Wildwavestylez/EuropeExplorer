@@ -848,4 +848,32 @@ První společně potvrzené destinace v pořadí výroby:
 830. Mettmen a Freiberg Kärpf – horská oblast s jezerem Garichti a přírodní rezervací
 831. Freulerpalast – renesanční palác a muzeum historie kantonu v Näfels
 832. Landesplattenberg Engi – historický břidlicový důl a průmyslové dědictví regionu
+833. Chur – hlavní město kantonu Graubünden a nejstarší město Švýcarska
+834. St. Moritz – světoznámé luxusní horské středisko u jezera
+835. Davos – mezinárodně známé horské a kongresové středisko
+836. Arosa – horské středisko s jezerem, lanovkami a alpskými panoramaty
+837. Scuol – lázeňské město v Dolním Engadinu s minerálními prameny
+838. Pontresina – významné horské středisko pod masivem Berniny
+839. Poschiavo – historické městečko v jižním údolí Val Poschiavo
+840. Klosters – tradiční horské a lyžařské středisko v oblasti Davosu
+841. Rhétská železnice UNESCO – Albula/Bernina a Bernina Express, souvislé vyprávění o panoramatické trase, železničním dědictví a cestě přes Alpy
+842. Kloster St. Johann in Müstair – klášterní komplex UNESCO se středověkými freskami
+843. Landwasserviadukt – ikonický železniční viadukt Rhétské železnice
+844. Kloster Disentis – historické benediktinské opatství v alpském údolí Surselva
+845. Lai da Palpuogna – slavné horské jezero u Predy
+846. Morteratschgletscher – významný ledovec v oblasti Berniny
+847. Berninapass a Lago Bianco – vysokohorský průsmyk, jezero a panoramatická železniční krajina
+848. Ruinaulta – Rheinschlucht – velkolepá soutěska Rýna, švýcarský Grand Canyon
+849. Schweizerischer Nationalpark – jediný švýcarský národní park
+850. Stazersee (Lai da Staz) – lesní jezero v oblasti St. Moritz a Pontresiny
+851. Caumasee a Flims – tyrkysové jezero a okolní turistická oblast
+852. Crestasee – malebné horské jezero nedaleko Flims
+853. Silsersee a Silvaplanersee – dvě ikonická jezera Horního Engadinu
+854. Diavolezza – vysokohorská vyhlídka na ledovce a masiv Berniny
+855. Viamala-Schlucht – monumentální skalní soutěska na historické alpské trase
+856. Schloss Tarasp – monumentální hrad nad Dolním Engadinem
+857. 7132 Therme Vals – světoznámé termální lázně s architekturou Petera Zumthora
+858. Il Spir – ikonická vyhlídková plošina nad Rýnskou soutěskou
+859. Kreisviadukt Brusio – kruhový železniční viadukt na trase Bernina Express
+860. Heididorf Maienfeld – vesnice spojená s příběhem Heidi
 <!-- SEQUENCE_END -->
