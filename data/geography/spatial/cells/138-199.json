@@ -130,6 +130,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-krupina",
+      "name": "Krupina",
+      "route": "/places/slovakia/krupina",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.354067,
+        "lon": 19.066927
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krupina",
+        "de": "Krupina",
+        "en": "Krupina",
+        "es": "Krupina",
+        "fr": "Krupina",
+        "it": "Krupina",
+        "nl": "Krupina"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
