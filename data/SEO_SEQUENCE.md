@@ -144,7 +144,7 @@ První společně potvrzené destinace v pořadí výroby:
 127. Demänovské jeskyně – jeskyně svobody a ledová jeskyně jako jeden celek — HOTOVO
 128. Liptovská Mara — HOTOVO
 129. Chopok — HOTOVO
-130. Jánošíkovy diery
+130. Jánošíkovy diery — HOTOVO
 131. Hrad Strečno
 132. Hrad Lietava
 133. Budatínský hrad – samostatná turistická destinace
