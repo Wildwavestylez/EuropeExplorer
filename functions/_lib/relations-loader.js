@@ -337,6 +337,7 @@ const loaders = {
   "sk-myjava": () => import("../../data/geography/relations/sk-myjava.json", { assert: { type: "json" } }),
   "sk-namestovo": () => import("../../data/geography/relations/sk-namestovo.json", { assert: { type: "json" } }),
   "sk-nitra": () => import("../../data/geography/relations/sk-nitra.json", { assert: { type: "json" } }),
+  "sk-nova-bana": () => import("../../data/geography/relations/sk-nova-bana.json", { assert: { type: "json" } }),
   "sk-nove-mesto-nad-vahom": () => import("../../data/geography/relations/sk-nove-mesto-nad-vahom.json", { assert: { type: "json" } }),
   "sk-nove-zamky": () => import("../../data/geography/relations/sk-nove-zamky.json", { assert: { type: "json" } }),
   "sk-oravsky-hrad": () => import("../../data/geography/relations/sk-oravsky-hrad.json", { assert: { type: "json" } }),
