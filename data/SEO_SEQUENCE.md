@@ -600,4 +600,11 @@ První společně potvrzené destinace v pořadí výroby:
 582. Nationalpark Gesäuse
 583. Grundlsee – jezero a okolní přírodní krajina
 584. Ramsau am Dachstein – horská kulturní krajina a jižní stěna Dachsteinu
+585. Salcbursko – regionální rozcestník
+586. Salzburg – hlavní město Salcburska
+587. Seekirchen am Wallersee – sídlo okresní správy Salzburg-Umgebung
+588. Hallein – okresní město Tennengau
+589. St. Johann im Pongau – okresní město Pongau
+590. Tamsweg – okresní město Lungau
+591. Zell am See – okresní město Pinzgau
 <!-- SEQUENCE_END -->
