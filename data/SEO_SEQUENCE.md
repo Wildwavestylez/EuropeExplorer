@@ -1028,4 +1028,12 @@ První společně potvrzené destinace v pořadí výroby:
 1011. Burghausen – historické město na Salzachu s mimořádně zachovalým starým centrem a dominantou hradu
 1012. Burg zu Burghausen – monumentální středověký hradní komplex, označovaný za nejdelší hradní komplex na světě
 1013. Marktl am Inn – historická obec na Innu, rodiště papeže Benedikta XVI. s muzeem v jeho rodném domě
+1014. Bad Tölz – hlavní město okresu, historická Marktstraße s malovanými fasádami, staré centrum a poloha na řece Isar
+1015. Wolfratshausen – historické město s tradicí voroplavby, starým centrem a polohou mezi řekami Isar a Loisach
+1016. Lenggries a Brauneck – horské středisko v údolí Isaru a výchozí bod k vrcholu Brauneck s horskou lanovkou
+1017. Kloster Benediktbeuern – raně středověký klášterní areál s mimořádnou barokní architekturou a bazilikou sv. Benedikta
+1018. Walchensee – alpské jezero proslulé průzračnou tyrkysovou vodou a horskou krajinou
+1019. Kochelsee a Loisach-Kochelsee-Moore – alpské jezero a rozsáhlá mokřadní krajina s mimořádnou přírodní hodnotou
+1020. Sylvensteinsee – alpská přehradní nádrž s ikonickým mostem a horskou krajinou v oblasti Isarwinkel
+1021. Herzogstand – výrazný vyhlídkový vrchol nad Walchensee s panoramaty bavorských jezer a Alp
 <!-- SEQUENCE_END -->
