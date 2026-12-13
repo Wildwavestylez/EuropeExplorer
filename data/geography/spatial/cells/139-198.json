@@ -998,6 +998,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "sk-turzovka",
+      "name": "Turzovka",
+      "route": "/places/slovakia/turzovka",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.40515,
+        "lon": 18.6263
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Turzovka",
+        "de": "Turzovka",
+        "en": "Turzovka",
+        "es": "Turzovka",
+        "fr": "Turzovka",
+        "it": "Turzovka",
+        "nl": "Turzovka"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-zilina",
       "name": "Žilina",
       "route": "/places/slovakia/zilina",
