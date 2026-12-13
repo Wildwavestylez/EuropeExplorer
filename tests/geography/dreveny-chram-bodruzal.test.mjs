@@ -39,7 +39,7 @@ test('All seven Bodružal pages satisfy localized SSR, SEO, map, photo and story
   assert.ok(html.includes('Ingo Mehling')&&html.includes('CC BY-SA 4.0'),locale+': photo attribution and licence')
   assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/4.0/'),locale+': licence URL')
   assert.ok(html.includes('Wooden Churches of the Slovak part of the Carpathian Mountain Area'),locale+': UNESCO property')
-  const match=html.match(/<section class="story"[^>]*>[\\s\\S]*?<p>([\\s\\S]*?)<\\/p>/)
+  const match=html.match(/<section class="story"[^>]*>[\s\S]*?<p>([\s\S]*?)<\/p>/)
   assert.ok(match,locale+': editorial story')
   assert.ok(match[1].length>=700&&match[1].length<=800,locale+': story length '+match[1].length)
   assert.ok(html.includes('twitter:title')&&html.includes('twitter:description')&&html.includes('twitter:image:alt'),locale+': social metadata')
