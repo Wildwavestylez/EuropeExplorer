@@ -343,7 +343,6 @@ const loaders = {
   "sk-rajecke-teplice": () => import("../../data/geography/relations/sk-rajecke-teplice.json", { assert: { type: "json" } }),
   "sk-rohace-rohacske-plesa": () => import("../../data/geography/relations/sk-rohace-rohacske-plesa.json", { assert: { type: "json" } }),
   "sk-ruzomberok": () => import("../../data/geography/relations/sk-ruzomberok.json", { assert: { type: "json" } }),
-  "sk-sala": () => import("../../data/geography/relations/sk-sala.json", { assert: { type: "json" } }),
   "sk-sastin-straze": () => import("../../data/geography/relations/sk-sastin-straze.json", { assert: { type: "json" } }),
   "sk-senec": () => import("../../data/geography/relations/sk-senec.json", { assert: { type: "json" } }),
   "sk-senica": () => import("../../data/geography/relations/sk-senica.json", { assert: { type: "json" } }),

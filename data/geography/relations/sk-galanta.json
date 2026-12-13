@@ -3,14 +3,6 @@
   "locales": {
     "cs": [
       {
-        "id": "sk-sala",
-        "name": "Šaľa",
-        "route": "/places/slovakia/sala",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 12
-      },
-      {
         "id": "sk-maly-dunaj-vodne-mlyny",
         "name": "Malý Dunaj a vodní mlýny",
         "route": "/places/slovakia/maly-dunaj-vodne-mlyny",
@@ -65,17 +57,17 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
       }
     ],
     "de": [
-      {
-        "id": "sk-sala",
-        "name": "Šaľa",
-        "route": "/places/slovakia/sala",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "sk-maly-dunaj-vodne-mlyny",
         "name": "Kleine Donau und Wassermühlen",
@@ -131,17 +123,17 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Bösing",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
       }
     ],
     "en": [
-      {
-        "id": "sk-sala",
-        "name": "Šaľa",
-        "route": "/places/slovakia/sala",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "sk-maly-dunaj-vodne-mlyny",
         "name": "Little Danube and its Watermills",
@@ -197,17 +189,17 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
       }
     ],
     "es": [
-      {
-        "id": "sk-sala",
-        "name": "Šaľa",
-        "route": "/places/slovakia/sala",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "sk-maly-dunaj-vodne-mlyny",
         "name": "Pequeño Danubio y sus molinos de agua",
@@ -263,17 +255,17 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
       }
     ],
     "fr": [
-      {
-        "id": "sk-sala",
-        "name": "Šaľa",
-        "route": "/places/slovakia/sala",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "sk-maly-dunaj-vodne-mlyny",
         "name": "Petit Danube et ses moulins à eau",
@@ -329,17 +321,17 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
       }
     ],
     "it": [
-      {
-        "id": "sk-sala",
-        "name": "Šaľa",
-        "route": "/places/slovakia/sala",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "sk-maly-dunaj-vodne-mlyny",
         "name": "Piccolo Danubio e i suoi mulini ad acqua",
@@ -395,17 +387,17 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
       }
     ],
     "nl": [
-      {
-        "id": "sk-sala",
-        "name": "Šaľa",
-        "route": "/places/slovakia/sala",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 12
-      },
       {
         "id": "sk-maly-dunaj-vodne-mlyny",
         "name": "Kleine Donau en zijn watermolens",
@@ -461,6 +453,14 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 35
+      },
+      {
+        "id": "sk-pezinok",
+        "name": "Pezinok",
+        "route": "/places/slovakia/pezinok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 36
       }
     ]
   }
