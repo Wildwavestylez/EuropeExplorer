@@ -25,7 +25,7 @@ test("Levice renders seven complete localized SSR pages with correct SEO, photo 
   assert.ok(html.includes('href="/'+locale+'/places/slovakia/nitra-region"'),locale+": localized region breadcrumb");
   assert.ok(html.includes('view=map&country=SK&lat=48.22000&lon=18.60100&zoom=16&lang='+locale),locale+": historic centre map focus");
   assert.equal((html.match(/<a class="cta"/g)||[]).length,1,locale+": one CTA");
-  const match=html.match(/<section class="story"[^>]*>[\\s\\S]*?<p>([\\s\\S]*?)<\\/p>/);assert.ok(match,locale+": story");
+  const match=html.match(/<section class="story"[^>]*>[\s\\S]*?<p>([\s\\S]*?)<\/p>/);assert.ok(match,locale+": story");
   const story=match[1].replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">");
   assert.ok(story.length>=700&&story.length<=800,locale+": story length "+story.length);
  }
