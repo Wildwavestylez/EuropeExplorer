@@ -25,6 +25,7 @@ test('Dubník Opal Mines are a standalone global landmark destination',()=>{
  assert.equal(d.parent_id,null)
  assert.equal(d.discovery_scope,'global')
  assert.equal(d.route,slug)
+ assert.ok(d.aliases.includes('Dubnícke bane'))
  assert.equal(d.source_file,'functions/[lang]/places/slovakia/opalove-bane-dubnik.js')
  assert.equal(d.publication_status,'source_implemented')
  assert.equal(d.deployment_verified,false)

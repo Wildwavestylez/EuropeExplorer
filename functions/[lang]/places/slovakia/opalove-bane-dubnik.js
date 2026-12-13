@@ -39,7 +39,6 @@ const LANGS={
     "fact": "Der 1775 gefundene Harlekin-Opal wiegt 594 Gramm und wird heute im Naturhistorischen Museum Wien aufbewahrt.",
     "imageAlt": "Unterirdische Kammer im historischen Opalbergwerk Dubník in den Slanské vrchy",
     "back": "Zurück zur Slowakei",
-    "storyTitle2": "Ein Edelstein machte einen abgelegenen Bergbauort berühmt",
     "story": "Im nördlichen Teil der Slanské vrchy, auf dem Gebiet von Červenica, liegt ein historisches Bergwerk mit einer europaweit berühmten Opalgeschichte. Der systematische Abbau begann im späten 16. Jahrhundert; 1597 beauftragte Kaiser Rudolf II. Albertus Magnus, Opale aus der Gegend zu sammeln. Im 19. Jahrhundert schmückten Dubník-Opale den Schmuck bedeutender Herrscherinnen. Der Harlekin, 1775 gefunden und 594 Gramm schwer, wird heute im Naturhistorischen Museum Wien aufbewahrt. Der Abbau endete 1922. Nach fast hundertjähriger Schließung wurde ein Teil der Stollen 2015 wieder für Besucher geöffnet. Das unterirdische Netz reicht bis zu 35 Kilometer, die öffentliche Führung folgt jedoch einem etwa einen Kilometer langen Rundgang und dauert ungefähr eine Stunde. Unter Tage sind es rund sechs Grad."
   },
   "en": {
