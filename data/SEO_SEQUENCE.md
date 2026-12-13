@@ -968,4 +968,12 @@ První společně potvrzené destinace v pořadí výroby:
 951. Weissenstein – ikonická horská vyhlídka nad Solothurnem s panoramaty Jury a Alp
 952. Verenaschlucht a Einsiedelei St. Verena – romantická skalní soutěska s historickou poustevnou a kaplemi
 953. Bettlachstock – přírodní lokalita UNESCO se starými bukovými lesy
+954. Bellinzona – hlavní město kantonu Ticino s historickým centrem a třemi středověkými hrady
+955. Lugano – největší město kantonu u jezera Ceresio s historickým centrem a horskými vyhlídkami
+956. Locarno – historické město na břehu Lago Maggiore se slavnou Piazza Grande a filmovým festivalem
+957. Ascona – známé jezerní letovisko s malebnou promenádou a středomořskou atmosférou
+958. Fortezza di Bellinzona – soustava tří středověkých hradů Castelgrande, Montebello a Sasso Corbaro, světové dědictví UNESCO
+959. Monte San Giorgio – světové přírodní dědictví UNESCO a významné naleziště triasových fosilií
+960. Valle Verzasca – ikonické alpské údolí s tyrkysovou řekou, kamennými vesnicemi a mostem Ponte dei Salti
+961. Isole di Brissago – botanické ostrovy na Lago Maggiore s mimořádnou středomořskou a subtropickou vegetací
 <!-- SEQUENCE_END -->
