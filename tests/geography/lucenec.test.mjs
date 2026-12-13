@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { onRequestGet } from "../../functions/[lang]/places/slovakia/lucenec.js";
+import pageData from "../../functions/_data/lucenec-page.json" assert { type: "json" };
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from "./destination-page-contract.mjs";
 const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === "/places/slovakia/lucenec");
 const registry = JSON.parse(readFileSync(new URL("../../data/geography/registry.json", import.meta.url), "utf8"));
@@ -32,3 +33,14 @@ test("Lučenec is a standalone global city in the Banská Bystrica Region", () =
  const region = regions.regions.find(item => item.id === "sk-banska-bystrica-region"); assert.ok(region && region.destination_ids.includes("sk-lucenec"));
 });
 test("Lučenec rejects unsupported locales", async () => { const response = await onRequestGet({ params: { lang: "pl" } }); assert.equal(response.status, 404); });
+
+test("Lučenec editorial and SEO content is complete in all seven languages", () => {
+ for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+  assert.ok(pageData.translations[locale].title.length > 20, locale + " SEO title");
+  assert.ok(pageData.translations[locale].description.length > 50, locale + " meta description");
+  assert.ok(pageData.translations[locale].lead.length > 40, locale + " hero lead");
+  assert.ok(pageData.translations[locale].support.length > 40, locale + " map support");
+  assert.ok(pageData.translations[locale].cta.length > 5, locale + " CTA");
+  assert.ok(pageData.stories[locale].length >= 700 && pageData.stories[locale].length <= 800, locale + " editorial story");
+ }
+});
