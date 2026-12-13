@@ -715,4 +715,7 @@ První společně potvrzené destinace v pořadí výroby:
 697. Hittisau – historická obec a kulturní centrum severního Bregenzerwaldu
 698. Hohenems – historické město s renesančním palácem, židovským dědictvím a hradem Alt-Ems
 699. Lustenau – historické tržní městečko na Rýnu s textilní tradicí
+700. Rankweil – historické tržní městečko a poutní centrum s bazilikou na Liebfrauenbergu
+701. Götzis – historické tržní městečko včetně hradu Neu-Montfort a Jonas-Schlössle
+702. Frastanz – historické tržní městečko ve Walgau včetně textilního dědictví a Vorarlberger Museumswelt
 <!-- SEQUENCE_END -->
