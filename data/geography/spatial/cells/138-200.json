@@ -1,0 +1,42 @@
+{
+  "cell_id": "138-200",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 20,
+    "maxLon": 21
+  },
+  "destinations": [
+    {
+      "id": "sk-revuca",
+      "name": "Revúca",
+      "route": "/places/slovakia/revuca",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.68561,
+        "lon": 20.11126
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Revúca",
+        "de": "Revúca",
+        "en": "Revúca",
+        "es": "Revúca",
+        "fr": "Revúca",
+        "it": "Revúca",
+        "nl": "Revúca"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}
