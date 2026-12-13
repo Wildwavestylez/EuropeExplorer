@@ -1,5 +1,5 @@
 {
-  "registry_version": 487,
+  "registry_version": 488,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17541,6 +17541,50 @@
         "Lewenz"
       ],
       "editorial_notes": "Okresní město v údolí Hronu s hradem ze 13. století, areálem Dobóovského kaštieľa a Tekovským múzeem; historické centrum, kalvárie a kulturní dědictví jižního Slovenska.",
+      "created_from": "seo_sequence",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-nove-zamky",
+      "name": "Nové Zámky",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/nove-zamky",
+      "source_file": "functions/[lang]/places/slovakia/nove-zamky.js",
+      "coordinates": {
+        "lat": 47.98611,
+        "lon": 18.16417
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nové Zámky",
+        "de": "Nové Zámky",
+        "en": "Nové Zámky",
+        "es": "Nové Zámky",
+        "fr": "Nové Zámky",
+        "it": "Nové Zámky",
+        "nl": "Nové Zámky"
+      },
+      "aliases": [
+        "Érsekújvár",
+        "Neuhäusel",
+        "Neuhäusel an der Nitra"
+      ],
+      "editorial_notes": "Město v Podunajské nížině, jehož uliční síť uchovává šestiúhelníkový půdorys někdejší renesanční pevnosti se šesti bastiony; hlavní náměstí s kostelem Povýšení svatého Kříže, sousoším Nejsvětější Trojice a františkánským klášterem.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
     }
