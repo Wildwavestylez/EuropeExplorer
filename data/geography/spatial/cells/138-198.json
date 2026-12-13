@@ -163,6 +163,37 @@
       "publication_status": "published"
     },
     {
+      "id": "sk-levice",
+      "name": "Levice",
+      "route": "/places/slovakia/levice",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.21917,
+        "lon": 18.60111
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Levice",
+        "de": "Levice",
+        "en": "Levice",
+        "es": "Levice",
+        "fr": "Levice",
+        "it": "Levice",
+        "nl": "Levice"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-nitra",
       "name": "Nitra",
       "route": "/places/slovakia/nitra",
