@@ -1,5 +1,5 @@
 {
-  "registry_version": 602,
+  "registry_version": 603,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -21011,6 +21011,58 @@
       "created_from": "user-approved standalone global landmark destination",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná globální památková destinace bez umělé mateřské stránky malé obce Hervartov. Římskokatolický gotický kostel sv. Františka z Assisi byl postaven na konci 15. století z červeného smrku; přesné datum není doloženo. Roubená stavba má polygonální presbytář, loď, vysokou šindelovou střechu a kamennou ohradní zeď. Dochované části gotického oltáře jsou datovány přibližně do let 1460–1480; v interiéru jsou také nástěnné malby z let 1655 a 1805 a obraz Poslední večeře z roku 1653. Zachovala se kamenná dlažba. Roku 2008 byl kostel zapsán jako jeden z osmi objektů sériové památky UNESCO Wooden Churches of the Slovak part of the Carpathian Mountain Area. Souřadnice podle Slovakia.travel: 49°14'49'' N, 21°12'18'' E. Fotografie Hervartov, kościół św. Franciszka z Asyżu (HB5).jpg, autor Henryk Bielamowicz, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/hervartov-church-of-st-francis-of-assisi ; https://whc.unesco.org/en/list/1273 ; https://whc.unesco.org/document/152231 ; https://www.visitbardejov.sk/en/pamiatky/drevene-kostoliky/hervartov/ ; https://commons.wikimedia.org/wiki/File:Hervartov,_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Franciszka_z_Asy%C5%BCu_(HB5).jpg"
+    },
+    {
+      "id": "sk-dreveny-chram-topola",
+      "name": "Dřevěný chrám v Topoli",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/dreveny-chram-topola",
+      "source_file": "functions/[lang]/places/slovakia/dreveny-chram-topola.js",
+      "coordinates": {
+        "lat": 49.0442,
+        "lon": 22.3567
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dřevěný chrám v Topoli",
+        "de": "Holzkirche von Topoľa",
+        "en": "Wooden Church of Topoľa",
+        "es": "Iglesia de madera de Topoľa",
+        "fr": "Église en bois de Topoľa",
+        "it": "Chiesa lignea di Topoľa",
+        "nl": "Houten kerk van Topoľa"
+      },
+      "aliases": [
+        "Drevený chrám Topoľa",
+        "Drevený chrám svätého Michala Archanjela",
+        "Kostol sv. Michala Archanjela v Topoli",
+        "Chrám Stretnutia Pána so Simeonom",
+        "Wooden Church of Topoľa",
+        "Wooden Church of St Michael the Archangel, Topoľa",
+        "Holzkirche von Topoľa",
+        "Iglesia de madera de Topoľa",
+        "Église en bois de Topoľa",
+        "Chiesa lignea di Topoľa",
+        "Houten kerk van Topoľa"
+      ],
+      "editorial_notes": "Samostatná globální památková destinace bez umělé mateřské stránky malé obce Topoľa. Dřevěný řeckokatolický chrám se obvykle datuje kolem roku 1700; turistické zdroje jej označují jako chrám sv. Michaela archanděla, zatímco záznam slovenského památkového registru používá název chrám Stretnutia Pána so Simeonom. Proto veřejná stránka používá neutrální název Dřevěný chrám v Topoli. Roubená stavba bojkovského typu má tři prostory, kamenný základ a mohutnou šindelovou střechu. Uvnitř je čtyřřadý ikonostas z poloviny 18. století; areál obklopuje hřbitov a zahrnuje dřevěnou zvonici. Topoľa je rodištěm rusínského kněze a spisovatele Alexandra Duchnoviče; od roku 2012 je v předsíni chrámu expozice věnovaná jeho osobnosti a dějinám řeckokatolické církve. Reprezentativní souřadnice 49.0442, 22.3567 vycházejí z GPS Slovakia.travel. Fotografie Drevený chrám v Topoli.jpg, autor Plepo, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/topola ; https://presovregion.travel/vylet/dreveny-chram-topola/ ; https://karpatskecerkvi.org/pamiatky/dreveny-chram-topola/ ; https://karpatskecerkvi.org/dreveny-chram-v-topoli-vydava-svoje-dalsie-tajomstva/ ; https://www.pamiatky.sk/online-sluzby/registre-evidencie/register-bnkp ; https://commons.wikimedia.org/wiki/File:Dreven%C3%BD_chr%C3%A1m_v_Topoli.jpg",
+      "created_from": "user-approved standalone global landmark destination",
+      "discovery_scope": "global"
     }
   ],
   "version": 552
