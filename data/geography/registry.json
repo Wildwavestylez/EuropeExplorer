@@ -1,5 +1,5 @@
 {
-  "registry_version": 484,
+  "registry_version": 485,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17454,7 +17454,52 @@
       "editorial_notes": "Jedno z nejstarších měst Slovenska, centrum raně středověkého knížectví a Velké Moravy. Historické jádro pod Nitrianským hradem, Horní město a panorama sedmi pahorků se Zoborem.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-komarno",
+      "name": "Komárno",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/komarno",
+      "source_file": "functions/[lang]/places/slovakia/komarno.js",
+      "coordinates": {
+        "lat": 47.7577,
+        "lon": 18.1294
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Komárno",
+        "de": "Komárno",
+        "en": "Komárno",
+        "es": "Komárno",
+        "fr": "Komárno",
+        "it": "Komárno",
+        "nl": "Komárno"
+      },
+      "aliases": [
+        "Komárom",
+        "Révkomárom",
+        "Comarom",
+        "Komorn"
+      ],
+      "editorial_notes": "Historické město na soutoku Dunaje a Váhu. Významný pevnostní systém na obou březích Dunaje, římské dědictví Brigetia a Celemantie, historické centrum a Nádvoří Evropy.",
+      "created_from": "seo_sequence",
+      "discovery_scope": "global"
     }
   ],
-  "version": 402
+  "version": 403
 }
