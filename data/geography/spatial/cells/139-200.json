@@ -101,6 +101,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "sk-podolinec",
+      "name": "Podolínec",
+      "route": "/places/slovakia/podolinec",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2575,
+        "lon": 20.53417
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Podolínec",
+        "de": "Podolínec",
+        "en": "Podolínec",
+        "es": "Podolínec",
+        "fr": "Podolínec",
+        "it": "Podolínec",
+        "nl": "Podolínec"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-poprad",
       "name": "Poprad",
       "route": "/places/slovakia/poprad",
