@@ -179,7 +179,7 @@ První společně potvrzené destinace v pořadí výroby:
 162. Špania Dolina — HOTOVO
 163. Dřevěný artikulární kostel v Hronseku — HOTOVO
 164. Ľupčiansky hrad — HOTOVO
-165. Vígľašský zámek
+165. Vígľašský zámek — HOTOVO
 166. Hrad Fiľakovo
 167. Hrad Modrý Kameň
 168. Klášter Bzovík
