@@ -223,7 +223,7 @@ První společně potvrzené destinace v pořadí výroby:
 206. Kežmarský hrad — HOTOVO
 207. Hrad Jasenov — HOTOVO
 208. Dřevěný chrám v Bodružalu — HOTOVO
-209. Dřevěný chrám v Ladomirové
+209. Dřevěný chrám v Ladomirové — HOTOVO
 210. Dřevěný kostel v Hervartově
 211. Dřevěný chrám v Topoli
 212. Pieniny a Prielom Dunajca
