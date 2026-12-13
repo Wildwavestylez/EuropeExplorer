@@ -1012,6 +1012,6 @@ První společně potvrzené destinace v pořadí výroby:
 995. Kunsthaus Zürich – významné muzeum umění s rozsáhlými sbírkami od starého po moderní umění; podstránka Zürichu
 996. Schweizerisches Nationalmuseum – národní muzeum švýcarských dějin a kultury v historické budově u hlavního nádraží; podstránka Zürichu
 997. Winterthur – druhé významné město kantonu, známé historickým centrem, muzei a průmyslovým dědictvím
-999. Schloss Kyburg – středověký hrad nad údolím Töss s historickým muzeem
-1000. Kloster Rheinau – barokní klášterní areál na ostrově v Rýnu
+998. Schloss Kyburg – středověký hrad nad údolím Töss s historickým muzeem
+999. Kloster Rheinau – barokní klášterní areál na ostrově v Rýnu
 <!-- SEQUENCE_END -->
