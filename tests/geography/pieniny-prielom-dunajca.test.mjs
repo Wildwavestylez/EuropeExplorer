@@ -65,3 +65,14 @@ test('Pieniny participates in the Europe-wide nearest-eight network',async()=>{
 test('Unsupported locales are rejected',async()=>{
  assert.equal((await onRequestGet({params:{lang:'pl'}})).status,404)
 })
+
+test('The hero photograph is present in the generated reusable destination photo index',()=>{
+ const photos=JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json',import.meta.url),'utf8'))
+ assert.deepEqual(photos.photos[id],{
+  src:photoSrc,
+  filePage:photoPage,
+  author:'Jakub Hałun',
+  license:'CC BY-SA 4.0',
+  licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/'
+ })
+})
