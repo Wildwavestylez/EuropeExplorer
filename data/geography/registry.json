@@ -1,5 +1,5 @@
 {
-  "registry_version": 505,
+  "registry_version": 506,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -18349,6 +18349,51 @@
         "Rimavská Sobota, Slovensko"
       ],
       "editorial_notes": "Historické město na řece Rimavě v oblasti Malohont, součásti širšího Gemeru. Název připomíná středověké sobotní trhy; nejstarší písemná zmínka o Rymoa Zumbota pochází z roku 1270 a městské právo podle vzoru Budína získalo roku 1335. V 16. a 17. století oblast ovládali Osmané a pevnost Sobôtka sloužila jako správní centrum. Historické jádro tvoří Hlavné námestie s měšťanskými domy, radnicí a kostely sv. Jana Křtitele, reformované a evangelické církve. Bývalý župní dům připomíná správní význam města; regionální dějiny uchovává Gemersko-malohontské muzeum. Reprezentativní bod je na Hlavném námestí.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-velky-krtis",
+      "name": "Veľký Krtíš",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/velky-krtis",
+      "source_file": "functions/[lang]/places/slovakia/velky-krtis.js",
+      "coordinates": {
+        "lat": 48.209083,
+        "lon": 19.348999
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Veľký Krtíš",
+        "de": "Veľký Krtíš",
+        "en": "Veľký Krtíš",
+        "es": "Veľký Krtíš",
+        "fr": "Veľký Krtíš",
+        "it": "Veľký Krtíš",
+        "nl": "Veľký Krtíš"
+      },
+      "aliases": [
+        "Veľký Krtíš, Slovakia",
+        "Velky Krtis, Slovakia",
+        "Nagykürtös",
+        "Veľký Krtíš, Slovensko"
+      ],
+      "editorial_notes": "Historické město v Novohradu, poprvé písemně doložené roku 1245. Leželo na středověké obchodní cestě; v letech 1554–1593 odvádělo poplatky Osmanům a v polovině 17. století bylo zpustošeno a opuštěno. V 19. století se v okolí rozvíjelo hnědouhelné hornictví; po roce 1945 byla těžba obnovena a od roku 1950 vznikalo hornické sídliště. Roku 1968 se stalo okresním městem. Významnou památkou je evangelický kostel, rokokově-klasicistní stavba z 18. století s věží z roku 1841 a oltářem z roku 1773. Reprezentativní souřadnice odpovídají poloze městského úřadu; mapový výřez je zaměřen na evangelický kostel a faru.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
     }
