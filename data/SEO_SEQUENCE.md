@@ -163,7 +163,7 @@ První společně potvrzené destinace v pořadí výroby:
 146. Hrad Gýmeš — HOTOVO
 147. Banská Štiavnica — HOTOVO
 148. Brezno — HOTOVO
-149. Detva
+149. Detva — HOTOVO
 150. Krupina
 151. Lučenec
 152. Poltár

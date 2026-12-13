@@ -1,5 +1,5 @@
 {
-  "registry_version": 500,
+  "registry_version": 501,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -18087,6 +18087,49 @@
         "Brezno (Slovakia)"
       ],
       "editorial_notes": "Historické město na horním Hronu v Horehroní, poprvé písemně doložené roku 1265 a s městskými právy od roku 1380. Štefánikovo náměstí je jádrem městské památkové zóny; jeho dominantami jsou Mariánský sloup, kostel Nanebevzetí Panny Marie a městská věž, jejíž základní kámen byl položen roku 1830. Horehronské muzeum sídlí v historické radnici a měšťanském domě. Reprezentativní souřadnice odpovídají Štefánikovu náměstí. Městská věž dnes hostí také turistické informační centrum Horehroní.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-detva",
+      "name": "Detva",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/detva",
+      "source_file": "functions/[lang]/places/slovakia/detva.js",
+      "coordinates": {
+        "lat": 48.560484,
+        "lon": 19.418032
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Detva",
+        "de": "Detva",
+        "en": "Detva",
+        "es": "Detva",
+        "fr": "Detva",
+        "it": "Detva",
+        "nl": "Detva"
+      },
+      "aliases": [
+        "Detva, Slovakia",
+        "Detva, Slovensko",
+        "Detva (Slovakia)"
+      ],
+      "editorial_notes": "Město v Podpoľaní založené roku 1638 na panství Vígľaš, pod sopečným masivem Poľany. V roce 1811 získalo právo pořádat trhy a jarmarky; městský statut má od roku 1965. Region je známý vyřezávanými a malovanými dřevěnými kříži, výšivkou, řezbářstvím, fujarou a Folklorními slavnostmi pod Poľanou. V centru stojí klasicistní kostel sv. Františka z Assisi. Podpoľanské muzeum přibližuje místní kulturu; v okolí leží archeologická lokalita Kaľamárka.",
       "created_from": "city_landing_page"
     }
   ],
