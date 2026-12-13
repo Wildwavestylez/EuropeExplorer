@@ -208,7 +208,7 @@ První společně potvrzené destinace v pořadí výroby:
 191. Spišské Podhradie — HOTOVO
 192. Spišská Belá — HOTOVO
 193. Lipany — HOTOVO
-194. Podolínec
+194. Podolínec — HOTOVO
 195. Spišská Stará Ves
 196. Štrbské pleso
 197. Lomnický štít
