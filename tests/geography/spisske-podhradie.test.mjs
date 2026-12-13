@@ -8,6 +8,7 @@ const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/slova
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const destinationPhotos = JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json', import.meta.url), 'utf8'))
+const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 
 test('Spišské Podhradie is registered in the Prešov Region and has a seven-locale destination page', async () => {
   assert.ok(page, 'Spišské Podhradie is included in the shared destination page contract')
@@ -27,6 +28,7 @@ test('Spišské Podhradie is registered in the Prešov Region and has a seven-lo
     assert.ok(html.includes('country=SK') && html.includes('zoom=16'), 'map deep link is localized and focused for ' + locale)
     assert.ok(html.includes('Spi%C5%A1sk%C3%BD_hrad_a_Spi%C5%A1sk%C3%A9_Podhradie.jpg'), 'destination-specific hero photograph is present for ' + locale)
     assert.ok(html.includes('Honza Groh') && html.includes('CC BY-SA 3.0'), 'photo attribution and licence are present for ' + locale)
+    assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + '/places/slovakia/spisske-podhradie'), 'localized canonical URL is present in sitemap for ' + locale)
     assert.ok(html.includes('id="destination-discovery"'), 'Europe-wide discovery section is rendered for ' + locale)
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, 'page shows eight nearest destinations for ' + locale)
     const story = html.match(/<section class="story"[\s\S]*?<p>([\s\S]*?)<\/p>/)?.[1] || ''
