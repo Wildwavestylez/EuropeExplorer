@@ -607,4 +607,6 @@ První společně potvrzené destinace v pořadí výroby:
 589. St. Johann im Pongau – okresní město Pongau
 590. Tamsweg – okresní město Lungau
 591. Zell am See – okresní město Pinzgau
+592. Golling an der Salzach – historické městečko včetně Burg Golling a muzea
+593. Abtenau – historické městečko a kostel sv. Blažeje
 <!-- SEQUENCE_END -->
