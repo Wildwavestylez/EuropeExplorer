@@ -1,5 +1,5 @@
 {
-  "registry_version": 561,
+  "registry_version": 562,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -19533,6 +19533,51 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace historického Spiše. Levoča je poprvé písemně doložena roku 1249, roku 1271 se stala sídlem Společenství spišských Sasů a roku 1323 svobodným královským městem. Historické jádro si uchovalo středověký půdorys a části opevnění; na náměstí stojí bazilika sv. Jakuba s pozdně gotickým oltářem Mistra Pavla vysokým 18,6 metru. Město je od roku 2009 součástí rozšířeného zápisu UNESCO Levoča, Spišský hrad a související kulturní památky."
+    },
+    {
+      "id": "sk-medzilaborce",
+      "name": "Medzilaborce",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/medzilaborce",
+      "source_file": "functions/[lang]/places/slovakia/medzilaborce.js",
+      "coordinates": {
+        "lat": 49.2689,
+        "lon": 21.905
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Medzilaborce",
+        "de": "Medzilaborce",
+        "en": "Medzilaborce",
+        "es": "Medzilaborce",
+        "fr": "Medzilaborce",
+        "it": "Medzilaborce",
+        "nl": "Medzilaborce"
+      },
+      "aliases": [
+        "Medzilaborce",
+        "Mezilaborc",
+        "Medzilaborce, Slovakia",
+        "Medzilaborce, Slovensko"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace severovýchodního Slovenska. Nejstarší písemná zmínka 1523; město je známé Muzeem moderního umění Andyho Warhola, prvním muzeem světa věnovaným umělci (otevřeno 1991, po rekonstrukci znovuotevřeno v září 2026). Warholovi rodiče pocházeli z nedaleké rusínské obce Miková. Místní kulturní dědictví zahrnuje rusínské a řeckokatolické tradice a chrám sv. Bazila Velikého."
     }
   ],
   "version": 545
