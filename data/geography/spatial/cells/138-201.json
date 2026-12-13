@@ -60,6 +60,37 @@
       "localized_names": {},
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-presov",
+      "name": "Prešov",
+      "route": "/places/slovakia/presov",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.99778,
+        "lon": 21.23972
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prešov",
+        "de": "Prešov",
+        "en": "Prešov",
+        "es": "Prešov",
+        "fr": "Prešov",
+        "it": "Prešov",
+        "nl": "Prešov"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }

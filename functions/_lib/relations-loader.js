@@ -360,6 +360,7 @@ const loaders = {
   "sk-poltar": () => import("../../data/geography/relations/sk-poltar.json", { assert: { type: "json" } }),
   "sk-poprad": () => import("../../data/geography/relations/sk-poprad.json", { assert: { type: "json" } }),
   "sk-povazska-bystrica": () => import("../../data/geography/relations/sk-povazska-bystrica.json", { assert: { type: "json" } }),
+  "sk-presov": () => import("../../data/geography/relations/sk-presov.json", { assert: { type: "json" } }),
   "sk-prievidza": () => import("../../data/geography/relations/sk-prievidza.json", { assert: { type: "json" } }),
   "sk-puchov": () => import("../../data/geography/relations/sk-puchov.json", { assert: { type: "json" } }),
   "sk-rajec": () => import("../../data/geography/relations/sk-rajec.json", { assert: { type: "json" } }),
