@@ -922,4 +922,26 @@ První společně potvrzené destinace v pořadí výroby:
 905. Château de Boudry – historický hrad s muzeem vína a vinařství
 906. Château de Valangin – středověký hrad s věžemi a historickým muzeem
 907. Château de Colombier – historický hradní areál u Neuchâtelského jezera
+908. Stans – přepracovat na hlavní městskou stránku kantonu s turisticky významnými podstránkami
+909. Hergiswil – historické sídlo na břehu Lucernského jezera se sklářskou tradicí
+910. Stansstad – historické jezerní sídlo s věží Schnitzturm a pozůstatky opevnění
+911. Beckenried – malebné sídlo u jezera pod horským masivem Klewenalp
+912. Buochs – historická obec s jezerní promenádou a výhledy na okolní hory
+913. Ennetbürgen – jezerní obec pod Bürgenstockem s výhledy a historickými kaplemi
+914. Emmetten – horské sídlo nad jezerem s panoramatickými výhledy a lanovkami
+915. Stanser Dorfplatz a Schmiedgasse – historické náměstí a ulička, podstránka Stansu
+916. Pfarrkirche St. Peter und Paul – historický kostel na náměstí, podstránka Stansu
+917. Winkelrieddenkmal – monumentální památník Arnolda von Winkelrieda, podstránka Stansu
+918. Winkelriedhaus – významný historický dům s renesanční architekturou, podstránka Stansu
+919. Stanserhorn – ikonická hora nad Stansem s otevřenou lanovkou CabriO
+920. Bürgenstock, Felsenweg a Hammetschwand-Lift – skalní stezka, vyhlídky a historický venkovní výtah
+921. Klewenalp–Stockhütte – horská oblast s lanovkami, horskými loukami a panoramaty jezera
+922. Bannalpsee a Bannalp – horské jezero obklopené výraznými alpskými štíty
+923. Buochserhorn – výrazná horská vyhlídka nad Buochsem a jezerem
+924. Wirzweli – horská rekreační oblast nad Dallenwilem s tradičními alpskými scenériemi
+925. Maria-Rickenbach – významné horské poutní místo dostupné lanovkou
+926. Festung Fürigen – historická vojenská pevnost vybudovaná ve skalním masivu nad Stansstadem
+927. Schnitzturm Stansstad – historická strážní věž u jezera
+928. Kapelle St. Jost – historická poutní kaple nad Ennetbürgenem
+929. Herrenhaus Grafenort – historické panské sídlo v údolí Engelbergertal
 <!-- SEQUENCE_END -->
