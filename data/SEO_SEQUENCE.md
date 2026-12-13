@@ -156,7 +156,7 @@ První společně potvrzené destinace v pořadí výroby:
 139. Topoľčany — HOTOVO
 140. Zlaté Moravce — HOTOVO
 141. Štúrovo — HOTOVO
-142. Kolárovo
+142. Kolárovo — HOTOVO
 143. Šurany
 144. Šahy
 145. Nitriansky hrad
