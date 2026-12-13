@@ -314,6 +314,7 @@ const loaders = {
   "sk-hrad-tematin": () => import("../../data/geography/relations/sk-hrad-tematin.json", { assert: { type: "json" } }),
   "sk-hrad-uhrovec": () => import("../../data/geography/relations/sk-hrad-uhrovec.json", { assert: { type: "json" } }),
   "sk-hrad-vrsatec": () => import("../../data/geography/relations/sk-hrad-vrsatec.json", { assert: { type: "json" } }),
+  "sk-hrinova": () => import("../../data/geography/relations/sk-hrinova.json", { assert: { type: "json" } }),
   "sk-ilava": () => import("../../data/geography/relations/sk-ilava.json", { assert: { type: "json" } }),
   "sk-janosikove-diery": () => import("../../data/geography/relations/sk-janosikove-diery.json", { assert: { type: "json" } }),
   "sk-kolarovo": () => import("../../data/geography/relations/sk-kolarovo.json", { assert: { type: "json" } }),
