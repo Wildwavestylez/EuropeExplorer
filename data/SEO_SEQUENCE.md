@@ -172,7 +172,7 @@ První společně potvrzené destinace v pořadí výroby:
 155. Veľký Krtíš — HOTOVO
 156. Zvolen — HOTOVO
 157. Žarnovica — HOTOVO
-158. Žiar nad Hronom
+158. Žiar nad Hronom — HOTOVO
 159. Kremnica
 160. Nová Baňa
 161. Hriňová
