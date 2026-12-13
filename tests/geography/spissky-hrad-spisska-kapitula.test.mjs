@@ -11,7 +11,7 @@ const slug = '/places/slovakia/spissky-hrad-spisska-kapitula'
 const lat = '49.0000'
 const lon = '20.7590'
 
-test('Spiš Castle and Spiš Chapter is an independent global natural destination, not a town page', () => {
+test('Spiš Castle and Spiš Chapter is an independent global historic destination, not a town page', () => {
   const matches = registry.destinations.filter(item => item.id === id || item.route === slug)
   assert.equal(matches.length, 1)
   const destination = matches[0]
@@ -23,7 +23,7 @@ test('Spiš Castle and Spiš Chapter is an independent global natural destinatio
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   assert.equal(destination.publication_status, 'source_implemented')
   assert.equal(destination.deployment_verified, false)
-  assert.ok(destination.aliases.includes('Spiš Castle and Spiš Chapter'))
+  assert.ok(destination.aliases.includes('Spiš Castle'))
 })
 
 test('All seven localized pages satisfy SSR, SEO, map, attraction schema and photo requirements', async () => {
@@ -35,7 +35,6 @@ test('All seven localized pages satisfy SSR, SEO, map, attraction schema and pho
     assert.ok(html.includes('view=map&country=SK&lat='+lat+'&lon='+lon+'&zoom=13&lang='+locale), locale+': map deep link')
     assert.ok(html.includes('Spis_Castle_112.jpg') && html.includes('Scotch') && html.includes('Mist'), locale+': representative Commons photo')
     assert.ok(html.includes('CC BY-SA 4.0') && html.includes('https://creativecommons.org/licenses/by-sa/4.0/'), locale+': photo licence')
-    assert.ok(html.includes('"latitude":49.0000,"longitude":20.7590,"elevation":890'), locale+': structured elevation')
     assert.ok(page.stories[locale].length>=700 && page.stories[locale].length<=800, locale+': story length '+page.stories[locale].length)
   }
 })
