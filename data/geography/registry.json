@@ -1,5 +1,5 @@
 {
-  "registry_version": 477,
+  "registry_version": 478,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17219,6 +17219,53 @@
       ],
       "editorial_notes": "Samostatná horská/přírodní destinace v hlavním hřebeni Nízkých Tater, v oblasti rozhraní Liptova a Horehroní; nejde o městskou stránku ani podstránku Liptovského Mikuláše či Demänovské Doliny. Typ natural_place, parent_id null, discovery_scope global. Vrchol má nadmořskou výšku 2 024 m; přesné reprezentativní souřadnice 48.94301, 19.59269 a výšku 2 023,9 m uvádí Peakbagger na základě slovenského lidarového DTM 5.0 (2017–2023). Regionální turistický portál Žilinský turistický kraj uvádí výhledy na Vysoké Tatry, Chočské vrchy, Vepor a Stolické vrchy; značené výstupy vedou ze severu od Jasné i z jihu od Trangošky/Krupové. Oficiální Jasná popisuje přístup lanovkami z Liptova (Biela Púť/Priehyba) a Horehronia (Krupová/Kosodrevina); provozní tabulka 2026/2027 uvádí horní stanici lanovek Chopok ve výšce 2 004 m, tedy pod skutečným vrcholem. V blízkosti vrcholu stojí Kamenná chata pod Chopkom. Mapový výřez: 48.94301, 19.59269, zoom 14. Hero foto: Chopok top.jpg, autor Gower (Wikipedysta:Gower), Wikimedia Commons, CC BY-SA 2.5; fotografie zachycuje skalnatý vrchol a Kamenná chata pod Chopkom. Zdroje: https://zilinskyturistickykraj.sk/en/clanok/chopok ; https://www.jasna.sk/en/mountains/summer-holiday/vylety-lanovkami-na-chopok ; https://www.jasna.sk/fileadmin/resort_upload/jasna/trate_a_zariadenia_a4_2026.pdf ; https://www.peakbagger.com/peak.aspx?pid=47220 ; https://commons.wikimedia.org/wiki/File:Chopok_top.jpg",
       "created_from": "new_natural_destination_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-janosikove-diery",
+      "name": "Jánošíkove diery",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/janosikove-diery",
+      "source_file": "functions/[lang]/places/slovakia/janosikove-diery.js",
+      "coordinates": {
+        "lat": 49.25023,
+        "lon": 19.0733
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jánošíkovy diery",
+        "de": "Jánošík-Schluchten",
+        "en": "Jánošík’s Holes",
+        "es": "Gargantas de Jánošík",
+        "fr": "Gorges de Jánošík",
+        "it": "Gole di Jánošík",
+        "nl": "Jánošík-kloof"
+      },
+      "aliases": [
+        "Janosikove diery",
+        "Jánošík's Holes",
+        "Janosik's Holes",
+        "Diery",
+        "Jánošík-Schluchten",
+        "Jánošíkove Diery"
+      ],
+      "editorial_notes": "Samostatná přírodní turistická destinace v Kriváňské Malé Fatře, v Národní přírodní rezervaci Rozsutec, bez mateřské stránky; discovery_scope global. Reprezentativní bod 49.25023, 19.07330 v jádru soutěsek; mapový výřez zoom 15. Soustavu tvoří Dolné diery, Nové diery a Horné diery; Dierový potok vytvořil vápencové soutěsky, skalní stupně a vodopády. Oficiální regionální turistický portál uvádí více než dvacet vodopádů. Výchozí místo je Biely Potok v Terchové; krátký okruh vede Dolními a Novými dierami, delší trasa pokračuje Horními dierami k sedlu Medzirozsutce. Po dešti a za mrazu mohou být lávky a žebříky kluzké či neprůchodné. Hero fotografie Jánošíkove diery (1).jpg, autor Aqalexor, Wikimedia Commons, CC BY 4.0. Zdroje: https://slovakia.travel/janosikove-diery-mala-fatra ; https://www.regionmalafatra.sk/sk/atraktivity/janosikove-diery/ ; https://www.zilinskyturistickykraj.sk/sk/clanok/janosikove-diery ; https://commons.wikimedia.org/wiki/File:Jánošíkove_diery_(1).jpg",
+      "created_from": "natural_place_landing_page",
       "discovery_scope": "global"
     }
   ],
