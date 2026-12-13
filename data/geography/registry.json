@@ -19152,6 +19152,53 @@
       "editorial_notes": "Samostatná přírodní destinace národního parku, nikoli stránka obce Muráň; parent_id null a discovery_scope global. Oficiální Správa NP uvádí rozlohu 18 516 ha, ochranné pásmo 13 003 ha, nadmořskou výšku 400–1439 m, přibližně 93% lesnatost, téměř 500 jeskyní a propastí a přibližně 1480 druhů vyšších rostlin. Park byl vyhlášen 23. 9. 1997; hranice a zóny upraveny od 1. 10. 2022 nařízením vlády 278/2022 Z. z. Krasová plošina z vápenců a dolomitů; systém Bobačka přes 5 km. Významná místa: hrad Muráň na skalním bradle, Veľká lúka s volně pasenými koňmi, krasové útvary a vyhlídky. Reprezentativní mapové souřadnice převzaty z oficiálního Slovakia.travel: 48.7722222, 20.0213889; mapový výřez zoom 11. Hero fotografie: Muránska planina, Muránsky hrad, pohled V 01.jpg, Daniel Baránek, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.npmuranskaplanina.sk/ ; https://www.npmuranskaplanina.sk/priroda/geologia/ ; https://www.npmuranskaplanina.sk/navstevnici/tipy-na-vylety/naucny-chodnik-muransky-hrad/ ; https://slovakia.travel/narodny-park-muranska-planina ; https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2022/278/ ; https://commons.wikimedia.org/wiki/File:Muránska_planina,_Muránsky_hrad,_pohled_V_01.jpg Geografický relation shard a centrální fotografický index se generují schváleným CI workflow z tohoto registru; ruční zásah do generovaných souborů není součástí produkčního postupu.",
       "created_from": "new_natural_destination_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-polana",
+      "name": "Poľana",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/polana",
+      "source_file": "functions/[lang]/places/slovakia/polana.js",
+      "coordinates": {
+        "lat": 48.64,
+        "lon": 19.49
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poľana",
+        "de": "Landschaftsschutzgebiet Poľana",
+        "en": "Poľana Protected Landscape Area",
+        "es": "Área paisajística protegida de Poľana",
+        "fr": "Espace paysager protégé de Poľana",
+        "it": "Area paesaggistica protetta di Poľana",
+        "nl": "Beschermd landschapsgebied Poľana"
+      },
+      "aliases": [
+        "Chránená krajinná oblasť Poľana",
+        "Poľana Biosphere Reserve",
+        "Polana Biosphere Reserve",
+        "Poľana Protected Landscape Area",
+        "Poľana Mountains",
+        "Poľana mountain range"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace chráněné krajinné oblasti a biosférické rezervace UNESCO; nejde o obec ani městskou stránku.",
+      "created_from": "Official CHKO Poľana administration, UNESCO MAB and Slovakia.travel; Wikimedia Commons image licence independently checked.",
+      "discovery_scope": "global"
     }
   ],
   "version": 545
