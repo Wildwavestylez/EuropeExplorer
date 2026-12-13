@@ -558,4 +558,7 @@ První společně potvrzené destinace v pořadí výroby:
 540. Aigen-Schlägl – včetně Stift Schlägl
 541. Ulrichsberg
 542. Schwarzenberský plavební kanál
+543. Engelhartszell – včetně Stift Engelszell a Mini-Donau
+544. Andorf – včetně Innviertler Freilichtmuseum Brunnbauerhof
+545. Römerburgus Oberranna – UNESCO Donaulimes
 <!-- SEQUENCE_END -->
