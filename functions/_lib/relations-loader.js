@@ -319,6 +319,7 @@ const loaders = {
   "sk-hrinova": () => import("../../data/geography/relations/sk-hrinova.json", { assert: { type: "json" } }),
   "sk-ilava": () => import("../../data/geography/relations/sk-ilava.json", { assert: { type: "json" } }),
   "sk-janosikove-diery": () => import("../../data/geography/relations/sk-janosikove-diery.json", { assert: { type: "json" } }),
+  "sk-klastor-bzovik": () => import("../../data/geography/relations/sk-klastor-bzovik.json", { assert: { type: "json" } }),
   "sk-kolarovo": () => import("../../data/geography/relations/sk-kolarovo.json", { assert: { type: "json" } }),
   "sk-komarno": () => import("../../data/geography/relations/sk-komarno.json", { assert: { type: "json" } }),
   "sk-kosice": () => import("../../data/geography/relations/sk-kosice.json", { assert: { type: "json" } }),
