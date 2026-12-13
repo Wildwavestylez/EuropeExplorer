@@ -374,6 +374,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/podolinec.js', slug: '/places/slovakia/podolinec', name: 'Podolínec', lat: '49.2575', lon: '20.53417', mapLat: '49.2575', mapLon: '20.53417', entityType: 'City' },
   { file: 'slovakia/lipany.js', slug: '/places/slovakia/lipany', name: 'Lipany', lat: '49.15453', lon: '20.96339', mapLat: '49.15453', mapLon: '20.96339', entityType: 'City' },
   { file: 'slovakia/strbske-pleso.js', slug: '/places/slovakia/strbske-pleso', name: 'Štrbské pleso', lat: '49.12222', lon: '20.05777', mapLat: '49.12222', mapLon: '20.05777', entityType: 'BodyOfWater' },
+  { file: 'slovakia/zla-diera.js', slug: '/places/slovakia/zla-diera', name: 'Jeskyně Zlá diera', lat: '49.070092', lon: '20.9403422', mapLat: '49.070092', mapLon: '20.9403422', entityType: 'TouristAttraction', photoPolicy: 'omitted_unlicensed' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
@@ -384,7 +385,6 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   const count = (pattern) => (html.match(pattern) || [  { file: "slovakia/levoca.js", slug: "/places/slovakia/levoca", name: "Levoča", lat: "49.0260", lon: "20.5888", mapLat: "49.0260", mapLon: "20.5888", entityType: "City" },
   { file: "slovakia/medzilaborce.js", slug: "/places/slovakia/medzilaborce", name: "Medzilaborce", lat: "49.2689", lon: "21.9050", mapLat: "49.2689", mapLon: "21.9050", entityType: "City" },
   { file: 'slovakia/spisska-stara-ves.js', slug: '/places/slovakia/spisska-stara-ves', name: 'Spišská Stará Ves', lat: '49.383344', lon: '20.358365', mapLat: '49.384867', mapLon: '20.360992', entityType: 'City' },
-  { file: 'slovakia/zla-diera.js', slug: '/places/slovakia/zla-diera', name: 'Jeskyně Zlá diera', lat: '49.070092', lon: '20.9403422', mapLat: '49.070092', mapLon: '20.9403422', entityType: 'TouristAttraction', photoPolicy: 'omitted_unlicensed' },
 ]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
