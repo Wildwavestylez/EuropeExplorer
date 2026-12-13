@@ -152,7 +152,7 @@ První společně potvrzené destinace v pořadí výroby:
 135. Komárno — HOTOVO
 136. Levice — HOTOVO
 137. Nové Zámky — HOTOVO
-138. Šaľa
+138. Šaľa — HOTOVO
 139. Topoľčany
 140. Zlaté Moravce
 141. Štúrovo
