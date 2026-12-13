@@ -289,6 +289,7 @@ const loaders = {
   "sk-banska-bystrica": () => import("../../data/geography/relations/sk-banska-bystrica.json", { assert: { type: "json" } }),
   "sk-banska-stiavnica": () => import("../../data/geography/relations/sk-banska-stiavnica.json", { assert: { type: "json" } }),
   "sk-bardejov": () => import("../../data/geography/relations/sk-bardejov.json", { assert: { type: "json" } }),
+  "sk-belianska-jaskyna": () => import("../../data/geography/relations/sk-belianska-jaskyna.json", { assert: { type: "json" } }),
   "sk-bojnice": () => import("../../data/geography/relations/sk-bojnice.json", { assert: { type: "json" } }),
   "sk-bratislava": () => import("../../data/geography/relations/sk-bratislava.json", { assert: { type: "json" } }),
   "sk-brezno": () => import("../../data/geography/relations/sk-brezno.json", { assert: { type: "json" } }),

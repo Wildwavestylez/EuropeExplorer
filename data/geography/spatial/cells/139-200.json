@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "sk-belianska-jaskyna",
+      "name": "Belianská jeskyně",
+      "route": "/places/slovakia/belianska-jaskyna",
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.2288017,
+        "lon": 20.3115997
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Belianská jeskyně",
+        "de": "Belaer Tropfsteinhöhle",
+        "en": "Belianska Cave",
+        "es": "Cueva de Belianska",
+        "fr": "Grotte de Belianska",
+        "it": "Grotta di Belianska",
+        "nl": "Belianska-grot"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-hrebienok",
       "name": "Hrebienok",
       "route": "/places/slovakia/hrebienok",
