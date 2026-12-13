@@ -138,7 +138,7 @@ První společně potvrzené destinace v pořadí výroby:
 121. Turzovka — HOTOVO
 122. Vrútky — HOTOVO
 123. Oravský hrad — HOTOVO
-124. Vlkolínec
+124. Vlkolínec — HOTOVO
 125. Roháče a Roháčská plesa – společná destinace
 126. Dřevěný kostel Všech svatých v Tvrdošíně – samostatná stránka po vzoru Žďáru nad Sázavou a Zelené hory
 127. Demänovské jeskyně – jeskyně svobody a ledová jeskyně jako jeden celek
