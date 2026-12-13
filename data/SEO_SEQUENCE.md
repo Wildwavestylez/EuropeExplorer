@@ -173,7 +173,7 @@ První společně potvrzené destinace v pořadí výroby:
 156. Zvolen — HOTOVO
 157. Žarnovica — HOTOVO
 158. Žiar nad Hronom — HOTOVO
-159. Kremnica
+159. Kremnica — HOTOVO
 160. Nová Baňa
 161. Hriňová
 162. Špania Dolina
