@@ -136,7 +136,7 @@ První společně potvrzené destinace v pořadí výroby:
 119. Trstená — HOTOVO (CI #4793 PASS: registry v465; spatial/source-index shards synchronized and verified for 345 eligible destinations; global Nearest 8 regenerated; Trstená relation shard contains 8 nearest destinations in all 7 locales; new destination included in six updated reverse relations; destination photo index PASS with Kamil Czainski CC BY-SA 4.0; focused seven-language SSR/registry/sitemap/story/photo tests PASS; production build PASS; SEO map export PASS; generated geography shards committed f8b33610; Cloudflare Pages production deployment PASS; direct public URL not independently HTTP-checked)
 120. Turany — HOTOVO
 121. Turzovka — HOTOVO
-122. Vrútky
+122. Vrútky — HOTOVO
 123. Oravský hrad
 124. Vlkolínec
 125. Roháče a Roháčská plesa – společná destinace
