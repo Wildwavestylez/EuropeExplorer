@@ -200,7 +200,7 @@ První společně potvrzené destinace v pořadí výroby:
 183. Sabinov — HOTOVO
 184. Snina — HOTOVO
 185. Stará Ľubovňa — HOTOVO
-186. Stropkov
+186. Stropkov — HOTOVO
 187. Svidník
 188. Vranov nad Topľou
 189. Vysoké Tatry
