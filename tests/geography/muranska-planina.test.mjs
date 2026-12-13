@@ -29,7 +29,7 @@ test('Muránska planina is a standalone global natural destination, not a child 
  const matches=registry.destinations.filter(item=>item.id===id||item.route===slug);assert.equal(matches.length,1)
  const d=matches[0];assert.equal(d.name,'Muránska planina');assert.equal(d.type,'natural_place');assert.equal(d.country_code,'SK');assert.equal(d.route,slug)
  assert.equal(d.source_file,'functions/[lang]/places/slovakia/muranska-planina.js');assert.equal(d.parent_id,null);assert.equal(d.discovery_scope,'global')
- assert.equal(d.publication_status,'source_implemented');assert.equal(d.deployment_verified,false);assert.equal(d.indexing_status,'unknown')
+ assert.equal(d.publication_status,'published');assert.equal(d.deployment_verified,true);assert.equal(d.indexing_status,'unknown')
  assert.deepEqual(d.coordinates,{lat:48.7722222,lon:20.0213889});assert.deepEqual(d.supported_languages,SUPPORTED_DESTINATION_LOCALES)
  const region=regions.regions.find(item=>item.id==='sk-banska-bystrica-region');assert.ok(region&&region.destination_ids.includes(id))
 })
