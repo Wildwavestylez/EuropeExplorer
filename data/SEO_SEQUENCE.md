@@ -181,7 +181,7 @@ První společně potvrzené destinace v pořadí výroby:
 164. Ľupčiansky hrad — HOTOVO
 165. Vígľašský zámek — HOTOVO
 166. Hrad Fiľakovo — HOTOVO
-167. Hrad Modrý Kameň
+167. Hrad Modrý Kameň — HOTOVO
 168. Klášter Bzovík
 169. Hrad Revište
 170. Čiernohronská železnice a lesnický skanzen
