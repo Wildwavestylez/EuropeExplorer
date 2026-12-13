@@ -263,9 +263,17 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       if (file === 'functions/[lang]/places/italy/rome/pantheon.js') add('pantheon.test.mjs')
       if (file === 'functions/[lang]/places/italy/rome/trevi-fountain.js') add('trevi-fountain.test.mjs')
       if (file === 'functions/[lang]/places/italy/rome/roman-forum.js') add('roman-forum.test.mjs')
+      const route = file.match(/^functions\/\[lang\]\/places\/([^/]+)\/(.+)\.js$/)
+      if (route) {
+        const [, country, routeSlug] = route
+        if (CONTRACT_PAGE_FILES.has(country + '/' + routeSlug + '.js') || CONTRACT_PAGE_FILES.has(routeSlug + '.js')) {
+          contractSlugs.add('/places/' + country + '/' + routeSlug)
+          add('destination-page-contract.test.mjs')
+        }
+      }
       runBuild = true
       hasApplicationChange = true
-      reasons.push('Rome hub or area route changed; validating its localized navigation and production build')
+      reasons.push('Rome hub or area route changed; validating only its own page contract and focused test')
       continue
     }
 
