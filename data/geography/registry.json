@@ -1,5 +1,5 @@
 {
-  "registry_version": 466,
+  "registry_version": 467,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -16790,6 +16790,52 @@
         "Turany, Slovensko"
       ],
       "editorial_notes": "Samostatná městská destinace historického Turce mezi rameny Váhu na úpatí Malé Fatry. První zachovaná písemná zmínka pochází z 1. července 1319; roku 1397 udělil uherský král Zikmund Lucemburský Turanům krupinská městská privilegia, která zahrnovala právo užívat lesy a vody, provozovat mlýn a rybařit. Hlavní památkou je raně gotický kostel sv. Gála ze 14. století, obnovený po požáru v letech 1636–1639; areál doplňuje renesanční zvonice a opevňovací zeď. Nedaleká rekreační oblast Trusalová leží v prostředí Národního parku Malá Fatra. Turany jsou rodištěm malíře Miloše Alexandra Bazovského. Reprezentativní souřadnice 49.1165672, 19.0352604 odpovídají centru města; mapový výřez míří na areál kostela sv. Gála 49.116481, 19.036560 při zoomu 16. Hero fotografie opevněného areálu kostela sv. Gála, autor Szeder László, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.turany.sk/historia.html ; https://www.turany.sk/module_page/376597_56809/9/o-meste/mid/480232/md0/2/md1/2026/.html ; https://www.slovensko.sk/sk/lokality/_bee4cb69-b741-4658-9c14-8091153fd06d ; https://commons.wikimedia.org/wiki/File:Turany02.JPG",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-turzovka",
+      "name": "Turzovka",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/turzovka",
+      "source_file": "functions/[lang]/places/slovakia/turzovka.js",
+      "coordinates": {
+        "lat": 49.40515,
+        "lon": 18.6263
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Turzovka",
+        "de": "Turzovka",
+        "en": "Turzovka",
+        "es": "Turzovka",
+        "fr": "Turzovka",
+        "it": "Turzovka",
+        "nl": "Turzovka"
+      },
+      "aliases": [
+        "Turzovka",
+        "Turzovka, Slovakia",
+        "Turzovka, Žilina Region, Slovakia",
+        "Turzovka, Slovensko",
+        "Turzówka"
+      ],
+      "editorial_notes": "Samostatná městská destinace historického regionu Kysuce v Žilinském kraji, v údolí horní Kysuce mezi Javorníky a Turzovskou vrchovinou. Osada Predmier je doložena roku 1580; Turzovku založil roku 1598 palatin Juraj Turzo a zakládací privilegium z 21. února 1602 upravilo usazení dědičného richtáře Adama Boneca a čtyřiceti valašských rodin. Dominantou centra je barokní kostel Nanebevzetí Panny Marie dokončený roku 1759 a konsekrovaný roku 1834. Turzovka patří k centrům kysuckého drotárství; bronzové sousoší Drotár a džarek od Miroslava Cipára bylo odhaleno roku 1998. Železnice Čadca–Makov sem dorazila roku 1914; městský statut získala Turzovka roku 1968. Reprezentativní souřadnice města 49.40515, 18.6263; mapový výřez míří na kostel Nanebovzetí Panny Marie (49.40568, 18.62659) při zoomu 17. Hero fotografie barokního kostela při Noci kostelů, autor Samuel Mudrík, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.turzovka.sk/mesto/o-meste/historia/ ; https://www.turzovka.sk/navstevnik/o-meste/ ; https://www.turzovka.sk/navstevnik/kulturne-pamiatky/ ; https://www.regionkysuce.sk/sk/mesto-turzovka ; https://commons.wikimedia.org/wiki/File:Turzovka,_kostol,_Noc_kostolov_2015.jpg",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     }
