@@ -722,4 +722,6 @@ První společně potvrzené destinace v pořadí výroby:
 704. Vaduz – hlavní město Lichtenštejnska
 705. Schaan – největší obec Lichtenštejnska
 706. Balzers – historická obec s hradem Gutenberg
+707. Burg Gutenberg – středověký hrad nad obcí Balzers
+708. Drei Schwestern – výrazný horský masiv a turistická oblast na hranici Lichtenštejnska a Rakouska
 <!-- SEQUENCE_END -->
