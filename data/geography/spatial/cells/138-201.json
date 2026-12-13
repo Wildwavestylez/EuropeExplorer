@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "sk-humenne",
+      "name": "Humenné",
+      "route": "/places/slovakia/humenne",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.933889,
+        "lon": 21.910833
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Humenné",
+        "de": "Humenné",
+        "en": "Humenné",
+        "es": "Humenné",
+        "fr": "Humenné",
+        "it": "Humenné",
+        "nl": "Humenné"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-kosice",
       "name": "Košice",
       "route": "/places/slovakia/kosice",

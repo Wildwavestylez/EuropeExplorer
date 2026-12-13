@@ -320,6 +320,7 @@ const loaders = {
   "sk-hrad-uhrovec": () => import("../../data/geography/relations/sk-hrad-uhrovec.json", { assert: { type: "json" } }),
   "sk-hrad-vrsatec": () => import("../../data/geography/relations/sk-hrad-vrsatec.json", { assert: { type: "json" } }),
   "sk-hrinova": () => import("../../data/geography/relations/sk-hrinova.json", { assert: { type: "json" } }),
+  "sk-humenne": () => import("../../data/geography/relations/sk-humenne.json", { assert: { type: "json" } }),
   "sk-ilava": () => import("../../data/geography/relations/sk-ilava.json", { assert: { type: "json" } }),
   "sk-janosikove-diery": () => import("../../data/geography/relations/sk-janosikove-diery.json", { assert: { type: "json" } }),
   "sk-klastor-bzovik": () => import("../../data/geography/relations/sk-klastor-bzovik.json", { assert: { type: "json" } }),
