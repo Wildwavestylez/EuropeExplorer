@@ -591,4 +591,13 @@ První společně potvrzené destinace v pořadí výroby:
 573. Trofaiach – historické město na Štýrské železné cestě
 574. Vordernberg – historické hornické městečko včetně Radwerk IV
 575. Radmer – horské údolí a poutní kostel sv. Antonína
+576. Schladming – historické horské město
+577. Bad Aussee – historické centrum Ausseerlandu
+578. Rottenmann – historické město se středověkým centrem
+579. Trieben – město v Paltentalu
+580. Admont – včetně benediktinského kláštera a knihovny
+581. Gröbming – historické tržní městečko
+582. Nationalpark Gesäuse
+583. Grundlsee – jezero a okolní přírodní krajina
+584. Ramsau am Dachstein – horská kulturní krajina a jižní stěna Dachsteinu
 <!-- SEQUENCE_END -->
