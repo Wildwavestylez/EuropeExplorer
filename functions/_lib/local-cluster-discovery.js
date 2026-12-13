@@ -85,6 +85,7 @@ const LANDMARK_PHOTOS={
   "sk-bratislava-ufo": { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Bratislava_-_Most_SNP_%28d%29.JPG?width=1280", alt: "UFO observation tower atop the SNP Bridge above the Danube in Bratislava" },
   "sk-nitra": { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Nitriansky_hrad.jpg/1280px-Nitriansky_hrad.jpg", alt: "Nitra Castle above the historic city" },
   "sk-nitriansky-hrad": { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nitriansky_hrad_1.jpg/1280px-Nitriansky_hrad_1.jpg", alt: "Main gate and Marian column at Nitra Castle" },
+  "sk-hrad-gymes": { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Zr%C3%BAcanina_hradu_G%C3%BDme%C5%A1_1.jpg/1280px-Zr%C3%BAcanina_hradu_G%C3%BDme%C5%A1_1.jpg", alt: "Stone towers and walls of Gýmeš Castle ruins" },
 };
 const LANDMARK_COPY={
 cs:{hubTitle:"Objevujte římské památky",hubIntro:"Samostatní průvodci po významných památkách Říma.",memberTitle:"Další blízké římské památky",memberIntro:"Pokračujte k dalším památkám v okolí nebo se vraťte na hlavní průvodce Římem.",parent:"Zpět na průvodce městem",label:"Památka"},
