@@ -7,6 +7,7 @@ const page=CURRENT_DESTINATION_PAGES.find(item=>item.slug==='/places/slovakia/zl
 const registry=JSON.parse(readFileSync(new URL('../../data/geography/registry.json',import.meta.url),'utf8'))
 const regions=JSON.parse(readFileSync(new URL('../../data/geography/regions.json',import.meta.url),'utf8'))
 const photos=JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json',import.meta.url),'utf8'))
+const relation=JSON.parse(readFileSync(new URL('../../data/geography/relations/sk-zla-diera.json',import.meta.url),'utf8'))
 test('Zlá diera is a standalone natural destination with seven localized SSR pages',async()=>{
  assert.ok(page,'Zlá diera is included in the shared destination page contract')
  const destination=registry.destinations.find(item=>item.id==='sk-zla-diera')
@@ -17,6 +18,8 @@ test('Zlá diera is a standalone natural destination with seven localized SSR pa
  assert.equal(destination.route,'/places/slovakia/zla-diera')
  assert.deepEqual(destination.supported_languages,SUPPORTED_DESTINATION_LOCALES)
  assert.equal(photos.photos?.['sk-zla-diera'],undefined,'no unlicensed or unverified hero image is published')
+ assert.equal(relation.destination_id,'sk-zla-diera','generated nearest-eight relation shard exists')
+ for(const locale of SUPPORTED_DESTINATION_LOCALES) assert.equal(relation.locales[locale]?.length,8,locale+' has exactly eight generated nearest destinations')
  const region=regions.regions.find(item=>item.id==='sk-presov-region')
  assert.ok(region?.destination_ids.includes('sk-zla-diera'),'Zlá diera belongs to the implemented Prešov Region')
  for(const locale of SUPPORTED_DESTINATION_LOCALES){
