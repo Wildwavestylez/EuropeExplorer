@@ -198,7 +198,9 @@ test("local-cluster renderer and Rome hub use targeted navigation tests", () => 
   assert.equal(localRenderer.runBuild, true)
 
   const rome = selectTestPlan(['functions/[lang]/places/italy/rome.js'])
-  assert.deepEqual(rome.tests, [])
+  assert.deepEqual(rome.contractSlugs, ['/places/italy/rome'])
+  assert.ok(rome.tests.includes('destination-page-contract.test.mjs'))
+  assert.equal(rome.tests.includes('destination-discovery.test.mjs'), false)
   assert.equal(rome.runFullGeography, false)
   assert.equal(rome.runBuild, true)
 })
