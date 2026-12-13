@@ -203,7 +203,7 @@ První společně potvrzené destinace v pořadí výroby:
 186. Stropkov — HOTOVO
 187. Svidník — HOTOVO
 188. Vranov nad Topľou — HOTOVO
-189. Vysoké Tatry
+189. Vysoké Tatry — HOTOVO
 190. Svit
 191. Spišské Podhradie
 192. Spišská Belá
