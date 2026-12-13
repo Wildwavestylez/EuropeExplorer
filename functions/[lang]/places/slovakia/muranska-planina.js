@@ -1,6 +1,6 @@
 import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js'
 const SITE='https://europe-explorer.org', ID='sk-muranska-planina', SLUG='/places/slovakia/muranska-planina'
-const CENTER={lat:'48.772222',lon:'20.021389',zoom:'11'}
+const CENTER={lat:'48.7722222',lon:'20.0213889',zoom:'11'}
 const SUPPORTED=['cs','de','en','es','fr','it','nl']
 const COUNTRY={cs:'Slovensko',de:'Slowakei',en:'Slovakia',es:'Eslovaquia',fr:'Slovaquie',it:'Slovacchia',nl:'Slowakije'}
 const REGION={cs:'Banskobystrický kraj',de:'Region Banská Bystrica',en:'Banská Bystrica Region',es:'Región de Banská Bystrica',fr:'Région de Banská Bystrica',it:'Regione di Banská Bystrica',nl:'Regio Banská Bystrica'}
@@ -16,7 +16,7 @@ export async function onRequestGet({params}){
  const alternates=SUPPORTED.map(code=>'<link rel="alternate" hreflang="'+code+'" href="'+SITE+'/'+code+SLUG+'">').join('\n')
  const languageLinks=SUPPORTED.map(code=>'<a href="/'+code+SLUG+'" hreflang="'+code+'" lang="'+code+'"'+(code===lang?' aria-current="page" class="active"':'')+'>'+code.toUpperCase()+'</a>').join('')
  const jsonLd=[
-  {'@context':'https://schema.org','@type':'Park',name:t.name,alternateName:['Muránska planina','Muránska Planina National Park','National Park of Muránska planina'],containedInPlace:{'@type':'AdministrativeArea',name:REGION[lang]},geo:{'@type':'GeoCoordinates',latitude:48.772222,longitude:20.021389},description:t.description,url:canonical,image:PHOTO.src},
+  {'@context':'https://schema.org','@type':'Park',name:t.name,alternateName:['Muránska planina','Muránska Planina National Park','National Park of Muránska planina'],containedInPlace:{'@type':'AdministrativeArea',name:REGION[lang]},geo:{'@type':'GeoCoordinates',latitude:48.7722222,longitude:20.0213889},description:t.description,url:canonical,image:PHOTO.src},
   {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:COUNTRY[lang],item:SITE+'/'+lang+'/places/slovakia'},{'@type':'ListItem',position:2,name:REGION[lang],item:SITE+'/'+lang+'/places/slovakia/banska-bystrica-region'},{'@type':'ListItem',position:3,name:t.name,item:canonical}]}
  ]
  const discovery=await destinationDiscoveryHtml(lang,ID)
