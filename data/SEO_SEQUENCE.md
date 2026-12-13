@@ -218,7 +218,7 @@ První společně potvrzené destinace v pořadí výroby:
 201. Spišský hrad a Spišská Kapitula — HOTOVO
 202. Ľubovniansky hrad a skanzen — HOTOVO
 203. Šarišský hrad — HOTOVO
-204. Hrad Zborov
+204. Hrad Zborov — HOTOVO
 205. Kapušiansky hrad
 206. Kežmarský hrad
 207. Hrad Jasenov
