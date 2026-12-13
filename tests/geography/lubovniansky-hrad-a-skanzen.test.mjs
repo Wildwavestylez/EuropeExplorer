@@ -48,6 +48,8 @@ test("All seven localized SSR pages pass the shared contract and editorial requi
     assert.ok(html.includes("creativecommons.org/licenses/by-sa/2.5/"), lang + " photo licence link");
     assert.ok(html.includes("hradlubovna.sk/castle-and-museum/") && html.includes("slovakia.travel/en/things-to-see-and-do/discovering-slovakia-from-home/lubovna-castle"), lang + " visitor sources");
     assert.ok(html.includes("view=map&country=SK&lat=" + mapLat + "&lon=" + mapLon + "&zoom=16&lang=" + lang), lang + " map deep link");
+    assert.ok(html.indexOf('class="hero-action"') < html.indexOf('class="hero-photo"'), lang + " mobile-first CTA precedes photograph");
+    assert.ok(html.indexOf('class="hero-photo"') < html.indexOf('class="story"'), lang + " editorial story follows photograph");
     assert.ok(html.includes('href="/' + lang + '/places/slovakia/stara-lubovna"'), lang + " parent city link");
     assert.ok(sitemap.includes("https://europe-explorer.org/" + lang + slug), lang + " sitemap");
     assert.doesNotMatch(html, /id="destination-discovery"/, lang + " local landmark must not use global network");
