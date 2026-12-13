@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-ciernohronska-zeleznica",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-hrinova",
+        "name": "Hriňová",
+        "route": "/places/slovakia/hrinova",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-chopok",
+        "name": "Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-demanovske-jaskyne",
+        "name": "Demänovské jeskyně",
+        "route": "/places/slovakia/demanovske-jaskyne",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-viglassky-zamok",
+        "name": "Vígľašský zámek",
+        "route": "/places/slovakia/viglassky-zamok",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-hrinova",
+        "name": "Hriňová",
+        "route": "/places/slovakia/hrinova",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-chopok",
+        "name": "Berg Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-demanovske-jaskyne",
+        "name": "Demänová-Höhlen",
+        "route": "/places/slovakia/demanovske-jaskyne",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-viglassky-zamok",
+        "name": "Schloss Vígľaš",
+        "route": "/places/slovakia/viglassky-zamok",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-hrinova",
+        "name": "Hriňová",
+        "route": "/places/slovakia/hrinova",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-chopok",
+        "name": "Chopok Mountain",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-demanovske-jaskyne",
+        "name": "Demänová Caves",
+        "route": "/places/slovakia/demanovske-jaskyne",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-viglassky-zamok",
+        "name": "Vígľaš Castle",
+        "route": "/places/slovakia/viglassky-zamok",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-hrinova",
+        "name": "Hriňová",
+        "route": "/places/slovakia/hrinova",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-chopok",
+        "name": "Monte Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-demanovske-jaskyne",
+        "name": "Cuevas de Demänová",
+        "route": "/places/slovakia/demanovske-jaskyne",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-viglassky-zamok",
+        "name": "Castillo de Vígľaš",
+        "route": "/places/slovakia/viglassky-zamok",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-hrinova",
+        "name": "Hriňová",
+        "route": "/places/slovakia/hrinova",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-chopok",
+        "name": "Mont Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-demanovske-jaskyne",
+        "name": "Grottes de Demänová",
+        "route": "/places/slovakia/demanovske-jaskyne",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-viglassky-zamok",
+        "name": "Château de Vígľaš",
+        "route": "/places/slovakia/viglassky-zamok",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-hrinova",
+        "name": "Hriňová",
+        "route": "/places/slovakia/hrinova",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-chopok",
+        "name": "Monte Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-demanovske-jaskyne",
+        "name": "Grotte di Demänová",
+        "route": "/places/slovakia/demanovske-jaskyne",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-viglassky-zamok",
+        "name": "Castello di Vígľaš",
+        "route": "/places/slovakia/viglassky-zamok",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-brezno",
+        "name": "Brezno",
+        "route": "/places/slovakia/brezno",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-hrinova",
+        "name": "Hriňová",
+        "route": "/places/slovakia/hrinova",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-chopok",
+        "name": "Berg Chopok",
+        "route": "/places/slovakia/chopok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 22
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-demanovske-jaskyne",
+        "name": "Grotten van Demänová",
+        "route": "/places/slovakia/demanovske-jaskyne",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-viglassky-zamok",
+        "name": "Kasteel Vígľaš",
+        "route": "/places/slovakia/viglassky-zamok",
+        "country_code": "SK",
+        "type": "landmark",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 34
+      }
+    ]
+  }
+}
