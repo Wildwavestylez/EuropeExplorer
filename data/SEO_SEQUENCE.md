@@ -718,4 +718,5 @@ První společně potvrzené destinace v pořadí výroby:
 700. Rankweil – historické tržní městečko a poutní centrum s bazilikou na Liebfrauenbergu
 701. Götzis – historické tržní městečko včetně hradu Neu-Montfort a Jonas-Schlössle
 702. Frastanz – historické tržní městečko ve Walgau včetně textilního dědictví a Vorarlberger Museumswelt
+703. Lichtenštejnsko – samostatná hlavní stránka státu (bez mezilehlé regionální vrstvy)
 <!-- SEQUENCE_END -->
