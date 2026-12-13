@@ -42,6 +42,7 @@ const loaders = {
   "sk-bratislava-st-martins-cathedral": () => import("../../data/geography/local-relations/sk-bratislava-st-martins-cathedral.json", { assert: { type: "json" } }),
   "sk-bratislava-stara-radnica": () => import("../../data/geography/local-relations/sk-bratislava-stara-radnica.json", { assert: { type: "json" } }),
   "sk-bratislava-ufo": () => import("../../data/geography/local-relations/sk-bratislava-ufo.json", { assert: { type: "json" } }),
+  "sk-nitriansky-hrad": () => import("../../data/geography/local-relations/sk-nitriansky-hrad.json", { assert: { type: "json" } }),
   "sk-vlkolinec": () => import("../../data/geography/local-relations/sk-vlkolinec.json", { assert: { type: "json" } }),
 };
 
