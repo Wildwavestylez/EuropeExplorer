@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-ziar-nad-hronom",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-turcianske-teplice",
+        "name": "Turčianske Teplice",
+        "route": "/places/slovakia/turcianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Schemnitz",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Altsohl",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Neusohl",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-turcianske-teplice",
+        "name": "Turčianske Teplice",
+        "route": "/places/slovakia/turcianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-turcianske-teplice",
+        "name": "Turčianske Teplice",
+        "route": "/places/slovakia/turcianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-turcianske-teplice",
+        "name": "Turčianske Teplice",
+        "route": "/places/slovakia/turcianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-turcianske-teplice",
+        "name": "Turčianske Teplice",
+        "route": "/places/slovakia/turcianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-turcianske-teplice",
+        "name": "Turčianske Teplice",
+        "route": "/places/slovakia/turcianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-prievidza",
+        "name": "Prievidza",
+        "route": "/places/slovakia/prievidza",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 27
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-bojnice",
+        "name": "Bojnice",
+        "route": "/places/slovakia/bojnice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-turcianske-teplice",
+        "name": "Turčianske Teplice",
+        "route": "/places/slovakia/turcianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      }
+    ]
+  }
+}
