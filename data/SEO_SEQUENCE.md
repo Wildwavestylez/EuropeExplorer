@@ -211,7 +211,7 @@ První společně potvrzené destinace v pořadí výroby:
 194. Podolínec — HOTOVO
 195. Spišská Stará Ves — HOTOVO
 196. Štrbské pleso — HOTOVO
-197. Lomnický štít
+197. Lomnický štít — HOTOVO
 198. Hrebienok
 199. Belianská jeskyně
 200. Popradské pleso a Symbolický cintorín
