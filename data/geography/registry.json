@@ -1,5 +1,5 @@
 {
-  "registry_version": 593,
+  "registry_version": 594,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -15459,6 +15459,54 @@
       "created_from": "user_requested_landmark_landing_page"
     },
     {
+      "id": "sk-hrad-jasenov",
+      "name": "Hrad Jasenov",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-jasenov",
+      "source_file": "functions/[lang]/places/slovakia/hrad-jasenov.js",
+      "coordinates": {
+        "lat": 48.891081,
+        "lon": 21.910617
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Jasenov",
+        "de": "Burg Jasenov",
+        "en": "Jasenov Castle",
+        "es": "Castillo de Jasenov",
+        "fr": "Château de Jasenov",
+        "it": "Castello di Jasenov",
+        "nl": "Kasteel Jasenov"
+      },
+      "aliases": [
+        "Hrad Jasenov",
+        "Jasenovský hrad",
+        "Jasenov",
+        "Jasenov Castle",
+        "Burg Jasenov",
+        "Jeszenő vára",
+        "Castillo de Jasenov"
+      ],
+      "created_from": "user-approved standalone global landmark destination",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná globální památková destinace bez mateřské stránky malé obce Jasenov. Hrad vznikl kolem roku 1300; první písemné zprávy o jeho správě jsou z let 1322–1327 a dokládají vazbu na Filipa Drugeta. Inventář z roku 1621 uvádí paláce, kapli, vězení, pekárnu, sklepy a nástroje pro odlévání mincí, které dokládají falšování peněz. Hrad dobyla a zpustošila vojska Juraje I. Rákócziho roku 1644. Obnovu zahájil hrabě Andrássy roku 1903; dnešní konzervaci zajišťuje obec a Združenie na záchranu Jasenovského hradu. Souřadnice 48.891081, 21.910617 podle geolokace Wikimedia Commons a Pamiatky na Slovensku. Fotografie Jasenov Castle 10.jpg, autor P.matel, public domain. Zdroje: https://www.jasenov.sk/obec-2/obecne-informacie/kulturne-a-prirodne-zaujimavosti/jasenovsky-hrad/ ; https://slovakia.travel/en/the-jasenov-castle ; https://commons.wikimedia.org/wiki/Category:Jasenov_Castle ; https://www.pamiatkynaslovensku.sk/hrad-jasenov."
+    },
+    {
       "id": "sk-hrad-lednica",
       "name": "Hrad Lednica",
       "country_code": "SK",
@@ -20817,5 +20865,5 @@
       "discovery_scope": "global"
     }
   ],
-  "version": 551
+  "version": 552
 }
