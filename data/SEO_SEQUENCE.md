@@ -188,7 +188,7 @@ První společně potvrzené destinace v pořadí výroby:
 171. Muránská planina — HOTOVO
 172. Poľana — HOTOVO
 173. Harmanecká jeskyně — HOTOVO
-174. Bystrianská jeskyně
+174. Bystrianská jeskyně — HOTOVO
 175. Donovaly
 176. Bardejov
 177. Humenné
