@@ -699,4 +699,14 @@ První společně potvrzené destinace v pořadí výroby:
 681. Bregenz – okresní město
 682. Dornbirn – okresní město
 683. Feldkirch – okresní město
+684. Schruns – historické tržní městečko a kulturní centrum Montafonu
+685. Nenzing – historické sídlo ve Walgau včetně hradní zříceniny Ramschwag
+686. Lech am Arlberg – historická horská obec a kulturní krajina Arlbergu
+687. Großes Walsertal – biosférická rezervace UNESCO a horská kulturní krajina
+688. Lünersee a pohoří Rätikon – vysokohorské jezero a okolní horský masiv
+689. Formarinsee a Rote Wand – vysokohorské jezero a horská krajina Lechquellengebirge
+690. Brandnertal – horské údolí a alpská kulturní krajina
+691. Montafon – historická horská kulturní krajina a sídla v údolí
+692. Bürser Schlucht – soutěska a geologická krajina
+693. Silvretta a Silvretta-Stausee – vysokohorská krajina a přehradní jezero
 <!-- SEQUENCE_END -->
