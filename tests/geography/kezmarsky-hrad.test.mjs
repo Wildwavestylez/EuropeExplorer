@@ -36,7 +36,7 @@ test("Kežmarok Castle renders seven complete localized SSR pages with verified 
   const rendered=await onRequest({request:new Request("https://europe-explorer.org/"+locale+SLUG),next:async()=>new Response(html,{headers:{"content-type":"text/html; charset=utf-8"}})});
   const finalHtml=await rendered.text();assert.match(finalHtml,/id="destination-local-landmarks"/,locale+" local landmark navigation");
   assert.ok(finalHtml.includes('href="/'+locale+PARENT+'"'),locale+" separate parent-city link");
-  assert.ok(finalHtml.includes("Kežmarok Castle.jpg"),locale+" photo card");assert.doesNotMatch(finalHtml,/id="destination-discovery"/,locale+" no global graph");
+  assert.ok(finalHtml.includes("Ke%C5%BEmarok_Castle.jpg"),locale+" photo card");assert.doesNotMatch(finalHtml,/id="destination-discovery"/,locale+" no global graph");
  }
 });
 test("Kežmarok city hub lists the castle above its unchanged global nearest-eight section",async()=>{
