@@ -351,6 +351,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/humenne.js', slug: '/places/slovakia/humenne', name: 'Humenné', lat: '48.933889', lon: '21.910833', mapLat: '48.938056', mapLon: '21.908333', entityType: 'City' },
   { file: 'slovakia/kezmarok.js', slug: '/places/slovakia/kezmarok', name: 'Kežmarok', lat: '49.1354008', lon: '20.4303697', mapLat: '49.1368', mapLon: '20.4310', entityType: 'City' },  { file: 'slovakia/sabinov.js', slug: '/places/slovakia/sabinov', name: 'Sabinov', lat: '49.103611', lon: '21.098056', mapLat: '49.102776', mapLon: '21.098257', entityType: 'City' },
   { file: 'slovakia/snina.js', slug: '/places/slovakia/snina', name: 'Snina', lat: '48.988566', lon: '22.150987', mapLat: '48.9869', mapLon: '22.1490', entityType: 'City' },
+  { file: 'slovakia/stropkov.js', slug: '/places/slovakia/stropkov', name: 'Stropkov', lat: '49.20178', lon: '21.65316', mapLat: '49.20178', mapLon: '21.65316', entityType: 'City' },
 
 ])
 
