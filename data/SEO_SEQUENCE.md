@@ -825,4 +825,15 @@ První společně potvrzené destinace v pořadí výroby:
 807. Palais des Nations a Broken Chair – sídlo OSN a ikonická socha, podstránka Ženevy
 808. Mur des Réformateurs – památník reformace, podstránka Ženevy
 809. Carouge – historické městečko s výraznou sardinskou architekturou
+810. Delémont – hlavní město kantonu Jura, historické centrum, městské brány a kašny
+811. Porrentruy – historické město s hradem a zachovalým starým centrem
+812. Saint-Ursanne – středověké městečko s kamenným mostem přes řeku Doubs
+813. Saignelégier – centrum oblasti Franches-Montagnes a tradice koní Freiberger
+814. Château de Porrentruy – středověký hrad nad historickým městem
+815. Étang de la Gruère – rašelinné jezero a přírodní rezervace
+816. Parc naturel régional du Doubs – říční údolí a přírodní krajina
+817. Grottes de Réclère a Préhisto-Parc – jeskyně a pravěký park
+818. Stopy dinosaurů v Courtedoux – významné paleontologické naleziště
+819. Château de Pleujouse – středověký hrad v krajině Ajoie
+820. Gorges du Pichoux – vápencová soutěska v pohoří Jura
 <!-- SEQUENCE_END -->
