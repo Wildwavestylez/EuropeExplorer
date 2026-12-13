@@ -68,6 +68,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-poprad",
+      "name": "Poprad",
+      "route": "/places/slovakia/poprad",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.05478,
+        "lon": 20.299691
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poprad",
+        "de": "Poprad",
+        "en": "Poprad",
+        "es": "Poprad",
+        "fr": "Poprad",
+        "it": "Poprad",
+        "nl": "Poprad"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
