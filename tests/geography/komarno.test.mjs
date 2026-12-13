@@ -11,7 +11,7 @@ const photoPage="https://commons.wikimedia.org/wiki/File:Kom%C3%A1rno_Old_Fortre
 const photoSrc="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Kom%C3%A1rno_Old_Fortress.jpg/1280px-Kom%C3%A1rno_Old_Fortress.jpg";
 test("Komárno is registered as a standalone global city in the Nitra Region",()=>{
  const matches=registry.destinations.filter(item=>item.id==="sk-komarno"||item.route===slug);assert.equal(matches.length,1);
- const city=matches[0];assert.equal(city.type,"city");assert.equal(city.discovery_scope,"global");assert.equal(city.parent_id,null);
+ const city=matches[0];assert.equal(city.name,"Komárno");assert.equal(city.type,"city");assert.equal(city.discovery_scope,"global");assert.equal(city.parent_id,null);
  assert.deepEqual(city.coordinates,{lat:47.75709,lon:18.12950});assert.deepEqual(city.supported_languages,SUPPORTED_DESTINATION_LOCALES);
  assert.equal(city.source_file,"functions/[lang]/places/slovakia/komarno.js");
  const region=regions.regions.find(item=>item.id==="sk-nitra-region");assert.ok(region.destination_ids.includes("sk-komarno"));assert.equal(region.route,"/places/slovakia/nitra-region");
