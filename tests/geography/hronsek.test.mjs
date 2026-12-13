@@ -21,6 +21,7 @@ test("Hronsek has seven localized SSR landmark pages",async()=>{
   const story=html.match(/<section class="story"[^>]*><article><h2[^>]*>.*?<\/h2><p>(.*?)<\/p>/)?.[1];
   assert.ok(story&&story.length>=700&&story.length<=800,lang+" story length "+(story?.length||0));
   assert.ok(html.includes("Ladislav Luppa")&&html.includes("CC BY-SA 4.0"),lang+" photo attribution");
+  assert.ok(html.includes("hronsek.sk/dreveny-artikularny-kostol-unesco.html")&&html.includes("slovakia.travel/en/hronsek-articled-church"),lang+" verified official visitor sources");
   assert.ok(html.includes("view=map")&&html.includes("country=SK"),lang+" map deep link");
   assert.ok(html.includes('href="/'+lang+'/places/slovakia/banska-bystrica"'),lang+" parent city link");
   assert.ok(sitemap.includes("https://europe-explorer.org/"+lang+destination.route),lang+" sitemap URL");
