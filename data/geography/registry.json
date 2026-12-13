@@ -1,5 +1,5 @@
 {
-  "registry_version": 551,
+  "registry_version": 552,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -14242,6 +14242,49 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "sk-brezno",
+      "name": "Brezno",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/brezno",
+      "source_file": "functions/[lang]/places/slovakia/brezno.js",
+      "coordinates": {
+        "lat": 48.806144,
+        "lon": 19.642717
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Brezno",
+        "de": "Brezno",
+        "en": "Brezno",
+        "es": "Brezno",
+        "fr": "Brezno",
+        "it": "Brezno",
+        "nl": "Brezno"
+      },
+      "aliases": [
+        "Brezno, Slovakia",
+        "Brezno, Slovensko",
+        "Brezno (Slovakia)"
+      ],
+      "editorial_notes": "Historické město na horním Hronu v Horehroní, poprvé písemně doložené roku 1265 a s městskými právy od roku 1380. Štefánikovo náměstí je jádrem městské památkové zóny; jeho dominantami jsou Mariánský sloup, kostel Nanebevzetí Panny Marie a městská věž, jejíž základní kámen byl položen roku 1830. Horehronské muzeum sídlí v historické radnici a měšťanském domě. Reprezentativní souřadnice odpovídají Štefánikovu náměstí. Městská věž dnes hostí také turistické informační centrum Horehroní.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "sk-budatinsky-hrad",
       "name": "Budatínský hrad",
       "country_code": "SK",
@@ -14289,6 +14332,57 @@
       "editorial_notes": "Samostatná turistická památka v Žilině na soutoku Váhu a Kysuce. Bez rodičovské městské stránky (parent_id null); globální evropská destinace v síti Nearest 8.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-bystrianska-jaskyna",
+      "name": "Bystrianská jeskyně",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/bystrianska-jaskyna",
+      "source_file": "functions/[lang]/places/slovakia/bystrianska-jaskyna.js",
+      "coordinates": {
+        "lat": 48.8395004,
+        "lon": 19.5949001
+      },
+      "parent_id": "sk-brezno",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bystrianská jeskyně",
+        "de": "Bystrianska-Höhle",
+        "en": "Bystrianska Cave",
+        "es": "Cueva de Bystrianska",
+        "fr": "Grotte de Bystrianska",
+        "it": "Grotta di Bystrianska",
+        "nl": "Bystrianska-grot"
+      },
+      "aliases": [
+        "Bystrianska jaskyňa",
+        "Bystrianska Cave",
+        "Bystrianska jeskyně",
+        "Bystra Cave",
+        "Bystrianska-Höhle",
+        "Cueva de Bystrianska",
+        "Grotte de Bystrianska",
+        "Grotta di Bystrianska"
+      ],
+      "editorial_notes": "Samostatná zpřístupněná jeskyně a národní přírodní památka na jižním okraji obce Bystrá v okrese Brezno, na jižním úpatí Nízkých Tater. Podzemní systém tvoří Stará a Nová jeskyně; průzkum Staré jeskyně začal roku 1923, přes propast Peklo pronikli speleologové do Nové jeskyně roku 1926 a obě části byly propojeny roku 1955. Vznikla působením ponorných vod Bystrianky ve střednětriasových vápencích. Celková délka přes 3 531 m, hloubka 99 m; veřejná trasa 580 m, 45 minut, 26 schodů, teplota 5,7–6,7 °C. Vynikají Klenotnice, sintrové záclony, dómy a propasti. Vchod 48.8395004, 19.5949001; 120 m od parkoviště. Mateřské město: Brezno. Oficiální zdroje: ssj.sk/sk/jaskyna/3-bystrianska-jaskyna; slovakia.travel/en/bystrianska-jaskyna-cave. Hlavní foto: Pe3kZA, Wikimedia Commons, CC BY-SA 3.0.",
+      "created_from": "user_requested_landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "sk-bytca",
@@ -14570,6 +14664,49 @@
       "discovery_scope": "global"
     },
     {
+      "id": "sk-detva",
+      "name": "Detva",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/detva",
+      "source_file": "functions/[lang]/places/slovakia/detva.js",
+      "coordinates": {
+        "lat": 48.560484,
+        "lon": 19.418032
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Detva",
+        "de": "Detva",
+        "en": "Detva",
+        "es": "Detva",
+        "fr": "Detva",
+        "it": "Detva",
+        "nl": "Detva"
+      },
+      "aliases": [
+        "Detva, Slovakia",
+        "Detva, Slovensko",
+        "Detva (Slovakia)"
+      ],
+      "editorial_notes": "Město v Podpoľaní založené roku 1638 na panství Vígľaš, pod sopečným masivem Poľany. V roce 1811 získalo právo pořádat trhy a jarmarky; městský statut má od roku 1965. Region je známý vyřezávanými a malovanými dřevěnými kříži, výšivkou, řezbářstvím, fujarou a Folklorními slavnostmi pod Poľanou. V centru stojí klasicistní kostel sv. Františka z Assisi. Podpoľanské muzeum přibližuje místní kulturu; v okolí leží archeologická lokalita Kaľamárka. Reprezentativní souřadnice odpovídají poloze kostela sv. Františka z Assisi v historickém centru.",
+      "created_from": "city_landing_page"
+    },
+    {
       "id": "sk-dolny-kubin",
       "name": "Dolný Kubín",
       "country_code": "SK",
@@ -14790,6 +14927,57 @@
       ],
       "editorial_notes": "Město v severní části Podunajské nížiny mezi Váhem a Dudváhem v Trnavském kraji. První písemná zmínka pochází z roku 1237; v 17. století získalo tržní privilegia. S městem je spojen rod Esterházyů, který zde zanechal dva významné kaštiele: renesanční sídlo Františka Esterházyho z přelomu 16. a 17. století a opevněný objekt z roku 1633, později přestavěný v romantickém neogotickém tudorovském stylu. Renesanční kaštieľ po obnově znovu otevřel 22. dubna 2026. Kostel sv. Štěpána na Hlavní ulici pochází z roku 1805 a uchovává oltář z roku 1741. Železnice dorazila do Galanty roku 1850. Reprezentativní souřadnice města 48.1894444444, 17.7266666667 vycházejí z oficiálního turistického portálu Slovakia.travel; mapový výřez je vystředěn na renesanční kaštieľ na souřadnicích 48.195227, 17.733342. Hlavní fotografie zachycuje renesanční kaštieľ; autor Pudelek, Wikimedia Commons, CC BY-SA 4.0. Vlastivedné múzeum má v súčasnosti sídlo na Hlavnej ulici 976/8.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "sk-harmanecka-jaskyna",
+      "name": "Harmanecká jeskyně",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/harmanecka-jaskyna",
+      "source_file": "functions/[lang]/places/slovakia/harmanecka-jaskyna.js",
+      "coordinates": {
+        "lat": 48.8139,
+        "lon": 19.0401001
+      },
+      "parent_id": "sk-banska-bystrica",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Harmanecká jeskyně",
+        "de": "Harmanecká-Höhle",
+        "en": "Harmanecká Cave",
+        "es": "Cueva de Harmanecká",
+        "fr": "Grotte de Harmanecká",
+        "it": "Grotta di Harmanecká",
+        "nl": "Harmanecká-grot"
+      },
+      "aliases": [
+        "Harmanecká jaskyňa",
+        "Harmanecká Cave",
+        "Harmanecka Cave",
+        "Biela jaskyňa",
+        "Biela jaskyna",
+        "White Cave",
+        "Harmanecká-Höhle",
+        "Harmanecká-grot"
+      ],
+      "editorial_notes": "Samostatná přírodní památka a zpřístupněná krasová jeskyně v katastru Dolného Harmance, na severním svahu Kotolnice v jižní části Velké Fatry. Vstup Izbica známý odedávna; pokračování objevil Michal Bacúrik 22. 6. 1932; veřejnosti zpřístupněna 1950. Střednětriasové vápence, bílý měkký sintr, pagodovité stalagmity, sintrové vodopády a jezírka; zimoviště netopýrů. SSJ uvádí 3 123 m celkové délky, veřejnou trasu 1 020 m, dobu asi 60 min, teplotu 5,8–6,4 °C, vstup v 821 m n. m., přístupový chodník 1 420 m a převýšení 260 m. Souřadnice vchodu 48.8139000, 19.0401001. Oficiální zdroje: ssj.sk/sk/jaskyna/10-harmanecka-jaskyna; slovakia.travel/harmanecka-jaskyna. Hlavní foto: Juloml, Wikimedia Commons, CC BY-SA 3.0.",
+      "created_from": "user_requested_landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "sk-hlohovec",
@@ -15032,6 +15220,54 @@
       "discovery_scope": "global"
     },
     {
+      "id": "sk-hrad-filakovo",
+      "name": "Hrad Fiľakovo",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-filakovo",
+      "source_file": "functions/[lang]/places/slovakia/hrad-filakovo.js",
+      "coordinates": {
+        "lat": 48.271614,
+        "lon": 19.825347
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Fiľakovo",
+        "de": "Burg Fülek",
+        "en": "Fiľakovo Castle",
+        "es": "Castillo de Fiľakovo",
+        "fr": "Château de Fiľakovo",
+        "it": "Castello di Fiľakovo",
+        "nl": "Kasteel Fiľakovo"
+      },
+      "aliases": [
+        "Fiľakovský hrad",
+        "Fiľakovo Castle",
+        "Filakovo Castle",
+        "Füleki vár",
+        "Burg Fülek",
+        "Castillo de Fiľakovo",
+        "Château de Fiľakovo"
+      ],
+      "editorial_notes": "Výrazná samostatná památka nad městem Fiľakovo v okrese Lučenec, Banskobystrický kraj. Hrad stojí na sopečném tufovém bradle, pozůstatku vulkanického kráteru. První písemná zmínka 1242; roku 1554 jej dobyli Osmané a stal se centrem fiľakovského sandžaku, zpět do uherských rukou se dostal 1593. Roku 1682 vyhořel při obléhání vojsky Imricha Thökölyho. V srpnu 2008 byla v zastřešené Bebekově baště otevřena stálá expozice Hradního muzea. Souřadnice: geotag fotografie Ladislava Luppy na Wikimedia Commons, 48.271614, 19.825347. Ověřené zdroje: https://slovakia.travel/en/the-castle-of-filakovo ; https://www.hradfilakovo.sk/historia.html ; https://www.filakovo.sk/narodne-kulturne-pamiatky.html. Fotografie: https://commons.wikimedia.org/wiki/File:Fiľakovo_-_hrad.jpg (Ladislav Luppa, CC BY-SA 3.0). Samostatná globální destinace, protože v registru není samostatná městská landing page Fiľakova; nepřiřazovat k Lučenci jako falešnému parent hubu.",
+      "created_from": "seo_sequence",
+      "discovery_scope": "global"
+    },
+    {
       "id": "sk-hrad-gymes",
       "name": "Hrad Gýmeš",
       "country_code": "SK",
@@ -15176,6 +15412,53 @@
         "Kasteel Lietava"
       ],
       "editorial_notes": "Samostatná turistická památka na skalnatém hřebeni nad Rajeckou kotlinou. Bez rodičovské městské stránky (parent_id null); globální evropská destinace v síti Nearest 8.",
+      "created_from": "seo_sequence",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-modry-kamen",
+      "name": "Hrad Modrý Kameň",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-modry-kamen",
+      "source_file": "functions/[lang]/places/slovakia/hrad-modry-kamen.js",
+      "coordinates": {
+        "lat": 48.24369,
+        "lon": 19.33328
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Modrý Kameň",
+        "de": "Burg Modrý Kameň",
+        "en": "Modrý Kameň Castle",
+        "es": "Castillo de Modrý Kameň",
+        "fr": "Château de Modrý Kameň",
+        "it": "Castello di Modrý Kameň",
+        "nl": "Kasteel Modrý Kameň"
+      },
+      "aliases": [
+        "Modrý Kameň Castle",
+        "Modry Kamen Castle",
+        "Burg Blauenstein",
+        "Blauenstein",
+        "Castello di Modrý Kameň",
+        "Château de Modrý Kameň"
+      ],
+      "editorial_notes": "Samostatná významná památka v městečku Modrý Kameň, okres Veľký Krtíš, Banskobystrický kraj. Hrad stojí na skalním bradle na úpatí Kalvárskeho vrchu, přibližně 350 m n. m. První písemná zmínka je podle oficiální historie hradu z roku 1285; s hradem je téměř šest století spojován rod Balašovců. Osmané hrad dobyli 15. 7. 1575 po třídenním obléhání; císařská vojska jej znovu obsadila 15. 12. 1593 a ustupující Turci jej poškodili. Po dalším období válek a požáru v roce 1711 zůstala horní gotická část ruinou. V předhradí vznikl barokní kaštieľ, jehož hlavní stavbu dal v roce 1730 postavit Pavol II. Balaša s matkou Máriou Perényi; v roce 1759 přibyla kaple sv. Anny. Od roku 2002 je zde specializované muzeum SNM – Múzeum bábkarských kultúr a hračiek, jediné svého druhu na Slovensku. Souřadnice přesné polohy hradu: 48.243690, 19.333280 (geotag snímku Ladislava Luppy na Wikimedia Commons; Slovakia.travel uvádí zaokrouhlené GPS 48°14'40\"N 19°19'59\"E). Zdroje: https://hradmodrykamen.sk/historia-muzea-a-hradu-modry-kamen/ ; https://slovakia.travel/en/the-modry-kamen-castle ; https://www.snm.sk/muzea-snm/muzeum-babkarskych-kultur-a-hraciek/muzeum-babkarskych-kultur-a-hraciek/o-muzeu. Fotografie: https://commons.wikimedia.org/wiki/File:Modr%C3%BD_Kame%C5%88_-_hrad.jpg (Ladislav Luppa, CC BY-SA 4.0). Samostatná globální destinace, protože v registru není samostatná městská landing page Modrého Kameňa; parent_id null, nevytvářet falešný parent.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
     },
@@ -15421,6 +15704,102 @@
       "discovery_scope": "global"
     },
     {
+      "id": "sk-hrinova",
+      "name": "Hriňová",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrinova",
+      "source_file": "functions/[lang]/places/slovakia/hrinova.js",
+      "coordinates": {
+        "lat": 48.573333,
+        "lon": 19.522778
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hriňová",
+        "de": "Hriňová",
+        "en": "Hriňová",
+        "es": "Hriňová",
+        "fr": "Hriňová",
+        "it": "Hriňová",
+        "nl": "Hriňová"
+      },
+      "aliases": [
+        "Hrinova",
+        "Hriňová, Slovakia",
+        "Hrinova, Slovakia",
+        "Hriňová, Slovensko",
+        "Herencsvölgy"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Město v regionu Podpoľanie na svazích Poľany, charakteristické rozptýleným horským osídlením zvaným lazy, tradičními usedlostmi a terasovitými políčky. Hriňová se administrativně oddělila od Detvy roku 1891 a městem se stala roku 1989. V osadách Biele Vody a Vrch Slatina se dochovala lidová architektura; nad městem leží masiv Poľany, součást biosférické rezervace UNESCO. Významnou přírodní zajímavostí v katastru je dvacetimetrový Vodopád Bystrô. Reprezentativní mapový bod je vázán na polohu města; mapový výřez míří na historické centrum u kostela sv. Petra a Pavla."
+    },
+    {
+      "id": "sk-hronsek",
+      "name": "Dřevěný artikulární kostel v Hronseku",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hronsek",
+      "source_file": "functions/[lang]/places/slovakia/hronsek.js",
+      "coordinates": {
+        "lat": 48.64897,
+        "lon": 19.15491
+      },
+      "parent_id": "sk-banska-bystrica",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dřevěný artikulární kostel v Hronseku",
+        "de": "Evangelische Artikularkirche von Hronsek",
+        "en": "Hronsek Wooden Articular Church",
+        "es": "Iglesia articulada de madera de Hronsek",
+        "fr": "Église articulée en bois de Hronsek",
+        "it": "Chiesa articolare in legno di Hronsek",
+        "nl": "Houten articuluskerk van Hronsek"
+      },
+      "aliases": [
+        "Drevený artikulárny kostol Hronsek",
+        "Drevený artikulárny evanjelický kostol",
+        "Hronsek Articular Church",
+        "Hronsek Wooden Church",
+        "Artikularkirche Hronsek",
+        "Hronsek Evangelical Wooden Church",
+        "Hronsecký artikulárny kostol"
+      ],
+      "editorial_notes": "Dřevěný evangelický artikulární kostel dokončený roku 1726 podle omezení článku 25 Šopronského sněmu z roku 1681. Hrázděná konstrukce ve tvaru kříže, bez kovových prvků a věže, samostatná dřevěná zvonice, 1 100 míst, třicet oken, varhany Martina Podkonického z roku 1764 a šest oltářních obrazů Samuela Mialoviče z roku 1771. Dne 7. července 2008 zapsán jako součást souboru dřevěných kostelů slovenské části Karpat na seznam UNESCO. Mateřské město: Banská Bystrica. Souřadnice převzaty z geotagu ověřené fotografie Ladislava Luppy. Ověřené zdroje: https://www.hronsek.sk/dreveny-artikularny-kostol-unesco.html ; https://slovakia.travel/en/hronsek-articled-church ; fotografie: https://commons.wikimedia.org/wiki/File:Hronsek_-_Dreven%C3%BD_artikul%C3%A1rny_kostol.jpg (Ladislav Luppa, CC BY-SA 4.0).",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
       "id": "sk-ilava",
       "name": "Ilava",
       "country_code": "SK",
@@ -15510,6 +15889,52 @@
       ],
       "editorial_notes": "Samostatná přírodní turistická destinace v Kriváňské Malé Fatře, v Národní přírodní rezervaci Rozsutec, bez mateřské stránky; discovery_scope global. Reprezentativní bod 49.25023, 19.07330 v jádru soutěsek; mapový výřez zoom 15. Soustavu tvoří Dolné diery, Nové diery a Horné diery; Dierový potok vytvořil vápencové soutěsky, skalní stupně a vodopády. Oficiální regionální turistický portál uvádí více než dvacet vodopádů. Výchozí místo je Biely Potok v Terchové; krátký okruh vede Dolními a Novými dierami, delší trasa pokračuje Horními dierami k sedlu Medzirozsutce. Po dešti a za mrazu mohou být lávky a žebříky kluzké či neprůchodné. Hero fotografie Jánošíkove diery (1).jpg, autor Aqalexor, Wikimedia Commons, CC BY 4.0. Zdroje: https://slovakia.travel/janosikove-diery-mala-fatra ; https://www.regionmalafatra.sk/sk/atraktivity/janosikove-diery/ ; https://www.zilinskyturistickykraj.sk/sk/clanok/janosikove-diery ; https://commons.wikimedia.org/wiki/File:Jánošíkove_diery_(1).jpg",
       "created_from": "natural_place_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-klastor-bzovik",
+      "name": "Klášter Bzovík",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/klastor-bzovik",
+      "source_file": "functions/[lang]/places/slovakia/klastor-bzovik.js",
+      "coordinates": {
+        "lat": 48.315278,
+        "lon": 19.089722
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klášter Bzovík",
+        "de": "Kloster Bzovík",
+        "en": "Bzovík Monastery",
+        "es": "Monasterio de Bzovík",
+        "fr": "Monastère de Bzovík",
+        "it": "Monastero di Bzovík",
+        "nl": "Klooster van Bzovík"
+      },
+      "aliases": [
+        "Bzovícky kláštor",
+        "Bzovík Fortress",
+        "Bzovík Castle",
+        "Bzovícka pevnosť",
+        "Bzovícke opátstvo"
+      ],
+      "editorial_notes": "Samostatná landmark destinace bez mateřské stránky; výslovná uživatelská výjimka z lokálního clusteru.",
+      "created_from": "User-approved standalone landmark destination; verified official municipal history, Slovakia.travel, Via Benedictina and Wikimedia Commons.",
       "discovery_scope": "global"
     },
     {
@@ -15677,6 +16102,95 @@
       "editorial_notes": "Samostatná městská destinace historického regionu Kysuce v Žilinském kraji. První písemná zmínka o Krásne pochází z roku 1325; městský statut získalo 1. září 2001. Leží na soutoku Kysuce a Bystrice. Mezi charakteristické památky patří kostel sv. Ondřeje z roku 1789 s pozdně gotickou Madonou s dítětem z konce 15. století, kamenný most U Blažkov z první poloviny 19. století, železobetonový most přes Bystrici z roku 1891 a rozhledna U Jantov otevřená roku 2020 na vrchu Diel. Reprezentativní souřadnice 49.39572, 18.83431 vycházejí z geonames.org/3059289; mapový výřez míří na městské centrum při zoomu 16. Hero fotografie panoramatického pohledu na město z kopce Diel, autor Kuc-kuc-Hm, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mestokrasno.sk/novinky-z-mesta/2026/krasno-oslavilo-25-rokov-mestskeho-pribehu.html ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_d2451872-2c23-4f24-b052-5f741a4bc8ea ; https://www.mestokrasno.sk/o-meste/pamiatky.html ; https://www.mestokrasno.sk/o-meste/rozhladna-u-jantov.html ; https://commons.wikimedia.org/wiki/File:First_View_on_the_town_Krasno_nad_Kysucou,_Slovakia.jpg",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-kremnica",
+      "name": "Kremnica",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/kremnica",
+      "source_file": "functions/[lang]/places/slovakia/kremnica.js",
+      "coordinates": {
+        "lat": 48.705468,
+        "lon": 18.91602
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kremnica",
+        "de": "Kremnitz",
+        "en": "Kremnica",
+        "es": "Kremnica",
+        "fr": "Kremnica",
+        "it": "Kremnica",
+        "nl": "Kremnica"
+      },
+      "aliases": [
+        "Kremnitz",
+        "Körmöcbánya",
+        "Cremychbana",
+        "Kremnica, Slovakia",
+        "Kremnica, Slovensko"
+      ],
+      "editorial_notes": "Historické královské horní město ve středním Slovensku, jehož privilegium vydal Karel Robert z Anjou 17. listopadu 1328. Královská mincovna zahájila ražbu roku 1329 a jako jedna z nejdéle nepřetržitě fungujících mincoven na světě pracuje dodnes. Dominantou Štefánikova náměstí je městský hrad s gotickým kostelem sv. Kateřiny, dvojitým opevněním a kostnicí sv. Ondřeje; náměstí doplňuje morový sloup a historická budova mincovny. Reprezentativní bod míří na Štefánikovo náměstí.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-krupina",
+      "name": "Krupina",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/krupina",
+      "source_file": "functions/[lang]/places/slovakia/krupina.js",
+      "coordinates": {
+        "lat": 48.354067,
+        "lon": 19.066927
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krupina",
+        "de": "Krupina",
+        "en": "Krupina",
+        "es": "Krupina",
+        "fr": "Krupina",
+        "it": "Krupina",
+        "nl": "Krupina"
+      },
+      "aliases": [
+        "Krupina, Slovakia",
+        "Krupina, Slovensko",
+        "Krupina (Slovakia)"
+      ],
+      "editorial_notes": "Jedno z nejstarších slovenských měst, městská privilegia získalo roku 1238. Středověké jádro se rozvinulo kolem románského kostela Narodenia Panny Márie a Svätotrojičného náměstí. Vartovka, kamenná strážní věž z doby kolem roku 1564, je výraznou připomínkou obrany proti osmanským vpádům a dnes slouží jako rozhledna. Na náměstí stojí barokní morový sloup z roku 1752 a historická radnice. Krupina je rodištěm básníka Andreje Sládkoviče. Mapové souřadnice jsou zvoleny uprostřed Svätotrojičného náměstí, v pěší vzdálenosti od hlavních památek.",
+      "created_from": "city_landing_page"
     },
     {
       "id": "sk-kysucke-nove-mesto",
@@ -15907,6 +16421,99 @@
       "editorial_notes": "Samostatná městská destinace Žilinského kraje v historickém regionu Liptov; bez mateřské stránky. Oficiální turistický portál uvádí GPS 49°05′00″N, 19°36′45″E (49.083333, 19.6125). Mapový výřez míří na Námestie osloboditeľov (49.084414, 19.613536; zoom 17). První písemná zmínka pochází z roku 1286; tržní právo město získalo roku 1360 a právo výročních jarmarků roku 1424. Dominantou historického centra je raně gotický kostel sv. Mikuláše, vedle něj stojí Pongrácovský kaštieľ a někdejší župní dům. Roku 1713 zde byl souzen Juraj Jánošík. V roce 1848 zde byly formulovány Žádosti slovenského národa a působil spolek Tatrín. Hero fotografie: Liptovský Mikuláš, Náměstí Osvoboditelů (květen 2024).jpg, Vojtasekd, Wikimedia Commons, CC BY 4.0. Zdroje: https://slovakia.travel/en/liptovsky-mikulas ; https://www.mikulas.sk/mesto/historia-mesta ; https://www.mikulas.sk/en/with-historical-compass ; https://commons.wikimedia.org/wiki/File:Liptovsk%C3%BD_Mikul%C3%A1%C5%A1%2C_N%C3%A1m%C4%9Bst%C3%AD_Osvoboditel%C5%AF_%28kv%C4%9Bten_2024%29.jpg Město leží na pravém břehu Váhu v Liptovské kotlině; jeho krajinný rámec tvoří Nízké a Západní Tatry a Chočské vrchy.",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-lucenec",
+      "name": "Lučenec",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/lucenec",
+      "source_file": "functions/[lang]/places/slovakia/lucenec.js",
+      "coordinates": {
+        "lat": 48.328889,
+        "lon": 19.665278
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lučenec",
+        "de": "Lučenec",
+        "en": "Lučenec",
+        "es": "Lučenec",
+        "fr": "Lučenec",
+        "it": "Lučenec",
+        "nl": "Lučenec"
+      },
+      "aliases": [
+        "Lučenec, Slovakia",
+        "Lucenec, Slovakia",
+        "Losonc",
+        "Lučenec, Slovensko"
+      ],
+      "editorial_notes": "Historické centrum Novohradu, poprvé písemně doložené roku 1247. Město vyrostlo na křižovatce obchodních cest; roku 1451 zde vojsko Jana Jiskry porazilo oddíly Jana Hunyadyho. Dominantou je neologická synagoga s kupolí, navržená Lipótem Baumhornem a postavená v letech 1924–1925; po rekonstrukci se znovu otevřela v roce 2016. Historické jádro kolem Kubínyiho náměstí je městskou památkovou zónou. Reprezentativní souřadnice odpovídají centru města, mapový výřez je zaměřen na Kubínyiho náměstí, v pěší vzdálenosti od hlavních památek.",
+      "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-lupciansky-hrad",
+      "name": "Ľupčiansky hrad",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/lupciansky-hrad",
+      "source_file": "functions/[lang]/places/slovakia/lupciansky-hrad.js",
+      "coordinates": {
+        "lat": 48.772737,
+        "lon": 19.280992
+      },
+      "parent_id": "sk-banska-bystrica",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Ľupčiansky hrad",
+        "de": "Burg Ľupča",
+        "en": "Ľupča Castle",
+        "es": "Castillo de Ľupča",
+        "fr": "Château de Ľupča",
+        "it": "Castello di Ľupča",
+        "nl": "Kasteel Ľupča"
+      },
+      "aliases": [
+        "Hrad Ľupča",
+        "Ľupčiansky zámok",
+        "Castle of Slovenská Ľupča",
+        "Slovenská Ľupča Castle",
+        "Burg Liptsch",
+        "Château de Ľupča"
+      ],
+      "editorial_notes": "Středověký královský hrad nad obcí Slovenská Ľupča, s počátky ve 13. století a listinnými doklady přítomnosti Bély IV. v Ľupči od roku 1258. Strážil významnou cestu údolím Hronu a sloužil jako lovecké sídlo uherských panovníků. Roku 1424 připadl Barboře Celjské; později prošel gotickými, renesančními, barokními a klasicistními přestavbami. Rubigallovský portál v horním nádvoří je datován rokem 1573. Od roku 1873 zde fungoval sirotčinec, později charitní domov; během SNP hrad sloužil jako vězení. Od roku 2002 probíhá systematická obnova. Umístění: Slovenská Ľupča, přibližně 14 km východně od Banské Bystrice. Zdroje: hradlupca.sk, slovakia.travel, commons.wikimedia.org.",
+      "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "sk-malacky",
@@ -16184,6 +16791,53 @@
       "discovery_scope": "global"
     },
     {
+      "id": "sk-muranska-planina",
+      "name": "Muránska planina",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/muranska-planina",
+      "source_file": "functions/[lang]/places/slovakia/muranska-planina.js",
+      "coordinates": {
+        "lat": 48.7722222,
+        "lon": 20.0213889
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Muránská planina",
+        "de": "Nationalpark Muránska planina",
+        "en": "Muránska Planina National Park",
+        "es": "Parque nacional Muránska planina",
+        "fr": "Parc national de Muránska planina",
+        "it": "Parco nazionale di Muránska planina",
+        "nl": "Nationaal park Muránska planina"
+      },
+      "aliases": [
+        "Národný park Muránska planina",
+        "Muránska Planina National Park",
+        "National Park of Muránska planina",
+        "Muránska planina",
+        "Muránske planiny",
+        "Muránska planina National Park, Slovakia"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace národního parku, nikoli stránka obce Muráň; parent_id null a discovery_scope global. Oficiální Správa NP uvádí rozlohu 18 516 ha, ochranné pásmo 13 003 ha, nadmořskou výšku 400–1439 m, přibližně 93% lesnatost, téměř 500 jeskyní a propastí a přibližně 1480 druhů vyšších rostlin. Park byl vyhlášen 23. 9. 1997; hranice a zóny upraveny od 1. 10. 2022 nařízením vlády 278/2022 Z. z. Krasová plošina z vápenců a dolomitů; systém Bobačka přes 5 km. Významná místa: hrad Muráň na skalním bradle, Veľká lúka s volně pasenými koňmi, krasové útvary a vyhlídky. Reprezentativní mapové souřadnice převzaty z oficiálního Slovakia.travel: 48.7722222, 20.0213889; mapový výřez zoom 11. Hero fotografie: Muránska planina, Muránsky hrad, pohled V 01.jpg, Daniel Baránek, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.npmuranskaplanina.sk/ ; https://www.npmuranskaplanina.sk/priroda/geologia/ ; https://www.npmuranskaplanina.sk/navstevnici/tipy-na-vylety/naucny-chodnik-muransky-hrad/ ; https://slovakia.travel/narodny-park-muranska-planina ; https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2022/278/ ; https://commons.wikimedia.org/wiki/File:Muránska_planina,_Muránsky_hrad,_pohled_V_01.jpg Geografický relation shard a centrální fotografický index se generují schváleným CI workflow z tohoto registru; ruční zásah do generovaných souborů není součástí produkčního postupu.",
+      "created_from": "new_natural_destination_landing_page",
+      "discovery_scope": "global"
+    },
+    {
       "id": "sk-myjava",
       "name": "Myjava",
       "country_code": "SK",
@@ -16364,6 +17018,53 @@
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks",
       "created_from": "user_requested_landmark_landing_page"
+    },
+    {
+      "id": "sk-nova-bana",
+      "name": "Nová Baňa",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/nova-bana",
+      "source_file": "functions/[lang]/places/slovakia/nova-bana.js",
+      "coordinates": {
+        "lat": 48.423859,
+        "lon": 18.639987
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nová Baňa",
+        "de": "Königsberg (Nová Baňa)",
+        "en": "Nová Baňa",
+        "es": "Nová Baňa",
+        "fr": "Nová Baňa",
+        "it": "Nová Baňa",
+        "nl": "Nová Baňa"
+      },
+      "aliases": [
+        "Nova Bana",
+        "Nová Baňa, Slovakia",
+        "Nova Bana, Slovakia",
+        "Nová Baňa, Slovensko",
+        "Újbánya",
+        "Königsberg"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Historické svobodné královské horní město v údolí Hronu. Osada Seunich je písemně doložena roku 1337; roku 1345 získala městská a horní privilegia. Vedle těžby zlata a stříbra proslula výrobou a vývozem mlýnských kamenů. Roku 1722 zde Isaac Potter postavil atmosférický ohňový stroj k čerpání důlní vody, průkopnické využití parní síly na evropském kontinentu. Historické jádro připomíná gotická radnice z poloviny 14. století, dnes Pohronské muzeum, a kostely sv. Alžběty a Narození Panny Marie. Město leží mezi Pohronským Inovcem a Štiavnickými vrchy. Reprezentativní mapový bod a výřez jsou zaměřeny na historickou radnici v centru města."
     },
     {
       "id": "sk-nove-mesto-nad-vahom",
@@ -16634,6 +17335,54 @@
       ],
       "editorial_notes": "Významné lázeňské město na řece Váh, poprvé písemně doložené roku 1113 jako Pescan. Lázeňská osada Teplice vznikla v 16. století; rod Erdődyů rozvíjel lázně na ostrově v 18. století a Napoleonské lázně fungují dodnes. Mezinárodní rozmach je spojen s rodinou Winterů po roce 1889. Symbolem města je Barlolámač, jehož motiv navrhl Arthur Heyer roku 1894 a bronzovou sochu vytvořil Robert Kühmayer. Kolonádový most od Emila Belluše spojuje lázeňský ostrov s historickým centrem; po zničení na konci druhé světové války byl obnoven. Reprezentativní bod leží u Náměstí Slobody v historickém centru; mapový výřez je samostatně zaměřen tak, aby spojoval centrum, Kolonádový most a lázeňský ostrov.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "sk-polana",
+      "name": "Poľana",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/polana",
+      "source_file": "functions/[lang]/places/slovakia/polana.js",
+      "coordinates": {
+        "lat": 48.64,
+        "lon": 19.49
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poľana",
+        "de": "Landschaftsschutzgebiet Poľana",
+        "en": "Poľana Protected Landscape Area",
+        "es": "Área paisajística protegida de Poľana",
+        "fr": "Espace paysager protégé de Poľana",
+        "it": "Area paesaggistica protetta di Poľana",
+        "nl": "Beschermd landschapsgebied Poľana"
+      },
+      "aliases": [
+        "Chránená krajinná oblasť Poľana",
+        "Poľana Biosphere Reserve",
+        "Polana Biosphere Reserve",
+        "Poľana Protected Landscape Area",
+        "Poľana Mountains",
+        "Poľana mountain range",
+        "Poľana volcanic massif"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace chráněné krajinné oblasti a biosférické rezervace UNESCO; nejde o obec ani městskou stránku.",
+      "created_from": "Official CHKO Poľana administration, UNESCO MAB and Slovakia.travel; Wikimedia Commons image licence independently checked.",
+      "discovery_scope": "global"
     },
     {
       "id": "sk-poltar",
@@ -16942,6 +17691,51 @@
       ],
       "editorial_notes": "Historické město Gemeru v údolí Muránky, písemně doložené roku 1357. Po staletí zde kvetlo železářství; roku 1808 vznikla Muránská unie. Město je známé Prvním slovenským gymnáziem, otevřeným 16. září 1862 jako první střední škola v Uhersku s výukou ve slovenštině; v roce 1868 zde proběhly první maturity ve slovenštině, roku 1874 bylo gymnázium uzavřeno. Dnes sídlí muzeum v rokokové kúrii na Muránské ulici. Souřadnice jsou zaměřeny na tuto historickou dominantu.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-rimavska-sobota",
+      "name": "Rimavská Sobota",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/rimavska-sobota",
+      "source_file": "functions/[lang]/places/slovakia/rimavska-sobota.js",
+      "coordinates": {
+        "lat": 48.38345,
+        "lon": 20.01775
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rimavská Sobota",
+        "de": "Rimavská Sobota",
+        "en": "Rimavská Sobota",
+        "es": "Rimavská Sobota",
+        "fr": "Rimavská Sobota",
+        "it": "Rimavská Sobota",
+        "nl": "Rimavská Sobota"
+      },
+      "aliases": [
+        "Rimavská Sobota, Slovakia",
+        "Rimavska Sobota, Slovakia",
+        "Rimaszombat",
+        "Rimavská Sobota, Slovensko"
+      ],
+      "editorial_notes": "Historické město na řece Rimavě v oblasti Malohont, součásti širšího Gemeru. Název připomíná středověké sobotní trhy; nejstarší písemná zmínka o Rymoa Zumbota pochází z roku 1270 a městské právo podle vzoru Budína získalo roku 1335. V 16. a 17. století oblast ovládali Osmané a pevnost Sobôtka sloužila jako správní centrum. Historické jádro tvoří Hlavné námestie s měšťanskými domy, radnicí a kostely sv. Jana Křtitele, reformované a evangelické církve. Bývalý župní dům připomíná správní význam města; regionální dějiny uchovává Gemersko-malohontské muzeum. Reprezentativní bod je na Hlavném námestí.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     },
     {
       "id": "sk-rohace-rohacske-plesa",
@@ -17385,6 +18179,55 @@
       "editorial_notes": "Jedna společná turistická destinace zahrnující Smolenický zámek a jeskyni Driny; nejde o městskou mateřskou stránku ani o dvě samostatné landing pages. Zámek stojí na místě středověké pevnosti ze 14. století; současnou romantickou podobu začal budovat Jozef Pálffy na konci 19. století, stavbu přerušila první světová válka a po roce 1945 byla dokončena. Roku 1953 byl zámek předán Slovenské akademii věd. Jeskyně Driny je jedinou veřejnosti zpřístupněnou jeskyní západního Slovenska; prozkoumána 1929, otevřena 1935, turistická trasa 450 m. Reprezentativní souřadnice destinace odpovídají oficiálním GPS zámku 48°30′49″N 17°25′57″E (48.513611,17.4325); mapový výřez je vystředěn mezi zámkem a jeskyní (48.5070,17.4173; zoom 14), aby zachytil oba cíle jako jeden výlet. Hlavní fotografie Smolenice Castle.jpg, autor Ingo Mehling, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://smolenickyzamok.sav.sk/en/information/history/ ; https://www.ssj.sk/en/jaskyna/8-driny-cave ; https://slovakia.travel/en/smolenicky-zamok-chateau ; https://commons.wikimedia.org/wiki/File:Smolenice_Castle.jpg.",
       "created_from": "landmark_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-spania-dolina",
+      "name": "Špania Dolina",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/spania-dolina",
+      "source_file": "functions/[lang]/places/slovakia/spania-dolina.js",
+      "coordinates": {
+        "lat": 48.8075,
+        "lon": 19.133889
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Špania Dolina",
+        "de": "Špania Dolina",
+        "en": "Špania Dolina",
+        "es": "Špania Dolina",
+        "fr": "Špania Dolina",
+        "it": "Špania Dolina",
+        "nl": "Špania Dolina"
+      },
+      "aliases": [
+        "Spania Dolina",
+        "Špania Dolina, Slovakia",
+        "Spania Dolina, Slovakia",
+        "Herrengrund",
+        "Úrvölgy",
+        "Montania",
+        "Grueb",
+        "Španá Dolina"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Historická hornická obec v Banskobystrickém kraji na rozhraní Nízkých Tater a Velké Fatry. Archeologické nálezy dokládají těžbu měděné rudy už v eneolitu; v 15.–16. století se proslavila díky podniku Thurzů a Fuggerů. Dochovala se renesanční klopačka, opevněný kostel Proměnění Páně s krytým schodištěm, hornické domy v památkové rezervaci lidové architektury a stopy důlní infrastruktury. Po uzavření dolů roku 1888 se rozvíjela paličkovaná krajka."
     },
     {
       "id": "sk-stupava",
@@ -17971,6 +18814,51 @@
       "discovery_scope": "global"
     },
     {
+      "id": "sk-velky-krtis",
+      "name": "Veľký Krtíš",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/velky-krtis",
+      "source_file": "functions/[lang]/places/slovakia/velky-krtis.js",
+      "coordinates": {
+        "lat": 48.209083,
+        "lon": 19.348999
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Veľký Krtíš",
+        "de": "Veľký Krtíš",
+        "en": "Veľký Krtíš",
+        "es": "Veľký Krtíš",
+        "fr": "Veľký Krtíš",
+        "it": "Veľký Krtíš",
+        "nl": "Veľký Krtíš"
+      },
+      "aliases": [
+        "Veľký Krtíš, Slovakia",
+        "Velky Krtis, Slovakia",
+        "Nagykürtös",
+        "Veľký Krtíš, Slovensko"
+      ],
+      "editorial_notes": "Historické město v Novohradu, poprvé písemně doložené roku 1245. Leželo na středověké obchodní cestě; v letech 1554–1593 odvádělo poplatky Osmanům a v polovině 17. století bylo zpustošeno a opuštěno. V 19. století se v okolí rozvíjelo hnědouhelné hornictví; po roce 1945 byla těžba obnovena a od roku 1950 vznikalo hornické sídliště. Roku 1968 se stalo okresním městem. Významnou památkou je evangelický kostel, rokokově-klasicistní stavba z 18. století s věží z roku 1841 a oltářem z roku 1773. Reprezentativní souřadnice odpovídají poloze městského úřadu; mapový výřez je zaměřen na evangelický kostel a faru.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
       "id": "sk-velky-meder",
       "name": "Veľký Meder",
       "country_code": "SK",
@@ -18011,6 +18899,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace v Trnavském kraji na jihovýchodě Žitného ostrova. První písemná zmínka pochází z roku 1268; roku 1466 udělil Matyáš Korvín městská privilegia včetně práva na tři výroční jarmarky. Historické body zahrnují radnici, klasicistní kostel sv. Mikuláše na středověkých základech, kúrii z 19. století a srbský vojenský hřbitov připomínající zajatecký tábor z první světové války. Thermal Corvinus navazuje na městské termální koupaliště založené roku 1973 a otevřené návštěvníkům roku 1974; areál leží u lesoparku. Reprezentativní souřadnice města 47.85639,17.77028 podle Slovakia.travel (N47°51′23″ E17°46′13″); mapový výřez je vystředěn na termální areál podle polohy fotografie Wikimedia Commons 47.846431,17.761395. Hlavní fotografie zachycuje budovu termálních lázní; autor Szeder László, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.velkymeder.sk/nase-mesto/historia-mesta/ ; https://www.velkymeder.sk/nase-mesto/o-meste/ ; https://www.velkymeder.sk/nase-mesto/historia-mesta/pamatihodnosti-mesta/ ; https://slovakia.travel/en/velky-meder ; https://www.thermalcorvinus.eu/sk/velky-meder-termalne-kupalisko/historia/ ; https://commons.wikimedia.org/wiki/File:Nagymegyer137.JPG.",
       "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-viglassky-zamok",
+      "name": "Vígľašský zámek",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/viglassky-zamok",
+      "source_file": "functions/[lang]/places/slovakia/viglassky-zamok.js",
+      "coordinates": {
+        "lat": 48.555278,
+        "lon": 19.299444
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vígľašský zámek",
+        "de": "Schloss Vígľaš",
+        "en": "Vígľaš Castle",
+        "es": "Castillo de Vígľaš",
+        "fr": "Château de Vígľaš",
+        "it": "Castello di Vígľaš",
+        "nl": "Kasteel Vígľaš"
+      },
+      "aliases": [
+        "Zámok Vígľaš",
+        "Vígľaš Castle",
+        "Castle Viglas",
+        "Schloss Viglas",
+        "Végles",
+        "Víglašský zámek"
+      ],
+      "editorial_notes": "Samostatná památková destinace nad obcí Vígľaš v okrese Detva. Středověké královské sídlo, později lovecký zámek spojovaný se Zikmundem Lucemburským a Dračí řád založený roku 1408. Poškozen ve druhé světové válce; rekonstrukce dokončena 2013, znovu otevřen 2014. Souřadnice podle Slovakia.travel: 48°33'19'' N, 19°17'58'' E. Zdroje: https://slovakia.travel/zamok-viglas ; https://www.grandviglas.com/zamok-viglas/historia/ ; fotografie Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Z%C3%A1mok_V%C3%ADg%C4%BEa%C5%A1.jpg (Zamok Viglas, CC BY-SA 4.0). Editorial classification: tier_3, a significant independent landmark; significance tiers do not affect nearest-eight ranking.",
+      "created_from": "seo_sequence",
       "discovery_scope": "global"
     },
     {
@@ -18153,390 +19088,6 @@
       "discovery_scope": "global"
     },
     {
-      "id": "sk-zilina",
-      "name": "Žilina",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/zilina",
-      "source_file": "functions/[lang]/places/slovakia/zilina.js",
-      "coordinates": {
-        "lat": 49.2231,
-        "lon": 18.7394
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {},
-      "aliases": [],
-      "editorial_notes": "",
-      "created_from": "existing_page_inventory"
-    },
-    {
-      "id": "sk-zlate-moravce",
-      "name": "Zlaté Moravce",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/zlate-moravce",
-      "source_file": "functions/[lang]/places/slovakia/zlate-moravce.js",
-      "coordinates": {
-        "lat": 48.38261,
-        "lon": 18.39674
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Zlaté Moravce",
-        "de": "Zlaté Moravce",
-        "en": "Zlaté Moravce",
-        "es": "Zlaté Moravce",
-        "fr": "Zlaté Moravce",
-        "it": "Zlaté Moravce",
-        "nl": "Zlaté Moravce"
-      },
-      "aliases": [
-        "Aranyosmarót",
-        "Morowa",
-        "Aranyosmarot",
-        "Zlate Moravce"
-      ],
-      "editorial_notes": "Město v údolí Žitavy na rozhraní Podunajské nížiny, Tribeče a Pohronského Inovce; první písemná zmínka jako Morowa v roce 1113. Od roku 1735 sídlo Tekovské stolice. Hlavní historickou dominantou je Migazziovský kaštieľ, barokně-klasicistní sídlo přestavěné roku 1789 kardinálem Kryštofem Antonínem Migazzim a dnes sídlo městského muzea; poblíž stojí kostel sv. Michala archanděla (konsekrace 1785) a mauzoleum rodiny Migazzi (1887). Město je spojeno také s básníkem Jankem Kráľem.",
-      "created_from": "seo_sequence",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-brezno",
-      "name": "Brezno",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/brezno",
-      "source_file": "functions/[lang]/places/slovakia/brezno.js",
-      "coordinates": {
-        "lat": 48.806144,
-        "lon": 19.642717
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Brezno",
-        "de": "Brezno",
-        "en": "Brezno",
-        "es": "Brezno",
-        "fr": "Brezno",
-        "it": "Brezno",
-        "nl": "Brezno"
-      },
-      "aliases": [
-        "Brezno, Slovakia",
-        "Brezno, Slovensko",
-        "Brezno (Slovakia)"
-      ],
-      "editorial_notes": "Historické město na horním Hronu v Horehroní, poprvé písemně doložené roku 1265 a s městskými právy od roku 1380. Štefánikovo náměstí je jádrem městské památkové zóny; jeho dominantami jsou Mariánský sloup, kostel Nanebevzetí Panny Marie a městská věž, jejíž základní kámen byl položen roku 1830. Horehronské muzeum sídlí v historické radnici a měšťanském domě. Reprezentativní souřadnice odpovídají Štefánikovu náměstí. Městská věž dnes hostí také turistické informační centrum Horehroní.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-detva",
-      "name": "Detva",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/detva",
-      "source_file": "functions/[lang]/places/slovakia/detva.js",
-      "coordinates": {
-        "lat": 48.560484,
-        "lon": 19.418032
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Detva",
-        "de": "Detva",
-        "en": "Detva",
-        "es": "Detva",
-        "fr": "Detva",
-        "it": "Detva",
-        "nl": "Detva"
-      },
-      "aliases": [
-        "Detva, Slovakia",
-        "Detva, Slovensko",
-        "Detva (Slovakia)"
-      ],
-      "editorial_notes": "Město v Podpoľaní založené roku 1638 na panství Vígľaš, pod sopečným masivem Poľany. V roce 1811 získalo právo pořádat trhy a jarmarky; městský statut má od roku 1965. Region je známý vyřezávanými a malovanými dřevěnými kříži, výšivkou, řezbářstvím, fujarou a Folklorními slavnostmi pod Poľanou. V centru stojí klasicistní kostel sv. Františka z Assisi. Podpoľanské muzeum přibližuje místní kulturu; v okolí leží archeologická lokalita Kaľamárka. Reprezentativní souřadnice odpovídají poloze kostela sv. Františka z Assisi v historickém centru.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-krupina",
-      "name": "Krupina",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/krupina",
-      "source_file": "functions/[lang]/places/slovakia/krupina.js",
-      "coordinates": {
-        "lat": 48.354067,
-        "lon": 19.066927
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Krupina",
-        "de": "Krupina",
-        "en": "Krupina",
-        "es": "Krupina",
-        "fr": "Krupina",
-        "it": "Krupina",
-        "nl": "Krupina"
-      },
-      "aliases": [
-        "Krupina, Slovakia",
-        "Krupina, Slovensko",
-        "Krupina (Slovakia)"
-      ],
-      "editorial_notes": "Jedno z nejstarších slovenských měst, městská privilegia získalo roku 1238. Středověké jádro se rozvinulo kolem románského kostela Narodenia Panny Márie a Svätotrojičného náměstí. Vartovka, kamenná strážní věž z doby kolem roku 1564, je výraznou připomínkou obrany proti osmanským vpádům a dnes slouží jako rozhledna. Na náměstí stojí barokní morový sloup z roku 1752 a historická radnice. Krupina je rodištěm básníka Andreje Sládkoviče. Mapové souřadnice jsou zvoleny uprostřed Svätotrojičného náměstí, v pěší vzdálenosti od hlavních památek.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-lucenec",
-      "name": "Lučenec",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/lucenec",
-      "source_file": "functions/[lang]/places/slovakia/lucenec.js",
-      "coordinates": {
-        "lat": 48.328889,
-        "lon": 19.665278
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Lučenec",
-        "de": "Lučenec",
-        "en": "Lučenec",
-        "es": "Lučenec",
-        "fr": "Lučenec",
-        "it": "Lučenec",
-        "nl": "Lučenec"
-      },
-      "aliases": [
-        "Lučenec, Slovakia",
-        "Lucenec, Slovakia",
-        "Losonc",
-        "Lučenec, Slovensko"
-      ],
-      "editorial_notes": "Historické centrum Novohradu, poprvé písemně doložené roku 1247. Město vyrostlo na křižovatce obchodních cest; roku 1451 zde vojsko Jana Jiskry porazilo oddíly Jana Hunyadyho. Dominantou je neologická synagoga s kupolí, navržená Lipótem Baumhornem a postavená v letech 1924–1925; po rekonstrukci se znovu otevřela v roce 2016. Historické jádro kolem Kubínyiho náměstí je městskou památkovou zónou. Reprezentativní souřadnice odpovídají centru města, mapový výřez je zaměřen na Kubínyiho náměstí, v pěší vzdálenosti od hlavních památek.",
-      "created_from": "city_landing_page"
-    },
-    {
-      "id": "sk-rimavska-sobota",
-      "name": "Rimavská Sobota",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/rimavska-sobota",
-      "source_file": "functions/[lang]/places/slovakia/rimavska-sobota.js",
-      "coordinates": {
-        "lat": 48.38345,
-        "lon": 20.01775
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rimavská Sobota",
-        "de": "Rimavská Sobota",
-        "en": "Rimavská Sobota",
-        "es": "Rimavská Sobota",
-        "fr": "Rimavská Sobota",
-        "it": "Rimavská Sobota",
-        "nl": "Rimavská Sobota"
-      },
-      "aliases": [
-        "Rimavská Sobota, Slovakia",
-        "Rimavska Sobota, Slovakia",
-        "Rimaszombat",
-        "Rimavská Sobota, Slovensko"
-      ],
-      "editorial_notes": "Historické město na řece Rimavě v oblasti Malohont, součásti širšího Gemeru. Název připomíná středověké sobotní trhy; nejstarší písemná zmínka o Rymoa Zumbota pochází z roku 1270 a městské právo podle vzoru Budína získalo roku 1335. V 16. a 17. století oblast ovládali Osmané a pevnost Sobôtka sloužila jako správní centrum. Historické jádro tvoří Hlavné námestie s měšťanskými domy, radnicí a kostely sv. Jana Křtitele, reformované a evangelické církve. Bývalý župní dům připomíná správní význam města; regionální dějiny uchovává Gemersko-malohontské muzeum. Reprezentativní bod je na Hlavném námestí.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-velky-krtis",
-      "name": "Veľký Krtíš",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/velky-krtis",
-      "source_file": "functions/[lang]/places/slovakia/velky-krtis.js",
-      "coordinates": {
-        "lat": 48.209083,
-        "lon": 19.348999
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Veľký Krtíš",
-        "de": "Veľký Krtíš",
-        "en": "Veľký Krtíš",
-        "es": "Veľký Krtíš",
-        "fr": "Veľký Krtíš",
-        "it": "Veľký Krtíš",
-        "nl": "Veľký Krtíš"
-      },
-      "aliases": [
-        "Veľký Krtíš, Slovakia",
-        "Velky Krtis, Slovakia",
-        "Nagykürtös",
-        "Veľký Krtíš, Slovensko"
-      ],
-      "editorial_notes": "Historické město v Novohradu, poprvé písemně doložené roku 1245. Leželo na středověké obchodní cestě; v letech 1554–1593 odvádělo poplatky Osmanům a v polovině 17. století bylo zpustošeno a opuštěno. V 19. století se v okolí rozvíjelo hnědouhelné hornictví; po roce 1945 byla těžba obnovena a od roku 1950 vznikalo hornické sídliště. Roku 1968 se stalo okresním městem. Významnou památkou je evangelický kostel, rokokově-klasicistní stavba z 18. století s věží z roku 1841 a oltářem z roku 1773. Reprezentativní souřadnice odpovídají poloze městského úřadu; mapový výřez je zaměřen na evangelický kostel a faru.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-zvolen",
-      "name": "Zvolen",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/zvolen",
-      "source_file": "functions/[lang]/places/slovakia/zvolen.js",
-      "coordinates": {
-        "lat": 48.575833,
-        "lon": 19.125556
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Zvolen",
-        "de": "Altsohl",
-        "en": "Zvolen",
-        "es": "Zvolen",
-        "fr": "Zvolen",
-        "it": "Zvolen",
-        "nl": "Zvolen"
-      },
-      "aliases": [
-        "Zvolen, Slovakia",
-        "Zvolen, Slovensko",
-        "Altsohl",
-        "Zólyom"
-      ],
-      "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
       "id": "sk-zarnovica",
       "name": "Žarnovica",
       "country_code": "SK",
@@ -18632,307 +19183,51 @@
       "discovery_scope": "global"
     },
     {
-      "id": "sk-kremnica",
-      "name": "Kremnica",
+      "id": "sk-zilina",
+      "name": "Žilina",
       "country_code": "SK",
       "type": "city",
       "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/kremnica",
-      "source_file": "functions/[lang]/places/slovakia/kremnica.js",
-      "coordinates": {
-        "lat": 48.705468,
-        "lon": 18.91602
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Kremnica",
-        "de": "Kremnitz",
-        "en": "Kremnica",
-        "es": "Kremnica",
-        "fr": "Kremnica",
-        "it": "Kremnica",
-        "nl": "Kremnica"
-      },
-      "aliases": [
-        "Kremnitz",
-        "Körmöcbánya",
-        "Cremychbana",
-        "Kremnica, Slovakia",
-        "Kremnica, Slovensko"
-      ],
-      "editorial_notes": "Historické královské horní město ve středním Slovensku, jehož privilegium vydal Karel Robert z Anjou 17. listopadu 1328. Královská mincovna zahájila ražbu roku 1329 a jako jedna z nejdéle nepřetržitě fungujících mincoven na světě pracuje dodnes. Dominantou Štefánikova náměstí je městský hrad s gotickým kostelem sv. Kateřiny, dvojitým opevněním a kostnicí sv. Ondřeje; náměstí doplňuje morový sloup a historická budova mincovny. Reprezentativní bod míří na Štefánikovo náměstí.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-nova-bana",
-      "name": "Nová Baňa",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/nova-bana",
-      "source_file": "functions/[lang]/places/slovakia/nova-bana.js",
-      "coordinates": {
-        "lat": 48.423859,
-        "lon": 18.639987
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Nová Baňa",
-        "de": "Königsberg (Nová Baňa)",
-        "en": "Nová Baňa",
-        "es": "Nová Baňa",
-        "fr": "Nová Baňa",
-        "it": "Nová Baňa",
-        "nl": "Nová Baňa"
-      },
-      "aliases": [
-        "Nova Bana",
-        "Nová Baňa, Slovakia",
-        "Nova Bana, Slovakia",
-        "Nová Baňa, Slovensko",
-        "Újbánya",
-        "Königsberg"
-      ],
-      "created_from": "city_landing_page",
-      "discovery_scope": "global",
-      "editorial_notes": "Historické svobodné královské horní město v údolí Hronu. Osada Seunich je písemně doložena roku 1337; roku 1345 získala městská a horní privilegia. Vedle těžby zlata a stříbra proslula výrobou a vývozem mlýnských kamenů. Roku 1722 zde Isaac Potter postavil atmosférický ohňový stroj k čerpání důlní vody, průkopnické využití parní síly na evropském kontinentu. Historické jádro připomíná gotická radnice z poloviny 14. století, dnes Pohronské muzeum, a kostely sv. Alžběty a Narození Panny Marie. Město leží mezi Pohronským Inovcem a Štiavnickými vrchy. Reprezentativní mapový bod a výřez jsou zaměřeny na historickou radnici v centru města."
-    },
-    {
-      "id": "sk-hrinova",
-      "name": "Hriňová",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/hrinova",
-      "source_file": "functions/[lang]/places/slovakia/hrinova.js",
-      "coordinates": {
-        "lat": 48.573333,
-        "lon": 19.522778
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hriňová",
-        "de": "Hriňová",
-        "en": "Hriňová",
-        "es": "Hriňová",
-        "fr": "Hriňová",
-        "it": "Hriňová",
-        "nl": "Hriňová"
-      },
-      "aliases": [
-        "Hrinova",
-        "Hriňová, Slovakia",
-        "Hrinova, Slovakia",
-        "Hriňová, Slovensko",
-        "Herencsvölgy"
-      ],
-      "created_from": "city_landing_page",
-      "discovery_scope": "global",
-      "editorial_notes": "Město v regionu Podpoľanie na svazích Poľany, charakteristické rozptýleným horským osídlením zvaným lazy, tradičními usedlostmi a terasovitými políčky. Hriňová se administrativně oddělila od Detvy roku 1891 a městem se stala roku 1989. V osadách Biele Vody a Vrch Slatina se dochovala lidová architektura; nad městem leží masiv Poľany, součást biosférické rezervace UNESCO. Významnou přírodní zajímavostí v katastru je dvacetimetrový Vodopád Bystrô. Reprezentativní mapový bod je vázán na polohu města; mapový výřez míří na historické centrum u kostela sv. Petra a Pavla."
-    },
-    {
-      "id": "sk-spania-dolina",
-      "name": "Špania Dolina",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/spania-dolina",
-      "source_file": "functions/[lang]/places/slovakia/spania-dolina.js",
-      "coordinates": {
-        "lat": 48.8075,
-        "lon": 19.133889
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Špania Dolina",
-        "de": "Špania Dolina",
-        "en": "Špania Dolina",
-        "es": "Špania Dolina",
-        "fr": "Špania Dolina",
-        "it": "Špania Dolina",
-        "nl": "Špania Dolina"
-      },
-      "aliases": [
-        "Spania Dolina",
-        "Špania Dolina, Slovakia",
-        "Spania Dolina, Slovakia",
-        "Herrengrund",
-        "Úrvölgy",
-        "Montania",
-        "Grueb",
-        "Španá Dolina"
-      ],
-      "created_from": "city_landing_page",
-      "discovery_scope": "global",
-      "editorial_notes": "Historická hornická obec v Banskobystrickém kraji na rozhraní Nízkých Tater a Velké Fatry. Archeologické nálezy dokládají těžbu měděné rudy už v eneolitu; v 15.–16. století se proslavila díky podniku Thurzů a Fuggerů. Dochovala se renesanční klopačka, opevněný kostel Proměnění Páně s krytým schodištěm, hornické domy v památkové rezervaci lidové architektury a stopy důlní infrastruktury. Po uzavření dolů roku 1888 se rozvíjela paličkovaná krajka."
-    },
-    {
-      "id": "sk-hronsek",
-      "name": "Dřevěný artikulární kostel v Hronseku",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/hronsek",
-      "source_file": "functions/[lang]/places/slovakia/hronsek.js",
-      "coordinates": {
-        "lat": 48.64897,
-        "lon": 19.15491
-      },
-      "parent_id": "sk-banska-bystrica",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dřevěný artikulární kostel v Hronseku",
-        "de": "Evangelische Artikularkirche von Hronsek",
-        "en": "Hronsek Wooden Articular Church",
-        "es": "Iglesia articulada de madera de Hronsek",
-        "fr": "Église articulée en bois de Hronsek",
-        "it": "Chiesa articolare in legno di Hronsek",
-        "nl": "Houten articuluskerk van Hronsek"
-      },
-      "aliases": [
-        "Drevený artikulárny kostol Hronsek",
-        "Drevený artikulárny evanjelický kostol",
-        "Hronsek Articular Church",
-        "Hronsek Wooden Church",
-        "Artikularkirche Hronsek",
-        "Hronsek Evangelical Wooden Church",
-        "Hronsecký artikulárny kostol"
-      ],
-      "editorial_notes": "Dřevěný evangelický artikulární kostel dokončený roku 1726 podle omezení článku 25 Šopronského sněmu z roku 1681. Hrázděná konstrukce ve tvaru kříže, bez kovových prvků a věže, samostatná dřevěná zvonice, 1 100 míst, třicet oken, varhany Martina Podkonického z roku 1764 a šest oltářních obrazů Samuela Mialoviče z roku 1771. Dne 7. července 2008 zapsán jako součást souboru dřevěných kostelů slovenské části Karpat na seznam UNESCO. Mateřské město: Banská Bystrica. Souřadnice převzaty z geotagu ověřené fotografie Ladislava Luppy. Ověřené zdroje: https://www.hronsek.sk/dreveny-artikularny-kostol-unesco.html ; https://slovakia.travel/en/hronsek-articled-church ; fotografie: https://commons.wikimedia.org/wiki/File:Hronsek_-_Dreven%C3%BD_artikul%C3%A1rny_kostol.jpg (Ladislav Luppa, CC BY-SA 4.0).",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "sk-lupciansky-hrad",
-      "name": "Ľupčiansky hrad",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/lupciansky-hrad",
-      "source_file": "functions/[lang]/places/slovakia/lupciansky-hrad.js",
-      "coordinates": {
-        "lat": 48.772737,
-        "lon": 19.280992
-      },
-      "parent_id": "sk-banska-bystrica",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Ľupčiansky hrad",
-        "de": "Burg Ľupča",
-        "en": "Ľupča Castle",
-        "es": "Castillo de Ľupča",
-        "fr": "Château de Ľupča",
-        "it": "Castello di Ľupča",
-        "nl": "Kasteel Ľupča"
-      },
-      "aliases": [
-        "Hrad Ľupča",
-        "Ľupčiansky zámok",
-        "Castle of Slovenská Ľupča",
-        "Slovenská Ľupča Castle",
-        "Burg Liptsch",
-        "Château de Ľupča"
-      ],
-      "editorial_notes": "Středověký královský hrad nad obcí Slovenská Ľupča, s počátky ve 13. století a listinnými doklady přítomnosti Bély IV. v Ľupči od roku 1258. Strážil významnou cestu údolím Hronu a sloužil jako lovecké sídlo uherských panovníků. Roku 1424 připadl Barboře Celjské; později prošel gotickými, renesančními, barokními a klasicistními přestavbami. Rubigallovský portál v horním nádvoří je datován rokem 1573. Od roku 1873 zde fungoval sirotčinec, později charitní domov; během SNP hrad sloužil jako vězení. Od roku 2002 probíhá systematická obnova. Umístění: Slovenská Ľupča, přibližně 14 km východně od Banské Bystrice. Zdroje: hradlupca.sk, slovakia.travel, commons.wikimedia.org.",
-      "created_from": "landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
-    },
-    {
-      "id": "sk-viglassky-zamok",
-      "name": "Vígľašský zámek",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_3",
       "record_status": "active",
       "publication_status": "source_implemented",
       "deployment_verified": false,
       "indexing_status": "unknown",
-      "route": "/places/slovakia/viglassky-zamok",
-      "source_file": "functions/[lang]/places/slovakia/viglassky-zamok.js",
+      "route": "/places/slovakia/zilina",
+      "source_file": "functions/[lang]/places/slovakia/zilina.js",
       "coordinates": {
-        "lat": 48.555278,
-        "lon": 19.299444
+        "lat": 49.2231,
+        "lon": 18.7394
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {},
+      "aliases": [],
+      "editorial_notes": "",
+      "created_from": "existing_page_inventory"
+    },
+    {
+      "id": "sk-zlate-moravce",
+      "name": "Zlaté Moravce",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/zlate-moravce",
+      "source_file": "functions/[lang]/places/slovakia/zlate-moravce.js",
+      "coordinates": {
+        "lat": 48.38261,
+        "lon": 18.39674
       },
       "parent_id": null,
       "supported_languages": [
@@ -18945,41 +19240,39 @@
         "nl"
       ],
       "localized_names": {
-        "cs": "Vígľašský zámek",
-        "de": "Schloss Vígľaš",
-        "en": "Vígľaš Castle",
-        "es": "Castillo de Vígľaš",
-        "fr": "Château de Vígľaš",
-        "it": "Castello di Vígľaš",
-        "nl": "Kasteel Vígľaš"
+        "cs": "Zlaté Moravce",
+        "de": "Zlaté Moravce",
+        "en": "Zlaté Moravce",
+        "es": "Zlaté Moravce",
+        "fr": "Zlaté Moravce",
+        "it": "Zlaté Moravce",
+        "nl": "Zlaté Moravce"
       },
       "aliases": [
-        "Zámok Vígľaš",
-        "Vígľaš Castle",
-        "Castle Viglas",
-        "Schloss Viglas",
-        "Végles",
-        "Víglašský zámek"
+        "Aranyosmarót",
+        "Morowa",
+        "Aranyosmarot",
+        "Zlate Moravce"
       ],
-      "editorial_notes": "Samostatná památková destinace nad obcí Vígľaš v okrese Detva. Středověké královské sídlo, později lovecký zámek spojovaný se Zikmundem Lucemburským a Dračí řád založený roku 1408. Poškozen ve druhé světové válce; rekonstrukce dokončena 2013, znovu otevřen 2014. Souřadnice podle Slovakia.travel: 48°33'19'' N, 19°17'58'' E. Zdroje: https://slovakia.travel/zamok-viglas ; https://www.grandviglas.com/zamok-viglas/historia/ ; fotografie Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Z%C3%A1mok_V%C3%ADg%C4%BEa%C5%A1.jpg (Zamok Viglas, CC BY-SA 4.0). Editorial classification: tier_3, a significant independent landmark; significance tiers do not affect nearest-eight ranking.",
+      "editorial_notes": "Město v údolí Žitavy na rozhraní Podunajské nížiny, Tribeče a Pohronského Inovce; první písemná zmínka jako Morowa v roce 1113. Od roku 1735 sídlo Tekovské stolice. Hlavní historickou dominantou je Migazziovský kaštieľ, barokně-klasicistní sídlo přestavěné roku 1789 kardinálem Kryštofem Antonínem Migazzim a dnes sídlo městského muzea; poblíž stojí kostel sv. Michala archanděla (konsekrace 1785) a mauzoleum rodiny Migazzi (1887). Město je spojeno také s básníkem Jankem Kráľem.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
     },
     {
-      "id": "sk-hrad-filakovo",
-      "name": "Hrad Fiľakovo",
+      "id": "sk-zvolen",
+      "name": "Zvolen",
       "country_code": "SK",
-      "type": "landmark",
+      "type": "city",
       "significance_tier": "tier_2",
       "record_status": "active",
       "publication_status": "source_implemented",
       "deployment_verified": false,
       "indexing_status": "unknown",
-      "route": "/places/slovakia/hrad-filakovo",
-      "source_file": "functions/[lang]/places/slovakia/hrad-filakovo.js",
+      "route": "/places/slovakia/zvolen",
+      "source_file": "functions/[lang]/places/slovakia/zvolen.js",
       "coordinates": {
-        "lat": 48.271614,
-        "lon": 19.825347
+        "lat": 48.575833,
+        "lon": 19.125556
       },
       "parent_id": null,
       "supported_languages": [
@@ -18992,265 +19285,23 @@
         "nl"
       ],
       "localized_names": {
-        "cs": "Hrad Fiľakovo",
-        "de": "Burg Fülek",
-        "en": "Fiľakovo Castle",
-        "es": "Castillo de Fiľakovo",
-        "fr": "Château de Fiľakovo",
-        "it": "Castello di Fiľakovo",
-        "nl": "Kasteel Fiľakovo"
+        "cs": "Zvolen",
+        "de": "Altsohl",
+        "en": "Zvolen",
+        "es": "Zvolen",
+        "fr": "Zvolen",
+        "it": "Zvolen",
+        "nl": "Zvolen"
       },
       "aliases": [
-        "Fiľakovský hrad",
-        "Fiľakovo Castle",
-        "Filakovo Castle",
-        "Füleki vár",
-        "Burg Fülek",
-        "Castillo de Fiľakovo",
-        "Château de Fiľakovo"
+        "Zvolen, Slovakia",
+        "Zvolen, Slovensko",
+        "Altsohl",
+        "Zólyom"
       ],
-      "editorial_notes": "Výrazná samostatná památka nad městem Fiľakovo v okrese Lučenec, Banskobystrický kraj. Hrad stojí na sopečném tufovém bradle, pozůstatku vulkanického kráteru. První písemná zmínka 1242; roku 1554 jej dobyli Osmané a stal se centrem fiľakovského sandžaku, zpět do uherských rukou se dostal 1593. Roku 1682 vyhořel při obléhání vojsky Imricha Thökölyho. V srpnu 2008 byla v zastřešené Bebekově baště otevřena stálá expozice Hradního muzea. Souřadnice: geotag fotografie Ladislava Luppy na Wikimedia Commons, 48.271614, 19.825347. Ověřené zdroje: https://slovakia.travel/en/the-castle-of-filakovo ; https://www.hradfilakovo.sk/historia.html ; https://www.filakovo.sk/narodne-kulturne-pamiatky.html. Fotografie: https://commons.wikimedia.org/wiki/File:Fiľakovo_-_hrad.jpg (Ladislav Luppa, CC BY-SA 3.0). Samostatná globální destinace, protože v registru není samostatná městská landing page Fiľakova; nepřiřazovat k Lučenci jako falešnému parent hubu.",
-      "created_from": "seo_sequence",
+      "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
+      "created_from": "city_landing_page",
       "discovery_scope": "global"
-    },
-    {
-      "id": "sk-hrad-modry-kamen",
-      "name": "Hrad Modrý Kameň",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/hrad-modry-kamen",
-      "source_file": "functions/[lang]/places/slovakia/hrad-modry-kamen.js",
-      "coordinates": {
-        "lat": 48.24369,
-        "lon": 19.33328
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Hrad Modrý Kameň",
-        "de": "Burg Modrý Kameň",
-        "en": "Modrý Kameň Castle",
-        "es": "Castillo de Modrý Kameň",
-        "fr": "Château de Modrý Kameň",
-        "it": "Castello di Modrý Kameň",
-        "nl": "Kasteel Modrý Kameň"
-      },
-      "aliases": [
-        "Modrý Kameň Castle",
-        "Modry Kamen Castle",
-        "Burg Blauenstein",
-        "Blauenstein",
-        "Castello di Modrý Kameň",
-        "Château de Modrý Kameň"
-      ],
-      "editorial_notes": "Samostatná významná památka v městečku Modrý Kameň, okres Veľký Krtíš, Banskobystrický kraj. Hrad stojí na skalním bradle na úpatí Kalvárskeho vrchu, přibližně 350 m n. m. První písemná zmínka je podle oficiální historie hradu z roku 1285; s hradem je téměř šest století spojován rod Balašovců. Osmané hrad dobyli 15. 7. 1575 po třídenním obléhání; císařská vojska jej znovu obsadila 15. 12. 1593 a ustupující Turci jej poškodili. Po dalším období válek a požáru v roce 1711 zůstala horní gotická část ruinou. V předhradí vznikl barokní kaštieľ, jehož hlavní stavbu dal v roce 1730 postavit Pavol II. Balaša s matkou Máriou Perényi; v roce 1759 přibyla kaple sv. Anny. Od roku 2002 je zde specializované muzeum SNM – Múzeum bábkarských kultúr a hračiek, jediné svého druhu na Slovensku. Souřadnice přesné polohy hradu: 48.243690, 19.333280 (geotag snímku Ladislava Luppy na Wikimedia Commons; Slovakia.travel uvádí zaokrouhlené GPS 48°14'40\"N 19°19'59\"E). Zdroje: https://hradmodrykamen.sk/historia-muzea-a-hradu-modry-kamen/ ; https://slovakia.travel/en/the-modry-kamen-castle ; https://www.snm.sk/muzea-snm/muzeum-babkarskych-kultur-a-hraciek/muzeum-babkarskych-kultur-a-hraciek/o-muzeu. Fotografie: https://commons.wikimedia.org/wiki/File:Modr%C3%BD_Kame%C5%88_-_hrad.jpg (Ladislav Luppa, CC BY-SA 4.0). Samostatná globální destinace, protože v registru není samostatná městská landing page Modrého Kameňa; parent_id null, nevytvářet falešný parent.",
-      "created_from": "seo_sequence",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-klastor-bzovik",
-      "name": "Klášter Bzovík",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/klastor-bzovik",
-      "source_file": "functions/[lang]/places/slovakia/klastor-bzovik.js",
-      "coordinates": {
-        "lat": 48.315278,
-        "lon": 19.089722
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Klášter Bzovík",
-        "de": "Kloster Bzovík",
-        "en": "Bzovík Monastery",
-        "es": "Monasterio de Bzovík",
-        "fr": "Monastère de Bzovík",
-        "it": "Monastero di Bzovík",
-        "nl": "Klooster van Bzovík"
-      },
-      "aliases": [
-        "Bzovícky kláštor",
-        "Bzovík Fortress",
-        "Bzovík Castle",
-        "Bzovícka pevnosť",
-        "Bzovícke opátstvo"
-      ],
-      "editorial_notes": "Samostatná landmark destinace bez mateřské stránky; výslovná uživatelská výjimka z lokálního clusteru.",
-      "created_from": "User-approved standalone landmark destination; verified official municipal history, Slovakia.travel, Via Benedictina and Wikimedia Commons.",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-muranska-planina",
-      "name": "Muránska planina",
-      "country_code": "SK",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/muranska-planina",
-      "source_file": "functions/[lang]/places/slovakia/muranska-planina.js",
-      "coordinates": {
-        "lat": 48.7722222,
-        "lon": 20.0213889
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Muránská planina",
-        "de": "Nationalpark Muránska planina",
-        "en": "Muránska Planina National Park",
-        "es": "Parque nacional Muránska planina",
-        "fr": "Parc national de Muránska planina",
-        "it": "Parco nazionale di Muránska planina",
-        "nl": "Nationaal park Muránska planina"
-      },
-      "aliases": [
-        "Národný park Muránska planina",
-        "Muránska Planina National Park",
-        "National Park of Muránska planina",
-        "Muránska planina",
-        "Muránske planiny",
-        "Muránska planina National Park, Slovakia"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace národního parku, nikoli stránka obce Muráň; parent_id null a discovery_scope global. Oficiální Správa NP uvádí rozlohu 18 516 ha, ochranné pásmo 13 003 ha, nadmořskou výšku 400–1439 m, přibližně 93% lesnatost, téměř 500 jeskyní a propastí a přibližně 1480 druhů vyšších rostlin. Park byl vyhlášen 23. 9. 1997; hranice a zóny upraveny od 1. 10. 2022 nařízením vlády 278/2022 Z. z. Krasová plošina z vápenců a dolomitů; systém Bobačka přes 5 km. Významná místa: hrad Muráň na skalním bradle, Veľká lúka s volně pasenými koňmi, krasové útvary a vyhlídky. Reprezentativní mapové souřadnice převzaty z oficiálního Slovakia.travel: 48.7722222, 20.0213889; mapový výřez zoom 11. Hero fotografie: Muránska planina, Muránsky hrad, pohled V 01.jpg, Daniel Baránek, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.npmuranskaplanina.sk/ ; https://www.npmuranskaplanina.sk/priroda/geologia/ ; https://www.npmuranskaplanina.sk/navstevnici/tipy-na-vylety/naucny-chodnik-muransky-hrad/ ; https://slovakia.travel/narodny-park-muranska-planina ; https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2022/278/ ; https://commons.wikimedia.org/wiki/File:Muránska_planina,_Muránsky_hrad,_pohled_V_01.jpg Geografický relation shard a centrální fotografický index se generují schváleným CI workflow z tohoto registru; ruční zásah do generovaných souborů není součástí produkčního postupu.",
-      "created_from": "new_natural_destination_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-polana",
-      "name": "Poľana",
-      "country_code": "SK",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/polana",
-      "source_file": "functions/[lang]/places/slovakia/polana.js",
-      "coordinates": {
-        "lat": 48.64,
-        "lon": 19.49
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Poľana",
-        "de": "Landschaftsschutzgebiet Poľana",
-        "en": "Poľana Protected Landscape Area",
-        "es": "Área paisajística protegida de Poľana",
-        "fr": "Espace paysager protégé de Poľana",
-        "it": "Area paesaggistica protetta di Poľana",
-        "nl": "Beschermd landschapsgebied Poľana"
-      },
-      "aliases": [
-        "Chránená krajinná oblasť Poľana",
-        "Poľana Biosphere Reserve",
-        "Polana Biosphere Reserve",
-        "Poľana Protected Landscape Area",
-        "Poľana Mountains",
-        "Poľana mountain range",
-        "Poľana volcanic massif"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace chráněné krajinné oblasti a biosférické rezervace UNESCO; nejde o obec ani městskou stránku.",
-      "created_from": "Official CHKO Poľana administration, UNESCO MAB and Slovakia.travel; Wikimedia Commons image licence independently checked.",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-harmanecka-jaskyna",
-      "name": "Harmanecká jeskyně",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/harmanecka-jaskyna",
-      "source_file": "functions/[lang]/places/slovakia/harmanecka-jaskyna.js",
-      "coordinates": {
-        "lat": 48.8139,
-        "lon": 19.0401001
-      },
-      "parent_id": "sk-banska-bystrica",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Harmanecká jeskyně",
-        "de": "Harmanecká-Höhle",
-        "en": "Harmanecká Cave",
-        "es": "Cueva de Harmanecká",
-        "fr": "Grotte de Harmanecká",
-        "it": "Grotta di Harmanecká",
-        "nl": "Harmanecká-grot"
-      },
-      "aliases": [
-        "Harmanecká jaskyňa",
-        "Harmanecká Cave",
-        "Harmanecka Cave",
-        "Biela jaskyňa",
-        "Biela jaskyna",
-        "White Cave",
-        "Harmanecká-Höhle",
-        "Harmanecká-grot"
-      ],
-      "editorial_notes": "Samostatná přírodní památka a zpřístupněná krasová jeskyně v katastru Dolného Harmance, na severním svahu Kotolnice v jižní části Velké Fatry. Vstup Izbica známý odedávna; pokračování objevil Michal Bacúrik 22. 6. 1932; veřejnosti zpřístupněna 1950. Střednětriasové vápence, bílý měkký sintr, pagodovité stalagmity, sintrové vodopády a jezírka; zimoviště netopýrů. SSJ uvádí 3 123 m celkové délky, veřejnou trasu 1 020 m, dobu asi 60 min, teplotu 5,8–6,4 °C, vstup v 821 m n. m., přístupový chodník 1 420 m a převýšení 260 m. Souřadnice vchodu 48.8139000, 19.0401001. Oficiální zdroje: ssj.sk/sk/jaskyna/10-harmanecka-jaskyna; slovakia.travel/harmanecka-jaskyna. Hlavní foto: Juloml, Wikimedia Commons, CC BY-SA 3.0.",
-      "created_from": "user_requested_landmark_landing_page",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "landmarks"
     }
   ],
   "version": 545

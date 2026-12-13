@@ -40,6 +40,7 @@ const LANDMARK_PHOTOS={
 "sk-hrad-reviste":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Revi%C5%A1te.jpg/1280px-Revi%C5%A1te.jpg",alt:"Revište Castle ruins above the Hron River"},
 "sk-hronsek":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Hronsek_-_Dreven%C3%BD_artikul%C3%A1rny_kostol.jpg/1280px-Hronsek_-_Dreven%C3%BD_artikul%C3%A1rny_kostol.jpg",alt:"Wooden articular church in Hronsek"},
 "sk-harmanecka-jaskyna":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Harmanecka_cave_2.jpg/960px-Harmanecka_cave_2.jpg",alt:"White flowstone formations inside Harmanecká Cave"},
+"sk-bystrianska-jaskyna":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Bystra_Cave_5.jpg/960px-Bystra_Cave_5.jpg",alt:"Flowstone draperies in Bystrianska Cave"},
 "sk-lupciansky-hrad":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Hrad_%C4%BDup%C4%8Da_-_centr%C3%A1lna_%C4%8Das%C5%A5_hradn%C3%A9ho_are%C3%A1lu_-_2021.jpg/1280px-Hrad_%C4%BDup%C4%8Da_-_centr%C3%A1lna_%C4%8Das%C5%A5_hradn%C3%A9ho_are%C3%A1lu_-_2021.jpg",alt:"Ľupča Castle, central part of the castle complex"},
 "sk-vlkolinec":{src:"https://upload.wikimedia.org/wikipedia/commons/9/98/Vlkol%C3%ADnec_2020_2.jpg",alt:"Traditional timber houses in Vlkolínec"},
 "cz-zeliv-klaster":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Kl%C3%A1%C5%A1ter_%C5%BDeliv_%281%29.jpg?width=1280",alt:"Premonstratensian monastery of Želiv seen from the Abbot’s Garden"},
