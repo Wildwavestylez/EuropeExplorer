@@ -1,5 +1,5 @@
 {
-  "registry_version": 521,
+  "registry_version": 522,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -18675,6 +18675,55 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Město v regionu Podpoľanie na svazích Poľany, charakteristické rozptýleným horským osídlením zvaným lazy, tradičními usedlostmi a terasovitými políčky. Hriňová se administrativně oddělila od Detvy roku 1891 a městem se stala roku 1989. V osadách Biele Vody a Vrch Slatina se dochovala lidová architektura; nad městem leží masiv Poľany, součást biosférické rezervace UNESCO. Významnou přírodní zajímavostí v katastru je dvacetimetrový Vodopád Bystrô. Reprezentativní mapový bod je vázán na polohu města; mapový výřez míří na historické centrum u kostela sv. Petra a Pavla."
+    },
+    {
+      "id": "sk-spania-dolina",
+      "name": "Špania Dolina",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/spania-dolina",
+      "source_file": "functions/[lang]/places/slovakia/spania-dolina.js",
+      "coordinates": {
+        "lat": 48.8075,
+        "lon": 19.133889
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Špania Dolina",
+        "de": "Špania Dolina",
+        "en": "Špania Dolina",
+        "es": "Špania Dolina",
+        "fr": "Špania Dolina",
+        "it": "Špania Dolina",
+        "nl": "Špania Dolina"
+      },
+      "aliases": [
+        "Spania Dolina",
+        "Špania Dolina, Slovakia",
+        "Spania Dolina, Slovakia",
+        "Herrengrund",
+        "Úrvölgy",
+        "Montania",
+        "Grueb",
+        "Španá Dolina"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Historická hornická obec v Banskobystrickém kraji na rozhraní Nízkých Tater a Velké Fatry. Archeologické nálezy dokládají těžbu měděné rudy už v eneolitu; v 15.–16. století se proslavila díky podniku Thurzů a Fuggerů. Dochovala se renesanční klopačka, opevněný kostel Proměnění Páně s krytým schodištěm, hornické domy v památkové rezervaci lidové architektury a stopy důlní infrastruktury. Po uzavření dolů roku 1888 se rozvíjela paličkovaná krajka."
     }
   ],
   "version": 404
