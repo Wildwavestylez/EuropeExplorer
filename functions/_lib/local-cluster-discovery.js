@@ -37,6 +37,7 @@ export function localClusterDiscoveryHtml(lang,id){
 }
 
 const LANDMARK_PHOTOS={
+"sk-vlkolinec":{src:"https://upload.wikimedia.org/wikipedia/commons/9/98/Vlkol%C3%ADnec_2020_2.jpg",alt:"Traditional timber houses in Vlkolínec"},
 "cz-zeliv-klaster":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Kl%C3%A1%C5%A1ter_%C5%BDeliv_%281%29.jpg?width=1280",alt:"Premonstratensian monastery of Želiv seen from the Abbot’s Garden"},
 "cz-zeliv":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Kl%C3%A1%C5%A1ter_%C5%BDeliv_%281%29.jpg?width=1280",alt:"Premonstratensian monastery of Želiv, the defining landmark of the village"},
 "cz-jaromerice-nad-rokytnou":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Z%C3%A1mek_Jarom%C4%9B%C5%99ice_nad_Rokytnou.jpg?width=1280",alt:"Baroque château and gardens in Jaroměřice nad Rokytnou"},
