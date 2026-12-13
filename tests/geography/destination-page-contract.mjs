@@ -357,7 +357,8 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   const requireMatch = (pattern, label) => {
     if (!pattern.test(html)) failures.push(label)
   }
-  const count = (pattern) => (html.match(pattern) || []).length
+  const count = (pattern) => (html.match(pattern) || [  { file: "slovakia/levoca.js", slug: "/places/slovakia/levoca", name: "Levoča", lat: "49.0260", lon: "20.5888", mapLat: "49.0260", mapLon: "20.5888", entityType: "City" },
+]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
   requireMatch(/<title>[^<]+<\/title>/, 'non-empty SEO title')

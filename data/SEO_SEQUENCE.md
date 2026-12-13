@@ -193,7 +193,7 @@ První společně potvrzené destinace v pořadí výroby:
 176. Bardejov — HOTOVO
 177. Humenné — HOTOVO
 178. Kežmarok — HOTOVO
-179. Levoča
+179. Levoča — HOTOVO
 180. Medzilaborce
 181. Poprad
 182. Prešov
