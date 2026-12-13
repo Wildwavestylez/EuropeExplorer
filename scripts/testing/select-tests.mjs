@@ -51,6 +51,31 @@ function regionTests() {
     .sort()
 }
 
+function addDestinationChecksForRelationShard(file, add, contractSlugs) {
+  const destinationId = path.basename(file, '.json')
+  const registry = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/geography/registry.json'), 'utf8'))
+  const destination = registry.destinations.find(item => item.id === destinationId)
+  if (!destination?.route) return
+
+  const route = destination.route.match(/^\/places\/([^/]+)\/(.+)$/)
+  if (!route) return
+  const [, country, routeSlug] = route
+  const candidates = [
+    routeSlug.replaceAll('/', '-') + '.test.mjs',
+    routeSlug.split('/').at(-1) + '.test.mjs',
+    routeSlug.replaceAll('/', '-') + '-page.test.mjs',
+    routeSlug.replaceAll('/', '-') + '-release-contract.test.mjs',
+  ]
+  candidates.forEach(add)
+
+  const hasSharedContract = CONTRACT_PAGE_FILES.has(country + '/' + routeSlug + '.js')
+    || CONTRACT_PAGE_FILES.has(routeSlug + '.js')
+  if (hasSharedContract) {
+    contractSlugs.add(destination.route)
+    add('destination-page-contract.test.mjs')
+  }
+}
+
 export function selectTestPlan(changedFiles, { globalRegistryChanged = true, localRegistryChanged = true } = {}) {
   const tests = new Set()
   const contractSlugs = new Set()
@@ -118,15 +143,22 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       continue
     }
 
-    if (file === 'scripts/geography/generate-local-relations.mjs' || file === 'scripts/geography/validate-registry.mjs' || file.startsWith('data/geography/local-relations/')) {
-      if (file === 'data/geography/local-relations/it-roman-forum.json') add('roman-forum.test.mjs')
+    if (file.startsWith('data/geography/local-relations/')) {
+      addDestinationChecksForRelationShard(file, add, contractSlugs)
+      runBuild = true
+      hasApplicationChange = true
+      reasons.push('only the destination pages whose local relation shards changed are re-tested')
+      continue
+    }
+
+    if (file === 'scripts/geography/generate-local-relations.mjs' || file === 'scripts/geography/validate-registry.mjs') {
       add('local-landmark-discovery.test.mjs')
       add('generator.test.mjs')
       add('pages-functions-relations.test.mjs')
       runLocal = true
       runBuild = true
       hasApplicationChange = true
-      reasons.push('local landmark relation generation, registry validation, or generated artifacts changed')
+      reasons.push('shared local landmark relation generation or registry validation changed')
       continue
     }
 
@@ -178,17 +210,17 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
     }
 
     if (file === 'data/geography/destination-photos.json') {
-      add('pages-functions-relations.test.mjs')
       runBuild = true
       hasApplicationChange = true
-      reasons.push('generated destination photo metadata changed')
+      reasons.push('generated photo index changed; validate generated metadata and production build')
       continue
     }
 
     if (file.startsWith('data/geography/relations/')) {
-      add('pages-functions-relations.test.mjs')
+      addDestinationChecksForRelationShard(file, add, contractSlugs)
       runBuild = true
       hasApplicationChange = true
+      reasons.push('only destinations with changed nearest-eight relation shards are re-tested')
       continue
     }
 
