@@ -9,7 +9,7 @@ import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestin
 
 const id='sk-poloniny-karpatske-bukove-pralesy', slug='/places/slovakia/poloniny-karpatske-bukove-pralesy', lat='49.084488', lon='22.557012'
 const page=CURRENT_DESTINATION_PAGES.find(item=>item.slug===slug)
-const photoSrc='https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Poloniny_-_Beech_forest_virgin_area_01.JPG/1280px-Poloniny_-_Beech_forest_virgin_area_01.JPG'
+const photoSrc='https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Poloniny_-_Beech_forest_virgin_area_01.JPG/1280px-Poloniny_-_Beech_forest_virgin_area_01.JPG'
 const photoPage='https://commons.wikimedia.org/wiki/File:Poloniny_-_Beech_forest_virgin_area_01.JPG'
 const sitemap=readFileSync(new URL('../../public/sitemap.xml',import.meta.url),'utf8')
 
@@ -30,8 +30,8 @@ test('Poloniny and the Carpathian Beech Forests are one standalone global natura
  assert.deepEqual(d.coordinates,{lat:Number(lat),lon:Number(lon)})
  assert.deepEqual(d.supported_languages,SUPPORTED_DESTINATION_LOCALES)
  assert.ok(d.aliases.includes('Carpathian Beech Forests'))
- assert.ok(d.aliases.includes('Poloniny Mountains and Carpathian Beech Forests'))
- assert.ok(d.aliases.includes('Poloniny–Carpathian Beech Forests'))
+ assert.ok(d.aliases.includes('Národný park Poloniny'))
+ assert.ok(d.aliases.includes('Ancient and Primeval Beech Forests of the Carpathians'))
  const region=regions.regions.find(item=>item.id==='sk-presov-region')
  assert.ok(region&&region.destination_ids.includes(id))
 })
