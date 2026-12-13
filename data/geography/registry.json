@@ -1,5 +1,5 @@
 {
-  "registry_version": 577,
+  "registry_version": 578,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -20231,6 +20231,53 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace historického Spiše na levém břehu Popradu, bez umělé nadřazené stránky. Osídlení je doloženo před 12. stoletím; listina z roku 1235 uvádí zdejší farní kostel. Václav II. udělil městu 6. listopadu 1292 rozsáhlá privilegia podle magdeburského práva včetně práva opevnění a skladu; roku 1412 je Zikmund Lucemburský povýšil mezi svobodná královská města. Historické jádro tvoří Mariánské náměstí, měšťanské domy a zbytky hradeb. Kostel Nanebevzetí Panny Marie pochází z konce 13. století; vedle něj stojí renesanční zvonice z roku 1659 se zvonem z roku 1392. Piaristický klášter a kolej byly založeny roku 1642 a dokončeny v polovině 17. století; vzdělanostní tradice dala městu přezdívku Atény nad Popradem. Reprezentativní mapový bod: 49.2575,20.53417; zoom 16 (Mariánské náměstí). Hero fotografie: Mariánské náměstí s kostelem a zvonicí, Andrej Macko, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.podolinec.eu/historia/ ; https://www.podolinec.eu/vzacne-dokumenty/ ; https://slovakia.travel/en/podolinec ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_8c50f5b8-21db-48c4-8925-0cb6676b44cd ; https://commons.wikimedia.org/wiki/File:Podol%C3%ADnec_0111628.jpg"
+    },
+    {
+      "id": "sk-spisska-stara-ves",
+      "name": "Spišská Stará Ves",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/spisska-stara-ves",
+      "source_file": "functions/[lang]/places/slovakia/spisska-stara-ves.js",
+      "coordinates": {
+        "lat": 49.383344,
+        "lon": 20.358365
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Spišská Stará Ves",
+        "de": "Spišská Stará Ves",
+        "en": "Spišská Stará Ves",
+        "es": "Spišská Stará Ves",
+        "fr": "Spišská Stará Ves",
+        "it": "Spišská Stará Ves",
+        "nl": "Spišská Stará Ves"
+      },
+      "aliases": [
+        "Spišská Stará Ves",
+        "Spisska Stara Ves",
+        "Spišská Stará Ves, Slovakia",
+        "Altendorf",
+        "Szepesófalu",
+        "Antiqua Villa"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace bez mateřské stránky v Zamagurí na severním okraji historického Spiše. Zakládací listina z 24. července 1308 dokládá vznik vsi a právo týdenních trhů; roku 1337 připadla lechnickému klášteru a roku 1399 získala městská privilegia. Hlavní památkou je gotický kostel Nanebevzetí Panny Marie z druhé poloviny 14. století, později barokně upravený. Město je výchozím bodem k Pieninám, Červenému Kláštoru a plavbám na Dunajci; v obci sídlí Muzeum pieninské přírody. Reprezentativní bod: 49.383344,20.358365; mapový výřez kostela: 49.384867,20.360992; zoom 16. Hero fotografie kostela: Ing.Mgr.Jozef Kotulič, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.spisskastaraves.sk/historia/ ; https://www.spisskastaraves.sk/sucasnost/ ; https://www.slovensko.sk/sk/lokality/_540d59f6-e36a-4b6f-a2b7-26e2fd574a29 ; https://visitspis.sk/spoznaj-region/spisska-stara-ves/ ; https://commons.wikimedia.org/wiki/File:Spišská_Stará_Ves_17_Slovakia55.jpg"
     }
   ],
   "version": 550
