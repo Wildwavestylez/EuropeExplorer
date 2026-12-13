@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "sk-brezno",
+      "name": "Brezno",
+      "route": "/places/slovakia/brezno",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.806144,
+        "lon": 19.642717
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Brezno",
+        "de": "Brezno",
+        "en": "Brezno",
+        "es": "Brezno",
+        "fr": "Brezno",
+        "it": "Brezno",
+        "nl": "Brezno"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-chopok",
       "name": "Chopok",
       "route": "/places/slovakia/chopok",

@@ -290,6 +290,7 @@ const loaders = {
   "sk-banska-stiavnica": () => import("../../data/geography/relations/sk-banska-stiavnica.json", { assert: { type: "json" } }),
   "sk-bojnice": () => import("../../data/geography/relations/sk-bojnice.json", { assert: { type: "json" } }),
   "sk-bratislava": () => import("../../data/geography/relations/sk-bratislava.json", { assert: { type: "json" } }),
+  "sk-brezno": () => import("../../data/geography/relations/sk-brezno.json", { assert: { type: "json" } }),
   "sk-budatinsky-hrad": () => import("../../data/geography/relations/sk-budatinsky-hrad.json", { assert: { type: "json" } }),
   "sk-bytca": () => import("../../data/geography/relations/sk-bytca.json", { assert: { type: "json" } }),
   "sk-cadca": () => import("../../data/geography/relations/sk-cadca.json", { assert: { type: "json" } }),
