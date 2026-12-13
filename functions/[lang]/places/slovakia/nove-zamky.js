@@ -42,7 +42,7 @@ const LANGS = {
     "title": "Nové Zámky – die sechseckige Festungsstadt der Südslowakei | Europe Explorer",
     "description": "Entdecken Sie Nové Zámky mit der ehemaligen Renaissancefestung, der Heilig-Kreuz-Kirche und dem historischen Hauptplatz.",
     "kicker": "Eine Stadt, deren Straßen den Grundriss einer Festung bewahren",
-    "lead": "Nové Zámky entwickelte sich rund um eine der modernsten Festungsanlagen ihrer Zeit. Ihre sechseckige Form ist längst ohne Mauern, prägt aber weiterhin das Stadtbild und erinnert an die Konflikte zwischen Osmanischem Reich und Habsburgermonarchie.",
+    "lead": "Nové Zámky entwickelte sich rund um eine der modernsten Festungsanlagen ihrer Zeit. Die Mauern sind längst verschwunden, doch der sechseckige Grundriss prägt weiterhin das Stadtbild und erinnert an die Konflikte zwischen Osmanischem Reich und Habsburgermonarchie.",
     "support": "Kartierte Sehenswürdigkeiten in dieser Gegend bereiten wir derzeit vor.",
     "cta": "Auf der Karte entdecken",
     "storyTitle": "Das Sechseck, das seine Festung überdauerte",
