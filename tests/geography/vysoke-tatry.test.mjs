@@ -27,6 +27,6 @@ test('Vysoké Tatry localized pages, map link, photo attribution and editorial s
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, 'Vysoké Tatry shows eight generated nearest destinations for ' + locale)
     const story = extractStory(html)
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
-    assert.ok(story.includes('1793') && story.includes('1947'), 'settlement and town foundation dates are included for ' + locale)
+    assert.ok(story.includes('1793') && story.includes('1947') && story.includes('1908'), 'settlement, town and railway dates are included for ' + locale)
   }
 })
