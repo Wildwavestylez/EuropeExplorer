@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-sarissky-hrad",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-sabinov",
+        "name": "Sabinov",
+        "route": "/places/slovakia/sabinov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Spišský hrad a Spišská Kapitula",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-stropkov",
+        "name": "Stropkov",
+        "route": "/places/slovakia/stropkov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-sabinov",
+        "name": "Sabinov",
+        "route": "/places/slovakia/sabinov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Zipser Burg und Zipser Kapitel",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-stropkov",
+        "name": "Stropkov",
+        "route": "/places/slovakia/stropkov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-sabinov",
+        "name": "Sabinov",
+        "route": "/places/slovakia/sabinov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Spiš Castle and Spiš Chapter",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-stropkov",
+        "name": "Stropkov",
+        "route": "/places/slovakia/stropkov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-sabinov",
+        "name": "Sabinov",
+        "route": "/places/slovakia/sabinov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Castillo de Spiš y Capítulo de Spiš",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-stropkov",
+        "name": "Stropkov",
+        "route": "/places/slovakia/stropkov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-sabinov",
+        "name": "Sabinov",
+        "route": "/places/slovakia/sabinov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Château de Spiš et Chapitre de Spiš",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-stropkov",
+        "name": "Stropkov",
+        "route": "/places/slovakia/stropkov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-sabinov",
+        "name": "Sabinov",
+        "route": "/places/slovakia/sabinov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Castello di Spiš e Capitolo di Spiš",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-stropkov",
+        "name": "Stropkov",
+        "route": "/places/slovakia/stropkov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-presov",
+        "name": "Prešov",
+        "route": "/places/slovakia/presov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-sabinov",
+        "name": "Sabinov",
+        "route": "/places/slovakia/sabinov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-lipany",
+        "name": "Lipany",
+        "route": "/places/slovakia/lipany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-bardejov",
+        "name": "Bardejov",
+        "route": "/places/slovakia/bardejov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-spissky-hrad-spisska-kapitula",
+        "name": "Burcht van Spiš en Spišská Kapitula",
+        "route": "/places/slovakia/spissky-hrad-spisska-kapitula",
+        "country_code": "SK",
+        "type": "historic_area",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-spisske-podhradie",
+        "name": "Spišské Podhradie",
+        "route": "/places/slovakia/spisske-podhradie",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 31
+      },
+      {
+        "id": "sk-kosice",
+        "name": "Košice",
+        "route": "/places/slovakia/kosice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-stropkov",
+        "name": "Stropkov",
+        "route": "/places/slovakia/stropkov",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      }
+    ]
+  }
+}

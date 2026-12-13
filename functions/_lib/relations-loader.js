@@ -378,6 +378,7 @@ const loaders = {
   "sk-sabinov": () => import("../../data/geography/relations/sk-sabinov.json", { assert: { type: "json" } }),
   "sk-sahy": () => import("../../data/geography/relations/sk-sahy.json", { assert: { type: "json" } }),
   "sk-sala": () => import("../../data/geography/relations/sk-sala.json", { assert: { type: "json" } }),
+  "sk-sarissky-hrad": () => import("../../data/geography/relations/sk-sarissky-hrad.json", { assert: { type: "json" } }),
   "sk-sastin-straze": () => import("../../data/geography/relations/sk-sastin-straze.json", { assert: { type: "json" } }),
   "sk-senec": () => import("../../data/geography/relations/sk-senec.json", { assert: { type: "json" } }),
   "sk-senica": () => import("../../data/geography/relations/sk-senica.json", { assert: { type: "json" } }),
