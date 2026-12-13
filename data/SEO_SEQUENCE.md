@@ -1014,4 +1014,5 @@ První společně potvrzené destinace v pořadí výroby:
 997. Winterthur – druhé významné město kantonu, známé historickým centrem, muzei a průmyslovým dědictvím
 998. Schloss Kyburg – středověký hrad nad údolím Töss s historickým muzeem
 999. Kloster Rheinau – barokní klášterní areál na ostrově v Rýnu
+1000. Bundesrepublik Deutschland – hlavní stránka Německa jako evropské země a rozcestník pro německé regiony, města a turistické destinace
 <!-- SEQUENCE_END -->
