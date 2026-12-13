@@ -195,7 +195,7 @@ První společně potvrzené destinace v pořadí výroby:
 178. Kežmarok — HOTOVO
 179. Levoča — HOTOVO
 180. Medzilaborce — HOTOVO
-181. Poprad
+181. Poprad — HOTOVO
 182. Prešov
 183. Sabinov
 184. Snina
