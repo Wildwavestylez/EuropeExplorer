@@ -22,6 +22,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/tvrdosin.js', slug: '/places/slovakia/tvrdosin', name: 'Tvrdošín', lat: '49.333178', lon: '19.554806', mapLat: '49.333178', mapLon: '19.554806', entityType: 'City' },
   { file: 'slovakia/krasno-nad-kysucou.js', slug: '/places/slovakia/krasno-nad-kysucou', name: 'Krásno nad Kysucou', lat: '49.39572', lon: '18.83431', mapLat: '49.39572', mapLon: '18.83431', entityType: 'City' },
   { file: 'slovakia/liptovsky-hradok.js', slug: '/places/slovakia/liptovsky-hradok', name: 'Liptovský Hrádok', lat: '49.03725051879883', lon: '19.720985412597656', mapLat: '49.045966', mapLon: '19.733138', entityType: 'City' },
+  { file: 'slovakia/rajec.js', slug: '/places/slovakia/rajec', name: 'Rajec', lat: '49.088608', lon: '18.635217', mapLat: '49.088608', mapLon: '18.635217', entityType: 'City' },
   { file: 'slovakia/partizanske.js', slug: '/places/slovakia/partizanske', name: 'Partizánske', lat: '48.622758', lon: '18.379440', mapLat: '48.622758', mapLon: '18.379440', entityType: 'City' },
   { file: 'slovakia/banovce-nad-bebravou.js', slug: '/places/slovakia/banovce-nad-bebravou', name: 'Bánovce nad Bebravou', lat: '48.7191', lon: '18.2582', mapLat: '48.7191', mapLon: '18.2582', entityType: 'City' },
   { file: 'slovakia/hrad-dobra-voda.js', slug: '/places/slovakia/hrad-dobra-voda', name: 'Hrad Dobrá Voda', lat: '48.609547', lon: '17.528934', mapLat: '48.609547', mapLon: '17.528934', entityType: 'TouristAttraction' },

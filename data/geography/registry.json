@@ -1,5 +1,5 @@
 {
-  "registry_version": 462,
+  "registry_version": 463,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -16606,6 +16606,51 @@
         "Hrádok"
       ],
       "editorial_notes": "Samostatná městská destinace historického regionu Liptov v Žilinském kraji, bez mateřské stránky. Oficiální městské GPS: 49.0372505, 19.7209854; mapový výřez míří na hradní areál (49.045966, 19.733138; zoom 16). Osada Belsko je doložena roku 1316; kamenný hrad magistra Donče se poprvé připomíná roku 1341 jako Wywar a střežil obchodní cestu Via Magna. Renesanční kaštieľ byl přistavěn na počátku 17. století. Lesnickou a dřevařskou tradici připomíná arboretum, jehož botanický park vznikal v letech 1886–1888. Hero fotografie hradu Liptovský Hrádok, autor Ingo Mehling, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.liptovskyhradok.sk/udaje-o-meste-0/mid/520277/md0/10/md1/2026/.html ; https://www.liptovskyhradok.sk/pamatihodnosti-mesta/ll/0/sm/0/mid/520277/md0/10/md1/2026/.html ; https://www.visitliptov.sk/en/interests/mesto-liptovsky-hradok/ ; https://www.hradliptovskyhradok.sk/historia.html ; https://commons.wikimedia.org/wiki/File:Liptovsky_Hradok_-_Castle.jpg",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-rajec",
+      "name": "Rajec",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/rajec",
+      "source_file": "functions/[lang]/places/slovakia/rajec.js",
+      "coordinates": {
+        "lat": 49.088608,
+        "lon": 18.635217
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rajec",
+        "de": "Rajec",
+        "en": "Rajec",
+        "es": "Rajec",
+        "fr": "Rajec",
+        "it": "Rajec",
+        "nl": "Rajec"
+      },
+      "aliases": [
+        "Rajec, Slovakia",
+        "Rajec, Žilina Region, Slovakia",
+        "Rajecz",
+        "Raich"
+      ],
+      "editorial_notes": "Samostatná městská destinace Žilinského kraje v historické Rajecké dolině. Reprezentativní souřadnice 49.088608, 18.635217 odpovídají Náměstí SNP a renesanční radnici; mapový výřez míří na stejné náměstí při zoomu 17. Rajec je doložen jako Raich roku 1193 a jako městečko roku 1397. Čtvercové historické náměstí má pravidelný středověký půdorys; jeho dominantou je renesanční radnice ze 16. století. Kostel sv. Ladislava má gotické počátky ve 14. století a pozdější renesanční a barokní úpravy. V bývalém městském pivovaru sídlí muzeum. Město proslulo zpracováním kůže, garbiarstvim a obuvnictvím; jarmareční právo získalo roku 1604 a tržní právo roku 1619. Hero fotografie Náměstí SNP s renesanční radnicí, autor Schliemann, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://slovakia.travel/rajec ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_ef92df42-ab9b-4188-9200-9ff8d207759e ; https://www.rajeckadolina.sk/kultura-a-historia/kostoly-betlehemy-a-kaplnky/kostol-sv-ladislava/ ; https://www.rajec.sk/pages/symboly-mesta-rajec-2 ; https://commons.wikimedia.org/wiki/File:Square_with_the_Townhall_in_Rajec.jpg",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     }
