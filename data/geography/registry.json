@@ -1,5 +1,5 @@
 {
-  "registry_version": 478,
+  "registry_version": 479,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17266,6 +17266,52 @@
       ],
       "editorial_notes": "Samostatná přírodní turistická destinace v Kriváňské Malé Fatře, v Národní přírodní rezervaci Rozsutec, bez mateřské stránky; discovery_scope global. Reprezentativní bod 49.25023, 19.07330 v jádru soutěsek; mapový výřez zoom 15. Soustavu tvoří Dolné diery, Nové diery a Horné diery; Dierový potok vytvořil vápencové soutěsky, skalní stupně a vodopády. Oficiální regionální turistický portál uvádí více než dvacet vodopádů. Výchozí místo je Biely Potok v Terchové; krátký okruh vede Dolními a Novými dierami, delší trasa pokračuje Horními dierami k sedlu Medzirozsutce. Po dešti a za mrazu mohou být lávky a žebříky kluzké či neprůchodné. Hero fotografie Jánošíkove diery (1).jpg, autor Aqalexor, Wikimedia Commons, CC BY 4.0. Zdroje: https://slovakia.travel/janosikove-diery-mala-fatra ; https://www.regionmalafatra.sk/sk/atraktivity/janosikove-diery/ ; https://www.zilinskyturistickykraj.sk/sk/clanok/janosikove-diery ; https://commons.wikimedia.org/wiki/File:Jánošíkove_diery_(1).jpg",
       "created_from": "natural_place_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-strecno",
+      "name": "Hrad Strečno",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-strecno",
+      "source_file": "functions/[lang]/places/slovakia/hrad-strecno.js",
+      "coordinates": {
+        "lat": 49.1745631,
+        "lon": 18.8621633
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Strečno",
+        "de": "Burg Strečno",
+        "en": "Strečno Castle",
+        "es": "Castillo de Strečno",
+        "fr": "Château de Strečno",
+        "it": "Castello di Strečno",
+        "nl": "Kasteel Strečno"
+      },
+      "aliases": [
+        "Strečniansky hrad",
+        "Strečno Castle",
+        "Strečno Castle Ruins",
+        "Burg Strečno",
+        "Château de Strečno"
+      ],
+      "editorial_notes": "Samostatná turistická památka na vápencovém bradle nad řekou Váh; středověký hrad střežil brod a cestu Povážím. Parent ID zůstává null, destinace je součástí globální evropské sítě.",
+      "created_from": "seo_sequence",
       "discovery_scope": "global"
     }
   ],
