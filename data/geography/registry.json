@@ -17122,7 +17122,54 @@
       "editorial_notes": "Jedna samostatná přírodní destinace spojující dvě veřejnosti přístupné jeskyně v Demänovské dolině: Demänovskou jeskyni svobody a Demänovskou ledovou jeskyni. Není podstránkou města Liptovský Mikuláš ani dvěma oddělenými SEO stránkami. Registry souřadnice jsou reprezentativní střed mezi oficiálními vchody: jeskyně svobody 48.9981003, 19.5851002 a ledová jeskyně 49.0162010, 19.5827999 (Slovak Caves Administration). Mapa používá střed 49.00715065, 19.58395005, zoom 14, aby zahrnula oba vchody. Jeskyně svobody objevena Alojzem Králem a Adamem Mišurou roku 1921; první část zpřístupněna 1924; bohatá sintrová výzdoba, podzemní Demänovka. První písemná zmínka specificky o ledové jeskyni je z roku 1672; starší dokument z roku 1299 se vztahuje pouze k otvorům do jeskyní v dolině obecně, nikoli k této konkrétní jeskyni. Důležité aktuální upozornění: Slovak Caves Administration uvádí, že po sérii teplých zim ledová jeskyně ztratila poslední stopy ledové výplně; název je historický. Hlavní foto: Demänovská jaskyňa slobody - Slovakia.jpg, Cezary Gąsiorowski (Cezargas), Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.ssj.sk/en/jaskyna/4-demanovska-cave-of-liberty ; https://www.ssj.sk/en/jaskyna/5-demanovska-ice-cave ; https://www.ssj.sk/en/clanok/197-demanovske-caves ; https://commons.wikimedia.org/wiki/File:Dem%C3%A4novsk%C3%A1_jasky%C5%88a_slobody_-_Slovakia.jpg",
       "created_from": "new_combined_natural_destination",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-liptovska-mara",
+      "name": "Liptovská Mara",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/liptovska-mara",
+      "source_file": "functions/[lang]/places/slovakia/liptovska-mara.js",
+      "coordinates": {
+        "lat": 49.103,
+        "lon": 19.5
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Liptovská Mara",
+        "de": "Stausee Liptovská Mara",
+        "en": "Liptovská Mara Reservoir",
+        "es": "Embalse de Liptovská Mara",
+        "fr": "Réservoir de Liptovská Mara",
+        "it": "Bacino di Liptovská Mara",
+        "nl": "Stuwmeer Liptovská Mara"
+      },
+      "aliases": [
+        "Vodná nádrž Liptovská Mara",
+        "Liptovská Mara (priehrada)",
+        "Liptovská Mara Dam",
+        "Liptov Sea",
+        "Liptauer Stausee",
+        "Liptovská Mara Reservoir"
+      ],
+      "editorial_notes": "Samostatná přírodní/vodní destinace Žilinského kraje v historickém regionu Liptov, mezi Liptovským Mikulášem a Ružomberkem; nejde o městskou stránku ani podstránku některého z těchto měst. Typ natural_place, parent_id null, discovery_scope global. Největší slovenská vodní nádrž podle objemu zadržené vody (přibližně 360,5 mil. m³); plocha při maximální provozní hladině přibližně 2 112 ha, turistické zdroje ji zaokrouhlují na 22 km². Přípravné práce začaly 1965, vlastní výstavba 1970–1975, napouštění 1975; účely: protipovodňová ochrana a výroba elektřiny (4 turbíny, 198 MW). Výstavba zatopila 13 obcí (12 zcela, Liptovský Trnovec částečně); Visit Liptov uvádí vysídlení 940 rodin a více než 4 000 osob, městský zdroj Liptovský Mikuláš uvádí 3 431 osob; text proto používá údaj o 940 rodinách a 13 obcích. Cenné architektonické části byly přeneseny do Muzea liptovské vesnice v Pribylině. Dnes rekreace: pláže, přístav Liptovský Trnovec, vyhlídkové plavby, rybolov a vodní sporty. Reprezentativní střed destinace 49.103, 19.500; mapový výřez 49.103, 19.500, zoom 12. Hero foto: Liptovská Mara, Liptov, Slovensko.jpg, autor Zelené lode, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.visitliptov.sk/liptovska-mara/liptovska-mara-historia/ ; https://www.visitliptov.sk/en/interests/the-water-reservoir-liptovska-mara/ ; https://slovakia.travel/en/liptovska-mara-dam ; https://www.mikulas.sk/z-historie-vystavby ; https://commons.wikimedia.org/wiki/File:Liptovská_Mara,_Liptov,_Slovensko.jpg",
+      "created_from": "new_natural_destination_landing_page",
+      "discovery_scope": "global"
     }
   ],
-  "version": 400
+  "version": 401
 }
