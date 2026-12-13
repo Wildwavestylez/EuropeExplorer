@@ -70,6 +70,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "sk-lipany",
+      "name": "Lipany",
+      "route": "/places/slovakia/lipany",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.15453,
+        "lon": 20.96339
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Lipany",
+        "de": "Lipany",
+        "en": "Lipany",
+        "es": "Lipany",
+        "fr": "Lipany",
+        "it": "Lipany",
+        "nl": "Lipany"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-poprad",
       "name": "Poprad",
       "route": "/places/slovakia/poprad",

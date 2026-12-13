@@ -334,6 +334,7 @@ const loaders = {
   "sk-kysucke-nove-mesto": () => import("../../data/geography/relations/sk-kysucke-nove-mesto.json", { assert: { type: "json" } }),
   "sk-levice": () => import("../../data/geography/relations/sk-levice.json", { assert: { type: "json" } }),
   "sk-levoca": () => import("../../data/geography/relations/sk-levoca.json", { assert: { type: "json" } }),
+  "sk-lipany": () => import("../../data/geography/relations/sk-lipany.json", { assert: { type: "json" } }),
   "sk-liptovska-mara": () => import("../../data/geography/relations/sk-liptovska-mara.json", { assert: { type: "json" } }),
   "sk-liptovsky-hradok": () => import("../../data/geography/relations/sk-liptovsky-hradok.json", { assert: { type: "json" } }),
   "sk-liptovsky-mikulas": () => import("../../data/geography/relations/sk-liptovsky-mikulas.json", { assert: { type: "json" } }),
