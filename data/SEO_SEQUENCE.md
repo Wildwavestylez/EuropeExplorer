@@ -1023,4 +1023,9 @@ První společně potvrzené destinace v pořadí výroby:
 1006. Mittelfranken – regionální rozcestník (vládní okrsek Bavorska)
 1007. Unterfranken – regionální rozcestník (vládní okrsek Bavorska)
 1008. Schwaben – regionální rozcestník (vládní okrsek Bavorska)
+1009. Altötting – významné evropské poutní město s historickým centrem a Kapellplatz
+1010. Neuötting – historické obchodní město s charakteristickým náměstím a architekturou regionu Inn-Salzach
+1011. Burghausen – historické město na Salzachu s mimořádně zachovalým starým centrem a dominantou hradu
+1012. Burg zu Burghausen – monumentální středověký hradní komplex, označovaný za nejdelší hradní komplex na světě
+1013. Marktl am Inn – historická obec na Innu, rodiště papeže Benedikta XVI. s muzeem v jeho rodném domě
 <!-- SEQUENCE_END -->
