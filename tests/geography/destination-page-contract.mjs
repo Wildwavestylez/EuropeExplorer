@@ -10,6 +10,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/lucenec.js', slug: '/places/slovakia/lucenec', name: 'Lučenec', lat: '48.328889', lon: '19.665278', mapLat: '48.3280', mapLon: '19.66929', entityType: 'City' },
   { file: 'slovakia/krupina.js', slug: '/places/slovakia/krupina', name: 'Krupina', lat: '48.354067', lon: '19.066927', mapLat: '48.354067', mapLon: '19.066927', entityType: 'City' },
   { file: 'slovakia/poltar.js', slug: '/places/slovakia/poltar', name: 'Poltár', lat: '48.434208', lon: '19.795811', mapLat: '48.434208', mapLon: '19.795811', entityType: 'City' },
+  { file: 'slovakia/revuca.js', slug: '/places/slovakia/revuca', name: 'Revúca', lat: '48.685610', lon: '20.111260', mapLat: '48.685610', mapLon: '20.111260', entityType: 'City' },
   { file: 'slovakia/demanovske-jaskyne.js', slug: '/places/slovakia/demanovske-jaskyne', name: 'Demänovské jeskyně', lat: '49.00715065', lon: '19.58395005', mapLat: '49.00715065', mapLon: '19.58395005', entityType: 'TouristAttraction' },
   { file: 'slovakia/liptovska-mara.js', slug: '/places/slovakia/liptovska-mara', name: 'Liptovská Mara', lat: '49.103', lon: '19.5', mapLat: '49.103', mapLon: '19.5', entityType: 'BodyOfWater' },
   { file: 'slovakia/chopok.js', slug: '/places/slovakia/chopok', name: 'Chopok', lat: '48.94301', lon: '19.59269', mapLat: '48.94301', mapLon: '19.59269', entityType: 'Mountain' },

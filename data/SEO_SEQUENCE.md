@@ -167,7 +167,7 @@ První společně potvrzené destinace v pořadí výroby:
 150. Krupina — HOTOVO
 151. Lučenec — HOTOVO
 152. Poltár — HOTOVO
-153. Revúca
+153. Revúca — HOTOVO
 154. Rimavská Sobota
 155. Veľký Krtíš
 156. Zvolen
