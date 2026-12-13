@@ -777,4 +777,15 @@ První společně potvrzené destinace v pořadí výroby:
 759. Waldenburg – historické městečko pod zříceninou hradu Waldenburg
 760. Sissach – regionální centrum s historickým jádrem v oblasti Baselbietu
 761. Augusta Raurica – významné římské archeologické město s amfiteátrem a muzeem
+762. Basel – přepracovat na hlavní městskou stránku s podstránkami po vzoru Prahy a Říma
+763. Basler Münster – podstránka Basileje
+764. Basler Rathaus – podstránka Basileje
+765. Spalentor – podstránka Basileje
+766. Mittlere Brücke – podstránka Basileje
+767. Fondation Beyeler – podstránka Basileje
+768. Kunstmuseum Basel – podstránka Basileje
+769. Museum Tinguely – podstránka Basileje
+770. Basler Papiermühle – podstránka Basileje
+771. St. Alban – historická čtvrť, podstránka Basileje
+772. Dreiländereck Basel – trojmezí Švýcarska, Německa a Francie, podstránka Basileje
 <!-- SEQUENCE_END -->
