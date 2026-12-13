@@ -1,5 +1,5 @@
 {
-  "registry_version": 531,
+  "registry_version": 532,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -18870,7 +18870,55 @@
       "editorial_notes": "Samostatná památková destinace nad obcí Vígľaš v okrese Detva. Středověké královské sídlo, později lovecký zámek spojovaný se Zikmundem Lucemburským a Dračí řád založený roku 1408. Poškozen ve druhé světové válce; rekonstrukce dokončena 2013, znovu otevřen 2014. Souřadnice podle Slovakia.travel: 48°33'19'' N, 19°17'58'' E. Zdroje: https://slovakia.travel/zamok-viglas ; https://www.grandviglas.com/zamok-viglas/historia/ ; fotografie Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Z%C3%A1mok_V%C3%ADg%C4%BEa%C5%A1.jpg (Zamok Viglas, CC BY-SA 4.0). Editorial classification: tier_3, a significant independent landmark; significance tiers do not affect nearest-eight ranking.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-filakovo",
+      "name": "Hrad Fiľakovo",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-filakovo",
+      "source_file": "functions/[lang]/places/slovakia/hrad-filakovo.js",
+      "coordinates": {
+        "lat": 48.271614,
+        "lon": 19.825347
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Fiľakovo",
+        "de": "Burg Fülek",
+        "en": "Fiľakovo Castle",
+        "es": "Castillo de Fiľakovo",
+        "fr": "Château de Fiľakovo",
+        "it": "Castello di Fiľakovo",
+        "nl": "Kasteel Fiľakovo"
+      },
+      "aliases": [
+        "Fiľakovský hrad",
+        "Fiľakovo Castle",
+        "Filakovo Castle",
+        "Füleki vár",
+        "Burg Fülek",
+        "Castillo de Fiľakovo",
+        "Château de Fiľakovo"
+      ],
+      "editorial_notes": "Výrazná samostatná památka nad městem Fiľakovo v okrese Lučenec, Banskobystrický kraj. Hrad stojí na sopečném tufovém bradle, pozůstatku vulkanického kráteru. První písemná zmínka 1242; roku 1554 jej dobyli Osmané a stal se centrem fiľakovského sandžaku, zpět do uherských rukou se dostal 1593. Roku 1682 vyhořel při obléhání vojsky Imricha Thökölyho. V zastřešené Bebekově baště je expozice Hradního muzea. Souřadnice: geotag fotografie Ladislava Luppy na Wikimedia Commons, 48.271614, 19.825347. Ověřené zdroje: https://slovakia.travel/en/the-castle-of-filakovo ; https://www.hradfilakovo.sk/historia.html ; https://www.filakovo.sk/narodne-kulturne-pamiatky.html. Fotografie: https://commons.wikimedia.org/wiki/File:Fiľakovo_-_hrad.jpg (Ladislav Luppa, CC BY-SA 3.0). Samostatná globální destinace, protože v registru není samostatná městská landing page Fiľakova; nepřiřazovat k Lučenci jako falešnému parent hubu.",
+      "created_from": "seo_sequence",
+      "discovery_scope": "global"
     }
   ],
-  "version": 404
+  "version": 405
 }
