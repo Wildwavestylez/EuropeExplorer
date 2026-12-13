@@ -609,4 +609,12 @@ První společně potvrzené destinace v pořadí výroby:
 591. Zell am See – okresní město Pinzgau
 592. Golling an der Salzach – historické městečko včetně Burg Golling a muzea
 593. Abtenau – historické městečko a kostel sv. Blažeje
+594. St. Gilgen am Wolfgangsee – historické centrum, Mozartova rodina a poutní kostel
+595. Oberndorf bei Salzburg – místo vzniku koledy Tichá noc
+596. Benediktinerabtei Michaelbeuern – benediktinský klášter
+597. Salzburger Freilichtmuseum – Großgmain
+598. Untersberg – horský masiv a krasová krajina
+599. Fuschlsee – jezero a okolní přírodní krajina
+600. Mattsee a Obertrumer See – společná jezerní krajina
+601. Schloss Anif – historický vodní zámek
 <!-- SEQUENCE_END -->
