@@ -621,4 +621,8 @@ První společně potvrzené destinace v pořadí výroby:
 603. Bischofshofen – historické město, kostel sv. Maxmiliána a archeologické dědictví
 604. Werfen – historické městečko včetně pevnosti Hohenwerfen
 605. Eisriesenwelt Werfen – rozsáhlá ledová jeskyně
+606. Mauterndorf – historické městečko včetně Burg Mauterndorf
+607. Mariapfarr – poutní bazilika a kulturní dědictví Josepha Mohra
+608. Ramingstein – historické hornické městečko včetně Burg Finstergrün
+609. Schloss Moosham – historický hradní komplex u Unternbergu
 <!-- SEQUENCE_END -->
