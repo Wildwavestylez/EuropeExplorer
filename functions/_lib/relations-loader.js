@@ -428,6 +428,7 @@ const loaders = {
   "sk-zarnovica": () => import("../../data/geography/relations/sk-zarnovica.json", { assert: { type: "json" } }),
   "sk-ziar-nad-hronom": () => import("../../data/geography/relations/sk-ziar-nad-hronom.json", { assert: { type: "json" } }),
   "sk-zilina": () => import("../../data/geography/relations/sk-zilina.json", { assert: { type: "json" } }),
+  "sk-zla-diera": () => import("../../data/geography/relations/sk-zla-diera.json", { assert: { type: "json" } }),
   "sk-zlate-moravce": () => import("../../data/geography/relations/sk-zlate-moravce.json", { assert: { type: "json" } }),
   "sk-zvolen": () => import("../../data/geography/relations/sk-zvolen.json", { assert: { type: "json" } }),
 };
