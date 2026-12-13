@@ -312,6 +312,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/nitra.js', slug: '/places/slovakia/nitra', name: 'Nitra', lat: '48.31404', lon: '18.08810', mapLat: '48.31404', mapLon: '18.08810', entityType: 'City' },
   { file: 'slovakia/komarno.js', slug: '/places/slovakia/komarno', name: 'Komárno', lat: '47.75709', lon: '18.12950', mapLat: '47.75709', mapLon: '18.12950', entityType: 'City' },
   { file: 'slovakia/nove-zamky.js', slug: '/places/slovakia/nove-zamky', name: 'Nové Zámky', lat: '47.98611', lon: '18.16417', mapLat: '47.98594', mapLon: '18.16450', entityType: 'City' },
+  { file: 'slovakia/sala.js', slug: '/places/slovakia/sala', name: 'Šaľa', lat: '48.1518', lon: '17.8765', mapLat: '48.15180', mapLon: '17.87650', entityType: 'City' },
 
 ])
 

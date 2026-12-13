@@ -1,5 +1,5 @@
 {
-  "registry_version": 488,
+  "registry_version": 489,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17585,6 +17585,51 @@
         "Neuhäusel an der Nitra"
       ],
       "editorial_notes": "Město v Podunajské nížině u řeky Nitry, jehož uliční síť uchovává šestiúhelníkový půdorys někdejší renesanční pevnosti se šesti bastiony; pevnost byla zbořena v letech 1724–1726. Historické centrum tvoří Hlavní náměstí s kostelem Povýšení svatého Kříže, sousoším Nejsvětější Trojice a františkánským klášterem.",
+      "created_from": "seo_sequence",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-sala",
+      "name": "Šaľa",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/sala",
+      "source_file": "functions/[lang]/places/slovakia/sala.js",
+      "coordinates": {
+        "lat": 48.1518,
+        "lon": 17.8765
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Šaľa",
+        "de": "Šaľa",
+        "en": "Šaľa",
+        "es": "Šaľa",
+        "fr": "Šaľa",
+        "it": "Šaľa",
+        "nl": "Šaľa"
+      },
+      "aliases": [
+        "Vágsellye",
+        "Sellye",
+        "Schelle",
+        "Sala"
+      ],
+      "editorial_notes": "Město na dolním toku Váhu písemně doložené roku 1002. Historické centrum s renesančním kaštielem – čtyřkřídlou stavbou s nárožními baštami a arkádovým nádvořím, původně spojenou s jezuitským kolegiem založeným roku 1598; v době osmanského nebezpečí upravenou na vodní pevnost. Dalšími dominantami jsou kostel svaté Markéty Antiochijské, sousoší Nejsvětější Trojice a Roľnícky dom z roku 1730. Město leží na dolním Váhu v Nitrianském kraji.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
     }
