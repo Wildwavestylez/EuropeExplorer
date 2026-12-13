@@ -724,4 +724,31 @@ První společně potvrzené destinace v pořadí výroby:
 706. Balzers – historická obec s hradem Gutenberg
 707. Burg Gutenberg – středověký hrad nad obcí Balzers
 708. Drei Schwestern – výrazný horský masiv a turistická oblast na hranici Lichtenštejnska a Rakouska
+709. Švýcarsko – samostatná hlavní stránka státu
+710. Kanton Zürich – kantonální hub
+711. Kanton Bern – kantonální hub
+712. Kanton Luzern – kantonální hub
+713. Kanton Uri – kantonální hub
+714. Kanton Schwyz – kantonální hub
+715. Kanton Obwalden – kantonální hub
+716. Kanton Nidwalden – kantonální hub
+717. Kanton Glarus – kantonální hub
+718. Kanton Zug – kantonální hub
+719. Kanton Fribourg – kantonální hub
+720. Kanton Solothurn – kantonální hub
+721. Kanton Basel-Stadt – kantonální hub
+722. Kanton Basel-Landschaft – kantonální hub
+723. Kanton Schaffhausen – kantonální hub
+724. Kanton Appenzell Ausserrhoden – kantonální hub
+725. Kanton Appenzell Innerrhoden – kantonální hub
+726. Kanton St. Gallen – kantonální hub
+727. Kanton Graubünden – kantonální hub
+728. Kanton Aargau – kantonální hub
+729. Kanton Thurgau – kantonální hub
+730. Kanton Ticino – kantonální hub
+731. Kanton Vaud – kantonální hub
+732. Kanton Valais – kantonální hub
+733. Kanton Neuchâtel – kantonální hub
+734. Kanton Genève – kantonální hub
+735. Kanton Jura – kantonální hub
 <!-- SEQUENCE_END -->
