@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { onRequestGet } from "../../functions/[lang]/places/slovakia/surany.js";
 import { SUPPORTED_DESTINATION_LOCALES } from "./destination-page-contract.mjs";
+import relations from "../../data/geography/relations/sk-surany.json" assert { type: "json" };
 
 const registry=JSON.parse(readFileSync(new URL("../../data/geography/registry.json",import.meta.url),"utf8"));
 const regions=JSON.parse(readFileSync(new URL("../../data/geography/regions.json",import.meta.url),"utf8"));
@@ -33,6 +34,14 @@ test("Šurany renders seven complete localized pages with verified synagogue pho
   assert.ok(sectionStart>=0&&headingEnd>=0&&paragraphStart>=0&&paragraphEnd>paragraphStart,locale+": story");
   const story=html.slice(paragraphStart+3,paragraphEnd).replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">");
   assert.ok(story.length>=700&&story.length<=800,locale+": story length "+story.length);
+ }
+});
+
+test("Šurany has exactly eight generated nearest destinations in every locale",()=>{
+ assert.equal(relations.destination_id,"sk-surany");
+ for(const locale of SUPPORTED_DESTINATION_LOCALES){
+  const nearest=relations.locales[locale];assert.equal(nearest.length,8,locale);
+  assert.equal(new Set(nearest.map(item=>item.id)).size,8,locale+": no duplicate destinations");
  }
 });
 
