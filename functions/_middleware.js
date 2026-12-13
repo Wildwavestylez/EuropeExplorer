@@ -23,7 +23,7 @@ export async function onRequest(context) {
   }
 
   let html = await response.text()
-  const headEnd = html.search(/<\\/head\\s*>/i)
+  const headEnd = html.search(/<\/head\s*>/i)
   if (headEnd < 0) return withHtmlBody(html, response)
 
   const head = html.slice(0, headEnd)
