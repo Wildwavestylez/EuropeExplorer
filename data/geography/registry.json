@@ -1,5 +1,5 @@
 {
-  "registry_version": 463,
+  "registry_version": 464,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -16651,6 +16651,52 @@
         "Raich"
       ],
       "editorial_notes": "Samostatná městská destinace Žilinského kraje v historické Rajecké dolině. Reprezentativní souřadnice 49.088608, 18.635217 odpovídají Náměstí SNP a renesanční radnici; mapový výřez míří na stejné náměstí při zoomu 17. Rajec je doložen jako Raich roku 1193 a jako městečko roku 1397. Čtvercové historické náměstí má pravidelný středověký půdorys; jeho dominantou je renesanční radnice ze 16. století. Kostel sv. Ladislava má gotické počátky ve 14. století a pozdější renesanční a barokní úpravy. V bývalém městském pivovaru sídlí muzeum. Město proslulo zpracováním kůže, garbiarstvim a obuvnictvím; jarmareční právo získalo roku 1604 a tržní právo roku 1619. Hero fotografie Náměstí SNP s renesanční radnicí, autor Schliemann, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://slovakia.travel/rajec ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_ef92df42-ab9b-4188-9200-9ff8d207759e ; https://www.rajeckadolina.sk/kultura-a-historia/kostoly-betlehemy-a-kaplnky/kostol-sv-ladislava/ ; https://www.rajec.sk/pages/symboly-mesta-rajec-2 ; https://commons.wikimedia.org/wiki/File:Square_with_the_Townhall_in_Rajec.jpg",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-rajecke-teplice",
+      "name": "Rajecké Teplice",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/rajecke-teplice",
+      "source_file": "functions/[lang]/places/slovakia/rajecke-teplice.js",
+      "coordinates": {
+        "lat": 49.12833,
+        "lon": 18.68278
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rajecké Teplice",
+        "de": "Rajecké Teplice",
+        "en": "Rajecké Teplice",
+        "es": "Rajecké Teplice",
+        "fr": "Rajecké Teplice",
+        "it": "Rajecké Teplice",
+        "nl": "Rajecké Teplice"
+      },
+      "aliases": [
+        "Rajecke Teplice",
+        "Rajecké Teplice, Slovakia",
+        "Rajecké Teplice, Žilina Region, Slovakia",
+        "Rajecké Teplice, Slovensko",
+        "Rajecfürdő"
+      ],
+      "editorial_notes": "Samostatná městská destinace Žilinského kraje v Rajecké dolině, jejíž identita je spojena s termálními prameny a lázeňstvím. První spolehlivá písemná zmínka o osadě Teplica pochází z roku 1376 v listině uherského krále Ludvíka I. Lázně rozvíjeli Thurzovci; palatin Juraj Thurzo navštěvoval prameny a kolem roku 1610 nechal upravit panský dům se sedmi pokoji. Nový rozvoj začal po koupi lázní Valérem Šmialovským a Alojzem Pichlem roku 1882; v roce 1889 je navštívil arcikníže Karel Ludvík. Dnešní Spa Aphrodite využívá termální vodu s obsahem vápníku a hořčíku. Reprezentativní souřadnice 49.12833, 18.68278 odpovídají lázeňskému centru; mapový výřez míří na vstup Spa Aphrodite 49.129442, 18.682132 při zoomu 16. Hero fotografie lázeňského domu Aphrodite, autor Vlach Pavel, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.rajecke-teplice.info/pages/historia ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_5b471924-afdf-4d1c-a4ff-d99faec9cbe4 ; https://www.spa.sk/en/thermal-swimming-pools ; https://www.spa.sk/en/aphrodite ; https://commons.wikimedia.org/wiki/File:Lázeňský_dům_Aphrodite_Rajecké_Teplice.jpg",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     }
