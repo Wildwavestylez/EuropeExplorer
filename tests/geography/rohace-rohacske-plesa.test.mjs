@@ -57,3 +57,18 @@ test('All seven language URLs are included once in the sitemap', () => {
 test('Unsupported locales are rejected', async () => {
   assert.equal((await onRequestGet({ params: { lang: 'pl' } })).status, 404)
 })
+
+test('The map frame keeps the tarn basin and Roháče ridge in one useful view', () => {
+  assert.equal(page.mapLat, '49.2200')
+  assert.equal(page.mapLon, '19.7300')
+  const center = { lat: 49.22, lon: 19.73 }
+  const distance = point => {
+    const radians = value => value * Math.PI / 180
+    const dLat = radians(point.lat - center.lat)
+    const dLon = radians(point.lon - center.lon)
+    const a = Math.sin(dLat / 2) ** 2 + Math.cos(radians(center.lat)) * Math.cos(radians(point.lat)) * Math.sin(dLon / 2) ** 2
+    return 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a))
+  }
+  assert.ok(distance({ lat: 49.20658056, lon: 19.74393056 }) < 2, 'lake group remains close to the map centre')
+  assert.ok(distance({ lat: 49.232222, lon: 19.714167 }) < 2, 'Roháče ridge remains close to the map centre')
+})
