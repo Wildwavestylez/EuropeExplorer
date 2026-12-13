@@ -1,5 +1,5 @@
 {
-  "registry_version": 578,
+  "registry_version": 579,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -20278,6 +20278,55 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace bez mateřské stránky v Zamagurí na severním okraji historického Spiše. Zakládací listina z 24. července 1308 dokládá vznik vsi a právo týdenních trhů; roku 1337 připadla lechnickému klášteru a roku 1399 získala městská privilegia. Hlavní památkou je gotický kostel Nanebevzetí Panny Marie z druhé poloviny 14. století, později barokně upravený. Město je výchozím bodem k Pieninám, Červenému Kláštoru a plavbám na Dunajci; v obci sídlí Muzeum pieninské přírody. Reprezentativní bod: 49.383344,20.358365; mapový výřez kostela: 49.384867,20.360992; zoom 16. Hero fotografie kostela: Ing.Mgr.Jozef Kotulič, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.spisskastaraves.sk/historia/ ; https://www.spisskastaraves.sk/sucasnost/ ; https://www.slovensko.sk/sk/lokality/_540d59f6-e36a-4b6f-a2b7-26e2fd574a29 ; https://visitspis.sk/spoznaj-region/spisska-stara-ves/ ; https://commons.wikimedia.org/wiki/File:Spišská_Stará_Ves_17_Slovakia55.jpg Samostatná městská stránka bez mateřské landing page; účastní se globální evropské sítě Nearest 8. Reprezentativní městský bod odpovídá poloze městského úřadu podle městského programu rozvoje."
+    },
+    {
+      "id": "sk-strbske-pleso",
+      "name": "Štrbské pleso",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/strbske-pleso",
+      "source_file": "functions/[lang]/places/slovakia/strbske-pleso.js",
+      "coordinates": {
+        "lat": 49.12222,
+        "lon": 20.05777
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Štrbské pleso",
+        "de": "Štrbské pleso",
+        "en": "Štrbské pleso",
+        "es": "Lago Štrbské pleso",
+        "fr": "Lac Štrbské pleso",
+        "it": "Lago Štrbské pleso",
+        "nl": "Meer van Štrbské pleso"
+      },
+      "aliases": [
+        "Štrbské pleso",
+        "Štrbské Pleso",
+        "Štrbské pleso lake",
+        "Štrbské Pleso resort",
+        "Tschirmer See",
+        "Csorba-tó",
+        "Szczyrbskie Jezioro",
+        "Strbske pleso"
+      ],
+      "created_from": "new_natural_destination_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná přírodní a turistická destinace v Prešovském kraji, nikoli město ani podstránka městské stránky Vysokých Tater. Jezero ledovcového původu leží přibližně v 1 346 m n. m.; jeho morénová kotlina má plochu přibližně 19,76 ha a maximální hloubku okolo 20 m. Turistická osada se začala rozvíjet roku 1872, kdy Jozef Szentiványi nechal u jezera postavit loveckou chatu. Ozubnicová železnice ze Štrby byla otevřena roku 1896; Grandhotel byl dokončen roku 1906. Na zamrzlém jezeře se roku 1925 konalo mistrovství Evropy v ledním hokeji; mistrovství světa FIS v severském lyžování se zde konala v letech 1935 a 1970. Štrbské Pleso je místní částí obce Štrba; po poválečném začlenění do města Vysoké Tatry bylo v roce 2007 vráceno obci Štrba. Reprezentativní bod jezera: 49.12222, 20.05777 (OSM way 4816134); mapový výřez 49.12222,20.05777, zoom 15. Hero fotografie: Strbske pleso lake.jpg, Martin Baran, Wikimedia Commons, CC BY-SA 2.5, 1024×768. Zdroje: https://regiontatry.sk/en/objekty/strbske-pleso ; https://www.strbskepleso.sk/region-of-strba ; https://www.strbskepleso.sk/how-to-get-here/train ; https://www.tatry.sk/wp-content/uploads/2025/03/brozura-o-obci-strba-2024.pdf ; https://www.vt.sk/en/resort/resorts/region-of-the-high-tatras/history ; https://commons.wikimedia.org/wiki/File:Strbske_pleso_lake.jpg"
     }
   ],
   "version": 550
