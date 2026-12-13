@@ -6,7 +6,7 @@ const PHOTO = {
   src: "https://upload.wikimedia.org/wikipedia/commons/9/97/Medzilaborce_Andy.jpg",
   filePage: "https://commons.wikimedia.org/wiki/File:Medzilaborce_Andy.jpg",
   author: "PM",
-  license: "Public domain (PD-self)",
+  license: "Public domain",
   licenseUrl: "https://commons.wikimedia.org/wiki/Template:PD-self"
 };
 

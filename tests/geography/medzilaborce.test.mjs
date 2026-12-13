@@ -20,7 +20,7 @@ test("Medzilaborce renders seven localized SSR pages with its public-domain Warh
   assert.deepEqual(inspectDestinationHtml(html,{...contract,locale}),[],locale+" destination contract");
   assert.ok(html.includes(photoSrc),locale+" Warhol statue photograph");
   assert.ok(html.includes('property="og:image" content="'+photoSrc+'"'),locale+" Open Graph image");
-  assert.ok(html.includes("PM")&&html.includes("Public domain (PD-self)")&&html.includes("https://commons.wikimedia.org/wiki/Template:PD-self"),locale+" photo attribution and license");
+  assert.ok(html.includes("PM")&&html.includes("Public domain")&&html.includes("https://commons.wikimedia.org/wiki/Template:PD-self"),locale+" photo attribution and license");
   assert.ok(html.includes('width="994" height="1500"'),locale+" image dimensions");
   assert.ok(html.includes("country=SK")&&html.includes("lat=49.2689")&&html.includes("lon=21.9050")&&html.includes("zoom=16"),locale+" map deep link");
   const storySection=html.split('<section class="story"')[1]||"";
