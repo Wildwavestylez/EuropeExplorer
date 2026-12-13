@@ -944,4 +944,8 @@ První společně potvrzené destinace v pořadí výroby:
 927. Schnitzturm Stansstad – historická strážní věž u jezera
 928. Kapelle St. Jost – historická poutní kaple nad Ennetbürgenem
 929. Herrenhaus Grafenort – historické panské sídlo v údolí Engelbergertal
+930. Sarnen – hlavní město kantonu Obwalden, historické centrum a jezerní krajina Sarnersee
+931. Engelberg – významné alpské turistické středisko s benediktinským klášterem a horskou krajinou
+932. Titlis – ikonický vysokohorský cíl s ledovcem, vyhlídkami a horskými atrakcemi
+933. Lungernsee – výrazné tyrkysové alpské jezero a jedna z nejfotogeničtějších krajin Obwaldenu
 <!-- SEQUENCE_END -->
