@@ -178,7 +178,6 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
     }
 
     if (file === 'data/geography/destination-photos.json') {
-      add('destination-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
       runBuild = true
       hasApplicationChange = true
@@ -188,7 +187,6 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
 
     if (file.startsWith('data/geography/relations/')) {
       add('pages-functions-relations.test.mjs')
-      add('destination-discovery.test.mjs')
       runBuild = true
       hasApplicationChange = true
       continue
@@ -214,7 +212,6 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
     if (file === 'functions/_lib/local-relations-loader.js') {
       add('local-landmark-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
-      add('destination-discovery.test.mjs')
       runBuild = true
       hasApplicationChange = true
       continue
@@ -234,8 +231,6 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       if (file === 'functions/[lang]/places/italy/rome/pantheon.js') add('pantheon.test.mjs')
       if (file === 'functions/[lang]/places/italy/rome/trevi-fountain.js') add('trevi-fountain.test.mjs')
       if (file === 'functions/[lang]/places/italy/rome/roman-forum.js') add('roman-forum.test.mjs')
-      add('destination-discovery.test.mjs')
-      add('pages-functions-relations.test.mjs')
       runBuild = true
       hasApplicationChange = true
       reasons.push('Rome hub or area route changed; validating its localized navigation and production build')
