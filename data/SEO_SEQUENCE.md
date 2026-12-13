@@ -685,4 +685,13 @@ První společně potvrzené destinace v pořadí výroby:
 667. Holzgau – historická obec s malovanými domy, kostelem a visutým mostem přes Höhenbachtal
 668. Pinswang a Fürstenweg – historická obec, hradní pozůstatky a stará cesta v pohraniční krajině
 669. Plansee a Heiterwanger See – společná alpská jezerní krajina
+664. Jenbach – historické železniční městečko na vstupu do Zillertalu s Achenseebahn a Zillertalbahn
+665. Mayrhofen – horské město v srdci Zillertalu
+666. Zell am Ziller – historické tržní městečko v dolním Zillertalu
+667. Fügen – historické centrum Zillertalu včetně farního kostela, zámku a muzea Widumspfiste
+668. Schloss Tratzberg – renesanční zámek mezi Jenbachem a Stans
+669. St. Georgenberg – historický poutní klášter nad soutěskou Wolfsklamm
+670. Achensee – alpské jezero a okolní horská sídla
+671. Zillertal a Zillertalské Alpy – vysokohorské údolí, ledovce, třítisícové vrcholy a horská jezera
+672. Tuxertal a Hintertuxer Gletscher – vysokohorské údolí a ledovcová krajina
 <!-- SEQUENCE_END -->
