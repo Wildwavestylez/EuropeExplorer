@@ -366,6 +366,7 @@ const loaders = {
   "sk-oravsky-hrad": () => import("../../data/geography/relations/sk-oravsky-hrad.json", { assert: { type: "json" } }),
   "sk-partizanske": () => import("../../data/geography/relations/sk-partizanske.json", { assert: { type: "json" } }),
   "sk-pezinok": () => import("../../data/geography/relations/sk-pezinok.json", { assert: { type: "json" } }),
+  "sk-pieniny-prielom-dunajca": () => import("../../data/geography/relations/sk-pieniny-prielom-dunajca.json", { assert: { type: "json" } }),
   "sk-piestany": () => import("../../data/geography/relations/sk-piestany.json", { assert: { type: "json" } }),
   "sk-podolinec": () => import("../../data/geography/relations/sk-podolinec.json", { assert: { type: "json" } }),
   "sk-polana": () => import("../../data/geography/relations/sk-polana.json", { assert: { type: "json" } }),

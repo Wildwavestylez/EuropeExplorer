@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-pieniny-prielom-dunajca",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-belianska-jaskyna",
+        "name": "Belianská jeskyně",
+        "route": "/places/slovakia/belianska-jaskyna",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-lomnicky-stit",
+        "name": "Lomnický štít",
+        "route": "/places/slovakia/lomnicky-stit",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-hrebienok",
+        "name": "Hrebienok",
+        "route": "/places/slovakia/hrebienok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 31
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-belianska-jaskyna",
+        "name": "Belaer Tropfsteinhöhle",
+        "route": "/places/slovakia/belianska-jaskyna",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-lomnicky-stit",
+        "name": "Lomnický štít",
+        "route": "/places/slovakia/lomnicky-stit",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-hrebienok",
+        "name": "Hrebienok",
+        "route": "/places/slovakia/hrebienok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 31
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-belianska-jaskyna",
+        "name": "Belianska Cave",
+        "route": "/places/slovakia/belianska-jaskyna",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-lomnicky-stit",
+        "name": "Lomnický Peak",
+        "route": "/places/slovakia/lomnicky-stit",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-hrebienok",
+        "name": "Hrebienok",
+        "route": "/places/slovakia/hrebienok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 31
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-belianska-jaskyna",
+        "name": "Cueva de Belianska",
+        "route": "/places/slovakia/belianska-jaskyna",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-lomnicky-stit",
+        "name": "Pico Lomnický",
+        "route": "/places/slovakia/lomnicky-stit",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-hrebienok",
+        "name": "Hrebienok",
+        "route": "/places/slovakia/hrebienok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 31
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-belianska-jaskyna",
+        "name": "Grotte de Belianska",
+        "route": "/places/slovakia/belianska-jaskyna",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-lomnicky-stit",
+        "name": "Pic Lomnický",
+        "route": "/places/slovakia/lomnicky-stit",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-hrebienok",
+        "name": "Hrebienok",
+        "route": "/places/slovakia/hrebienok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 31
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-belianska-jaskyna",
+        "name": "Grotta di Belianska",
+        "route": "/places/slovakia/belianska-jaskyna",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-lomnicky-stit",
+        "name": "Cima Lomnický",
+        "route": "/places/slovakia/lomnicky-stit",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-hrebienok",
+        "name": "Hrebienok",
+        "route": "/places/slovakia/hrebienok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 31
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 7
+      },
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-stara-lubovna",
+        "name": "Stará Ľubovňa",
+        "route": "/places/slovakia/stara-lubovna",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-belianska-jaskyna",
+        "name": "Belianska-grot",
+        "route": "/places/slovakia/belianska-jaskyna",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-lomnicky-stit",
+        "name": "Lomnický-berg",
+        "route": "/places/slovakia/lomnicky-stit",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 28
+      },
+      {
+        "id": "sk-hrebienok",
+        "name": "Hrebienok",
+        "route": "/places/slovakia/hrebienok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 31
+      }
+    ]
+  }
+}
