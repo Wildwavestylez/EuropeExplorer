@@ -205,7 +205,7 @@ První společně potvrzené destinace v pořadí výroby:
 188. Vranov nad Topľou — HOTOVO
 189. Vysoké Tatry — HOTOVO
 190. Svit — HOTOVO
-191. Spišské Podhradie
+191. Spišské Podhradie — HOTOVO
 192. Spišská Belá
 193. Lipany
 194. Podolínec
