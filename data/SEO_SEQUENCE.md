@@ -1070,4 +1070,14 @@ První společně potvrzené destinace v pořadí výroby:
 1053. Taufkirchen (Vils) – významné sídlo na řece Vils s historickým centrem a vodním zámkem
 1054. Isen – historické tržní městečko s bývalým klášterním kostelem St. Zeno a významným románským dědictvím
 1055. Wartenberg – historické tržní městečko v údolí řeky Strogen s tradičním centrem a církevními památkami
+1056. Eichstätt – historické biskupské a univerzitní město s barokním Residenzplatz, dómem a významným kulturním dědictvím
+1057. Beilngries – historické město v údolí Altmühlu s dochovanými středověkými věžemi, barokním centrem a zámkem Hirschberg
+1058. Gaimersheim – významné tržní městečko u Ingolstadtu s historickým centrem a kostelem sv. Martina
+1059. Kösching – historické tržní městečko s dědictvím sahajícím do římského období a kostelem sv. Mořice
+1060. Kipfenberg – historické tržní městečko na Altmühlu s hradem, římsko-bavorským muzeem a polohou u geografického středu Bavorska
+1061. Altmannstein – historické tržní městečko s hradní zříceninou a středověkým dědictvím údolí Schambach
+1062. Dollnstein – historické tržní městečko v údolí Altmühlu s historickým centrem, hradem a vápencovou krajinou
+1063. Wellheim – tržní městečko v údolí Urdonautal s hradní zříceninou a výraznou krasovou krajinou
+1064. Kinding – historické tržní městečko v údolí Altmühlu obklopené skalními útvary a církevními památkami
+1065. UNESCO-Welterbe Römischer Limes bei Pfünz und Böhming – pozůstatky římského pohraničního systému a pevností Pfünz a Böhming, součást světového dědictví Frontiers of the Roman Empire
 <!-- SEQUENCE_END -->
