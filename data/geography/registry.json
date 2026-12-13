@@ -1,5 +1,5 @@
 {
-  "registry_version": 580,
+  "registry_version": 581,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -20375,6 +20375,53 @@
       "editorial_notes": "Samostatná horská destinace ve Vysokých Tatrách, nikoli městská stránka ani podstránka města Vysoké Tatry. Druhý nejvyšší vrchol Vysokých Tater i Slovenska, výška 2 634 m. První historicky doložený výstup podnikl 17. srpna 1793 anglický cestovatel Robert Townson se dvěma lovci kamzíků z Malé Studené doliny. Visutá lanovka ze Skalnatého plesa byla uvedena do provozu roku 1940; překonává převýšení 855 m. Na vrcholu se nachází vyhlídková terasa, kavárna Dedo a astronomická i meteorologická pracoviště. Reprezentativní souřadnice 49.195214, 20.213405 podle památkového GPS záznamu; mapový výřez zoom 14. Hero fotografie: Lomnický štít, Vysoké Tatry (3).JPG, autor Michal Klajban, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://regiontatry.sk/en/objekty/lomnicky-stit ; https://www.tatry.sk/en/lomnicky-stit-2/ ; https://www.pamiatkynaslovensku.sk/lomnicky-stit-vysoke-tatry-observatorium ; https://commons.wikimedia.org/wiki/File:Lomnick%C3%BD_%C5%A1t%C3%ADt,_Vysok%C3%A9_Tatry_(3).JPG",
       "created_from": "new_natural_destination_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrebienok",
+      "name": "Hrebienok",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrebienok",
+      "source_file": "functions/[lang]/places/slovakia/hrebienok.js",
+      "coordinates": {
+        "lat": 49.1587219,
+        "lon": 20.2247047
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrebienok",
+        "de": "Hrebienok",
+        "en": "Hrebienok",
+        "es": "Hrebienok",
+        "fr": "Hrebienok",
+        "it": "Hrebienok",
+        "nl": "Hrebienok"
+      },
+      "aliases": [
+        "Hrebienok",
+        "Tarajka",
+        "Smokowieckie Siodełko",
+        "Hrebienok High Tatras",
+        "Hrebienok resort",
+        "Hrebienok funicular"
+      ],
+      "created_from": "new_natural_destination_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná horská turistická destinace nad Starým Smokovcem ve Vysokých Tatrách, nikoli město ani podstránka Starého Smokovce či Vysokých Tater. Leží přibližně 1 285 m n. m. a od poloviny 19. století sem mířili lázeňští hosté ze Starého Smokovce. Upravená vozová cesta vznikla roku 1894; pozemní lanovka byla uvedena do provozu v prosinci 1908 a překonává převýšení přibližně 246–254 m. Hrebienok je výchozím bodem tras k vodopádům Studeného potoka, Rainerově chatě a do Malé i Velké Studené doliny. Zimními atrakcemi jsou Tatranský ledový dóm a sáňkařská dráha; její osvětlení bylo zavedeno roku 1959. Reprezentativní bod: 49.1587219, 20.2247047 podle Prešov Region Travel; mapový výřez zoom 15. Hero fotografie: Hrebienok, Vysoké Tatry.JPG, autor Michal Klajban, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://regiontatry.sk/en/objekty/hrebienok ; https://presovregion.travel/en/trip/ridge-high-tatras/ ; https://www.vt.sk/en/resort/resorts/region-of-the-high-tatras/history ; https://commons.wikimedia.org/wiki/File:Hrebienok,_Vysok%C3%A9_Tatry.JPG"
     }
   ],
   "version": 550
