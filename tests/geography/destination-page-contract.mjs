@@ -315,6 +315,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/sala.js', slug: '/places/slovakia/sala', name: 'Šaľa', lat: '48.1518', lon: '17.8765', mapLat: '48.15180', mapLon: '17.87650', entityType: 'City' },
   { file: 'slovakia/topolcany.js', slug: '/places/slovakia/topolcany', name: 'Topoľčany', lat: '48.55856', lon: '18.17409', mapLat: '48.55890', mapLon: '18.17440', entityType: 'City' },
   { file: 'slovakia/zlate-moravce.js', slug: '/places/slovakia/zlate-moravce', name: 'Zlaté Moravce', lat: '48.38261', lon: '18.39674', mapLat: '48.38261', mapLon: '18.39674', entityType: 'City' },
+  { file: 'slovakia/sturovo.js', slug: '/places/slovakia/sturovo', name: 'Štúrovo', lat: '47.79889', lon: '18.72333', mapLat: '47.795341', mapLon: '18.728557', entityType: 'City' },
 
 ])
 

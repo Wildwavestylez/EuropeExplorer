@@ -1,5 +1,5 @@
 {
-  "registry_version": 491,
+  "registry_version": 492,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17720,6 +17720,51 @@
         "Zlate Moravce"
       ],
       "editorial_notes": "Město v údolí Žitavy na rozhraní Podunajské nížiny, Tribeče a Pohronského Inovce; první písemná zmínka jako Morowa v roce 1113. Od roku 1735 sídlo Tekovské stolice. Hlavní historickou dominantou je Migazziovský kaštieľ, barokně-klasicistní sídlo přestavěné roku 1789 kardinálem Kryštofem Antonínem Migazzim a dnes sídlo městského muzea; poblíž stojí kostel sv. Michala archanděla (konsekrace 1785) a mauzoleum rodiny Migazzi (1887). Město je spojeno také s básníkem Jankem Kráľem.",
+      "created_from": "seo_sequence",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-sturovo",
+      "name": "Štúrovo",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/sturovo",
+      "source_file": "functions/[lang]/places/slovakia/sturovo.js",
+      "coordinates": {
+        "lat": 47.79889,
+        "lon": 18.72333
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Štúrovo",
+        "de": "Štúrovo",
+        "en": "Štúrovo",
+        "es": "Štúrovo",
+        "fr": "Štúrovo",
+        "it": "Štúrovo",
+        "nl": "Štúrovo"
+      },
+      "aliases": [
+        "Párkány",
+        "Parkan",
+        "Kakat",
+        "Kakath"
+      ],
+      "editorial_notes": "Město na levém břehu Dunaje u slovensko-maďarské hranice. První písemná zmínka o osadě Kakat pochází z roku 1075; v římské době zde stála strážní stanice Anavum. Roku 1724 získalo městečko tržní práva a tradici si udržel jarmark sv. Šimona a Judy. Dominantou je Most Márie Valérie, slavnostně otevřený roku 1895, po válečném zničení obnovený na počátku 21. století. Název Parkan byl změněn na Štúrovo v roce 1948. Mezi památky patří barokní kostel sv. Imricha z roku 1701; známý je také termální areál Vadaš.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
     }
