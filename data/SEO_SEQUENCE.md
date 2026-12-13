@@ -169,7 +169,7 @@ První společně potvrzené destinace v pořadí výroby:
 152. Poltár — HOTOVO
 153. Revúca — HOTOVO
 154. Rimavská Sobota — HOTOVO
-155. Veľký Krtíš
+155. Veľký Krtíš — HOTOVO
 156. Zvolen
 157. Žarnovica
 158. Žiar nad Hronom
