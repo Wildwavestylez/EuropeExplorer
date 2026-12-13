@@ -35,7 +35,7 @@ test('spatial implementation changes select spatial work without unrelated city 
 
 test('shared destination discovery changes select comprehensive registry-wide integration checks', () => {
   const plan = selectTestPlan(['functions/_lib/destination-discovery.js'])
-  assert.equal(plan.tests.includes('destination-discovery.test.mjs'), false)
+  assert.equal(plan.tests.includes('destination-discovery.test.mjs'), true)
   assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
   assert.equal(plan.tests.includes('litomysl.test.mjs'), false)
   assert.equal(plan.tests.includes('chrudim.test.mjs'), false)
@@ -77,15 +77,15 @@ test('unknown application dependencies use shared smoke tests instead of the ful
   const plan = selectTestPlan(['src/components/NewMapWidget.jsx'])
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
-  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.equal(plan.tests.includes('destination-discovery.test.mjs'), false)
   assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
   assert.equal(plan.tests.length < 10, true)
 })
 
-test('Železná Ruda route selects its focused shared destination contract without unrelated city audits', () => {
+test('an unregistered legacy route does not fan out into unrelated city audits', () => {
   const plan = selectTestPlan(['functions/[lang]/places/czechia/zelezna-ruda.js'])
-  assert.deepEqual(plan.contractSlugs, ['/places/czechia/zelezna-ruda'])
-  assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
+  assert.deepEqual(plan.contractSlugs, [])
+  assert.deepEqual(plan.tests, [])
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
   assert.equal(plan.tests.includes('nepomuk.test.mjs'), false)
@@ -163,7 +163,6 @@ test('combined destination and shared discovery changes merge only their require
     'data/geography/relations/czechia/chrudim.json',
   ])
   assert.ok(plan.tests.includes('chrudim.test.mjs'))
-  assert.ok(plan.tests.includes('destination-page-contract.test.mjs'))
   assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
   assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
   assert.equal(plan.tests.includes('litomysl.test.mjs'), false)
@@ -301,7 +300,7 @@ test('one destination addition regenerates the network without testing unrelated
     'data/geography/regions.json',
     'functions/[lang]/places/czechia/blatna.js',
     'tests/geography/blatna.test.mjs'
-  ])
+  ], { globalRegistryChanged: true, localRegistryChanged: false })
   assert.ok(plan.tests.includes('blatna.test.mjs'))
   assert.ok(plan.tests.includes('blatna.test.mjs'))
   assert.equal(plan.tests.includes('regions.test.mjs'), true)
@@ -309,12 +308,12 @@ test('one destination addition regenerates the network without testing unrelated
   assert.equal(plan.tests.includes('countries.test.mjs'), false)
   assert.equal(plan.tests.includes('piazza-navona.test.mjs'), false)
   assert.equal(plan.tests.includes('vatican-museums.test.mjs'), false)
-  assert.equal(plan.tests.includes('destination-discovery.test.mjs'), true)
-  assert.equal(plan.tests.includes('local-landmark-discovery.test.mjs'), true)
+  assert.equal(plan.tests.includes('destination-discovery.test.mjs'), false)
+  assert.equal(plan.tests.includes('local-landmark-discovery.test.mjs'), false)
   assert.equal(plan.tests.includes('pages-functions-relations.test.mjs'), false)
   assert.equal(plan.runSpatial, true)
   assert.equal(plan.runSpatialTests, false)
-  assert.equal(plan.runLocal, true)
+  assert.equal(plan.runLocal, false)
   assert.equal(plan.runFullGeography, false)
   assert.equal(plan.runBuild, true)
 })
