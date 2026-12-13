@@ -9,6 +9,7 @@ const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const destinationPhotos = JSON.parse(readFileSync(new URL('../../data/geography/destination-photos.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
+const relationShard = JSON.parse(readFileSync(new URL('../../data/geography/relations/sk-spisska-bela.json', import.meta.url), 'utf8'))
 
 test('Spišská Belá is registered in the Prešov Region and has a seven-locale destination page', async () => {
   assert.ok(page, 'Spišská Belá is included in the shared destination page contract')
@@ -20,6 +21,10 @@ test('Spišská Belá is registered in the Prešov Region and has a seven-locale
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES)
   const region = regions.regions.find(item => item.id === 'sk-presov-region')
   assert.ok(region?.destination_ids.includes('sk-spisska-bela'), 'Spišská Belá belongs to the implemented Prešov Region')
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    assert.equal(relationShard.locales[locale]?.length, 8, 'generated Nearest 8 contains eight destinations for ' + locale)
+    assert.equal(relationShard.locales[locale]?.[0]?.id, 'sk-kezmarok', 'nearest destination is Kežmarok for ' + locale)
+  }
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'Spišská Belá returns HTTP 200 for ' + locale)
