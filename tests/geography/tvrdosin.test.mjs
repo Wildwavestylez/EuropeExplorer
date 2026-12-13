@@ -8,6 +8,7 @@ const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/slova
 const registry = JSON.parse(readFileSync(new URL('../../data/geography/registry.json', import.meta.url), 'utf8'))
 const regions = JSON.parse(readFileSync(new URL('../../data/geography/regions.json', import.meta.url), 'utf8'))
 const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
+const pageData = JSON.parse(readFileSync(new URL('../../functions/_data/tvrdosin-page.json', import.meta.url), 'utf8'))
 
 test('Tvrdošín is registered in the Žilina Region and all seven sitemap locales', () => {
   const destination = registry.destinations.find(item => item.id === 'sk-tvrdosin')
@@ -49,4 +50,18 @@ test('Tvrdošín renders seven localized SSR pages with town-house photo and map
 test('Tvrdošín rejects unsupported locales', async () => {
   const response = await onRequestGet({ params: { lang: 'pl' } })
   assert.equal(response.status, 404)
+})
+
+
+test('Tvrdošín source data contains seven complete stories and licensed hero photo metadata', () => {
+  assert.deepEqual(Object.keys(pageData.stories).sort(), [...SUPPORTED_DESTINATION_LOCALES].sort())
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    assert.ok(pageData.stories[locale].length >= 700 && pageData.stories[locale].length <= 800, locale + ' source story length')
+  }
+  assert.equal(pageData.photo.author, 'Cvmu123')
+  assert.equal(pageData.photo.license, 'CC BY-SA 4.0')
+  assert.equal(pageData.photo.width, 5891)
+  assert.equal(pageData.photo.height, 3927)
+  assert.equal(pageData.lat, 49.333178)
+  assert.equal(pageData.lon, 19.554806)
 })
