@@ -53,7 +53,7 @@ test("Nitra Castle renders seven complete localized pages with verified image cr
     assert.ok(html.includes("view=map&country=SK&lat=48.31839&lon=18.0871&zoom=17&lang=" + locale), locale + " map deep link");
     assert.doesNotMatch(html, /id="destination-discovery"/, locale + " local landmark source must not include global discovery");
 
-    const story = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\\s\\S]*?<\\/h2><p>([\\s\\S]*?)<\\/p>/)?.[1];
+    const story = html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\S]*?<\/h2><p>([\s\S]*?)<\/p>/)?.[1];
     assert.ok(story, locale + " editorial story exists");
     assert.ok(story.length >= 700 && story.length <= 800, locale + " story length is " + story.length);
   }
