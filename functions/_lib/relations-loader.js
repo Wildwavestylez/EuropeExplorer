@@ -305,6 +305,7 @@ const loaders = {
   "sk-hrad-cachtice": () => import("../../data/geography/relations/sk-hrad-cachtice.json", { assert: { type: "json" } }),
   "sk-hrad-dobra-voda": () => import("../../data/geography/relations/sk-hrad-dobra-voda.json", { assert: { type: "json" } }),
   "sk-hrad-lednica": () => import("../../data/geography/relations/sk-hrad-lednica.json", { assert: { type: "json" } }),
+  "sk-hrad-lietava": () => import("../../data/geography/relations/sk-hrad-lietava.json", { assert: { type: "json" } }),
   "sk-hrad-strecno": () => import("../../data/geography/relations/sk-hrad-strecno.json", { assert: { type: "json" } }),
   "sk-hrad-tematin": () => import("../../data/geography/relations/sk-hrad-tematin.json", { assert: { type: "json" } }),
   "sk-hrad-uhrovec": () => import("../../data/geography/relations/sk-hrad-uhrovec.json", { assert: { type: "json" } }),
