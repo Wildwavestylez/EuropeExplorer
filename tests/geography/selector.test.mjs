@@ -122,7 +122,7 @@ test('spatial implementation changes select their dedicated validation group wit
 })
 
 test('destination registry changes regenerate geography without re-testing unrelated city pages', () => {
-  const plan = selectTestPlan(['data/geography/registry.json'])
+  const plan = selectTestPlan(['data/geography/registry.json'], { globalRegistryChanged: true, localRegistryChanged: false })
   assert.deepEqual(plan.tests, [])
   assert.equal(plan.tests.includes('destination-discovery.test.mjs'), false, 'a new global city must not run unrelated city SSR checks')
   assert.equal(plan.tests.includes('local-landmark-discovery.test.mjs'), false, 'a global city addition does not change local landmark clusters')
@@ -247,8 +247,7 @@ test('registry schema changes validate local discovery contracts without global 
 test("Roman Forum route selects its focused localized landing-page test", () => {
   const plan = selectTestPlan(['functions/[lang]/places/italy/rome/roman-forum.js'])
   assert.ok(plan.tests.includes('roman-forum.test.mjs'))
-  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
-  assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
+  assert.deepEqual(plan.tests, ['roman-forum.test.mjs'])
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, false)
 })
