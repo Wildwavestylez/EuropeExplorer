@@ -383,6 +383,7 @@ const loaders = {
   "sk-snina": () => import("../../data/geography/relations/sk-snina.json", { assert: { type: "json" } }),
   "sk-spania-dolina": () => import("../../data/geography/relations/sk-spania-dolina.json", { assert: { type: "json" } }),
   "sk-spisska-bela": () => import("../../data/geography/relations/sk-spisska-bela.json", { assert: { type: "json" } }),
+  "sk-spisska-stara-ves": () => import("../../data/geography/relations/sk-spisska-stara-ves.json", { assert: { type: "json" } }),
   "sk-spisske-podhradie": () => import("../../data/geography/relations/sk-spisske-podhradie.json", { assert: { type: "json" } }),
   "sk-stara-lubovna": () => import("../../data/geography/relations/sk-stara-lubovna.json", { assert: { type: "json" } }),
   "sk-stropkov": () => import("../../data/geography/relations/sk-stropkov.json", { assert: { type: "json" } }),
