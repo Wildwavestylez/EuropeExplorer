@@ -1,5 +1,5 @@
 {
-  "registry_version": 571,
+  "registry_version": 572,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -20043,6 +20043,54 @@
       ],
       "created_from": "city_landing_page",
       "editorial_notes": "Mladé průmyslové město v okrese Poprad na řece Poprad, pod Vysokými Tatrami a v blízkosti Kozích chrbtů. Vzniklo roku 1934, kdy firma Baťa ze Zlína založila závod na výrobu viskózových vláken; název je odvozen od Slovenská viskózová továreň. Urbanistický plán z roku 1935 navrhl architekt František L. Gahura. Výrazným dochovaným prvkem je Červená kolónia s typizovanými červenými cihlovými domky; v roce 1938 zde stálo 16 rodinných domů, 32 dvojdomů a tři internáty. Svit se stal samostatnou obcí roku 1946 a statut města získal 30. května 1962. Reprezentativní mapový bod a střed: 49.059817,20.194349; zoom 15. Hero fotografie: pohled na Svit a jeho okolí pod Tatrami, Ing. Mgr. Jozef Kotulič, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.svit.sk/mesto/o-meste/zakladne-udaje-o-meste/ ; https://www.svit.sk/navstevnik/co-navstivit/ ; https://www.svit.sk/mesto/aktuality/aktuality-mesta/zivot-v-meste/90-vyrocie-mesta-poznate-suvislosti-a-podmienky-zaciatkov-vystavby-svitu-3326sk.html ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_ac618152-576e-42f3-aa06-0d2a9186e28a ; https://commons.wikimedia.org/wiki/File:Mesto_Svit_20_Slovakia.jpg Discovery scope: global. The route exposes the reusable hero image as a PHOTO object for the generated destination discovery index."
+    },
+    {
+      "id": "sk-spisske-podhradie",
+      "name": "Spišské Podhradie",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/spisske-podhradie",
+      "source_file": "functions/[lang]/places/slovakia/spisske-podhradie.js",
+      "coordinates": {
+        "lat": 48.999804,
+        "lon": 20.752772
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Spišské Podhradie",
+        "de": "Spišské Podhradie",
+        "en": "Spišské Podhradie",
+        "es": "Spišské Podhradie",
+        "fr": "Spišské Podhradie",
+        "it": "Spišské Podhradie",
+        "nl": "Spišské Podhradie"
+      },
+      "aliases": [
+        "Spišské Podhradie",
+        "Spisske Podhradie",
+        "Spišské Podhradí",
+        "Kirchdrauf",
+        "Szepesváralja",
+        "Spišské Podhradie, Slovakia",
+        "Spišské Podhradie, Slovensko"
+      ],
+      "created_from": "city_landing_page",
+      "editorial_notes": "Historické město v okrese Levoča v Prešovském kraji, vzniklé jako podhradí Spišského hradu. Nejstarší dochovaná písemná zmínka pochází z roku 1249 (listina Bély IV. uvádí osadu Sasů pod hradem); v polovině 13. století se vyvinulo v samostatné město a roku 1321 je uváděno jako město. Němečtí kolonisté a řemeslníci podpořili obchod a cechy; nejstarší známý cech pláteníků je doložen roku 1385. Historické centrum se soustředí kolem Mariánského a Palešova náměstí; významné památky zahrnují renesanční radnici, Mariánský sloup z roku 1726, synagogu a kostel Narození Panny Marie. Od roku 1948 je součástí města Spišská Kapitula s katedrálou sv. Martina. Spišské Podhradie, Spišský hrad a Spišská Kapitula jsou součástí památkového komplexu zapsaného na seznam UNESCO v roce 1993. Mapový bod a střed: 48.999804,20.752772; zoom 16 (Mariánské náměstí / historické centrum). Hero fotografie: Spišský hrad a část Spišského Podhradí od Spišské Kapituly, Honza Groh, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.kulturapodhradie.sk/turisticke-informacne-centrum/viac-o-meste-spisske-podhradie/historia-mesta-marianske-namestie-a-spissky-hrad/ ; https://www.spisskepodhradie.sk/samosprava/rozvojovy-plan/profil-mesta/ ; https://www.kulturapodhradie.sk/turisticke-informacne-centrum/unesco/historicke-centrum-mesta-spisske-podhradie-12sk.html ; https://commons.wikimedia.org/wiki/File:Spišský_hrad_a_Spišské_Podhradie.jpg. Discovery scope: global. The route exposes reusable hero image metadata as PHOTO for the generated destination discovery index."
     }
   ],
   "version": 549
