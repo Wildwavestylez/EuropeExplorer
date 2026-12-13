@@ -1,5 +1,5 @@
 {
-  "registry_version": 603,
+  "registry_version": 604,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -21062,6 +21062,58 @@
       ],
       "editorial_notes": "Samostatná globální památková destinace bez umělé mateřské stránky malé obce Topoľa. Dřevěný řeckokatolický chrám se obvykle datuje kolem roku 1700; turistické zdroje jej označují jako chrám sv. Michaela archanděla, zatímco záznam slovenského památkového registru používá název chrám Stretnutia Pána so Simeonom. Proto veřejná stránka používá neutrální název Dřevěný chrám v Topoli. Roubená stavba bojkovského typu má tři prostory, kamenný základ a mohutnou šindelovou střechu. Uvnitř je čtyřřadý ikonostas z poloviny 18. století; areál obklopuje hřbitov a zahrnuje dřevěnou zvonici. Topoľa je rodištěm rusínského kněze a spisovatele Alexandra Duchnoviče; od roku 2012 je v předsíni chrámu expozice věnovaná jeho osobnosti a dějinám řeckokatolické církve. Reprezentativní souřadnice 49.0442, 22.3567 vycházejí z GPS Slovakia.travel. Fotografie Drevený chrám v Topoli.jpg, autor Plepo, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/topola ; https://presovregion.travel/vylet/dreveny-chram-topola/ ; https://karpatskecerkvi.org/pamiatky/dreveny-chram-topola/ ; https://karpatskecerkvi.org/dreveny-chram-v-topoli-vydava-svoje-dalsie-tajomstva/ ; https://www.pamiatky.sk/online-sluzby/registre-evidencie/register-bnkp ; https://commons.wikimedia.org/wiki/File:Dreven%C3%BD_chr%C3%A1m_v_Topoli.jpg",
       "created_from": "user-approved standalone global landmark destination",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-pieniny-prielom-dunajca",
+      "name": "Pieniny a Prielom Dunajca",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/pieniny-prielom-dunajca",
+      "source_file": "functions/[lang]/places/slovakia/pieniny-prielom-dunajca.js",
+      "coordinates": {
+        "lat": 49.3894445,
+        "lon": 20.4556945
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pieniny a Prielom Dunajca",
+        "de": "Pieninen und Dunajec-Durchbruch",
+        "en": "Pieniny and the Dunajec Gorge",
+        "es": "Pieniny y el desfiladero del Dunajec",
+        "fr": "Pieniny et les gorges du Dunajec",
+        "it": "Pieniny e gola del Dunajec",
+        "nl": "Pieniny en de Dunajec-kloof"
+      },
+      "aliases": [
+        "Pieniny",
+        "Prielom Dunajca",
+        "Pieninský národný park",
+        "Národný park Pieniny",
+        "Pieniny National Park",
+        "Dunajec Gorge",
+        "Dunajec River Gorge",
+        "Dunajec Canyon",
+        "Pieniński Przełom Dunajca",
+        "Pieninen",
+        "Pieniny Mountains"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace bez mateřské stránky města; kombinuje slovenskou část Pienin a hlavní turistický úsek soutěsky Dunajce na slovensko-polské hranici, nikoli celý Dunajec jako říční tok. Slovenský Pieninský národní park byl vyhlášen 16. ledna 1967 a Slovakia.travel jej popisuje jako nejmenší slovenský národní park a druhý nejstarší. Dunajec protéká pohraničním územím; známý raftingový úsek vede z Červeného Kláštora směrem k Lesnici a tradiční plavení na dřevěných vorech je turistickou atrakcí od poloviny 19. století. Na polské straně je výraznou dominantou masiv Trzy Korony (Tři koruny), na slovenské straně Haligovské skaly s vápencovými dutinami a jeskyněmi. Oblast lze poznávat také po Pieninské cestě pěšky a na kole; součástí krajiny jsou lesy, louky, vzácné druhy rostlin a živočichů a goralská kultura Zamaguria. Reprezentativní bod 49.3894445,20.4556945 je středový orientační bod mezi oficiálně uváděným výchozím místem Červený Kláštor (49.391667,20.405278) a bodem NP u Lesnice (49.387222,20.506111); mapový výřez zoom 13. Hero fotografie: Widok z Sokolicy w Pieninach, Dunajec i Tatry, autor Jakub Hałun, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/national-park-of-pieniny ; https://slovakia.travel/en/the-gorge-of-the-dunajec-and-the-haligovske-skaly-rocks-pieniny ; https://slovakia.travel/en/wood-rafting ; https://life.pieninypn.pl/en/1108/0/tourist-trails.html ; https://regiontatry.sk/en/objekty/pieniny ; https://www.krasneslovensko.eu/presovsky-kraj/pieninska-cyklotrasa-cerveny-klastor-lesnica ; https://commons.wikimedia.org/wiki/File:Widok_z_Sokolicy_w_Pieninach,_Dunajec_i_Tatry,_20231014_1157_2424.jpg",
+      "created_from": "natural_place_landing_page",
       "discovery_scope": "global"
     }
   ],
