@@ -347,7 +347,8 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   const requireMatch = (pattern, label) => {
     if (!pattern.test(html)) failures.push(label)
   }
-  const count = (pattern) => (html.match(pattern) || []).length
+  const count = (pattern) => (html.match(pattern) || [  { file: 'slovakia/muranska-planina.js', slug: '/places/slovakia/muranska-planina', name: 'Muránska planina', lat: '48.772222', lon: '20.021389', mapLat: '48.772222', mapLon: '20.021389', entityType: 'Park' },
+]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
   requireMatch(/<title>[^<]+<\/title>/, 'non-empty SEO title')
