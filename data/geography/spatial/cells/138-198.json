@@ -194,6 +194,37 @@
       "publication_status": "published"
     },
     {
+      "id": "sk-kremnica",
+      "name": "Kremnica",
+      "route": "/places/slovakia/kremnica",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.705468,
+        "lon": 18.91602
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kremnica",
+        "de": "Kremnitz",
+        "en": "Kremnica",
+        "es": "Kremnica",
+        "fr": "Kremnica",
+        "it": "Kremnica",
+        "nl": "Kremnica"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-levice",
       "name": "Levice",
       "route": "/places/slovakia/levice",

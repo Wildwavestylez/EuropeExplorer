@@ -320,6 +320,7 @@ const loaders = {
   "sk-komarno": () => import("../../data/geography/relations/sk-komarno.json", { assert: { type: "json" } }),
   "sk-kosice": () => import("../../data/geography/relations/sk-kosice.json", { assert: { type: "json" } }),
   "sk-krasno-nad-kysucou": () => import("../../data/geography/relations/sk-krasno-nad-kysucou.json", { assert: { type: "json" } }),
+  "sk-kremnica": () => import("../../data/geography/relations/sk-kremnica.json", { assert: { type: "json" } }),
   "sk-krupina": () => import("../../data/geography/relations/sk-krupina.json", { assert: { type: "json" } }),
   "sk-kysucke-nove-mesto": () => import("../../data/geography/relations/sk-kysucke-nove-mesto.json", { assert: { type: "json" } }),
   "sk-levice": () => import("../../data/geography/relations/sk-levice.json", { assert: { type: "json" } }),
