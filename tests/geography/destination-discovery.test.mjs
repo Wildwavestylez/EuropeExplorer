@@ -5,6 +5,7 @@ import relations from "./relation-shard-fixture.mjs";
 import {destinationDiscoveryHtml} from "../../functions/_lib/destination-discovery.js";
 import {localClusterDiscoveryHtml,localLandmarkDiscoveryHtml} from "../../functions/_lib/local-cluster-discovery.js";
 import {getLocalLandmarkRelations} from "../../functions/_lib/local-relations-loader.js";
+import {getDestinationRelations} from "../../functions/_lib/relations-loader.js";
 import ladispoliRelations from "../../data/geography/relations/it-ladispoli.json" with { type: "json" };
 import {onRequest} from "../../functions/[lang]/places/_middleware.js";
 import {inspectDestinationHtml} from "./destination-page-contract.mjs";
@@ -15,6 +16,7 @@ const tivoliRoute=await import("../../functions/[lang]/places/italy/tivoli.js");
 const cerveteriRoute=await import("../../functions/[lang]/places/italy/cerveteri.js");
 const pragueRoute=await import("../../functions/[lang]/places/czechia/prague.js");
 const bratislavaRoute=await import("../../functions/[lang]/places/slovakia/bratislava.js");
+const kremnicaRoute=await import("../../functions/[lang]/places/slovakia/kremnica.js");
 const eligible=d=>d.record_status==="active"&&["source_implemented","published"].includes(d.publication_status);
 const global=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope!=="local_cluster");
 const local=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope==="local_cluster");
@@ -313,5 +315,27 @@ test("Bratislava is a global city hub with a separate localized index of its imp
   const ufoLocal=ufoRendered.match(/<section id="destination-local-landmarks"[\s\S]*?<\/section>/)?.[0]||"";
   for(const peer of ufoPeers)assert.ok(ufoLocal.includes('href="/'+lang+peer.route+'"'),lang+" UFO links to nearest landmark "+peer.id);
 
+ }
+});
+
+
+test("Kremnica renders seven localized pages and joins the generated global nearest-eight network",async()=>{
+ const city=registry.destinations.find(d=>d.id==="sk-kremnica");
+ assert.ok(city,"Kremnica is registered");
+ assert.equal(city.discovery_scope,"global");
+ assert.equal(city.parent_id,null);
+ const peers=await getDestinationRelations(city.id);
+ assert.ok(peers,"Kremnica generated relation shard loads");
+ for(const lang of locales){
+  assert.equal(peers[lang]?.length,8,lang+" Kremnica has eight nearest destinations");
+  const response=await kremnicaRoute.onRequestGet({params:{lang}});
+  assert.equal(response.status,200,lang);
+  const html=await response.text();
+  const failures=inspectDestinationHtml(html,{locale:lang,slug:city.route,name:"Kremnica",lat:"48.705468",lon:"18.916020",mapLat:"48.705468",mapLon:"18.916020",entityType:"City"});
+  assert.deepEqual(failures,[],lang+" Kremnica page contract: "+failures.join(", "));
+  assert.ok(html.includes("Ladislav Luppa")&&html.includes("CC BY-SA 4.0"),lang+" credited hero photograph");
+  assert.ok(html.includes('id="destination-discovery"'),lang+" global discovery section");
+  assert.ok(html.includes('/'+lang+'/places/slovakia/banska-bystrica-region'),lang+" regional breadcrumb");
+  for(const peer of peers[lang])assert.ok(html.includes('href="/'+lang+peer.route+'"'),lang+" nearest destination "+peer.id);
  }
 });
