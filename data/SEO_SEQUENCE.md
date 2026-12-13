@@ -154,7 +154,7 @@ První společně potvrzené destinace v pořadí výroby:
 137. Nové Zámky — HOTOVO
 138. Šaľa
 139. Topoľčany — HOTOVO
-140. Zlaté Moravce
+140. Zlaté Moravce — HOTOVO
 141. Štúrovo
 142. Kolárovo
 143. Šurany
