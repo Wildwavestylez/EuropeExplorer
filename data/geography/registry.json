@@ -1,5 +1,5 @@
 {
-  "registry_version": 555,
+  "registry_version": 556,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -19348,6 +19348,52 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-bardejov",
+      "name": "Bardejov",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/bardejov",
+      "source_file": "functions/[lang]/places/slovakia/bardejov.js",
+      "coordinates": {
+        "lat": 49.292222,
+        "lon": 21.276389
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bardejov",
+        "de": "Bardejov",
+        "en": "Bardejov",
+        "es": "Bardejov",
+        "fr": "Bardejov",
+        "it": "Bardejov",
+        "nl": "Bardejov"
+      },
+      "aliases": [
+        "Bardejov, Slovakia",
+        "Bardejov, Slovensko",
+        "Bartfeld",
+        "Bardejów",
+        "Bártfa"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Historické obchodní město v Šariši na karpatské trase mezi Uherskem a Polskem; první písemná zmínka pochází z roku 1241. Pravidelné Radničné námestie obklopují měšťanské domy, uprostřed stojí radnice z let 1505–1509 a na severní straně gotická bazilika sv. Egídia s jedenácti pozdně gotickými křídlovými oltáři. Zachovalo se středověké opevnění s branami a baštami i židovské suburbium se synagogou z 18. století, rituálními lázněmi a shromažďovacím domem. Historické centrum a židovská čtvrť byly společně zapsány na seznam UNESCO roku 2000. Souřadnice města dle Slovakia.travel: 49°17′32″ N, 21°16′35″ E; mapový výřez míří na Radničné námestie (49.292222, 21.276389; zoom 17). Zdroje: https://whc.unesco.org/en/list/973 ; https://slovakia.travel/en/bardejov-town-monument-reserve ; https://www.visitbardejov.sk/en/monuments ; https://commons.wikimedia.org/wiki/File:Radničné_námestie_Bardejov_(2009).JPG"
     }
   ],
   "version": 545

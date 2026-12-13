@@ -1266,7 +1266,9 @@
       "type": "administrative",
       "record_status": "active",
       "publication_status": "source_implemented",
-      "destination_ids": [],
+      "destination_ids": [
+        "sk-bardejov"
+      ],
       "child_region_ids": [],
       "supported_languages": [
         "cs",
@@ -1302,7 +1304,7 @@
           49.6
         ]
       },
-      "editorial_notes": "Administrativní kraj na severovýchodě Slovenska s 13 okresy a rozlohou přibližně 8 974 km². Na severu sousedí s Polskem, na východě s Ukrajinou. Zahrnuje Vysoké Tatry a historický Spiš, Šariš s Bardejovem, Pieniny, severní pohraničí a Horný Zemplín s Poloninami. Kraj je známý památkami UNESCO v Levoči a na Spiši, historickým Bardejovem, dřevěnými chrámy a bukovými pralesy Polonin. Samostatné městské průvodce pro tento kraj zatím nejsou v registru dokončených destinací; destination_ids zůstává prázdné a odkazy se doplní až po vytvoření odpovídajících stránek.",
+      "editorial_notes": "Administrativní kraj na severovýchodě Slovenska s 13 okresy a rozlohou přibližně 8 974 km². Na severu sousedí s Polskem, na východě s Ukrajinou. Zahrnuje Vysoké Tatry a historický Spiš, Šariš s Bardejovem, Pieniny, severní pohraničí a Horný Zemplín s Poloninami. Kraj je známý památkami UNESCO v Levoči, na Spiši a v historickém Bardejově, dřevěnými chrámy a bukovými pralesy Polonin. Samostatný městský průvodce Bardejovem je zařazen do destination_ids; další městské průvodce budou doplňovány po dokončení jednotlivých stránek.",
       "created_from": "slovakia_regional_hub",
       "deployment_verified": false,
       "indexing_status": "unknown",
