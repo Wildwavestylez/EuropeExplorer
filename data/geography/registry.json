@@ -1,5 +1,5 @@
 {
-  "registry_version": 594,
+  "registry_version": 595,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -20863,6 +20863,56 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-dreveny-chram-bodruzal",
+      "name": "Dřevěný chrám v Bodružalu",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/dreveny-chram-bodruzal",
+      "source_file": "functions/[lang]/places/slovakia/dreveny-chram-bodruzal.js",
+      "coordinates": {
+        "lat": 49.35275,
+        "lon": 21.70744
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dřevěný chrám v Bodružalu",
+        "de": "Holzkirche von Bodružal",
+        "en": "Wooden Church of Bodružal",
+        "es": "Iglesia de madera de Bodružal",
+        "fr": "Église en bois de Bodružal",
+        "it": "Chiesa lignea di Bodružal",
+        "nl": "Houten kerk van Bodružal"
+      },
+      "aliases": [
+        "Dřevěný chrám v Bodružalu",
+        "Chrám svatého Mikuláša",
+        "Bodružal wooden church",
+        "Church of St Nicholas, Bodružal",
+        "Holzkirche von Bodružal",
+        "Iglesia de madera de Bodružal",
+        "Église en bois de Bodružal",
+        "Chiesa lignea di Bodružal",
+        "Houten kerk van Bodružal"
+      ],
+      "created_from": "user-approved standalone global landmark destination",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná globální památková destinace bez umělé mateřské stránky malé obce Bodružal. Řeckokatolický chrám svatého Mikuláše byzantského obřadu byl postaven roku 1658 jako trojdílná roubená stavba s trojicí věží a šindelovou střechou. V interiéru se zachovaly zbytky nástěnných maleb z poloviny 18. století; ikonostas a ikony pocházejí z konce 18. století. Nejstarší zvon je datován rokem 1759. Areál byl komplexně rekonstruován roku 2004 a roku 2008 zapsán jako součást sériové památky UNESCO Wooden Churches of the Slovak part of the Carpathian Mountain Area. Souřadnice 49.35275, 21.70744 podle Slovakia.travel a UNESCO. Fotografie Bodruzal - Saint Nicholas Church.jpg, autor Ingo Mehling, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/places-to-go/charming-slovakia/st-nicolas-wooden-church-in-bodruzal ; https://whc.unesco.org/en/list/1273/maps/ ; https://drevenechramy.sk/en/drevene-chramy/svidnik-a-okolie/bodruzal/ ; https://commons.wikimedia.org/wiki/File:Bodruzal_-_Saint_Nicholas_Church.jpg"
     }
   ],
   "version": 552
