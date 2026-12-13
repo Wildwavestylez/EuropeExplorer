@@ -130,6 +130,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-vysoke-tatry",
+      "name": "Vysoké Tatry",
+      "route": "/places/slovakia/vysoke-tatry",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.140556,
+        "lon": 20.223611
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vysoké Tatry",
+        "de": "Hohe Tatra",
+        "en": "High Tatras",
+        "es": "Altos Tatras",
+        "fr": "Hautes Tatras",
+        "it": "Alti Tatra",
+        "nl": "Hoge Tatra"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
