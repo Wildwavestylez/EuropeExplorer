@@ -1,5 +1,5 @@
 {
-  "registry_version": 460,
+  "registry_version": 461,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -16514,6 +16514,52 @@
         "Tvrdošín, Žilina Region, Slovakia"
       ],
       "editorial_notes": "Samostatná městská destinace Žilinského kraje v historické Horní Oravě. Město je doloženo roku 1265 jako mýtnice na obchodní cestě mezi Baltským a Jaderským mořem; král Ludvík I. mu roku 1369 udělil městská, jarmareční a tržní práva. Historické centrum se soustředí kolem Trojičného náměstí s kostelem Nejsvětější Trojice a městským domem postaveným v letech 1872–1875. K městu patří také horské Oravice s termálními prameny. Reprezentativní souřadnice 49.333178, 19.554806 odpovídají historickému centru na Trojičném náměstí; mapový výřez míří na stejné náměstí při zoomu 17. Hero fotografie Mestský dom.jpg, autor Cvmu123, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.tvrdosin.sk/mesto/ ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_76c37cb9-212d-4541-bcb4-b04d50f7a922 ; https://www.tvrdosin.sk/mesto/pamiatky/narodne-kulturne-pamiatky/ ; https://commons.wikimedia.org/wiki/File:Mestský_dom.jpg Městský dům na Trojičném náměstí, dnešní sídlo městského úřadu, byl postaven v letech 1872–1875.",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-krasno-nad-kysucou",
+      "name": "Krásno nad Kysucou",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/krasno-nad-kysucou",
+      "source_file": "functions/[lang]/places/slovakia/krasno-nad-kysucou.js",
+      "coordinates": {
+        "lat": 49.39572,
+        "lon": 18.83431
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Krásno nad Kysucou",
+        "de": "Krásno nad Kysucou",
+        "en": "Krásno nad Kysucou",
+        "es": "Krásno nad Kysucou",
+        "fr": "Krásno nad Kysucou",
+        "it": "Krásno nad Kysucou",
+        "nl": "Krásno nad Kysucou"
+      },
+      "aliases": [
+        "Krasno nad Kysucou",
+        "Krásno",
+        "Krasna",
+        "Krásno nad Kysucou, Slovakia",
+        "Krásno nad Kysucou, Žilina Region, Slovakia"
+      ],
+      "editorial_notes": "Samostatná městská destinace historického regionu Kysuce v Žilinském kraji. První písemná zmínka o Krásne pochází z roku 1325; městský statut získalo 1. září 2001. Leží na soutoku Kysuce a Bystrice. Mezi charakteristické památky patří kostel sv. Ondřeje z roku 1789 s pozdně gotickou Madonou s dítětem z konce 15. století, kamenný most U Blažkov z první poloviny 19. století, železobetonový most přes Bystrici z roku 1891 a rozhledna U Jantov otevřená roku 2020 na vrchu Diel. Reprezentativní souřadnice 49.39572, 18.83431 vycházejí z geonames.org/3059289; mapový výřez míří na městské centrum při zoomu 16. Hero fotografie panoramatického pohledu na město z kopce Diel, autor Kuc-kuc-Hm, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.mestokrasno.sk/novinky-z-mesta/2026/krasno-oslavilo-25-rokov-mestskeho-pribehu.html ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_d2451872-2c23-4f24-b052-5f741a4bc8ea ; https://www.mestokrasno.sk/o-meste/pamiatky.html ; https://www.mestokrasno.sk/o-meste/rozhladna-u-jantov.html ; https://commons.wikimedia.org/wiki/File:First_View_on_the_town_Krasno_nad_Kysucou,_Slovakia.jpg",
       "created_from": "new_city_landing_page",
       "discovery_scope": "global"
     }
