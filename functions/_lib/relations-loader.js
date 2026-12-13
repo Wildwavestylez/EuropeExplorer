@@ -380,6 +380,7 @@ const loaders = {
   "sk-smolenice": () => import("../../data/geography/relations/sk-smolenice.json", { assert: { type: "json" } }),
   "sk-snina": () => import("../../data/geography/relations/sk-snina.json", { assert: { type: "json" } }),
   "sk-spania-dolina": () => import("../../data/geography/relations/sk-spania-dolina.json", { assert: { type: "json" } }),
+  "sk-spisske-podhradie": () => import("../../data/geography/relations/sk-spisske-podhradie.json", { assert: { type: "json" } }),
   "sk-stara-lubovna": () => import("../../data/geography/relations/sk-stara-lubovna.json", { assert: { type: "json" } }),
   "sk-stropkov": () => import("../../data/geography/relations/sk-stropkov.json", { assert: { type: "json" } }),
   "sk-stupava": () => import("../../data/geography/relations/sk-stupava.json", { assert: { type: "json" } }),
