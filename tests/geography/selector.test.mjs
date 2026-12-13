@@ -35,7 +35,7 @@ test('spatial implementation changes select spatial work without unrelated city 
 
 test('shared destination discovery changes select comprehensive registry-wide integration checks', () => {
   const plan = selectTestPlan(['functions/_lib/destination-discovery.js'])
-  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.equal(plan.tests.includes('destination-discovery.test.mjs'), false)
   assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
   assert.equal(plan.tests.includes('litomysl.test.mjs'), false)
   assert.equal(plan.tests.includes('chrudim.test.mjs'), false)
@@ -123,11 +123,12 @@ test('spatial implementation changes select their dedicated validation group wit
 
 test('destination registry changes regenerate geography without re-testing unrelated city pages', () => {
   const plan = selectTestPlan(['data/geography/registry.json'])
-  assert.deepEqual(plan.tests, ['destination-discovery.test.mjs', 'local-landmark-discovery.test.mjs'])
-  assert.equal(plan.tests.length,2,"registry changes select only the two focused discovery suites")
+  assert.deepEqual(plan.tests, [])
+  assert.equal(plan.tests.includes('destination-discovery.test.mjs'), false, 'a new global city must not run unrelated city SSR checks')
+  assert.equal(plan.tests.includes('local-landmark-discovery.test.mjs'), false, 'a global city addition does not change local landmark clusters')
   assert.equal(plan.runSpatial, true)
   assert.equal(plan.runSpatialTests, false)
-  assert.equal(plan.runLocal, true)
+  assert.equal(plan.runLocal, false)
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, false)
 })
@@ -174,7 +175,7 @@ test('combined destination and shared discovery changes merge only their require
 test("Trevi Fountain route selects its focused localized landing-page test", () => {
   const plan = selectTestPlan(['functions/[lang]/places/italy/rome/trevi-fountain.js'])
   assert.ok(plan.tests.includes('trevi-fountain.test.mjs'))
-  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.equal(plan.tests.includes('destination-discovery.test.mjs'), false)
   assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, false)
@@ -183,7 +184,7 @@ test("Trevi Fountain route selects its focused localized landing-page test", () 
 test("Pantheon route selects its focused localized landing-page test", () => {
   const plan = selectTestPlan(['functions/[lang]/places/italy/rome/pantheon.js'])
   assert.ok(plan.tests.includes('pantheon.test.mjs'))
-  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.equal(plan.tests.includes('destination-discovery.test.mjs'), false)
   assert.ok(plan.tests.includes('pages-functions-relations.test.mjs'))
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, false)
@@ -197,8 +198,7 @@ test("local-cluster renderer and Rome hub use targeted navigation tests", () => 
   assert.equal(localRenderer.runBuild, true)
 
   const rome = selectTestPlan(['functions/[lang]/places/italy/rome.js'])
-  assert.ok(rome.tests.includes('destination-discovery.test.mjs'))
-  assert.ok(rome.tests.includes('pages-functions-relations.test.mjs'))
+  assert.deepEqual(rome.tests, [])
   assert.equal(rome.runFullGeography, false)
   assert.equal(rome.runBuild, true)
 })
@@ -211,20 +211,20 @@ test('local landmark generation changes select isolated local checks without reb
   assert.ok(generator.tests.includes('local-landmark-discovery.test.mjs'))
 
   const registry = selectTestPlan(['data/geography/registry.json'])
-  assert.equal(registry.runLocal, true)
+  assert.equal(registry.runLocal, false)
   assert.equal(registry.runSpatial, true)
   assert.equal(registry.runSpatialTests, false)
-  assert.ok(registry.tests.includes('local-landmark-discovery.test.mjs'))
+  assert.equal(registry.tests.includes('local-landmark-discovery.test.mjs'), false)
 })
 
 test('a local-only registry addition rebuilds the isolated landmark graph without global spatial work', () => {
-  const plan = selectTestPlan(['data/geography/registry.json'], { globalRegistryChanged: false })
+  const plan = selectTestPlan(['data/geography/registry.json'], { globalRegistryChanged: false, localRegistryChanged: true })
   assert.equal(plan.runLocal, true)
   assert.equal(plan.runSpatial, false)
   assert.equal(plan.runSpatialTests, false)
   assert.equal(plan.runBuild, true)
   assert.ok(plan.tests.includes('local-landmark-discovery.test.mjs'))
-  assert.ok(plan.tests.includes('destination-discovery.test.mjs'))
+  assert.equal(plan.tests.includes('destination-discovery.test.mjs'), false)
 })
 
 test('local discovery validator changes do not rebuild global spatial shards', () => {
