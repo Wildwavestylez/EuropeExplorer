@@ -199,7 +199,7 @@ První společně potvrzené destinace v pořadí výroby:
 182. Prešov — HOTOVO
 183. Sabinov — HOTOVO
 184. Snina — HOTOVO
-185. Stará Ľubovňa
+185. Stará Ľubovňa — HOTOVO
 186. Stropkov
 187. Svidník
 188. Vranov nad Topľou
