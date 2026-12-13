@@ -1,5 +1,5 @@
 {
-  "registry_version": 532,
+  "registry_version": 533,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -18916,6 +18916,53 @@
         "Château de Fiľakovo"
       ],
       "editorial_notes": "Výrazná samostatná památka nad městem Fiľakovo v okrese Lučenec, Banskobystrický kraj. Hrad stojí na sopečném tufovém bradle, pozůstatku vulkanického kráteru. První písemná zmínka 1242; roku 1554 jej dobyli Osmané a stal se centrem fiľakovského sandžaku, zpět do uherských rukou se dostal 1593. Roku 1682 vyhořel při obléhání vojsky Imricha Thökölyho. V srpnu 2008 byla v zastřešené Bebekově baště otevřena stálá expozice Hradního muzea. Souřadnice: geotag fotografie Ladislava Luppy na Wikimedia Commons, 48.271614, 19.825347. Ověřené zdroje: https://slovakia.travel/en/the-castle-of-filakovo ; https://www.hradfilakovo.sk/historia.html ; https://www.filakovo.sk/narodne-kulturne-pamiatky.html. Fotografie: https://commons.wikimedia.org/wiki/File:Fiľakovo_-_hrad.jpg (Ladislav Luppa, CC BY-SA 3.0). Samostatná globální destinace, protože v registru není samostatná městská landing page Fiľakova; nepřiřazovat k Lučenci jako falešnému parent hubu.",
+      "created_from": "seo_sequence",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-modry-kamen",
+      "name": "Hrad Modrý Kameň",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-modry-kamen",
+      "source_file": "functions/[lang]/places/slovakia/hrad-modry-kamen.js",
+      "coordinates": {
+        "lat": 48.24369,
+        "lon": 19.33328
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Modrý Kameň",
+        "de": "Burg Modrý Kameň",
+        "en": "Modrý Kameň Castle",
+        "es": "Castillo de Modrý Kameň",
+        "fr": "Château de Modrý Kameň",
+        "it": "Castello di Modrý Kameň",
+        "nl": "Kasteel Modrý Kameň"
+      },
+      "aliases": [
+        "Modrý Kameň Castle",
+        "Modry Kamen Castle",
+        "Burg Blauenstein",
+        "Blauenstein",
+        "Castello di Modrý Kameň",
+        "Château de Modrý Kameň"
+      ],
+      "editorial_notes": "Samostatná významná památka v městečku Modrý Kameň, okres Veľký Krtíš, Banskobystrický kraj. Hrad stojí na skalním bradle na úpatí Kalvárskeho vrchu, přibližně 350 m n. m. První písemná zmínka je podle oficiální historie hradu z roku 1285; s hradem je téměř šest století spojován rod Balašovců. Osmané hrad dobyli 15. 7. 1575 po třídenním obléhání; císařská vojska jej znovu obsadila 15. 12. 1593 a ustupující Turci jej poškodili. Po dalším období válek a požáru v roce 1711 zůstala horní gotická část ruinou. V předhradí vznikl barokní kaštieľ, jehož hlavní stavbu dal v roce 1730 postavit Pavol II. Balaša s matkou Máriou Perényi; v roce 1759 přibyla kaple sv. Anny. Od roku 2002 je zde specializované muzeum SNM – Múzeum bábkarských kultúr a hračiek, jediné svého druhu na Slovensku. Souřadnice přesné polohy hradu: 48.243690, 19.333280 (geotag snímku Ladislava Luppy na Wikimedia Commons; Slovakia.travel uvádí zaokrouhlené GPS 48°14'40\"N 19°19'59\"E). Zdroje: https://hradmodrykamen.sk/historia-muzea-a-hradu-modry-kamen/ ; https://slovakia.travel/en/the-modry-kamen-castle ; https://www.snm.sk/muzea-snm/muzeum-babkarskych-kultur-a-hraciek/muzeum-babkarskych-kultur-a-hraciek/o-muzeu. Fotografie: https://commons.wikimedia.org/wiki/File:Modr%C3%BD_Kame%C5%88_-_hrad.jpg (Ladislav Luppa, CC BY-SA 4.0). Samostatná globální destinace, protože v registru není samostatná městská landing page Modrého Kameňa; parent_id null, nevytvářet falešný parent.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
     }
