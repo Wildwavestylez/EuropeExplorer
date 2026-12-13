@@ -37,6 +37,37 @@
       },
       "record_status": "active",
       "publication_status": "published"
+    },
+    {
+      "id": "sk-medzilaborce",
+      "name": "Medzilaborce",
+      "route": "/places/slovakia/medzilaborce",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.2689,
+        "lon": 21.905
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Medzilaborce",
+        "de": "Medzilaborce",
+        "en": "Medzilaborce",
+        "es": "Medzilaborce",
+        "fr": "Medzilaborce",
+        "it": "Medzilaborce",
+        "nl": "Medzilaborce"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
