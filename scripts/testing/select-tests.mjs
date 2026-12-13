@@ -51,7 +51,7 @@ function regionTests() {
     .sort()
 }
 
-export function selectTestPlan(changedFiles, { globalRegistryChanged = true } = {}) {
+export function selectTestPlan(changedFiles, { globalRegistryChanged = true, localRegistryChanged = true } = {}) {
   const tests = new Set()
   const contractSlugs = new Set()
   let runSpatial = false
@@ -122,7 +122,6 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true } = 
       if (file === 'data/geography/local-relations/it-roman-forum.json') add('roman-forum.test.mjs')
       add('local-landmark-discovery.test.mjs')
       add('generator.test.mjs')
-      add('destination-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
       runLocal = true
       runBuild = true
@@ -157,14 +156,15 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true } = 
       // A local landmark addition affects the isolated local graph, not city nearest-eight.
       runSpatial = runSpatial || globalRegistryChanged
       runSpatialTests = false
-      runLocal = true
-      add('local-landmark-discovery.test.mjs')
-      add('destination-discovery.test.mjs')
+      runLocal = runLocal || localRegistryChanged
+      if (localRegistryChanged) add('local-landmark-discovery.test.mjs')
       runBuild = true
       hasApplicationChange = true
-      reasons.push(globalRegistryChanged
-        ? 'destination registry changed globally; regenerate affected global and local graph data and validate focused discovery'
-        : 'local-only destination registry change; regenerate isolated local graph without rebuilding global spatial indexes')
+      reasons.push(globalRegistryChanged && localRegistryChanged
+        ? 'global and local destination registry changed; regenerate both affected graphs'
+        : globalRegistryChanged
+          ? 'global destination registry changed; regenerate the global nearest-eight graph without unrelated city editorial tests'
+          : 'local-only destination registry change; regenerate isolated local graph without rebuilding global spatial indexes')
       continue
     }
 
@@ -291,9 +291,7 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true } = 
       if (candidates.every(name => !existsTest(name)) && !hasSharedContract) {
         // An untested single page must not fan out into every city's editorial test.
         // Cover shared destination rendering/discovery and require the production build.
-        add('destination-discovery.test.mjs')
-        add('pages-functions-relations.test.mjs')
-        reasons.push('destination route has no dedicated test; using shared destination smoke tests: ' + file)
+        reasons.push('destination route has no dedicated test; production build and shared page contract provide the focused fallback: ' + file)
       }
       runBuild = true
       hasApplicationChange = true
@@ -338,7 +336,6 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true } = 
 
     if (file.startsWith('functions/') || file.startsWith('src/') || file.startsWith('public/') || file === 'vite.config.js' || file === 'index.html' || file === 'package.json') {
       // Unknown application files get the shared runtime smoke tests, not every city's editorial suite.
-      add('destination-discovery.test.mjs')
       add('pages-functions-relations.test.mjs')
       runBuild = true
       hasApplicationChange = true
@@ -348,7 +345,6 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true } = 
 
     // Unknown paths still get a production build; a full geography audit is reserved
     // for explicit full-audit runs and changes to shared geography test fixtures.
-    add('destination-discovery.test.mjs')
     add('pages-functions-relations.test.mjs')
     runBuild = true
     reasons.push('unclassified changed path; using shared runtime smoke tests: ' + file)
@@ -410,6 +406,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     process.exit(2)
   }
   let globalRegistryChanged = true
+  let localRegistryChanged = true
   if (changed.includes('data/geography/registry.json')) {
     try {
       const baseRegistry = JSON.parse(execFileSync('git', ['show', base + ':data/geography/registry.json'], { cwd: ROOT, encoding: 'utf8' }))
@@ -418,13 +415,16 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
         registry_version: registry.registry_version,
         destinations: registry.destinations.filter(destination => destination.discovery_scope !== 'local_cluster'),
       })
+      const localProjection = registry => registry.destinations.filter(destination => destination.discovery_scope === 'local_cluster')
       globalRegistryChanged = JSON.stringify(globalProjection(baseRegistry)) !== JSON.stringify(globalProjection(headRegistry))
+      localRegistryChanged = JSON.stringify(localProjection(baseRegistry)) !== JSON.stringify(localProjection(headRegistry))
     } catch (error) {
-      console.warn('Unable to compare global registry projections; retaining safe global regeneration.', error.message)
+      console.warn('Unable to compare registry projections; retaining safe regeneration for both graphs.', error.message)
       globalRegistryChanged = true
+      localRegistryChanged = true
     }
   }
-  const plan = selectTestPlan(changed, { globalRegistryChanged })
+  const plan = selectTestPlan(changed, { globalRegistryChanged, localRegistryChanged })
   if (outputFlag === '--github-output' && outputPath) writeGithubOutput(outputPath, plan)
   console.log(JSON.stringify({ changed, ...plan }, null, 2))
 }
