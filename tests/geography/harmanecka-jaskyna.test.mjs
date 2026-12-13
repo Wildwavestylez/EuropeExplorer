@@ -48,3 +48,8 @@ test("Harmanecká Cave joins the Banská Bystrica landmark nearest-eight group",
  assert.ok(hubCards.includes('href="/cs/places/slovakia/lupciansky-hrad"'));
  assert.ok(hubCards.includes('href="/cs/places/slovakia/hronsek"'));
 });
+
+test("Harmanecká Cave rejects unsupported language variants",async()=>{
+ const response=await route.onRequestGet({params:{lang:"pl"}});
+ assert.equal(response.status,404);
+});
