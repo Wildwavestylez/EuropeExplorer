@@ -16,6 +16,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
 
   { file: 'slovakia/spania-dolina.js', slug: '/places/slovakia/spania-dolina', name: 'Špania Dolina', lat: '48.807500', lon: '19.133889', mapLat: '48.807613', mapLon: '19.133416', entityType: 'City' },
   { file: 'slovakia/hrinova.js', slug: '/places/slovakia/hrinova', name: 'Hriňová', lat: '48.573333', lon: '19.522778', mapLat: '48.579390', mapLon: '19.527200', entityType: 'City' },
+  { file: 'slovakia/donovaly.js', slug: '/places/slovakia/donovaly', name: 'Donovaly', lat: '48.880122', lon: '19.222458', mapLat: '48.8793', mapLon: '19.2239', entityType: 'City' },
   { file: 'slovakia/nova-bana.js', slug: '/places/slovakia/nova-bana', name: 'Nová Baňa', lat: '48.423859', lon: '18.639987', mapLat: '48.423859', mapLon: '18.639987', entityType: 'City' },
   { file: 'slovakia/zarnovica.js', slug: '/places/slovakia/zarnovica', name: 'Žarnovica', lat: '48.48123', lon: '18.71565', mapLat: '48.4830', mapLon: '18.7180', entityType: 'City' },
   { file: 'slovakia/ziar-nad-hronom.js', slug: '/places/slovakia/ziar-nad-hronom', name: 'Žiar nad Hronom', lat: '48.58512', lon: '18.86318', mapLat: '48.58512', mapLon: '18.86318', entityType: 'City' },
