@@ -37,6 +37,7 @@ export function localClusterDiscoveryHtml(lang,id){
 }
 
 const LANDMARK_PHOTOS={
+"sk-hronsek":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Hronsek_-_Dreven%C3%BD_artikul%C3%A1rny_kostol.jpg/1280px-Hronsek_-_Dreven%C3%BD_artikul%C3%A1rny_kostol.jpg",alt:"Wooden articular church in Hronsek"},
 "sk-vlkolinec":{src:"https://upload.wikimedia.org/wikipedia/commons/9/98/Vlkol%C3%ADnec_2020_2.jpg",alt:"Traditional timber houses in Vlkolínec"},
 "cz-zeliv-klaster":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Kl%C3%A1%C5%A1ter_%C5%BDeliv_%281%29.jpg?width=1280",alt:"Premonstratensian monastery of Želiv seen from the Abbot’s Garden"},
 "cz-zeliv":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Kl%C3%A1%C5%A1ter_%C5%BDeliv_%281%29.jpg?width=1280",alt:"Premonstratensian monastery of Želiv, the defining landmark of the village"},
