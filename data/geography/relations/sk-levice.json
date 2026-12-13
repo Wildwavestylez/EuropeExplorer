@@ -19,6 +19,14 @@
         "distance_km": 30
       },
       {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
         "id": "sk-surany",
         "name": "Šurany",
         "route": "/places/slovakia/surany",
@@ -57,14 +65,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 42
-      },
-      {
-        "id": "sk-sturovo",
-        "name": "Štúrovo",
-        "route": "/places/slovakia/sturovo",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 48
       }
     ],
     "de": [
@@ -80,6 +80,14 @@
         "id": "sk-sahy",
         "name": "Šahy",
         "route": "/places/slovakia/sahy",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
         "country_code": "SK",
         "type": "city",
         "distance_km": 30
@@ -123,14 +131,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 42
-      },
-      {
-        "id": "sk-sturovo",
-        "name": "Štúrovo",
-        "route": "/places/slovakia/sturovo",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 48
       }
     ],
     "en": [
@@ -151,6 +151,14 @@
         "distance_km": 30
       },
       {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
         "id": "sk-surany",
         "name": "Šurany",
         "route": "/places/slovakia/surany",
@@ -189,14 +197,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 42
-      },
-      {
-        "id": "sk-sturovo",
-        "name": "Štúrovo",
-        "route": "/places/slovakia/sturovo",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 48
       }
     ],
     "es": [
@@ -217,6 +217,14 @@
         "distance_km": 30
       },
       {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
         "id": "sk-surany",
         "name": "Šurany",
         "route": "/places/slovakia/surany",
@@ -255,14 +263,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 42
-      },
-      {
-        "id": "sk-sturovo",
-        "name": "Štúrovo",
-        "route": "/places/slovakia/sturovo",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 48
       }
     ],
     "fr": [
@@ -283,6 +283,14 @@
         "distance_km": 30
       },
       {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
         "id": "sk-surany",
         "name": "Šurany",
         "route": "/places/slovakia/surany",
@@ -321,14 +329,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 42
-      },
-      {
-        "id": "sk-sturovo",
-        "name": "Štúrovo",
-        "route": "/places/slovakia/sturovo",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 48
       }
     ],
     "it": [
@@ -349,67 +349,9 @@
         "distance_km": 30
       },
       {
-        "id": "sk-surany",
-        "name": "Šurany",
-        "route": "/places/slovakia/surany",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "sk-banska-stiavnica",
-        "name": "Banská Štiavnica",
-        "route": "/places/slovakia/banska-stiavnica",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 34
-      },
-      {
-        "id": "sk-krupina",
-        "name": "Krupina",
-        "route": "/places/slovakia/krupina",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 38
-      },
-      {
-        "id": "sk-nitra",
-        "name": "Nitra",
-        "route": "/places/slovakia/nitra",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 39
-      },
-      {
-        "id": "sk-nove-zamky",
-        "name": "Nové Zámky",
-        "route": "/places/slovakia/nove-zamky",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 42
-      },
-      {
-        "id": "sk-sturovo",
-        "name": "Štúrovo",
-        "route": "/places/slovakia/sturovo",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 48
-      }
-    ],
-    "nl": [
-      {
-        "id": "sk-zlate-moravce",
-        "name": "Zlaté Moravce",
-        "route": "/places/slovakia/zlate-moravce",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 24
-      },
-      {
-        "id": "sk-sahy",
-        "name": "Šahy",
-        "route": "/places/slovakia/sahy",
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
         "country_code": "SK",
         "type": "city",
         "distance_km": 30
@@ -453,14 +395,72 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 42
-      },
+      }
+    ],
+    "nl": [
       {
-        "id": "sk-sturovo",
-        "name": "Štúrovo",
-        "route": "/places/slovakia/sturovo",
+        "id": "sk-zlate-moravce",
+        "name": "Zlaté Moravce",
+        "route": "/places/slovakia/zlate-moravce",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 48
+        "distance_km": 24
+      },
+      {
+        "id": "sk-sahy",
+        "name": "Šahy",
+        "route": "/places/slovakia/sahy",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-zarnovica",
+        "name": "Žarnovica",
+        "route": "/places/slovakia/zarnovica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "sk-surany",
+        "name": "Šurany",
+        "route": "/places/slovakia/surany",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-banska-stiavnica",
+        "name": "Banská Štiavnica",
+        "route": "/places/slovakia/banska-stiavnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-krupina",
+        "name": "Krupina",
+        "route": "/places/slovakia/krupina",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 38
+      },
+      {
+        "id": "sk-nitra",
+        "name": "Nitra",
+        "route": "/places/slovakia/nitra",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 39
+      },
+      {
+        "id": "sk-nove-zamky",
+        "name": "Nové Zámky",
+        "route": "/places/slovakia/nove-zamky",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
       }
     ]
   }
