@@ -1,0 +1,42 @@
+{
+  "cell_id": "137-198",
+  "bounds": {
+    "minLat": 47,
+    "maxLat": 48,
+    "minLon": 18,
+    "maxLon": 19
+  },
+  "destinations": [
+    {
+      "id": "sk-komarno",
+      "name": "Komárno",
+      "route": "/places/slovakia/komarno",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 47.75709,
+        "lon": 18.1295
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Komárno",
+        "de": "Komárno",
+        "en": "Komárno",
+        "es": "Komárno",
+        "fr": "Komárno",
+        "it": "Komárno",
+        "nl": "Komárno"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

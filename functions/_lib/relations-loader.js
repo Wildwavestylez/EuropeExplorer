@@ -313,6 +313,7 @@ const loaders = {
   "sk-hrad-vrsatec": () => import("../../data/geography/relations/sk-hrad-vrsatec.json", { assert: { type: "json" } }),
   "sk-ilava": () => import("../../data/geography/relations/sk-ilava.json", { assert: { type: "json" } }),
   "sk-janosikove-diery": () => import("../../data/geography/relations/sk-janosikove-diery.json", { assert: { type: "json" } }),
+  "sk-komarno": () => import("../../data/geography/relations/sk-komarno.json", { assert: { type: "json" } }),
   "sk-kosice": () => import("../../data/geography/relations/sk-kosice.json", { assert: { type: "json" } }),
   "sk-krasno-nad-kysucou": () => import("../../data/geography/relations/sk-krasno-nad-kysucou.json", { assert: { type: "json" } }),
   "sk-kysucke-nove-mesto": () => import("../../data/geography/relations/sk-kysucke-nove-mesto.json", { assert: { type: "json" } }),
