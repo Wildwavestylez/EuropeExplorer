@@ -311,6 +311,7 @@ const loaders = {
   "sk-hrad-filakovo": () => import("../../data/geography/relations/sk-hrad-filakovo.json", { assert: { type: "json" } }),
   "sk-hrad-lednica": () => import("../../data/geography/relations/sk-hrad-lednica.json", { assert: { type: "json" } }),
   "sk-hrad-lietava": () => import("../../data/geography/relations/sk-hrad-lietava.json", { assert: { type: "json" } }),
+  "sk-hrad-modry-kamen": () => import("../../data/geography/relations/sk-hrad-modry-kamen.json", { assert: { type: "json" } }),
   "sk-hrad-strecno": () => import("../../data/geography/relations/sk-hrad-strecno.json", { assert: { type: "json" } }),
   "sk-hrad-tematin": () => import("../../data/geography/relations/sk-hrad-tematin.json", { assert: { type: "json" } }),
   "sk-hrad-uhrovec": () => import("../../data/geography/relations/sk-hrad-uhrovec.json", { assert: { type: "json" } }),
