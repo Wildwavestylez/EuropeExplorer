@@ -349,7 +349,8 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/muranska-planina.js', slug: '/places/slovakia/muranska-planina', name: 'Muránska planina', lat: '48.7722222', lon: '20.0213889', mapLat: '48.7722222', mapLon: '20.0213889', entityType: 'Park' },
   { file: 'slovakia/bardejov.js', slug: '/places/slovakia/bardejov', name: 'Bardejov', lat: '49.292222', lon: '21.276389', mapLat: '49.292222', mapLon: '21.276389', entityType: 'City' },
   { file: 'slovakia/humenne.js', slug: '/places/slovakia/humenne', name: 'Humenné', lat: '48.933889', lon: '21.910833', mapLat: '48.938056', mapLon: '21.908333', entityType: 'City' },
-  { file: 'slovakia/kezmarok.js', slug: '/places/slovakia/kezmarok', name: 'Kežmarok', lat: '49.1354008', lon: '20.4303697', mapLat: '49.1368', mapLon: '20.4310', entityType: 'City' },
+  { file: 'slovakia/kezmarok.js', slug: '/places/slovakia/kezmarok', name: 'Kežmarok', lat: '49.1354008', lon: '20.4303697', mapLat: '49.1368', mapLon: '20.4310', entityType: 'City' },  { file: 'slovakia/sabinov.js', slug: '/places/slovakia/sabinov', name: 'Sabinov', lat: '49.103611', lon: '21.098056', mapLat: '49.102776', mapLon: '21.098257', entityType: 'City' },
+
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {

@@ -16,7 +16,7 @@ test("Prešov Region is registered as an active Slovak administrative hub", () =
   assert.equal(region.publication_status, "source_implemented");
   assert.equal(region.route, "/places/slovakia/presov-region");
   assert.equal(region.source_file, "functions/[lang]/places/slovakia/presov-region.js");
-  assert.deepEqual(region.destination_ids, []);
+  assert.deepEqual(region.destination_ids, ["sk-bardejov", "sk-humenne", "sk-kezmarok", "sk-levoca", "sk-medzilaborce", "sk-poprad", "sk-presov", "sk-sabinov"]);
   assert.deepEqual(region.map_scope.country_codes, ["SK"]);
   assert.ok(region.editorial_notes.includes("13 okresy"));
   assert.ok(region.editorial_notes.includes("Poloninami"));

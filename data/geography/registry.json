@@ -1,5 +1,5 @@
 {
-  "registry_version": 564,
+  "registry_version": 565,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -19668,7 +19668,52 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace a historické centrum Šariše na východním Slovensku. První písemná zmínka 1247; městská samospráva 1342, svobodné královské město 1370 a člen Pentapolitana od roku 1480. Historické jádro se soustředí na Hlavní ulici s konkatedrálou sv. Mikuláše z poloviny 14. století, Rákociho a Klobušického palácem a Neptunovou fontánou; na jihu navazuje řeckokatolická katedrála sv. Jana Křtitele. Prešov je zároveň administrativním centrem Prešovského kraje."
+    },
+    {
+      "id": "sk-sabinov",
+      "name": "Sabinov",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/sabinov",
+      "source_file": "functions/[lang]/places/slovakia/sabinov.js",
+      "coordinates": {
+        "lat": 49.103611,
+        "lon": 21.098056
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sabinov",
+        "de": "Sabinov",
+        "en": "Sabinov",
+        "es": "Sabinov",
+        "fr": "Sabinov",
+        "it": "Sabinov",
+        "nl": "Sabinov"
+      },
+      "aliases": [
+        "Sabinov",
+        "Sabinov, Slovakia",
+        "Sabinov, Slovensko",
+        "Kisszeben"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace v historickém Šariši. První písemná zmínka 1248; spišská práva získal 1299 a svobodným královským městem se stal 1405. Historické jádro tvoří čočkovité Námestie slobody s gotickým kostelem sv. Jana Křtitele, renesanční zvonicí, bývalým piaristickým gymnáziem a částmi středověkého opevnění. Ve městě se natáčel oscarový film Obchod na korze."
     }
   ],
-  "version": 546
+  "version": 547
 }
