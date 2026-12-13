@@ -1,5 +1,5 @@
 {
-  "registry_version": 486,
+  "registry_version": 487,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17497,6 +17497,50 @@
         "Komorn"
       ],
       "editorial_notes": "Historické město na soutoku Dunaje a Váhu. Významný pevnostní systém na obou březích Dunaje, římské dědictví Brigetia a Celemantie, historické centrum a Nádvoří Evropy.",
+      "created_from": "seo_sequence",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-levice",
+      "name": "Levice",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/levice",
+      "source_file": "functions/[lang]/places/slovakia/levice.js",
+      "coordinates": {
+        "lat": 48.21917,
+        "lon": 18.60111
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Levice",
+        "de": "Levice",
+        "en": "Levice",
+        "es": "Levice",
+        "fr": "Levice",
+        "it": "Levice",
+        "nl": "Levice"
+      },
+      "aliases": [
+        "Léva",
+        "Lewenz",
+        "Leva"
+      ],
+      "editorial_notes": "Okresní město v údolí Hronu s hradem ze 13. století, areálem Dobóovského kaštieľa a Tekovským múzeem; historické centrum, kalvárie a kulturní dědictví jižního Slovenska.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
     }
