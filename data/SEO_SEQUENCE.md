@@ -770,4 +770,6 @@ První společně potvrzené destinace v pořadí výroby:
 752. Trogen – historická obec s paláci obchodnické rodiny Zellweger
 753. Heiden – historické lázeňské městečko s architekturou Biedermeier
 754. Gais – historická lázeňská obec s tradiční appenzellskou architekturou
+755. Appenzell – hlavní sídlo kantonu, historické centrum a kulturní srdce regionu
+756. Seealpsee – ikonické horské jezero v oblasti Alpsteinu
 <!-- SEQUENCE_END -->
