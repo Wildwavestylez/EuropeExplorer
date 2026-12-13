@@ -284,7 +284,7 @@ Každá nová landing page je samostatná destinace. Musí být správně zapsan
 
 ### Dokončené město se znovu neotevírá
 
-- V CITY MODE se testuje pouze právě zpracovávané město a nezbytné sdílené části, kterých se jeho změna skutečně dotýká.
+- V CITY MODE se testuje právě zpracovávané město a nejvýše ty okolní destinace, jejichž vlastní nearest-eight relation shard se kvůli změně skutečně změnil. Ostatní města se netestují.
 - Jakmile aktuální město projde cíleným technickým testem/buildem a uživatel si stránku prohlédne a schválí její obsah i vizuální podobu, považuje se za hotové a uzavřené.
 - Uzavřené město znovu neprocházej, nepřetestovávej, neupravuj ani znovu neaudituj při práci na dalších městech. Nepřidávej ho do testovacího rozsahu jen proto, že existuje v databázi nebo geografické síti.
 - K uzavřenému městu se vrať pouze tehdy, když uživatel výslovně nahlásí problém, požádá o změnu, nebo když konkrétní pozdější změna prokazatelně zasahuje sdílenou komponentu či data, na kterých dané město závisí. I v takovém případě kontroluj pouze dotčenou část.
@@ -296,7 +296,7 @@ Každá nová landing page je samostatná destinace. Musí být správně zapsan
 - Pokud uživatel při ručním auditu najde problém, zadá konkrétní opravu. Agent řeší pouze zadaný problém a jeho skutečné technické závislosti.
 - Běžná tvorba nebo úprava jedné landing page nesmí spouštět, vyžadovat ani čekat na plošný obsahový audit, globální geografický audit ani testy nesouvisejících měst.
 - CI má být co nejrychlejší: pouze relevantní test změněné stránky, nezbytné sdílené smoke/contract testy a produkční build. Žádné automatické opakování stejných kontrol.
-- Testy jiného města nesmějí blokovat nasazení aktuální stránky, pokud změna prokazatelně nezasahuje sdílený kód nebo data, na kterých toto město závisí. Samotná existence testu v celé geografické sadě takovou závislost nedokazuje.
+- Testy jiného města smějí blokovat nasazení pouze tehdy, když se změnila jeho vlastní stránka nebo jeho vlastní nearest-eight relation shard, případně když se změnil sdílený runtime kód, který toto město skutečně používá. Samotná existence testu v celé geografické sadě takovou závislost nedokazuje. Změna globálního registru sama o sobě neopravňuje ke spuštění obsahových SSR testů všech měst.
 - Úplné geografické testy, plošné audity a hromadné kontroly se nespouštějí automaticky ani jako „preventivní jistota“. Pouze na výslovný pokyn uživatele. Výjimkou je úzce vymezená technická změna, u níž je globální ověření objektivně nezbytné; i tehdy nejprve vysvětli konkrétní důvod a zvol nejmenší možný rozsah.
 - Produkční nasazení nesmí být blokováno nesouvisejícím historickým selháním testu. Takové selhání se eviduje a řeší samostatně, ne připojením dalších měst k aktuálnímu deploy gate.
 - Priorita projektu je rychlá, stabilní produkce a průběžné přidávání destinací. CI chrání před regresí změněné části; není náhradou uživatelova ručního auditu celé databáze.
@@ -331,7 +331,7 @@ Toto pravidlo je závazné pro ChatGPT při každém zpracování města. Neměn
 - Nejprve otevři konkrétní neúspěšný CI job a jeho logy; identifikuj skutečnou příčinu. Neprováděj naslepo opakované commity ani opakování celého workflow bez diagnostiky.
 - Oprav pouze příčinu selhání. Nezaváděj nesouvisející změny ani preventivní refaktoring.
 - Po opravě ověř nový commit a nový CI běh. PASS musí patřit k nejnovějšímu relevantnímu commitu, nikoli ke staršímu commitu před opravou.
-- Pokud selhání pochází z nesouvisejícího historického testu nebo sdílené infrastruktury, nezamlčuj ho ani jej neoznačuj za PASS. Zjisti, zda podle skutečné konfigurace blokuje povinnou CI bránu; pokud ano, pozastav postup a problém oznam uživateli. Nepřepisuj ani nevypínej testy jen proto, aby kontrola zezelenala.
+- Pokud se historický test nesouvisejícího města spustí omylem, eviduj jej jako chybu výběru testů a oprav selektor. Takový test nesmí blokovat aktuální CITY MODE. Pokud selže skutečně sdílená komponenta, ověř pouze její relevantní integrační kontrakt a aktuální město plus destinace, jejichž vlastní data byla změněna. Testy nevypínej ani neoslabuj jen proto, aby kontrola zezelenala.
 - Po opravě znovu ověř všechny povinné kontroly, které se vztahují k novému commitu. Stejné úspěšné kontroly neopakuj bez důvodu.
 
 ### Průběžný cyklus předávání měst
@@ -387,7 +387,7 @@ Velké datové soubory patří do repozitáře, nikoli do historie chatu.
 
 ### Režimy práce
 
-- **CITY MODE (výchozí):** dokonči pouze zadané město. Obsahovou kontrolu proveď jednou. Technickou kontrolu přenech cílenému CI workflow; po zeleném CI neopakuj stejnou sadu ručně. Neotvírej stránky ostatních měst.
+- **CITY MODE (výchozí):** dokonči pouze zadané město. Obsahovou kontrolu proveď jednou. Technicky testuj jeho stránku a nejvýše sousední destinace, jejichž nearest-eight relation shard se skutečně změnil. Neotvírej ani znovu netestuj ostatní stránky. Po zeleném cíleném CI neopakuj stejnou sadu ručně.
 - **NETWORK MODE:** po dávce destinací aktualizuj geografické vazby. Pro nové additivní záznamy použij inkrementální `--add`; úplný přepočet proveď jen tehdy, když ho vyžaduje typ změny nebo bezpečnost generátoru.
 - **GLOBAL AUDIT MODE:** úplný audit všech stránek, jazyků nebo úplnou regeneraci sítě proveď pouze na výslovný pokyn, případně když konkrétní technická změna objektivně vyžaduje globální ověření.
 
