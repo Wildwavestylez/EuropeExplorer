@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-spania-dolina",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-kremnica",
+        "name": "Kremnica",
+        "route": "/places/slovakia/kremnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-turcianske-teplice",
+        "name": "Turčianske Teplice",
+        "route": "/places/slovakia/turcianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Neusohl",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-kremnica",
+        "name": "Kremnitz",
+        "route": "/places/slovakia/kremnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-turcianske-teplice",
+        "name": "Turčianske Teplice",
+        "route": "/places/slovakia/turcianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Altsohl",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-kremnica",
+        "name": "Kremnica",
+        "route": "/places/slovakia/kremnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-turcianske-teplice",
+        "name": "Turčianske Teplice",
+        "route": "/places/slovakia/turcianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-kremnica",
+        "name": "Kremnica",
+        "route": "/places/slovakia/kremnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-turcianske-teplice",
+        "name": "Turčianske Teplice",
+        "route": "/places/slovakia/turcianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-kremnica",
+        "name": "Kremnica",
+        "route": "/places/slovakia/kremnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-turcianske-teplice",
+        "name": "Turčianske Teplice",
+        "route": "/places/slovakia/turcianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-kremnica",
+        "name": "Kremnica",
+        "route": "/places/slovakia/kremnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-turcianske-teplice",
+        "name": "Turčianske Teplice",
+        "route": "/places/slovakia/turcianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 34
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-banska-bystrica",
+        "name": "Banská Bystrica",
+        "route": "/places/slovakia/banska-bystrica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-kremnica",
+        "name": "Kremnica",
+        "route": "/places/slovakia/kremnica",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 20
+      },
+      {
+        "id": "sk-turcianske-teplice",
+        "name": "Turčianske Teplice",
+        "route": "/places/slovakia/turcianske-teplice",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 21
+      },
+      {
+        "id": "sk-zvolen",
+        "name": "Zvolen",
+        "route": "/places/slovakia/zvolen",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 26
+      },
+      {
+        "id": "sk-ziar-nad-hronom",
+        "name": "Žiar nad Hronom",
+        "route": "/places/slovakia/ziar-nad-hronom",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "sk-martin",
+        "name": "Martin",
+        "route": "/places/slovakia/martin",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-ruzomberok",
+        "name": "Ružomberok",
+        "route": "/places/slovakia/ruzomberok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "sk-detva",
+        "name": "Detva",
+        "route": "/places/slovakia/detva",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 34
+      }
+    ]
+  }
+}
