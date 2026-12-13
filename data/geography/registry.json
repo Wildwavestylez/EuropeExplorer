@@ -1,5 +1,5 @@
 {
-  "registry_version": 465,
+  "registry_version": 466,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -16746,6 +16746,52 @@
       "created_from": "new_city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace Žilinského kraje v historické Oravě, založená roku 1371 jako privilegované tržní městečko na obchodní cestě mezi Uhrami a Polskem. Král Matyáš II. udělil roku 1609 právo čtyř výročních jarmarků. Historické centrum se soustředí kolem Námestie M. R. Štefánika; významnými stavbami jsou farní kostel sv. Martina s gotickými počátky, františkánský kostel sv. Juraja a klášter z let 1776–1780. Trstená proslula hrnčířským cechem a tradiční keramikou s cihlově červeným střepem, bílou hlinkou a rostlinnými motivy. Reprezentativní souřadnice 49.35921, 19.60861 odpovídají centru města; mapový výřez míří na Námestie M. R. Štefánika 49.359121, 19.608649 při zoomu 16. Hero fotografie hlavního náměstí, autor Kamil Czainski, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.trstena.sk/o-meste-trstena/ll/0/sm/0/.html ; https://www.trstena.sk/o-meste-trstena.html ; https://farnosttrstena.sk/historia-farnosti/ ; https://www.kamnaorave.sk/en/miesto/historicke-centrum-trstenej/ ; https://commons.wikimedia.org/wiki/File:Trsten%C3%A1,_main_square.jpg"
+    },
+    {
+      "id": "sk-turany",
+      "name": "Turany",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/turany",
+      "source_file": "functions/[lang]/places/slovakia/turany.js",
+      "coordinates": {
+        "lat": 49.1165672,
+        "lon": 19.0352604
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Turany",
+        "de": "Turany",
+        "en": "Turany",
+        "es": "Turany",
+        "fr": "Turany",
+        "it": "Turany",
+        "nl": "Turany"
+      },
+      "aliases": [
+        "Turany",
+        "Turany nad Váhom",
+        "Turany, Slovakia",
+        "Turany, Žilina Region, Slovakia",
+        "Turany, Slovensko"
+      ],
+      "editorial_notes": "Samostatná městská destinace historického Turce mezi rameny Váhu na úpatí Malé Fatry. První zachovaná písemná zmínka pochází z 1. července 1319; roku 1397 udělil uherský král Zikmund Lucemburský Turanům krupinská městská privilegia, která zahrnovala právo užívat lesy a vody, provozovat mlýn a rybařit. Hlavní památkou je raně gotický kostel sv. Gála ze 14. století, obnovený po požáru v letech 1636–1639; areál doplňuje renesanční zvonice a opevňovací zeď. Nedaleká rekreační oblast Trusalová leží v prostředí Národního parku Malá Fatra. Turany jsou rodištěm malíře Miloše Alexandra Bazovského. Reprezentativní souřadnice 49.1165672, 19.0352604 odpovídají centru města; mapový výřez míří na areál kostela sv. Gála 49.116481, 19.036560 při zoomu 16. Hero fotografie opevněného areálu kostela sv. Gála, autor Szeder László, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.turany.sk/historia.html ; https://www.turany.sk/module_page/376597_56809/9/o-meste/mid/480232/md0/2/md1/2026/.html ; https://www.slovensko.sk/sk/lokality/_bee4cb69-b741-4658-9c14-8091153fd06d ; https://commons.wikimedia.org/wiki/File:Turany02.JPG",
+      "created_from": "new_city_landing_page",
+      "discovery_scope": "global"
     }
   ],
   "version": 400
