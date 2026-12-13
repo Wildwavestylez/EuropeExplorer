@@ -155,7 +155,7 @@ První společně potvrzené destinace v pořadí výroby:
 138. Šaľa
 139. Topoľčany — HOTOVO
 140. Zlaté Moravce — HOTOVO
-141. Štúrovo
+141. Štúrovo — HOTOVO
 142. Kolárovo
 143. Šurany
 144. Šahy
