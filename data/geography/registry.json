@@ -1,5 +1,5 @@
 {
-  "registry_version": 563,
+  "registry_version": 564,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -19622,7 +19622,53 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace na Spiši pod Vysokými Tatrami. První písemná zmínka 1256; dnešní město vzniklo roku 1946 spojením šesti historických sídel. Reprezentativní místa: náměstí sv. Egídia s raně gotickým kostelem a renesanční zvonicí, městská památková rezervace Spišská Sobota, Podtatranské múzeum a Tatranská galéria. Rozvoj urychlila Košicko-bohumínská železnice v 19. století. Poprad je přirozenou vstupní branou do Vysokých Tater."
+    },
+    {
+      "id": "sk-presov",
+      "name": "Prešov",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/presov",
+      "source_file": "functions/[lang]/places/slovakia/presov.js",
+      "coordinates": {
+        "lat": 48.99778,
+        "lon": 21.23972
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Prešov",
+        "de": "Prešov",
+        "en": "Prešov",
+        "es": "Prešov",
+        "fr": "Prešov",
+        "it": "Prešov",
+        "nl": "Prešov"
+      },
+      "aliases": [
+        "Prešov",
+        "Presov",
+        "Eperjes",
+        "Prešov, Slovakia",
+        "Prešov, Slovensko"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace a historické centrum Šariše na východním Slovensku. První písemná zmínka 1247; městská samospráva 1342, svobodné královské město 1370 a člen Pentapolitana od roku 1480. Historické jádro se soustředí na Hlavní ulici s konkatedrálou sv. Mikuláše z poloviny 14. století, Rákociho a Klobušického palácem a Neptunovou fontánou; na jihu navazuje řeckokatolická katedrála sv. Jana Křtitele."
     }
   ],
-  "version": 545
+  "version": 546
 }
