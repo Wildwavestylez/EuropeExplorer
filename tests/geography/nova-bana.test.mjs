@@ -54,6 +54,7 @@ test("Nová Baňa is a standalone global city in the Banská Bystrica Region", (
   assert.equal(destination.country_code, "SK");
   assert.equal(destination.route, "/places/slovakia/nova-bana");
   assert.equal(destination.publication_status, "source_implemented");
+  assert.equal(destination.discovery_scope, "global");
   assert.equal(typeof destination.deployment_verified, "boolean");
   assert.equal(destination.indexing_status, "unknown");
   assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES);
