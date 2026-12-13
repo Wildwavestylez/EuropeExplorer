@@ -631,4 +631,13 @@ První společně potvrzené destinace v pořadí výroby:
 613. Hochgebirgsstauseen Kaprun – vysokohorské přehrady Mooserboden a Wasserfallboden
 614. Maria Alm am Steinernen Meer – horská obec a poutní kostel
 615. Kaprun – horské a lyžařské středisko včetně Burg Kaprun, Kitzsteinhorn a Maiskogel
+616. Tyrolsko – regionální rozcestník
+617. Innsbruck – hlavní město Tyrolska a sídlo okresní správy Innsbruck-Land
+618. Imst – okresní město
+619. Kitzbühel – okresní město
+620. Kufstein – okresní město
+621. Landeck – okresní město
+622. Lienz – okresní město Východního Tyrolska
+623. Reutte – okresní město
+624. Schwaz – okresní město
 <!-- SEQUENCE_END -->
