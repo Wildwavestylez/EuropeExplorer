@@ -7,7 +7,7 @@ import { localLandmarkDiscoveryHtml } from "../../functions/_lib/local-cluster-d
 import { onRequest } from "../../functions/[lang]/places/_middleware.js";
 import { inspectDestinationHtml, SUPPORTED_DESTINATION_LOCALES } from "./destination-page-contract.mjs";
 import { onRequestGet } from "../../functions/[lang]/places/slovakia/lubovniansky-hrad-a-skanzen.js";
-import staraLubovnaRoute from "../../functions/[lang]/places/slovakia/stara-lubovna.js";
+import * as staraLubovnaRoute from "../../functions/[lang]/places/slovakia/stara-lubovna.js";
 
 const id = "sk-lubovniansky-hrad-a-skanzen";
 const slug = "/places/slovakia/lubovniansky-hrad-a-skanzen";
