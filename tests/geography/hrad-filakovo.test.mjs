@@ -54,6 +54,7 @@ test('Fiľakovo is included in the Europe-wide nearest-eight network in every lo
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const html = await destinationDiscoveryHtml(locale, ID)
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale)
+    assert.ok(html.includes('href="/' + locale + '/places/slovakia/lucenec"'), locale + ': nearest nearby city is linked')
   }
 })
 
