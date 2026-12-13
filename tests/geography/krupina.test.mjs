@@ -31,4 +31,4 @@ test("Krupina is a standalone global city in the Banská Bystrica Region", () =>
  assert.deepEqual(destination.supported_languages, SUPPORTED_DESTINATION_LOCALES); assert.deepEqual(destination.coordinates, { lat: 48.354067, lon: 19.066927 });
  const region = regions.regions.find(item => item.id === "sk-banska-bystrica-region"); assert.ok(region && region.destination_ids.includes("sk-krupina"));
 });
-test("Krupina rejects unsupported locales", async () => { const response = await onRequestGet({ params: { lang: "pl" }); assert.equal(response.status, 404); });
+test("Krupina rejects unsupported locales", async () => { const response = await onRequestGet({ params: { lang: "pl" } }); assert.equal(response.status, 404); });
