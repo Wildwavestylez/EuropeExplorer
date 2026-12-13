@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { onRequestGet } from "../../functions/[lang]/places/slovakia/kremnica.js";
+import pageContent from "../../functions/_data/kremnica-page.json" assert { type: "json" };
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from "./destination-page-contract.mjs";
 
 const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === "/places/slovakia/kremnica");
@@ -9,6 +10,10 @@ const registry = JSON.parse(readFileSync(new URL("../../data/geography/registry.
 const regions = JSON.parse(readFileSync(new URL("../../data/geography/regions.json", import.meta.url), "utf8"));
 const sitemap = readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
 const photoSrc = "https://upload.wikimedia.org/wikipedia/commons/1/12/Kremnica_-_%C5%A0tef%C3%A1nikovo_n%C3%A1mestie.jpg";
+
+test("Kremnica editorial stories meet the seven-language length standard", () => {
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) assert.ok(pageContent.stories[locale].length >= 700 && pageContent.stories[locale].length <= 800, locale + " story length");
+});
 
 test("Kremnica renders seven localized SSR pages with its licensed historic-square photograph", async () => {
   assert.ok(page);
