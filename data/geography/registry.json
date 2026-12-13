@@ -1,5 +1,5 @@
 {
-  "registry_version": 599,
+  "registry_version": 600,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -20963,6 +20963,53 @@
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-dreveny-kostol-hervartov",
+      "name": "Dřevěný kostel v Hervartově",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/dreveny-kostol-hervartov",
+      "source_file": "functions/[lang]/places/slovakia/dreveny-kostol-hervartov.js",
+      "coordinates": {
+        "lat": 49.246944,
+        "lon": 21.205
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dřevěný kostel v Hervartově",
+        "de": "Holzkirche von Hervartov",
+        "en": "Wooden Church of St Francis of Assisi in Hervartov",
+        "es": "Iglesia de madera de San Francisco de Asís en Hervartov",
+        "fr": "Église en bois Saint-François-d’Assise de Hervartov",
+        "it": "Chiesa lignea di San Francesco d’Assisi a Hervartov",
+        "nl": "Houten kerk van Sint-Franciscus van Assisi in Hervartov"
+      },
+      "aliases": [
+        "Kostol svätého Františka z Assisi",
+        "Drevený kostolík v Hervartove",
+        "Church of St Francis of Assisi, Hervartov",
+        "Franziskuskirche Hervartov",
+        "Hervartov wooden church",
+        "Hervartov UNESCO wooden church"
+      ],
+      "created_from": "user-approved standalone global landmark destination",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná globální památková destinace bez umělé mateřské stránky malé obce Hervartov. Římskokatolický gotický kostel sv. Františka z Assisi byl postaven na konci 15. století z červeného smrku; přesné datum není doloženo. Roubená stavba má polygonální presbytář, loď, vysokou šindelovou střechu a kamennou ohradní zeď. Dochované části gotického oltáře jsou datovány přibližně do let 1460–1480; v interiéru jsou také nástěnné malby z roku 1665 a obraz Poslední večeře z roku 1653. Zachovala se kamenná dlažba. Roku 2008 byl kostel zapsán jako jeden z osmi objektů sériové památky UNESCO Wooden Churches of the Slovak part of the Carpathian Mountain Area. Souřadnice podle Slovakia.travel: 49°14'49'' N, 21°12'18'' E. Fotografie Hervartov, kościół św. Franciszka z Asyżu (HB5).jpg, autor Henryk Bielamowicz, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/hervartov-church-of-st-francis-of-assisi ; https://whc.unesco.org/en/list/1273 ; https://whc.unesco.org/document/152231 ; https://www.visitbardejov.sk/en/pamiatky/drevene-kostoliky/hervartov/ ; https://commons.wikimedia.org/wiki/File:Hervartov,_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Franciszka_z_Asy%C5%BCu_(HB5).jpg"
     }
   ],
   "version": 552
