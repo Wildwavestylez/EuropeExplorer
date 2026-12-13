@@ -192,6 +192,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-poltar",
+      "name": "Poltár",
+      "route": "/places/slovakia/poltar",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.434208,
+        "lon": 19.795811
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poltár",
+        "de": "Poltár",
+        "en": "Poltár",
+        "es": "Poltár",
+        "fr": "Poltár",
+        "it": "Poltár",
+        "nl": "Poltár"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
