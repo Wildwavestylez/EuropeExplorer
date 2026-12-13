@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import route from '../../functions/[lang]/places/slovakia/svit.js'
+import { onRequestGet } from '../../functions/[lang]/places/slovakia/svit.js'
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === '/places/slovakia/svit')
@@ -17,7 +17,7 @@ test('Svit is registered in the Prešov Region and has a seven-locale destinatio
   const region = regions.regions.find(item => item.id === 'sk-presov-region')
   assert.ok(region?.destination_ids.includes('sk-svit'), 'Svit belongs to the implemented Prešov Region')
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
-    const response = await route.onRequestGet({ params: { lang: locale } })
+    const response = await onRequestGet({ params: { lang: locale } })
     assert.equal(response.status, 200, 'Svit returns HTTP 200 for ' + locale)
     const html = await response.text()
     assert.deepEqual(inspectDestinationHtml(html, { locale, ...page }), [], 'shared page contract for ' + locale)
