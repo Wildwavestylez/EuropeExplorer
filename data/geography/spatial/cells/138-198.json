@@ -39,6 +39,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "sk-banska-stiavnica",
+      "name": "Banská Štiavnica",
+      "route": "/places/slovakia/banska-stiavnica",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.4605694,
+        "lon": 18.8923861
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Banská Štiavnica",
+        "de": "Schemnitz",
+        "en": "Banská Štiavnica",
+        "es": "Banská Štiavnica",
+        "fr": "Banská Štiavnica",
+        "it": "Banská Štiavnica",
+        "nl": "Banská Štiavnica"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-bojnice",
       "name": "Bojnice",
       "route": "/places/slovakia/bojnice",
