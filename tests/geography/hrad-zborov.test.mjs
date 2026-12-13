@@ -10,7 +10,7 @@ const slug = '/places/slovakia/hrad-zborov'
 const lat = '49.353424'
 const lon = '21.298546'
 const photoPage = 'https://commons.wikimedia.org/wiki/File:Zborov_castle.png'
-const photoSrc = 'https://upload.wikimedia.org/wikipedia/commons/2/2a/Zborov_castle.png'
+const photoSrc = 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Zborov_castle.png/1280px-Zborov_castle.png'
 
 test('Zborov Castle is an independent global landmark with no village parent', () => {
   const matches = registry.destinations.filter(item => item.id === 'sk-hrad-zborov' || item.route === slug)
