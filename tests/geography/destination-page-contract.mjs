@@ -310,7 +310,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/hrad-lietava.js', slug: '/places/slovakia/hrad-lietava', name: 'Hrad Lietava', lat: '49.16076', lon: '18.68481', mapLat: '49.16076', mapLon: '18.68481', entityType: 'TouristAttraction' },
   { file: 'slovakia/budatinsky-hrad.js', slug: '/places/slovakia/budatinsky-hrad', name: 'Budatínský hrad', lat: '49.2363036', lon: '18.7347203', mapLat: '49.2363036', mapLon: '18.7347203', entityType: 'TouristAttraction' },
   { file: 'slovakia/nitra.js', slug: '/places/slovakia/nitra', name: 'Nitra', lat: '48.31404', lon: '18.08810', mapLat: '48.31404', mapLon: '18.08810', entityType: 'City' },
-  { file: 'slovakia/komarno.js', slug: '/places/slovakia/komarno', name: 'Komárno', lat: '47.75770', lon: '18.12940', mapLat: '47.75770', mapLon: '18.12940', entityType: 'City' },
+  { file: 'slovakia/komarno.js', slug: '/places/slovakia/komarno', name: 'Komárno', lat: '47.75709', lon: '18.12950', mapLat: '47.75709', mapLon: '18.12950', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
