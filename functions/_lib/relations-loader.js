@@ -350,6 +350,7 @@ const loaders = {
   "sk-partizanske": () => import("../../data/geography/relations/sk-partizanske.json", { assert: { type: "json" } }),
   "sk-pezinok": () => import("../../data/geography/relations/sk-pezinok.json", { assert: { type: "json" } }),
   "sk-piestany": () => import("../../data/geography/relations/sk-piestany.json", { assert: { type: "json" } }),
+  "sk-polana": () => import("../../data/geography/relations/sk-polana.json", { assert: { type: "json" } }),
   "sk-poltar": () => import("../../data/geography/relations/sk-poltar.json", { assert: { type: "json" } }),
   "sk-povazska-bystrica": () => import("../../data/geography/relations/sk-povazska-bystrica.json", { assert: { type: "json" } }),
   "sk-prievidza": () => import("../../data/geography/relations/sk-prievidza.json", { assert: { type: "json" } }),

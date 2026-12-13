@@ -349,6 +349,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "sk-polana",
+      "name": "Poľana",
+      "route": "/places/slovakia/polana",
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 48.64,
+        "lon": 19.49
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poľana",
+        "de": "Landschaftsschutzgebiet Poľana",
+        "en": "Poľana Protected Landscape Area",
+        "es": "Área paisajística protegida de Poľana",
+        "fr": "Espace paysager protégé de Poľana",
+        "it": "Area paesaggistica protetta di Poľana",
+        "nl": "Beschermd landschapsgebied Poľana"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-poltar",
       "name": "Poltár",
       "route": "/places/slovakia/poltar",
