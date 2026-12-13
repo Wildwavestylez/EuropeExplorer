@@ -11,7 +11,7 @@ const photoPage="https://commons.wikimedia.org/wiki/File:Hrad_Levice_(L%C3%A9va_
 const photoSrc="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hrad_Levice_%28L%C3%A9va_v%C3%A1ra%29.jpg/1280px-Hrad_Levice_%28L%C3%A9va_v%C3%A1ra%29.jpg";
 test("Levice is registered as a standalone global city in the Nitra Region",()=>{
  const matches=registry.destinations.filter(item=>item.id==="sk-levice"||item.route===slug);assert.equal(matches.length,1);
- const city=matches[0];assert.equal(city.name,"Levice");assert.equal(city.type,"city");assert.equal(city.discovery_scope,"global");assert.equal(city.parent_id,null);
+ const city=matches[0];assert.equal(city.name,"Levice");assert.ok(city.aliases.includes("Léva"));assert.equal(city.type,"city");assert.equal(city.discovery_scope,"global");assert.equal(city.parent_id,null);
  assert.deepEqual(city.coordinates,{lat:48.21917,lon:18.60111});assert.deepEqual(city.supported_languages,SUPPORTED_DESTINATION_LOCALES);
  assert.equal(city.source_file,"functions/[lang]/places/slovakia/levice.js");
  const region=regions.regions.find(item=>item.id==="sk-nitra-region");assert.ok(region.destination_ids.includes("sk-levice"));assert.equal(region.route,"/places/slovakia/nitra-region");
