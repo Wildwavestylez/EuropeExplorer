@@ -531,4 +531,8 @@ První společně potvrzené destinace v pořadí výroby:
 513. Dachstein Krippenstein
 514. Gosauseen a Gosaukamm – společná destinace
 515. Almtal – Almsee a Cumberland Wildpark
+516. Peuerbach
+517. Bad Schallerbach
+518. Haag am Hausruck – včetně Luisenhöhe a Schloss Starhemberg
+519. Schloss Aistersheim
 <!-- SEQUENCE_END -->
