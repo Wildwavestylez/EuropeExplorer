@@ -317,6 +317,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/zlate-moravce.js', slug: '/places/slovakia/zlate-moravce', name: 'Zlaté Moravce', lat: '48.38261', lon: '18.39674', mapLat: '48.38261', mapLon: '18.39674', entityType: 'City' },
   { file: 'slovakia/sturovo.js', slug: '/places/slovakia/sturovo', name: 'Štúrovo', lat: '47.79889', lon: '18.72333', mapLat: '47.795341', mapLon: '18.728557', entityType: 'City' },
   { file: 'slovakia/kolarovo.js', slug: '/places/slovakia/kolarovo', name: 'Kolárovo', lat: '47.9182347', lon: '17.9966592', mapLat: '47.9182347', mapLon: '17.9966592', entityType: 'City' },
+  { file: 'slovakia/surany.js', slug: '/places/slovakia/surany', name: 'Šurany', lat: '48.08722', lon: '18.18611', mapLat: '48.08711', mapLon: '18.18634', entityType: 'City' },
 
 ])
 
