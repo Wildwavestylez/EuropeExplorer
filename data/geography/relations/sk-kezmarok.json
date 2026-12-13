@@ -27,69 +27,11 @@
         "distance_km": 15
       },
       {
-        "id": "sk-podolinec",
-        "name": "Podolínec",
-        "route": "/places/slovakia/podolinec",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 16
-      },
-      {
-        "id": "sk-levoca",
-        "name": "Levoča",
-        "route": "/places/slovakia/levoca",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-lomnicky-stit",
-        "name": "Lomnický štít",
-        "route": "/places/slovakia/lomnicky-stit",
+        "id": "sk-hrebienok",
+        "name": "Hrebienok",
+        "route": "/places/slovakia/hrebienok",
         "country_code": "SK",
         "type": "natural_place",
-        "distance_km": 17
-      },
-      {
-        "id": "sk-svit",
-        "name": "Svit",
-        "route": "/places/slovakia/svit",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 19
-      },
-      {
-        "id": "sk-stara-lubovna",
-        "name": "Stará Ľubovňa",
-        "route": "/places/slovakia/stara-lubovna",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 27
-      }
-    ],
-    "de": [
-      {
-        "id": "sk-spisska-bela",
-        "name": "Spišská Belá",
-        "route": "/places/slovakia/spisska-bela",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 6
-      },
-      {
-        "id": "sk-poprad",
-        "name": "Poprad",
-        "route": "/places/slovakia/poprad",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 13
-      },
-      {
-        "id": "sk-vysoke-tatry",
-        "name": "Hohe Tatra",
-        "route": "/places/slovakia/vysoke-tatry",
-        "country_code": "SK",
-        "type": "city",
         "distance_km": 15
       },
       {
@@ -123,14 +65,72 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 19
-      },
+      }
+    ],
+    "de": [
       {
-        "id": "sk-stara-lubovna",
-        "name": "Stará Ľubovňa",
-        "route": "/places/slovakia/stara-lubovna",
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
         "country_code": "SK",
         "type": "city",
-        "distance_km": 27
+        "distance_km": 6
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "sk-vysoke-tatry",
+        "name": "Hohe Tatra",
+        "route": "/places/slovakia/vysoke-tatry",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-hrebienok",
+        "name": "Hrebienok",
+        "route": "/places/slovakia/hrebienok",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-lomnicky-stit",
+        "name": "Lomnický štít",
+        "route": "/places/slovakia/lomnicky-stit",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-svit",
+        "name": "Svit",
+        "route": "/places/slovakia/svit",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
       }
     ],
     "en": [
@@ -156,6 +156,14 @@
         "route": "/places/slovakia/vysoke-tatry",
         "country_code": "SK",
         "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-hrebienok",
+        "name": "Hrebienok",
+        "route": "/places/slovakia/hrebienok",
+        "country_code": "SK",
+        "type": "natural_place",
         "distance_km": 15
       },
       {
@@ -189,14 +197,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "sk-stara-lubovna",
-        "name": "Stará Ľubovňa",
-        "route": "/places/slovakia/stara-lubovna",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 27
       }
     ],
     "es": [
@@ -222,6 +222,14 @@
         "route": "/places/slovakia/vysoke-tatry",
         "country_code": "SK",
         "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-hrebienok",
+        "name": "Hrebienok",
+        "route": "/places/slovakia/hrebienok",
+        "country_code": "SK",
+        "type": "natural_place",
         "distance_km": 15
       },
       {
@@ -255,14 +263,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "sk-stara-lubovna",
-        "name": "Stará Ľubovňa",
-        "route": "/places/slovakia/stara-lubovna",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 27
       }
     ],
     "fr": [
@@ -288,6 +288,14 @@
         "route": "/places/slovakia/vysoke-tatry",
         "country_code": "SK",
         "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-hrebienok",
+        "name": "Hrebienok",
+        "route": "/places/slovakia/hrebienok",
+        "country_code": "SK",
+        "type": "natural_place",
         "distance_km": 15
       },
       {
@@ -321,14 +329,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "sk-stara-lubovna",
-        "name": "Stará Ľubovňa",
-        "route": "/places/slovakia/stara-lubovna",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 27
       }
     ],
     "it": [
@@ -354,6 +354,14 @@
         "route": "/places/slovakia/vysoke-tatry",
         "country_code": "SK",
         "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-hrebienok",
+        "name": "Hrebienok",
+        "route": "/places/slovakia/hrebienok",
+        "country_code": "SK",
+        "type": "natural_place",
         "distance_km": 15
       },
       {
@@ -387,14 +395,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "sk-stara-lubovna",
-        "name": "Stará Ľubovňa",
-        "route": "/places/slovakia/stara-lubovna",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 27
       }
     ],
     "nl": [
@@ -420,6 +420,14 @@
         "route": "/places/slovakia/vysoke-tatry",
         "country_code": "SK",
         "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-hrebienok",
+        "name": "Hrebienok",
+        "route": "/places/slovakia/hrebienok",
+        "country_code": "SK",
+        "type": "natural_place",
         "distance_km": 15
       },
       {
@@ -453,14 +461,6 @@
         "country_code": "SK",
         "type": "city",
         "distance_km": 19
-      },
-      {
-        "id": "sk-stara-lubovna",
-        "name": "Stará Ľubovňa",
-        "route": "/places/slovakia/stara-lubovna",
-        "country_code": "SK",
-        "type": "city",
-        "distance_km": 27
       }
     ]
   }

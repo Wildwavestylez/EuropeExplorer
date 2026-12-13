@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "sk-hrebienok",
+      "name": "Hrebienok",
+      "route": "/places/slovakia/hrebienok",
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.1587219,
+        "lon": 20.2247047
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrebienok",
+        "de": "Hrebienok",
+        "en": "Hrebienok",
+        "es": "Hrebienok",
+        "fr": "Hrebienok",
+        "it": "Hrebienok",
+        "nl": "Hrebienok"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-kezmarok",
       "name": "Kežmarok",
       "route": "/places/slovakia/kezmarok",
