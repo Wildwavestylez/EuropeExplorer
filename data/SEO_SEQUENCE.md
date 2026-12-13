@@ -219,7 +219,7 @@ První společně potvrzené destinace v pořadí výroby:
 202. Ľubovniansky hrad a skanzen — HOTOVO
 203. Šarišský hrad — HOTOVO
 204. Hrad Zborov — HOTOVO
-205. Kapušiansky hrad
+205. Kapušiansky hrad — HOTOVO
 206. Kežmarský hrad
 207. Hrad Jasenov
 208. Dřevěný chrám v Bodružalu
