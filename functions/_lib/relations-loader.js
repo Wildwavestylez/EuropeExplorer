@@ -389,6 +389,7 @@ const loaders = {
   "sk-spisska-bela": () => import("../../data/geography/relations/sk-spisska-bela.json", { assert: { type: "json" } }),
   "sk-spisska-stara-ves": () => import("../../data/geography/relations/sk-spisska-stara-ves.json", { assert: { type: "json" } }),
   "sk-spisske-podhradie": () => import("../../data/geography/relations/sk-spisske-podhradie.json", { assert: { type: "json" } }),
+  "sk-spissky-hrad-spisska-kapitula": () => import("../../data/geography/relations/sk-spissky-hrad-spisska-kapitula.json", { assert: { type: "json" } }),
   "sk-stara-lubovna": () => import("../../data/geography/relations/sk-stara-lubovna.json", { assert: { type: "json" } }),
   "sk-strbske-pleso": () => import("../../data/geography/relations/sk-strbske-pleso.json", { assert: { type: "json" } }),
   "sk-stropkov": () => import("../../data/geography/relations/sk-stropkov.json", { assert: { type: "json" } }),
