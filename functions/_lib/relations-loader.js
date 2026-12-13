@@ -320,6 +320,7 @@ const loaders = {
   "sk-myjava": () => import("../../data/geography/relations/sk-myjava.json", { assert: { type: "json" } }),
   "sk-namestovo": () => import("../../data/geography/relations/sk-namestovo.json", { assert: { type: "json" } }),
   "sk-nove-mesto-nad-vahom": () => import("../../data/geography/relations/sk-nove-mesto-nad-vahom.json", { assert: { type: "json" } }),
+  "sk-oravsky-hrad": () => import("../../data/geography/relations/sk-oravsky-hrad.json", { assert: { type: "json" } }),
   "sk-partizanske": () => import("../../data/geography/relations/sk-partizanske.json", { assert: { type: "json" } }),
   "sk-pezinok": () => import("../../data/geography/relations/sk-pezinok.json", { assert: { type: "json" } }),
   "sk-piestany": () => import("../../data/geography/relations/sk-piestany.json", { assert: { type: "json" } }),
