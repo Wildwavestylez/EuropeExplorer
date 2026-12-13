@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import { onRequestGet } from "../../functions/[lang]/places/slovakia/kremnica.js";
 import pageContent from "../../functions/_data/kremnica-page.json" assert { type: "json" };
 import { CURRENT_DESTINATION_PAGES, SUPPORTED_DESTINATION_LOCALES, inspectDestinationHtml } from "./destination-page-contract.mjs";
+import { getDestinationRelations } from "../../functions/_lib/relations-loader.js";
 
 const page = CURRENT_DESTINATION_PAGES.find(item => item.slug === "/places/slovakia/kremnica");
 const registry = JSON.parse(readFileSync(new URL("../../data/geography/registry.json", import.meta.url), "utf8"));
@@ -32,6 +33,19 @@ test("Kremnica renders seven localized SSR pages with its licensed historic-squa
     assert.ok(html.includes('id="destination-discovery"'), locale + " global nearest-eight section");
     assert.ok(html.includes('/' + locale + '/places/slovakia/banska-bystrica-region'), locale + " regional breadcrumb");
     assert.equal(sitemap.split("https://europe-explorer.org/" + locale + "/places/slovakia/kremnica").length - 1, 1, locale + " sitemap URL");
+  }
+});
+
+test("Kremnica joins the generated global nearest-eight network in all seven languages", async () => {
+  const relations = await getDestinationRelations("sk-kremnica");
+  assert.ok(relations, "generated Kremnica relation shard is loadable");
+  for (const locale of SUPPORTED_DESTINATION_LOCALES) {
+    assert.equal(relations[locale]?.length, 8, locale + " has eight nearest destinations");
+    const response = await onRequestGet({ params: { lang: locale } });
+    const html = await response.text();
+    for (const peer of relations[locale]) {
+      assert.ok(html.includes('href="/' + locale + peer.route + '"'), locale + " renders nearest destination " + peer.id);
+    }
   }
 });
 
