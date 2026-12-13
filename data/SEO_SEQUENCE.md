@@ -187,7 +187,7 @@ První společně potvrzené destinace v pořadí výroby:
 170. Čiernohronská železnice a lesnický skanzen — HOTOVO
 171. Muránská planina — HOTOVO
 172. Poľana — HOTOVO
-173. Harmanecká jeskyně
+173. Harmanecká jeskyně — HOTOVO
 174. Bystrianská jeskyně
 175. Donovaly
 176. Bardejov
