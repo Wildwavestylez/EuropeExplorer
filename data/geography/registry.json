@@ -1,5 +1,5 @@
 {
-  "registry_version": 568,
+  "registry_version": 569,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -19852,6 +19852,56 @@
       "editorial_notes": "Historické městečko v údolí Ondavy na Horním Zemplíně, poprvé písemně doložené roku 1404. Městský hrad vybudovali v 15. století Perényiové; měl pět věží, farní kostel a kaštieľ. Po požáru roku 1814 zanikl, dochovalo se zejména renesančně upravené panské sídlo a gotický kostel Nejsvětějšího Těla a Krve Kristovy s ranogotickými částmi z přelomu 13. a 14. století a raně barokním oltářem. Františkánský klášter byl založen roku 1616. Mapový bod 49.20178, 21.65316 označuje historický kostel a hradní areál. Hero fotografie zachycuje gotický kostel; autor Ing. Mgr. Jozef Kotulič, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-svidnik",
+      "name": "Svidník",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/svidnik",
+      "source_file": "functions/[lang]/places/slovakia/svidnik.js",
+      "coordinates": {
+        "lat": 49.30666,
+        "lon": 21.569222
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Svidník",
+        "de": "Svidník",
+        "en": "Svidník",
+        "es": "Svidník",
+        "fr": "Svidník",
+        "it": "Svidník",
+        "nl": "Svidník"
+      },
+      "aliases": [
+        "Svidník",
+        "Svidnik",
+        "Svidník, Slovakia",
+        "Svidnik, Slovakia",
+        "Felsővízköz",
+        "Felsovizkoz",
+        "Vyšný Svidník",
+        "Vysny Svidnik",
+        "Scyuidnyk"
+      ],
+      "editorial_notes": "Okresní město na soutoku Ondavy a Ladomirky, poprvé písemně doložené roku 1355. Je významným centrem rusínské a ukrajinské kultury na severovýchodě Slovenska. SNM – Muzeum ukrajinské kultury zahrnuje hlavní kulturně-historickou expozici, Galerii Dezidera Millyho v barokním kaštieli a skanzen na ploše přibližně 11 ha s téměř 50 tradičními stavbami; jeho dominantou je dřevěný chrám svaté Paraskevy přenesený z Nové Polianky. Vojenské historické muzeum, Památník sovietskej armády a vojenský hřbitov připomínají Karpatsko-dukelskou operaci roku 1944. Reprezentativní mapový bod: náměstí Svidníku 49.306660, 21.569222. Hero fotografie: dřevěný chrám svaté Paraskevy ve svidnickém skanzenu, Ivan1, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://slovakia.travel/en/svidnik ; https://www.svidnik.sk/cestovny-ruch-0.html ; https://www.snm.sk/muzea-snm/muzeum-ukrajinskej-kultury/narodopisna-expozicia-v-prirode/navstivte/expozicie?clanok=narodopisna-expozicia-v-prirode-skanzen-snm-muk ; https://www.vhu.sk/muzejne-oddelenie-svidnik/ ; https://commons.wikimedia.org/wiki/File:Nova_Polianka_skanzen_Svidnik.jpg",
+      "created_from": "city_landing_page"
     }
   ],
   "version": 548
