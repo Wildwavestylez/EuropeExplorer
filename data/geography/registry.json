@@ -1,5 +1,5 @@
 {
-  "registry_version": 471,
+  "registry_version": 472,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -16979,6 +16979,52 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "sk-rohace-rohacske-plesa",
+      "name": "Roháče a Roháčská plesa",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/rohace-rohacske-plesa",
+      "source_file": "functions/[lang]/places/slovakia/rohace-rohacske-plesa.js",
+      "coordinates": {
+        "lat": 49.20658056,
+        "lon": 19.74393056
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Roháče a Roháčská plesa",
+        "de": "Roháče und Roháč-Seen",
+        "en": "Roháče and Roháč Tarns",
+        "es": "Roháče y lagos de Roháče",
+        "fr": "Roháče et lacs de Roháče",
+        "it": "Roháče e laghi di Roháče",
+        "nl": "Roháče en de Roháč-meren"
+      },
+      "aliases": [
+        "Roháče a Roháčská plesa – společná destinace",
+        "Roháčske plesá",
+        "Roháčská plesa",
+        "Roháče",
+        "Roháč Lakes"
+      ],
+      "editorial_notes": "Společná přírodní destinace spojující horskou oblast Roháčů a čtyři hlavní Roháčská plesa v Roháčské dolině v Západních Tatrách. Plesa ledovcového původu leží přibližně v 1 562 až 1 719 m n. m.; nejnižší je zároveň největší s rozlohou 2,22 ha. K okruhu ze Zverovky patří Ťatliakovo pleso, Roháčská a Spálená dolina a Roháčský vodopád vysoký přibližně 18 m. Oficiální stránka obce Zuberec uvádí trasu 9 km, převýšení 682 m a sezónní uzávěru. Reprezentativní souřadnice: 49.20658056, 19.74393056 podle Visit Orava. V rámci Tatranského národního parku; návštěvníci musí respektovat značené trasy a aktuální návštěvní řád.",
+      "created_from": "new_natural_destination_landing_page",
+      "discovery_scope": "global"
     }
   ],
   "version": 400
