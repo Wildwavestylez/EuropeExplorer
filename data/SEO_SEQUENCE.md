@@ -766,4 +766,8 @@ První společně potvrzené destinace v pořadí výroby:
 748. Mellingen – historické městečko na řece Reuss
 749. Beinwil am See – Ägelmoos – pravěké kůlové stavby na Hallwilersee
 750. Seengen – Riesi – pravěké kůlové stavby na Hallwilersee
+751. Herisau – hlavní město kantonu Appenzell Ausserrhoden
+752. Trogen – historická obec s paláci obchodnické rodiny Zellweger
+753. Heiden – historické lázeňské městečko s architekturou Biedermeier
+754. Gais – historická lázeňská obec s tradiční appenzellskou architekturou
 <!-- SEQUENCE_END -->
