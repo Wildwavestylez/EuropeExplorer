@@ -37,6 +37,7 @@ export function localClusterDiscoveryHtml(lang,id){
 }
 
 const LANDMARK_PHOTOS={
+"sk-hrad-reviste":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Revi%C5%A1te.jpg/1280px-Revi%C5%A1te.jpg",alt:"Revište Castle ruins above the Hron River"},
 "sk-hronsek":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Hronsek_-_Dreven%C3%BD_artikul%C3%A1rny_kostol.jpg/1280px-Hronsek_-_Dreven%C3%BD_artikul%C3%A1rny_kostol.jpg",alt:"Wooden articular church in Hronsek"},
 "sk-lupciansky-hrad":{src:"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Hrad_%C4%BDup%C4%8Da_-_centr%C3%A1lna_%C4%8Das%C5%A5_hradn%C3%A9ho_are%C3%A1lu_-_2021.jpg/1280px-Hrad_%C4%BDup%C4%8Da_-_centr%C3%A1lna_%C4%8Das%C5%A5_hradn%C3%A9ho_are%C3%A1lu_-_2021.jpg",alt:"Ľupča Castle, central part of the castle complex"},
 "sk-vlkolinec":{src:"https://upload.wikimedia.org/wikipedia/commons/9/98/Vlkol%C3%ADnec_2020_2.jpg",alt:"Traditional timber houses in Vlkolínec"},
@@ -88,6 +89,15 @@ const LANDMARK_PHOTOS={
   "sk-nitra": { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Nitriansky_hrad.jpg/1280px-Nitriansky_hrad.jpg", alt: "Nitra Castle above the historic city" },
   "sk-nitriansky-hrad": { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nitriansky_hrad_1.jpg/1280px-Nitriansky_hrad_1.jpg", alt: "Main gate and Marian column at Nitra Castle" },
   "sk-hrad-gymes": { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Zr%C3%BAcanina_hradu_G%C3%BDme%C5%A1_1.jpg/1280px-Zr%C3%BAcanina_hradu_G%C3%BDme%C5%A1_1.jpg", alt: "Stone towers and walls of Gýmeš Castle ruins" },
+};
+const ZARNOVICA_LANDMARK_COPY={
+cs:{hubTitle:"Objevujte památky Žarnovice",hubIntro:"Samostatní průvodci po hradu Revište a dalších památkách města a okolí.",memberTitle:"Další památky v okolí Žarnovice",memberIntro:"Pokračujte k dalším památkám místního clusteru nebo se vraťte na průvodce městem.",parent:"Zpět na průvodce Žarnovicou",label:"Památka"},
+de:{hubTitle:"Sehenswürdigkeiten in Žarnovica entdecken",hubIntro:"Eigene Reiseführer zur Burg Revište und weiteren historischen Orten der Umgebung.",memberTitle:"Weitere Sehenswürdigkeiten bei Žarnovica",memberIntro:"Entdecken Sie weitere lokale Denkmäler oder kehren Sie zum Stadtführer zurück.",parent:"Zurück zum Stadtführer Žarnovica",label:"Sehenswürdigkeit"},
+en:{hubTitle:"Explore Žarnovica's landmarks",hubIntro:"Dedicated guides to Revište Castle and other historic places in the town's surroundings.",memberTitle:"Other landmarks near Žarnovica",memberIntro:"Continue to other landmarks in this local cluster or return to the town guide.",parent:"Back to the Žarnovica guide",label:"Landmark"},
+es:{hubTitle:"Descubre el patrimonio de Žarnovica",hubIntro:"Guías independientes del castillo de Revište y otros lugares históricos del entorno.",memberTitle:"Otros monumentos cerca de Žarnovica",memberIntro:"Continúa hacia otros monumentos de este conjunto local o vuelve a la guía de la localidad.",parent:"Volver a la guía de Žarnovica",label:"Monumento"},
+fr:{hubTitle:"Découvrir le patrimoine de Žarnovica",hubIntro:"Des guides consacrés au château de Revište et aux autres sites historiques des environs.",memberTitle:"Autres monuments près de Žarnovica",memberIntro:"Poursuivez vers les autres monuments de ce réseau local ou revenez au guide de la ville.",parent:"Retour au guide de Žarnovica",label:"Monument"},
+it:{hubTitle:"Scopri i monumenti di Žarnovica",hubIntro:"Guide dedicate al castello di Revište e agli altri luoghi storici dei dintorni.",memberTitle:"Altri monumenti vicino a Žarnovica",memberIntro:"Continua verso altri monumenti del gruppo locale oppure torna alla guida della città.",parent:"Torna alla guida di Žarnovica",label:"Monumento"},
+nl:{hubTitle:"Ontdek de bezienswaardigheden van Žarnovica",hubIntro:"Speciale gidsen voor kasteel Revište en andere historische plekken in de omgeving.",memberTitle:"Andere bezienswaardigheden bij Žarnovica",memberIntro:"Ontdek andere plekken in deze lokale groep of keer terug naar de stadsgids.",parent:"Terug naar de stadsgids van Žarnovica",label:"Bezienswaardigheid"}
 };
 const LANDMARK_COPY={
 cs:{hubTitle:"Objevujte římské památky",hubIntro:"Samostatní průvodci po významných památkách Říma.",memberTitle:"Další blízké římské památky",memberIntro:"Pokračujte k dalším památkám v okolí nebo se vraťte na hlavní průvodce Římem.",parent:"Zpět na průvodce městem",label:"Památka"},
@@ -162,7 +172,7 @@ export async function localLandmarkDiscoveryHtml(lang,id,options={}){
  const current=sourceRegistry.destinations.find(d=>d.id===id&&d.record_status==="active");if(!current)return "";
  const isHub=current.discovery_scope!=="local_cluster";
  const parentId=isHub?current.id:current.parent_id;
- const copy=(parentId==="sk-banska-bystrica"?BANSKA_BYSTRICA_LANDMARK_COPY:parentId==="sk-nitra"?NITRA_LANDMARK_COPY:parentId==="sk-bratislava"?BRATISLAVA_LANDMARK_COPY:parentId==="cz-prague"?PRAGUE_LANDMARK_COPY:parentId==="cz-jaromerice-nad-rokytnou"?JAROMERICE_LANDMARK_COPY:parentId==="cz-zeliv"?ZELIV_LANDMARK_COPY:LANDMARK_COPY)[lang];if(!copy)return "";
+ const copy=(parentId==="sk-zarnovica"?ZARNOVICA_LANDMARK_COPY:parentId==="sk-banska-bystrica"?BANSKA_BYSTRICA_LANDMARK_COPY:parentId==="sk-nitra"?NITRA_LANDMARK_COPY:parentId==="sk-bratislava"?BRATISLAVA_LANDMARK_COPY:parentId==="cz-prague"?PRAGUE_LANDMARK_COPY:parentId==="cz-jaromerice-nad-rokytnou"?JAROMERICE_LANDMARK_COPY:parentId==="cz-zeliv"?ZELIV_LANDMARK_COPY:LANDMARK_COPY)[lang];if(!copy)return "";
  let items=[],parent=null;
  if(isHub){
   items=sourceRegistry.destinations.filter(d=>eligibleLandmark(d)&&d.parent_id===current.id&&d.supported_languages.includes(lang)).sort((a,b)=>name(a,lang).localeCompare(name(b,lang)));

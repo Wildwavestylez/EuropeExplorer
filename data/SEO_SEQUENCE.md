@@ -182,7 +182,7 @@ První společně potvrzené destinace v pořadí výroby:
 165. Vígľašský zámek — HOTOVO
 166. Hrad Fiľakovo — HOTOVO
 167. Hrad Modrý Kameň — HOTOVO
-168. Klášter Bzovík — HOTOVO (CI #5091 PASS: 5/5 cílených testů; registry v537; všech 7 jazyků; globální Nearest 8; Cloudflare Pages production deployment PASS, commit 2f8d67f0)
+168. Klášter Bzovík — HOTOVO
 169. Hrad Revište
 170. Čiernohronská železnice a lesnický skanzen
 171. Muránská planina

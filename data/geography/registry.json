@@ -1,5 +1,5 @@
 {
-  "registry_version": 537,
+  "registry_version": 538,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -15131,6 +15131,53 @@
       "editorial_notes": "Samostatná turistická památka na skalnatém hřebeni nad Rajeckou kotlinou. Bez rodičovské městské stránky (parent_id null); globální evropská destinace v síti Nearest 8.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-reviste",
+      "name": "Hrad Revište",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-reviste",
+      "source_file": "functions/[lang]/places/slovakia/hrad-reviste.js",
+      "coordinates": {
+        "lat": 48.521629,
+        "lon": 18.722722
+      },
+      "parent_id": "sk-zarnovica",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Revište",
+        "de": "Burg Revište",
+        "en": "Revište Castle",
+        "es": "Castillo de Revište",
+        "fr": "Château de Revište",
+        "it": "Castello di Revište",
+        "nl": "Kasteel Revište"
+      },
+      "aliases": [
+        "Revište",
+        "Reuisce",
+        "Burg Scharnowitz",
+        "Revište Castle"
+      ],
+      "editorial_notes": "Samostatná hradní památka v lokálním landmark clusteru města Žarnovica; gotické jádro, renesanční opevnění a strategická poloha nad obchodní cestou údolím Hronu.",
+      "created_from": "City landing page production; verified Slovakia.travel, regional museum and Wikimedia Commons.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     },
     {
       "id": "sk-hrad-strecno",
