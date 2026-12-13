@@ -898,4 +898,28 @@ První společně potvrzené destinace v pořadí výroby:
 881. Schloss Meggenhorn – romantický zámek a park na břehu Lucernského jezera
 882. Schloss Wyher – vodní zámek s historickým areálem u Ettiswilu
 883. Wallfahrtskirche Hergiswald – významný poutní kostel s bohatou barokní výzdobou
+884. Neuchâtel – přepracovat na hlavní městskou stránku s turisticky nejvýznamnějšími podstránkami
+885. La Chaux-de-Fonds – hodinářské město UNESCO a rodiště Le Corbusiera
+886. Le Locle – historické hodinářské město UNESCO
+887. Le Landeron – zachovalé středověké městečko s historickým centrem
+888. Boudry – historické město s hradem a vinařskou tradicí
+889. Valangin – historické městečko s výrazným středověkým hradem
+890. Môtiers – historické sídlo ve Val-de-Travers spojené s Jean-Jacquesem Rousseauem a historií absintu
+891. Château de Neuchâtel a Collégiale – dominantní hradní a církevní komplex, podstránka Neuchâtelu
+892. Vieille Ville de Neuchâtel – historické centrum s náměstími, kašnami a měšťanskými domy, podstránka Neuchâtelu
+893. Hôtel DuPeyrou – reprezentativní historický palác, podstránka Neuchâtelu
+894. La Chaux-de-Fonds a Le Locle – urbanisme horloger UNESCO, společné světové dědictví hodinářského urbanismu
+895. Centre Dürrenmatt – muzeum a kulturní centrum věnované Friedrichu Dürrenmattovi
+896. Creux du Van – monumentální skalní amfiteátr a ikonická přírodní scenérie pohoří Jura
+897. Gorges de l’Areuse – vápencová soutěska s řekou, vodopády a historickými mosty
+898. Gorges de la Poëta-Raisse – divoká soutěska s vodopády a lesními stezkami
+899. Mines d’asphalte de Travers – historické asfaltové doly s podzemními štolami
+900. Moulins souterrains du Col-des-Roches – unikátní podzemní vodní mlýny
+901. Lac de Neuchâtel a vinařská krajina – jezero, vinice a historická sídla na jeho březích
+902. Chaumont – vyhlídková hora nad Neuchâtelem
+903. Grande Cariçaie – rozsáhlá mokřadní a jezerní přírodní oblast
+904. Chasseral – výrazný jurský horský masiv s panoramatickými výhledy
+905. Château de Boudry – historický hrad s muzeem vína a vinařství
+906. Château de Valangin – středověký hrad s věžemi a historickým muzeem
+907. Château de Colombier – historický hradní areál u Neuchâtelského jezera
 <!-- SEQUENCE_END -->
