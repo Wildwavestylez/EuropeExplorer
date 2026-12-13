@@ -6,7 +6,7 @@ const SLUG = '/places/slovakia/kapusiansky-hrad'
 // Standalone global landmark; no parent page is registered for the small village of Kapušany.
 const CENTER = { lat: '49.055174', lon: '21.320211', zoom: '16' }
 const PHOTO = {
-  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kapu%C5%A1iansky_hrad_19_Slovakia.jpg/1280px-Kapu%C5%A1iansky_hrad_19_Slovakia.jpg',
+  src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kapu%C5%A1iansky_hrad_19_Slovakia.jpg/1280px-Kapu%C5%A1iansky_hrad_19_Slovakia.jpg',
   filePage: 'https://commons.wikimedia.org/wiki/File:Kapu%C5%A1iansky_hrad_19_Slovakia.jpg',
   author: 'Ing.Mgr.Jozef Kotulič',
   license: 'CC BY-SA 4.0',
