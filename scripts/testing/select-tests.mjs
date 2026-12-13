@@ -325,8 +325,8 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       }
       if (candidates.every(name => !existsTest(name)) && !hasSharedContract) {
         // An untested single page must not fan out into every city's editorial test.
-        // Cover shared destination rendering/discovery and require the production build.
-        reasons.push('destination route has no dedicated test; production build and shared page contract provide the focused fallback: ' + file)
+        // Require the production build; publication must add the route to the shared page contract.
+        reasons.push('destination route has no dedicated test or shared contract entry; production build only, add the page to the shared contract before publication: ' + file)
       }
       runBuild = true
       hasApplicationChange = true
@@ -446,10 +446,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     try {
       const baseRegistry = JSON.parse(execFileSync('git', ['show', base + ':data/geography/registry.json'], { cwd: ROOT, encoding: 'utf8' }))
       const headRegistry = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/geography/registry.json'), 'utf8'))
-      const globalProjection = registry => ({
-        registry_version: registry.registry_version,
-        destinations: registry.destinations.filter(destination => destination.discovery_scope !== 'local_cluster'),
-      })
+      const globalProjection = registry => registry.destinations.filter(destination => destination.discovery_scope !== 'local_cluster')
       const localProjection = registry => registry.destinations.filter(destination => destination.discovery_scope === 'local_cluster')
       globalRegistryChanged = JSON.stringify(globalProjection(baseRegistry)) !== JSON.stringify(globalProjection(headRegistry))
       localRegistryChanged = JSON.stringify(localProjection(baseRegistry)) !== JSON.stringify(localProjection(headRegistry))
