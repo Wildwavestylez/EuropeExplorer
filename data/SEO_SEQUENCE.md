@@ -222,7 +222,7 @@ První společně potvrzené destinace v pořadí výroby:
 205. Kapušiansky hrad — HOTOVO
 206. Kežmarský hrad — HOTOVO
 207. Hrad Jasenov — HOTOVO
-208. Dřevěný chrám v Bodružalu
+208. Dřevěný chrám v Bodružalu — HOTOVO
 209. Dřevěný chrám v Ladomirové
 210. Dřevěný kostel v Hervartově
 211. Dřevěný chrám v Topoli
