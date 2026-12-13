@@ -554,4 +554,8 @@ První společně potvrzené destinace v pořadí výroby:
 536. Obernberg am Inn
 537. Aurolzmünster – včetně Schloss Aurolzmünster
 538. Stift Reichersberg
+539. Haslach an der Mühl – včetně textilní tradice a muzeí
+540. Aigen-Schlägl – včetně Stift Schlägl
+541. Ulrichsberg
+542. Schwarzenberský plavební kanál
 <!-- SEQUENCE_END -->
