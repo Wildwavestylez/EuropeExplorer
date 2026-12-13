@@ -3,7 +3,7 @@ import { destinationDiscoveryHtml } from '../../../_lib/destination-discovery.js
 const SITE = 'https://europe-explorer.org'
 const ID = 'sk-chopok'
 const SLUG = '/places/slovakia/chopok'
-const CENTER = { lat: '48.94301', lon: '19.59269', zoom: '14' }
+const CENTER = { lat: '48.94301', lon: '19.59269', zoom: '14' } // Verified summit coordinates (WGS84).
 const PHOTO = {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Chopok_top.jpg/960px-Chopok_top.jpg",
   "filePage": "https://commons.wikimedia.org/wiki/File:Chopok_top.jpg",
