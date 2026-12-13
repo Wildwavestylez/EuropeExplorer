@@ -230,7 +230,7 @@ První společně potvrzené destinace v pořadí výroby:
 213. Poloniny a Karpatské bukové pralesy — HOTOVO
 214. Jeskyně Zlá diera — HOTOVO
 215. Opálové bane Dubník — HOTOVO
-216. Červený kláštor
+216. Červený kláštor — HOTOVO
 217. Duklianske bojiště a památník
 218. Gelnica
 219. Michalovce
