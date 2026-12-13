@@ -1,5 +1,5 @@
 {
-  "registry_version": 495,
+  "registry_version": 496,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17454,6 +17454,56 @@
       "editorial_notes": "Jedno z nejstarších měst Slovenska, centrum raně středověkého knížectví a Velké Moravy. Historické jádro pod Nitrianským hradem, Horní město a panorama sedmi pahorků se Zoborem.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-nitriansky-hrad",
+      "name": "Nitriansky hrad",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/nitriansky-hrad",
+      "source_file": "functions/[lang]/places/slovakia/nitriansky-hrad.js",
+      "coordinates": {
+        "lat": 48.318389,
+        "lon": 18.086816
+      },
+      "parent_id": "sk-nitra",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Nitriansky hrad",
+        "de": "Burg Nitra",
+        "en": "Nitra Castle",
+        "es": "Castillo de Nitra",
+        "fr": "Château de Nitra",
+        "it": "Castello di Nitra",
+        "nl": "Kasteel Nitra"
+      },
+      "aliases": [
+        "Nitranský hrad",
+        "Nitra Castle",
+        "Burg Nitra",
+        "Castillo de Nitra",
+        "Château de Nitra",
+        "Castello di Nitra",
+        "Kasteel Nitra"
+      ],
+      "editorial_notes": "Národní kulturní památka a historické sídlo Nitrianského biskupství na vápencovém návrší nad meandrem Nitry. Slovanské hradiště, písemná zmínka o Nitře 871, biskupství od 880; hrad odolal vpádu 1241–1242, později poškozen 1273 a na počátku 14. století. Renesanční brány a opevnění 16.–17. století, dnešní podoba po přestavbě za biskupa Ladislava Adama Erdődyho na počátku 18. století. Katedrála sv. Emeráma, biskupský palác, bašty, brány a kasematy; Diecézní muzeum od 2007. Lokální památková stránka Nitry; lokální nearest-eight skupina landmarks, mimo globální evropskou síť. Zdroje: https://nitrianskyhrad.sk/strucna-historia/ ; https://www.nitra.eu/8956/nitriansky-hrad ; https://www.nitra.eu/9907/nitriansky-hrad ; https://commons.wikimedia.org/wiki/File:Nitriansky_hrad_1.jpg. Hlavní fotografie: Tomáš Bartovič, Wikimedia Commons, CC BY-SA 4.0.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "created_from": "user_requested_landmark_landing_page"
     },
     {
       "id": "sk-komarno",
