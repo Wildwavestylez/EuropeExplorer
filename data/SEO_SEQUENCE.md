@@ -957,4 +957,10 @@ První společně potvrzené destinace v pořadí výroby:
 940. Munot – kruhová renesanční pevnost a ikonická dominanta města Schaffhausen
 941. Stein am Rhein – mimořádně zachovalé středověké město s malovanými fasádami a hradem Hohenklingen
 942. Rheinfall – Rýnské vodopády, jeden z nejvýraznějších přírodních turistických cílů Švýcarska
+943. Schwyz – hlavní město kantonu a historické centrum spojené se vznikem Švýcarské konfederace
+944. Einsiedeln – významné poutní město s historickým centrem a dlouhou náboženskou tradicí
+945. Kloster Einsiedeln – monumentální benediktinský klášter s barokním kostelem a Černou Madonou
+946. Stoos a Fronalpstock – horská destinace s unikátní lanovou dráhou a panoramatickou hřebenovou trasou
+947. Grosser Mythen – ikonický skalnatý vrchol a výrazná horská dominanta centrálního Švýcarska
+948. Hölloch a Muotathal – rozsáhlý jeskynní systém a mimořádná krasová krajina
 <!-- SEQUENCE_END -->
