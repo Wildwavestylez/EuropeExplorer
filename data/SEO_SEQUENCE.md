@@ -1036,4 +1036,20 @@ První společně potvrzené destinace v pořadí výroby:
 1019. Kochelsee a Loisach-Kochelsee-Moore – alpské jezero a rozsáhlá mokřadní krajina s mimořádnou přírodní hodnotou
 1020. Sylvensteinsee – alpská přehradní nádrž s ikonickým mostem a horskou krajinou v oblasti Isarwinkel
 1021. Herzogstand – výrazný vyhlídkový vrchol nad Walchensee s panoramaty bavorských jezer a Alp
+1022. Berchtesgaden – historické alpské město, bývalá knížecí rezidence a hlavní turistické centrum oblasti
+1023. Bad Reichenhall – historické lázeňské město s tradicí těžby a zpracování soli a horskou kulisou
+1024. Laufen an der Salzach – historické město na rakouské hranici se starým centrem, kolegiátním kostelem a mostem přes Salzach
+1025. Ramsau bei Berchtesgaden – alpská obec s ikonickým kostelem sv. Šebestiána a malebnou krajinou horského údolí
+1026. Schönau am Königssee – turistické středisko a výchozí bod k jezeru Königssee a do národního parku
+1027. Königssee a St. Bartholomä – slavné alpské jezero s lodní dopravou a poutním kostelem s charakteristickými červenými věžemi
+1028. Nationalpark Berchtesgaden – jediný německý národní park v Alpách, rozsáhlá vysokohorská příroda a mimořádná biodiverzita
+1029. Watzmann – legendární horský masiv s výraznou východní stěnou, symbolem Berchtesgadenských Alp
+1030. Hintersee a Zauberwald – horské jezero a pohádkový les s balvany, potoky a turistickými stezkami
+1031. Kehlsteinhaus a Obersalzberg – historické místo spojené s nacistickým režimem, s dokumentačním a paměťovým kontextem 20. století
+1032. Salzbergwerk Berchtesgaden – historický a dodnes činný solný důl s návštěvnickou trasou v podzemí
+1033. Alte Saline Bad Reichenhall – významná technická a průmyslová památka dokumentující staletou historii výroby soli
+1034. Almbachklamm – horská soutěska s vodopády, lávkami a potokem u Marktschellenbergu
+1035. Wimbachklamm – horská soutěska s vodopády a dřevěnými chodníky u Ramsau
+1036. Freilassing – významné město na železničním a dopravním uzlu u rakouské hranice, s historickým centrem
+1037. Bischofswiesen – alpská obec v údolí Bischofswiesener Ache s tradičními osadami a výhledy na horské masivy
 <!-- SEQUENCE_END -->
