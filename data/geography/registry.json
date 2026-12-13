@@ -1,5 +1,5 @@
 {
-  "registry_version": 609,
+  "registry_version": 610,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -21172,6 +21172,54 @@
       "editorial_notes": "Samostatná přírodní destinace bez mateřské stránky města. Poloniny leží v severovýchodním cípu Slovenska v Bukovských vrších u hranic s Polskem a Ukrajinou. Národní park je známý rozsáhlými lesy a horskými loukami (poloninami); přibližně 80 % území pokrývají lesy. Slovenské komponenty Havešová, Rožok a Stužica jsou součástí transnacionálního statku UNESCO Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe od roku 2007; Udava byla přidána v roce 2021. Tyto lesy představují významné ukázky přirozené dynamiky evropského buku, včetně starých stromů, vývratů a mrtvého dřeva. Východokarpatská biosférická rezervace UNESCO byla vyhlášena v roce 1993. Nová Sedlica je důležitým výchozím místem do národního parku; Kremenec je trojmezím Slovenska, Polska a Ukrajiny. Reprezentativní bod 49.084488,22.557012 odpovídá lokalitě Stužica v srdci bukových pralesů; mapový výřez zoom 11. Hero fotografie: Poloniny - Beech forest virgin area 01.JPG, autor Lichinga, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/national-park-of-poloniny ; https://whc.unesco.org/en/list/1133/ ; https://www.europeanbeechforests.org/world-heritage-beech-forests/slovak-republic ; https://commons.wikimedia.org/wiki/File:Poloniny_-_Beech_forest_virgin_area_01.JPG",
       "created_from": "natural_place_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-zla-diera",
+      "name": "Jeskyně Zlá diera",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/zla-diera",
+      "source_file": "functions/[lang]/places/slovakia/zla-diera.js",
+      "coordinates": {
+        "lat": 49.070092,
+        "lon": 20.9403422
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jeskyně Zlá diera",
+        "de": "Höhle Zlá diera",
+        "en": "Zlá diera Cave",
+        "es": "Cueva Zlá diera",
+        "fr": "Grotte Zlá diera",
+        "it": "Grotta Zlá diera",
+        "nl": "Grot Zlá diera"
+      },
+      "aliases": [
+        "Jaskyňa Zlá diera",
+        "Zlá Diera",
+        "Zla Džura",
+        "Zla džura",
+        "Lipovecká jaskyňa",
+        "Lipovce Cave",
+        "Bad Hole Cave"
+      ],
+      "discovery_scope": "global",
+      "created_from": "user_requested_natural_destination_landing_page",
+      "editorial_notes": "Samostatná přírodní destinace u obce Lipovce, nikoli městská památka v lokálním clusteru. Jaskyňa Zlá diera leží na svahu vrchu Buče na rozhraní pohoří Bachureň a Branisko; je tvořena dolomiticko-vápencovými horninami a veřejnosti je přístupná od roku 1999. Základní komentovaná prohlídka trvá přibližně 40 minut; jeskyně nemá elektrické osvětlení a návštěvníci používají tradiční karbidové lampy. Teplota se pohybuje okolo 7 °C. Regionální turistický portál uvádí Katarínskou síň o průměru asi 30 m a v hloubce 28 m; jeskyně je zimovištěm více druhů netopýrů. Reprezentativní mapový bod 49.070092,20.9403422 (mapa zoom 16). Hero fotografie záměrně vynechána: nebyla nalezena fotografie s ověřitelnou licencí pro opětovné použití; žádný obrázek ani atribuce se proto nevydává za licencovaný asset. Zdroje: https://presovregion.travel/vylet/jaskyna-zla-diera/ ; https://slovakia.travel/jaskyna-zla-diera ; https://zladiera.sk/ ; https://www.ssj.sk/sk/ine-spristupnene-jaskyne ; https://www.minzp.sk/ochrana-prirody/medzinarodne-dohovory/uzemia-medzinarodneho-vyznamu/"
     }
   ],
   "version": 552

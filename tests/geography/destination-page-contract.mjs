@@ -376,7 +376,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'slovakia/strbske-pleso.js', slug: '/places/slovakia/strbske-pleso', name: 'Štrbské pleso', lat: '49.12222', lon: '20.05777', mapLat: '49.12222', mapLon: '20.05777', entityType: 'BodyOfWater' },
 ])
 
-export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City' }) {
+export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
   const failures = []
   const requireMatch = (pattern, label) => {
     if (!pattern.test(html)) failures.push(label)
@@ -384,6 +384,7 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   const count = (pattern) => (html.match(pattern) || [  { file: "slovakia/levoca.js", slug: "/places/slovakia/levoca", name: "Levoča", lat: "49.0260", lon: "20.5888", mapLat: "49.0260", mapLon: "20.5888", entityType: "City" },
   { file: "slovakia/medzilaborce.js", slug: "/places/slovakia/medzilaborce", name: "Medzilaborce", lat: "49.2689", lon: "21.9050", mapLat: "49.2689", mapLon: "21.9050", entityType: "City" },
   { file: 'slovakia/spisska-stara-ves.js', slug: '/places/slovakia/spisska-stara-ves', name: 'Spišská Stará Ves', lat: '49.383344', lon: '20.358365', mapLat: '49.384867', mapLon: '20.360992', entityType: 'City' },
+  { file: 'slovakia/zla-diera.js', slug: '/places/slovakia/zla-diera', name: 'Jeskyně Zlá diera', lat: '49.070092', lon: '20.9403422', mapLat: '49.070092', mapLon: '20.9403422', entityType: 'TouristAttraction', photoPolicy: 'omitted_unlicensed' },
 ]).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
@@ -398,8 +399,13 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   requireMatch(/class=["'][^"']*map-support[^"']*["']/, 'map support sentence')
   requireMatch(/<a class=["']cta["'][^>]+href=["'][^"']*view=map[^"']*["']/, 'one primary map CTA with existing deep link')
   if (count(/<a class=["']cta["']/g) !== 1) failures.push('exactly one primary CTA')
-  requireMatch(/<img[^>]+class=["'][^"']*hero-photo[^"']*["'][^>]+alt=["'][^"']+["']/, 'representative hero photo with alt text')
-  requireMatch(/class=["'][^"']*photo-credit[^"']*["']/, 'photo attribution and license')
+  if (photoPolicy === 'omitted_unlicensed') {
+    if (/class=["'][^"']*hero-photo/.test(html)) failures.push('unverified hero photo must be omitted')
+    if (/class=["'][^"']*photo-credit/.test(html)) failures.push('photo attribution must not be fabricated')
+  } else {
+    requireMatch(/<img[^>]+class=["'][^"']*hero-photo[^"']*["'][^>]+alt=["'][^"']+["']/, 'representative hero photo with alt text')
+    requireMatch(/class=["'][^"']*photo-credit[^"']*["']/, 'photo attribution and license')
+  }
   requireMatch(/<section class=["']story["']/, 'editorial story section')
   requireMatch(/"@type":"BreadcrumbList"/, 'breadcrumb structured data')
   requireMatch(new RegExp('"@type":"' + entityType + '"'), 'destination structured data')
