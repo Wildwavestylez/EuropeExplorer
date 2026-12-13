@@ -1,5 +1,5 @@
 {
-  "registry_version": 566,
+  "registry_version": 567,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -19759,6 +19759,53 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace Horního Zemplína na soutoku Cirochy a Pčolinky. První písemná zmínka 1317; klasicistní kaštieľ z roku 1781, historický park a socha Herkula odlitá roku 1841 v železářské slévárně Jozefa Rholla. Výchozí místo pro poznávání Vihorlatu a Polonin."
+    },
+    {
+      "id": "sk-stara-lubovna",
+      "name": "Stará Ľubovňa",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/stara-lubovna",
+      "source_file": "functions/[lang]/places/slovakia/stara-lubovna.js",
+      "coordinates": {
+        "lat": 49.3025,
+        "lon": 20.69056
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stará Ľubovňa",
+        "de": "Stará Ľubovňa",
+        "en": "Stará Ľubovňa",
+        "es": "Stará Ľubovňa",
+        "fr": "Stará Ľubovňa",
+        "it": "Stará Ľubovňa",
+        "nl": "Stará Ľubovňa"
+      },
+      "aliases": [
+        "Stará Ľubovňa",
+        "Stara Lubovna",
+        "Altlublau",
+        "Ólubló",
+        "Lubowla",
+        "Stará Ľubovňa, Slovakia"
+      ],
+      "editorial_notes": "Historické město v údolí Popradu, poprvé písemně doložené roku 1292 jako Libenow; svobodná královská práva získalo roku 1364. Leží na historické cestě mezi Uherskem a Polskem. Ľubovňanský hrad na návrší vznikl na přelomu 13. a 14. století; roku 1412 se stal součástí spišského zálohu polské koruně a v letech 1655–1661 zde byly ukryty polské korunovační klenoty. Pod hradem je skanzen otevřený roku 1985 s 32 obytnými a hospodářskými stavbami a řeckokatolickým dřevěným kostelem sv. Michaela archanděla z roku 1833. Reprezentativní bod města: 49.3025, 20.69056; mapový výřez míří na náměstí sv. Mikuláše. Hero fotografie zachycuje hradní věž; autor Juraj76, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
     }
   ],
   "version": 548
