@@ -1,5 +1,5 @@
 {
-  "registry_version": 474,
+  "registry_version": 475,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17071,6 +17071,55 @@
       ],
       "editorial_notes": "Samostatná památková destinace Horní Oravy, nikoli podstránka městské stránky Tvrdošín; parent_id null a discovery_scope global. Dřevěný římskokatolický gotický kostel stojí na městském hřbitově. Jádro pochází z první poloviny 15. století; dendrochronologický výzkum potvrdil stáří dřeva. Renesanční přestavba 1650–1654 přinesla interiérové malby a řezbářské vybavení; dochovány obrazy apoštolů, kazatelna z roku 1654 a malba sv. Jiří z roku 1653. Barokní oltář Všech svatých a malovaný strop. Obnova 1986–1993 oceněna Europa Nostra 1994. Od roku 2008 součást sériové památky Wooden Churches of the Slovak part of the Carpathian Mountain Area na seznamu UNESCO. Oficiální GPS města 49°20′12″ N, 19°33′33″ E (49.3366667, 19.5591667). Hero foto: Wooden Church, Tvrdošín.jpg, autor János Korom Dr., Wikimedia Commons, CC BY-SA 2.0. Zdroje: https://www.tvrdosin.sk/organizacie/kultura-1/dreveny-goticky-kostol-vsetkych-svatych/dreveny-goticky-kostol-vsetkych-svatych-244sk.html ; https://www.tvrdosin.sk/mesto/pamiatky/narodne-kulturne-pamiatky/ ; https://whc.unesco.org/en/list/1273 ; https://www.uniba.sk/en/ ; https://commons.wikimedia.org/wiki/File:Wooden_Church,_Tvrdo%C5%A1%C3%ADn.jpg",
       "created_from": "new_landmark_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-demanovske-jaskyne",
+      "name": "Demänovské jeskyně",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/demanovske-jaskyne",
+      "source_file": "functions/[lang]/places/slovakia/demanovske-jaskyne.js",
+      "coordinates": {
+        "lat": 49.00715065,
+        "lon": 19.58395005
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Demänovské jeskyně",
+        "de": "Demänová-Höhlen",
+        "en": "Demänová Caves",
+        "es": "Cuevas de Demänová",
+        "fr": "Grottes de Demänová",
+        "it": "Grotte di Demänová",
+        "nl": "Grotten van Demänová"
+      },
+      "aliases": [
+        "Demänovská jaskyňa slobody",
+        "Demänovská ľadová jaskyňa",
+        "Demänovské jaskyne",
+        "Demänovské jeskyně – jeskyně svobody a ledová jeskyně",
+        "Demänová Caves",
+        "Demänovská Cave of Liberty",
+        "Demänovská Ice Cave",
+        "Demänová Valley Caves"
+      ],
+      "editorial_notes": "Jedna samostatná přírodní destinace spojující dvě veřejnosti přístupné jeskyně v Demänovské dolině: Demänovskou jeskyni svobody a Demänovskou ledovou jeskyni. Není podstránkou města Liptovský Mikuláš ani dvěma oddělenými SEO stránkami. Registry souřadnice jsou reprezentativní střed mezi oficiálními vchody: jeskyně svobody 48.9981003, 19.5851002 a ledová jeskyně 49.0162010, 19.5827999 (Slovak Caves Administration). Mapa používá střed 49.00715065, 19.58395005, zoom 14, aby zahrnula oba vchody. Jeskyně svobody objevena Alojzem Králem a Adamem Mišurou roku 1921; první část zpřístupněna 1924; bohatá sintrová výzdoba, podzemní Demänovka. První písemná zmínka specificky o ledové jeskyni je z roku 1672; starší dokument z roku 1299 se vztahuje pouze k otvorům do jeskyní v dolině obecně, nikoli k této konkrétní jeskyni. Důležité aktuální upozornění: Slovak Caves Administration uvádí, že po sérii teplých zim ledová jeskyně ztratila poslední stopy ledové výplně; název je historický. Hlavní foto: Demänovská jaskyňa slobody - Slovakia.jpg, Cezary Gąsiorowski (Cezargas), Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.ssj.sk/en/jaskyna/4-demanovska-cave-of-liberty ; https://www.ssj.sk/en/jaskyna/5-demanovska-ice-cave ; https://www.ssj.sk/en/clanok/197-demanovske-caves ; https://commons.wikimedia.org/wiki/File:Dem%C3%A4novsk%C3%A1_jasky%C5%88a_slobody_-_Slovakia.jpg",
+      "created_from": "new_combined_natural_destination",
       "discovery_scope": "global"
     }
   ],
