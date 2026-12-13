@@ -248,8 +248,7 @@ test('registry schema changes validate local discovery contracts without global 
 
 test("Roman Forum route selects its focused localized landing-page test", () => {
   const plan = selectTestPlan(['functions/[lang]/places/italy/rome/roman-forum.js'])
-  assert.ok(plan.tests.includes('roman-forum.test.mjs'))
-  assert.deepEqual(plan.tests, ['roman-forum.test.mjs'])
+  assert.deepEqual(plan.tests, ['destination-page-contract.test.mjs', 'roman-forum.test.mjs'])
   assert.equal(plan.runBuild, true)
   assert.equal(plan.runFullGeography, false)
 })
