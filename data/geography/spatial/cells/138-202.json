@@ -1,0 +1,42 @@
+{
+  "cell_id": "138-202",
+  "bounds": {
+    "minLat": 48,
+    "maxLat": 49,
+    "minLon": 22,
+    "maxLon": 23
+  },
+  "destinations": [
+    {
+      "id": "sk-snina",
+      "name": "Snina",
+      "route": "/places/slovakia/snina",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.988566,
+        "lon": 22.150987
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Snina",
+        "de": "Snina",
+        "en": "Snina",
+        "es": "Snina",
+        "fr": "Snina",
+        "it": "Snina",
+        "nl": "Snina"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    }
+  ]
+}

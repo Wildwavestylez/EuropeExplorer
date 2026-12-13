@@ -378,6 +378,7 @@ const loaders = {
   "sk-skalica": () => import("../../data/geography/relations/sk-skalica.json", { assert: { type: "json" } }),
   "sk-slnava": () => import("../../data/geography/relations/sk-slnava.json", { assert: { type: "json" } }),
   "sk-smolenice": () => import("../../data/geography/relations/sk-smolenice.json", { assert: { type: "json" } }),
+  "sk-snina": () => import("../../data/geography/relations/sk-snina.json", { assert: { type: "json" } }),
   "sk-spania-dolina": () => import("../../data/geography/relations/sk-spania-dolina.json", { assert: { type: "json" } }),
   "sk-stupava": () => import("../../data/geography/relations/sk-stupava.json", { assert: { type: "json" } }),
   "sk-sturovo": () => import("../../data/geography/relations/sk-sturovo.json", { assert: { type: "json" } }),
