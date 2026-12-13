@@ -1,5 +1,5 @@
 {
-  "registry_version": 493,
+  "registry_version": 494,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17812,6 +17812,50 @@
       ],
       "editorial_notes": "Město na dolním Žitném ostrově u soutoku Malého Dunaje a Váhu. Osada Gúta je doložena ve 13. století; roku 1349 nechala královna Marie z Anjou vybudovat hrad Békevár (Hrad míru) a roku 1551 získala tržní privilegia. Název Kolárovo se používá od roku 1948, městský status má od roku 1967. Nejvýznamnější památkou je plovoucí lodní mlýn na mrtvém rameni Malého Dunaje, rekonstruovaný v Komárně roku 1982 a přístupný přes 86m krytý dřevěný most. Hero fotografie: Vodný mlyn Kolárovo (Gútai Vizimalom) 02.jpg, autor Marcin Szala, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.kolarovo.sk/mesto/historia/ ; https://slovakia.travel/en/things-to-see-and-do/admire-slovakia-indoors/boat-mill-and-wooden-bridge-in-kolarovo ; https://commons.wikimedia.org/wiki/File:Vodn%C3%BD_mlyn_Kol%C3%A1rovo_(G%C3%BAtai_Vizimalom)_02.jpg",
       "created_from": "seo_sequence"
+    },
+    {
+      "id": "sk-surany",
+      "name": "Šurany",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/surany",
+      "source_file": "functions/[lang]/places/slovakia/surany.js",
+      "coordinates": {
+        "lat": 48.08722,
+        "lon": 18.18611
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Šurany",
+        "de": "Šurany",
+        "en": "Šurany",
+        "es": "Šurany",
+        "fr": "Šurany",
+        "it": "Šurany",
+        "nl": "Šurany"
+      },
+      "aliases": [
+        "Nagysurány",
+        "Nagysurany",
+        "Surany"
+      ],
+      "editorial_notes": "Město na řece Nitře; první písemná zmínka jako villa Suran v listině Bély II. z roku 1138; ve 14. století hradní panství, hrad později zanikl; roku 1832 královská městská práva; v 19. století mlýn a cukrovar. Dominantami centra jsou kostel sv. Štěpána Prvomučedníka a ortodoxní synagoga z roku 1916, dnes městské muzeum. Zdroje: https://surany.sk/index.php/domovska-stranka/mesto-surany/o-meste/historia-mesta/ ; https://surany.sk/index.php/domovska-stranka/mesto-surany/mestske-institucie/mestske-kulturne-stredisko/kulturne-zariadenia/synagoga-muzeum/ ; https://www.slovak-jewish-heritage.org/route-sites/surany-synagogue/",
+      "created_from": "seo_sequence",
+      "discovery_scope": "global"
     }
   ],
   "version": 404
