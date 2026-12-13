@@ -1,5 +1,5 @@
 {
-  "registry_version": 520,
+  "registry_version": 521,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -18629,6 +18629,52 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Historické svobodné královské horní město v údolí Hronu. Osada Seunich je písemně doložena roku 1337; roku 1345 získala městská a horní privilegia. Vedle těžby zlata a stříbra proslula výrobou a vývozem mlýnských kamenů. Roku 1722 zde Isaac Potter postavil atmosférický ohňový stroj k čerpání důlní vody, průkopnické využití parní síly na evropském kontinentu. Historické jádro připomíná gotická radnice z poloviny 14. století, dnes Pohronské muzeum, a kostely sv. Alžběty a Narození Panny Marie. Město leží mezi Pohronským Inovcem a Štiavnickými vrchy. Reprezentativní mapový bod a výřez jsou zaměřeny na historickou radnici v centru města."
+    },
+    {
+      "id": "sk-hrinova",
+      "name": "Hriňová",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrinova",
+      "source_file": "functions/[lang]/places/slovakia/hrinova.js",
+      "coordinates": {
+        "lat": 48.573333,
+        "lon": 19.522778
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hriňová",
+        "de": "Hriňová",
+        "en": "Hriňová",
+        "es": "Hriňová",
+        "fr": "Hriňová",
+        "it": "Hriňová",
+        "nl": "Hriňová"
+      },
+      "aliases": [
+        "Hrinova",
+        "Hriňová, Slovakia",
+        "Hrinova, Slovakia",
+        "Hriňová, Slovensko",
+        "Herencsvölgy"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Město v regionu Podpoľanie na svazích Poľany, charakteristické rozptýleným horským osídlením zvaným lazy, tradičními usedlostmi a terasovitými políčky. Hriňová se administrativně oddělila od Detvy roku 1891 a městem se stala roku 1989. V osadách Biele Vody a Vrch Slatina se dochovala lidová architektura; nad městem leží masiv Poľany, součást biosférické rezervace UNESCO. Významnou přírodní zajímavostí v katastru je dvacetimetrový Vodopád Bystrô. Reprezentativní mapový bod je vázán na polohu města; mapový výřez míří na historické centrum u kostela sv. Petra a Pavla."
     }
   ],
   "version": 404
