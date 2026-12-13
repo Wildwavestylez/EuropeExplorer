@@ -1,5 +1,5 @@
 {
-  "registry_version": 473,
+  "registry_version": 474,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17024,6 +17024,53 @@
       ],
       "editorial_notes": "Společná přírodní destinace spojující horskou oblast Roháčů a čtyři hlavní Roháčská plesa v Roháčské dolině v Západních Tatrách. Plesa ledovcového původu leží přibližně v 1 562 až 1 719 m n. m.; nejnižší je zároveň největší s rozlohou 2,22 ha. K okruhu ze Zverovky patří Ťatliakovo pleso, Roháčská a Spálená dolina a Roháčský vodopád vysoký přibližně 18 m. Oficiální stránka obce Zuberec uvádí trasu 9 km, převýšení 682 m a sezónní uzávěru. Reprezentativní souřadnice: 49.20658056, 19.74393056 podle Visit Orava. V rámci Tatranského národního parku; návštěvníci musí respektovat značené trasy a aktuální návštěvní řád. Map framing uses a wider view centered at 49.2200, 19.7300 (zoom 13) to include both the lake basin and the Roháče ridge; this differs intentionally from the representative lake coordinates.",
       "created_from": "new_natural_destination_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-dreveny-kostol-vsetkych-svatych",
+      "name": "Dřevěný kostel Všech svatých",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/dreveny-kostol-vsetkych-svatych",
+      "source_file": "functions/[lang]/places/slovakia/dreveny-kostol-vsetkych-svatych.js",
+      "coordinates": {
+        "lat": 49.3366667,
+        "lon": 19.5591667
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dřevěný kostel Všech svatých",
+        "de": "Allerheiligen-Holzkirche",
+        "en": "All Saints Wooden Church",
+        "es": "Iglesia de madera de Todos los Santos",
+        "fr": "Église en bois de Tous-les-Saints",
+        "it": "Chiesa lignea di Ognissanti",
+        "nl": "Houten Allerheiligenkerk"
+      },
+      "aliases": [
+        "Drevený gotický kostol Všetkých svätých",
+        "Kostol Všetkých svätých",
+        "Church of All Saints of Tvrdošín",
+        "All Saints Church Tvrdošín",
+        "Wooden Church Tvrdošín",
+        "Allerheiligenkirche Tvrdošín"
+      ],
+      "editorial_notes": "Samostatná památková destinace Horní Oravy, nikoli podstránka městské stránky Tvrdošín; parent_id null a discovery_scope global. Dřevěný římskokatolický gotický kostel stojí na městském hřbitově. Jádro pochází z první poloviny 15. století; dendrochronologický výzkum potvrdil stáří dřeva. Renesanční přestavba 1650–1654 přinesla interiérové malby a řezbářské vybavení; dochovány obrazy apoštolů, kazatelna z roku 1654 a malba sv. Jiří z roku 1653. Barokní oltář Všech svatých a malovaný strop. Obnova 1986–1993 oceněna Europa Nostra 1994. Od roku 2008 součást sériové památky Wooden Churches of the Slovak part of the Carpathian Mountain Area na seznamu UNESCO. Oficiální GPS města 49°20′12″ N, 19°33′33″ E (49.3366667, 19.5591667). Hero foto: Wooden Church, Tvrdošín.jpg, autor János Korom Dr., Wikimedia Commons, CC BY-SA 2.0. Zdroje: https://www.tvrdosin.sk/organizacie/kultura-1/dreveny-goticky-kostol-vsetkych-svatych/dreveny-goticky-kostol-vsetkych-svatych-244sk.html ; https://www.tvrdosin.sk/mesto/pamiatky/narodne-kulturne-pamiatky/ ; https://whc.unesco.org/en/list/1273 ; https://www.uniba.sk/en/ ; https://commons.wikimedia.org/wiki/File:Wooden_Church,_Tvrdo%C5%A1%C3%ADn.jpg",
+      "created_from": "new_landmark_landing_page",
       "discovery_scope": "global"
     }
   ],

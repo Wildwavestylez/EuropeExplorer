@@ -7,6 +7,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
  */
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
+  { file: 'slovakia/dreveny-kostol-vsetkych-svatych.js', slug: '/places/slovakia/dreveny-kostol-vsetkych-svatych', name: 'Dřevěný kostel Všech svatých', lat: '49.3366667', lon: '19.5591667', mapLat: '49.3366667', mapLon: '19.5591667', entityType: 'TouristAttraction' },
   { file: 'slovakia/rohace-rohacske-plesa.js', slug: '/places/slovakia/rohace-rohacske-plesa', name: 'Roháče a Roháčská plesa', lat: '49.20658056', lon: '19.74393056', mapLat: '49.2200', mapLon: '19.7300', entityType: 'TouristAttraction' },
   { file: 'slovakia/mohyla-milana-rastislava-stefanika.js', slug: '/places/slovakia/mohyla-milana-rastislava-stefanika', name: 'Mohyla Milana Rastislava Štefánika', lat: '48.679444', lon: '17.563333', mapLat: '48.679444', mapLon: '17.563333', entityType: 'TouristAttraction' },
   { file: 'slovakia/dubnica-nad-vahom.js', slug: '/places/slovakia/dubnica-nad-vahom', name: 'Dubnica nad Váhom', lat: '48.962822', lon: '18.168372', mapLat: '48.962822', mapLon: '18.168372', entityType: 'City' },
