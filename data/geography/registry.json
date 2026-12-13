@@ -1,5 +1,5 @@
 {
-  "registry_version": 496,
+  "registry_version": 497,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17454,6 +17454,58 @@
       "editorial_notes": "Jedno z nejstarších měst Slovenska, centrum raně středověkého knížectví a Velké Moravy. Historické jádro pod Nitrianským hradem, Horní město a panorama sedmi pahorků se Zoborem.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-gymes",
+      "name": "Hrad Gýmeš",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-gymes",
+      "source_file": "functions/[lang]/places/slovakia/hrad-gymes.js",
+      "coordinates": {
+        "lat": 48.378611,
+        "lon": 18.223611
+      },
+      "parent_id": "sk-nitra",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Gýmeš",
+        "de": "Burg Gýmeš",
+        "en": "Gýmeš Castle",
+        "es": "Castillo de Gýmeš",
+        "fr": "Château de Gýmeš",
+        "it": "Castello di Gýmeš",
+        "nl": "Kasteel Gýmeš"
+      },
+      "aliases": [
+        "Gýmeš",
+        "Ghymes",
+        "Gimes Castle",
+        "Gýmeš Castle",
+        "Burg Gýmeš",
+        "Castillo de Gýmeš",
+        "Château de Gýmeš",
+        "Castello di Gýmeš",
+        "Kasteel Gýmeš"
+      ],
+      "editorial_notes": "Gotická zřícenina hradu na skalním vrcholu Dúň (514 m) nad Jelencem, okres Nitra. Kamenný hrad vznikl po tatarském vpádu roku 1241; listina Bély IV. z roku 1253 již uvádí hrad Ondreje, syna Ivanky z rodu Hunt-Poznanovců. Ve 13. století vznikl rozšířením neobvyklý dvojhrad. Panství drželi Forgáchovci po staletí; barokní přestavba Pavola IV. a Pavola V. Forgácha od roku 1713, kostel sv. Ignáce, poutní areál. Roku 1730 zaveden „lopatový tanec“. Rodina odešla počátkem 19. století; roku 1846 již zřícenina, 1950 přešla do majetku státu. Lokální landmark skupina Nitra, nikoli globální síť. Souřadnice dle Slovakia.travel GPS 48°22'43''N 18°13'25''E. Zdroje: https://www.jelenec.sk/obec-2/kultura/hrad-gymes/ ; https://www.jelenec.sk/obec-2/kultura/hrad-gymes/zalozenie-hradu-a-jeho-vyvoj-do-konca-13-storocia/ ; https://www.jelenec.sk/obec-2/kultura/hrad-gymes/barokova-prestavba-hradu-a-jeho-zanik/ ; https://slovakia.travel/en/the-gymes-castle. Hlavní fotografie: Mlevicky, Wikimedia Commons, CC BY-SA 3.0.",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks",
+      "created_from": "user_requested_landmark_landing_page"
     },
     {
       "id": "sk-nitriansky-hrad",
