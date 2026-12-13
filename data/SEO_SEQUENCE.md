@@ -207,7 +207,7 @@ První společně potvrzené destinace v pořadí výroby:
 190. Svit — HOTOVO
 191. Spišské Podhradie — HOTOVO
 192. Spišská Belá — HOTOVO
-193. Lipany
+193. Lipany — HOTOVO
 194. Podolínec
 195. Spišská Stará Ves
 196. Štrbské pleso
