@@ -341,20 +341,7 @@ export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, map
   const requireMatch = (pattern, label) => {
     if (!pattern.test(html)) failures.push(label)
   }
-  const count = (pattern) => (html.match(pattern) || [  { file: 'trutnov.js', slug: '/places/czechia/trutnov', name: 'Trutnov', lat: '50.5611078', lon: '15.9132431', mapLat: '50.5611078', mapLon: '15.9132431' },
-  { file: 'dvur-kralove-nad-labem.js', slug: '/places/czechia/dvur-kralove-nad-labem', name: 'Dvůr Králové nad Labem', lat: '50.4339', lon: '15.8136' },
-  { file: 'jaromer.js', slug: '/places/czechia/jaromer', name: 'Jaroměř', lat: '50.356', lon: '15.9213' },
-  { file: 'rychnov-nad-kneznou.js', slug: '/places/czechia/rychnov-nad-kneznou', name: 'Rychnov nad Kněžnou', lat: '50.16617', lon: '16.27537' },
-  { file: 'pardubice.js', slug: '/places/czechia/pardubice', name: 'Pardubice', lat: '50.0383643', lon: '15.7790772' },
-  { file: 'chrudim.js', slug: '/places/czechia/chrudim', name: 'Chrudim', lat: '49.95127', lon: '15.79532' },
-  { file: 'litomysl.js', slug: '/places/czechia/litomysl', name: 'Litomyšl', lat: '49.87361', lon: '16.31444' },
-  { file: 'zidlochovice.js', slug: '/places/czechia/zidlochovice', name: 'Židlochovice', lat: '49.03725', lon: '16.61793', mapLat: '49.03725', mapLon: '16.61793', entityType: 'City' },
-  { file: 'slovakia/zilina.js', slug: '/places/slovakia/zilina', name: 'Žilina', lat: '49.2231', lon: '18.7394', mapLat: '49.22386', mapLon: '18.739616', entityType: 'City' },
-  { file: 'slovakia/bytca.js', slug: '/places/slovakia/bytca', name: 'Bytča', lat: '49.2233', lon: '18.55883', mapLat: '49.2233', mapLon: '18.55883', entityType: 'City' },
-  { file: 'czechia/zelezna-ruda.js', slug: '/places/czechia/zelezna-ruda', name: 'Železná Ruda', lat: '49.1375', lon: '13.2337', mapLat: '49.1375', mapLon: '13.2337', entityType: 'City' },
-  { file: 'slovakia/kremnica.js', slug: '/places/slovakia/kremnica', name: 'Kremnica', lat: '48.705468', lon: '18.916020', mapLat: '48.705468', mapLon: '18.916020', entityType: 'City' },
-
-])
+  const count = (pattern) => (html.match(pattern) || []).length
 
   if (!html.includes('<html lang="' + locale + '"')) failures.push('localized html lang')
   requireMatch(/<title>[^<]+<\/title>/, 'non-empty SEO title')
