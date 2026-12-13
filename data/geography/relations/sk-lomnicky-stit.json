@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-lomnicky-stit",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-vysoke-tatry",
+        "name": "Vysoké Tatry",
+        "route": "/places/slovakia/vysoke-tatry",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-strbske-pleso",
+        "name": "Štrbské pleso",
+        "route": "/places/slovakia/strbske-pleso",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-svit",
+        "name": "Svit",
+        "route": "/places/slovakia/svit",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-vysoke-tatry",
+        "name": "Hohe Tatra",
+        "route": "/places/slovakia/vysoke-tatry",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-strbske-pleso",
+        "name": "Štrbské pleso",
+        "route": "/places/slovakia/strbske-pleso",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-svit",
+        "name": "Svit",
+        "route": "/places/slovakia/svit",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-vysoke-tatry",
+        "name": "High Tatras",
+        "route": "/places/slovakia/vysoke-tatry",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-strbske-pleso",
+        "name": "Štrbské pleso",
+        "route": "/places/slovakia/strbske-pleso",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-svit",
+        "name": "Svit",
+        "route": "/places/slovakia/svit",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-vysoke-tatry",
+        "name": "Altos Tatras",
+        "route": "/places/slovakia/vysoke-tatry",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-strbske-pleso",
+        "name": "Lago Štrbské pleso",
+        "route": "/places/slovakia/strbske-pleso",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-svit",
+        "name": "Svit",
+        "route": "/places/slovakia/svit",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-vysoke-tatry",
+        "name": "Hautes Tatras",
+        "route": "/places/slovakia/vysoke-tatry",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-strbske-pleso",
+        "name": "Lac Štrbské pleso",
+        "route": "/places/slovakia/strbske-pleso",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-svit",
+        "name": "Svit",
+        "route": "/places/slovakia/svit",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-vysoke-tatry",
+        "name": "Alti Tatra",
+        "route": "/places/slovakia/vysoke-tatry",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-strbske-pleso",
+        "name": "Lago Štrbské pleso",
+        "route": "/places/slovakia/strbske-pleso",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-svit",
+        "name": "Svit",
+        "route": "/places/slovakia/svit",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-vysoke-tatry",
+        "name": "Hoge Tatra",
+        "route": "/places/slovakia/vysoke-tatry",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 6
+      },
+      {
+        "id": "sk-strbske-pleso",
+        "name": "Meer van Štrbské pleso",
+        "route": "/places/slovakia/strbske-pleso",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 14
+      },
+      {
+        "id": "sk-svit",
+        "name": "Svit",
+        "route": "/places/slovakia/svit",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 15
+      },
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 17
+      },
+      {
+        "id": "sk-spisska-bela",
+        "name": "Spišská Belá",
+        "route": "/places/slovakia/spisska-bela",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 18
+      },
+      {
+        "id": "sk-spisska-stara-ves",
+        "name": "Spišská Stará Ves",
+        "route": "/places/slovakia/spisska-stara-ves",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "sk-podolinec",
+        "name": "Podolínec",
+        "route": "/places/slovakia/podolinec",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 24
+      }
+    ]
+  }
+}
