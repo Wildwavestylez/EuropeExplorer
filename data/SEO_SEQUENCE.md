@@ -772,4 +772,9 @@ První společně potvrzené destinace v pořadí výroby:
 754. Gais – historická lázeňská obec s tradiční appenzellskou architekturou
 755. Appenzell – hlavní sídlo kantonu, historické centrum a kulturní srdce regionu
 756. Seealpsee – ikonické horské jezero v oblasti Alpsteinu
+757. Liestal – hlavní město kantonu Basel-Landschaft a historické centrum
+758. Laufen – středověké město s dochovanými hradbami a městskými branami
+759. Waldenburg – historické městečko pod zříceninou hradu Waldenburg
+760. Sissach – regionální centrum s historickým jádrem v oblasti Baselbietu
+761. Augusta Raurica – významné římské archeologické město s amfiteátrem a muzeem
 <!-- SEQUENCE_END -->
