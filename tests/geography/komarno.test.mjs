@@ -12,18 +12,18 @@ const photoSrc="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Kom%C3%
 test("Komárno is registered as a standalone global city in the Nitra Region",()=>{
  const matches=registry.destinations.filter(item=>item.id==="sk-komarno"||item.route===slug);assert.equal(matches.length,1);
  const city=matches[0];assert.equal(city.type,"city");assert.equal(city.discovery_scope,"global");assert.equal(city.parent_id,null);
- assert.deepEqual(city.coordinates,{lat:47.75770,lon:18.12940});assert.deepEqual(city.supported_languages,SUPPORTED_DESTINATION_LOCALES);
+ assert.deepEqual(city.coordinates,{lat:47.75709,lon:18.12950});assert.deepEqual(city.supported_languages,SUPPORTED_DESTINATION_LOCALES);
  assert.equal(city.source_file,"functions/[lang]/places/slovakia/komarno.js");
  const region=regions.regions.find(item=>item.id==="sk-nitra-region");assert.ok(region.destination_ids.includes("sk-komarno"));assert.equal(region.route,"/places/slovakia/nitra-region");
 });
 test("Komárno renders seven complete localized SSR pages with correct SEO, photo and map focus",async()=>{
  for(const locale of SUPPORTED_DESTINATION_LOCALES){
   const response=await onRequestGet({params:{lang:locale}});assert.equal(response.status,200,locale);const html=await response.text();
-  assert.deepEqual(inspectDestinationHtml(html,{locale,slug,name:"Komárno",lat:"47.75770",lon:"18.12940",mapLat:"47.75770",mapLon:"18.12940",entityType:"City"}),[],locale);
+  assert.deepEqual(inspectDestinationHtml(html,{locale,slug,name:"Komárno",lat:"47.75709",lon:"18.12950",mapLat:"47.75709",mapLon:"18.12950",entityType:"City"}),[],locale);
   assert.ok(html.includes(photoPage)&&html.includes(photoSrc),locale+": fortress photo");assert.ok(html.includes("Jaro Nemčok")&&html.includes("CC BY-SA 3.0"),locale+": author and licence");
   assert.ok(html.includes("https://creativecommons.org/licenses/by-sa/3.0/"),locale+": licence URL");
   assert.ok(html.includes('href="/'+locale+'/places/slovakia/nitra-region"'),locale+": localized region breadcrumb");
-  assert.ok(html.includes('view=map&country=SK&lat=47.75770&lon=18.12940&zoom=16&lang='+locale),locale+": historic centre map focus");
+  assert.ok(html.includes('view=map&country=SK&lat=47.75709&lon=18.12950&zoom=16&lang='+locale),locale+": historic centre map focus");
   assert.equal((html.match(/<a class="cta"/g)||[]).length,1,locale+": one CTA");
   const match=html.match(/<section class="story"[^>]*>[\s\S]*?<p>([\s\S]*?)<\/p>/);assert.ok(match,locale+": story");
   const story=match[1].replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">");
