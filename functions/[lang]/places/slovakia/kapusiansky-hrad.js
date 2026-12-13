@@ -144,7 +144,7 @@ export async function onRequestGet({ params }) {
   if (!SUPPORTED.includes(lang)) return new Response('Not found', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } })
   const t = LANGS[lang]
   const canonical = SITE + '/' + lang + SLUG
-  const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\\n')
+  const alternates = SUPPORTED.map(code => '<link rel="alternate" hreflang="' + code + '" href="' + SITE + '/' + code + SLUG + '">').join('\n')
   const languageLinks = SUPPORTED.map(code => '<a href="/' + code + SLUG + '" hreflang="' + code + '" lang="' + code + '"' + (code === lang ? ' aria-current="page" class="active"' : '') + '>' + code.toUpperCase() + '</a>').join('')
   const jsonLd = [
     { '@context': 'https://schema.org', '@type': 'TouristAttraction', name: t.name, alternateName: ['Kapušiansky hrad', 'Kapušany Castle', 'Burg Kapušany', 'Kapi Castle', 'Maglovec'], containedInPlace: { '@type': 'AdministrativeArea', name: 'Prešov Region, Slovakia' }, geo: { '@type': 'GeoCoordinates', latitude: 49.055174, longitude: 21.320211 }, description: t.description, url: canonical, image: PHOTO.src },
