@@ -561,4 +561,8 @@ První společně potvrzené destinace v pořadí výroby:
 543. Engelhartszell – včetně Stift Engelszell a Mini-Donau
 544. Andorf – včetně Innviertler Freilichtmuseum Brunnbauerhof
 545. Römerburgus Oberranna – UNESCO Donaulimes
+546. Bad Hall – lázeňské město
+547. Weyer – historické městečko
+548. Losenstein – městečko a hrad
+549. Garsten – bývalý klášter a barokní kostel
 <!-- SEQUENCE_END -->
