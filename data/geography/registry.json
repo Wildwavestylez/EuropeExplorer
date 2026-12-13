@@ -1,5 +1,5 @@
 {
-  "registry_version": 567,
+  "registry_version": 568,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -19805,6 +19805,51 @@
         "Libenow"
       ],
       "editorial_notes": "Historické město v údolí Popradu, poprvé písemně doložené roku 1292 jako Libenow; svobodná královská práva získalo roku 1364. Leží na historické cestě mezi Uherskem a Polskem. Ľubovňanský hrad na návrší vznikl na přelomu 13. a 14. století; roku 1412 se stal součástí spišského zálohu polské koruně a v letech 1655–1661 zde byly ukryty polské korunovační klenoty. Pod hradem je skanzen otevřený roku 1985 s 32 obytnými a hospodářskými stavbami a řeckokatolickým dřevěným kostelem sv. Michaela archanděla z roku 1833. Reprezentativní bod města: 49.3025, 20.69056; mapový výřez míří na náměstí sv. Mikuláše. Hero fotografie zachycuje hradní věž; autor Juraj76, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-stropkov",
+      "name": "Stropkov",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/stropkov",
+      "source_file": "functions/[lang]/places/slovakia/stropkov.js",
+      "coordinates": {
+        "lat": 49.20178,
+        "lon": 21.65316
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stropkov",
+        "de": "Stropkov",
+        "en": "Stropkov",
+        "es": "Stropkov",
+        "fr": "Stropkov",
+        "it": "Stropkov",
+        "nl": "Stropkov"
+      },
+      "aliases": [
+        "Stropkov",
+        "Stropkov, Slovakia",
+        "Sztropkó",
+        "Stropkov town"
+      ],
+      "editorial_notes": "Historické městečko v údolí Ondavy na Horním Zemplíně, poprvé písemně doložené roku 1404. Městský hrad vybudovali v 15. století Perényiové; měl pět věží, farní kostel a kaštieľ. Po požáru roku 1814 zanikl, dochovalo se zejména renesančně upravené panské sídlo a gotický kostel Nejsvětějšího Těla a Krve Kristovy s ranogotickými částmi z přelomu 13. a 14. století a raně barokním oltářem. Františkánský klášter byl založen roku 1616. Mapový bod 49.20178, 21.65316 označuje historický kostel a hradní areál. Hero fotografie zachycuje gotický kostel; autor Ing. Mgr. Jozef Kotulič, Wikimedia Commons, CC BY-SA 4.0.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
     }
