@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "sk-demanovske-jaskyne",
+      "name": "Demänovské jeskyně",
+      "route": "/places/slovakia/demanovske-jaskyne",
+      "country_code": "SK",
+      "type": "natural_place",
+      "coordinates": {
+        "lat": 49.00715065,
+        "lon": 19.58395005
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Demänovské jeskyně",
+        "de": "Demänová-Höhlen",
+        "en": "Demänová Caves",
+        "es": "Cuevas de Demänová",
+        "fr": "Grottes de Demänová",
+        "it": "Grotte di Demänová",
+        "nl": "Grotten van Demänová"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-dolny-kubin",
       "name": "Dolný Kubín",
       "route": "/places/slovakia/dolny-kubin",
