@@ -1,5 +1,5 @@
 {
-  "registry_version": 581,
+  "registry_version": 582,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -20422,6 +20422,53 @@
       "created_from": "new_natural_destination_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná horská turistická destinace nad Starým Smokovcem ve Vysokých Tatrách, nikoli město ani podstránka Starého Smokovce či Vysokých Tater. Leží přibližně 1 285 m n. m. a od poloviny 19. století sem mířili lázeňští hosté ze Starého Smokovce. Upravená vozová cesta vznikla roku 1894; pozemní lanovka byla uvedena do provozu v prosinci 1908 a překonává převýšení přibližně 246–254 m. Hrebienok je výchozím bodem tras k vodopádům Studeného potoka, Rainerově chatě a do Malé i Velké Studené doliny. Zimními atrakcemi jsou Tatranský ledový dóm a sáňkařská dráha; její osvětlení bylo zavedeno roku 1959. Reprezentativní bod: 49.1587219, 20.2247047 podle Prešov Region Travel; mapový výřez zoom 15. Hero fotografie: Hrebienok, Vysoké Tatry.JPG, autor Michal Klajban, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://regiontatry.sk/en/objekty/hrebienok ; https://presovregion.travel/en/trip/ridge-high-tatras/ ; https://www.vt.sk/en/resort/resorts/region-of-the-high-tatras/history ; https://commons.wikimedia.org/wiki/File:Hrebienok,_Vysok%C3%A9_Tatry.JPG"
+    },
+    {
+      "id": "sk-belianska-jaskyna",
+      "name": "Belianská jeskyně",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/belianska-jaskyna",
+      "source_file": "functions/[lang]/places/slovakia/belianska-jaskyna.js",
+      "coordinates": {
+        "lat": 49.2288017,
+        "lon": 20.3115997
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Belianská jeskyně",
+        "de": "Belaer Tropfsteinhöhle",
+        "en": "Belianska Cave",
+        "es": "Cueva de Belianska",
+        "fr": "Grotte de Belianska",
+        "it": "Grotta di Belianska",
+        "nl": "Belianska-grot"
+      },
+      "aliases": [
+        "Belianska jaskyňa",
+        "Belianska Cave",
+        "Belianská jeskyně",
+        "Belaer Tropfsteinhöhle",
+        "Bielska jaskinia",
+        "Belianska-grot"
+      ],
+      "discovery_scope": "global",
+      "created_from": "new_natural_destination_landing_page",
+      "editorial_notes": "Samostatná přírodní turistická destinace, národní přírodní památka v Národní přírodní rezervaci Belianske Tatry na území TANAP, nikoli město ani podstránka Tatranské Kotliny, Spišské Belé či Vysokých Tater. Jeskyně leží na severním svahu Kobylího vrchu ve východní části Belianských Tater; vchod je v nadmořské výšce 890 m. Vstupní části znali zlatokopové již v první polovině 18. století. Do hlubších prostor pronikli horští vůdci Johan Britz a Július Husz 22. července 1881; veřejnosti byla zpřístupněna roku 1882 a elektricky osvětlena roku 1896. Celková délka jeskyně je 3 829 m, prohlídková trasa 1 370 m a trvá přibližně 70 minut. Charakteristické jsou sintrové vodopády, pagodovité stalagmity, jezírka, Palmová síň a Hudební síň. Reprezentativní souřadnice: 49.2288017, 20.3115997 podle Správy slovenských jeskyní; mapový výřez zoom 16. Hero fotografie: Belianska jaskyna Palmova sien stalagmity.jpg, autor Rafał Kozubek, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.ssj.sk/sk/jaskyna/2-belianska-jaskyna ; https://www.ssj.sk/sk/documentloader.php?filename=belj_sk.pdf&id=647 ; https://slovakia.travel/belianska-jaskyna ; https://commons.wikimedia.org/wiki/File:Belianska_jaskyna_Palmova_sien_stalagmity.jpg. Discovery scope: global."
     }
   ],
   "version": 550
