@@ -1,5 +1,5 @@
 {
-  "registry_version": 476,
+  "registry_version": 477,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17170,7 +17170,55 @@
       "editorial_notes": "Samostatná přírodní/vodní destinace Žilinského kraje v historickém regionu Liptov, mezi Liptovským Mikulášem a Ružomberkem; nejde o městskou stránku ani podstránku některého z těchto měst. Typ natural_place, parent_id null, discovery_scope global. Největší slovenská vodní nádrž podle objemu zadržené vody (přibližně 360,5 mil. m³); plocha při maximální provozní hladině přibližně 2 112 ha, turistické zdroje ji zaokrouhlují na 22 km². Přípravné práce začaly 1965, vlastní výstavba 1970–1975, napouštění 1975; účely: protipovodňová ochrana a výroba elektřiny (4 turbíny, 198 MW). Výstavba zatopila 13 obcí (12 zcela, Liptovský Trnovec částečně); Visit Liptov uvádí vysídlení 940 rodin a více než 4 000 osob, městský zdroj Liptovský Mikuláš uvádí 3 431 osob; text proto používá údaj o 940 rodinách a 13 obcích. Cenné architektonické části byly přeneseny do Muzea liptovské vesnice v Pribylině. Dnes rekreace: pláže, přístav Liptovský Trnovec, vyhlídkové plavby, rybolov a vodní sporty. Reprezentativní střed destinace 49.103, 19.500; mapový výřez 49.103, 19.500, zoom 12. Hero foto: Liptovská Mara, Liptov, Slovensko.jpg, autor Zelené lode, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.visitliptov.sk/liptovska-mara/liptovska-mara-historia/ ; https://www.visitliptov.sk/en/interests/the-water-reservoir-liptovska-mara/ ; https://slovakia.travel/en/liptovska-mara-dam ; https://www.mikulas.sk/z-historie-vystavby ; https://commons.wikimedia.org/wiki/File:Liptovská_Mara,_Liptov,_Slovensko.jpg",
       "created_from": "new_natural_destination_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-chopok",
+      "name": "Chopok",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/chopok",
+      "source_file": "functions/[lang]/places/slovakia/chopok.js",
+      "coordinates": {
+        "lat": 48.94301,
+        "lon": 19.59269
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Chopok",
+        "de": "Berg Chopok",
+        "en": "Chopok Mountain",
+        "es": "Monte Chopok",
+        "fr": "Mont Chopok",
+        "it": "Monte Chopok",
+        "nl": "Berg Chopok"
+      },
+      "aliases": [
+        "Chopok peak",
+        "Mount Chopok",
+        "Chopok (2,024 m)",
+        "Chopok Mountain",
+        "Berg Chopok",
+        "Monte Chopok",
+        "Mont Chopok"
+      ],
+      "editorial_notes": "Samostatná horská/přírodní destinace v hlavním hřebeni Nízkých Tater, v oblasti rozhraní Liptova a Horehroní; nejde o městskou stránku ani podstránku Liptovského Mikuláše či Demänovské Doliny. Typ natural_place, parent_id null, discovery_scope global. Vrchol má nadmořskou výšku 2 024 m; přesné reprezentativní souřadnice 48.94301, 19.59269 a výšku 2 023,9 m uvádí Peakbagger na základě slovenského lidarového DTM 5.0 (2017–2023). Regionální turistický portál Žilinský turistický kraj uvádí výhledy na Vysoké Tatry, Chočské vrchy, Vepor a Stolické vrchy; značené výstupy vedou ze severu od Jasné i z jihu od Trangošky/Krupové. Oficiální Jasná popisuje přístup lanovkami z Liptova (Biela Púť/Priehyba) a Horehronia (Krupová/Kosodrevina); provozní tabulka 2026/2027 uvádí horní stanici lanovek Chopok ve výšce 2 004 m, tedy pod skutečným vrcholem. V blízkosti vrcholu stojí Kamenná chata pod Chopkom. Mapový výřez: 48.94301, 19.59269, zoom 14. Hero foto: Chopok top.jpg, autor Gower (Wikipedysta:Gower), Wikimedia Commons, CC BY-SA 2.5; fotografie zachycuje skalnatý vrchol a Kamenná chata pod Chopkom. Zdroje: https://zilinskyturistickykraj.sk/en/clanok/chopok ; https://www.jasna.sk/en/mountains/summer-holiday/vylety-lanovkami-na-chopok ; https://www.jasna.sk/fileadmin/resort_upload/jasna/trate_a_zariadenia_a4_2026.pdf ; https://www.peakbagger.com/peak.aspx?pid=47220 ; https://commons.wikimedia.org/wiki/File:Chopok_top.jpg",
+      "created_from": "new_natural_destination_landing_page",
+      "discovery_scope": "global"
     }
   ],
-  "version": 401
+  "version": 402
 }
