@@ -236,7 +236,6 @@ Tato pravidla jsou cílovým redakčním a datovým kontraktem. Pokud aktuální
 ## 7. INTERNÍ DATA — PŘÍSNÝ ZÁKAZ ZVEŘEJNĚNÍ
 
 PSČ, poštovní oblasti, databázové identifikátory a interní datové struktury jsou výhradně interní infrastruktura.
-
 Nikdy je nezobrazuj návštěvníkům landing pages.
 
 Neseskupuj turistický obsah podle poštovních oblastí.
@@ -280,6 +279,16 @@ Každá nová landing page je samostatná destinace. Musí být správně zapsan
 - Úplný audit všech destinací ani úplná regenerace sítě nejsou součástí běžného CITY MODE.
 - Nezobrazuj interní PSČ, ID ani datové struktury návštěvníkům.
 
+## ZÁVAZNÁ POLITIKA — ALGORITMUS A GLOBÁLNÍ TESTOVÁNÍ
+
+- Geografický Discovery algoritmus (výběr kandidátů, progresivní prstence, Haversinovo pořadí a pravidlo nearest-eight) zůstává beze změny. Běžná výroba měst ani přidávání destinací není důvodem algoritmus upravovat.
+- ChatGPT nesmí algoritmus Discovery měnit, optimalizovat ani nahrazovat bez předchozího výslovného souhlasu uživatele.
+- Kompletní globální testovací sadu, testy všech měst, úplný geografický audit ani plošný obsahový audit spouštěj pouze na výslovný pokyn uživatele.
+- V běžném CITY MODE spouštěj pouze cílené testy aktuální destinace a těch dalších destinací, jejichž vlastní data nebo relation shardy se skutečně změnily. Historické testy nesouvisejících měst nesmějí být do běžné testovací brány přidávány.
+- Ani změna sdíleného Discovery/runtime kódu sama o sobě neopravňuje ke spuštění kompletní sady všech měst. Nejprve zachovej algoritmus a ověř změněnou funkci nejmenším cíleným integračním/kontraktovým testem. Pokud se domníváš, že je úplná globální sada skutečně nezbytná, zastav se, vysvětli konkrétní technický důvod a vyžádej si výslovný souhlas uživatele před jejím spuštěním.
+- Automatické CI smí vybrat a spustit jen testy odpovídající změněným souborům a prokazatelným závislostem podle selektoru. Selektor ani workflow nesmí rozšiřovat běžnou změnu jednoho města na plošné testování celé databáze.
+- Bez výslovného pokynu uživatele se nesmí spouštět žádný kompletní globální audit „pro jistotu“. To platí pro všechny země a všechny typy destinací.
+
 ## NEPŘEKROČITELNÉ PRAVIDLO — PRODUKČNÍ RYCHLOST A AUDITY
 
 ### Dokončené město se znovu neotevírá
@@ -297,7 +306,7 @@ Každá nová landing page je samostatná destinace. Musí být správně zapsan
 - Běžná tvorba nebo úprava jedné landing page nesmí spouštět, vyžadovat ani čekat na plošný obsahový audit, globální geografický audit ani testy nesouvisejících měst.
 - CI má být co nejrychlejší: pouze relevantní test změněné stránky, nezbytné sdílené smoke/contract testy a produkční build. Žádné automatické opakování stejných kontrol.
 - Testy jiného města smějí blokovat nasazení pouze tehdy, když se změnila jeho vlastní stránka nebo jeho vlastní nearest-eight relation shard, případně když se změnil sdílený runtime kód, který toto město skutečně používá. Samotná existence testu v celé geografické sadě takovou závislost nedokazuje. Změna globálního registru sama o sobě neopravňuje ke spuštění obsahových SSR testů všech měst.
-- Úplné geografické testy, plošné audity a hromadné kontroly se nespouštějí automaticky ani jako „preventivní jistota“. Pouze na výslovný pokyn uživatele. Výjimkou je úzce vymezená technická změna, u níž je globální ověření objektivně nezbytné; i tehdy nejprve vysvětli konkrétní důvod a zvol nejmenší možný rozsah.
+- Úplné geografické testy, plošné audity a hromadné kontroly se spouštějí výhradně na výslovný pokyn uživatele. Ani technická změna sdíleného kódu není automatickou výjimkou: nejprve proveď nejmenší cílené ověření. Pokud úplné globální ověření považuješ za nezbytné, před jeho spuštěním vysvětli důvod a vyžádej si výslovný souhlas uživatele.
 - Produkční nasazení nesmí být blokováno nesouvisejícím historickým selháním testu. Takové selhání se eviduje a řeší samostatně, ne připojením dalších měst k aktuálnímu deploy gate.
 - Priorita projektu je rychlá, stabilní produkce a průběžné přidávání destinací. CI chrání před regresí změněné části; není náhradou uživatelova ručního auditu celé databáze.
 
@@ -376,7 +385,6 @@ Pokud některou kontrolu nelze skutečně provést, výslovně to uveď. Nikdy n
 ## 10. PRACOVNÍ REŽIM
 
 ### Ochrana konverzace a velkých souborů
-
 Velké datové soubory patří do repozitáře, nikoli do historie chatu.
 
 - Nikdy nevkládej do konverzace celý obsah relation shardů, `relations.json`, `relations-data.js`, `registry.json`, sitemap ani jiných velkých generovaných souborů.
@@ -389,7 +397,7 @@ Velké datové soubory patří do repozitáře, nikoli do historie chatu.
 
 - **CITY MODE (výchozí):** dokonči pouze zadané město. Obsahovou kontrolu proveď jednou. Technicky testuj jeho stránku a nejvýše sousední destinace, jejichž nearest-eight relation shard se skutečně změnil. Neotvírej ani znovu netestuj ostatní stránky. Po zeleném cíleném CI neopakuj stejnou sadu ručně.
 - **NETWORK MODE:** po dávce destinací aktualizuj geografické vazby. Pro nové additivní záznamy použij inkrementální `--add`; úplný přepočet proveď jen tehdy, když ho vyžaduje typ změny nebo bezpečnost generátoru.
-- **GLOBAL AUDIT MODE:** úplný audit všech stránek, jazyků nebo úplnou regeneraci sítě proveď pouze na výslovný pokyn, případně když konkrétní technická změna objektivně vyžaduje globální ověření.
+- **GLOBAL AUDIT MODE:** úplný audit všech stránek, jazyků nebo úplnou globální testovací sadu spusť pouze na výslovný pokyn uživatele. Technická změna, včetně změny sdíleného runtime, sama o sobě tento pokyn nenahrazuje; případnou potřebu globálního ověření nejprve vysvětli a vyžádej si souhlas.
 
 Nikdy nespouštěj úplný geografický přepočet jen proto, že byla přidána jedna nová stránka. Nikdy znovu nečti kompletní obsah všech měst kvůli ověření sousedů.
 
@@ -415,6 +423,6 @@ Use the central executable page contract in `tests/geography/destination-page-co
 
 A destination may enter `CURRENT_DESTINATION_PAGES` only after its rendered server response passes the contract in all seven locales. Keep legacy pages outside that registry until migrated; never weaken the shared contract to make a legacy page pass. Destination-specific tests are reserved for genuinely unique requirements, such as verified coordinates, photo attribution or special structured data.
 
-**CI is the single technical quality gate for a changed page.** Let the existing changed-file selector choose the focused city test, shared page contract and production build. Do not manually repeat those same checks after they pass for the same commit. If CI did not run or a change is not covered, run only the missing focused check. Do not invoke the full geography suite for an ordinary city-page change; reserve it for explicit global audits or changes that affect the whole geography system.
+**CI is the single technical quality gate for a changed page.** Let the existing changed-file selector choose only the focused city test, the relevant shared page contract and production build. Do not manually repeat those same checks after they pass for the same commit. If CI did not run or a change is not covered, run only the missing focused check. Never invoke the full geography suite or all-city tests unless the user explicitly requests a GLOBAL AUDIT.
 
 The long-term implementation target is `functions/_lib/destination-page-renderer.js`: shared page frame, metadata, responsive structure and common styles rendered once, with route files supplying localized destination data. Migrate in small verified batches. Preserve existing route URLs, SSR, canonical/hreflang, structured data, image attribution and map deep-link behavior. Do not modify the map application or map data as part of landing-page refactoring.
