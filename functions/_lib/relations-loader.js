@@ -340,6 +340,7 @@ const loaders = {
   "sk-trencianske-teplice": () => import("../../data/geography/relations/sk-trencianske-teplice.json", { assert: { type: "json" } }),
   "sk-trencin": () => import("../../data/geography/relations/sk-trencin.json", { assert: { type: "json" } }),
   "sk-trnava": () => import("../../data/geography/relations/sk-trnava.json", { assert: { type: "json" } }),
+  "sk-trstena": () => import("../../data/geography/relations/sk-trstena.json", { assert: { type: "json" } }),
   "sk-turcianske-teplice": () => import("../../data/geography/relations/sk-turcianske-teplice.json", { assert: { type: "json" } }),
   "sk-tvrdosin": () => import("../../data/geography/relations/sk-tvrdosin.json", { assert: { type: "json" } }),
   "sk-velky-meder": () => import("../../data/geography/relations/sk-velky-meder.json", { assert: { type: "json" } }),
