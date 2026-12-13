@@ -326,6 +326,7 @@ const loaders = {
   "sk-liptovska-mara": () => import("../../data/geography/relations/sk-liptovska-mara.json", { assert: { type: "json" } }),
   "sk-liptovsky-hradok": () => import("../../data/geography/relations/sk-liptovsky-hradok.json", { assert: { type: "json" } }),
   "sk-liptovsky-mikulas": () => import("../../data/geography/relations/sk-liptovsky-mikulas.json", { assert: { type: "json" } }),
+  "sk-lucenec": () => import("../../data/geography/relations/sk-lucenec.json", { assert: { type: "json" } }),
   "sk-malacky": () => import("../../data/geography/relations/sk-malacky.json", { assert: { type: "json" } }),
   "sk-maly-dunaj-vodne-mlyny": () => import("../../data/geography/relations/sk-maly-dunaj-vodne-mlyny.json", { assert: { type: "json" } }),
   "sk-maninska-tiesnava": () => import("../../data/geography/relations/sk-maninska-tiesnava.json", { assert: { type: "json" } }),
