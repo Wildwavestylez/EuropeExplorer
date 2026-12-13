@@ -709,4 +709,8 @@ První společně potvrzené destinace v pořadí výroby:
 691. Montafon – historická horská kulturní krajina a sídla v údolí
 692. Bürser Schlucht – soutěska a geologická krajina
 693. Silvretta a Silvretta-Stausee – vysokohorská krajina a přehradní jezero
+694. Bezau – historické tržní městečko a kulturní centrum Bregenzerwaldu
+695. Egg – historické tržní městečko v Bregenzerwaldu
+696. Schwarzenberg im Bregenzerwald – historická památková obec s muzeem Angeliky Kauffmann
+697. Hittisau – historická obec a kulturní centrum severního Bregenzerwaldu
 <!-- SEQUENCE_END -->
