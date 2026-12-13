@@ -370,6 +370,7 @@ const loaders = {
   "sk-piestany": () => import("../../data/geography/relations/sk-piestany.json", { assert: { type: "json" } }),
   "sk-podolinec": () => import("../../data/geography/relations/sk-podolinec.json", { assert: { type: "json" } }),
   "sk-polana": () => import("../../data/geography/relations/sk-polana.json", { assert: { type: "json" } }),
+  "sk-poloniny-karpatske-bukove-pralesy": () => import("../../data/geography/relations/sk-poloniny-karpatske-bukove-pralesy.json", { assert: { type: "json" } }),
   "sk-poltar": () => import("../../data/geography/relations/sk-poltar.json", { assert: { type: "json" } }),
   "sk-poprad": () => import("../../data/geography/relations/sk-poprad.json", { assert: { type: "json" } }),
   "sk-popradske-pleso-symbolicky-cintorin": () => import("../../data/geography/relations/sk-popradske-pleso-symbolicky-cintorin.json", { assert: { type: "json" } }),
