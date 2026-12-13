@@ -45,7 +45,7 @@ test('All seven Vígľaš pages satisfy localized SSR, SEO, map and photo requir
   }
 })
 
-test('Vígľaš participates in the Europe-wide nearest-eight network', async () => {
+test('Vígľaš renders eight generated Europe-wide nearest-eight links in every locale', async () => {
   for (const locale of SUPPORTED_DESTINATION_LOCALES) {
     const html = await destinationDiscoveryHtml(locale, 'sk-viglassky-zamok')
     assert.equal((html.match(/class="destination-discovery-card"/g) || []).length, 8, locale)
