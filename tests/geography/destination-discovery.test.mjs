@@ -324,6 +324,7 @@ test("Kremnica renders seven localized pages and joins the generated global near
  assert.ok(city,"Kremnica is registered");
  assert.equal(city.discovery_scope,"global");
  assert.equal(city.parent_id,null);
+ assert.equal(city.deployment_verified,true);
  const peers=await getDestinationRelations(city.id);
  assert.ok(peers,"Kremnica generated relation shard loads");
  for(const lang of locales){
