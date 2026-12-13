@@ -1,5 +1,5 @@
 {
-  "registry_version": 588,
+  "registry_version": 589,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -20614,6 +20614,55 @@
       "local_discovery_group": "landmarks",
       "created_from": "landmark_landing_page",
       "editorial_notes": "Samostatná společná památková destinace hradu Ľubovňa a Ľubovnianskeho skanzenu pod hradem, navázaná na městskou stránku Stará Ľubovňa. Hrad vznikl na přelomu 13. a 14. století, poprvé se písemně připomíná roku 1311, roku 1412 hostil setkání Zikmunda Lucemburského a Vladislava II. Jagellonského a následně se stal centrem spišské zástavy na 360 let. Za švédsko-polské války zde byly uloženy polské korunovační klenoty; roku 1768 tu byl vězněn Móric Beňovský. Skanzen byl otevřen roku 1985 a podle provozovatele zahrnuje 32 obytných a hospodářských staveb; jeho dominantou je dřevěný řeckokatolický kostel sv. Michaela z Matysové z roku 1833. Hero fotografie zachycuje hrad a roubené stavby skanzenu; autor Kristián Slimák (Kristo), Wikimedia Commons, CC BY-SA 2.5. Zdroje: https://www.hradlubovna.sk/hrad-a-skanzen/ ; https://www.hradlubovna.sk/castle-and-museum/?lang=en ; https://slovakia.travel/en/things-to-see-and-do/discovering-slovakia-from-home/lubovna-castle ; https://commons.wikimedia.org/wiki/File:Castle_of_Lubovna_and_museum_of_slovak_village.jpg. Souřadnice: poloha hradu; mapový střed je posunut tak, aby zahrnul i skanzen pod ním."
+    },
+    {
+      "id": "sk-sarissky-hrad",
+      "name": "Šarišský hrad",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/sarissky-hrad",
+      "source_file": "functions/[lang]/places/slovakia/sarissky-hrad.js",
+      "coordinates": {
+        "lat": 49.051389,
+        "lon": 21.176389
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Šarišský hrad",
+        "de": "Burg Šariš",
+        "en": "Šariš Castle",
+        "es": "Castillo de Šariš",
+        "fr": "Château de Šariš",
+        "it": "Castello di Šariš",
+        "nl": "Kasteel Šariš"
+      },
+      "aliases": [
+        "Hrad Šariš",
+        "Šariš Castle",
+        "Saris Castle",
+        "Burg Scharosch",
+        "Castillo de Šariš",
+        "Château de Šariš",
+        "Castello di Šariš",
+        "Kasteel Šariš"
+      ],
+      "editorial_notes": "Samostatná globální památková destinace bez mateřské městské stránky (parent_id null); zapojená do evropské sítě Nearest 8. Šarišský hrad stojí na vrchu nad Veľkým Šarišem; hradní vrch byl osídlen již v pravěku. Středověký hrad vznikal ve 13. století a poprvé je písemně doložen roku 1245 jako Sarus. Byl královským sídlem uherských panovníků a správním centrem Šarišské župy. Na počátku 14. století jej ovládli Omodejovci; po bitvě u Rozhanovců roku 1312 se vrátil do královských rukou. V 16. století byl opevňován a rozšiřován, v roce 1660 poškodil část areálu výbuch střelného prachu a roku 1687 hrad vyhořel. Zachované opevnění a bašty doplňuje archeologický park a obnovený Donjon, přibližně patnáctimetrová vyhlídková věž. Reprezentativní souřadnice: 49.051389, 21.176389 (GPS Slovakia.travel). Hero fotografie: Slovakia Castle Saris 1.jpg, autor Jozef Kotulič, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.hradsaris.sk/en/historia/ ; https://www.hradsaris.sk/hradne-objekty/ ; https://slovakia.travel/en/the-sarissky-hrad-castle ; https://www.culture.gov.sk/sk/aktualita/na-zachrane-a-obnove-hradov-budu-pracovat-aj-nezamestnani ; https://commons.wikimedia.org/wiki/File:Slovakia_Castle_Saris_1.jpg.",
+      "created_from": "seo_sequence",
+      "discovery_scope": "global"
     }
   ],
   "version": 550
