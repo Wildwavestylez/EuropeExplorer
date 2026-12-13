@@ -189,7 +189,6 @@ export function selectTestPlan(changedFiles, { globalRegistryChanged = true, loc
       runSpatial = runSpatial || globalRegistryChanged
       runSpatialTests = false
       runLocal = runLocal || localRegistryChanged
-      if (localRegistryChanged) add('local-landmark-discovery.test.mjs')
       runBuild = true
       hasApplicationChange = true
       reasons.push(globalRegistryChanged && localRegistryChanged
