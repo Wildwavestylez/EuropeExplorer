@@ -1,5 +1,5 @@
 {
-  "registry_version": 469,
+  "registry_version": 470,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -16933,6 +16933,52 @@
       ],
       "editorial_notes": "Samostatná památková destinace bez registrované městské landing page pro Oravský Podzámok; parent_id null a discovery_scope global podle vzoru dalších nezávislých slovenských hradů. Hrad stojí na skalním bradle nad řekou Oravou. První písemná zmínka 1267; roku 1556 přešlo panství k Františku Thurzovi a rozsáhlá přestavba dala hradu podobu ustálenou kolem roku 1611. Komplex tvoří Dolní, Střední a Horní hrad; zachovává románské, gotické, renesanční a barokní vrstvy. Po požáru 1800 následovala obnova po druhé světové válce. Hradní muzeum založeno 1868. Souřadnice 49.261194, 19.357833 převedené z oficiálního GPS Oravského múzea 49°15’40.3″N 019°21’28.2″E. Hero photo: Orava Castle.jpg, author Juraj Bednárik, uploaded by Oravské múzeum, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.oravskemuzeum.sk/expozicie/oravsky-hrad/ ; https://www.oravskemuzeum.sk/expozicie/oravsky-hrad/historia/ ; https://www.oravskemuzeum.sk/expozicie/oravsky-hrad/kontakt-a-mapa/ ; https://www.muzeum.sk/oravsky-hrad-oravsky-podzamok.html ; https://commons.wikimedia.org/wiki/File%3AOrava_Castle.jpg",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-vlkolinec",
+      "name": "Vlkolínec",
+      "country_code": "SK",
+      "type": "historic_area",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/vlkolinec",
+      "source_file": "functions/[lang]/places/slovakia/vlkolinec.js",
+      "coordinates": {
+        "lat": 49.0397,
+        "lon": 19.2784
+      },
+      "parent_id": "sk-ruzomberok",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vlkolínec",
+        "de": "Vlkolínec",
+        "en": "Vlkolínec",
+        "es": "Vlkolínec",
+        "fr": "Vlkolínec",
+        "it": "Vlkolínec",
+        "nl": "Vlkolínec"
+      },
+      "aliases": [
+        "Vlkolinec",
+        "Vlkolínec Folk Architecture Reservation",
+        "Vlkolínec – památková rezervace lidové architektury"
+      ],
+      "editorial_notes": "Historická horská osada a památková rezervace lidové architektury, administrativní součást Ružomberka, přibližně 7 km od města. UNESCO uvádí první písemné záznamy z konce 14. století, pět ulic doložených roku 1469, tradiční roubené domy na úzkých parcelách, dřevěnou zvonici z roku 1770 a kostel Navštívení Panny Marie z roku 1875. Rezervace lidové architektury od roku 1977; zápis na seznam světového dědictví UNESCO v roce 1993. Reprezentativní souřadnice 49.0397, 19.2784 podle geografického záznamu Wikimedia Commons; UNESCO uvádí N49 2 21 E19 16 42. Typ historic_area, lokální památková síť pod Ružomberkem.",
+      "created_from": "new_landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 400
