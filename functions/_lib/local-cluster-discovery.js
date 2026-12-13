@@ -83,6 +83,8 @@ const LANDMARK_PHOTOS={
   "sk-bratislava-slavin": { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Bratislava_Slavin_Memorial.jpg?width=1280", alt: "Slavín war memorial and military cemetery above Bratislava" },
   "sk-bratislava-devin": { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Dev%C3%ADn_Castle%2C_Bratislava.jpg?width=1280", alt: "Devín Castle on the rocky promontory above the Danube and Morava confluence" },
   "sk-bratislava-ufo": { src: "https://commons.wikimedia.org/wiki/Special:FilePath/Bratislava_-_Most_SNP_%28d%29.JPG?width=1280", alt: "UFO observation tower atop the SNP Bridge above the Danube in Bratislava" },
+  "sk-nitra": { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Nitriansky_hrad.jpg/1280px-Nitriansky_hrad.jpg", alt: "Nitra Castle above the historic city" },
+  "sk-nitriansky-hrad": { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nitriansky_hrad_1.jpg/1280px-Nitriansky_hrad_1.jpg", alt: "Main gate and Marian column at Nitra Castle" },
 };
 const LANDMARK_COPY={
 cs:{hubTitle:"Objevujte římské památky",hubIntro:"Samostatní průvodci po významných památkách Říma.",memberTitle:"Další blízké římské památky",memberIntro:"Pokračujte k dalším památkám v okolí nebo se vraťte na hlavní průvodce Římem.",parent:"Zpět na průvodce městem",label:"Památka"},
@@ -92,6 +94,17 @@ es:{hubTitle:"Descubre los monumentos de Roma",hubIntro:"Guías independientes d
 fr:{hubTitle:"Découvrir les monuments de Rome",hubIntro:"Des guides dédiés aux principaux monuments de Rome.",memberTitle:"Autres monuments à proximité",memberIntro:"Poursuivez vers d'autres monuments proches ou revenez au guide principal de Rome.",parent:"Retour au guide de la ville",label:"Monument"},
 it:{hubTitle:"Scopri i monumenti di Roma",hubIntro:"Guide dedicate ai monumenti più importanti di Roma.",memberTitle:"Altri monumenti nelle vicinanze",memberIntro:"Continua verso altri monumenti vicini oppure torna alla guida principale di Roma.",parent:"Torna alla guida della città",label:"Monumento"},
 nl:{hubTitle:"Ontdek de bezienswaardigheden van Rome",hubIntro:"Speciale gidsen voor de belangrijkste bezienswaardigheden van Rome.",memberTitle:"Andere bezienswaardigheden in de buurt",memberIntro:"Ontdek andere bezienswaardigheden in de buurt of keer terug naar de hoofdgids van Rome.",parent:"Terug naar de stadsgids",label:"Bezienswaardigheid"}
+};
+
+
+const NITRA_LANDMARK_COPY={
+cs:{hubTitle:"Objevujte památky Nitry",hubIntro:"Samostatní průvodci po významných památkách historického města.",memberTitle:"Další památky Nitry",memberIntro:"Pokračujte k dalším památkám v Nitře nebo se vraťte k hlavnímu průvodci městem.",parent:"Zpět na průvodce Nitrou",label:"Památka"},
+de:{hubTitle:"Nitra und seine Sehenswürdigkeiten",hubIntro:"Eigene Reiseführer zu den bedeutenden historischen Orten der Stadt.",memberTitle:"Weitere Sehenswürdigkeiten in Nitra",memberIntro:"Entdecken Sie weitere Orte in Nitra oder kehren Sie zum Stadtführer zurück.",parent:"Zurück zum Stadtführer Nitra",label:"Sehenswürdigkeit"},
+en:{hubTitle:"Explore Nitra’s landmarks",hubIntro:"Dedicated guides to the historic sights that shape the city.",memberTitle:"More landmarks in Nitra",memberIntro:"Continue to other sights in Nitra or return to the main city guide.",parent:"Back to the Nitra city guide",label:"Landmark"},
+es:{hubTitle:"Descubre los monumentos de Nitra",hubIntro:"Guías independientes de los lugares históricos más destacados de la ciudad.",memberTitle:"Otros monumentos de Nitra",memberIntro:"Continúa hacia otros lugares de Nitra o vuelve a la guía principal de la ciudad.",parent:"Volver a la guía de Nitra",label:"Monumento"},
+fr:{hubTitle:"Découvrir les monuments de Nitra",hubIntro:"Des guides dédiés aux sites historiques majeurs de la ville.",memberTitle:"Autres monuments de Nitra",memberIntro:"Poursuivez vers d’autres sites de Nitra ou revenez au guide principal de la ville.",parent:"Retour au guide de Nitra",label:"Monument"},
+it:{hubTitle:"Scopri i monumenti di Nitra",hubIntro:"Guide dedicate ai principali luoghi storici della città.",memberTitle:"Altri monumenti di Nitra",memberIntro:"Continua verso altri luoghi di Nitra oppure torna alla guida principale della città.",parent:"Torna alla guida di Nitra",label:"Monumento"},
+nl:{hubTitle:"Ontdek de bezienswaardigheden van Nitra",hubIntro:"Speciale gidsen voor de belangrijkste historische plekken van de stad.",memberTitle:"Meer bezienswaardigheden in Nitra",memberIntro:"Ontdek andere plekken in Nitra of keer terug naar de hoofdgids van de stad.",parent:"Terug naar de stadsgids Nitra",label:"Bezienswaardigheid"}
 };
 
 const BRATISLAVA_LANDMARK_COPY={
@@ -137,7 +150,7 @@ export async function localLandmarkDiscoveryHtml(lang,id,options={}){
  const current=sourceRegistry.destinations.find(d=>d.id===id&&d.record_status==="active");if(!current)return "";
  const isHub=current.discovery_scope!=="local_cluster";
  const parentId=isHub?current.id:current.parent_id;
- const copy=(parentId==="sk-bratislava"?BRATISLAVA_LANDMARK_COPY:parentId==="cz-prague"?PRAGUE_LANDMARK_COPY:parentId==="cz-jaromerice-nad-rokytnou"?JAROMERICE_LANDMARK_COPY:parentId==="cz-zeliv"?ZELIV_LANDMARK_COPY:LANDMARK_COPY)[lang];if(!copy)return "";
+ const copy=(parentId==="sk-nitra"?NITRA_LANDMARK_COPY:parentId==="sk-bratislava"?BRATISLAVA_LANDMARK_COPY:parentId==="cz-prague"?PRAGUE_LANDMARK_COPY:parentId==="cz-jaromerice-nad-rokytnou"?JAROMERICE_LANDMARK_COPY:parentId==="cz-zeliv"?ZELIV_LANDMARK_COPY:LANDMARK_COPY)[lang];if(!copy)return "";
  let items=[],parent=null;
  if(isHub){
   items=sourceRegistry.destinations.filter(d=>eligibleLandmark(d)&&d.parent_id===current.id&&d.supported_languages.includes(lang)).sort((a,b)=>name(a,lang).localeCompare(name(b,lang)));
