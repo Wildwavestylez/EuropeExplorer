@@ -1,5 +1,5 @@
 {
-  "registry_version": 510,
+  "registry_version": 511,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -18534,6 +18534,52 @@
         "Garamszentkereszt"
       ],
       "editorial_notes": "Historické město v údolí Hronu, písemně doložené roku 1075 jako Svätý Kríž; roku 1246 získalo městská privilegia. Dominantou je biskupský kaštieľ, vybudovaný kolem roku 1631 kardinálem Petrem Pázmáněm na starším středověkém základu jako sídlo ostřihomských arcibiskupů. V letech 1851–1869 zde žil biskup Štefan Moyses; v jeho prostředí se formovala myšlenka Matice slovenské. Roku 1955 bylo město přejmenováno na Žiar nad Hronom a jeho moderní rozvoj zásadně ovlivnil hliníkářský závod. Katastr zahrnuje také Šášovské Podhradie s hradem Šášov, poprvé písemně doloženým roku 1253. Reprezentativní bod a mapový výřez míří na biskupský kaštieľ a historické centrum.",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-kremnica",
+      "name": "Kremnica",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/kremnica",
+      "source_file": "functions/[lang]/places/slovakia/kremnica.js",
+      "coordinates": {
+        "lat": 48.705468,
+        "lon": 18.91602
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Kremnica",
+        "de": "Kremnitz",
+        "en": "Kremnica",
+        "es": "Kremnica",
+        "fr": "Kremnica",
+        "it": "Kremnica",
+        "nl": "Kremnica"
+      },
+      "aliases": [
+        "Kremnitz",
+        "Körmöcbánya",
+        "Cremychbana",
+        "Kremnica, Slovakia",
+        "Kremnica, Slovensko"
+      ],
+      "editorial_notes": "Historické královské horní město ve středním Slovensku, jehož privilegium vydal Karel Robert z Anjou 17. listopadu 1328. Královská mincovna zahájila ražbu roku 1329 a pracuje dodnes. Dominantou Štefánikova náměstí je městský hrad s gotickým kostelem sv. Kateřiny, dvojitým opevněním a kostnicí sv. Ondřeje; náměstí doplňuje morový sloup a historická budova mincovny. Reprezentativní bod míří na Štefánikovo náměstí.",
       "created_from": "city_landing_page",
       "discovery_scope": "global"
     }
