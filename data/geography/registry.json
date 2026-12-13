@@ -1,5 +1,5 @@
 {
-  "registry_version": 502,
+  "registry_version": 503,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -16540,6 +16540,50 @@
       ],
       "editorial_notes": "Významné lázeňské město na řece Váh, poprvé písemně doložené roku 1113 jako Pescan. Lázeňská osada Teplice vznikla v 16. století; rod Erdődyů rozvíjel lázně na ostrově v 18. století a Napoleonské lázně fungují dodnes. Mezinárodní rozmach je spojen s rodinou Winterů po roce 1889. Symbolem města je Barlolámač, jehož motiv navrhl Arthur Heyer roku 1894 a bronzovou sochu vytvořil Robert Kühmayer. Kolonádový most od Emila Belluše spojuje lázeňský ostrov s historickým centrem; po zničení na konci druhé světové války byl obnoven. Reprezentativní bod leží u Náměstí Slobody v historickém centru; mapový výřez je samostatně zaměřen tak, aby spojoval centrum, Kolonádový most a lázeňský ostrov.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "sk-poltar",
+      "name": "Poltár",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/poltar",
+      "source_file": "functions/[lang]/places/slovakia/poltar.js",
+      "coordinates": {
+        "lat": 48.434208,
+        "lon": 19.795811
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poltár",
+        "de": "Poltár",
+        "en": "Poltár",
+        "es": "Poltár",
+        "fr": "Poltár",
+        "it": "Poltár",
+        "nl": "Poltár"
+      },
+      "aliases": [
+        "Poltár, Slovakia",
+        "Poltar, Slovakia",
+        "Poltár, Slovensko",
+        "Poltar, Slovensko"
+      ],
+      "editorial_notes": "Okresní město v Novohradu s tradicí hrnčířství, keramiky a sklářství. Slovanské osídlení dokládají nálezy ze 7. století, obec Poltar je písemně doložena roku 1302. Významnou památkou je evangelický kostel z roku 1791, jehož zdivo obsahuje články ze zaniklého kostela z 15. století; v části Zelené stojí historický kamenný most přes Ipeľ. Mapové souřadnice jsou zaměřeny na evangelický kostel v historickém jádru.",
+      "created_from": "city_landing_page"
     },
     {
       "id": "sk-povazska-bystrica",
