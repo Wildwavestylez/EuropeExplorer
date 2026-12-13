@@ -309,6 +309,7 @@ const loaders = {
   "sk-kosice": () => import("../../data/geography/relations/sk-kosice.json", { assert: { type: "json" } }),
   "sk-krasno-nad-kysucou": () => import("../../data/geography/relations/sk-krasno-nad-kysucou.json", { assert: { type: "json" } }),
   "sk-kysucke-nove-mesto": () => import("../../data/geography/relations/sk-kysucke-nove-mesto.json", { assert: { type: "json" } }),
+  "sk-liptovsky-hradok": () => import("../../data/geography/relations/sk-liptovsky-hradok.json", { assert: { type: "json" } }),
   "sk-liptovsky-mikulas": () => import("../../data/geography/relations/sk-liptovsky-mikulas.json", { assert: { type: "json" } }),
   "sk-malacky": () => import("../../data/geography/relations/sk-malacky.json", { assert: { type: "json" } }),
   "sk-maly-dunaj-vodne-mlyny": () => import("../../data/geography/relations/sk-maly-dunaj-vodne-mlyny.json", { assert: { type: "json" } }),
