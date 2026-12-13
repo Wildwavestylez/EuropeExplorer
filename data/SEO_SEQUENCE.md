@@ -948,4 +948,9 @@ První společně potvrzené destinace v pořadí výroby:
 931. Engelberg – významné alpské turistické středisko s benediktinským klášterem a horskou krajinou
 932. Titlis – ikonický vysokohorský cíl s ledovcem, vyhlídkami a horskými atrakcemi
 933. Lungernsee – výrazné tyrkysové alpské jezero a jedna z nejfotogeničtějších krajin Obwaldenu
+934. St. Gallen – hlavní město kantonu, historické centrum a významná kulturní destinace
+935. Stiftsbezirk St. Gallen – klášterní areál UNESCO s barokní katedrálou a slavnou klášterní knihovnou, podstránka St. Gallenu
+936. Rapperswil-Jona – historické město na břehu Curyšského jezera s hradem a starým centrem
+937. Säntis – ikonický alpský vrchol v masivu Alpstein s panoramatickými výhledy
+938. Walensee – výrazné alpské jezero pod skalnatým masivem Churfirsten
 <!-- SEQUENCE_END -->
