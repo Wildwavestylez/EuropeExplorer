@@ -806,4 +806,16 @@ První společně potvrzené destinace v pořadí výroby:
 788. Schloss Thun – středověký hrad nad městem Thun
 789. Schloss Oberhofen – romantický zámek na břehu Thunského jezera
 790. Schloss Spiez – historický hrad a kostel na poloostrově Thunského jezera
+791. Fribourg – přepracovat na hlavní městskou stránku s podstránkami po vzoru Prahy a Říma
+792. Cathédrale Saint-Nicolas – podstránka Fribourgu
+793. Fortifications de Fribourg – středověké hradby a věže, podstránka Fribourgu
+794. Vieille Ville de Fribourg – historické centrum, podstránka Fribourgu
+795. Gruyères – středověké městečko s opevněným historickým centrem
+796. Murten / Morat – středověké město s dochovanými hradbami u jezera Murtensee
+797. Estavayer-le-Lac – historické město u Neuchâtelského jezera
+798. Romont – historické město s hradem a tradicí vitrážového umění
+799. Bulle – významné město regionu Gruyère s historickým centrem
+800. Château de Gruyères – monumentální středověký hrad nad městečkem Gruyères
+801. Château de Chenaux – středověký hrad v Estavayer-le-Lac
+802. Château de Romont – historický hrad s muzeem vitráží Vitromusée
 <!-- SEQUENCE_END -->
