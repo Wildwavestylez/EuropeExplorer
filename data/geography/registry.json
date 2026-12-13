@@ -1,5 +1,5 @@
 {
-  "registry_version": 479,
+  "registry_version": 480,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17311,6 +17311,54 @@
         "Château de Strečno"
       ],
       "editorial_notes": "Samostatná turistická památka na vápencovém bradle nad řekou Váh; středověký hrad střežil brod a cestu Povážím. Parent ID zůstává null, destinace je součástí globální evropské sítě.",
+      "created_from": "seo_sequence",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-hrad-lietava",
+      "name": "Hrad Lietava",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-lietava",
+      "source_file": "functions/[lang]/places/slovakia/hrad-lietava.js",
+      "coordinates": {
+        "lat": 49.16076,
+        "lon": 18.68481
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Lietava",
+        "de": "Burg Lietava",
+        "en": "Lietava Castle",
+        "es": "Castillo de Lietava",
+        "fr": "Château de Lietava",
+        "it": "Castello di Lietava",
+        "nl": "Kasteel Lietava"
+      },
+      "aliases": [
+        "Lietavský hrad",
+        "Lietava Castle",
+        "Burg Lietava",
+        "Castillo de Lietava",
+        "Château de Lietava",
+        "Castello di Lietava",
+        "Kasteel Lietava"
+      ],
+      "editorial_notes": "Samostatná turistická památka na skalnatém hřebeni nad Rajeckou kotlinou. Bez rodičovské městské stránky (parent_id null); globální evropská destinace.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
     }
