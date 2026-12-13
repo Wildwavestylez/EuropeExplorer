@@ -658,4 +658,9 @@ První společně potvrzené destinace v pořadí výroby:
 640. St. Johann in Tirol – historické tržní město s děkanským kostelem Maria Himmelfahrt
 641. Hopfgarten im Brixental – historické tržní městečko s barokním kostelem sv. Jakuba a sv. Leonarda
 642. Brixen im Thale – historické tržní městečko v údolí Brixental
+643. Rattenberg – historické nejmenší město Rakouska, hradní zřícenina, augustiniánský klášter a sklářská tradice
+644. Alpbach – historická horská obec s tradiční tyrolskou architekturou a kulturní krajinou
+645. Brixlegg – historické hornické městečko s dědictvím těžby mědi a stříbra
+646. Mariastein – poutní areál s opevněnou věží a historickými kaplemi
+647. Kaisertal a Kaisergebirge – alpská horská krajina s vápencovými masivy, vysokohorskými loukami, horskými chatami a údolím Kaisertal
 <!-- SEQUENCE_END -->
