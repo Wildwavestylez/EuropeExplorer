@@ -308,6 +308,7 @@ const loaders = {
   "sk-hrad-beckov": () => import("../../data/geography/relations/sk-hrad-beckov.json", { assert: { type: "json" } }),
   "sk-hrad-cachtice": () => import("../../data/geography/relations/sk-hrad-cachtice.json", { assert: { type: "json" } }),
   "sk-hrad-dobra-voda": () => import("../../data/geography/relations/sk-hrad-dobra-voda.json", { assert: { type: "json" } }),
+  "sk-hrad-filakovo": () => import("../../data/geography/relations/sk-hrad-filakovo.json", { assert: { type: "json" } }),
   "sk-hrad-lednica": () => import("../../data/geography/relations/sk-hrad-lednica.json", { assert: { type: "json" } }),
   "sk-hrad-lietava": () => import("../../data/geography/relations/sk-hrad-lietava.json", { assert: { type: "json" } }),
   "sk-hrad-strecno": () => import("../../data/geography/relations/sk-hrad-strecno.json", { assert: { type: "json" } }),
