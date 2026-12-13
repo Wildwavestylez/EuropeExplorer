@@ -44,6 +44,7 @@ const loaders = {
   "sk-bratislava-ufo": () => import("../../data/geography/local-relations/sk-bratislava-ufo.json", { assert: { type: "json" } }),
   "sk-hrad-gymes": () => import("../../data/geography/local-relations/sk-hrad-gymes.json", { assert: { type: "json" } }),
   "sk-hronsek": () => import("../../data/geography/local-relations/sk-hronsek.json", { assert: { type: "json" } }),
+  "sk-lupciansky-hrad": () => import("../../data/geography/local-relations/sk-lupciansky-hrad.json", { assert: { type: "json" } }),
   "sk-nitriansky-hrad": () => import("../../data/geography/local-relations/sk-nitriansky-hrad.json", { assert: { type: "json" } }),
   "sk-vlkolinec": () => import("../../data/geography/local-relations/sk-vlkolinec.json", { assert: { type: "json" } }),
 };
