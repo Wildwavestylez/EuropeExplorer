@@ -788,4 +788,22 @@ První společně potvrzené destinace v pořadí výroby:
 770. Basler Papiermühle – podstránka Basileje
 771. St. Alban – historická čtvrť, podstránka Basileje
 772. Dreiländereck Basel – trojmezí Švýcarska, Německa a Francie, podstránka Basileje
+773. Bern – přepracovat na hlavní městskou stránku s podstránkami po vzoru Prahy a Říma
+774. Zytglogge – podstránka Bernu
+775. Berner Münster – podstránka Bernu
+776. Bundeshaus – podstránka Bernu
+777. Rosengarten Bern – podstránka Bernu
+778. Thun – historické město u Thunského jezera
+779. Biel/Bienne – dvojjazyčné město u Bielského jezera
+780. Burgdorf – historické město s dominantním hradem
+781. Interlaken – světoznámé turistické centrum mezi jezery Thun a Brienz
+782. Grindelwald – alpská destinace pod severní stěnou Eigeru
+783. Lauterbrunnen – horská obec v ikonickém údolí vodopádů
+784. Jungfraujoch – Top of Europe, vysokohorská destinace v oblasti UNESCO Jungfrau-Aletsch
+785. Oeschinensee – horské jezero v oblasti světového přírodního dědictví UNESCO Jungfrau-Aletsch
+786. Lauterbrunnental – ikonické alpské údolí vodopádů
+787. Aletschgletscher – Aletschský ledovec, přírodní dědictví UNESCO Jungfrau-Aletsch
+788. Schloss Thun – středověký hrad nad městem Thun
+789. Schloss Oberhofen – romantický zámek na břehu Thunského jezera
+790. Schloss Spiez – historický hrad a kostel na poloostrově Thunského jezera
 <!-- SEQUENCE_END -->
