@@ -1,0 +1,467 @@
+{
+  "destination_id": "sk-svit",
+  "locales": {
+    "cs": [
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-vysoke-tatry",
+        "name": "Vysoké Tatry",
+        "route": "/places/slovakia/vysoke-tatry",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Muránská planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče a Roháčská plesa",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "de": [
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-vysoke-tatry",
+        "name": "Hohe Tatra",
+        "route": "/places/slovakia/vysoke-tatry",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Nationalpark Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče und Roháč-Seen",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "en": [
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-vysoke-tatry",
+        "name": "High Tatras",
+        "route": "/places/slovakia/vysoke-tatry",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Muránska Planina National Park",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče and Roháč Tarns",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "es": [
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-vysoke-tatry",
+        "name": "Altos Tatras",
+        "route": "/places/slovakia/vysoke-tatry",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Parque nacional Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče y lagos de Roháče",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "fr": [
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-vysoke-tatry",
+        "name": "Hautes Tatras",
+        "route": "/places/slovakia/vysoke-tatry",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Parc national de Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče et lacs de Roháče",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "it": [
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-vysoke-tatry",
+        "name": "Alti Tatra",
+        "route": "/places/slovakia/vysoke-tatry",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Parco nazionale di Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče e laghi di Roháče",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
+      }
+    ],
+    "nl": [
+      {
+        "id": "sk-poprad",
+        "name": "Poprad",
+        "route": "/places/slovakia/poprad",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 8
+      },
+      {
+        "id": "sk-vysoke-tatry",
+        "name": "Hoge Tatra",
+        "route": "/places/slovakia/vysoke-tatry",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 9
+      },
+      {
+        "id": "sk-kezmarok",
+        "name": "Kežmarok",
+        "route": "/places/slovakia/kezmarok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 19
+      },
+      {
+        "id": "sk-levoca",
+        "name": "Levoča",
+        "route": "/places/slovakia/levoca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "sk-muranska-planina",
+        "name": "Nationaal park Muránska planina",
+        "route": "/places/slovakia/muranska-planina",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 34
+      },
+      {
+        "id": "sk-liptovsky-hradok",
+        "name": "Liptovský Hrádok",
+        "route": "/places/slovakia/liptovsky-hradok",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 35
+      },
+      {
+        "id": "sk-rohace-rohacske-plesa",
+        "name": "Roháče en de Roháč-meren",
+        "route": "/places/slovakia/rohace-rohacske-plesa",
+        "country_code": "SK",
+        "type": "natural_place",
+        "distance_km": 37
+      },
+      {
+        "id": "sk-revuca",
+        "name": "Revúca",
+        "route": "/places/slovakia/revuca",
+        "country_code": "SK",
+        "type": "city",
+        "distance_km": 42
+      }
+    ]
+  }
+}

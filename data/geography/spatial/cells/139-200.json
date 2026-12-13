@@ -132,6 +132,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "sk-svit",
+      "name": "Svit",
+      "route": "/places/slovakia/svit",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 49.059817,
+        "lon": 20.194349
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Svit",
+        "de": "Svit",
+        "en": "Svit",
+        "es": "Svit",
+        "fr": "Svit",
+        "it": "Svit",
+        "nl": "Svit"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-vysoke-tatry",
       "name": "Vysoké Tatry",
       "route": "/places/slovakia/vysoke-tatry",
