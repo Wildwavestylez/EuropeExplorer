@@ -28,9 +28,9 @@ test("Nové Zámky renders seven complete localized pages with verified church p
   assert.ok(html.includes('href="/'+locale+'/places/slovakia/nitra-region"'),locale+": localized region breadcrumb");
   assert.ok(html.includes("view=map&country=SK&lat=47.98594&lon=18.16450&zoom=17&lang="+locale),locale+": Main Square map focus");
   assert.equal((html.match(/<a class="cta"/g)||[]).length,1,locale+": one primary CTA");
-  const match=html.match(/<section class="story"[^>]*><article><h2[^>]*>[\s\\S]*?<\/h2><p>([\s\\S]*?)<\/p>/);
-  assert.ok(match,locale+": story");
-  const story=match[1].replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">");
+  const sectionStart=html.indexOf('<section class="story"');const headingEnd=html.indexOf("</h2>",sectionStart);const paragraphStart=html.indexOf("<p>",headingEnd);const paragraphEnd=html.indexOf("</p>",paragraphStart);
+  assert.ok(sectionStart>=0&&headingEnd>=0&&paragraphStart>=0&&paragraphEnd>paragraphStart,locale+": story");
+  const story=html.slice(paragraphStart+3,paragraphEnd).replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,"<").replace(/&gt;/g,">");
   assert.ok(story.length>=700&&story.length<=800,locale+": story length "+story.length);
  }
 });
