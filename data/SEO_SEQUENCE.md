@@ -713,4 +713,6 @@ První společně potvrzené destinace v pořadí výroby:
 695. Egg – historické tržní městečko v Bregenzerwaldu
 696. Schwarzenberg im Bregenzerwald – historická památková obec s muzeem Angeliky Kauffmann
 697. Hittisau – historická obec a kulturní centrum severního Bregenzerwaldu
+698. Hohenems – historické město s renesančním palácem, židovským dědictvím a hradem Alt-Ems
+699. Lustenau – historické tržní městečko na Rýnu s textilní tradicí
 <!-- SEQUENCE_END -->
