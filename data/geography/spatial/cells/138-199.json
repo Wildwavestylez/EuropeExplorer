@@ -99,6 +99,37 @@
       },
       "record_status": "active",
       "publication_status": "source_implemented"
+    },
+    {
+      "id": "sk-detva",
+      "name": "Detva",
+      "route": "/places/slovakia/detva",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.560484,
+        "lon": 19.418032
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Detva",
+        "de": "Detva",
+        "en": "Detva",
+        "es": "Detva",
+        "fr": "Detva",
+        "it": "Detva",
+        "nl": "Detva"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
     }
   ]
 }
