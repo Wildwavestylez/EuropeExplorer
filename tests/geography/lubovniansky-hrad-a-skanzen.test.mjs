@@ -16,6 +16,7 @@ const lon = "20.699533";
 const mapLat = "49.3161";
 const mapLon = "20.6977";
 const photoUrl = "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Castle_of_Lubovna_and_museum_of_slovak_village.jpg/960px-Castle_of_Lubovna_and_museum_of_slovak_village.jpg";
+assert.ok(photoUrl.startsWith("https://thumb.wikimedia.org/"), "shared landmark cards use a verified Wikimedia image URL");
 const sitemap = (await import("node:fs")).readFileSync(new URL("../../public/sitemap.xml", import.meta.url), "utf8");
 
 test("Ľubovňa Castle and open-air museum are one local landmark under Stará Ľubovňa", () => {

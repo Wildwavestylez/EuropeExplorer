@@ -37,7 +37,7 @@ export function localClusterDiscoveryHtml(lang,id){
 }
 
 const LANDMARK_PHOTOS={
-"sk-lubovniansky-hrad-a-skanzen":{src:"${photo.src}",alt:"Ľubovňa Castle above the timber buildings of the open-air museum"},
+"sk-lubovniansky-hrad-a-skanzen":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Castle_of_Lubovna_and_museum_of_slovak_village.jpg/960px-Castle_of_Lubovna_and_museum_of_slovak_village.jpg",alt:"Ľubovňa Castle above the timber buildings of the open-air museum"},
 "sk-hrad-reviste":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Revi%C5%A1te.jpg/1280px-Revi%C5%A1te.jpg",alt:"Revište Castle ruins above the Hron River"},
 "sk-hronsek":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Hronsek_-_Dreven%C3%BD_artikul%C3%A1rny_kostol.jpg/1280px-Hronsek_-_Dreven%C3%BD_artikul%C3%A1rny_kostol.jpg",alt:"Wooden articular church in Hronsek"},
 "sk-harmanecka-jaskyna":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Harmanecka_cave_2.jpg/960px-Harmanecka_cave_2.jpg",alt:"White flowstone formations inside Harmanecká Cave"},
