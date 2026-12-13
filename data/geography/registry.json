@@ -1,5 +1,5 @@
 {
-  "registry_version": 481,
+  "registry_version": 482,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-13",
   "supported_languages": [
@@ -17359,6 +17359,55 @@
         "Kasteel Lietava"
       ],
       "editorial_notes": "Samostatná turistická památka na skalnatém hřebeni nad Rajeckou kotlinou. Bez rodičovské městské stránky (parent_id null); globální evropská destinace v síti Nearest 8.",
+      "created_from": "seo_sequence",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-budatinsky-hrad",
+      "name": "Budatínský hrad",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/budatinsky-hrad",
+      "source_file": "functions/[lang]/places/slovakia/budatinsky-hrad.js",
+      "coordinates": {
+        "lat": 49.2363036,
+        "lon": 18.7347203
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Budatínský hrad",
+        "de": "Burg Budatín",
+        "en": "Budatín Castle",
+        "es": "Castillo de Budatín",
+        "fr": "Château de Budatín",
+        "it": "Castello di Budatín",
+        "nl": "Kasteel Budatín"
+      },
+      "aliases": [
+        "Budatínsky hrad",
+        "Budatínsky zámok",
+        "Budatín Castle",
+        "Burg Budatín",
+        "Castillo de Budatín",
+        "Château de Budatín",
+        "Castello di Budatín",
+        "Kasteel Budatín"
+      ],
+      "editorial_notes": "Samostatná turistická památka v Žilině na soutoku Váhu a Kysuce. Bez rodičovské městské stránky (parent_id null); globální evropská destinace v síti Nearest 8.",
       "created_from": "seo_sequence",
       "discovery_scope": "global"
     }
