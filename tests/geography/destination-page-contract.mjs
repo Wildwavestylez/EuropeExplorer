@@ -10,6 +10,7 @@ export const SUPPORTED_DESTINATION_LOCALES = Object.freeze(['cs', 'de', 'en', 'e
 // Bratislava landmark cluster includes the standalone Devín Castle page.
 export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/litschau.js', slug: '/places/austria/litschau', name: 'Litschau', lat: '48.944339', lon: '15.045639', mapLat: '48.944339', mapLon: '15.045639', entityType: 'City' },
+  { file: 'austria/schrems.js', slug: '/places/austria/schrems', name: 'Schrems', lat: '48.7835', lon: '15.0685', mapLat: '48.7835', mapLon: '15.0685', entityType: 'City' },
   { file: 'austria/melk.js', slug: '/places/austria/melk', name: 'Melk', lat: '48.228196', lon: '15.330514', mapLat: '48.228196', mapLon: '15.330514', entityType: 'City' },
   { file: 'austria/mistelbach.js', slug: '/places/austria/mistelbach', name: 'Mistelbach', lat: '48.569372', lon: '16.572342', mapLat: '48.569372', mapLon: '16.572342', entityType: 'City' },
   { file: 'austria/moedling.js', slug: '/places/austria/moedling', name: 'Mödling', lat: '48.085533', lon: '16.281657', mapLat: '48.085533', mapLon: '16.281657', entityType: 'City' },
