@@ -1,5 +1,5 @@
 {
-  "registry_version": 738,
+  "registry_version": 739,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -24098,6 +24098,55 @@
       ],
       "editorial_notes": "Významné město Mostviertelu v okrese Amstetten, jehož historické centrum charakterizuje pozdně gotický opevněný kostel sv. Michaela na Hauptplatz. Městská práva získalo roku 1932. Zámek Salaberg je poprvé doložen roku 1282; středověký hrad byl přestavěn na renesanční sídlo a v 17. a na počátku 18. století rozšířen. Krajinář Eduard Petzold navrhl zámecký park ve druhé polovině 19. století; dnešní Tierpark Stadt Haag zabírá 33 hektarů a byl otevřen roku 1973. Reprezentativní bod 48.112200, 14.565020; mapový výřez zoom 17. Hero fotografie: C.Stadler/Bwag, Haag (Niederösterreich) - Kirche.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/haag/ ; https://www.haag.gv.at/Sehenswuerdigkeiten_2 ; https://www.haag.gv.at/Schloss_Salaberg ; https://www.haag.gv.at/Tierpark ; https://commons.wikimedia.org/wiki/File:Haag_(Nieder%C3%B6sterreich)_-_Kirche.JPG",
       "created_from": "SEO_SEQUENCE.md item 274"
+    },
+    {
+      "id": "at-stift-heiligenkreuz",
+      "name": "Klášter Heiligenkreuz",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stift-heiligenkreuz",
+      "source_file": "functions/[lang]/places/austria/stift-heiligenkreuz.js",
+      "coordinates": {
+        "lat": 48.0551,
+        "lon": 16.13122
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Klášter Heiligenkreuz",
+        "de": "Stift Heiligenkreuz",
+        "en": "Heiligenkreuz Abbey",
+        "es": "Abadía de Heiligenkreuz",
+        "fr": "Abbaye de Heiligenkreuz",
+        "it": "Abbazia di Heiligenkreuz",
+        "nl": "Abdij Heiligenkreuz"
+      },
+      "aliases": [
+        "Stift Heiligenkreuz",
+        "Kloster Heiligenkreuz",
+        "Zisterzienserabtei Stift Heiligenkreuz",
+        "Heiligenkreuz Abbey",
+        "Abbey of Heiligenkreuz",
+        "Abbaye de Heiligenkreuz",
+        "Abbazia di Heiligenkreuz",
+        "Abdij Heiligenkreuz"
+      ],
+      "editorial_notes": "Samostatná památková destinace bez mateřského uzlu obce Heiligenkreuz a bez přiřazení k jinému městu; globální discovery. Cisterciácký klášter založil roku 1133 babenberský markrabě Leopold III. na přání syna Oty; relikvii svatého Kříže daroval Leopold V. roku 1188. Románský kostel byl vysvěcen 1187, raně gotický ambit vznikal ve 13. století, halový chór a studniční dům byly dokončeny 1295. Kapitulní síň je pohřebištěm posledního babenberského vévody Fridricha II. Bojovného (†1246). Areál získal barokní podobu v 17.–18. století, klášter zůstává živou cisterciáckou komunitou. Reprezentativní bod 48.055100,16.131220 podle objektových souřadnic fotografie C.Stadler/Bwag; mapový zoom 17. Hero fotografie: C.Stadler/Bwag, Heiligenkreuz - Stift, Luftaufnahme.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-heiligenkreuz.org/geschichte-und-spiritualitaet/geschichte-von-heiligenkreuz/ ; https://www.stift-heiligenkreuz.org/sehenswuerdigkeiten/rundgang-durchs-kloster/ ; https://www.stift-heiligenkreuz.org/besichtigung-fuehrungen/english/ ; https://www.bda.gv.at/dam/jcr:2e5d669a-09a6-4675-bc1d-c0a6922c4a49/Heiligenkreuz_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Heiligenkreuz_-_Stift,_Luftaufnahme.JPG",
+      "created_from": "SEO_SEQUENCE.md item 281",
+      "discovery_scope": "global"
     },
     {
       "id": "at-st-valentin",
