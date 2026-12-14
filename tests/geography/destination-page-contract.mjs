@@ -410,6 +410,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/rathaus.js', slug: '/places/austria/rathaus', name: 'Vienna City Hall', lat: '48.210833', lon: '16.356944', entityType: 'TouristAttraction' },
   { file: 'austria/amstetten.js', slug: '/places/austria/amstetten', name: 'Amstetten', lat: '48.12298', lon: '14.87121', mapLat: '48.12298', mapLon: '14.87121', entityType: 'City' },
   { file: 'austria/baden.js', slug: '/places/austria/baden', name: 'Baden', lat: '48.01018', lon: '16.23207', mapLat: '48.01018', mapLon: '16.23207', entityType: 'City' },
+  { file: 'austria/bruck-an-der-leitha.js', slug: '/places/austria/bruck-an-der-leitha', name: 'Bruck an der Leitha', lat: '48.02605', lon: '16.77935', mapLat: '48.02605', mapLon: '16.77935', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {

@@ -1,5 +1,5 @@
 {
-  "registry_version": 696,
+  "registry_version": 697,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -23121,7 +23121,53 @@
       "editorial_notes": "Historická lázeňská městská destinace na okraji Wienerwaldu, přibližně 25 km jižně od Vídně. Sirné termální prameny využívali již Římané; v habsburské době se Baden stalo významným lázeňským centrem a letním sídlem císařského dvora, zejména za Františka I. Po požáru roku 1812 získalo centrum klasicistní a biedermeierovskou podobu spojenou s Josephem Kornhäuselem. Lázeňský celek zahrnuje Kurpark, Kurhaus, Trinkhalle, divadla, vily a zahrady. Beethoven v Badenu opakovaně pobýval a pracoval zde na části Deváté symfonie. Baden je od roku 2021 součástí transnacionální sériové památky UNESCO Great Spa Towns of Europe. Reprezentativní bod 48.01018,16.23207 u historického Kurhausu; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0, soubor Baden bei Wien - Casino (4).JPG. Zdroje: UNESCO World Heritage Centre https://whc.unesco.org/en/list/1613/ ; Österreichische UNESCO-Kommission https://www.unesco.at/kultur/welterbe/unesco-welterbe-in-oesterreich/great-spa-towns-of-europe ; Tourismusverein Baden https://tourismusverein-baden.at/ ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Baden_bei_Wien_-_Casino_(4).JPG. Map deep link: 48.01018,16.23207, zoom 16; the hero asset depicts the historic Kurhaus ensemble, not a generic city panorama.",
       "created_from": "SEO_SEQUENCE.md item 254",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-bruck-an-der-leitha",
+      "name": "Bruck an der Leitha",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/bruck-an-der-leitha",
+      "source_file": "functions/[lang]/places/austria/bruck-an-der-leitha.js",
+      "coordinates": {
+        "lat": 48.02605,
+        "lon": 16.77935
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Bruck an der Leitha",
+        "de": "Bruck an der Leitha",
+        "en": "Bruck an der Leitha",
+        "es": "Bruck an der Leitha",
+        "fr": "Bruck an der Leitha",
+        "it": "Bruck an der Leitha",
+        "nl": "Bruck an der Leitha"
+      },
+      "aliases": [
+        "Bruck an der Leitha",
+        "Bruck an der Leitha, Lower Austria",
+        "Bruck an der Leitha, Niederösterreich",
+        "Bruck an der Leitha, Austria",
+        "Bruck an der Leitha, Österreich"
+      ],
+      "editorial_notes": "Městská destinace v Dolním Rakousku na řece Leitha, historicky na hranici mezi Dolními Rakousy a Uhrami. Místo je doloženo roku 1074 jako Ascherichsbrugge, městský status je doložen roku 1239. Kolem roku 1200 vzniklo plánovitě opevněné sídlo; městské zdroje uvádějí, že se dochovalo přibližně 80 % fortifikačního systému. Schloss Prugg vznikl ve 12. století jako pevnost; od roku 1625 patřil rodině Harrachů. Barokní přestavba je spojena s Johannem Lukas von Hildebrandtem, v letech 1854–1858 jej Edward Buckton Lamb upravil v romantickém tudorovském stylu. Přilehlý Harrachpark je anglický krajinářský park. Hlavní náměstí má barokní kostel Nejsvětější Trojice, mariánský sloup a historické kašny. Reprezentativní bod je na Hauptplatz 48.02605,16.77935, zoom 16; fotografie zámku zachycuje objekt na 48.02552,16.78266. Hero foto: C.Stadler/Bwag, Wikimedia Commons, soubor Bruck an der Leitha - Schloss Prugg (3).JPG, CC BY-SA 4.0. Zdroje: město Bruck an der Leitha https://www.bruck-leitha.gv.at/Historisches_2 ; https://www.bruck-leitha.gv.at/Unsere_Stadt ; https://www.bruck-leitha.gv.at/Sehenswuerdigkeiten ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bruck_an_der_Leitha_-_Schloss_Prugg_(3).JPG .",
+      "created_from": "SEO_SEQUENCE.md item 255",
+      "discovery_scope": "global"
     }
   ],
-  "version": 691
+  "version": 692
 }
