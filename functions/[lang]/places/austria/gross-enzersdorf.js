@@ -8,7 +8,7 @@ const DESTINATION_ID = 'at-gross-enzersdorf'
 const CENTER = { lat: '48.202500', lon: '16.550556', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 // Groß-Enzersdorf city landing page: seven localized SSR variants and map deep link.
-// Representative coordinates frame the historic walled town centre.
+// Representative coordinates frame the historic walled town centre; the hero highlights Wienertor.
 const PHOTO = {
   src: 'https://upload.wikimedia.org/wikipedia/commons/5/58/GrEnzersdorf_Wienertor.JPG',
   filePage: 'https://commons.wikimedia.org/wiki/File:GrEnzersdorf_Wienertor.JPG',
