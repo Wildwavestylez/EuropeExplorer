@@ -66,7 +66,7 @@ test("Baden renders seven complete localized SSR pages and eight global nearest 
     const story = visibleText(storyMatch[1]);
     assert.ok(story.length >= 700 && story.length <= 800, language + ": story length was " + story.length);
     assert.equal((html.match(/class="related-item"/g) || []).length, 8, language + ": exactly eight global nearest destinations");
-    const failures = inspectDestinationHtml(html, { locale: language + "_AT", slug: "/places/austria/baden", name: "Baden", lat: "48.01018", lon: "16.23207", mapLat: "48.01018", mapLon: "16.23207", entityType: "City" });
+    const failures = inspectDestinationHtml(html, { locale: language, slug: "/places/austria/baden", name: "Baden", lat: "48.01018", lon: "16.23207", mapLat: "48.01018", mapLon: "16.23207", entityType: "City" });
     assert.deepEqual(failures, [], language + ": shared destination page contract");
     assert.ok(!html.includes("postal code") && !html.includes("Postleitzahl"), language + ": no postal-area content");
   }

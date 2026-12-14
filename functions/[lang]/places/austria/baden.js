@@ -8,11 +8,11 @@ const DESTINATION_ID = 'at-baden'
 const CENTER = { lat: '48.01018', lon: '16.23207', zoom: '16' }
 const SUPPORTED = ['cs', 'de', 'en', 'es', 'fr', 'it', 'nl']
 const PHOTO = {
-  src: 'https://upload.wikimedia.org/wikipedia/commons/d/d5/Rathaus_Baden.jpg',
-  filePage: 'https://commons.wikimedia.org/wiki/File:Rathaus_Baden.jpg',
-  author: 'DerHHO',
-  license: 'CC0 1.0',
-  licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/'
+  src: 'https://upload.wikimedia.org/wikipedia/commons/e/e7/Baden_bei_Wien_-_Casino_%284%29.JPG',
+  filePage: 'https://commons.wikimedia.org/wiki/File:Baden_bei_Wien_-_Casino_%284%29.JPG',
+  author: 'C.Stadler/Bwag',
+  license: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 }
 const REGION_PATH = '/places/austria/lower-austria'
 const COUNTRY_PATH = '/places/austria'
