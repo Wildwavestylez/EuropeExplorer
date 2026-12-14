@@ -24,6 +24,7 @@ const loaders = {
   "at-neunkirchen": () => import("../../data/geography/relations/at-neunkirchen.json", { assert: { type: "json" } }),
   "at-salzburg": () => import("../../data/geography/relations/at-salzburg.json", { assert: { type: "json" } }),
   "at-scheibbs": () => import("../../data/geography/relations/at-scheibbs.json", { assert: { type: "json" } }),
+  "at-schwechat": () => import("../../data/geography/relations/at-schwechat.json", { assert: { type: "json" } }),
   "at-st-poelten": () => import("../../data/geography/relations/at-st-poelten.json", { assert: { type: "json" } }),
   "at-st-valentin": () => import("../../data/geography/relations/at-st-valentin.json", { assert: { type: "json" } }),
   "at-stift-heiligenkreuz": () => import("../../data/geography/relations/at-stift-heiligenkreuz.json", { assert: { type: "json" } }),

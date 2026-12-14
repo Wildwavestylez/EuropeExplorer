@@ -256,6 +256,37 @@
       "publication_status": "source_implemented"
     },
     {
+      "id": "at-schwechat",
+      "name": "Schwechat",
+      "route": "/places/austria/schwechat",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.14033,
+        "lon": 16.47727
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schwechat",
+        "de": "Schwechat",
+        "en": "Schwechat",
+        "es": "Schwechat",
+        "fr": "Schwechat",
+        "it": "Schwechat",
+        "nl": "Schwechat"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-stift-heiligenkreuz",
       "name": "Klášter Heiligenkreuz",
       "route": "/places/austria/stift-heiligenkreuz",
