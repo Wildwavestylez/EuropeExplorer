@@ -48,6 +48,7 @@ const loaders = {
   "sk-harmanecka-jaskyna": () => import("../../data/geography/local-relations/sk-harmanecka-jaskyna.json", { assert: { type: "json" } }),
   "sk-hrad-gymes": () => import("../../data/geography/local-relations/sk-hrad-gymes.json", { assert: { type: "json" } }),
   "sk-hrad-reviste": () => import("../../data/geography/local-relations/sk-hrad-reviste.json", { assert: { type: "json" } }),
+  "sk-hrad-slanec": () => import("../../data/geography/local-relations/sk-hrad-slanec.json", { assert: { type: "json" } }),
   "sk-hronsek": () => import("../../data/geography/local-relations/sk-hronsek.json", { assert: { type: "json" } }),
   "sk-kastiel-betliar": () => import("../../data/geography/local-relations/sk-kastiel-betliar.json", { assert: { type: "json" } }),
   "sk-kezmarsky-hrad": () => import("../../data/geography/local-relations/sk-kezmarsky-hrad.json", { assert: { type: "json" } }),
