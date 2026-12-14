@@ -338,7 +338,7 @@ První společně potvrzené destinace v pořadí výroby:
 321. Falkenschlucht — HOTOVO
 322. Erlaufsee — HOTOVO
 323. Muckenkogel a Hinteralm — HOTOVO
-324. Ybbs an der Donau
+324. Ybbs an der Donau — HOTOVO
 325. Pöchlarn
 326. Maria Taferl
 327. Laa an der Thaya
