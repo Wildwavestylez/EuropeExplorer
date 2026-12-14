@@ -280,7 +280,7 @@ První společně potvrzené destinace v pořadí výroby:
 263. Melk — HOTOVO
 264. Mistelbach — HOTOVO
 265. Mödling — HOTOVO
-266. Neunkirchen
+266. Neunkirchen — HOTOVO
 267. St. Pölten
 268. Scheibbs
 269. Tulln an der Donau
