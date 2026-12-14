@@ -21,6 +21,7 @@ test("Vienna Prater has seven localized SSR pages and a verified landmark hero",
  assert.equal(destination.discovery_scope,"local_cluster");
  assert.equal(destination.local_discovery_mode,"nearest_eight");
  assert.equal(destination.local_discovery_group,"landmarks");
+ assert.ok(destination.aliases.includes("Vienna Prater Amusement Park"),"Prater search alias is registered");
  assert.deepEqual(destination.coordinates,{lat:48.21665,lon:16.39589});
  assert.deepEqual(destination.supported_languages,locales);
  for(const lang of locales){
