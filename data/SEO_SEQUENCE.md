@@ -247,7 +247,7 @@ První společně potvrzené destinace v pořadí výroby:
 230. Dřevěný chrám sv. Mikuláše v Ruské Bystrej – UNESCO — HOTOVO
 231. Hrad Krásna Hôrka — HOTOVO
 232. Kaštieľ Betliar — HOTOVO
-233. Premonstrátský klášter v Jasově
+233. Premonstrátský klášter v Jasově — HOTOVO
 234. Turnianský hrad
 235. Hrad Slanec
 236. Slovenský ráj
