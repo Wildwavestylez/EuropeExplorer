@@ -10,6 +10,7 @@ const loaders = {
   "at-kunsthistorisches-museum": () => import("../../data/geography/local-relations/at-kunsthistorisches-museum.json", { assert: { type: "json" } }),
   "at-museumsquartier": () => import("../../data/geography/local-relations/at-museumsquartier.json", { assert: { type: "json" } }),
   "at-musikverein": () => import("../../data/geography/local-relations/at-musikverein.json", { assert: { type: "json" } }),
+  "at-oetschergraeben": () => import("../../data/geography/local-relations/at-oetschergraeben.json", { assert: { type: "json" } }),
   "at-prater": () => import("../../data/geography/local-relations/at-prater.json", { assert: { type: "json" } }),
   "at-schloss-grafenegg": () => import("../../data/geography/local-relations/at-schloss-grafenegg.json", { assert: { type: "json" } }),
   "at-schloss-hof": () => import("../../data/geography/local-relations/at-schloss-hof.json", { assert: { type: "json" } }),
