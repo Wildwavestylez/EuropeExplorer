@@ -263,7 +263,7 @@ První společně potvrzené destinace v pořadí výroby:
 246. Španělská dvorní jezdecká škola — HOTOVO
 247. MuseumsQuartier — HOTOVO
 248. Karlskirche (Kostel sv. Karla Boromejského) — HOTOVO
-249. Hundertwasserhaus
+249. Hundertwasserhaus — HOTOVO
 250. Musikverein
 251. Vídeňská radnice (Rathaus)
 252. Dolní Rakousko – regionální rozcestník
