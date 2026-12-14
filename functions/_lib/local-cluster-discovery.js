@@ -95,6 +95,7 @@ const LANDMARK_PHOTOS={"sk-duklianske-bojiste":{src:"https://upload.wikimedia.or
 "sk-dreveny-chram-ruska-bystra":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ruska_Bystra_wooden_church.jpg/960px-Ruska_Bystra_wooden_church.jpg",alt:"Wooden Greek Catholic Church of St Nicholas in Ruská Bystrá"},
 "sk-krasna-horka":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Kr%C3%A1sna_H%C3%B4rka.jpg/960px-Kr%C3%A1sna_H%C3%B4rka.jpg",alt:"Krásna Hôrka Castle on the hill above Krásnohorské Podhradie"},
 "sk-kastiel-betliar":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Betliar%2C_ka%C5%A1tie%C4%BE_%281%29.jpg/960px-Betliar%2C_ka%C5%A1tie%C4%BE_%281%29.jpg",alt:"Betliar Manor, the historic Andrássy residence"},
+"sk-premonstratsky-klaster-jasov":{src:"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Premon%C5%A1tr%C3%A1tsky_kl%C3%A1%C5%A1tor%2C_Jasov.jpg/960px-Premon%C5%A1tr%C3%A1tsky_kl%C3%A1%C5%A1tor%2C_Jasov.jpg",alt:"Premonstratensian monastery complex in Jasov"},
 };
 const SVIDNIK_LANDMARK_COPY={
 cs:{hubTitle:"Objevujte památky Svidníku",hubIntro:"Samostatní průvodci po památnících a historických místech severovýchodního Slovenska.",memberTitle:"Další památky spojené se Svidníkem",memberIntro:"Pokračujte k dalším památkám místního clusteru nebo se vraťte na hlavního průvodce Svidníkem.",parent:"Zpět na průvodce Svidníkem",label:"Památka"},

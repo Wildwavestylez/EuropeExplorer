@@ -42,12 +42,15 @@ test("Betliar Manor has seven localized SSR pages in the Rožňava landmark clus
  }
 });
 test("Betliar and Krásna Hôrka share only the Rožňava local landmark graph",async()=>{
- for(const lang of locales)assert.deepEqual(relations.locales[lang].map(item=>item.id),["sk-krasna-horka"],lang+" nearest same-city landmark peer");
+ for(const lang of locales)assert.deepEqual(relations.locales[lang].map(item=>item.id),["sk-krasna-horka","sk-premonstratsky-klaster-jasov"],lang+" nearest same-city landmark peers");
  assert.deepEqual(await getLocalLandmarkRelations("sk-kastiel-betliar"),relations.locales);
  const hub=await localLandmarkDiscoveryHtml("cs","sk-roznava");
  assert.ok(hub.includes('href="/cs/places/slovakia/kastiel-betliar"'));
  assert.ok(hub.includes(photo));
+ assert.ok(hub.includes('href="/cs/places/slovakia/premonstratsky-klaster-jasov"'));
+ assert.ok(hub.includes("https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Premon%C5%A1tr%C3%A1tsky_kl%C3%A1%C5%A1tor%2C_Jasov.jpg/960px-Premon%C5%A1tr%C3%A1tsky_kl%C3%A1%C5%A1tor%2C_Jasov.jpg"));
  const member=await localLandmarkDiscoveryHtml("cs","sk-kastiel-betliar");
  assert.ok(member.includes('href="/cs/places/slovakia/krasna-horka"'));
+ assert.ok(member.includes('href="/cs/places/slovakia/premonstratsky-klaster-jasov"'));
  assert.doesNotMatch(member,/destination-discovery/);
 });

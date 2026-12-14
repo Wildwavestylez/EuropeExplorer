@@ -1,5 +1,5 @@
 {
-  "registry_version": 646,
+  "registry_version": 647,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -22072,6 +22072,53 @@
       ],
       "editorial_notes": "Samostatná památková landing page pro Kaštieľ Betliar v obci Betliar, okres Rožňava; lokální památkový cluster městského hubu Rožňava (sk-roznava), nikoli samostatná mateřská stránka obce. Nejstarší jižní část sídla vznikla v letech 1441–1451 za Bebeků; počátky opevněné stavby sahají do středověku. Na počátku 18. století přešel areál k Andrássyům; velká přestavba 1880–1886 za Emanuela I. Andrássyho dala sídlu dnešní podobu lovecké rezidence a muzea. Knihovna založená Leopoldem Andrássym roku 1790 uchovává více než 14 000 svazků. Kaštieľ se po roce 1945 zachoval s původním mobiliářem a významnou částí sbírek. Areál obklopuje historický anglický park s romantickými stavbami a vodními prvky. Reprezentativní souřadnice: 48.706278,20.510389 (SNM / Slovakia.travel GPS N48°42'23'' E20°30'37''). Hero fotografie: Betliar, kaštieľ (1).jpg, Palickap, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://muzeumbetliar.sk/kastiel/o-kastieli/ ; https://muzeumbetliar.sk/kastiel/informacie/ ; https://www.snm.sk/muzea-snm/muzeum-betliar/muzeum-betliar/navstivte/expozicie?clanok=kastiel-betliar-2 ; https://www.obecbetliar.sk/obec/informacie-o-obci/kastiel/ ; https://slovakia.travel/kastiel-betliar ; https://commons.wikimedia.org/wiki/File:Betliar,_kaštieľ_(1).jpg",
       "created_from": "SEO_SEQUENCE.md item 232",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "sk-premonstratsky-klaster-jasov",
+      "name": "Premonstrátský klášter v Jasově",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/premonstratsky-klaster-jasov",
+      "source_file": "functions/[lang]/places/slovakia/premonstratsky-klaster-jasov.js",
+      "coordinates": {
+        "lat": 48.68233,
+        "lon": 20.96724
+      },
+      "parent_id": "sk-roznava",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Premonstrátský klášter v Jasově",
+        "de": "Prämonstratenserkloster Jasov",
+        "en": "Jasov Premonstratensian Monastery",
+        "es": "Monasterio premonstratense de Jasov",
+        "fr": "Monastère prémontré de Jasov",
+        "it": "Monastero premostratense di Jasov",
+        "nl": "Premonstratenzerklooster van Jasov"
+      },
+      "aliases": [
+        "Jasovský klášter",
+        "Kláštor Premonštrátov",
+        "Jasov Abbey",
+        "Premonstratensian Monastery of Jasov"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro premonstrátské opatství v Jasově, zařazená do lokálního památkového clusteru městského hubu Rožňava (sk-roznava). Premonstráti se v Jasově usadili nejpozději na počátku 13. století; konvent je písemně doložen roku 1234 a král Béla IV. potvrdil jeho práva roku 1255. Středověký klášter byl v 15. století opevněn. Současný pozdně barokní komplex vznikl v polovině 18. století podle projektu spojovaného s Franzem Antonem Pilgramem; kostel sv. Jana Křtitele byl vysvěcen roku 1766. Knihovní sál o délce 19 metrů zdobí fresky Johanna Lucasa Krackera dokončené roku 1776. Historická knihovna uchovává téměř 100 000 svazků. Po zrušení řádu roku 1787 se premonstráti vrátili 1802; po zásahu režimu v roce 1950 získali klášter zpět roku 1990. Reprezentativní souřadnice: 48.682330,20.967240. Hero fotografie: Premonštrátsky kláštor, Jasov.jpg, Marekkacir, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.jasov.sk/zivot-v-obci/klastor-premonstratov ; https://opatstvojasov.sk/jasov/ ; https://opatstvojasov.sk/kniznica/ ; https://opatstvojasov.sk/prehliadky-kostola/ ; https://slovakia.travel/en/monastery-jasov ; https://commons.wikimedia.org/wiki/File:Premon%C5%A1tr%C3%A1tsky_kl%C3%A1%C5%A1tor,_Jasov.jpg",
+      "created_from": "SEO_SEQUENCE.md item 233",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
