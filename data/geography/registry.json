@@ -1,5 +1,5 @@
 {
-  "registry_version": 720,
+  "registry_version": 721,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -1245,6 +1245,53 @@
       ],
       "editorial_notes": "Historické město na Salzachu, římské Iuvavum a sídlo knížecích arcibiskupů. Městský příběh propojuje založení kláštera sv. Petra kolem roku 696, vznik arcibiskupské provincie roku 798, pevnost Hohensalzburg (stavba od roku 1077), barokní centrum a Mozartovo rodiště v Getreidegasse. Historické centrum je na seznamu UNESCO od roku 1996. Reprezentativní bod je Residenzplatz; mapový výřez zahrnuje katedrálu, rezidenci, pevnostní kopec a okolní historické ulice.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "at-scheibbs",
+      "name": "Scheibbs",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/scheibbs",
+      "source_file": "functions/[lang]/places/austria/scheibbs.js",
+      "coordinates": {
+        "lat": 48.00564,
+        "lon": 15.16757
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Scheibbs",
+        "de": "Scheibbs",
+        "en": "Scheibbs",
+        "es": "Scheibbs",
+        "fr": "Scheibbs",
+        "it": "Scheibbs",
+        "nl": "Scheibbs"
+      },
+      "aliases": [
+        "Scheibbs",
+        "Scheibbs, Lower Austria",
+        "Scheibbs, Niederösterreich",
+        "Scheibbs, Austria",
+        "Scheibbs, Austria town",
+        "Scheibbs im Erlauftal"
+      ],
+      "editorial_notes": "Samostatná městská destinace a okresní město v Mostviertelu na řece Erlauf. Městská kronika spojuje počátky osídlení s rokem 1120; název Scheibbs je poprvé písemně doložen roku 1160. Od roku 1338 bylo sídlo správním centrem rozsáhlých majetků Kartause Gaming a významným místem železného a zásobovacího obchodu pro oblast Erzbergu. Roku 1371 je v listině označeno jako město. Reprezentativní bod: Rathausplatz 48.005640,15.167570; mapový výřez zoom 16. Hlavní fotografie: Calauer, Scheibbs-altstadt.jpg, Wikimedia Commons, CC BY 3.0. Zdroje: https://www.scheibbs.gv.at/Chronik ; https://www.scheibbs.gv.at/Schloss_Scheibbs ; https://www.scheibbs.gv.at/Pfarrkirche_Scheibbs ; https://www.scheibbs.gv.at/Stadtfuehrungen_Scheibbs_im_Fluss_der_Zeit_ ; https://commons.wikimedia.org/wiki/File:Scheibbs-altstadt.jpg .",
+      "created_from": "SEO_SEQUENCE.md item 268",
+      "discovery_scope": "global"
     },
     {
       "id": "at-schoenbrunn",
