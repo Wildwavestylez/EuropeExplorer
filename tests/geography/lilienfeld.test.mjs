@@ -8,13 +8,15 @@ const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url),
 const registry = readJson("../../data/geography/registry.json");
 const registrySchema = readJson("../../data/geography/registry.schema.json");
 const regions = readJson("../../data/geography/regions.json");
+const relations = readJson("../../data/geography/relations/at-lilienfeld.json");
 const regionsSchema = readJson("../../data/geography/regions.schema.json");
 const languages = ["cs", "de", "en", "es", "fr", "it", "nl"];
 const source = readFileSync(new URL("../../functions/[lang]/places/austria/lilienfeld.js", import.meta.url), "utf8");
 function visibleText(value) { return value.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">"); }
 test("Lilienfeld is registered as a global Lower Austrian city destination", () => {
  const ajv=new Ajv2020({allErrors:true});addFormats(ajv);const vr=ajv.compile(registrySchema);assert.equal(vr(registry),true,JSON.stringify(vr.errors,null,2));const vg=ajv.compile(regionsSchema);assert.equal(vg(regions),true,JSON.stringify(vg.errors,null,2));
- const d=registry.destinations.find(x=>x.id==="at-lilienfeld");assert.ok(d);assert.equal(d.name,"Lilienfeld");assert.equal(d.country_code,"AT");assert.equal(d.type,"city");assert.equal(d.significance_tier,"tier_2");assert.equal(d.discovery_scope,"global");assert.equal(d.record_status,"active");assert.equal(d.publication_status,"source_implemented");assert.equal(d.deployment_verified,false);assert.equal(d.route,"/places/austria/lilienfeld");assert.equal(d.source_file,"functions/[lang]/places/austria/lilienfeld.js");assert.deepEqual(d.coordinates,{lat:48.01267,lon:15.59851});assert.equal(d.parent_id,null);assert.deepEqual(d.supported_languages,languages);
+ const d=registry.destinations.find(x=>x.id==="at-lilienfeld");assert.ok(d);assert.equal(d.name,"Lilienfeld");assert.equal(d.country_code,"AT");assert.equal(d.type,"city");assert.equal(d.significance_tier,"tier_2");assert.equal(d.discovery_scope,"global");assert.equal(d.record_status,"active");assert.equal(d.publication_status,"source_implemented");assert.equal(d.deployment_verified,false);assert.equal(d.route,"/places/austria/lilienfeld");assert.equal(d.source_file,"functions/[lang]/places/austria/lilienfeld.js");assert.deepEqual(d.coordinates,{lat:48.01267,lon:15.59851});assert.equal(d.parent_id,null);assert.deepEqual(d.supported_languages,languages);assert.ok(d.aliases.includes("Lilienfeld, Austria"));
+ for(const lang of languages)assert.equal(relations.locales[lang].length,8,lang+": exactly eight generated nearest destinations");
  const r=regions.regions.find(x=>x.id==="at-lower-austria");assert.ok(r);assert.ok(r.destination_ids.includes("at-lilienfeld"));
 });
 test("Lilienfeld renders seven-language SSR landing pages with eight nearest destinations",async()=>{
