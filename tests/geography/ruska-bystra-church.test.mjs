@@ -1,3 +1,4 @@
+// Re-run against the generated local landmark shard committed by CI.
 import test from "node:test";
 import assert from "node:assert/strict";
 import registry from "../../data/geography/registry.json" with { type: "json" };
