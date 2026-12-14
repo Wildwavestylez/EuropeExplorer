@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs'
 import Ajv2020 from 'ajv/dist/2020.js'
 import addFormats from 'ajv-formats'
 import { onRequestGet } from '../../functions/[lang]/places/austria/schrems.js'
+import { CURRENT_DESTINATION_PAGES, inspectDestinationHtml } from './destination-page-contract.mjs'
 
 const readJson = path => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'))
 const registry = readJson('../../data/geography/registry.json')
@@ -13,6 +14,7 @@ const regionsSchema = readJson('../../data/geography/regions.schema.json')
 const relations = readJson('../../data/geography/relations/at-schrems.json')
 const languages = ['cs','de','en','es','fr','it','nl']
 const source = readFileSync(new URL('../../functions/[lang]/places/austria/schrems.js', import.meta.url), 'utf8')
+const contractPage = CURRENT_DESTINATION_PAGES.find(page => page.slug === '/places/austria/schrems')
 function visibleText(value) { return value.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>') }
 
 test('Schrems is registered as a global Lower Austrian city destination',()=>{
@@ -34,6 +36,8 @@ test('Schrems renders seven-language SSR landing pages with eight nearest destin
  for(const lang of languages){
   const response=await onRequestGet({params:{lang}});assert.equal(response.status,200,lang)
   const html=await response.text()
+  assert.ok(contractPage,'Schrems is included in the shared destination contract')
+  assert.deepEqual(inspectDestinationHtml(html,{...contractPage,locale:lang}),[],lang+': shared destination contract')
   assert.ok(html.includes('<html lang="'+lang+'">'),lang+': locale')
   assert.ok(html.includes('<link rel="canonical" href="https://europe-explorer.org/'+lang+'/places/austria/schrems">'),lang+': canonical')
   assert.ok(html.includes('hreflang="x-default"'),lang+': x-default')
