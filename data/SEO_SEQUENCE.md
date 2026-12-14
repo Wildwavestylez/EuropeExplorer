@@ -243,7 +243,7 @@ První společně potvrzené destinace v pořadí výroby:
 226. Veľké Kapušany — HOTOVO
 227. Čierna nad Tisou — HOTOVO
 228. Jeskyně Aggteleckého a Slovenského krasu – společná destinace UNESCO — HOTOVO
-229. Vihorlatský prales – UNESCO
+229. Vihorlatský prales – UNESCO — HOTOVO
 230. Dřevěný chrám sv. Mikuláše v Ruské Bystrej – UNESCO
 231. Hrad Krásna Hôrka
 232. Kaštieľ Betliar
