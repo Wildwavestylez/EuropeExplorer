@@ -13,6 +13,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/mistelbach.js', slug: '/places/austria/mistelbach', name: 'Mistelbach', lat: '48.569372', lon: '16.572342', mapLat: '48.569372', mapLon: '16.572342', entityType: 'City' },
   { file: 'austria/moedling.js', slug: '/places/austria/moedling', name: 'Mödling', lat: '48.085533', lon: '16.281657', mapLat: '48.085533', mapLon: '16.281657', entityType: 'City' },
   { file: 'austria/neunkirchen.js', slug: '/places/austria/neunkirchen', name: 'Neunkirchen', lat: '47.721510', lon: '16.080310', mapLat: '47.721510', mapLon: '16.080310', entityType: 'City' },
+  { file: 'austria/st-poelten.js', slug: '/places/austria/st-poelten', name: 'St. Pölten', lat: '48.204370', lon: '15.622940', mapLat: '48.204370', mapLon: '15.622940', entityType: 'City' },
   { file: 'austria/lilienfeld.js', slug: '/places/austria/lilienfeld', name: 'Lilienfeld', lat: '48.012670', lon: '15.598510', mapLat: '48.012670', mapLon: '15.598510', entityType: 'City' },
   { file: 'austria/krems-an-der-donau.js', slug: '/places/austria/krems-an-der-donau', name: 'Krems an der Donau', lat: '48.409840', lon: '15.596460', mapLat: '48.409840', mapLon: '15.596460', entityType: 'City' },
   { file: 'austria/korneuburg.js', slug: '/places/austria/korneuburg', name: 'Korneuburg', lat: '48.343920', lon: '16.333770', mapLat: '48.343920', mapLon: '16.333770', entityType: 'City' },
