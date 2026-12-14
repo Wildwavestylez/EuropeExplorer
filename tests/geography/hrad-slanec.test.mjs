@@ -65,6 +65,7 @@ test("Hrad Slanec renders a complete seven-locale landmark page in the Trebišov
   }
 });
 
+// Keep the Commons author and CC BY-SA link visible on the separate Trebišov hub card.
 test("Hrad Slanec is listed by its Trebišov hub and has no invented local peers", async () => {
   for (const lang of locales) assert.deepEqual(relations.locales[lang], [], lang + " no other eligible landmarks in this parent group");
   assert.deepEqual(await getLocalLandmarkRelations("sk-hrad-slanec"), relations.locales);
