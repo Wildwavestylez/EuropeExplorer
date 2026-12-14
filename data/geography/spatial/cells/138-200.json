@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "sk-gelnica",
+      "name": "Gelnica",
+      "route": "/places/slovakia/gelnica",
+      "country_code": "SK",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.851667,
+        "lon": 20.933889
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gelnica",
+        "de": "Gelnica",
+        "en": "Gelnica",
+        "es": "Gelnica",
+        "fr": "Gelnica",
+        "it": "Gelnica",
+        "nl": "Gelnica"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "sk-muranska-planina",
       "name": "Muránska planina",
       "route": "/places/slovakia/muranska-planina",

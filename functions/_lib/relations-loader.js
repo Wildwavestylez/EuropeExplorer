@@ -312,6 +312,7 @@ const loaders = {
   "sk-dubnica-nad-vahom": () => import("../../data/geography/relations/sk-dubnica-nad-vahom.json", { assert: { type: "json" } }),
   "sk-dunajska-streda": () => import("../../data/geography/relations/sk-dunajska-streda.json", { assert: { type: "json" } }),
   "sk-galanta": () => import("../../data/geography/relations/sk-galanta.json", { assert: { type: "json" } }),
+  "sk-gelnica": () => import("../../data/geography/relations/sk-gelnica.json", { assert: { type: "json" } }),
   "sk-hlohovec": () => import("../../data/geography/relations/sk-hlohovec.json", { assert: { type: "json" } }),
   "sk-holic": () => import("../../data/geography/relations/sk-holic.json", { assert: { type: "json" } }),
   "sk-hrad-beckov": () => import("../../data/geography/relations/sk-hrad-beckov.json", { assert: { type: "json" } }),
