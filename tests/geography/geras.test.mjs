@@ -51,7 +51,7 @@ test('Geras renders the shared destination contract and researched story in all 
     assert.ok(html.includes('Karl Gruber'), locale + ' photograph attribution is present')
     assert.ok(html.includes('CC BY 3.0 AT'), locale + ' photo licence is present')
     assert.ok(html.includes('lat=48.798194') && html.includes('lon=15.673869') && html.includes('zoom=16'), locale + ' map deep link targets the abbey')
-    const match = html.match(/<p class="story-text">([\\s\\S]*?)<\\/p>/)
+    const match = html.match(/<p class="story-text">([\s\S]*?)<\/p>/)
     assert.ok(match, locale + ' editorial story is rendered')
     const story = visibleText(match[1])
     assert.ok(story.length >= 700 && story.length <= 800, locale + ' story length is ' + story.length)
