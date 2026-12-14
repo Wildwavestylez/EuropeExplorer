@@ -34,7 +34,7 @@ test('Mödling has localized SSR content, map framing and editorial stories in a
     const html = await (await onRequestGet({ params: { lang: locale } })).text()
     const length = story(html).length
     assert.ok(length >= 700 && length <= 800, locale + ': story length ' + length)
-    assert.ok(html.includes('lat=48.085533&lon=16.281657&zoom=17'), locale + ': historic-centre map framing')
+    assert.ok(html.includes('lat=48.085533&amp;lon=16.281657&amp;zoom=17'), locale + ': historic-centre map framing')
     assert.ok(html.includes('hreflang="' + locale + '"'), locale + ': localized alternate route')
     assert.ok(html.includes('class="map-support"'), locale + ': map support copy')
     assert.ok(html.includes('class="crumb"'), locale + ': visible breadcrumb')
