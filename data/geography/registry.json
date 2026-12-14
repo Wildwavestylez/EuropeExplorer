@@ -1,5 +1,5 @@
 {
-  "registry_version": 780,
+  "registry_version": 781,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -26046,7 +26046,56 @@
       ],
       "editorial_notes": "Městská destinace v okrese Lilienfeld v Dolním Rakousku, v údolí řeky Traisen. Název má podle obecní kroniky keltský původ v Tragisama. Místo je doloženo roku 1083, kdy se připomínají louky u řeky a dva mlýny; kostel sv. Jana existoval ve 12. století a po zničení roku 1683 byl obnoven roku 1684. Průmyslový rozvoj začal po převzetí hamru Georgem Fischerem roku 1833; od roku 1844 se vyrábějí tvarovky z temperované litiny. Železnice St. Pölten–Hainfeld byla dokončena roku 1877, Traisen získal status Marktgemeinde roku 1926. Na konci druhé světové války byl těžce poškozen. Dnešní charakter spojuje průmyslové dědictví, Via Sacra, cyklotrasy Traisental a moderní farní kostel s krucifixem ze 14. století z Annabergu. Reprezentativní mapový bod 48.041360,15.609190 odpovídá Gemeindeamt, Mariazeller Straße 78; mapový výřez zoom 16. Hero fotografie: C.Stadler/Bwag, Traisen - Ortsansicht.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.traisen.gv.at/geschichte.php ; https://www.traisen.gv.at/fakten.php ; https://www.traisen.gv.at/gemeindeamt.php ; https://www.niederoesterreich.at/gemeinde/traisen ; https://commons.wikimedia.org/wiki/File:Traisen_-_Ortsansicht.JPG",
       "created_from": "SEO_SEQUENCE.md item 316"
+    },
+    {
+      "id": "at-annaberg",
+      "name": "Annaberg",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/annaberg",
+      "source_file": "functions/[lang]/places/austria/annaberg.js",
+      "coordinates": {
+        "lat": 47.871659,
+        "lon": 15.376866
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Annaberg",
+        "de": "Annaberg",
+        "en": "Annaberg",
+        "es": "Annaberg",
+        "fr": "Annaberg",
+        "it": "Annaberg",
+        "nl": "Annaberg"
+      },
+      "aliases": [
+        "Annaberg",
+        "Annaberg, Austria",
+        "Annaberg, Lower Austria",
+        "Annaberg, Niederösterreich",
+        "Annaberg in Niederösterreich",
+        "Annaberg in NÖ",
+        "Gemeinde Annaberg",
+        "Annaberg, Bezirk Lilienfeld"
+      ],
+      "editorial_notes": "Samostatná městská destinace Annaberg v okrese Lilienfeld v Dolním Rakousku (nikoli Annaberg-Lungötz v Salcbursku ani Annaberg-Buchholz v Sasku). Obec leží v Mostviertelských Alpách a její historická identita je spjata s poutní cestou do Mariazellu. Kolem roku 1202 daroval Leopold V. Tannberg cisterciáckému klášteru v Lilienfeldu; kolem roku 1217 vznikla osada s kaplí sv. Anny, kaple byla rozšířena roku 1327 a Annaberg se stal farností roku 1380. Poutní kostel sv. Anny má gotický chór a skupinu Anny Samotřetí, tradičně připisovanou Jakobu Kaschauerovi a datovanou kolem roku 1440. V osadě Schmelz se v letech 1751–1807 těžilo stříbro. Mariazellerbahn byla otevřena roku 1907; turistiku podpořila také chata na Tirolerkogelu. Přírodní zázemí tvoří Ötscher-Tormäuer a Lassingfall. Reprezentativní mapový bod 47.871659,15.376866 odpovídá poutnímu kostelu sv. Anny v centru Annarotte; mapový výřez zoom 16. Hero fotografie: Haeferl, Annaberg - Ortsansicht.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.annaberg.gv.at/Annabergs_Geschichte ; https://www.annaberg.gv.at/Tourismus/Kirche_Religion/Kirchen/Wallfahrtskirche_Annaberg ; https://www.annaberg.gv.at/Sehenswertes ; https://noe.gv.at/noe/Annaberg.html ; https://commons.wikimedia.org/wiki/File:Annaberg_-_Ortsansicht.jpg",
+      "created_from": "SEO_SEQUENCE.md item 317"
     }
   ],
-  "version": 709
+  "version": 710
 }
