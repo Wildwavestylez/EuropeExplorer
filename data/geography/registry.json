@@ -1,5 +1,5 @@
 {
-  "registry_version": 656,
+  "registry_version": 657,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -22265,6 +22265,53 @@
       ],
       "editorial_notes": "Samostatná přírodní destinace – národní park mezi historickými regiony Spiš a Gemer; nejde o město ani podstránku některé z okolních obcí. Chráněná krajinná oblast od roku 1964, národní park vyhlášen v roce 1988 a nově vymezen v roce 2015; rozloha 19 414 ha. Charakteristické jsou vápencové rokle Suchá Belá, Prielom Hornádu, Piecky a Veľký Sokol, vodopády a technicky zajištěné stezky se žebříky a stupačkami. Významné místo představuje Tomášovský výhľad a Dobšinská ľadová jaskyňa, součást světového dědictví UNESCO. Reprezentativní souřadnice 48.92017139,20.34532287 odpovídají středu území chráněné lokality Slovenský raj v databázi Štátnej ochrany prírody SR; mapový výřez zoom 12. Hero fotografie: Majka95, Wikimedia Commons, CC BY-SA 4.0, zobrazuje vodopád v rokli Suchá Belá. Zdroje: https://www.npslovenskyraj.sk/en/home/ ; https://www.npsr.sk/turistika ; https://slovakia.travel/en/places-to-go/the-best-of-slovakia/slovak-paradise-slovensky-raj ; https://www.ssj.sk/en/jaskyna/6-dobsinska-ice-cave ; https://www.biomonitoring.sk/InternalGeoportal/ProtectedSites/DetailSites/41 ; https://commons.wikimedia.org/wiki/File:Slovensky_raj.jpg Cloudflare Pages production deployment f7ee720e-ab64-4361-bedf-fc0cb1c19530 verified by API on 2026-12-14 for commit 269cae0058dd65362fedeed8ac0d244b5993f5bf.",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-zadielska-tiesnava",
+      "name": "Zádielska tiesňava",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/zadielska-tiesnava",
+      "source_file": "functions/[lang]/places/slovakia/zadielska-tiesnava.js",
+      "coordinates": {
+        "lat": 48.633611,
+        "lon": 20.821389
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zádielská tiesňava",
+        "de": "Zádiel-Schlucht",
+        "en": "Zádiel Gorge",
+        "es": "Garganta de Zádiel",
+        "fr": "Gorge de Zádiel",
+        "it": "Gola di Zádiel",
+        "nl": "Zádiel-kloof"
+      },
+      "aliases": [
+        "Zádielska tiesňava",
+        "Zádielská tiesňava",
+        "Zádielska dolina",
+        "Zádiel Gorge",
+        "Zadiel Gorge",
+        "Zadielska tiesnava",
+        "Szádelői-völgy"
+      ],
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná přírodní destinace – vápencová soutěska severně od obce Zádiel v Národním parku Slovenský kras. Oficiální turistické GPS N48°38'1'' E20°49'17'' (48.633611, 20.821389). Blatný potok vytvořil přibližně 2 200 m dlouhou tiesňavu, skalní stěny dosahují přibližně 300 m a nejužší místa mají kolem 10 m. Výraznou dominantou je 105 m vysoká Cukrová homoľa. Mikroklimatická a vegetační inverze propojuje karpatské druhy v chladném dně s teplomilnými panonskými druhy na svazích. Ochrana území začala v roce 1954; podle nové zonace účinné od 1. 1. 2024 byla původní NPR zrušena a území přešlo do zóny A s pátým, nejvyšším stupněm ochrany. Naučný chodník prochází soutěskou a vrací se přes okraj Zádielské planiny; NP Slovenský kras uvádí přibližně čtyřhodinový okruh. Hero fotografie: Palickap, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.npslovenskykras.sk/objavujte-caro-zadielskej-tiesnavy-srdca-prirody-slovenskeho-krasu/ ; https://slovakia.travel/zadielska-tiesnava-slovensky-kras ; https://slovakia.travel/en/instructive-path-zadielska-tiesnava-slovensky-kras ; https://commons.wikimedia.org/wiki/File:Z%C3%A1dielsk%C3%A1_ties%C5%88ava_%2808%29.jpg"
     }
   ],
   "version": 559
