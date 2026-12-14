@@ -1338,4 +1338,13 @@ První společně potvrzené destinace v pořadí výroby:
 1321. Wallfahrtskirche Bogenberg – významný poutní kostel na výrazném návrší nad Dunajem s dlouhou mariánskou tradicí
 1322. Klosterkirche Oberalteich – monumentální barokní klášterní kostel bývalého benediktinského opatství u Bogenu
 1323. Amberg – samostatné historické město Horní Falce s mimořádně zachovalým středověkým centrem, městskými hradbami a gotickou architekturou
+1324. Sulzbach-Rosenberg – historické hornické a správní centrum Horní Falce se zachovalým starým městem a výrazným zámeckým areálem
+1325. Auerbach in der Oberpfalz – historické město na severozápadě okresu s tradičním centrem a kulturním dědictvím místní části Michelfeld
+1326. Vilseck – historické město s hradem Dagestein, městskými branami a dochovanými pozůstatky opevnění
+1327. Hirschau – historické město spojené s těžbou kaolinu a charakteristickou průmyslovou krajinou severovýchodní Horní Falce
+1328. Schnaittenbach – historické město v oblasti kaolinové těžby s tradičním centrem a regionální historií
+1329. Klosteranlage Michelfeld a Asamkirche – bývalý benediktinský klášter s významným barokním kostelem a výzdobou spojenou s Cosmasem Damianem Asamem
+1330. Klosterburg Kastl – monumentální románský klášterní a hradní areál na skalnatém ostrohu nad údolím Lauterach
+1331. Kloster Ensdorf a kostel sv. Jakuba – historický benediktinský klášterní areál s barokním kostelem a uměleckou tradicí rodiny Asamů
+1332. Burg Dagestein – středověký hrad ve Vilsecku s románským bergfriedem, dochovanými stavebními částmi a historickými malbami
 <!-- SEQUENCE_END -->
