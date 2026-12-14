@@ -43,7 +43,7 @@ test('Schrems renders seven-language SSR landing pages with eight nearest destin
   assert.ok(html.includes('Schrems'),lang+': destination name')
   assert.ok(html.includes('Himmelsleiter'),lang+': distinctive nature landmark')
   assert.ok(html.includes('CC BY-SA 4.0'),lang+': photo license')
-  const match=html.match(/<p class="story-text">([\\s\\S]*?)<\\/p>/);assert.ok(match,lang+': story')
+  const match=html.match(/<p class="story-text">([\s\S]*?)<\/p>/);assert.ok(match,lang+': story')
   const story=visibleText(match[1]);assert.ok(story.length>=700&&story.length<=800,lang+': story length '+story.length)
   assert.equal((html.match(/class="related-item"/g)||[]).length,8,lang+': exactly eight global nearest destinations')
   assert.ok(html.includes('id="related-title"'),lang+': nearest eight')
