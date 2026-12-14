@@ -27,6 +27,7 @@ test('Slovenský raj renders seven localized SSR destination pages',async()=>{
   const story=html.split('<section class="story"')[1]?.split('<p>')[1]?.split('</p>')[0]||''
   assert.ok(story.length>=700&&story.length<=800,locale+' story length '+story.length)
   assert.ok(html.includes('id="destination-discovery"'),locale+' global nearest-eight discovery')
+  assert.ok(html.includes('class="destination-discovery-card"'),locale+' generated nearest-eight destination cards')
   assert.ok(html.includes('/'+locale+'/places/slovakia/kosice-region'),locale+' Košice region breadcrumb')
   assert.equal(sitemap.split('https://europe-explorer.org/'+locale+slug).length-1,1,locale+' sitemap URL')
  }
