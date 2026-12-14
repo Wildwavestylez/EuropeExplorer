@@ -293,7 +293,7 @@ První společně potvrzené destinace v pořadí výroby:
 276. Bazilika Sonntagberg — HOTOVO
 277. Bad Vöslau — HOTOVO
 278. Berndorf — HOTOVO
-279. Ebreichsdorf
+279. Ebreichsdorf — HOTOVO
 280. Traiskirchen
 281. Klášter Heiligenkreuz
 282. Hainburg an der Donau
