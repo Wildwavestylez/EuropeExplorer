@@ -333,7 +333,7 @@ První společně potvrzené destinace v pořadí výroby:
 316. Traisen — HOTOVO
 317. Annaberg — HOTOVO
 318. Mitterbach am Erlaufsee — HOTOVO
-319. Zisterzienserstift Lilienfeld
+319. Zisterzienserstift Lilienfeld — HOTOVO
 320. Ötschergräben
 321. Falkenschlucht
 322. Erlaufsee
