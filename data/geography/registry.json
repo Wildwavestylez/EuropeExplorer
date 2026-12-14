@@ -1,5 +1,5 @@
 {
-  "registry_version": 751,
+  "registry_version": 752,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -429,6 +429,101 @@
       ],
       "editorial_notes": "Městská destinace v Dolním Rakousku na řece Leitha, historicky na hranici mezi Dolními Rakousy a Uhrami. Místo je doloženo roku 1074 jako Ascherichsbrugge, městský status je doložen roku 1239. Kolem roku 1200 vzniklo plánovitě opevněné sídlo; městské zdroje uvádějí, že se dochovalo přibližně 80 % fortifikačního systému. Schloss Prugg vznikl ve 12. století jako pevnost; od roku 1625 patřil rodině Harrachů. Barokní přestavba je spojena s Johannem Lukas von Hildebrandtem, v letech 1854–1858 jej Edward Buckton Lamb upravil v romantickém tudorovském stylu. Přilehlý Harrachpark je anglický krajinářský park. Hlavní náměstí má barokní kostel Nejsvětější Trojice, mariánský sloup a historické kašny. Reprezentativní bod je na Hauptplatz 48.02605,16.77935, zoom 16; fotografie zámku zachycuje objekt na 48.02552,16.78266. Hero foto: C.Stadler/Bwag, Wikimedia Commons, soubor Bruck an der Leitha - Schloss Prugg (3).JPG, CC BY-SA 4.0. Zdroje: město Bruck an der Leitha https://www.bruck-leitha.gv.at/Historisches_2 ; https://www.bruck-leitha.gv.at/Unsere_Stadt ; https://www.bruck-leitha.gv.at/Sehenswuerdigkeiten ; Wikimedia Commons https://commons.wikimedia.org/wiki/File:Bruck_an_der_Leitha_-_Schloss_Prugg_(3).JPG .",
       "created_from": "SEO_SEQUENCE.md item 255",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-carnuntum",
+      "name": "Římské město Carnuntum",
+      "country_code": "AT",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/carnuntum",
+      "source_file": "functions/[lang]/places/austria/carnuntum.js",
+      "coordinates": {
+        "lat": 48.113188,
+        "lon": 16.861547
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Římské město Carnuntum",
+        "de": "Römerstadt Carnuntum",
+        "en": "Roman City of Carnuntum",
+        "es": "Ciudad romana de Carnuntum",
+        "fr": "Ville romaine de Carnuntum",
+        "it": "Città romana di Carnuntum",
+        "nl": "Romeinse stad Carnuntum"
+      },
+      "aliases": [
+        "Carnuntum",
+        "Römerstadt Carnuntum",
+        "Roman City of Carnuntum",
+        "Archaeological Park Carnuntum",
+        "Archäologischer Park Carnuntum",
+        "Ciudad romana de Carnuntum",
+        "Ville romaine de Carnuntum",
+        "Città romana di Carnuntum",
+        "Romeinse stad Carnuntum"
+      ],
+      "editorial_notes": "Samostatná archeologická a historická památková destinace bez mateřského uzlu obce Petronell-Carnuntum či Bad Deutsch-Altenburg; zůstává samostatnou destinací v globální evropské discovery síti. Carnuntum vzniklo jako římské vojenské stanoviště na dunajské hranici na počátku 1. století; zimní tábor je spojován s císařem Tiberiem. Z vojenského zázemí vyrostlo významné město na křižovatce Dunajského limitu a Jantarové stezky. Císař Marcus Aurelius zde pobýval ve 2. století; roku 308 se zde konala významná konference císařů. Archeologická krajina leží mezi Petronell-Carnuntum a Bad Deutsch-Altenburg. Římská městská čtvrť obsahuje vědecky podložené rekonstrukce domů, vily a lázní na původním místě; dalšími výraznými památkami jsou civilní a vojenský amfiteátr a pozdně antické Heidentor. Reprezentativní bod 48.113188,16.861547 odpovídá římské městské čtvrti a návštěvnickému areálu na Hauptstraße 1A; mapový výřez zoom 15. Hero fotografie: C.Stadler/Bwag, Petronell - Freilichtmuseum.JPG, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.carnuntum.at/cs/roman_quarter ; https://www.carnuntum.at/en/archaeologische-sehenswuerdigkeiten ; https://www.carnuntum.at/en/gettingthere ; https://www.austria.info/en-us/locations/roman-city-carnuntum/ ; https://commons.wikimedia.org/wiki/File:Petronell_-_Freilichtmuseum.JPG",
+      "created_from": "SEO_SEQUENCE.md item 286",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-deutsch-wagram",
+      "name": "Deutsch-Wagram",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/deutsch-wagram",
+      "source_file": "functions/[lang]/places/austria/deutsch-wagram.js",
+      "coordinates": {
+        "lat": 48.29664,
+        "lon": 16.55707
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Deutsch-Wagram",
+        "de": "Deutsch-Wagram",
+        "en": "Deutsch-Wagram",
+        "es": "Deutsch-Wagram",
+        "fr": "Deutsch-Wagram",
+        "it": "Deutsch-Wagram",
+        "nl": "Deutsch-Wagram"
+      },
+      "aliases": [
+        "Deutsch-Wagram",
+        "Deutsch Wagram",
+        "Wagram (Deutsch-Wagram)",
+        "Deutsch-Wagram, Niederösterreich"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Dolním Rakousku, bez mateřského uzlu; globální discovery scope. Reprezentativní bod odpovídá historickému centru u farního kostela sv. Jana Křtitele (48.296640,16.557070), mapový výřez zoom 16. Město je spojeno s bitvou u Wagramu roku 1809 mezi Napoleonovými vojsky a rakouskou armádou arcivévody Karla. Dne 23. 11. 1837 zde končila první rakouská parní železniční trať z Floridsdorfu; dochovaly se historické nádražní objekty a vodárna z roku 1846. Ve městě je Napoleonovo a městské muzeum v Erzherzog-Carl-Haus a železniční muzeum. Farní kostel sv. Jana Křtitele má románské jádro a opevněný areál. Hero fotografie: C.Stadler/Bwag, Deutsch-Wagram - Kirche (2).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.deutsch-wagram.gv.at/UNSERE_STADT ; https://www.museumdw.at/eisenbahnmuseum/ ; https://www.museumdw.at/ ; https://www.weinviertel.at/en/municipality/deutsch-wagram ; https://commons.wikimedia.org/wiki/File:Deutsch-Wagram_-_Kirche_(2).JPG",
+      "created_from": "SEO_SEQUENCE.md item 287",
       "discovery_scope": "global"
     },
     {
@@ -2110,6 +2205,53 @@
       "editorial_notes": "Samostatná památková destinace bez mateřského uzlu obce Heiligenkreuz a bez přiřazení k jinému městu; globální discovery. Cisterciácký klášter založil roku 1133 babenberský markrabě Leopold III. na přání syna Oty; relikvii svatého Kříže daroval Leopold V. roku 1188. Románský kostel byl vysvěcen 1187, raně gotický ambit vznikal ve 13. století, halový chór a studniční dům byly dokončeny 1295. Kapitulní síň je pohřebištěm posledního babenberského vévody Fridricha II. Bojovného (†1246). Areál získal barokní podobu v 17.–18. století, klášter zůstává živou cisterciáckou komunitou. Reprezentativní bod 48.055100,16.131220 podle objektových souřadnic fotografie C.Stadler/Bwag; mapový zoom 17. Hero fotografie: C.Stadler/Bwag, Heiligenkreuz - Stift, Luftaufnahme.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stift-heiligenkreuz.org/geschichte-und-spiritualitaet/geschichte-von-heiligenkreuz/ ; https://www.stift-heiligenkreuz.org/sehenswuerdigkeiten/rundgang-durchs-kloster/ ; https://www.stift-heiligenkreuz.org/besichtigung-fuehrungen/english/ ; https://www.bda.gv.at/dam/jcr:2e5d669a-09a6-4675-bc1d-c0a6922c4a49/Heiligenkreuz_Stift_Denkmalanlage.pdf ; https://commons.wikimedia.org/wiki/File:Heiligenkreuz_-_Stift,_Luftaufnahme.JPG",
       "created_from": "SEO_SEQUENCE.md item 281",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-strasshof-an-der-nordbahn",
+      "name": "Strasshof an der Nordbahn",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/strasshof-an-der-nordbahn",
+      "source_file": "functions/[lang]/places/austria/strasshof-an-der-nordbahn.js",
+      "coordinates": {
+        "lat": 48.3252,
+        "lon": 16.66592
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Strasshof an der Nordbahn",
+        "de": "Strasshof an der Nordbahn",
+        "en": "Strasshof an der Nordbahn",
+        "es": "Strasshof an der Nordbahn",
+        "fr": "Strasshof an der Nordbahn",
+        "it": "Strasshof an der Nordbahn",
+        "nl": "Strasshof an der Nordbahn"
+      },
+      "aliases": [
+        "Strasshof an der Nordbahn",
+        "Strasshof",
+        "Strasshof/Nordbahn",
+        "Strasshof an der Nordbahn, Niederösterreich",
+        "Strasshof an der Nordbahn, Lower Austria",
+        "Strasshof an der Nordbahn, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Dolním Rakousku, bez mateřského uzlu; účastní se globálního nearest-eight systému. Reprezentativní bod je u železničního muzea Das Heizhaus (48.325200, 16.665920), mapový výřez zoom 15. První písemná zmínka o Strasshofu pochází z roku 1115; moderní sídlo se rozvinulo kolem velkého seřaďovacího nádraží vybudovaného roku 1908. Seřaďovací provoz skončil roku 1959. V bývalém topírenském areálu působí od roku 1984 železniční muzeum Das Heizhaus, provozované 1. öSEK; hlavní budovou je historická topírna. Za druhé světové války bylo v okolí nádraží zřízeno sedm táborů nucené práce; místní Heimatmuseum sídlí v bývalé závodní kuchyni železničních zaměstnanců z roku 1918 a připomíná oběti nacistického režimu. Strasshof získal statut města v roce 2024. Hero fotografie: C.Stadler/Bwag, Strasshof - Eisenbahnmuseum.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.strasshofandernordbahn.gv.at/Unser_Strasshof/Geschichte ; https://www.strasshofandernordbahn.gv.at/Eisenbahnmuseum_-_Das_Heizhaus ; https://www.noemuseen.at/museum/detail/kulturhaus-strasshof-a-d-nordbahnheimatmuseum/ ; https://www.regionmarchfeld.at/region-marchfeld/mitgliedsgemeinden-der-region/strasshof-an-der-nordbahn/ ; https://commons.wikimedia.org/wiki/File:Strasshof_-_Eisenbahnmuseum.JPG",
+      "created_from": "SEO_SEQUENCE.md item 290"
     },
     {
       "id": "at-traiskirchen",
@@ -24664,101 +24806,6 @@
       ],
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-carnuntum",
-      "name": "Římské město Carnuntum",
-      "country_code": "AT",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/carnuntum",
-      "source_file": "functions/[lang]/places/austria/carnuntum.js",
-      "coordinates": {
-        "lat": 48.113188,
-        "lon": 16.861547
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Římské město Carnuntum",
-        "de": "Römerstadt Carnuntum",
-        "en": "Roman City of Carnuntum",
-        "es": "Ciudad romana de Carnuntum",
-        "fr": "Ville romaine de Carnuntum",
-        "it": "Città romana di Carnuntum",
-        "nl": "Romeinse stad Carnuntum"
-      },
-      "aliases": [
-        "Carnuntum",
-        "Römerstadt Carnuntum",
-        "Roman City of Carnuntum",
-        "Archaeological Park Carnuntum",
-        "Archäologischer Park Carnuntum",
-        "Ciudad romana de Carnuntum",
-        "Ville romaine de Carnuntum",
-        "Città romana di Carnuntum",
-        "Romeinse stad Carnuntum"
-      ],
-      "editorial_notes": "Samostatná archeologická a historická památková destinace bez mateřského uzlu obce Petronell-Carnuntum či Bad Deutsch-Altenburg; zůstává samostatnou destinací v globální evropské discovery síti. Carnuntum vzniklo jako římské vojenské stanoviště na dunajské hranici na počátku 1. století; zimní tábor je spojován s císařem Tiberiem. Z vojenského zázemí vyrostlo významné město na křižovatce Dunajského limitu a Jantarové stezky. Císař Marcus Aurelius zde pobýval ve 2. století; roku 308 se zde konala významná konference císařů. Archeologická krajina leží mezi Petronell-Carnuntum a Bad Deutsch-Altenburg. Římská městská čtvrť obsahuje vědecky podložené rekonstrukce domů, vily a lázní na původním místě; dalšími výraznými památkami jsou civilní a vojenský amfiteátr a pozdně antické Heidentor. Reprezentativní bod 48.113188,16.861547 odpovídá římské městské čtvrti a návštěvnickému areálu na Hauptstraße 1A; mapový výřez zoom 15. Hero fotografie: C.Stadler/Bwag, Petronell - Freilichtmuseum.JPG, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.carnuntum.at/cs/roman_quarter ; https://www.carnuntum.at/en/archaeologische-sehenswuerdigkeiten ; https://www.carnuntum.at/en/gettingthere ; https://www.austria.info/en-us/locations/roman-city-carnuntum/ ; https://commons.wikimedia.org/wiki/File:Petronell_-_Freilichtmuseum.JPG",
-      "created_from": "SEO_SEQUENCE.md item 286",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "at-deutsch-wagram",
-      "name": "Deutsch-Wagram",
-      "country_code": "AT",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/austria/deutsch-wagram",
-      "source_file": "functions/[lang]/places/austria/deutsch-wagram.js",
-      "coordinates": {
-        "lat": 48.29664,
-        "lon": 16.55707
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Deutsch-Wagram",
-        "de": "Deutsch-Wagram",
-        "en": "Deutsch-Wagram",
-        "es": "Deutsch-Wagram",
-        "fr": "Deutsch-Wagram",
-        "it": "Deutsch-Wagram",
-        "nl": "Deutsch-Wagram"
-      },
-      "aliases": [
-        "Deutsch-Wagram",
-        "Deutsch Wagram",
-        "Wagram (Deutsch-Wagram)",
-        "Deutsch-Wagram, Niederösterreich"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Dolním Rakousku, bez mateřského uzlu; globální discovery scope. Reprezentativní bod odpovídá historickému centru u farního kostela sv. Jana Křtitele (48.296640,16.557070), mapový výřez zoom 16. Město je spojeno s bitvou u Wagramu roku 1809 mezi Napoleonovými vojsky a rakouskou armádou arcivévody Karla. Dne 23. 11. 1837 zde končila první rakouská parní železniční trať z Floridsdorfu; dochovaly se historické nádražní objekty a vodárna z roku 1846. Ve městě je Napoleonovo a městské muzeum v Erzherzog-Carl-Haus a železniční muzeum. Farní kostel sv. Jana Křtitele má románské jádro a opevněný areál. Hero fotografie: C.Stadler/Bwag, Deutsch-Wagram - Kirche (2).JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.deutsch-wagram.gv.at/UNSERE_STADT ; https://www.museumdw.at/eisenbahnmuseum/ ; https://www.museumdw.at/ ; https://www.weinviertel.at/en/municipality/deutsch-wagram ; https://commons.wikimedia.org/wiki/File:Deutsch-Wagram_-_Kirche_(2).JPG",
-      "created_from": "SEO_SEQUENCE.md item 287",
       "discovery_scope": "global"
     }
   ],
