@@ -1,5 +1,5 @@
 {
-  "registry_version": 793,
+  "registry_version": 794,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-15",
   "supported_languages": [
@@ -26441,6 +26441,54 @@
       ],
       "editorial_notes": "Samostatné historické město v okrese Melk v Dolním Rakousku na Dunaji. Středověké postavení vycházelo z obchodu, říční dopravy a výběru cla; roku 1274 je Ybbs doloženo mezi hlavními mýtními místy Dunaje a listina z roku 1317 je výslovně označuje za město. Historické jádro si zachovalo blízký kontakt s řekou; k reprezentativním stavbám patří gotický farní kostel dokončený roku 1512 a renesanční zámek. Elektrická tramvaj spojovala hlavní náměstí s nádražím v letech 1907–1953. Reprezentativní bod a mapový výřez: Hauptplatz, 48.177373,15.084705, zoom 17. Hero fotografie: Hauptplatz, Brunnen mit Prangermandl-Statue, Ybbs.jpg, Herzi Pinki, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.ybbs.gv.at/ybbs-die-stadt/leben-in-ybbs/stadtgeschichte-ybbs/ ; https://www.ybbs.gv.at/ybbs-die-stadt/historischer-ueberblick/ ; https://www.ybbs.gv.at/ybbs-die-stadt/tourismuskultur/ ; https://commons.wikimedia.org/wiki/File:Hauptplatz,_Brunnen_mit_Prangermandl-Statue,_Ybbs.jpg",
       "created_from": "SEO_SEQUENCE.md item 324",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-poechlarn",
+      "name": "Pöchlarn",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/poechlarn",
+      "source_file": "functions/[lang]/places/austria/poechlarn.js",
+      "coordinates": {
+        "lat": 48.2133,
+        "lon": 15.2075
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pöchlarn",
+        "de": "Pöchlarn",
+        "en": "Pöchlarn",
+        "es": "Pöchlarn",
+        "fr": "Pöchlarn",
+        "it": "Pöchlarn",
+        "nl": "Pöchlarn"
+      },
+      "aliases": [
+        "Pöchlarn",
+        "Poechlarn",
+        "Pöchlarn an der Donau",
+        "Poechlarn an der Donau",
+        "Pöchlarn, Lower Austria",
+        "Pöchlarn, Niederösterreich",
+        "Pöchlarn, Austria"
+      ],
+      "editorial_notes": "Historické město v okrese Melk na pravém břehu Dunaje, v krajině Nibelungengau. V římské době zde stálo opevněné Arelape u ústí Erlaufu; území daroval roku 832 Ludvík Němec řezenskému biskupství a jméno Bechlare je doloženo roku 1043. Město je tradičně ztotožňováno s Bechelaren z Písně o Nibelunzích, sídlem markraběte Rüdigera. V 16. století prosperovalo obchodem se železem a vínem; požár roku 1766 zničil velkou část města. Roku 1886 se zde narodil Oskar Kokoschka. Reprezentativní mapový bod: historické centrum s farním kostelem, 48.2133,15.2075, zoom 16. Hero fotografie: Pöchlarn an der Donau.jpg, Stadtgemeinde Pöchlarn, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.poechlarn.at/Stadtgeschichte ; https://www.poechlarn.at/Buergerservice/Wissenswertes ; https://www.niederoesterreich.at/gemeinde/poechlarn ; https://www.poechlarn.at/Oskar_Kokoschka_Geburtshaus ; https://commons.wikimedia.org/wiki/File:P%C3%B6chlarn_an_der_Donau.jpg",
+      "created_from": "SEO_SEQUENCE.md item 325",
       "discovery_scope": "global"
     }
   ],
