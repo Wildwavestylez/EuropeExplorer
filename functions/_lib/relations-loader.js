@@ -22,6 +22,7 @@ const loaders = {
   "at-tulln-an-der-donau": () => import("../../data/geography/relations/at-tulln-an-der-donau.json", { assert: { type: "json" } }),
   "at-vienna": () => import("../../data/geography/relations/at-vienna.json", { assert: { type: "json" } }),
   "at-waidhofen-an-der-thaya": () => import("../../data/geography/relations/at-waidhofen-an-der-thaya.json", { assert: { type: "json" } }),
+  "at-waidhofen-an-der-ybbs": () => import("../../data/geography/relations/at-waidhofen-an-der-ybbs.json", { assert: { type: "json" } }),
   "at-wiener-neustadt": () => import("../../data/geography/relations/at-wiener-neustadt.json", { assert: { type: "json" } }),
   "at-zwettl": () => import("../../data/geography/relations/at-zwettl.json", { assert: { type: "json" } }),
   "cz-adrspasske-skaly": () => import("../../data/geography/relations/cz-adrspasske-skaly.json", { assert: { type: "json" } }),
