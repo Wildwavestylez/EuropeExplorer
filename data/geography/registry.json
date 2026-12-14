@@ -1,5 +1,5 @@
 {
-  "registry_version": 641,
+  "registry_version": 642,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -13484,6 +13484,54 @@
       "local_discovery_group": "landmarks"
     },
     {
+      "id": "sk-aggtelek-slovak-karst",
+      "name": "Jeskyně Aggteleckého krasu a Slovenského krasu",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/aggtelek-slovak-karst",
+      "source_file": "functions/[lang]/places/slovakia/aggtelek-slovak-karst.js",
+      "coordinates": {
+        "lat": 48.58,
+        "lon": 20.51
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jeskyně Aggteleckého krasu a Slovenského krasu",
+        "de": "Höhlen des Aggtelek- und Slowakischen Karsts",
+        "en": "Caves of Aggtelek Karst and Slovak Karst",
+        "es": "Cuevas del karst de Aggtelek y del karst eslovaco",
+        "fr": "Grottes du karst d’Aggtelek et du karst de Slovaquie",
+        "it": "Grotte del Carso di Aggtelek e del Carso Slovacco",
+        "nl": "Grotten van het Aggtelek-karst en de Slowaakse Karst"
+      },
+      "aliases": [
+        "Caves of Aggtelek Karst and Slovak Karst",
+        "Caves of Aggtelek and Slovak Karst",
+        "Aggteleki-karszt és a Szlovák-karszt barlangjai",
+        "Jaskyne Aggteleckého krasu a Slovenského krasu",
+        "Aggtelek Karst",
+        "Slovak Karst caves",
+        "UNESCO World Heritage Site 725"
+      ],
+      "editorial_notes": "Samostatná přeshraniční přírodní destinace UNESCO na území Maďarska a Slovenska. Route je vedena pod Slovenskem podle produkční sekvence; stránka popisuje společný maďarsko-slovenský celek. Nejde o podstránku malého města ani lokální památku: parent_id null, discovery_scope global. Reprezentativní bod 48.58, 20.51 a mapový výřez zoom 9 zahrnují širší krasovou oblast včetně přeshraničního kontextu.",
+      "created_from": "SEO_SEQUENCE.md item 228",
+      "discovery_scope": "global"
+    },
+    {
       "id": "sk-banovce-nad-bebravou",
       "name": "Bánovce nad Bebravou",
       "country_code": "SK",
@@ -14610,6 +14658,55 @@
       "discovery_scope": "global"
     },
     {
+      "id": "sk-cerveny-klastor",
+      "name": "Červený kláštor",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/cerveny-klastor",
+      "source_file": "functions/[lang]/places/slovakia/cerveny-klastor.js",
+      "coordinates": {
+        "lat": 49.3994,
+        "lon": 20.41667
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Červený kláštor",
+        "de": "Rotes Kloster Červený Kláštor",
+        "en": "Červený Kláštor Monastery",
+        "es": "Monasterio de Červený Kláštor",
+        "fr": "Monastère de Červený Kláštor",
+        "it": "Monastero di Červený Kláštor",
+        "nl": "Klooster Červený Kláštor"
+      },
+      "aliases": [
+        "Lechnický kláštor",
+        "Lechnica Monastery",
+        "Kláštor kartuziánov",
+        "Carthusian Monastery of Lechnica",
+        "Red Monastery",
+        "Rotes Kloster",
+        "Chartreuse de Lechnica",
+        "Czerwony Klasztor"
+      ],
+      "discovery_scope": "global",
+      "created_from": "new_destination_page",
+      "editorial_notes": "Samostatná památková destinace typu landmark, nikoli městská stránka obce a bez registrovaného rodiče; discovery_scope global. Národní kulturní památka a bývalý kartuziánský klášter v obci Červený Kláštor, okres Kežmarok, Prešovský kraj. Mistr Kokoš daroval Lechnici kartuziánům roku 1319; zakládací listinu potvrdil Karel Robert roku 1320 a stavba začala po roce 1330. Stavba gotického jednolodního kostela sv. Antonína začala 1360. Kartuziáni odešli 1563; roku 1704 areál převzali kamaldulové, kteří jej přestavěli do barokní podoby. Josefinské reformy komunitu zrušily 1782. S místem jsou spojeni bratr Cyprián a jeho herbář i Romuald Hadbavný a kamaldulská bible. Oficiální GPS muzea: 49°23′58″N, 20°25′00″E (49.399444,20.416667); mapa zaokrouhlena na 49.3994,20.41667, zoom 17. Hero foto: Červený Kláštor monastery 2019-09-15.jpg, autor Kamorek, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://muzeumcervenyklastor.sk/o-klastore/ ; https://muzeumcervenyklastor.sk/o-klastore/dejiny-klastora/ ; https://muzeumcervenyklastor.sk/info/where-can-you-find-us/ ; https://slovakia.travel/en/monastery-cerveny-klastor ; https://commons.wikimedia.org/wiki/File:Červený_Kláštor_monastery_2019-09-15.jpg"
+    },
+    {
       "id": "sk-chopok",
       "name": "Chopok",
       "country_code": "SK",
@@ -14658,6 +14755,54 @@
       "editorial_notes": "Samostatná horská/přírodní destinace v hlavním hřebeni Nízkých Tater, v oblasti rozhraní Liptova a Horehroní; nejde o městskou stránku ani podstránku Liptovského Mikuláše či Demänovské Doliny. Typ natural_place, parent_id null, discovery_scope global. Vrchol má nadmořskou výšku 2 024 m; přesné reprezentativní souřadnice 48.94301, 19.59269 a výšku 2 023,9 m uvádí Peakbagger na základě slovenského lidarového DTM 5.0 (2017–2023). Regionální turistický portál Žilinský turistický kraj uvádí výhledy na Vysoké Tatry, Chočské vrchy, Vepor a Stolické vrchy; značené výstupy vedou ze severu od Jasné i z jihu od Trangošky/Krupové. Oficiální Jasná popisuje přístup lanovkami z Liptova (Biela Púť/Priehyba) a Horehronia (Krupová/Kosodrevina); provozní tabulka 2026/2027 uvádí horní stanici lanovek Chopok ve výšce 2 004 m, tedy pod skutečným vrcholem. V blízkosti vrcholu stojí Kamenná chata pod Chopkom. Mapový výřez: 48.94301, 19.59269, zoom 14. Hero foto: Chopok top.jpg, autor Gower (Wikipedysta:Gower), Wikimedia Commons, CC BY-SA 2.5; fotografie zachycuje skalnatý vrchol a Kamenná chata pod Chopkom. Zdroje: https://zilinskyturistickykraj.sk/en/clanok/chopok ; https://www.jasna.sk/en/mountains/summer-holiday/vylety-lanovkami-na-chopok ; https://www.jasna.sk/fileadmin/resort_upload/jasna/trate_a_zariadenia_a4_2026.pdf ; https://www.peakbagger.com/peak.aspx?pid=47220 ; https://commons.wikimedia.org/wiki/File:Chopok_top.jpg",
       "created_from": "new_natural_destination_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-cierna-nad-tisou",
+      "name": "Čierna nad Tisou",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/cierna-nad-tisou",
+      "source_file": "functions/[lang]/places/slovakia/cierna-nad-tisou.js",
+      "coordinates": {
+        "lat": 48.4187995,
+        "lon": 22.0866839
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Čierna nad Tisou",
+        "de": "Čierna nad Tisou",
+        "en": "Čierna nad Tisou",
+        "es": "Čierna nad Tisou",
+        "fr": "Čierna nad Tisou",
+        "it": "Čierna nad Tisou",
+        "nl": "Čierna nad Tisou"
+      },
+      "aliases": [
+        "Čierna nad Tisou",
+        "Cierna nad Tisou",
+        "Čierna",
+        "Csernő",
+        "Tiszacsernyő",
+        "Čierna nad Tisou, Slovakia",
+        "Čierna nad Tisou, Slovensko"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace v okrese Trebišov, Košický kraj, v jihovýchodním cípu Východoslovenské nížiny poblíž trojmezí Slovenska, Ukrajiny a Maďarska. Samotné moderní město vzniklo roku 1946 jako železniční překladiště pro výměnu zboží mezi Československem a Sovětským svazem; městský status získalo v roce 1968. V roce 1947 sehrálo překladiště významnou roli při přepravě obilí během velkého sucha, později se zde překládala ropa, stroje a hnojiva. Ve dnech 29. července až 1. srpna 1968 se zde konala zásadní jednání československého a sovětského vedení, známá jako jednání v Čierné nad Tisou. V katastru města jsou doloženy archeologické nálezy ze starší doby bronzové, halštatské žárové hroby a pohřebiště s jezdeckými hroby z 9.–10. století. Reprezentativní souřadnice města 48.4187995,22.0866839 (OMA/OSM centroid). Mapový výřez 48.4194086,22.0878628, zoom 15, zaměřený na železniční stanici a historické jádro. Hlavní fotografie: staniční budova v Čiernej nad Tisou; Vojtěch Dočkal, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.ciernanadtisou.sk/historia ; https://www.ciernanadtisou.sk/sucasnost ; https://www.ciernanadtisou.sk/dokumenty/phsr2021.pdf ; https://www.zsr.sk/sluzby-verejnosti/pre-cestujucich/zoznam-stanic?id=138602 ; https://hpb.univie.ac.at/themendossiers-zur-historisch-politischen-bildung/1968-prag/fachwissenschaftlicher-teil/die-politische-entwicklung/ ; https://commons.wikimedia.org/wiki/File:Čierna_nad_Tisou,Železniční_stanice.jpg"
     },
     {
       "id": "sk-ciernohronska-zeleznica",
@@ -14798,6 +14943,52 @@
       ],
       "editorial_notes": "Město v Podpoľaní založené roku 1638 na panství Vígľaš, pod sopečným masivem Poľany. V roce 1811 získalo právo pořádat trhy a jarmarky; městský statut má od roku 1965. Region je známý vyřezávanými a malovanými dřevěnými kříži, výšivkou, řezbářstvím, fujarou a Folklorními slavnostmi pod Poľanou. V centru stojí klasicistní kostel sv. Františka z Assisi. Podpoľanské muzeum přibližuje místní kulturu; v okolí leží archeologická lokalita Kaľamárka. Reprezentativní souřadnice odpovídají poloze kostela sv. Františka z Assisi v historickém centru.",
       "created_from": "city_landing_page"
+    },
+    {
+      "id": "sk-dobsina",
+      "name": "Dobšiná",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/dobsina",
+      "source_file": "functions/[lang]/places/slovakia/dobsina.js",
+      "coordinates": {
+        "lat": 48.82073,
+        "lon": 20.36988
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dobšiná",
+        "de": "Dobšiná",
+        "en": "Dobšiná",
+        "es": "Dobšiná",
+        "fr": "Dobšiná",
+        "it": "Dobšiná",
+        "nl": "Dobšiná"
+      },
+      "aliases": [
+        "Dobšiná",
+        "Dobsina",
+        "Dobschau",
+        "Dobšiná, Slovakia",
+        "Dobšiná, Slovensko"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace v okrese Rožňava, Košický kraj, v údolí Dobšinského potoka na jižním okraji Slovenského ráje a ve Slovenském rudohorí. Městská práva získala roku 1326, tržní privilegium 1417. Historický rozvoj určilo dobývání železných a měděných rud, později kobaltovo-niklových rud vyvážených do Anglie; město mělo hamry, hutě a vysoké pece a bylo významným centrem uherského železářství. Roku 1584 město vyplenil osmanský vpád. Evangelický kostel má středověké jádro z 15. století a fresky včetně vyobrazení Hildegardy z Bingenu. Dobšinská ledová jeskyně byla objevena Eugenem Ruffínyim roku 1870; od roku 2000 je součástí světového dědictví UNESCO Caves of Aggtelek Karst and Slovak Karst. Reprezentativní souřadnice města: 48.82073,20.36988 (GeoNames); mapový výřez historického centra u evangelického kostela: 48.819519,20.363870, zoom 16. Hlavní fotografie: evangelický kostel; IDD5000, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://dobsina.sk/en/about-dobsina ; https://dobsina.sk/en/history ; https://dobsina.sk/en/landmarks ; https://dobsina.sk/en/visiting-dobsina ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_d7e6c993-4e4f-46f9-95cd-e101202d0cda ; https://www.geonames.org/724893 ; https://commons.wikimedia.org/wiki/File:Dobsina_-_Evanjelicky_kostol_-_2023.jpg"
     },
     {
       "id": "sk-dolny-kubin",
@@ -14992,6 +15183,155 @@
       "discovery_scope": "global"
     },
     {
+      "id": "sk-dreveny-chram-ruska-bystra",
+      "name": "Dřevěný chrám sv. Mikuláše v Ruské Bystrej",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/dreveny-chram-ruska-bystra",
+      "source_file": "functions/[lang]/places/slovakia/dreveny-chram-ruska-bystra.js",
+      "coordinates": {
+        "lat": 48.856944,
+        "lon": 22.296389
+      },
+      "parent_id": "sk-sobrance",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dřevěný chrám sv. Mikuláše v Ruské Bystrej",
+        "de": "Holzkirche des heiligen Nikolaus in Ruská Bystrá",
+        "en": "Wooden Church of St Nicholas in Ruská Bystrá",
+        "es": "Iglesia de madera de San Nicolás en Ruská Bystrá",
+        "fr": "Église en bois Saint-Nicolas de Ruská Bystrá",
+        "it": "Chiesa lignea di San Nicola a Ruská Bystrá",
+        "nl": "Houten Sint-Nicolaaskerk in Ruská Bystrá"
+      },
+      "aliases": [
+        "Chrám Prenesenia ostatkov sv. Mikuláša – biskupa",
+        "Drevený chrám svätého Mikuláša Ruská Bystrá",
+        "Ruská Bystrá wooden church",
+        "St Nicholas Church Ruská Bystrá",
+        "Wooden Church of the Translation of the Relics of St Nicholas",
+        "UNESCO wooden church Ruská Bystrá"
+      ],
+      "editorial_notes": "Samostatná řeckokatolická dřevěná památka a jedna z komponent sériového statku UNESCO Wooden Churches of the Slovak part of the Carpathian Mountain Area, zapsaného roku 2008. Oficiální název chrámu: Chrám Prenesenia ostatkov sv. Mikuláša – biskupa. Stavba pochází z let 1720–1730; jde o trojdílnou roubenou konstrukci se šindelovou střechou, pozdně barokním pětřadým ikonostasem a vzácnou ikonou Ukřižování na prestolu. UNESCO mapa uvádí souřadnice N48 51 25 E22 17 47 (48.856944,22.296389). Místní návštěvnické informace uvádějí nutnost domluvit prohlídku interiéru předem; chrám zůstává živým místem bohoslužby. Mateřský městský hub: Sobrance (okresní centrum), nikoli obec Ruská Bystrá, která nemá samostatnou městskou landing page. Hero fotografie: Ruska Bystra wooden church.jpg, Fenos, Wikimedia Commons, CC BY-SA 4.0.",
+      "created_from": "SEO_SEQUENCE.md item 230",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "sk-dreveny-chram-topola",
+      "name": "Dřevěný chrám v Topoli",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/dreveny-chram-topola",
+      "source_file": "functions/[lang]/places/slovakia/dreveny-chram-topola.js",
+      "coordinates": {
+        "lat": 49.0442,
+        "lon": 22.3567
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dřevěný chrám v Topoli",
+        "de": "Holzkirche von Topoľa",
+        "en": "Wooden Church of Topoľa",
+        "es": "Iglesia de madera de Topoľa",
+        "fr": "Église en bois de Topoľa",
+        "it": "Chiesa lignea di Topoľa",
+        "nl": "Houten kerk van Topoľa"
+      },
+      "aliases": [
+        "Drevený chrám Topoľa",
+        "Drevený chrám svätého Michala Archanjela",
+        "Kostol sv. Michala Archanjela v Topoli",
+        "Chrám Stretnutia Pána so Simeonom",
+        "Wooden Church of Topoľa",
+        "Wooden Church of St Michael the Archangel, Topoľa",
+        "Holzkirche von Topoľa",
+        "Iglesia de madera de Topoľa",
+        "Église en bois de Topoľa",
+        "Chiesa lignea di Topoľa",
+        "Houten kerk van Topoľa"
+      ],
+      "editorial_notes": "Samostatná globální památková destinace bez umělé mateřské stránky malé obce Topoľa. Dřevěný řeckokatolický chrám se obvykle datuje kolem roku 1700; turistické zdroje jej označují jako chrám sv. Michaela archanděla, zatímco záznam slovenského památkového registru používá název chrám Stretnutia Pána so Simeonom. Proto veřejná stránka používá neutrální název Dřevěný chrám v Topoli. Roubená stavba bojkovského typu má tři prostory, kamenný základ a mohutnou šindelovou střechu. Uvnitř je čtyřřadý ikonostas z poloviny 18. století; areál obklopuje hřbitov a zahrnuje dřevěnou zvonici. Topoľa je rodištěm rusínského kněze a spisovatele Alexandra Duchnoviče; od roku 2012 je v předsíni chrámu expozice věnovaná jeho osobnosti a dějinám řeckokatolické církve. Reprezentativní souřadnice 49.0442, 22.3567 vycházejí z GPS Slovakia.travel. Fotografie Drevený chrám v Topoli.jpg, autor Plepo, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/topola ; https://presovregion.travel/vylet/dreveny-chram-topola/ ; https://karpatskecerkvi.org/pamiatky/dreveny-chram-topola/ ; https://karpatskecerkvi.org/dreveny-chram-v-topoli-vydava-svoje-dalsie-tajomstva/ ; https://www.pamiatky.sk/online-sluzby/registre-evidencie/register-bnkp ; https://commons.wikimedia.org/wiki/File:Dreven%C3%BD_chr%C3%A1m_v_Topoli.jpg",
+      "created_from": "user-approved standalone global landmark destination",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-dreveny-kostol-hervartov",
+      "name": "Dřevěný kostel v Hervartově",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/dreveny-kostol-hervartov",
+      "source_file": "functions/[lang]/places/slovakia/dreveny-kostol-hervartov.js",
+      "coordinates": {
+        "lat": 49.246944,
+        "lon": 21.205
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Dřevěný kostel v Hervartově",
+        "de": "Holzkirche von Hervartov",
+        "en": "Wooden Church of St Francis of Assisi in Hervartov",
+        "es": "Iglesia de madera de San Francisco de Asís en Hervartov",
+        "fr": "Église en bois Saint-François-d’Assise de Hervartov",
+        "it": "Chiesa lignea di San Francesco d’Assisi a Hervartov",
+        "nl": "Houten kerk van Sint-Franciscus van Assisi in Hervartov"
+      },
+      "aliases": [
+        "Kostol svätého Františka z Assisi",
+        "Drevený kostolík v Hervartove",
+        "Church of St Francis of Assisi, Hervartov",
+        "Franziskuskirche Hervartov",
+        "Hervartov wooden church",
+        "Hervartov UNESCO wooden church",
+        "Kostol svätého Františka z Assisi v Hervartove"
+      ],
+      "created_from": "user-approved standalone global landmark destination",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná globální památková destinace bez umělé mateřské stránky malé obce Hervartov. Římskokatolický gotický kostel sv. Františka z Assisi byl postaven na konci 15. století z červeného smrku; přesné datum není doloženo. Roubená stavba má polygonální presbytář, loď, vysokou šindelovou střechu a kamennou ohradní zeď. Dochované části gotického oltáře jsou datovány přibližně do let 1460–1480; v interiéru jsou také nástěnné malby z let 1655 a 1805 a obraz Poslední večeře z roku 1653. Zachovala se kamenná dlažba. Roku 2008 byl kostel zapsán jako jeden z osmi objektů sériové památky UNESCO Wooden Churches of the Slovak part of the Carpathian Mountain Area. Souřadnice podle Slovakia.travel: 49°14'49'' N, 21°12'18'' E. Fotografie Hervartov, kościół św. Franciszka z Asyżu (HB5).jpg, autor Henryk Bielamowicz, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/hervartov-church-of-st-francis-of-assisi ; https://whc.unesco.org/en/list/1273 ; https://whc.unesco.org/document/152231 ; https://www.visitbardejov.sk/en/pamiatky/drevene-kostoliky/hervartov/ ; https://commons.wikimedia.org/wiki/File:Hervartov,_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Franciszka_z_Asy%C5%BCu_(HB5).jpg"
+    },
+    {
       "id": "sk-dreveny-kostol-vsetkych-svatych",
       "name": "Dřevěný kostel Všech svatých",
       "country_code": "SK",
@@ -15085,6 +15425,55 @@
       "discovery_scope": "global"
     },
     {
+      "id": "sk-duklianske-bojiste",
+      "name": "Duklianske bojiště a památník",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/duklianske-bojiste",
+      "source_file": "functions/[lang]/places/slovakia/duklianske-bojiste.js",
+      "coordinates": {
+        "lat": 49.414722,
+        "lon": 21.698611
+      },
+      "parent_id": "sk-svidnik",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Duklianske bojiště a památník",
+        "de": "Schlachtfeld und Denkmal am Dukla-Pass",
+        "en": "Dukla Battlefield and Memorial",
+        "es": "Campo de batalla y monumento de Dukla",
+        "fr": "Champ de bataille et mémorial de Dukla",
+        "it": "Campo di battaglia e memoriale di Dukla",
+        "nl": "Slagveld en monument van Dukla"
+      },
+      "aliases": [
+        "Duklianske bojisko",
+        "Dukelské bojiště",
+        "Dukla Battlefield",
+        "Battle of the Dukla Pass",
+        "Dukla Memorial",
+        "Pamätník 1. československého armádneho zboru"
+      ],
+      "editorial_notes": "Samostatná památková landing page v lokálním landmark clusteru města Svidník; bez vlastní mateřské stránky malé obce Vyšný Komárnik. Památník 1. československého armádneho zboru s vojenským hřbitovem je dominantou národní kulturní památky Duklianske bojisko. Monument vysoký 28 metrů byl postaven roku 1949 podle návrhu architekta Jozefa Gruse. Karpatsko-dukelská operace proběhla na podzim 1944; areál zahrnuje kolonádu s bronzovými deskami, venkovní vojenskou expozici, techniku, obnovená opevnění a bunkry od Kapišové k polské hranici. Souřadnice 49.414722, 21.698611 odpovídají poloze hlavního památníku. Hero foto: Dukelský pamätník (by Pudelek).jpg, Pudelek, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.vhu.sk/dukla/ ; https://www.vhu.sk/narodna-kulturna-pamiatka-duklianske-bojisko/ ; https://slovakia.travel/en/things-to-see-and-do/lets-explore-slovakia-online/the-dukla-memorial ; https://commons.wikimedia.org/wiki/File:Dukelsk%C3%BD_pam%C3%A4tn%C3%ADk_(by_Pudelek).jpg",
+      "created_from": "user_approved_local_landmark",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "svidnik-landmarks"
+    },
+    {
       "id": "sk-dunajska-streda",
       "name": "Dunajská Streda",
       "country_code": "SK",
@@ -15166,6 +15555,53 @@
       ],
       "editorial_notes": "Město v severní části Podunajské nížiny mezi Váhem a Dudváhem v Trnavském kraji. První písemná zmínka pochází z roku 1237; v 17. století získalo tržní privilegia. S městem je spojen rod Esterházyů, který zde zanechal dva významné kaštiele: renesanční sídlo Františka Esterházyho z přelomu 16. a 17. století a opevněný objekt z roku 1633, později přestavěný v romantickém neogotickém tudorovském stylu. Renesanční kaštieľ po obnově znovu otevřel 22. dubna 2026. Kostel sv. Štěpána na Hlavní ulici pochází z roku 1805 a uchovává oltář z roku 1741. Železnice dorazila do Galanty roku 1850. Reprezentativní souřadnice města 48.1894444444, 17.7266666667 vycházejí z oficiálního turistického portálu Slovakia.travel; mapový výřez je vystředěn na renesanční kaštieľ na souřadnicích 48.195227, 17.733342. Hlavní fotografie zachycuje renesanční kaštieľ; autor Pudelek, Wikimedia Commons, CC BY-SA 4.0. Vlastivedné múzeum má v súčasnosti sídlo na Hlavnej ulici 976/8.",
       "created_from": "new_city_landing_page"
+    },
+    {
+      "id": "sk-gelnica",
+      "name": "Gelnica",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "published",
+      "deployment_verified": true,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/gelnica",
+      "source_file": "functions/[lang]/places/slovakia/gelnica.js",
+      "coordinates": {
+        "lat": 48.851667,
+        "lon": 20.933889
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Gelnica",
+        "de": "Gelnica",
+        "en": "Gelnica",
+        "es": "Gelnica",
+        "fr": "Gelnica",
+        "it": "Gelnica",
+        "nl": "Gelnica"
+      },
+      "aliases": [
+        "Gelnica",
+        "Gelnica, Slovakia",
+        "Gelnica, Slovensko",
+        "Göllnitz",
+        "Gylnychbanya",
+        "Gölnicbánya"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace v Hnilecké dolině na Spiši, v Košickém kraji. Městská práva udělil Béla IV. roku 1264; město se rozvíjelo jako středověké královské hornické centrum. Středověké hornictví těžilo měď, zlato, stříbro, rtuť, olovo a železnou rudu; vlastní gelnické horní právo bylo roku 1327 nahrazeno právem štiavnickým. Reprezentativní místa: Banícke námestie s bývalou radnicí z roku 1802 (dnes Banícke múzeum, otevřené roku 1963), gotický kostel Nanebevzetí Panny Marie, zříceniny Gelnického hradu na Zámčisku, evangelický kostel a kamenný most přes Hnilec z let 1837–1845. V 19. století proslula výroba hřebíků a řetězů. Reprezentativní souřadnice města podle Slovakia.travel: 48.851667, 20.933889. Hlavní fotografie: bývalá radnice / Banícke múzeum; Investigatio, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.gelnica.sk/-historia-a-pamiatky.html ; https://www.gelnica.sk/prechadzky-pamiatkami-mesta.html ; https://slovakia.travel/en/gelnica ; https://commons.wikimedia.org/wiki/File:Gelnica_Rathaus_Main_building-1.jpg"
     },
     {
       "id": "sk-harmanecka-jaskyna",
@@ -17513,6 +17949,52 @@
       "editorial_notes": "Samostatná městská destinace severovýchodního Slovenska. Nejstarší písemná zmínka 1523; město je známé Muzeem moderního umění Andyho Warhola, prvním muzeem světa věnovaným umělci (otevřeno 1991, po rekonstrukci znovuotevřeno v září 2026). Warholovi rodiče pocházeli z nedaleké rusínské obce Miková. Místní kulturní dědictví zahrnuje rusínské a řeckokatolické tradice a chrám sv. Bazila Velikého."
     },
     {
+      "id": "sk-michalovce",
+      "name": "Michalovce",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/michalovce",
+      "source_file": "functions/[lang]/places/slovakia/michalovce.js",
+      "coordinates": {
+        "lat": 48.755833,
+        "lon": 21.918333
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Michalovce",
+        "de": "Michalovce",
+        "en": "Michalovce",
+        "es": "Michalovce",
+        "fr": "Michalovce",
+        "it": "Michalovce",
+        "nl": "Michalovce"
+      },
+      "aliases": [
+        "Michalovce",
+        "Michalovce, Slovakia",
+        "Michalovce, Slovensko",
+        "Nagymihály",
+        "Grossmichel"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace na řece Laborec v Dolním Zemplíně, Košickém kraji. První známá písemná zmínka z roku 1244 dokládá již existující sídlo a centrum šlechtického panství, nikoli datum založení; v 15. století se Michalovce staly nejvýznamnějším tržním střediskem východoslovenské nížiny. Hlavní městskou dominantou je kaštieľ Sztárayů na místě někdejšího vodního hradu; gotické jádro prošlo renesančními, barokními a klasicistními přestavbami a od roku 1957 v něm sídlí Zemplínske múzeum. Významná kulturní událost: Michalovská synoda roku 1865, které se zúčastnilo 16 ortodoxních rabínů a 8 zástupců. Město je vstupní branou k Zemplínské šíravě a Vihorlatu. Reprezentativní městské souřadnice podle Slovakia.travel: 48.755833,21.918333; mapový výřez u kaštieľu: 48.757222,21.925278, zoom 16. Hlavní fotografie: kaštieľ Sztárayů / Zemplínské muzeum; ZemplinTemplar, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.michalovce.sk/sk/aktualita/780-vyrocie-prvej-pisomnej-zmienky ; https://www.michalovce.sk/sk/clanok/historia-mesta ; https://www.michalovce.sk/sk/aktualita/vyznamne-vyrocia-mesta-v-roku-2025 ; https://slovakia.travel/en/michalovce ; https://slovakia.travel/en/the-manor-house-michalovce ; https://commons.wikimedia.org/wiki/File:Szt%C3%A1ray_mansion,_Michalovce_-_view_from_the_south,_from_the_open_main_gate,_after_the_2010s_reconstruction,_autumn_(November_2022).jpg"
+    },
+    {
       "id": "sk-modra",
       "name": "Modra",
       "country_code": "SK",
@@ -17604,6 +18086,53 @@
       "editorial_notes": "Samostatná památková destinace se scope global a bez mateřské stránky; parent_id null (v registru zatím není stránka Brezové pod Bradlom). Mohyla stojí na vrchu Bradlo nad Brezovou pod Bradlom v Trenčianském kraji. GPS N48°40'46'' E17°33'48'' podle oficiálního portálu Slovakia.travel (48.679444,17.563333). Milan Rastislav Štefánik (1880–1919), astronom, diplomat a generál francouzské armády, zemřel při letecké havárii u Bratislavy 4. 5. 1919; na Bradle byl pohřben 11. 5. 1919 spolu s italskými letci, kteří zahynuli při stejné tragédii. Architekt Dušan Jurkovič představil první návrh mohyly roku 1920, základní kámen byl položen 4. 5. 1924. Stavba z bílého spišského travertinu probíhala 280 pracovních dní od 11. 7. 1927 do 20. 9. 1928; slavnostní odhalení 23. 9. 1928. Mohyla má půdorys 96 × 70 m, dvě terasy a čtyři přibližně 12 m vysoké obelisky. Národní kulturní památka od roku 1968; v roce 2009 získala označení European Heritage Label. Udržovaná přístupová komunikace vede z Brezové pod Bradlom. Hero foto Bradlo_Mohyla.jpg, autor fotografie Peter Zelizňák, monument navrhl Dušan Jurkovič, Wikimedia Commons CC0 1.0. Zdroje: https://www.brezova.sk/zivot-v-meste/turizmus/pamatihodnosti/mohyla-mrstefanika/ ; https://slovakia.travel/co-vidiet-a-robit/objavujeme-slovensko-z-domu/mohyla-m-r-stefanika-na-bradle ; https://www.bradlo.sk/ ; https://commons.wikimedia.org/wiki/File:Bradlo_Mohyla.jpg",
       "created_from": "landmark_landing_page",
       "discovery_scope": "global"
+    },
+    {
+      "id": "sk-moldava-nad-bodvou",
+      "name": "Moldava nad Bodvou",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/moldava-nad-bodvou",
+      "source_file": "functions/[lang]/places/slovakia/moldava-nad-bodvou.js",
+      "coordinates": {
+        "lat": 48.613889,
+        "lon": 21.001389
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Moldava nad Bodvou",
+        "de": "Moldava nad Bodvou",
+        "en": "Moldava nad Bodvou",
+        "es": "Moldava nad Bodvou",
+        "fr": "Moldava nad Bodvou",
+        "it": "Moldava nad Bodvou",
+        "nl": "Moldava nad Bodvou"
+      },
+      "aliases": [
+        "Moldava nad Bodvou",
+        "Moldava",
+        "Szepsi",
+        "Moldau an der Bodwa",
+        "Moldava nad Bodvou, Slovakia",
+        "Moldava nad Bodvou, okres Košice-okolie"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace v okrese Košice-okolie, Košický kraj, v údolí Bodvy na styku Košické kotliny a Slovenského krasu. První písemná zmínka 1255; obchodní privilegia ve 14. století podpořila rozvoj trhu a řemesel, zejména obuvnictví. Ve sklepích se skladovalo víno a ovoce. Kostel Ducha svatého stojí na místě chrámu doloženého před rokem 1290; gotická stavba vznikla v 15. století. Reformovaný kostel na náměstí pochází z roku 1773, věž byla dokončena 1789. Dřevěná replika Szojkovy brány připomíná požár z roku 1795; kaple sv. Rocha připomíná oběti cholery z roku 1831. Město je východiskem do Slovenského krasu. Reprezentativní bod města: 48.613889, 21.001389 podle Slovakia.travel; mapový výřez historického centra u kostela Ducha svatého: 48.614561, 21.001342, zoom 16. Hlavní fotografie: kostel Ducha svatého; Rauenstein, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.moldava.sk/mesto/dejiny-mesta/ ; https://www.moldava.sk/mesto/pamiatky/rimsko-katolicky-kostol/ ; https://www.moldava.sk/mesto/pamiatky/kostol-reformovanej-cirkvi/ ; https://slovakia.travel/en/moldava-nad-bodvou ; https://commons.wikimedia.org/wiki/File:Moldava_nad_Bodvou,_kostol_svätého_Ducha.jpg"
     },
     {
       "id": "sk-muranska-planina",
@@ -17970,6 +18499,54 @@
       "discovery_scope": "global"
     },
     {
+      "id": "sk-opalove-bane-dubnik",
+      "name": "Opálové bane Dubník",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/opalove-bane-dubnik",
+      "source_file": "functions/[lang]/places/slovakia/opalove-bane-dubnik.js",
+      "coordinates": {
+        "lat": 48.9040705,
+        "lon": 21.4593696
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Opálové bane Dubník",
+        "de": "Opalbergwerk Dubník",
+        "en": "Dubník Opal Mines",
+        "es": "Minas de ópalo de Dubník",
+        "fr": "Mines d’opale de Dubník",
+        "it": "Miniere di opale di Dubník",
+        "nl": "Opalenmijnen van Dubník"
+      },
+      "aliases": [
+        "Dubnícke bane",
+        "Slovenské opálové bane",
+        "Opálové bane Libanka",
+        "Dubník mines",
+        "Slovak opal mines",
+        "Červenica-Dubník opal mines",
+        "Opálové doly v Dubníku"
+      ],
+      "discovery_scope": "global",
+      "created_from": "user_requested_landmark_landing_page",
+      "editorial_notes": "Samostatná historická a technická památka v lokalitě Dubník, v katastru obce Červenica, Prešovský kraj; nemá samostatnou městskou mateřskou stránku a patří do globální sítě destinací. Reprezentativní bod označuje vstup do štoly Jozef podle oficiálního turistického portálu: 48.9040705, 21.4593696; mapa zoom 16. Systematická těžba drahého opálu se rozvíjela od konce 16. století; roku 1597 Rudolf II. pověřil Alberta Magnuse sběrem opálů v lokalitě. Opál Harlekýn nalezený 1775 vážil 594 g a je uložen v Přírodovědném muzeu ve Vídni. Těžba skončila 1922; část podzemí byla znovu otevřena veřejnosti 2015. Síť chodeb dosahuje až 35 km, návštěvnický okruh je cca 1 km / 1 hodina; teplota cca 6 °C. Hero foto: Slovenské opálové bane podzemie veľká sála.jpg; autor Slovakiaopal; CC BY-SA 4.0. Zdroje: https://slovakia.travel/slovenske-opalove-bane ; https://www.opalovebane.com/en/in-search-of-a-treasure/ ; https://www.pamiatky.sk/en/aktuality/detail?cHash=e95ee8075dc7433398d1a220944d29f8&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=725 ; https://commons.wikimedia.org/wiki/File:Slovenské_opálové_bane_podzemie_veľká_sála.jpg"
+    },
+    {
       "id": "sk-oravsky-hrad",
       "name": "Oravský hrad",
       "country_code": "SK",
@@ -18109,6 +18686,61 @@
       "created_from": "city_landing_page"
     },
     {
+      "id": "sk-pieniny-prielom-dunajca",
+      "name": "Pieniny a Prielom Dunajca",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/pieniny-prielom-dunajca",
+      "source_file": "functions/[lang]/places/slovakia/pieniny-prielom-dunajca.js",
+      "coordinates": {
+        "lat": 49.3894445,
+        "lon": 20.4556945
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pieniny a Prielom Dunajca",
+        "de": "Pieninen und Dunajec-Durchbruch",
+        "en": "Pieniny and the Dunajec Gorge",
+        "es": "Pieniny y el desfiladero del Dunajec",
+        "fr": "Pieniny et les gorges du Dunajec",
+        "it": "Pieniny e gola del Dunajec",
+        "nl": "Pieniny en de Dunajec-kloof"
+      },
+      "aliases": [
+        "Pieniny",
+        "Prielom Dunajca",
+        "Pieninský národný park",
+        "Národný park Pieniny",
+        "Pieniny National Park",
+        "Dunajec Gorge",
+        "Dunajec River Gorge",
+        "Dunajec Canyon",
+        "Pieniński Przełom Dunajca",
+        "Pieninen",
+        "Pieniny Mountains",
+        "Pieniny Mountains and Dunajec Gorge",
+        "Pieniny National Park and Dunajec Gorge",
+        "Pieniny–Dunajec Gorge"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace bez mateřské stránky města; kombinuje slovenskou část Pienin a hlavní turistický úsek soutěsky Dunajce na slovensko-polské hranici, nikoli celý Dunajec jako říční tok. Slovenský Pieninský národní park byl vyhlášen 16. ledna 1967 a Slovakia.travel jej popisuje jako nejmenší slovenský národní park a druhý nejstarší. Dunajec protéká pohraničním územím; známý raftingový úsek vede z Červeného Kláštora směrem k Lesnici a tradiční plavení na dřevěných vorech je turistickou atrakcí od poloviny 19. století. Na polské straně je výraznou dominantou masiv Trzy Korony (Tři koruny), na slovenské straně Haligovské skaly s vápencovými dutinami a jeskyněmi. Oblast lze poznávat také po Pieninské cestě pěšky a na kole; součástí krajiny jsou lesy, louky, vzácné druhy rostlin a živočichů a goralská kultura Zamaguria. Reprezentativní bod 49.3894445,20.4556945 je středový orientační bod mezi oficiálně uváděným výchozím místem Červený Kláštor (49.391667,20.405278) a bodem NP u Lesnice (49.387222,20.506111); mapový výřez zoom 13. Hero fotografie: Widok z Sokolicy w Pieninach, Dunajec i Tatry, autor Jakub Hałun, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/national-park-of-pieniny ; https://slovakia.travel/en/the-gorge-of-the-dunajec-and-the-haligovske-skaly-rocks-pieniny ; https://slovakia.travel/en/wood-rafting ; https://life.pieninypn.pl/en/1108/0/tourist-trails.html ; https://regiontatry.sk/en/objekty/pieniny ; https://www.krasneslovensko.eu/presovsky-kraj/pieninska-cyklotrasa-cerveny-klastor-lesnica ; https://commons.wikimedia.org/wiki/File:Widok_z_Sokolicy_w_Pieninach,_Dunajec_i_Tatry,_20231014_1157_2424.jpg",
+      "created_from": "natural_place_landing_page",
+      "discovery_scope": "global"
+    },
+    {
       "id": "sk-piestany",
       "name": "Piešťany",
       "country_code": "SK",
@@ -18244,6 +18876,60 @@
       ],
       "editorial_notes": "Samostatná přírodní destinace chráněné krajinné oblasti a biosférické rezervace UNESCO; nejde o obec ani městskou stránku.",
       "created_from": "Official CHKO Poľana administration, UNESCO MAB and Slovakia.travel; Wikimedia Commons image licence independently checked.",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-poloniny-karpatske-bukove-pralesy",
+      "name": "Poloniny a Karpatské bukové pralesy",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/poloniny-karpatske-bukove-pralesy",
+      "source_file": "functions/[lang]/places/slovakia/poloniny-karpatske-bukove-pralesy.js",
+      "coordinates": {
+        "lat": 49.084488,
+        "lon": 22.557012
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Poloniny a Karpatské bukové pralesy",
+        "de": "Poloniny und die Karpaten-Buchenurwälder",
+        "en": "Poloniny and the Carpathian Beech Forests",
+        "es": "Poloniny y los hayedos primarios de los Cárpatos",
+        "fr": "Poloniny et les hêtraies primaires des Carpates",
+        "it": "Poloniny e le faggete primarie dei Carpazi",
+        "nl": "Poloniny en de oeroude Karpatische beukenbossen"
+      },
+      "aliases": [
+        "Poloniny",
+        "Národný park Poloniny",
+        "Poloniny National Park",
+        "Bukovské vrchy",
+        "Bukovské Mountains",
+        "Karpatské bukové pralesy",
+        "Carpathian Beech Forests",
+        "Ancient and Primeval Beech Forests of the Carpathians",
+        "Stužica",
+        "Havešová",
+        "Rožok",
+        "Udava",
+        "Poloniny UNESCO beech forests"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace bez mateřské stránky města. Poloniny leží v severovýchodním cípu Slovenska v Bukovských vrších u hranic s Polskem a Ukrajinou. Národní park je známý rozsáhlými lesy a horskými loukami (poloninami); přibližně 80 % území pokrývají lesy. Slovenské komponenty Havešová, Rožok a Stužica jsou součástí transnacionálního statku UNESCO Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe od roku 2007; Udava byla přidána v roce 2021. Tyto lesy představují významné ukázky přirozené dynamiky evropského buku, včetně starých stromů, vývratů a mrtvého dřeva. Východokarpatská biosférická rezervace UNESCO byla vyhlášena v roce 1993. Nová Sedlica je důležitým výchozím místem do národního parku; Kremenec je trojmezím Slovenska, Polska a Ukrajiny. Reprezentativní bod 49.084488,22.557012 odpovídá lokalitě Stužica v srdci bukových pralesů; mapový výřez zoom 11. Hero fotografie: Poloniny - Beech forest virgin area 01.JPG, autor Lichinga, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/national-park-of-poloniny ; https://whc.unesco.org/en/list/1133/ ; https://www.europeanbeechforests.org/world-heritage-beech-forests/slovak-republic ; https://commons.wikimedia.org/wiki/File:Poloniny_-_Beech_forest_virgin_area_01.JPG",
+      "created_from": "natural_place_landing_page",
       "discovery_scope": "global"
     },
     {
@@ -18780,6 +19466,52 @@
       ],
       "editorial_notes": "Společná přírodní destinace spojující horskou oblast Roháčů a čtyři hlavní Roháčská plesa v Roháčské dolině v Západních Tatrách. Plesa ledovcového původu leží přibližně v 1 562 až 1 719 m n. m.; nejnižší je zároveň největší s rozlohou 2,22 ha. K okruhu ze Zverovky patří Ťatliakovo pleso, Roháčská a Spálená dolina a Roháčský vodopád vysoký přibližně 18 m. Oficiální stránka obce Zuberec uvádí trasu 9 km, převýšení 682 m a sezónní uzávěru. Reprezentativní souřadnice: 49.20658056, 19.74393056 podle Visit Orava. V rámci Tatranského národního parku; návštěvníci musí respektovat značené trasy a aktuální návštěvní řád. Map framing uses a wider view centered at 49.2200, 19.7300 (zoom 13) to include both the lake basin and the Roháče ridge; this differs intentionally from the representative lake coordinates.",
       "created_from": "new_natural_destination_landing_page",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-roznava",
+      "name": "Rožňava",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/roznava",
+      "source_file": "functions/[lang]/places/slovakia/roznava.js",
+      "coordinates": {
+        "lat": 48.657222,
+        "lon": 20.531944
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Rožňava",
+        "de": "Rožňava",
+        "en": "Rožňava",
+        "es": "Rožňava",
+        "fr": "Rožňava",
+        "it": "Rožňava",
+        "nl": "Rožňava"
+      },
+      "aliases": [
+        "Rožňava",
+        "Rozsnyó",
+        "Rosenau",
+        "Roznava",
+        "Rožňava, Slovakia"
+      ],
+      "editorial_notes": "Samostatná městská destinace v historickém Horním Gemeru, v údolí řeky Slané mezi Slovenským rudohorím a Slovenským krasem. První písemná zmínka pochází z roku 1291, městská privilegia získala roku 1382. Středověké hornické město těžilo zlato a stříbro, později také měď a železnou rudu; jeho název se odvozuje od mimořádně výnosné Rosnoubany. Charakteristické čtvercové Námestie baníkov dominuje renesanční strážní věž z let 1643–1654. Katedrála Nanebevzetí Panny Marie uchovává Rožňavskou Metercii, deskovou malbu z roku 1513 s jedinečnými výjevy důlní práce. Roku 1776 se Rožňava stala sídlem biskupství. Reprezentativní souřadnice města: 48.657222, 20.531944; mapový výřez historického centra: 48.662196, 20.532624, zoom 16. Hlavní fotografie: renesanční strážní věž; Margoz, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.roznava.sk/historia-mesta ; https://slovakia.travel/en/roznava ; https://www.regiongemer.sk/en/explore/roznava/ ; https://commons.wikimedia.org/wiki/File:Rožňava_Town_Tower.jpg V letech 1706–1707 se zde krajinská rada svolaná Františkem II. Rákóczim usnesla na detronizaci Habsburků.",
+      "created_from": "city_landing_page",
       "discovery_scope": "global"
     },
     {
@@ -19320,6 +20052,51 @@
       "editorial_notes": "Samostatná městská destinace Horního Zemplína na soutoku Cirochy a Pčolinky. První písemná zmínka 1317; klasicistní kaštieľ z roku 1781, historický park a socha Herkula odlitá roku 1841 v železářské slévárně Jozefa Rholla. Výchozí místo pro poznávání Vihorlatu a Polonin."
     },
     {
+      "id": "sk-sobrance",
+      "name": "Sobrance",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/sobrance",
+      "source_file": "functions/[lang]/places/slovakia/sobrance.js",
+      "coordinates": {
+        "lat": 48.7447,
+        "lon": 22.1807
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Sobrance",
+        "de": "Sobrance",
+        "en": "Sobrance",
+        "es": "Sobrance",
+        "fr": "Sobrance",
+        "it": "Sobrance",
+        "nl": "Sobrance"
+      },
+      "aliases": [
+        "Sobrance",
+        "Szobránc",
+        "Sobranec",
+        "Sobrance, Slovakia"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Dolním Zemplíně, na rozhraní Východoslovenské nížiny a Podvihorlatské pahorkatiny, nedaleko ukrajinské hranice. Reprezentativní bod města: 48.7447, 22.1807 (OSM place=town). Mapový výřez centra: Námestie slobody, 48.7463006, 22.1789641, zoom 17. Oficiální historie města (aktualizována 2. 12. 2025) označuje tradiční rok 1344 za nepodložený a uvádí první přímou písemnou zprávu z roku 1409; zpráva o konání trhů v Sobrancích pochází z roku 1411. Město vzniklo jako tržní osada na cestě mezi Michalovci a Užhorodem a patřilo k tibavskému panství. Výraznou současnou kulturní zajímavostí je Gitarové múzeum na Gorkého ulici; Janči Ferko otevřel první expozici roku 1996. Sobrance jsou správním centrem okresu a součástí Dolního Zemplína; krajina leží při přechodu nížiny k Vihorlatu a má vinařskou tradici. Hlavní fotografie: Námestie slobody; Vojtěch Dočkal, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.sobrance.sk/historia.html ; https://www.sobrance.sk/kontakty.html ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_bdf91905-1b7c-4eff-8ad3-e7b125b7771c ; https://gitarovemuzeum.wixsite.com/gitarovemuzeum/historia ; https://commons.wikimedia.org/wiki/File:Sobrance,_N%C3%A1mestie_slobody.jpg",
+      "created_from": "city_landing_page",
+      "discovery_scope": "global"
+    },
+    {
       "id": "sk-spania-dolina",
       "name": "Špania Dolina",
       "country_code": "SK",
@@ -19413,6 +20190,53 @@
       ],
       "created_from": "city_landing_page",
       "editorial_notes": "Historické město v okrese Kežmarok v Prešovském kraji, na obchodních cestách pod Belianskými Tatrami. Nejstarší dochovaná písemná zmínka pochází z roku 1263; roku 1271 získalo městská práva a stalo se součástí společenství spišských německých měst. Historické centrum zahrnuje kostel sv. Antona Pustovníka ze 13. století, radnici, renesanční zvonici z let 1589–1590 a Mariánský sloup z roku 1729; městská památková zóna byla vyhlášena roku 2005. Rodák Jozef Maximilián Petzval (1807–1891) byl matematik, fyzik a průkopník moderní fotografické optiky; jeho rodný dům hostí muzeum fotografie a optiky. Od 1. ledna 1972 je součástí města Strážky s renesančním kaštieľem z let 1570–1590, anglickým parkem a galerií Slovenské národní galerie věnovanou Ladislavu Mednyánszkému. Spišská Belá získala městská práva roku 1271; roku 1811 měla privilegium pořádat sedm výročních trhů. Reprezentativní mapový bod: 49.185833,20.456667; zoom 16 (historické centrum). Hero fotografie: kostel sv. Antona Pustovníka, Petr Vilgus, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://spisskabela.sk/mesto/ ; https://spisskabela.sk/mesto/historia-mesta/ ; https://spisskabela.sk/historicka-cesta-mestom/renesancna-zvonica/ ; https://spisskabela.sk/navstevnik/galerie-a-muzea/muzeum-jozefa-maximiliana-petzvala/ ; https://spisskabela.sk/navstevnik/galerie-a-muzea/sng-kastiel-strazky/ ; https://commons.wikimedia.org/wiki/File:Spisska_Bela_kostel.JPG. Discovery scope: global. The route exposes reusable hero image metadata as PHOTO for the generated destination discovery index. Sedmijazyčná landing page představuje historické centrum, Petzvalovo muzeum a Strážky; hero fotografie zobrazuje kostel sv. Antona Pustovníka."
+    },
+    {
+      "id": "sk-spisska-nova-ves",
+      "name": "Spišská Nová Ves",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/spisska-nova-ves",
+      "source_file": "functions/[lang]/places/slovakia/spisska-nova-ves.js",
+      "coordinates": {
+        "lat": 48.943689,
+        "lon": 20.568331
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Spišská Nová Ves",
+        "de": "Spišská Nová Ves",
+        "en": "Spišská Nová Ves",
+        "es": "Spišská Nová Ves",
+        "fr": "Spišská Nová Ves",
+        "it": "Spišská Nová Ves",
+        "nl": "Spišská Nová Ves"
+      },
+      "aliases": [
+        "Spišská Nová Ves",
+        "Spisska Nova Ves",
+        "Igló",
+        "Iglov",
+        "Villa Nova",
+        "Spišská Nová Ves, Slovakia"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace na Spiši v Košickém kraji. První písemná zmínka z roku 1268 pod jménem Villa Nova; město vzniklo spojením starší slovanské osady Iglov a novější vsi německých kolonistů. Od konce 14. století mělo právo týdenních trhů a později výročních jarmarků; v letech 1413–1772 patřilo mezi spišská města zastavená polskému panovníkovi. Charakteristické Radničné námestie je protáhlé čočkovité náměstí s radnicí, měšťanskými domy a kostelem Nanebovzatia Panny Márie. Neogotická kostelní věž byla postavena v letech 1892–1894 podle návrhu Imricha Steindla a měří 87 metrů, což z ní činí nejvyšší kostelní věž na Slovensku. Město je také východiskem do Slovenského ráje. Reprezentativní souřadnice: 48.943689,20.568331 (kostel Nanebovzatia Panny Márie, reprezentativní bod historického centra); mapový výřez Radničného námestia: 48.943689,20.568331, zoom 16. Hlavní fotografie: radnice a kostel Nanebovzatia Panny Márie; Pudelek, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://visit.spisskanovaves.eu/en/about-town/brief-history/ ; https://visit.spisskanovaves.eu/en/what-to-see/monuments/the-longest-lens-shaped-square/ ; https://visit.spisskanovaves.eu/en/about-town/virtual-tours/the-highest-church-tower-87m/ ; https://slovakia.travel/en/spisska-nova-ves ; https://commons.wikimedia.org/wiki/File:Spišská_Nová_Ves_-_centrum.jpg"
     },
     {
       "id": "sk-spisska-stara-ves",
@@ -20015,6 +20839,53 @@
       "discovery_scope": "global"
     },
     {
+      "id": "sk-trebisov",
+      "name": "Trebišov",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/trebisov",
+      "source_file": "functions/[lang]/places/slovakia/trebisov.js",
+      "coordinates": {
+        "lat": 48.6325,
+        "lon": 21.7125
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trebišov",
+        "de": "Trebišov",
+        "en": "Trebišov",
+        "es": "Trebišov",
+        "fr": "Trebišov",
+        "it": "Trebišov",
+        "nl": "Trebišov"
+      },
+      "aliases": [
+        "Trebišov",
+        "Terebes",
+        "Felse Terebes",
+        "Trebissou",
+        "Trebisov",
+        "Trebišov, Slovakia"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace v jižním Zemplíně, Košický kraj. První písemná zmínka 1254; město získalo omezená městská práva roku 1439. Středověké centrum souviselo s hradem Parič, jehož ruiny jsou v historickém městském parku. Csákyové hrad roku 1786 rozebrali a kámen použili při stavbě blízkého kaštieľa; Andrássyové jej zdědili roku 1838. Park se upravoval od poslední třetiny 18. století. Dominantou je novogotické mauzoleum Júliuse Andrássyho z roku 1893 podle návrhu Arthura Meininga; Andrássy byl prvním ministerským předsedou Uherska v letech 1867–1871. Trebišov je centrem jižního Zemplína a leží v širším zázemí Tokajské vinařské oblasti. Oficiální GPS města: 48.6325,21.7125; mapový výřez historického parku a mauzolea: 48.6221,21.7266, zoom 16. Hlavní fotografie: mauzoleum Júliuse Andrássyho; Investigatio, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.trebisov.sk/historia ; https://www.trebisov.sk/mestsky-park ; https://www.trebisov.sk/mauzoleum-grofa-juliusa-andrassyho ; https://slovakia.travel/en/trebisov ; https://commons.wikimedia.org/wiki/File:Trebisov_Andrassyovsky_kastiel_(Mausoleum)-04.JPG"
+    },
+    {
       "id": "sk-trencianske-teplice",
       "name": "Trenčianske Teplice",
       "country_code": "SK",
@@ -20379,6 +21250,53 @@
       "discovery_scope": "global"
     },
     {
+      "id": "sk-velke-kapusany",
+      "name": "Veľké Kapušany",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/velke-kapusany",
+      "source_file": "functions/[lang]/places/slovakia/velke-kapusany.js",
+      "coordinates": {
+        "lat": 48.55197,
+        "lon": 22.08036
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Veľké Kapušany",
+        "de": "Veľké Kapušany",
+        "en": "Veľké Kapušany",
+        "es": "Veľké Kapušany",
+        "fr": "Veľké Kapušany",
+        "it": "Veľké Kapušany",
+        "nl": "Veľké Kapušany"
+      },
+      "aliases": [
+        "Veľké Kapušany",
+        "Velke Kapusany",
+        "Nagykapos",
+        "Nagy-Kapos",
+        "Veľké Kapušany, Slovakia",
+        "Veľké Kapušany, Slovensko"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace v okrese Michalovce, Košický kraj, v historickém regionu Použie na Východoslovenské nížině mezi řekami Uh, Latorica a Laborec. První důvěryhodná písemná zmínka o sídle Copus pochází z roku 1214. Název souvisí s maďarským kapu (brána). Roku 1274 získala městská privilegia včetně svobodné volby rychtáře a plné soudní pravomoci, ve 14. století se zde konala zasedání Užské stolice, roku 1420 je doloženo označení oppidum a roku 1430 povýšení na město. Město má pestré slovenské, maďarské a rusínské dědictví. V centru stojí reformovaný kostel z konce 18. století (oficiální web města uvádí 1784; odborný památkový přehled 1787) a klasicistní kostel sv. Šimona a Judy z roku 1807. Jižní část města zasahuje do CHKO Latorica; centrální část chráněného území byla roku 1993 zařazena mezi mezinárodně významné mokřady Ramsar. Reprezentativní souřadnice města 48.55197,22.08036 (GeoNames populated place). Mapový výřez 48.5535,22.0728, zoom 15, zvolený tak, aby zahrnul reformovaný kostel i hlavní historickou oblast. Hlavní fotografie: reformovaný kostel ve Veľkých Kapušanoch; Abbalazs, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.vkapusany.sk/o-meste-0.html ; https://www.vkapusany.sk/historia-0/ll/0/sm/0/.html ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_0a1d8110-3301-4b7e-afe5-a057a2578b83 ; https://www.geonames.org/723265/ve-k-kapu-any.html ; https://www.pamiatkynaslovensku.sk/velke-kapusany-kalvinsky-kostol ; https://www.pamiatkynaslovensku.sk/velke-kapusany-kostol-sv-simona-a-judu ; https://commons.wikimedia.org/wiki/File:Reformed_church_in_Veľké_Kapušany_(Michalovce_District)_01.jpg Doplňkový pramen k výsadám z roku 1274: https://www.vkapusany.sk/download_file_f.php?id=1767938#page=17."
+    },
+    {
       "id": "sk-velky-krtis",
       "name": "Veľký Krtíš",
       "country_code": "SK",
@@ -20511,6 +21429,52 @@
       ],
       "editorial_notes": "Samostatná památková destinace nad obcí Vígľaš v okrese Detva. Středověké královské sídlo, později lovecký zámek spojovaný se Zikmundem Lucemburským a Dračí řád založený roku 1408. Poškozen ve druhé světové válce; rekonstrukce dokončena 2013, znovu otevřen 2014. Souřadnice podle Slovakia.travel: 48°33'19'' N, 19°17'58'' E. Zdroje: https://slovakia.travel/zamok-viglas ; https://www.grandviglas.com/zamok-viglas/historia/ ; fotografie Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Z%C3%A1mok_V%C3%ADg%C4%BEa%C5%A1.jpg (Zamok Viglas, CC BY-SA 4.0). Editorial classification: tier_3, a significant independent landmark; significance tiers do not affect nearest-eight ranking.",
       "created_from": "seo_sequence",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "sk-vihorlatsky-prales",
+      "name": "Vihorlatský prales – UNESCO",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/vihorlatsky-prales",
+      "source_file": "functions/[lang]/places/slovakia/vihorlatsky-prales.js",
+      "coordinates": {
+        "lat": 48.916,
+        "lon": 22.185
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Vihorlatský prales – UNESCO",
+        "de": "Urwald von Vihorlat – UNESCO",
+        "en": "Vihorlat Primeval Forest – UNESCO",
+        "es": "Bosque primario de Vihorlat – UNESCO",
+        "fr": "Forêt primaire de Vihorlat – UNESCO",
+        "it": "Foresta primaria di Vihorlat – UNESCO",
+        "nl": "Oerbos van Vihorlat – UNESCO"
+      },
+      "aliases": [
+        "Vihorlat",
+        "Vihorlat Primeval Forest",
+        "Vihorlatský prales",
+        "Vihorlat UNESCO beech forest",
+        "Vihorlat component of Ancient and Primeval Beech Forests"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace a slovenská komponenta přeshraničního statku UNESCO Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe. Reprezentativní bod 48.916,22.185 odpovídá oficiálním souřadnicím komponenty Vihorlat v mapě UNESCO. Jádro přírodní rezervace není běžně přístupné veřejnosti; text návštěvníky směruje pouze k okolní krajině a značeným trasám. Nejde o podstránku města ani lokální památku: parent_id null, discovery_scope global. Hero fotografie zobrazuje jezero Morské oko a zalesněnou krajinu širšího chráněného území, nikoli samotné jádro pralesa. Oficiální název slovenské komponenty v mapě UNESCO je Vihorlat; označení Vihorlatský prales se používá pro lesní lokalitu v tomto pohoří. Fotografie Morského oka představuje okolní chráněnou krajinu, nikoli nepřístupné jádro pralesa.",
+      "created_from": "SEO_SEQUENCE.md item 229",
       "discovery_scope": "global"
     },
     {
@@ -20875,6 +21839,55 @@
       "created_from": "existing_page_inventory"
     },
     {
+      "id": "sk-zla-diera",
+      "name": "Jeskyně Zlá diera",
+      "country_code": "SK",
+      "type": "natural_place",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/zla-diera",
+      "source_file": "functions/[lang]/places/slovakia/zla-diera.js",
+      "coordinates": {
+        "lat": 49.070092,
+        "lon": 20.9403422
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Jeskyně Zlá diera",
+        "de": "Höhle Zlá diera",
+        "en": "Zlá diera Cave",
+        "es": "Cueva Zlá diera",
+        "fr": "Grotte Zlá diera",
+        "it": "Grotta Zlá diera",
+        "nl": "Grot Zlá diera"
+      },
+      "aliases": [
+        "Jaskyňa Zlá diera",
+        "Zlá Diera",
+        "Zla Džura",
+        "Zla džura",
+        "Lipovecká jaskyňa",
+        "Lipovce Cave",
+        "Bad Hole Cave",
+        "Zla Diera Cave"
+      ],
+      "discovery_scope": "global",
+      "created_from": "user_requested_natural_destination_landing_page",
+      "editorial_notes": "Samostatná přírodní destinace u obce Lipovce, nikoli městská památka v lokálním clusteru. Jaskyňa Zlá diera leží na svahu vrchu Buče na rozhraní pohoří Bachureň a Branisko; je tvořena dolomiticko-vápencovými horninami a veřejnosti je přístupná od roku 1999. Základní komentovaná prohlídka trvá přibližně 40 minut; jeskyně nemá elektrické osvětlení a návštěvníci používají tradiční karbidové lampy. Teplota se pohybuje okolo 7 °C. Regionální turistický portál uvádí Katarínskou síň o průměru asi 30 m a v hloubce 28 m; jeskyně je zimovištěm více druhů netopýrů. Reprezentativní mapový bod 49.070092,20.9403422 (mapa zoom 16). Hero fotografie záměrně vynechána: nebyla nalezena fotografie s ověřitelnou licencí pro opětovné použití; žádný obrázek ani atribuce se proto nevydává za licencovaný asset. Zdroje: https://presovregion.travel/vylet/jaskyna-zla-diera/ ; https://slovakia.travel/jaskyna-zla-diera ; https://zladiera.sk/ ; https://www.ssj.sk/sk/ine-spristupnene-jaskyne ; https://www.minzp.sk/ochrana-prirody/medzinarodne-dohovory/uzemia-medzinarodneho-vyznamu/"
+    },
+    {
       "id": "sk-zlate-moravce",
       "name": "Zlaté Moravce",
       "country_code": "SK",
@@ -20962,970 +21975,6 @@
       ],
       "editorial_notes": "Historické město na soutoku Hronu a Slatiny, jehož městská privilegia potvrdil Béla IV. roku 1238 a obnovil v prosinci 1243. Zvolenský zámek dal Ľudovít I. z Anjou vystavět v letech 1370–1382 jako královské sídlo inspirované italskými městskými kastely. Pozdější protiosmanské opevnění ovlivnilo podobu rozlehlého Náměstí SNP s gotickým kostelem sv. Alžběty. Zámek dnes hostí Slovenskou národní galerii; nad městem leží archeologicky zkoumaný Pustý hrad. Reprezentativní souřadnice míří na historické centrum, mapový výřez zahrnuje zámek a Náměstí SNP.",
       "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-dreveny-kostol-hervartov",
-      "name": "Dřevěný kostel v Hervartově",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/dreveny-kostol-hervartov",
-      "source_file": "functions/[lang]/places/slovakia/dreveny-kostol-hervartov.js",
-      "coordinates": {
-        "lat": 49.246944,
-        "lon": 21.205
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dřevěný kostel v Hervartově",
-        "de": "Holzkirche von Hervartov",
-        "en": "Wooden Church of St Francis of Assisi in Hervartov",
-        "es": "Iglesia de madera de San Francisco de Asís en Hervartov",
-        "fr": "Église en bois Saint-François-d’Assise de Hervartov",
-        "it": "Chiesa lignea di San Francesco d’Assisi a Hervartov",
-        "nl": "Houten kerk van Sint-Franciscus van Assisi in Hervartov"
-      },
-      "aliases": [
-        "Kostol svätého Františka z Assisi",
-        "Drevený kostolík v Hervartove",
-        "Church of St Francis of Assisi, Hervartov",
-        "Franziskuskirche Hervartov",
-        "Hervartov wooden church",
-        "Hervartov UNESCO wooden church",
-        "Kostol svätého Františka z Assisi v Hervartove"
-      ],
-      "created_from": "user-approved standalone global landmark destination",
-      "discovery_scope": "global",
-      "editorial_notes": "Samostatná globální památková destinace bez umělé mateřské stránky malé obce Hervartov. Římskokatolický gotický kostel sv. Františka z Assisi byl postaven na konci 15. století z červeného smrku; přesné datum není doloženo. Roubená stavba má polygonální presbytář, loď, vysokou šindelovou střechu a kamennou ohradní zeď. Dochované části gotického oltáře jsou datovány přibližně do let 1460–1480; v interiéru jsou také nástěnné malby z let 1655 a 1805 a obraz Poslední večeře z roku 1653. Zachovala se kamenná dlažba. Roku 2008 byl kostel zapsán jako jeden z osmi objektů sériové památky UNESCO Wooden Churches of the Slovak part of the Carpathian Mountain Area. Souřadnice podle Slovakia.travel: 49°14'49'' N, 21°12'18'' E. Fotografie Hervartov, kościół św. Franciszka z Asyżu (HB5).jpg, autor Henryk Bielamowicz, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/hervartov-church-of-st-francis-of-assisi ; https://whc.unesco.org/en/list/1273 ; https://whc.unesco.org/document/152231 ; https://www.visitbardejov.sk/en/pamiatky/drevene-kostoliky/hervartov/ ; https://commons.wikimedia.org/wiki/File:Hervartov,_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Franciszka_z_Asy%C5%BCu_(HB5).jpg"
-    },
-    {
-      "id": "sk-dreveny-chram-topola",
-      "name": "Dřevěný chrám v Topoli",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/dreveny-chram-topola",
-      "source_file": "functions/[lang]/places/slovakia/dreveny-chram-topola.js",
-      "coordinates": {
-        "lat": 49.0442,
-        "lon": 22.3567
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dřevěný chrám v Topoli",
-        "de": "Holzkirche von Topoľa",
-        "en": "Wooden Church of Topoľa",
-        "es": "Iglesia de madera de Topoľa",
-        "fr": "Église en bois de Topoľa",
-        "it": "Chiesa lignea di Topoľa",
-        "nl": "Houten kerk van Topoľa"
-      },
-      "aliases": [
-        "Drevený chrám Topoľa",
-        "Drevený chrám svätého Michala Archanjela",
-        "Kostol sv. Michala Archanjela v Topoli",
-        "Chrám Stretnutia Pána so Simeonom",
-        "Wooden Church of Topoľa",
-        "Wooden Church of St Michael the Archangel, Topoľa",
-        "Holzkirche von Topoľa",
-        "Iglesia de madera de Topoľa",
-        "Église en bois de Topoľa",
-        "Chiesa lignea di Topoľa",
-        "Houten kerk van Topoľa"
-      ],
-      "editorial_notes": "Samostatná globální památková destinace bez umělé mateřské stránky malé obce Topoľa. Dřevěný řeckokatolický chrám se obvykle datuje kolem roku 1700; turistické zdroje jej označují jako chrám sv. Michaela archanděla, zatímco záznam slovenského památkového registru používá název chrám Stretnutia Pána so Simeonom. Proto veřejná stránka používá neutrální název Dřevěný chrám v Topoli. Roubená stavba bojkovského typu má tři prostory, kamenný základ a mohutnou šindelovou střechu. Uvnitř je čtyřřadý ikonostas z poloviny 18. století; areál obklopuje hřbitov a zahrnuje dřevěnou zvonici. Topoľa je rodištěm rusínského kněze a spisovatele Alexandra Duchnoviče; od roku 2012 je v předsíni chrámu expozice věnovaná jeho osobnosti a dějinám řeckokatolické církve. Reprezentativní souřadnice 49.0442, 22.3567 vycházejí z GPS Slovakia.travel. Fotografie Drevený chrám v Topoli.jpg, autor Plepo, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/topola ; https://presovregion.travel/vylet/dreveny-chram-topola/ ; https://karpatskecerkvi.org/pamiatky/dreveny-chram-topola/ ; https://karpatskecerkvi.org/dreveny-chram-v-topoli-vydava-svoje-dalsie-tajomstva/ ; https://www.pamiatky.sk/online-sluzby/registre-evidencie/register-bnkp ; https://commons.wikimedia.org/wiki/File:Dreven%C3%BD_chr%C3%A1m_v_Topoli.jpg",
-      "created_from": "user-approved standalone global landmark destination",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-pieniny-prielom-dunajca",
-      "name": "Pieniny a Prielom Dunajca",
-      "country_code": "SK",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/pieniny-prielom-dunajca",
-      "source_file": "functions/[lang]/places/slovakia/pieniny-prielom-dunajca.js",
-      "coordinates": {
-        "lat": 49.3894445,
-        "lon": 20.4556945
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Pieniny a Prielom Dunajca",
-        "de": "Pieninen und Dunajec-Durchbruch",
-        "en": "Pieniny and the Dunajec Gorge",
-        "es": "Pieniny y el desfiladero del Dunajec",
-        "fr": "Pieniny et les gorges du Dunajec",
-        "it": "Pieniny e gola del Dunajec",
-        "nl": "Pieniny en de Dunajec-kloof"
-      },
-      "aliases": [
-        "Pieniny",
-        "Prielom Dunajca",
-        "Pieninský národný park",
-        "Národný park Pieniny",
-        "Pieniny National Park",
-        "Dunajec Gorge",
-        "Dunajec River Gorge",
-        "Dunajec Canyon",
-        "Pieniński Przełom Dunajca",
-        "Pieninen",
-        "Pieniny Mountains",
-        "Pieniny Mountains and Dunajec Gorge",
-        "Pieniny National Park and Dunajec Gorge",
-        "Pieniny–Dunajec Gorge"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace bez mateřské stránky města; kombinuje slovenskou část Pienin a hlavní turistický úsek soutěsky Dunajce na slovensko-polské hranici, nikoli celý Dunajec jako říční tok. Slovenský Pieninský národní park byl vyhlášen 16. ledna 1967 a Slovakia.travel jej popisuje jako nejmenší slovenský národní park a druhý nejstarší. Dunajec protéká pohraničním územím; známý raftingový úsek vede z Červeného Kláštora směrem k Lesnici a tradiční plavení na dřevěných vorech je turistickou atrakcí od poloviny 19. století. Na polské straně je výraznou dominantou masiv Trzy Korony (Tři koruny), na slovenské straně Haligovské skaly s vápencovými dutinami a jeskyněmi. Oblast lze poznávat také po Pieninské cestě pěšky a na kole; součástí krajiny jsou lesy, louky, vzácné druhy rostlin a živočichů a goralská kultura Zamaguria. Reprezentativní bod 49.3894445,20.4556945 je středový orientační bod mezi oficiálně uváděným výchozím místem Červený Kláštor (49.391667,20.405278) a bodem NP u Lesnice (49.387222,20.506111); mapový výřez zoom 13. Hero fotografie: Widok z Sokolicy w Pieninach, Dunajec i Tatry, autor Jakub Hałun, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/national-park-of-pieniny ; https://slovakia.travel/en/the-gorge-of-the-dunajec-and-the-haligovske-skaly-rocks-pieniny ; https://slovakia.travel/en/wood-rafting ; https://life.pieninypn.pl/en/1108/0/tourist-trails.html ; https://regiontatry.sk/en/objekty/pieniny ; https://www.krasneslovensko.eu/presovsky-kraj/pieninska-cyklotrasa-cerveny-klastor-lesnica ; https://commons.wikimedia.org/wiki/File:Widok_z_Sokolicy_w_Pieninach,_Dunajec_i_Tatry,_20231014_1157_2424.jpg",
-      "created_from": "natural_place_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-poloniny-karpatske-bukove-pralesy",
-      "name": "Poloniny a Karpatské bukové pralesy",
-      "country_code": "SK",
-      "type": "natural_place",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/poloniny-karpatske-bukove-pralesy",
-      "source_file": "functions/[lang]/places/slovakia/poloniny-karpatske-bukove-pralesy.js",
-      "coordinates": {
-        "lat": 49.084488,
-        "lon": 22.557012
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Poloniny a Karpatské bukové pralesy",
-        "de": "Poloniny und die Karpaten-Buchenurwälder",
-        "en": "Poloniny and the Carpathian Beech Forests",
-        "es": "Poloniny y los hayedos primarios de los Cárpatos",
-        "fr": "Poloniny et les hêtraies primaires des Carpates",
-        "it": "Poloniny e le faggete primarie dei Carpazi",
-        "nl": "Poloniny en de oeroude Karpatische beukenbossen"
-      },
-      "aliases": [
-        "Poloniny",
-        "Národný park Poloniny",
-        "Poloniny National Park",
-        "Bukovské vrchy",
-        "Bukovské Mountains",
-        "Karpatské bukové pralesy",
-        "Carpathian Beech Forests",
-        "Ancient and Primeval Beech Forests of the Carpathians",
-        "Stužica",
-        "Havešová",
-        "Rožok",
-        "Udava",
-        "Poloniny UNESCO beech forests"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace bez mateřské stránky města. Poloniny leží v severovýchodním cípu Slovenska v Bukovských vrších u hranic s Polskem a Ukrajinou. Národní park je známý rozsáhlými lesy a horskými loukami (poloninami); přibližně 80 % území pokrývají lesy. Slovenské komponenty Havešová, Rožok a Stužica jsou součástí transnacionálního statku UNESCO Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe od roku 2007; Udava byla přidána v roce 2021. Tyto lesy představují významné ukázky přirozené dynamiky evropského buku, včetně starých stromů, vývratů a mrtvého dřeva. Východokarpatská biosférická rezervace UNESCO byla vyhlášena v roce 1993. Nová Sedlica je důležitým výchozím místem do národního parku; Kremenec je trojmezím Slovenska, Polska a Ukrajiny. Reprezentativní bod 49.084488,22.557012 odpovídá lokalitě Stužica v srdci bukových pralesů; mapový výřez zoom 11. Hero fotografie: Poloniny - Beech forest virgin area 01.JPG, autor Lichinga, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://slovakia.travel/en/national-park-of-poloniny ; https://whc.unesco.org/en/list/1133/ ; https://www.europeanbeechforests.org/world-heritage-beech-forests/slovak-republic ; https://commons.wikimedia.org/wiki/File:Poloniny_-_Beech_forest_virgin_area_01.JPG",
-      "created_from": "natural_place_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-zla-diera",
-      "name": "Jeskyně Zlá diera",
-      "country_code": "SK",
-      "type": "natural_place",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/zla-diera",
-      "source_file": "functions/[lang]/places/slovakia/zla-diera.js",
-      "coordinates": {
-        "lat": 49.070092,
-        "lon": 20.9403422
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Jeskyně Zlá diera",
-        "de": "Höhle Zlá diera",
-        "en": "Zlá diera Cave",
-        "es": "Cueva Zlá diera",
-        "fr": "Grotte Zlá diera",
-        "it": "Grotta Zlá diera",
-        "nl": "Grot Zlá diera"
-      },
-      "aliases": [
-        "Jaskyňa Zlá diera",
-        "Zlá Diera",
-        "Zla Džura",
-        "Zla džura",
-        "Lipovecká jaskyňa",
-        "Lipovce Cave",
-        "Bad Hole Cave",
-        "Zla Diera Cave"
-      ],
-      "discovery_scope": "global",
-      "created_from": "user_requested_natural_destination_landing_page",
-      "editorial_notes": "Samostatná přírodní destinace u obce Lipovce, nikoli městská památka v lokálním clusteru. Jaskyňa Zlá diera leží na svahu vrchu Buče na rozhraní pohoří Bachureň a Branisko; je tvořena dolomiticko-vápencovými horninami a veřejnosti je přístupná od roku 1999. Základní komentovaná prohlídka trvá přibližně 40 minut; jeskyně nemá elektrické osvětlení a návštěvníci používají tradiční karbidové lampy. Teplota se pohybuje okolo 7 °C. Regionální turistický portál uvádí Katarínskou síň o průměru asi 30 m a v hloubce 28 m; jeskyně je zimovištěm více druhů netopýrů. Reprezentativní mapový bod 49.070092,20.9403422 (mapa zoom 16). Hero fotografie záměrně vynechána: nebyla nalezena fotografie s ověřitelnou licencí pro opětovné použití; žádný obrázek ani atribuce se proto nevydává za licencovaný asset. Zdroje: https://presovregion.travel/vylet/jaskyna-zla-diera/ ; https://slovakia.travel/jaskyna-zla-diera ; https://zladiera.sk/ ; https://www.ssj.sk/sk/ine-spristupnene-jaskyne ; https://www.minzp.sk/ochrana-prirody/medzinarodne-dohovory/uzemia-medzinarodneho-vyznamu/"
-    },
-    {
-      "id": "sk-opalove-bane-dubnik",
-      "name": "Opálové bane Dubník",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/opalove-bane-dubnik",
-      "source_file": "functions/[lang]/places/slovakia/opalove-bane-dubnik.js",
-      "coordinates": {
-        "lat": 48.9040705,
-        "lon": 21.4593696
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Opálové bane Dubník",
-        "de": "Opalbergwerk Dubník",
-        "en": "Dubník Opal Mines",
-        "es": "Minas de ópalo de Dubník",
-        "fr": "Mines d’opale de Dubník",
-        "it": "Miniere di opale di Dubník",
-        "nl": "Opalenmijnen van Dubník"
-      },
-      "aliases": [
-        "Dubnícke bane",
-        "Slovenské opálové bane",
-        "Opálové bane Libanka",
-        "Dubník mines",
-        "Slovak opal mines",
-        "Červenica-Dubník opal mines",
-        "Opálové doly v Dubníku"
-      ],
-      "discovery_scope": "global",
-      "created_from": "user_requested_landmark_landing_page",
-      "editorial_notes": "Samostatná historická a technická památka v lokalitě Dubník, v katastru obce Červenica, Prešovský kraj; nemá samostatnou městskou mateřskou stránku a patří do globální sítě destinací. Reprezentativní bod označuje vstup do štoly Jozef podle oficiálního turistického portálu: 48.9040705, 21.4593696; mapa zoom 16. Systematická těžba drahého opálu se rozvíjela od konce 16. století; roku 1597 Rudolf II. pověřil Alberta Magnuse sběrem opálů v lokalitě. Opál Harlekýn nalezený 1775 vážil 594 g a je uložen v Přírodovědném muzeu ve Vídni. Těžba skončila 1922; část podzemí byla znovu otevřena veřejnosti 2015. Síť chodeb dosahuje až 35 km, návštěvnický okruh je cca 1 km / 1 hodina; teplota cca 6 °C. Hero foto: Slovenské opálové bane podzemie veľká sála.jpg; autor Slovakiaopal; CC BY-SA 4.0. Zdroje: https://slovakia.travel/slovenske-opalove-bane ; https://www.opalovebane.com/en/in-search-of-a-treasure/ ; https://www.pamiatky.sk/en/aktuality/detail?cHash=e95ee8075dc7433398d1a220944d29f8&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=725 ; https://commons.wikimedia.org/wiki/File:Slovenské_opálové_bane_podzemie_veľká_sála.jpg"
-    },
-    {
-      "id": "sk-cerveny-klastor",
-      "name": "Červený kláštor",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/cerveny-klastor",
-      "source_file": "functions/[lang]/places/slovakia/cerveny-klastor.js",
-      "coordinates": {
-        "lat": 49.3994,
-        "lon": 20.41667
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Červený kláštor",
-        "de": "Rotes Kloster Červený Kláštor",
-        "en": "Červený Kláštor Monastery",
-        "es": "Monasterio de Červený Kláštor",
-        "fr": "Monastère de Červený Kláštor",
-        "it": "Monastero di Červený Kláštor",
-        "nl": "Klooster Červený Kláštor"
-      },
-      "aliases": [
-        "Lechnický kláštor",
-        "Lechnica Monastery",
-        "Kláštor kartuziánov",
-        "Carthusian Monastery of Lechnica",
-        "Red Monastery",
-        "Rotes Kloster",
-        "Chartreuse de Lechnica",
-        "Czerwony Klasztor"
-      ],
-      "discovery_scope": "global",
-      "created_from": "new_destination_page",
-      "editorial_notes": "Samostatná památková destinace typu landmark, nikoli městská stránka obce a bez registrovaného rodiče; discovery_scope global. Národní kulturní památka a bývalý kartuziánský klášter v obci Červený Kláštor, okres Kežmarok, Prešovský kraj. Mistr Kokoš daroval Lechnici kartuziánům roku 1319; zakládací listinu potvrdil Karel Robert roku 1320 a stavba začala po roce 1330. Stavba gotického jednolodního kostela sv. Antonína začala 1360. Kartuziáni odešli 1563; roku 1704 areál převzali kamaldulové, kteří jej přestavěli do barokní podoby. Josefinské reformy komunitu zrušily 1782. S místem jsou spojeni bratr Cyprián a jeho herbář i Romuald Hadbavný a kamaldulská bible. Oficiální GPS muzea: 49°23′58″N, 20°25′00″E (49.399444,20.416667); mapa zaokrouhlena na 49.3994,20.41667, zoom 17. Hero foto: Červený Kláštor monastery 2019-09-15.jpg, autor Kamorek, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://muzeumcervenyklastor.sk/o-klastore/ ; https://muzeumcervenyklastor.sk/o-klastore/dejiny-klastora/ ; https://muzeumcervenyklastor.sk/info/where-can-you-find-us/ ; https://slovakia.travel/en/monastery-cerveny-klastor ; https://commons.wikimedia.org/wiki/File:Červený_Kláštor_monastery_2019-09-15.jpg"
-    },
-    {
-      "id": "sk-duklianske-bojiste",
-      "name": "Duklianske bojiště a památník",
-      "country_code": "SK",
-      "type": "landmark",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/duklianske-bojiste",
-      "source_file": "functions/[lang]/places/slovakia/duklianske-bojiste.js",
-      "coordinates": {
-        "lat": 49.414722,
-        "lon": 21.698611
-      },
-      "parent_id": "sk-svidnik",
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Duklianske bojiště a památník",
-        "de": "Schlachtfeld und Denkmal am Dukla-Pass",
-        "en": "Dukla Battlefield and Memorial",
-        "es": "Campo de batalla y monumento de Dukla",
-        "fr": "Champ de bataille et mémorial de Dukla",
-        "it": "Campo di battaglia e memoriale di Dukla",
-        "nl": "Slagveld en monument van Dukla"
-      },
-      "aliases": [
-        "Duklianske bojisko",
-        "Dukelské bojiště",
-        "Dukla Battlefield",
-        "Battle of the Dukla Pass",
-        "Dukla Memorial",
-        "Pamätník 1. československého armádneho zboru"
-      ],
-      "editorial_notes": "Samostatná památková landing page v lokálním landmark clusteru města Svidník; bez vlastní mateřské stránky malé obce Vyšný Komárnik. Památník 1. československého armádneho zboru s vojenským hřbitovem je dominantou národní kulturní památky Duklianske bojisko. Monument vysoký 28 metrů byl postaven roku 1949 podle návrhu architekta Jozefa Gruse. Karpatsko-dukelská operace proběhla na podzim 1944; areál zahrnuje kolonádu s bronzovými deskami, venkovní vojenskou expozici, techniku, obnovená opevnění a bunkry od Kapišové k polské hranici. Souřadnice 49.414722, 21.698611 odpovídají poloze hlavního památníku. Hero foto: Dukelský pamätník (by Pudelek).jpg, Pudelek, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.vhu.sk/dukla/ ; https://www.vhu.sk/narodna-kulturna-pamiatka-duklianske-bojisko/ ; https://slovakia.travel/en/things-to-see-and-do/lets-explore-slovakia-online/the-dukla-memorial ; https://commons.wikimedia.org/wiki/File:Dukelsk%C3%BD_pam%C3%A4tn%C3%ADk_(by_Pudelek).jpg",
-      "created_from": "user_approved_local_landmark",
-      "discovery_scope": "local_cluster",
-      "local_discovery_mode": "nearest_eight",
-      "local_discovery_group": "svidnik-landmarks"
-    },
-    {
-      "id": "sk-gelnica",
-      "name": "Gelnica",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/gelnica",
-      "source_file": "functions/[lang]/places/slovakia/gelnica.js",
-      "coordinates": {
-        "lat": 48.851667,
-        "lon": 20.933889
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Gelnica",
-        "de": "Gelnica",
-        "en": "Gelnica",
-        "es": "Gelnica",
-        "fr": "Gelnica",
-        "it": "Gelnica",
-        "nl": "Gelnica"
-      },
-      "aliases": [
-        "Gelnica",
-        "Gelnica, Slovakia",
-        "Gelnica, Slovensko",
-        "Göllnitz",
-        "Gylnychbanya",
-        "Gölnicbánya"
-      ],
-      "created_from": "city_landing_page",
-      "discovery_scope": "global",
-      "editorial_notes": "Samostatná městská destinace v Hnilecké dolině na Spiši, v Košickém kraji. Městská práva udělil Béla IV. roku 1264; město se rozvíjelo jako středověké královské hornické centrum. Středověké hornictví těžilo měď, zlato, stříbro, rtuť, olovo a železnou rudu; vlastní gelnické horní právo bylo roku 1327 nahrazeno právem štiavnickým. Reprezentativní místa: Banícke námestie s bývalou radnicí z roku 1802 (dnes Banícke múzeum, otevřené roku 1963), gotický kostel Nanebevzetí Panny Marie, zříceniny Gelnického hradu na Zámčisku, evangelický kostel a kamenný most přes Hnilec z let 1837–1845. V 19. století proslula výroba hřebíků a řetězů. Reprezentativní souřadnice města podle Slovakia.travel: 48.851667, 20.933889. Hlavní fotografie: bývalá radnice / Banícke múzeum; Investigatio, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.gelnica.sk/-historia-a-pamiatky.html ; https://www.gelnica.sk/prechadzky-pamiatkami-mesta.html ; https://slovakia.travel/en/gelnica ; https://commons.wikimedia.org/wiki/File:Gelnica_Rathaus_Main_building-1.jpg"
-    },
-    {
-      "id": "sk-michalovce",
-      "name": "Michalovce",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/michalovce",
-      "source_file": "functions/[lang]/places/slovakia/michalovce.js",
-      "coordinates": {
-        "lat": 48.755833,
-        "lon": 21.918333
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Michalovce",
-        "de": "Michalovce",
-        "en": "Michalovce",
-        "es": "Michalovce",
-        "fr": "Michalovce",
-        "it": "Michalovce",
-        "nl": "Michalovce"
-      },
-      "aliases": [
-        "Michalovce",
-        "Michalovce, Slovakia",
-        "Michalovce, Slovensko",
-        "Nagymihály",
-        "Grossmichel"
-      ],
-      "created_from": "city_landing_page",
-      "discovery_scope": "global",
-      "editorial_notes": "Samostatná městská destinace na řece Laborec v Dolním Zemplíně, Košickém kraji. První známá písemná zmínka z roku 1244 dokládá již existující sídlo a centrum šlechtického panství, nikoli datum založení; v 15. století se Michalovce staly nejvýznamnějším tržním střediskem východoslovenské nížiny. Hlavní městskou dominantou je kaštieľ Sztárayů na místě někdejšího vodního hradu; gotické jádro prošlo renesančními, barokními a klasicistními přestavbami a od roku 1957 v něm sídlí Zemplínske múzeum. Významná kulturní událost: Michalovská synoda roku 1865, které se zúčastnilo 16 ortodoxních rabínů a 8 zástupců. Město je vstupní branou k Zemplínské šíravě a Vihorlatu. Reprezentativní městské souřadnice podle Slovakia.travel: 48.755833,21.918333; mapový výřez u kaštieľu: 48.757222,21.925278, zoom 16. Hlavní fotografie: kaštieľ Sztárayů / Zemplínské muzeum; ZemplinTemplar, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.michalovce.sk/sk/aktualita/780-vyrocie-prvej-pisomnej-zmienky ; https://www.michalovce.sk/sk/clanok/historia-mesta ; https://www.michalovce.sk/sk/aktualita/vyznamne-vyrocia-mesta-v-roku-2025 ; https://slovakia.travel/en/michalovce ; https://slovakia.travel/en/the-manor-house-michalovce ; https://commons.wikimedia.org/wiki/File:Szt%C3%A1ray_mansion,_Michalovce_-_view_from_the_south,_from_the_open_main_gate,_after_the_2010s_reconstruction,_autumn_(November_2022).jpg"
-    },
-    {
-      "id": "sk-roznava",
-      "name": "Rožňava",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/roznava",
-      "source_file": "functions/[lang]/places/slovakia/roznava.js",
-      "coordinates": {
-        "lat": 48.657222,
-        "lon": 20.531944
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Rožňava",
-        "de": "Rožňava",
-        "en": "Rožňava",
-        "es": "Rožňava",
-        "fr": "Rožňava",
-        "it": "Rožňava",
-        "nl": "Rožňava"
-      },
-      "aliases": [
-        "Rožňava",
-        "Rozsnyó",
-        "Rosenau",
-        "Roznava",
-        "Rožňava, Slovakia"
-      ],
-      "editorial_notes": "Samostatná městská destinace v historickém Horním Gemeru, v údolí řeky Slané mezi Slovenským rudohorím a Slovenským krasem. První písemná zmínka pochází z roku 1291, městská privilegia získala roku 1382. Středověké hornické město těžilo zlato a stříbro, později také měď a železnou rudu; jeho název se odvozuje od mimořádně výnosné Rosnoubany. Charakteristické čtvercové Námestie baníkov dominuje renesanční strážní věž z let 1643–1654. Katedrála Nanebevzetí Panny Marie uchovává Rožňavskou Metercii, deskovou malbu z roku 1513 s jedinečnými výjevy důlní práce. Roku 1776 se Rožňava stala sídlem biskupství. Reprezentativní souřadnice města: 48.657222, 20.531944; mapový výřez historického centra: 48.662196, 20.532624, zoom 16. Hlavní fotografie: renesanční strážní věž; Margoz, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.roznava.sk/historia-mesta ; https://slovakia.travel/en/roznava ; https://www.regiongemer.sk/en/explore/roznava/ ; https://commons.wikimedia.org/wiki/File:Rožňava_Town_Tower.jpg V letech 1706–1707 se zde krajinská rada svolaná Františkem II. Rákóczim usnesla na detronizaci Habsburků.",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-sobrance",
-      "name": "Sobrance",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/sobrance",
-      "source_file": "functions/[lang]/places/slovakia/sobrance.js",
-      "coordinates": {
-        "lat": 48.7447,
-        "lon": 22.1807
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Sobrance",
-        "de": "Sobrance",
-        "en": "Sobrance",
-        "es": "Sobrance",
-        "fr": "Sobrance",
-        "it": "Sobrance",
-        "nl": "Sobrance"
-      },
-      "aliases": [
-        "Sobrance",
-        "Szobránc",
-        "Sobranec",
-        "Sobrance, Slovakia"
-      ],
-      "editorial_notes": "Samostatná městská destinace v Dolním Zemplíně, na rozhraní Východoslovenské nížiny a Podvihorlatské pahorkatiny, nedaleko ukrajinské hranice. Reprezentativní bod města: 48.7447, 22.1807 (OSM place=town). Mapový výřez centra: Námestie slobody, 48.7463006, 22.1789641, zoom 17. Oficiální historie města (aktualizována 2. 12. 2025) označuje tradiční rok 1344 za nepodložený a uvádí první přímou písemnou zprávu z roku 1409; zpráva o konání trhů v Sobrancích pochází z roku 1411. Město vzniklo jako tržní osada na cestě mezi Michalovci a Užhorodem a patřilo k tibavskému panství. Výraznou současnou kulturní zajímavostí je Gitarové múzeum na Gorkého ulici; Janči Ferko otevřel první expozici roku 1996. Sobrance jsou správním centrem okresu a součástí Dolního Zemplína; krajina leží při přechodu nížiny k Vihorlatu a má vinařskou tradici. Hlavní fotografie: Námestie slobody; Vojtěch Dočkal, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.sobrance.sk/historia.html ; https://www.sobrance.sk/kontakty.html ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_bdf91905-1b7c-4eff-8ad3-e7b125b7771c ; https://gitarovemuzeum.wixsite.com/gitarovemuzeum/historia ; https://commons.wikimedia.org/wiki/File:Sobrance,_N%C3%A1mestie_slobody.jpg",
-      "created_from": "city_landing_page",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-spisska-nova-ves",
-      "name": "Spišská Nová Ves",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/spisska-nova-ves",
-      "source_file": "functions/[lang]/places/slovakia/spisska-nova-ves.js",
-      "coordinates": {
-        "lat": 48.943689,
-        "lon": 20.568331
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Spišská Nová Ves",
-        "de": "Spišská Nová Ves",
-        "en": "Spišská Nová Ves",
-        "es": "Spišská Nová Ves",
-        "fr": "Spišská Nová Ves",
-        "it": "Spišská Nová Ves",
-        "nl": "Spišská Nová Ves"
-      },
-      "aliases": [
-        "Spišská Nová Ves",
-        "Spisska Nova Ves",
-        "Igló",
-        "Iglov",
-        "Villa Nova",
-        "Spišská Nová Ves, Slovakia"
-      ],
-      "created_from": "city_landing_page",
-      "discovery_scope": "global",
-      "editorial_notes": "Samostatná městská destinace na Spiši v Košickém kraji. První písemná zmínka z roku 1268 pod jménem Villa Nova; město vzniklo spojením starší slovanské osady Iglov a novější vsi německých kolonistů. Od konce 14. století mělo právo týdenních trhů a později výročních jarmarků; v letech 1413–1772 patřilo mezi spišská města zastavená polskému panovníkovi. Charakteristické Radničné námestie je protáhlé čočkovité náměstí s radnicí, měšťanskými domy a kostelem Nanebovzatia Panny Márie. Neogotická kostelní věž byla postavena v letech 1892–1894 podle návrhu Imricha Steindla a měří 87 metrů, což z ní činí nejvyšší kostelní věž na Slovensku. Město je také východiskem do Slovenského ráje. Reprezentativní souřadnice: 48.943689,20.568331 (kostel Nanebovzatia Panny Márie, reprezentativní bod historického centra); mapový výřez Radničného námestia: 48.943689,20.568331, zoom 16. Hlavní fotografie: radnice a kostel Nanebovzatia Panny Márie; Pudelek, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://visit.spisskanovaves.eu/en/about-town/brief-history/ ; https://visit.spisskanovaves.eu/en/what-to-see/monuments/the-longest-lens-shaped-square/ ; https://visit.spisskanovaves.eu/en/about-town/virtual-tours/the-highest-church-tower-87m/ ; https://slovakia.travel/en/spisska-nova-ves ; https://commons.wikimedia.org/wiki/File:Spišská_Nová_Ves_-_centrum.jpg"
-    },
-    {
-      "id": "sk-trebisov",
-      "name": "Trebišov",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_2",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/trebisov",
-      "source_file": "functions/[lang]/places/slovakia/trebisov.js",
-      "coordinates": {
-        "lat": 48.6325,
-        "lon": 21.7125
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Trebišov",
-        "de": "Trebišov",
-        "en": "Trebišov",
-        "es": "Trebišov",
-        "fr": "Trebišov",
-        "it": "Trebišov",
-        "nl": "Trebišov"
-      },
-      "aliases": [
-        "Trebišov",
-        "Terebes",
-        "Felse Terebes",
-        "Trebissou",
-        "Trebisov",
-        "Trebišov, Slovakia"
-      ],
-      "created_from": "city_landing_page",
-      "discovery_scope": "global",
-      "editorial_notes": "Samostatná městská destinace v jižním Zemplíně, Košický kraj. První písemná zmínka 1254; město získalo omezená městská práva roku 1439. Středověké centrum souviselo s hradem Parič, jehož ruiny jsou v historickém městském parku. Csákyové hrad roku 1786 rozebrali a kámen použili při stavbě blízkého kaštieľa; Andrássyové jej zdědili roku 1838. Park se upravoval od poslední třetiny 18. století. Dominantou je novogotické mauzoleum Júliuse Andrássyho z roku 1893 podle návrhu Arthura Meininga; Andrássy byl prvním ministerským předsedou Uherska v letech 1867–1871. Trebišov je centrem jižního Zemplína a leží v širším zázemí Tokajské vinařské oblasti. Oficiální GPS města: 48.6325,21.7125; mapový výřez historického parku a mauzolea: 48.6221,21.7266, zoom 16. Hlavní fotografie: mauzoleum Júliuse Andrássyho; Investigatio, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.trebisov.sk/historia ; https://www.trebisov.sk/mestsky-park ; https://www.trebisov.sk/mauzoleum-grofa-juliusa-andrassyho ; https://slovakia.travel/en/trebisov ; https://commons.wikimedia.org/wiki/File:Trebisov_Andrassyovsky_kastiel_(Mausoleum)-04.JPG"
-    },
-    {
-      "id": "sk-moldava-nad-bodvou",
-      "name": "Moldava nad Bodvou",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/moldava-nad-bodvou",
-      "source_file": "functions/[lang]/places/slovakia/moldava-nad-bodvou.js",
-      "coordinates": {
-        "lat": 48.613889,
-        "lon": 21.001389
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Moldava nad Bodvou",
-        "de": "Moldava nad Bodvou",
-        "en": "Moldava nad Bodvou",
-        "es": "Moldava nad Bodvou",
-        "fr": "Moldava nad Bodvou",
-        "it": "Moldava nad Bodvou",
-        "nl": "Moldava nad Bodvou"
-      },
-      "aliases": [
-        "Moldava nad Bodvou",
-        "Moldava",
-        "Szepsi",
-        "Moldau an der Bodwa",
-        "Moldava nad Bodvou, Slovakia",
-        "Moldava nad Bodvou, okres Košice-okolie"
-      ],
-      "created_from": "city_landing_page",
-      "discovery_scope": "global",
-      "editorial_notes": "Samostatná městská destinace v okrese Košice-okolie, Košický kraj, v údolí Bodvy na styku Košické kotliny a Slovenského krasu. První písemná zmínka 1255; obchodní privilegia ve 14. století podpořila rozvoj trhu a řemesel, zejména obuvnictví. Ve sklepích se skladovalo víno a ovoce. Kostel Ducha svatého stojí na místě chrámu doloženého před rokem 1290; gotická stavba vznikla v 15. století. Reformovaný kostel na náměstí pochází z roku 1773, věž byla dokončena 1789. Dřevěná replika Szojkovy brány připomíná požár z roku 1795; kaple sv. Rocha připomíná oběti cholery z roku 1831. Město je východiskem do Slovenského krasu. Reprezentativní bod města: 48.613889, 21.001389 podle Slovakia.travel; mapový výřez historického centra u kostela Ducha svatého: 48.614561, 21.001342, zoom 16. Hlavní fotografie: kostel Ducha svatého; Rauenstein, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.moldava.sk/mesto/dejiny-mesta/ ; https://www.moldava.sk/mesto/pamiatky/rimsko-katolicky-kostol/ ; https://www.moldava.sk/mesto/pamiatky/kostol-reformovanej-cirkvi/ ; https://slovakia.travel/en/moldava-nad-bodvou ; https://commons.wikimedia.org/wiki/File:Moldava_nad_Bodvou,_kostol_svätého_Ducha.jpg"
-    },
-    {
-      "id": "sk-dobsina",
-      "name": "Dobšiná",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/dobsina",
-      "source_file": "functions/[lang]/places/slovakia/dobsina.js",
-      "coordinates": {
-        "lat": 48.82073,
-        "lon": 20.36988
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Dobšiná",
-        "de": "Dobšiná",
-        "en": "Dobšiná",
-        "es": "Dobšiná",
-        "fr": "Dobšiná",
-        "it": "Dobšiná",
-        "nl": "Dobšiná"
-      },
-      "aliases": [
-        "Dobšiná",
-        "Dobsina",
-        "Dobschau",
-        "Dobšiná, Slovakia",
-        "Dobšiná, Slovensko"
-      ],
-      "created_from": "city_landing_page",
-      "discovery_scope": "global",
-      "editorial_notes": "Samostatná městská destinace v okrese Rožňava, Košický kraj, v údolí Dobšinského potoka na jižním okraji Slovenského ráje a ve Slovenském rudohorí. Městská práva získala roku 1326, tržní privilegium 1417. Historický rozvoj určilo dobývání železných a měděných rud, později kobaltovo-niklových rud vyvážených do Anglie; město mělo hamry, hutě a vysoké pece a bylo významným centrem uherského železářství. Roku 1584 město vyplenil osmanský vpád. Evangelický kostel má středověké jádro z 15. století a fresky včetně vyobrazení Hildegardy z Bingenu. Dobšinská ledová jeskyně byla objevena Eugenem Ruffínyim roku 1870; od roku 2000 je součástí světového dědictví UNESCO Caves of Aggtelek Karst and Slovak Karst. Reprezentativní souřadnice města: 48.82073,20.36988 (GeoNames); mapový výřez historického centra u evangelického kostela: 48.819519,20.363870, zoom 16. Hlavní fotografie: evangelický kostel; IDD5000, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://dobsina.sk/en/about-dobsina ; https://dobsina.sk/en/history ; https://dobsina.sk/en/landmarks ; https://dobsina.sk/en/visiting-dobsina ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_d7e6c993-4e4f-46f9-95cd-e101202d0cda ; https://www.geonames.org/724893 ; https://commons.wikimedia.org/wiki/File:Dobsina_-_Evanjelicky_kostol_-_2023.jpg"
-    },
-    {
-      "id": "sk-velke-kapusany",
-      "name": "Veľké Kapušany",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/velke-kapusany",
-      "source_file": "functions/[lang]/places/slovakia/velke-kapusany.js",
-      "coordinates": {
-        "lat": 48.55197,
-        "lon": 22.08036
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Veľké Kapušany",
-        "de": "Veľké Kapušany",
-        "en": "Veľké Kapušany",
-        "es": "Veľké Kapušany",
-        "fr": "Veľké Kapušany",
-        "it": "Veľké Kapušany",
-        "nl": "Veľké Kapušany"
-      },
-      "aliases": [
-        "Veľké Kapušany",
-        "Velke Kapusany",
-        "Nagykapos",
-        "Nagy-Kapos",
-        "Veľké Kapušany, Slovakia",
-        "Veľké Kapušany, Slovensko"
-      ],
-      "created_from": "city_landing_page",
-      "discovery_scope": "global",
-      "editorial_notes": "Samostatná městská destinace v okrese Michalovce, Košický kraj, v historickém regionu Použie na Východoslovenské nížině mezi řekami Uh, Latorica a Laborec. První důvěryhodná písemná zmínka o sídle Copus pochází z roku 1214. Název souvisí s maďarským kapu (brána). Roku 1274 získala městská privilegia včetně svobodné volby rychtáře a plné soudní pravomoci, ve 14. století se zde konala zasedání Užské stolice, roku 1420 je doloženo označení oppidum a roku 1430 povýšení na město. Město má pestré slovenské, maďarské a rusínské dědictví. V centru stojí reformovaný kostel z konce 18. století (oficiální web města uvádí 1784; odborný památkový přehled 1787) a klasicistní kostel sv. Šimona a Judy z roku 1807. Jižní část města zasahuje do CHKO Latorica; centrální část chráněného území byla roku 1993 zařazena mezi mezinárodně významné mokřady Ramsar. Reprezentativní souřadnice města 48.55197,22.08036 (GeoNames populated place). Mapový výřez 48.5535,22.0728, zoom 15, zvolený tak, aby zahrnul reformovaný kostel i hlavní historickou oblast. Hlavní fotografie: reformovaný kostel ve Veľkých Kapušanoch; Abbalazs, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.vkapusany.sk/o-meste-0.html ; https://www.vkapusany.sk/historia-0/ll/0/sm/0/.html ; https://www.slovensko.sk/sk/institucie/o-institucii/informacie-o-obci/_0a1d8110-3301-4b7e-afe5-a057a2578b83 ; https://www.geonames.org/723265/ve-k-kapu-any.html ; https://www.pamiatkynaslovensku.sk/velke-kapusany-kalvinsky-kostol ; https://www.pamiatkynaslovensku.sk/velke-kapusany-kostol-sv-simona-a-judu ; https://commons.wikimedia.org/wiki/File:Reformed_church_in_Veľké_Kapušany_(Michalovce_District)_01.jpg Doplňkový pramen k výsadám z roku 1274: https://www.vkapusany.sk/download_file_f.php?id=1767938#page=17."
-    },
-    {
-      "id": "sk-cierna-nad-tisou",
-      "name": "Čierna nad Tisou",
-      "country_code": "SK",
-      "type": "city",
-      "significance_tier": "tier_3",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/cierna-nad-tisou",
-      "source_file": "functions/[lang]/places/slovakia/cierna-nad-tisou.js",
-      "coordinates": {
-        "lat": 48.4187995,
-        "lon": 22.0866839
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Čierna nad Tisou",
-        "de": "Čierna nad Tisou",
-        "en": "Čierna nad Tisou",
-        "es": "Čierna nad Tisou",
-        "fr": "Čierna nad Tisou",
-        "it": "Čierna nad Tisou",
-        "nl": "Čierna nad Tisou"
-      },
-      "aliases": [
-        "Čierna nad Tisou",
-        "Cierna nad Tisou",
-        "Čierna",
-        "Csernő",
-        "Tiszacsernyő",
-        "Čierna nad Tisou, Slovakia",
-        "Čierna nad Tisou, Slovensko"
-      ],
-      "created_from": "city_landing_page",
-      "discovery_scope": "global",
-      "editorial_notes": "Samostatná městská destinace v okrese Trebišov, Košický kraj, v jihovýchodním cípu Východoslovenské nížiny poblíž trojmezí Slovenska, Ukrajiny a Maďarska. Samotné moderní město vzniklo roku 1946 jako železniční překladiště pro výměnu zboží mezi Československem a Sovětským svazem; městský status získalo v roce 1968. V roce 1947 sehrálo překladiště významnou roli při přepravě obilí během velkého sucha, později se zde překládala ropa, stroje a hnojiva. Ve dnech 29. července až 1. srpna 1968 se zde konala zásadní jednání československého a sovětského vedení, známá jako jednání v Čierné nad Tisou. V katastru města jsou doloženy archeologické nálezy ze starší doby bronzové, halštatské žárové hroby a pohřebiště s jezdeckými hroby z 9.–10. století. Reprezentativní souřadnice města 48.4187995,22.0866839 (OMA/OSM centroid). Mapový výřez 48.4194086,22.0878628, zoom 15, zaměřený na železniční stanici a historické jádro. Hlavní fotografie: staniční budova v Čiernej nad Tisou; Vojtěch Dočkal, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.ciernanadtisou.sk/historia ; https://www.ciernanadtisou.sk/sucasnost ; https://www.ciernanadtisou.sk/dokumenty/phsr2021.pdf ; https://www.zsr.sk/sluzby-verejnosti/pre-cestujucich/zoznam-stanic?id=138602 ; https://hpb.univie.ac.at/themendossiers-zur-historisch-politischen-bildung/1968-prag/fachwissenschaftlicher-teil/die-politische-entwicklung/ ; https://commons.wikimedia.org/wiki/File:Čierna_nad_Tisou,Železniční_stanice.jpg"
-    },
-    {
-      "id": "sk-aggtelek-slovak-karst",
-      "name": "Jeskyně Aggteleckého krasu a Slovenského krasu",
-      "country_code": "SK",
-      "type": "natural_place",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "published",
-      "deployment_verified": true,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/aggtelek-slovak-karst",
-      "source_file": "functions/[lang]/places/slovakia/aggtelek-slovak-karst.js",
-      "coordinates": {
-        "lat": 48.58,
-        "lon": 20.51
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Jeskyně Aggteleckého krasu a Slovenského krasu",
-        "de": "Höhlen des Aggtelek- und Slowakischen Karsts",
-        "en": "Caves of Aggtelek Karst and Slovak Karst",
-        "es": "Cuevas del karst de Aggtelek y del karst eslovaco",
-        "fr": "Grottes du karst d’Aggtelek et du karst de Slovaquie",
-        "it": "Grotte del Carso di Aggtelek e del Carso Slovacco",
-        "nl": "Grotten van het Aggtelek-karst en de Slowaakse Karst"
-      },
-      "aliases": [
-        "Caves of Aggtelek Karst and Slovak Karst",
-        "Caves of Aggtelek and Slovak Karst",
-        "Aggteleki-karszt és a Szlovák-karszt barlangjai",
-        "Jaskyne Aggteleckého krasu a Slovenského krasu",
-        "Aggtelek Karst",
-        "Slovak Karst caves",
-        "UNESCO World Heritage Site 725"
-      ],
-      "editorial_notes": "Samostatná přeshraniční přírodní destinace UNESCO na území Maďarska a Slovenska. Route je vedena pod Slovenskem podle produkční sekvence; stránka popisuje společný maďarsko-slovenský celek. Nejde o podstránku malého města ani lokální památku: parent_id null, discovery_scope global. Reprezentativní bod 48.58, 20.51 a mapový výřez zoom 9 zahrnují širší krasovou oblast včetně přeshraničního kontextu.",
-      "created_from": "SEO_SEQUENCE.md item 228",
-      "discovery_scope": "global"
-    },
-    {
-      "id": "sk-vihorlatsky-prales",
-      "name": "Vihorlatský prales – UNESCO",
-      "country_code": "SK",
-      "type": "natural_place",
-      "significance_tier": "tier_1",
-      "record_status": "active",
-      "publication_status": "source_implemented",
-      "deployment_verified": false,
-      "indexing_status": "unknown",
-      "route": "/places/slovakia/vihorlatsky-prales",
-      "source_file": "functions/[lang]/places/slovakia/vihorlatsky-prales.js",
-      "coordinates": {
-        "lat": 48.916,
-        "lon": 22.185
-      },
-      "parent_id": null,
-      "supported_languages": [
-        "cs",
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "nl"
-      ],
-      "localized_names": {
-        "cs": "Vihorlatský prales – UNESCO",
-        "de": "Urwald von Vihorlat – UNESCO",
-        "en": "Vihorlat Primeval Forest – UNESCO",
-        "es": "Bosque primario de Vihorlat – UNESCO",
-        "fr": "Forêt primaire de Vihorlat – UNESCO",
-        "it": "Foresta primaria di Vihorlat – UNESCO",
-        "nl": "Oerbos van Vihorlat – UNESCO"
-      },
-      "aliases": [
-        "Vihorlat",
-        "Vihorlat Primeval Forest",
-        "Vihorlatský prales",
-        "Vihorlat UNESCO beech forest",
-        "Vihorlat component of Ancient and Primeval Beech Forests"
-      ],
-      "editorial_notes": "Samostatná přírodní destinace a slovenská komponenta přeshraničního statku UNESCO Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe. Reprezentativní bod 48.916,22.185 odpovídá oficiálním souřadnicím komponenty Vihorlat v mapě UNESCO. Jádro přírodní rezervace není běžně přístupné veřejnosti; text návštěvníky směruje pouze k okolní krajině a značeným trasám. Nejde o podstránku města ani lokální památku: parent_id null, discovery_scope global. Hero fotografie zobrazuje jezero Morské oko a zalesněnou krajinu širšího chráněného území, nikoli samotné jádro pralesa. Oficiální název slovenské komponenty v mapě UNESCO je Vihorlat; označení Vihorlatský prales se používá pro lesní lokalitu v tomto pohoří. Fotografie Morského oka představuje okolní chráněnou krajinu, nikoli nepřístupné jádro pralesa.",
-      "created_from": "SEO_SEQUENCE.md item 229",
       "discovery_scope": "global"
     }
   ],
