@@ -35,10 +35,11 @@ jobs:
           PUSH_BEFORE: ${{ github.event.before }}
           PULL_REQUEST_BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.sha }}
+          GITHUB_REF: ${{ github.ref }}
         run: |
           if [ "$EVENT_NAME" = "pull_request" ]; then
             node scripts/testing/select-tests.mjs "$PULL_REQUEST_BASE_SHA" "$HEAD_SHA" --github-output "$GITHUB_OUTPUT"
-          elif [ "$EVENT_NAME" = "schedule" ] || [ "$EVENT_NAME" = "workflow_dispatch" ] || [ -z "$PUSH_BEFORE" ] || [ "$PUSH_BEFORE" = "0000000000000000000000000000000000000000" ]; then
+          elif [ "$EVENT_NAME" = "schedule" ] || [ "$EVENT_NAME" = "workflow_dispatch" ] || { [ "$EVENT_NAME" = "push" ] && [ "$GITHUB_REF" = "refs/heads/main" ] && { [ -z "$PUSH_BEFORE" ] || [ "$PUSH_BEFORE" = "0000000000000000000000000000000000000000" ]; }; }; then
             {
               echo "test_files="
               echo "contract_slugs="
@@ -47,8 +48,12 @@ jobs:
               echo "run_full_geography=true"
               echo "run_build=true"
               echo "skip_application_checks=false"
-              echo "reasons=scheduled, manually requested, or initial full audit"
+              echo "reasons=scheduled, manually requested, or initial main-branch audit"
             } >> "$GITHUB_OUTPUT"
+          elif [ "$EVENT_NAME" = "push" ] && [ "$GITHUB_REF" != "refs/heads/main" ] && { [ -z "$PUSH_BEFORE" ] || [ "$PUSH_BEFORE" = "0000000000000000000000000000000000000000" ]; }; then
+            git fetch origin main
+            BASE_SHA="$(git merge-base origin/main "$HEAD_SHA")"
+            node scripts/testing/select-tests.mjs "$BASE_SHA" "$HEAD_SHA" --github-output "$GITHUB_OUTPUT"
           else
             node scripts/testing/select-tests.mjs "$PUSH_BEFORE" "$HEAD_SHA" --github-output "$GITHUB_OUTPUT"
           fi
