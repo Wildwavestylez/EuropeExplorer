@@ -451,6 +451,7 @@ export const CURRENT_DESTINATION_PAGES = Object.freeze([
   { file: 'austria/marchegg.js', slug: '/places/austria/marchegg', name: 'Marchegg', lat: '48.281730', lon: '16.906690', mapLat: '48.281730', mapLon: '16.906690', entityType: 'City' },
   { file: 'austria/strasshof-an-der-nordbahn.js', slug: '/places/austria/strasshof-an-der-nordbahn', name: 'Strasshof an der Nordbahn', lat: '48.325990', lon: '16.671540', mapLat: '48.325990', mapLon: '16.671540', entityType: 'City' },
   { file: 'austria/zistersdorf.js', slug: '/places/austria/zistersdorf', name: 'Zistersdorf', lat: '48.545458', lon: '16.763361', mapLat: '48.545458', mapLon: '16.763361', entityType: 'City' },
+  { file: 'austria/drosendorf-zissersdorf.js', slug: '/places/austria/drosendorf-zissersdorf', name: 'Drosendorf-Zissersdorf', lat: '48.868000', lon: '15.621300', mapLat: '48.868000', mapLon: '15.621300', entityType: 'City' },
 ])
 
 export function inspectDestinationHtml(html, { locale, slug, name, lat, lon, mapLat = lat, mapLon = lon, entityType = 'City', photoPolicy = 'required' }) {
