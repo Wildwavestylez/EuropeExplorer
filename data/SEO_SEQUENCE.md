@@ -300,7 +300,7 @@ První společně potvrzené destinace v pořadí výroby:
 283. Schwechat — HOTOVO
 284. Fischamend — HOTOVO
 285. Mannersdorf am Leithagebirge — HOTOVO
-286. Římské město Carnuntum
+286. Římské město Carnuntum — HOTOVO
 287. Deutsch-Wagram
 288. Groß-Enzersdorf
 289. Marchegg
