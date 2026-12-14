@@ -1,5 +1,5 @@
 {
-  "registry_version": 767,
+  "registry_version": 768,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -25473,7 +25473,53 @@
       "editorial_notes": "Samostatná městská destinace v okrese Horn v Dolním Rakousku, v údolí řeky Kamp. Dominantou je hrad Gars v Thunau am Kamp, jedna z nejstarších hradních lokalit Rakouska, založená v 11. století. Babenberkové zde měli jedno ze svých sídel; obec uvádí pobyt Leopolda II. v letech 1075–1095. Hrad byl později přestavěn, po staletích chátrání se stal kulturním areálem a obnovená severní věž byla znovu zpřístupněna v roce 2017. Městečko je známé také jako historické letovisko: otevření Kamptalské dráhy roku 1889 usnadnilo příjezd hostů z Vídně, kolem roku 1900 patřil Gars k nejznámějším letním destinacím Dolního Rakouska a Kurpark byl otevřen roku 1908. S místem je spojen skladatel Franz von Suppè, který zde pracoval na operetě Boccaccio. Reprezentativní mapový bod centra: 48.59462,15.65692; mapový výřez zoom 15. Hero fotografie: C.Stadler/Bwag, Gars am Kamp - Panorama.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.gars.gv.at/GemeindeLeben/Gemeinde/Geschichte ; https://gars.gv.at/Burg_Gars ; https://www.gars.at/Service/Tourismus ; https://www.gars.at/GemeindeLeben/Freizeit/Kunst/Kultur/Museum ; https://commons.wikimedia.org/wiki/File:Gars_am_Kamp_-_Panorama.JPG.",
       "created_from": "SEO_SEQUENCE.md item 304",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-stockerau",
+      "name": "Stockerau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/stockerau",
+      "source_file": "functions/[lang]/places/austria/stockerau.js",
+      "coordinates": {
+        "lat": 48.3861,
+        "lon": 16.2113
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Stockerau",
+        "de": "Stockerau",
+        "en": "Stockerau",
+        "es": "Stockerau",
+        "fr": "Stockerau",
+        "it": "Stockerau",
+        "nl": "Stockerau"
+      },
+      "aliases": [
+        "Stockerau",
+        "Stadtgemeinde Stockerau",
+        "Stockerau, Niederösterreich",
+        "Stockerau, Lower Austria",
+        "Stockerau, Weinviertel"
+      ],
+      "editorial_notes": "Samostatná městská destinace v okrese Korneuburg v Dolním Rakousku na okraji Weinviertelu nedaleko Dunaje. První písemná zmínka pochází z roku 1012 v souvislosti se sv. Kolomanem; farnost je doložena roku 1014. Císař Friedrich III. udělil Stockerau tržní právo 5. dubna 1465. Dominantou historického centra je 88 metrů vysoká barokní věž farního kostela sv. Štěpána, vystavěná v letech 1722–1725; loď kostela následovala 1777–1778. Železniční trať z Jedlesee byla otevřena roku 1841. Stockerau se spojilo s Grafendorfem a 29. srpna 1893 získalo městský status. Básník Nikolaus Lenau zde žil u dědečka v letech 1818–1822 a podle městské historie ho mohly inspirovat okolní dunajské luhy k Schilflieder. Mapový bod Stadtpfarrkirche St. Stephan: 48.386100, 16.211300; zoom 17. Hero fotografie: C. Stadler/Bwag, Stockerau.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.stockerau.at/Geschichte_der_Stadt_Stockerau ; https://www.stockerau.at/Kirchengeschichte ; https://www.stockerau.at/Stadtpfarrkirche ; https://commons.wikimedia.org/wiki/File:Stockerau.JPG.",
+      "created_from": "SEO_SEQUENCE.md item 305",
+      "discovery_scope": "global"
     }
   ],
-  "version": 705
+  "version": 706
 }
