@@ -8,6 +8,7 @@ const loaders = {
   "at-karlskirche": () => import("../../data/geography/local-relations/at-karlskirche.json", { assert: { type: "json" } }),
   "at-kunsthistorisches-museum": () => import("../../data/geography/local-relations/at-kunsthistorisches-museum.json", { assert: { type: "json" } }),
   "at-museumsquartier": () => import("../../data/geography/local-relations/at-museumsquartier.json", { assert: { type: "json" } }),
+  "at-musikverein": () => import("../../data/geography/local-relations/at-musikverein.json", { assert: { type: "json" } }),
   "at-prater": () => import("../../data/geography/local-relations/at-prater.json", { assert: { type: "json" } }),
   "at-schoenbrunn": () => import("../../data/geography/local-relations/at-schoenbrunn.json", { assert: { type: "json" } }),
   "at-spanish-riding-school": () => import("../../data/geography/local-relations/at-spanish-riding-school.json", { assert: { type: "json" } }),
