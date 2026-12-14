@@ -1,5 +1,5 @@
 {
-  "registry_version": 758,
+  "registry_version": 759,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -25043,6 +25043,53 @@
       ],
       "editorial_notes": "Samostatná městská destinace a nejsevernější město Rakouska v horním Waldviertelu, nikoli podstránka zámku ani jezera Herrensee. Hradní osada vzniklá jako pohraniční opěrný bod na středověké cestě do Čech je poprvé písemně doložena roku 1215; první urkundliche Stadtnennung pochází z 9. 7. 1386. Zámecký areál má středověké jádro s okrouhlou věží; fortifikace se uvádí již roku 1260, zámek je soukromým sídlem rodiny Seilern-Aspang a není veřejně přístupný. Nový zámek byl vybudován v 18. století. Litschau je spojeno s Kasparem Schrammelem (1811–1896), otcem hudebníků bratří Schrammelů; Schrammel.Klang.Festival a divadelní festival Hin & Weg se konají v kulturním prostředí Herrensee. Herrenseetheater stojí u jezera a pořádá koncerty a představení. Město má od roku 2007 status Luftkurort. Reprezentativní bod historického centra/Stadtplatz 48.944339,15.045639; mapový výřez zoom 16. Hero fotografie starého zámku Litschau, autor C.Stadler/Bwag, Wikimedia Commons, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Litschau_-_altes_Schloss.JPG. Zdroje: https://www.gedaechtnisdeslandes.at/orte/ort/litschau/ ; https://www.gedaechtnisdeslandes.at/chronik/chronik/erste-urkundliche-stadtnennung-von-litschau/ ; https://www.litschau.at/Kultur_Tourismus/Schloss_Litschau ; https://www.litschau.at/Kultur_Tourismus/Luftkurort ; https://www.litschau.at/Kultur_Tourismus/Herrenseetheater ; https://www.litschau.at/Schrammel_Klang_Festival_7 ; https://commons.wikimedia.org/wiki/File:Litschau_-_altes_Schloss.JPG. Mapový výřez stránky je zaměřen na historický Stadtplatz.",
       "created_from": "SEO_SEQUENCE.md item 295",
+      "discovery_scope": "global"
+    },
+    {
+      "id": "at-schrems",
+      "name": "Schrems",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/schrems",
+      "source_file": "functions/[lang]/places/austria/schrems.js",
+      "coordinates": {
+        "lat": 48.7835,
+        "lon": 15.0685
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Schrems",
+        "de": "Schrems",
+        "en": "Schrems",
+        "es": "Schrems",
+        "fr": "Schrems",
+        "it": "Schrems",
+        "nl": "Schrems"
+      },
+      "aliases": [
+        "Schrems",
+        "Schrems, Niederösterreich",
+        "Schrems, Lower Austria",
+        "Schrems, Austria",
+        "Schrems, Waldviertel",
+        "Granitstadt Schrems"
+      ],
+      "editorial_notes": "Samostatná městská destinace v severním Waldviertelu, nikoli podstránka přírodního parku Hochmoor ani návštěvnického centra UnterWasserReich. Jméno Schremelize je písemně doloženo roku 1179 a může souviset se slovanským označením potoka Braunau. Žulové podloží dalo městu označení Granitstadt a po generace podporovalo kamenictví a průmysl tvrdého kamene. Roku 1582 udělil císař Rudolf II. trhu erb se dvěma propletenými korunovanými hady; zámek Schrems byl postaven roku 1635. Schrems získal městská práva roku 1936. Přírodní park Hochmoor představuje obnovovaná rašeliniště a mokřadní krajinu; Himmelsleiter je dřevěná vyhlídková věž dokončená roku 2002, s plošinou přibližně 18,4 m nad okolním terénem. UnterWasserReich je návštěvnické centrum věnované vodním a mokřadním ekosystémům. Kulturní charakter doplňuje Kunstmuseum Waldviertel a Waldviertler Hoftheater v Pürbachu. Reprezentativní bod: Hauptplatz 48.7835,15.0685, zoom 16. Hero fotografie: Falk2, J35 537 Hochmoor Schrems, Himmelsleiter.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.schrems.at/-/historie ; https://www.schrems.at/Stadtamt/Buergerservice/destination-schrems ; https://www.niederoesterreich.at/gemeinde/schrems ; https://www.gedaechtnisdeslandes.at/orte/ort/schrems ; https://www.bmluk.gv.at/im-fokus/bildung/lehrpfade/niederoesterreich/schremser-hochmoor.html ; https://commons.wikimedia.org/wiki/File:J35_537_Hochmoor_Schrems,_Himmelsleiter.jpg.",
+      "created_from": "SEO_SEQUENCE.md item 296",
       "discovery_scope": "global"
     }
   ],
