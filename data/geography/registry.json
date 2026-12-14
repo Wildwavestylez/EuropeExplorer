@@ -1,5 +1,5 @@
 {
-  "registry_version": 788,
+  "registry_version": 789,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -26251,7 +26251,53 @@
       ],
       "editorial_notes": "Samostatná přírodní destinace v přírodním parku Ötscher-Tormäuer. Soutěsky vznikaly působením Ötscherbachu a Erlaufu po tisíciletí; charakteristické jsou vápencové stěny, peřeje, lávky a vodopády Lassingfall, Mirafall a Schleierfall. Historické stezky navazují na práci dřevorubců a plavení dřeva. Hlavní přístup vede z Wienerbrucku od Ötscher-Basis; trasa může pokračovat k Mitterbachu, odkud je možné využít Mariazellerbahn. Reprezentativní bod 47.844479,15.251282 v prostoru soutěsek je doložen geolokací fotografie Ötscherbachu; mapový zoom 15. Hero foto: Haeferl, Naturpark Ötscher-Tormäuer - Ötscherbach - 02.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.naturpark-oetscher.at/die-oetschergraeben ; https://www.mostviertel.at/en/excursions/oetschergraeben ; https://www.mariazell.at/sommer/wandern/wanderwege/otschergraben/ ; https://commons.wikimedia.org/wiki/File:Naturpark_%C3%96tscher-Torm%C3%A4uer_-_%C3%96tscherbach_-_02.jpg",
       "created_from": "SEO_SEQUENCE.md item 320"
+    },
+    {
+      "id": "at-falkenschlucht",
+      "name": "Falkenschlucht",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/falkenschlucht",
+      "source_file": "functions/[lang]/places/austria/falkenschlucht.js",
+      "coordinates": {
+        "lat": 47.86336,
+        "lon": 15.443998
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Falkenschlucht",
+        "de": "Falkenschlucht",
+        "en": "Falkenschlucht Gorge",
+        "es": "Garganta Falkenschlucht",
+        "fr": "Gorges de Falkenschlucht",
+        "it": "Gola della Falkenschlucht",
+        "nl": "Falkenschluchtkloof"
+      },
+      "aliases": [
+        "Falkenschlucht bei Türnitz",
+        "Falkenschlucht mit Nixluke",
+        "Falkenschlucht Türnitz",
+        "Falkenschlucht Gorge",
+        "Falkenschluchtklamm"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace a přírodní památka jižně od Türnitzu v Dolním Rakousku. Soutěska na Retzbachu je přibližně 600 m dlouhá, 6–20 m široká a její skalní stěny dosahují až 100 m; průchod zabere přibližně 30 minut. Falkenschlucht a Nixhöhle byly vyhlášeny přírodní památkou roku 1957. K Nixhöhle vede asi desetiminutová odbočka, u vstupu se nachází také Innerebengrotte s celoročně tekoucím pramenem. Přístup od parkoviště Eisernes Tor vede podél Retzbachu přibližně hodinu pěšky. Reprezentativní bod 47.863360,15.443998 je ověřen geolokací fotografie Falkenschlucht na Wikimedia Commons; mapový zoom 16. Hero fotografie: Duke of W4, Falkenschlucht bei Türnitz 01 2015-06.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.tuernitz.gv.at/Tourismus/Entdecken/Falkenschlucht ; https://www.niederoesterreich.at/ausflug-freizeit/falkenschlucht-tuernitz ; https://commons.wikimedia.org/wiki/File:Falkenschlucht_bei_Türnitz_01_2015-06.jpg",
+      "created_from": "SEO_SEQUENCE.md item 321",
+      "discovery_scope": "global"
     }
   ],
-  "version": 710
+  "version": 711
 }
