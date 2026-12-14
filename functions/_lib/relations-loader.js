@@ -52,6 +52,7 @@ const loaders = {
   "at-stift-heiligenkreuz": () => import("../../data/geography/relations/at-stift-heiligenkreuz.json", { assert: { type: "json" } }),
   "at-stockerau": () => import("../../data/geography/relations/at-stockerau.json", { assert: { type: "json" } }),
   "at-strasshof-an-der-nordbahn": () => import("../../data/geography/relations/at-strasshof-an-der-nordbahn.json", { assert: { type: "json" } }),
+  "at-traisen": () => import("../../data/geography/relations/at-traisen.json", { assert: { type: "json" } }),
   "at-traiskirchen": () => import("../../data/geography/relations/at-traiskirchen.json", { assert: { type: "json" } }),
   "at-tulln-an-der-donau": () => import("../../data/geography/relations/at-tulln-an-der-donau.json", { assert: { type: "json" } }),
   "at-vienna": () => import("../../data/geography/relations/at-vienna.json", { assert: { type: "json" } }),
