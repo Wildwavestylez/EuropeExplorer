@@ -17,6 +17,7 @@ test("Turniansky Castle has seven localized SSR pages in the Moldava nad Bodvou 
  assert.equal(destination.type,"landmark");
  assert.equal(destination.parent_id,"sk-moldava-nad-bodvou");
  assert.ok(destination.editorial_notes.includes("48.610970,20.874540"),"registry records the verified monument location");
+ assert.ok(destination.editorial_notes.includes("806-449/1"),"protected monument inventory number is documented");
  assert.equal(destination.discovery_scope,"local_cluster");
  assert.equal(destination.local_discovery_mode,"nearest_eight");
  assert.equal(destination.local_discovery_group,"landmarks");
