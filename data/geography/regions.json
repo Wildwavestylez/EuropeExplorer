@@ -1,5 +1,5 @@
 {
-  "registry_version": 508,
+  "registry_version": 509,
   "purpose": "Curated registry of regional hub pages for Europe Explorer. Separate from destination pages and the interactive map dataset. Membership is explicit and may overlap.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -1589,7 +1589,7 @@
       ],
       "type": "administrative",
       "record_status": "active",
-      "publication_status": "source_implemented",
+      "publication_status": "published",
       "destination_ids": [],
       "child_region_ids": [],
       "supported_languages": [
@@ -1634,7 +1634,7 @@
       "created_from": "austria_regional_hub",
       "route": "/places/austria/lower-austria",
       "source_file": "functions/[lang]/places/austria/lower-austria.js",
-      "deployment_verified": false,
+      "deployment_verified": true,
       "indexing_status": "unknown"
     }
   ]
