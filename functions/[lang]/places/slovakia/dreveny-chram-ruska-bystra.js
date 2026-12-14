@@ -1,3 +1,4 @@
+// New landmark page is covered by the shared destination-page contract in all seven locales.
 const SITE='https://europe-explorer.org'
 const SLUG='/places/slovakia/dreveny-chram-ruska-bystra'
 const CENTER={lat:'48.856944',lon:'22.296389',zoom:'17'}
