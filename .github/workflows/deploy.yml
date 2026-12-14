@@ -63,6 +63,7 @@ jobs:
         run: npm install
 
       - name: Synchronize spatial shards with destination registry
+        id: sync
         if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
         run: |
           node --input-type=module <<'NODE'
@@ -70,6 +71,7 @@ jobs:
           import { execFileSync } from 'node:child_process'
 
           const read = path => JSON.parse(fs.readFileSync(path, 'utf8'))
+          const setIncremental = value => fs.appendFileSync(process.env.GITHUB_OUTPUT, 'incremental=' + value + '\\n')
           const registry = read('data/geography/registry.json')
           const spatial = read('data/geography/spatial/manifest.json')
           const sourceIndex = read('data/geography/spatial/source-index/manifest.json')
@@ -84,6 +86,7 @@ jobs:
             execFileSync('npm', ['run', 'geography:spatial:build'], {stdio: 'inherit'})
             execFileSync('npm', ['run', 'geography:source-index:build'], {stdio: 'inherit'})
             execFileSync('npm', ['run', 'geography:generate'], {stdio: 'inherit'})
+            setIncremental('false')
             process.exit(0)
           }
 
@@ -94,6 +97,7 @@ jobs:
             && sourceIndex.source_count === eligible.length
           ) {
             console.log('Spatial and source-index manifests already match the registry.')
+            setIncremental('false')
             process.exit(0)
           }
 
@@ -118,11 +122,13 @@ jobs:
             )
             execFileSync('npm', ['run', 'geography:spatial:build'], {stdio: 'inherit'})
             execFileSync('npm', ['run', 'geography:source-index:build'], {stdio: 'inherit'})
+            setIncremental('false')
             process.exit(0)
           }
 
           console.log('Incrementally integrating ' + missing[0].id + ' into the spatial network.')
           execFileSync('node', ['scripts/geography/generate-relations.mjs', '--add', missing[0].id], {stdio: 'inherit'})
+          setIncremental('true')
           NODE
 
       - name: Verify spatial and source-index shard data
@@ -130,7 +136,7 @@ jobs:
         run: npm run geography:spatial:check && npm run geography:source-index:check
 
       - name: Regenerate full nearest-eight network from spatial shards
-        if: steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')
+        if: (steps.plan.outputs.run_spatial == 'true' || steps.plan.outputs.run_full_geography == 'true' || (github.event_name == 'push' && github.ref != 'refs/heads/main')) && steps.sync.outputs.incremental != 'true'
         run: npm run geography:generate
 
       - name: Generate isolated local landmark nearest-eight graph
