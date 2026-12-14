@@ -1,5 +1,5 @@
 {
-  "registry_version": 790,
+  "registry_version": 791,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -26297,6 +26297,54 @@
       "editorial_notes": "Samostatná přírodní destinace a přírodní památka jižně od Türnitzu v Dolním Rakousku. Soutěska na Retzbachu je přibližně 600 m dlouhá, 6–20 m široká a její skalní stěny dosahují až 100 m; průchod zabere přibližně 30 minut. Falkenschlucht a Nixhöhle byly vyhlášeny přírodní památkou roku 1957. K Nixhöhle vede asi desetiminutová odbočka, u vstupu se nachází také Innerebengrotte s celoročně tekoucím pramenem. Přístup od parkoviště Eisernes Tor vede podél Retzbachu přibližně hodinu pěšky. Reprezentativní bod 47.863360,15.443998 je ověřen geolokací fotografie Falkenschlucht na Wikimedia Commons; mapový zoom 16. Hero fotografie: Duke of W4, Falkenschlucht bei Türnitz 01 2015-06.jpg, Wikimedia Commons, CC BY-SA 3.0 AT. Zdroje: https://www.tuernitz.gv.at/Tourismus/Entdecken/Falkenschlucht ; https://www.niederoesterreich.at/ausflug-freizeit/falkenschlucht-tuernitz ; https://commons.wikimedia.org/wiki/File:Falkenschlucht_bei_Türnitz_01_2015-06.jpg Protože Türnitz zatím nemá vlastní registrovanou landing page, je Falkenschlucht vedena jako samostatná destinace v globální síti objevování.",
       "created_from": "SEO_SEQUENCE.md item 321",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-erlaufsee",
+      "name": "Erlaufsee",
+      "country_code": "AT",
+      "type": "natural_place",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/erlaufsee",
+      "source_file": "functions/[lang]/places/austria/erlaufsee.js",
+      "coordinates": {
+        "lat": 47.79269,
+        "lon": 15.27172
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Erlaufsee",
+        "de": "Erlaufsee",
+        "en": "Lake Erlauf",
+        "es": "Lago Erlaufsee",
+        "fr": "Lac Erlaufsee",
+        "it": "Lago Erlaufsee",
+        "nl": "Erlaufsee"
+      },
+      "aliases": [
+        "Erlaufsee",
+        "Erlafsee",
+        "Lake Erlauf",
+        "Lago Erlaufsee",
+        "Lac Erlaufsee",
+        "Erlaufsee Mariazell",
+        "Erlaufsee Mitterbach"
+      ],
+      "editorial_notes": "Samostatná přírodní destinace – horské jezero na hranici Dolního Rakouska a Štýrska, přibližně 3 km severozápadně od Mariazellu a pod Gemeindealpe. Hranice spolkových zemí prochází přímo jezerem; protéká jím horní tok Große Erlauf. Vodní plocha má přibližně 58 ha, délku asi 1,5 km a maximální hloubku kolem 38 m; nadmořská výška hladiny se podle zdrojů pohybuje přibližně kolem 827–835 m. Je oblíbené pro koupání, potápění, rybaření, plavbu na člunech a pěší okruh kolem břehu. Severní břeh navazuje na evropské chráněné území Ötscher-Dürrenstein. Reprezentativní mapový bod 47.79269,15.27172 odpovídá poloze jezera podle mapových dat; mapový výřez zoom 14. Hero fotografie: Thomas2006, Erlaufsee mit Gemeindealpe.JPG, Wikimedia Commons, autor uvolnil dílo do public domain. Zdroje: https://www.erlaufsee.eu/erlaufsee.html ; https://www.naturpark-oetscher.at/en/ausflug-freizeit/lake-erlauf ; https://www.mariazell.at/sommer/der-erlaufsee/ ; https://www.ages.at/fileadmin/badegewaesser/pdf/AT2230001800140010.pdf ; https://commons.wikimedia.org/wiki/File:Erlaufsee_mit_Gemeindealpe.JPG. Protože jezero leží na hranici Dolního Rakouska a Štýrska, nemá jedinou regionální rodičovskou stránku; zůstává samostatnou destinací v globální síti objevování.",
+      "created_from": "SEO_SEQUENCE.md item 322"
     }
   ],
   "version": 712
