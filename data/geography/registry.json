@@ -1,5 +1,5 @@
 {
-  "registry_version": 630,
+  "registry_version": 631,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -21598,6 +21598,53 @@
       "created_from": "city_landing_page",
       "discovery_scope": "global",
       "editorial_notes": "Samostatná městská destinace na Spiši v Košickém kraji. První písemná zmínka z roku 1268 pod jménem Villa Nova; město vzniklo spojením starší slovanské osady Iglov a novější vsi německých kolonistů. Od konce 14. století mělo právo týdenních trhů a později výročních jarmarků; v letech 1413–1772 patřilo mezi spišská města zastavená polskému panovníkovi. Charakteristické Radničné námestie je protáhlé čočkovité náměstí s radnicí, měšťanskými domy a kostelem Nanebovzatia Panny Márie. Neogotická kostelní věž byla postavena v letech 1892–1894 podle návrhu Imricha Steindla a měří 87 metrů, což z ní činí nejvyšší kostelní věž na Slovensku. Město je také východiskem do Slovenského ráje. Reprezentativní souřadnice: 48.943689,20.568331 (kostel Nanebovzatia Panny Márie, reprezentativní bod historického centra); mapový výřez Radničného námestia: 48.943689,20.568331, zoom 16. Hlavní fotografie: radnice a kostel Nanebovzatia Panny Márie; Pudelek, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://visit.spisskanovaves.eu/en/about-town/brief-history/ ; https://visit.spisskanovaves.eu/en/what-to-see/monuments/the-longest-lens-shaped-square/ ; https://visit.spisskanovaves.eu/en/about-town/virtual-tours/the-highest-church-tower-87m/ ; https://slovakia.travel/en/spisska-nova-ves ; https://commons.wikimedia.org/wiki/File:Spišská_Nová_Ves_-_centrum.jpg"
+    },
+    {
+      "id": "sk-trebisov",
+      "name": "Trebišov",
+      "country_code": "SK",
+      "type": "city",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/trebisov",
+      "source_file": "functions/[lang]/places/slovakia/trebisov.js",
+      "coordinates": {
+        "lat": 48.6325,
+        "lon": 21.7125
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Trebišov",
+        "de": "Trebišov",
+        "en": "Trebišov",
+        "es": "Trebišov",
+        "fr": "Trebišov",
+        "it": "Trebišov",
+        "nl": "Trebišov"
+      },
+      "aliases": [
+        "Trebišov",
+        "Terebes",
+        "Felse Terebes",
+        "Trebissou",
+        "Trebisov",
+        "Trebišov, Slovakia"
+      ],
+      "created_from": "city_landing_page",
+      "discovery_scope": "global",
+      "editorial_notes": "Samostatná městská destinace v jižním Zemplíně, Košický kraj. První písemná zmínka 1254; město získalo omezená městská práva roku 1439. Středověké centrum souviselo s hradem Parič, jehož ruiny jsou v historickém městském parku. Csákyové hrad roku 1786 rozebrali a kámen použili při stavbě blízkého kaštieľa; Andrássyové jej zdědili roku 1838. Park se upravoval od poslední třetiny 18. století. Dominantou je novogotické mauzoleum Júliuse Andrássyho z roku 1893 podle návrhu Arthura Meininga; Andrássy byl prvním ministerským předsedou Uherska v letech 1867–1871. Trebišov je centrem jižního Zemplína a leží v širším zázemí Tokajské vinařské oblasti. Oficiální GPS města: 48.6325,21.7125; mapový výřez historického parku a mauzolea: 48.6221,21.7266, zoom 16. Hlavní fotografie: mauzoleum Júliuse Andrássyho; Investigatio, Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.trebisov.sk/historia ; https://www.trebisov.sk/mestsky-park ; https://www.trebisov.sk/mauzoleum-grofa-juliusa-andrassyho ; https://slovakia.travel/en/trebisov ; https://commons.wikimedia.org/wiki/File:Trebisov_Andrassyovsky_kastiel_(Mausoleum)-04.JPG"
     }
   ],
   "version": 552
