@@ -1,5 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import registry from '../../data/geography/registry.json' with { type: 'json' }
 import regions from '../../data/geography/regions.json' with { type: 'json' }
 import { getDestinationRelations } from '../../functions/_lib/relations-loader.js'
@@ -14,6 +15,7 @@ const mapLon = '21.001342'
 const route = await import('../../functions/[lang]/places/slovakia/moldava-nad-bodvou.js')
 const destination = registry.destinations.find(item => item.id === 'sk-moldava-nad-bodvou')
 const region = regions.regions.find(item => item.id === 'sk-kosice-region')
+const sitemap = readFileSync(new URL('../../public/sitemap.xml', import.meta.url), 'utf8')
 
 function extractStory(html) {
   const sectionStart = html.indexOf('<section class="story"')
@@ -70,6 +72,7 @@ test('All seven Moldava nad Bodvou pages satisfy the shared SSR, SEO, map, image
     assert.ok(html.includes('Moldava_nad_Bodvou%2C_kostol_sv%C3%A4t%C3%A9ho_Ducha'), locale + ' includes the verified watchtower photograph')
     assert.ok(html.includes('Rauenstein') && html.includes('CC BY-SA 3.0'), locale + ' credits the photographer and licence')
     assert.ok(html.includes('https://creativecommons.org/licenses/by-sa/3.0/'), locale + ' links to the licence')
+    assert.ok(sitemap.includes('https://europe-explorer.org/' + locale + slug), locale + ' sitemap entry')
     assert.ok(html.includes('href="/' + locale + '/places/slovakia"'), locale + ' links to the Slovakia country guide')
     assert.ok(html.includes('href="/' + locale + region.route + '"'), locale + ' links to the Košice regional guide')
     assert.ok(html.includes('country=SK&lat=' + mapLat + '&lon=' + mapLon + '&zoom=16&lang=' + locale), locale + ' map deep link is correctly framed')
