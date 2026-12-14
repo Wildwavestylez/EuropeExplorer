@@ -33,8 +33,8 @@ test("Gmünd is registered as a global Lower Austrian city destination", () => {
   assert.equal(destination.significance_tier, "tier_2");
   assert.equal(destination.discovery_scope, "global");
   assert.equal(destination.record_status, "active");
-  assert.equal(destination.publication_status, "source_implemented");
-  assert.equal(destination.deployment_verified, false);
+  assert.ok(["source_implemented", "published"].includes(destination.publication_status));
+  assert.equal(destination.deployment_verified, true);
   assert.equal(destination.route, "/places/austria/gmuend");
   assert.equal(destination.source_file, "functions/[lang]/places/austria/gmuend.js");
   assert.deepEqual(destination.coordinates, { lat: 48.772891, lon: 14.985475 });

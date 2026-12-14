@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-weitra",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schrems",
+        "name": "Schrems",
+        "route": "/places/austria/schrems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "de": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schrems",
+        "name": "Schrems",
+        "route": "/places/austria/schrems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "en": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schrems",
+        "name": "Schrems",
+        "route": "/places/austria/schrems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "es": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schrems",
+        "name": "Schrems",
+        "route": "/places/austria/schrems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schrems",
+        "name": "Schrems",
+        "route": "/places/austria/schrems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "it": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schrems",
+        "name": "Schrems",
+        "route": "/places/austria/schrems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 10
+      },
+      {
+        "id": "at-schrems",
+        "name": "Schrems",
+        "route": "/places/austria/schrems",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 16
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 23
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 24
+      },
+      {
+        "id": "at-heidenreichstein",
+        "name": "Heidenreichstein",
+        "route": "/places/austria/heidenreichstein",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 25
+      },
+      {
+        "id": "at-litschau",
+        "name": "Litschau",
+        "route": "/places/austria/litschau",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-kaplice",
+        "name": "Kaplice",
+        "route": "/places/czechia/kaplice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 31
+      }
+    ]
+  }
+}

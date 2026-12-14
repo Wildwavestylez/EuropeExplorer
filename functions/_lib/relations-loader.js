@@ -43,6 +43,7 @@ const loaders = {
   "at-vienna": () => import("../../data/geography/relations/at-vienna.json", { assert: { type: "json" } }),
   "at-waidhofen-an-der-thaya": () => import("../../data/geography/relations/at-waidhofen-an-der-thaya.json", { assert: { type: "json" } }),
   "at-waidhofen-an-der-ybbs": () => import("../../data/geography/relations/at-waidhofen-an-der-ybbs.json", { assert: { type: "json" } }),
+  "at-weitra": () => import("../../data/geography/relations/at-weitra.json", { assert: { type: "json" } }),
   "at-wiener-neustadt": () => import("../../data/geography/relations/at-wiener-neustadt.json", { assert: { type: "json" } }),
   "at-zistersdorf": () => import("../../data/geography/relations/at-zistersdorf.json", { assert: { type: "json" } }),
   "at-zwettl": () => import("../../data/geography/relations/at-zwettl.json", { assert: { type: "json" } }),
