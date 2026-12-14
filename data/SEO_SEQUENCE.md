@@ -294,7 +294,7 @@ První společně potvrzené destinace v pořadí výroby:
 277. Bad Vöslau — HOTOVO
 278. Berndorf — HOTOVO
 279. Ebreichsdorf — HOTOVO
-280. Traiskirchen
+280. Traiskirchen — HOTOVO
 281. Klášter Heiligenkreuz
 282. Hainburg an der Donau
 283. Schwechat
