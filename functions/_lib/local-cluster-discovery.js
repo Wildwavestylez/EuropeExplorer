@@ -16,7 +16,7 @@ const name=(d,l)=>d.localized_names?.[l]||d.name;
 export function localClusterDiscoveryHtml(lang,id){
  const t=COPY[lang];if(!t)return "";
  const current=registry.destinations.find(d=>d.id===id&&d.record_status==="active");if(!current||current.local_discovery_mode==="nearest_eight")return "";
- const members=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope==="local_cluster"&&(d.local_discovery_mode||"all_members")==="all_members");
+ const members=registry.destinations.filter(d=>eligible(d)&&d.discovery_scope==="local_cluster");
  const isHub=current.discovery_scope!=="local_cluster";
  let items=[];
  if(isHub)items=members.filter(d=>d.parent_id===current.id&&d.supported_languages.includes(lang));
