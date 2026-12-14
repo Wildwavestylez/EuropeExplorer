@@ -1312,4 +1312,15 @@ První společně potvrzené destinace v pořadí výroby:
 1295. Hutthurm – historické tržní městečko severně od Pasova s tradičním centrem a významem pro okolní venkovskou oblast
 1296. Aldersbach – historické tržní městečko s bývalým cisterciáckým Kloster Aldersbach a mimořádnou barokní Asamkirche
 1297. Kößlarn – historické tržní městečko s mimořádně zachovalou opevněnou Kirchenburg Kößlarn a poutní tradicí
+1298. Eggenfelden – největší město okresu Rottal-Inn s historickým centrem a výraznou sakrální architekturou
+1299. Pfarrkirchen – okresní město s historickým centrem a poutním areálem Gartlberg
+1300. Simbach am Inn – pohraniční město na Innu s historickým centrem a vazbou na sousední Braunau
+1301. Arnstorf – historické tržní městečko s tradičním centrem a zámeckými areály
+1302. Gangkofen – historické tržní městečko s tradičním centrem a sakrálními památkami
+1303. Bad Birnbach – historické tržní městečko v krajině Rottalu s tradiční bavorskou architekturou
+1304. Triftern – historické tržní městečko v kopcovité krajině Rottalu
+1305. Wallfahrtskirche Gartlberg – výrazný barokní poutní kostel na návrší nad Pfarrkirchen
+1306. Schloss Mariakirchen – historický zámecký areál v Mariakirchen u Arnstorfu
+1307. Wasserschloss Schönau – historický vodní zámek s parkovým areálem v Schönau
+1308. Wallfahrtskirche Anzenberg – výrazný poutní kostel v malé venkovské lokalitě Anzenberg u Massingu
 <!-- SEQUENCE_END -->
