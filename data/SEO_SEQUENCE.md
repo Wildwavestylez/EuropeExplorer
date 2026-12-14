@@ -1337,4 +1337,5 @@ První společně potvrzené destinace v pořadí výroby:
 1320. Sankt Englmar – horská obec v Bavorském lese s výraznou krajinou a připravenou návazností na místní turistickou stezku
 1321. Wallfahrtskirche Bogenberg – významný poutní kostel na výrazném návrší nad Dunajem s dlouhou mariánskou tradicí
 1322. Klosterkirche Oberalteich – monumentální barokní klášterní kostel bývalého benediktinského opatství u Bogenu
+1323. Amberg – samostatné historické město Horní Falce s mimořádně zachovalým středověkým centrem, městskými hradbami a gotickou architekturou
 <!-- SEQUENCE_END -->
