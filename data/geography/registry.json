@@ -1,5 +1,5 @@
 {
-  "registry_version": 753,
+  "registry_version": 754,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -2631,6 +2631,52 @@
       "editorial_notes": "Samostatná městská destinace a statutární město v Dolním Rakousku. Městská historie uvádí založení Leopoldem V. roku 1192; podle městského zdroje bylo na stavbu použito část výkupného za Richarda Lví srdce. Kolem roku 1200 začala stavba pozdně románského kostela Panny Marie, dnešního dómu. Město bylo v 15. století rezidencí Fridricha III.; budoucí Maxmilián I. se zde narodil roku 1459. Marie Terezie rozhodla roku 1751 o založení vojenské akademie, výuka začala 1752 a instituce trvá dodnes. Reprezentativní bod: Wiener Neustädter Dom 47.815040,16.242840; mapový výřez zoom 16. Hlavní fotografie: C.Stadler/Bwag, Wiener Neustadt - Dom.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.wiener-neustadt.at/index.php/de/stadt/geschichte ; https://www.wieneralpen.at/en/wiener-neustadt/sights ; https://commons.wikimedia.org/wiki/File:Wiener_Neustadt_-_Dom.JPG .",
       "created_from": "SEO_SEQUENCE.md item 271",
       "discovery_scope": "global"
+    },
+    {
+      "id": "at-zistersdorf",
+      "name": "Zistersdorf",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/zistersdorf",
+      "source_file": "functions/[lang]/places/austria/zistersdorf.js",
+      "coordinates": {
+        "lat": 48.545458,
+        "lon": 16.763361
+      },
+      "parent_id": null,
+      "discovery_scope": "global",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Zistersdorf",
+        "de": "Zistersdorf",
+        "en": "Zistersdorf",
+        "es": "Zistersdorf",
+        "fr": "Zistersdorf",
+        "it": "Zistersdorf",
+        "nl": "Zistersdorf"
+      },
+      "aliases": [
+        "Zistersdorf",
+        "Zistersdorf Stadt",
+        "Zistersdorf, Niederösterreich",
+        "Zistersdorf, Lower Austria",
+        "Zistersdorf, Austria"
+      ],
+      "editorial_notes": "Samostatná městská destinace v Dolním Rakousku, bez mateřského uzlu; účastní se globálního nearest-eight systému. Reprezentativní bod je v historickém centru u náměstí s barokním sloupem Nejsvětější Trojice a bývalou radnicí (48.545458, 16.763361), mapový výřez zoom 16. První písemná zmínka pochází z roku 1160; ve 13. století bylo sídlo Kuenringů opevněno a získalo městská práva. Dochovaly se části hradeb, severní městská brána a Prašná věž. Zámek vznikl přestavbou středověké městské pevnosti v 17. století; sloup Nejsvětější Trojice byl vytvořen roku 1747. Farní kostel navazuje na františkánský klášter založený Rudolfem von Teuffenbachem v letech 1627–1640. Ropné nálezy kolem roku 1930 učinily Zistersdorf významným centrem rakouského naftařství; městské muzeum v historickém Meierhofu dokumentuje ropný průmysl i cihelnictví. Hero fotografie: Linie29, Zistersdorf Zentrum Bushaltestelle.jpg, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.zistersdorf.com/Unsere_Gemeinde/Wissenswertes/Geschichte ; https://www.zistersdorf.gv.at/Herzlich_Willkommen_ ; https://www.zistersdorf.com/Freizeit_Veranstaltungen/Tourismus/Sehenswuerdigkeiten ; https://www.weinviertel.at/ausflug-freizeit/stadtmuseum-zistersdorf ; https://commons.wikimedia.org/wiki/File:Zistersdorf_Zentrum_Bushaltestelle.jpg",
+      "created_from": "SEO_SEQUENCE.md item 291"
     },
     {
       "id": "at-zwettl",
