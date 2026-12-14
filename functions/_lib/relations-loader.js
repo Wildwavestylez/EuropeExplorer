@@ -38,6 +38,7 @@ const loaders = {
   "at-litschau": () => import("../../data/geography/relations/at-litschau.json", { assert: { type: "json" } }),
   "at-mannersdorf-am-leithagebirge": () => import("../../data/geography/relations/at-mannersdorf-am-leithagebirge.json", { assert: { type: "json" } }),
   "at-marchegg": () => import("../../data/geography/relations/at-marchegg.json", { assert: { type: "json" } }),
+  "at-maria-taferl": () => import("../../data/geography/relations/at-maria-taferl.json", { assert: { type: "json" } }),
   "at-mautern-an-der-donau": () => import("../../data/geography/relations/at-mautern-an-der-donau.json", { assert: { type: "json" } }),
   "at-melk": () => import("../../data/geography/relations/at-melk.json", { assert: { type: "json" } }),
   "at-mistelbach": () => import("../../data/geography/relations/at-mistelbach.json", { assert: { type: "json" } }),
