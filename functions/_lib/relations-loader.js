@@ -302,6 +302,7 @@ const loaders = {
   "sk-ciernohronska-zeleznica": () => import("../../data/geography/relations/sk-ciernohronska-zeleznica.json", { assert: { type: "json" } }),
   "sk-demanovske-jaskyne": () => import("../../data/geography/relations/sk-demanovske-jaskyne.json", { assert: { type: "json" } }),
   "sk-detva": () => import("../../data/geography/relations/sk-detva.json", { assert: { type: "json" } }),
+  "sk-dobsina": () => import("../../data/geography/relations/sk-dobsina.json", { assert: { type: "json" } }),
   "sk-dolny-kubin": () => import("../../data/geography/relations/sk-dolny-kubin.json", { assert: { type: "json" } }),
   "sk-donovaly": () => import("../../data/geography/relations/sk-donovaly.json", { assert: { type: "json" } }),
   "sk-dreveny-chram-bodruzal": () => import("../../data/geography/relations/sk-dreveny-chram-bodruzal.json", { assert: { type: "json" } }),
