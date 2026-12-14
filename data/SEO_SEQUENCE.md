@@ -1080,4 +1080,13 @@ První společně potvrzené destinace v pořadí výroby:
 1063. Wellheim – tržní městečko v údolí Urdonautal s hradní zříceninou a výraznou krasovou krajinou
 1064. Kinding – historické tržní městečko v údolí Altmühlu obklopené skalními útvary a církevními památkami
 1065. UNESCO-Welterbe Römischer Limes bei Pfünz und Böhming – pozůstatky římského pohraničního systému a pevností Pfünz a Böhming, součást světového dědictví Frontiers of the Roman Empire
+1066. Freising – historické biskupské a univerzitní město s více než 1 300letou historií, starým centrem a Dombergem s dómem Mariendom
+1067. Moosburg an der Isar – historické město s malebným centrem, významným kostelem St. Kastulus a polohou mezi Isarou a Amperou
+1068. Neufahrn bei Freising – významná obec severně od Mnichova s rozsáhlým sídelním a rekreačním zázemím
+1069. Eching – významná obec mnichovské aglomerace s vlastním centrem a rekreační krajinou v okolí
+1070. Hallbergmoos – rychle se rozvíjející obec u mnichovského letiště s mezinárodním dopravním a hospodářským významem
+1071. Au in der Hallertau – historické tržní městečko v srdci chmelařské oblasti Hallertau s výraznou pivovarnickou tradicí
+1072. Nandlstadt – historické tržní městečko v oblasti Hallertau, spojené s tradičním pěstováním chmele
+1073. Allershausen – významná obec v západní části okresu Freising s historickým centrem a polohou na důležitých dopravních trasách
+1074. Schloss Hohenkammer – renesanční vodní zámek ze 16. století, významná historická památka obce Hohenkammer
 <!-- SEQUENCE_END -->
