@@ -1,5 +1,5 @@
 {
-  "registry_version": 762,
+  "registry_version": 763,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -1955,6 +1955,54 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-pulkau",
+      "name": "Pulkau",
+      "country_code": "AT",
+      "type": "city",
+      "significance_tier": "tier_3",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/pulkau",
+      "source_file": "functions/[lang]/places/austria/pulkau.js",
+      "coordinates": {
+        "lat": 48.7058,
+        "lon": 15.8594
+      },
+      "parent_id": null,
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Pulkau",
+        "de": "Pulkau",
+        "en": "Pulkau",
+        "es": "Pulkau",
+        "fr": "Pulkau",
+        "it": "Pulkau",
+        "nl": "Pulkau"
+      },
+      "aliases": [
+        "Pulkau",
+        "Pulkau, Niederösterreich",
+        "Pulkau, Lower Austria",
+        "Pulkau, Austria",
+        "Pulkau, Weinviertel",
+        "Stadtgemeinde Pulkau",
+        "Pulkau Wein- und Kulturstadt"
+      ],
+      "editorial_notes": "Samostatná městská destinace na severozápadním okraji Weinviertelu, v přechodové krajině k Waldviertelu. První písemná zmínka o farnosti Pulkau pochází z roku 1080; patronátní právo přešlo roku 1155 na vídeňský Schottenstift a v této době se začal stavět kostel sv. Michaela. Vinařství je doloženo roku 1216, tržní právo Pulkau získal roku 1308 a městský znak se dvěma vinnými poháry roku 1437; městský status získal až roku 1985. Hlavní památky: románský kostel sv. Michaela s mohutnou obrannou věží, kruhový karner z 1. poloviny 13. století, historická radnice s renesančním jádrem a barokním průčelím z roku 1659 a gotický kostel Nejsvětější Krve s pozoruhodným křídlovým oltářem dokončeným kolem roku 1515. Reprezentativní mapový bod Rathausplatz/Stadtamt 48.7058,15.8594, mapový výřez zoom 16 pokrývá historické centrum a kostelní návrší. Hero fotografie: GuentherZ, GuentherZ 2015-06-04 (15) Pulkau Pfarrkirche.JPG, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.pulkau.gv.at/Tourismus/Geschichte ; https://www.pulkau.gv.at/Pfarrkirche_St_Michael_4 ; https://www.pulkau.gv.at/Kirche_zum_kostbaren_Blut_Christi_1 ; https://www.pulkau.gv.at/Karner_2 ; https://www.pulkau.gv.at/Rathaus_5 ; https://www.pulkau.gv.at/Wein_und_Obstgaerten ; https://www.bda.gv.at/dam/jcr%3Ae90bd4de-a6ef-4c67-83a2-a5bf87c27d93/Pulkau_Altstadt_Ensemble.pdf ; https://commons.wikimedia.org/wiki/File:GuentherZ_2015-06-04_(15)_Pulkau_Pfarrkirche.JPG. Hero/map framing: town hall square 48.7058,15.8594, zoom 16.",
+      "created_from": "SEO_SEQUENCE.md item 300",
+      "discovery_scope": "global"
     },
     {
       "id": "at-retz",
