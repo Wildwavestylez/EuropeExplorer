@@ -22170,6 +22170,54 @@
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "sk-hrad-slanec",
+      "name": "Hrad Slanec",
+      "country_code": "SK",
+      "type": "landmark",
+      "significance_tier": "tier_2",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/slovakia/hrad-slanec",
+      "source_file": "functions/[lang]/places/slovakia/hrad-slanec.js",
+      "coordinates": {
+        "lat": 48.637255,
+        "lon": 21.470663
+      },
+      "parent_id": "sk-trebisov",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Hrad Slanec",
+        "de": "Burg Slanec",
+        "en": "Slanec Castle",
+        "es": "Castillo de Slanec",
+        "fr": "Château de Slanec",
+        "it": "Castello di Slanec",
+        "nl": "Kasteel Slanec"
+      },
+      "aliases": [
+        "Slanec Castle",
+        "Burg Slanec",
+        "Szalánc vára",
+        "Slanecký hrad",
+        "Slanský hrad"
+      ],
+      "editorial_notes": "Samostatná památková landing page pro zříceninu hradu nad obcí Slanec v okrese Košice-okolie. Hradní kopec byl osídlen již v neolitu a v mladší době římské; kamenný hrad vznikl pravděpodobně v 70. letech 13. století a první písemná zmínka pochází z roku 1281. Po Abovcích jej drželi Drugethovci, Lossonczyové a od roku 1601 Forgáchovci. Po obsazení Thökölyho vojsky roku 1678 hrad následujícího roku zničilo císařské vojsko. Jozef Forgách nechal roku 1815 obnovit hlavní věž a zřídil v ní rodové muzeum; věž vyhořela roku 1945. Dominantou je okrouhlá věž Nebojsa. Na místě pokračují obnovovací a archeologické práce, přístup je třeba ověřit před návštěvou. Reprezentativní bod chráněné památky: 48.637255, 21.470663 (Pamiatky na Slovensku; souhlasí s GPS turistických zdrojů). Hlavní fotografie: Hrad Slanec.jpg, Honza Groh (Jagro), Wikimedia Commons, CC BY-SA 3.0. Zdroje: https://www.slanec.sk/hrad-slanec.html ; https://www.slanec.sk/z-historie-obce.html ; https://slovakia.travel/hrad-slanec ; https://www.pamiatkynaslovensku.sk/hrad-slanec ; https://www.hradslanec.sk/ ; https://commons.wikimedia.org/wiki/File:Hrad_Slanec.jpg",
+      "created_from": "SEO_SEQUENCE.md item 235",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
     }
   ],
   "version": 559
