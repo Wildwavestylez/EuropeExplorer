@@ -1,0 +1,467 @@
+{
+  "destination_id": "at-heidenreichstein",
+  "locales": {
+    "cs": [
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "de": [
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Datschitz",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "en": [
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "es": [
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "fr": [
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "it": [
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      }
+    ],
+    "nl": [
+      {
+        "id": "at-waidhofen-an-der-thaya",
+        "name": "Waidhofen an der Thaya",
+        "route": "/places/austria/waidhofen-an-der-thaya",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 13
+      },
+      {
+        "id": "at-gmuend",
+        "name": "Gmünd",
+        "route": "/places/austria/gmuend",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 14
+      },
+      {
+        "id": "cz-slavonice",
+        "name": "Slavonice",
+        "route": "/places/czechia/slavonice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 22
+      },
+      {
+        "id": "at-zwettl",
+        "name": "Zwettl",
+        "route": "/places/austria/zwettl",
+        "country_code": "AT",
+        "type": "city",
+        "distance_km": 29
+      },
+      {
+        "id": "cz-trebon",
+        "name": "Třeboň",
+        "route": "/places/czechia/trebon",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 30
+      },
+      {
+        "id": "cz-jindrichuv-hradec",
+        "name": "Jindřichův Hradec",
+        "route": "/places/czechia/jindrichuv-hradec",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 32
+      },
+      {
+        "id": "cz-dacice",
+        "name": "Dačice",
+        "route": "/places/czechia/dacice",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 33
+      },
+      {
+        "id": "cz-trhove-sviny",
+        "name": "Trhové Sviny",
+        "route": "/places/czechia/trhove-sviny",
+        "country_code": "CZ",
+        "type": "city",
+        "distance_km": 35
+      }
+    ]
+  }
+}

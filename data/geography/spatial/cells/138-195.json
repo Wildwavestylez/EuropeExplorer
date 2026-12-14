@@ -8,6 +8,37 @@
   },
   "destinations": [
     {
+      "id": "at-heidenreichstein",
+      "name": "Heidenreichstein",
+      "route": "/places/austria/heidenreichstein",
+      "country_code": "AT",
+      "type": "city",
+      "coordinates": {
+        "lat": 48.8658,
+        "lon": 15.1224
+      },
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Heidenreichstein",
+        "de": "Heidenreichstein",
+        "en": "Heidenreichstein",
+        "es": "Heidenreichstein",
+        "fr": "Heidenreichstein",
+        "it": "Heidenreichstein",
+        "nl": "Heidenreichstein"
+      },
+      "record_status": "active",
+      "publication_status": "source_implemented"
+    },
+    {
       "id": "at-horn",
       "name": "Horn",
       "route": "/places/austria/horn",

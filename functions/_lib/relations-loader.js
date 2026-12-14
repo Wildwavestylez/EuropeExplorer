@@ -17,6 +17,7 @@ const loaders = {
   "at-gross-enzersdorf": () => import("../../data/geography/relations/at-gross-enzersdorf.json", { assert: { type: "json" } }),
   "at-haag": () => import("../../data/geography/relations/at-haag.json", { assert: { type: "json" } }),
   "at-hainburg-an-der-donau": () => import("../../data/geography/relations/at-hainburg-an-der-donau.json", { assert: { type: "json" } }),
+  "at-heidenreichstein": () => import("../../data/geography/relations/at-heidenreichstein.json", { assert: { type: "json" } }),
   "at-hollabrunn": () => import("../../data/geography/relations/at-hollabrunn.json", { assert: { type: "json" } }),
   "at-horn": () => import("../../data/geography/relations/at-horn.json", { assert: { type: "json" } }),
   "at-korneuburg": () => import("../../data/geography/relations/at-korneuburg.json", { assert: { type: "json" } }),
