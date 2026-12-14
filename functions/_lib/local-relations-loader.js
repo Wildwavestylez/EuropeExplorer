@@ -1,6 +1,11 @@
 // Generated local landmark relation-shard loader. Do not edit by hand.
 // These imports are separate from the global nearest-eight relation loader.
 const loaders = {
+  "at-belvedere": () => import("../../data/geography/local-relations/at-belvedere.json", { assert: { type: "json" } }),
+  "at-hofburg": () => import("../../data/geography/local-relations/at-hofburg.json", { assert: { type: "json" } }),
+  "at-schoenbrunn": () => import("../../data/geography/local-relations/at-schoenbrunn.json", { assert: { type: "json" } }),
+  "at-stephansdom": () => import("../../data/geography/local-relations/at-stephansdom.json", { assert: { type: "json" } }),
+  "at-vienna-state-opera": () => import("../../data/geography/local-relations/at-vienna-state-opera.json", { assert: { type: "json" } }),
   "cz-jaromerice-zamek": () => import("../../data/geography/local-relations/cz-jaromerice-zamek.json", { assert: { type: "json" } }),
   "cz-lipnice": () => import("../../data/geography/local-relations/cz-lipnice.json", { assert: { type: "json" } }),
   "cz-prague-castle": () => import("../../data/geography/local-relations/cz-prague-castle.json", { assert: { type: "json" } }),
