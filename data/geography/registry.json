@@ -1,5 +1,5 @@
 {
-  "registry_version": 668,
+  "registry_version": 669,
   "purpose": "Open, editable registry of selected Europe Explorer SEO destinations. This is separate from the wider interactive map dataset.",
   "updated_at": "2026-12-14",
   "supported_languages": [
@@ -192,6 +192,57 @@
       ],
       "editorial_notes": "Rozsáhlý palácový komplex s počátky ve 13. století, po staletí rezidence Habsburků a do roku 1918 politické centrum monarchie; dnes zde sídlí také rakouský spolkový prezident. Reprezentativní bod leží v areálu Hofburgu; mapový výřez míří na hlavní přístup u Michaelerplatz. Oficiální historický přehled uvádí 18 křídel, 19 nádvoří a přibližně 2 600 místností. Přesunuto do vídeňského lokálního památkového clusteru; globální nearest-eight síť se na tuto stránku nevztahuje.",
       "created_from": "landmark_landing_page",
+      "discovery_scope": "local_cluster",
+      "local_discovery_mode": "nearest_eight",
+      "local_discovery_group": "landmarks"
+    },
+    {
+      "id": "at-kunsthistorisches-museum",
+      "name": "Kunsthistorisches Museum",
+      "country_code": "AT",
+      "type": "museum",
+      "significance_tier": "tier_1",
+      "record_status": "active",
+      "publication_status": "source_implemented",
+      "deployment_verified": false,
+      "indexing_status": "unknown",
+      "route": "/places/austria/kunsthistorisches-museum",
+      "source_file": "functions/[lang]/places/austria/kunsthistorisches-museum.js",
+      "coordinates": {
+        "lat": 48.20366,
+        "lon": 16.361378
+      },
+      "parent_id": "at-vienna",
+      "supported_languages": [
+        "cs",
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "nl"
+      ],
+      "localized_names": {
+        "cs": "Uměleckohistorické muzeum",
+        "de": "Kunsthistorisches Museum",
+        "en": "Kunsthistorisches Museum",
+        "es": "Museo de Historia del Arte",
+        "fr": "Musée d’Histoire de l’art",
+        "it": "Museo di Storia dell’Arte",
+        "nl": "Kunsthistorisches Museum"
+      },
+      "aliases": [
+        "Kunsthistorisches Museum",
+        "Kunsthistorisches Museum Wien",
+        "KHM",
+        "Vienna Museum of Art History",
+        "Museum of Art History Vienna",
+        "Museo de Historia del Arte de Viena",
+        "Musée d’Histoire de l’art de Vienne",
+        "Museo di Storia dell’Arte di Vienna"
+      ],
+      "editorial_notes": "Samostatná muzejní památková stránka ve vídeňském lokálním clusteru landmarks; není novou městskou ani regionální stránkou a nepatří do globální evropské sítě. Muzeum vzniklo pro veřejné vystavení habsburských sbírek; stavba podle plánů Gottfrieda Sempera a Carla von Hasenauera probíhala 1871–1891 a muzeum bylo otevřeno roku 1891. Sbírky zahrnují egyptské a antické umění, Kunstkammer a obrazárnu; významný je soubor děl Pietera Bruegela staršího. Výzdobu hlavního schodiště tvoří mimo jiné malby Hanse Makarta, Mihálye Munkácsyho a Gustava Klimta. Reprezentativní bod odpovídá poloze muzejní budovy na Maria-Theresien-Platz; mapový výřez zoom 17. Hero fotografie: Arquus, Wikimedia Commons, CC BY-SA 4.0. Zdroje: https://www.wien.info/en/art-culture/museums-exhibitions/top-museums/kunsthistorisches-museum-350470 ; https://www.khm.at/en/artworks/venetianisches-quattrocento-959835 ; https://www.burghauptmannschaft.at/en/Properties/Properties/Vienna/First-District-Vienna/Kunsthistorisches-Museum.html ; https://commons.wikimedia.org/wiki/File:Kunsthistorisches_Museum_Front.jpg. Parent: at-vienna. Lokální památkový nearest-eight cluster: Vienna landmarks.",
+      "created_from": "SEO_SEQUENCE.md item 243",
       "discovery_scope": "local_cluster",
       "local_discovery_mode": "nearest_eight",
       "local_discovery_group": "landmarks"

@@ -3,6 +3,7 @@
 const loaders = {
   "at-belvedere": () => import("../../data/geography/local-relations/at-belvedere.json", { assert: { type: "json" } }),
   "at-hofburg": () => import("../../data/geography/local-relations/at-hofburg.json", { assert: { type: "json" } }),
+  "at-kunsthistorisches-museum": () => import("../../data/geography/local-relations/at-kunsthistorisches-museum.json", { assert: { type: "json" } }),
   "at-schoenbrunn": () => import("../../data/geography/local-relations/at-schoenbrunn.json", { assert: { type: "json" } }),
   "at-stephansdom": () => import("../../data/geography/local-relations/at-stephansdom.json", { assert: { type: "json" } }),
   "at-vienna-state-opera": () => import("../../data/geography/local-relations/at-vienna-state-opera.json", { assert: { type: "json" } }),
