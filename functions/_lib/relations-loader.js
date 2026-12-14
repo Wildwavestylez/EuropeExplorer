@@ -417,6 +417,7 @@ const loaders = {
   "sk-svidnik": () => import("../../data/geography/relations/sk-svidnik.json", { assert: { type: "json" } }),
   "sk-svit": () => import("../../data/geography/relations/sk-svit.json", { assert: { type: "json" } }),
   "sk-topolcany": () => import("../../data/geography/relations/sk-topolcany.json", { assert: { type: "json" } }),
+  "sk-trebisov": () => import("../../data/geography/relations/sk-trebisov.json", { assert: { type: "json" } }),
   "sk-trencianske-teplice": () => import("../../data/geography/relations/sk-trencianske-teplice.json", { assert: { type: "json" } }),
   "sk-trencin": () => import("../../data/geography/relations/sk-trencin.json", { assert: { type: "json" } }),
   "sk-trnava": () => import("../../data/geography/relations/sk-trnava.json", { assert: { type: "json" } }),
